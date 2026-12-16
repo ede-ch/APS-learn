@@ -1,0 +1,1660 @@
+1
+00:00:06,000 --> 00:00:09,500
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:07,400 --> 00:00:11,100
+Engenharia de Software com ênfase UML.
+
+3
+00:00:09,500 --> 00:00:12,700
+Eu sou o professor Julianus Guedes e eu
+
+4
+00:00:11,100 --> 00:00:14,600
+já atuo na área de modelagem de software
+
+5
+00:00:12,700 --> 00:00:16,200
+há vários anos. Eu tenho quatro livros
+
+6
+00:00:14,600 --> 00:00:17,900
+publicados sobre o assunto e eu já
+
+7
+00:00:16,200 --> 00:00:19,900
+ministrei diversas palestras e cursos
+
+8
+00:00:17,900 --> 00:00:21,900
+técnicos sobre modelagem de software
+
+9
+00:00:19,900 --> 00:00:25,000
+utilizando a linguagem UML.
+
+10
+00:00:21,900 --> 00:00:27,600
+Na aula de hoje, eu pretendo introduzir
+
+11
+00:00:25,000 --> 00:00:29,200
+o uso de estereótipos no diagrama de
+
+12
+00:00:27,600 --> 00:00:33,600
+classes.
+
+13
+00:00:29,200 --> 00:00:33,600
+Então, vamos dar início a esse conteúdo.
+
+14
+00:00:36,300 --> 00:00:42,000
+Essa é a quarta aula sobre o diagrama de
+
+15
+00:00:38,800 --> 00:00:43,800
+classes e a primeira sobre estereótipos.
+
+16
+00:00:42,000 --> 00:00:46,000
+Estereótipos é um conteúdo um pouco
+
+17
+00:00:43,800 --> 00:00:48,200
+extenso e eu vou dividir ele em pelo
+
+18
+00:00:46,000 --> 00:00:50,500
+menos dois vídeos.
+
+19
+00:00:48,200 --> 00:00:52,300
+Mas vamos iniciar. Bom, eu gosto sempre
+
+20
+00:00:50,500 --> 00:00:54,000
+de fazer uma pequena propaganda.
+
+21
+00:00:52,300 --> 00:00:55,700
+O, como eu falei, eu já publiquei quatro
+
+22
+00:00:54,000 --> 00:00:57,600
+livros sobre modelagem de software
+
+23
+00:00:55,700 --> 00:00:59,500
+utilizando a linguagem UML.
+
+24
+00:00:57,600 --> 00:01:01,400
+O meu primeiro livro foi uma abordagem
+
+25
+00:00:59,500 --> 00:01:02,800
+prática, que na época tratava da UML
+
+26
+00:01:01,400 --> 00:01:04,900
+1.5,
+
+27
+00:01:02,800 --> 00:01:06,400
+mas já incluía a UML 2 no final do
+
+28
+00:01:04,900 --> 00:01:08,600
+livro.
+
+29
+00:01:06,400 --> 00:01:10,000
+Depois eu lancei o UML 2 Guia de
+
+30
+00:01:08,600 --> 00:01:12,800
+Consulta Rápida.
+
+31
+00:01:10,000 --> 00:01:14,500
+Em seguida, lancei o UML 2 Guia Prático.
+
+32
+00:01:12,800 --> 00:01:16,800
+E finalmente eu lancei o meu livro mais
+
+33
+00:01:14,500 --> 00:01:18,400
+completo, mais atualizado, que é o UML 2
+
+34
+00:01:16,800 --> 00:01:21,200
+Uma Abordagem Prática, que se encontra
+
+35
+00:01:18,400 --> 00:01:21,200
+na terceira edição.
+
+36
+00:01:22,000 --> 00:01:27,400
+Então vou falar sobre estereótipos.
+
+37
+00:01:24,000 --> 00:01:29,800
+Estereótipos já foram vistos, hã, no
+
+38
+00:01:27,400 --> 00:01:31,600
+diagrama de caso de uso, mas eles são
+
+39
+00:01:29,800 --> 00:01:33,000
+muito importantes para o diagrama de
+
+40
+00:01:31,600 --> 00:01:34,800
+classes.
+
+41
+00:01:33,000 --> 00:01:36,700
+Então os estereótipos, como já foi
+
+42
+00:01:34,800 --> 00:01:39,600
+falado anteriormente,
+
+43
+00:01:36,700 --> 00:01:41,200
+eles são um recurso muito poderoso da
+
+44
+00:01:39,600 --> 00:01:44,100
+UML
+
+45
+00:01:41,200 --> 00:01:45,400
+que permite atribuir características
+
+46
+00:01:44,100 --> 00:01:47,700
+extras
+
+47
+00:01:45,400 --> 00:01:49,500
+a um componente, a um determinado
+
+48
+00:01:47,700 --> 00:01:51,900
+componente. Então ele passa a se
+
+49
+00:01:49,500 --> 00:01:53,300
+comportar de maneira diferente dos seus
+
+50
+00:01:51,900 --> 00:01:55,600
+pares.
+
+51
+00:01:53,300 --> 00:01:59,000
+A, estereótipos são utilizados em
+
+52
+00:01:55,600 --> 00:02:00,400
+praticamente todos os diagramas da UML.
+
+53
+00:01:59,000 --> 00:02:03,192
+E,
+
+54
+00:02:00,400 --> 00:02:04,492
+como eu falei, são particularmente úteis
+
+55
+00:02:03,192 --> 00:02:06,592
+e
+
+56
+00:02:04,492 --> 00:02:09,092
+bem utilizados dentro do diagrama de
+
+57
+00:02:06,592 --> 00:02:09,092
+classe.
+
+58
+00:02:10,092 --> 00:02:14,092
+Existem muitos estereótipos na linguagem
+
+59
+00:02:12,892 --> 00:02:16,192
+UML,
+
+60
+00:02:14,092 --> 00:02:17,892
+inclusive é possível criar novos
+
+61
+00:02:16,192 --> 00:02:20,892
+estereótipos por meio da criação de
+
+62
+00:02:17,892 --> 00:02:22,392
+perfis. Nós vamos ver isso ainda nesse
+
+63
+00:02:20,892 --> 00:02:24,292
+canal.
+
+64
+00:02:22,392 --> 00:02:26,492
+Eh,
+
+65
+00:02:24,292 --> 00:02:28,992
+essa é uma das características poderosas
+
+66
+00:02:26,492 --> 00:02:32,092
+da UML porque permite a UML
+
+67
+00:02:28,992 --> 00:02:34,092
+ser adaptada para um domínio para o qual
+
+68
+00:02:32,092 --> 00:02:36,492
+ela não foi projetada originalmente.
+
+69
+00:02:34,092 --> 00:02:39,492
+Então eu sou capaz de estender a UML
+
+70
+00:02:36,492 --> 00:02:41,392
+criando, adaptando componentes da UML
+
+71
+00:02:39,492 --> 00:02:43,592
+para se comportarem de maneira diferente
+
+72
+00:02:41,392 --> 00:02:46,292
+do que foi projetado originalmente,
+
+73
+00:02:43,592 --> 00:02:48,192
+adicionando-lhe novas características
+
+74
+00:02:46,292 --> 00:02:52,092
+e se comportando e se comportando de
+
+75
+00:02:48,192 --> 00:02:54,192
+maneira a suprir essa
+
+76
+00:02:52,092 --> 00:02:56,792
+não cobertura da UML.
+
+77
+00:02:54,192 --> 00:03:00,292
+Então estereótipos permitem estender a
+
+78
+00:02:56,792 --> 00:03:00,292
+UML para novos domínios.
+
+79
+00:03:00,992 --> 00:03:04,392
+Eh, eu vou falar um pouquinho sobre
+
+80
+00:03:02,392 --> 00:03:05,692
+alguns estereótipos.
+
+81
+00:03:04,392 --> 00:03:07,892
+Vou começar, vou nessa aula eu vou
+
+82
+00:03:05,692 --> 00:03:09,592
+introduzir alguns estereótipos
+
+83
+00:03:07,892 --> 00:03:11,892
+utilizados no diagrama de classes.
+
+84
+00:03:09,592 --> 00:03:13,692
+Existem diversos outros.
+
+85
+00:03:11,892 --> 00:03:16,192
+Eh, em na aula seguinte eu vou falar
+
+86
+00:03:13,692 --> 00:03:18,992
+sobre outros estereótipos que eu
+
+87
+00:03:16,192 --> 00:03:21,092
+considero particularmente importantes.
+
+88
+00:03:18,992 --> 00:03:23,492
+Eh, como eu falei, existem milhares de
+
+89
+00:03:21,092 --> 00:03:26,192
+estereótipos da UML e é totalmente
+
+90
+00:03:23,492 --> 00:03:27,992
+inviável apresentar todos. Então eu vou
+
+91
+00:03:26,192 --> 00:03:29,592
+apresentar alguns dos que eu considero
+
+92
+00:03:27,992 --> 00:03:31,092
+mais importantes.
+
+93
+00:03:29,592 --> 00:03:33,792
+Então vou falar sobre estereótipo de
+
+94
+00:03:31,092 --> 00:03:37,292
+enumeração ou enumeration.
+
+95
+00:03:33,792 --> 00:03:39,892
+Então eh uma uma enumeração
+
+96
+00:03:37,292 --> 00:03:42,292
+é um tipo de classe que na verdade
+
+97
+00:03:39,892 --> 00:03:46,292
+contém um conjunto de literais, um
+
+98
+00:03:42,292 --> 00:03:49,392
+conjunto de valores que podem ser eh
+
+99
+00:03:46,292 --> 00:03:51,892
+atribuídos aos atributos de outras
+
+100
+00:03:49,392 --> 00:03:51,892
+classes.
+
+101
+00:03:51,992 --> 00:03:55,392
+Eh,
+
+102
+00:03:53,592 --> 00:03:57,692
+as classes de enumeração, elas não
+
+103
+00:03:55,392 --> 00:03:59,692
+costumam possuir associações, mas em
+
+104
+00:03:57,692 --> 00:04:02,694
+geral elas são colocadas o mais perto
+
+105
+00:03:59,692 --> 00:04:06,794
+possível das classes que utilizam seus
+
+106
+00:04:02,694 --> 00:04:09,594
+literais, os seus tipos de valores.
+
+107
+00:04:06,794 --> 00:04:11,194
+Então aqui eu tenho uma classe exemplar,
+
+108
+00:04:09,594 --> 00:04:12,694
+que é uma classe de um sistema de de
+
+109
+00:04:11,194 --> 00:04:14,294
+biblioteca,
+
+110
+00:04:12,694 --> 00:04:16,494
+que ela tem dois atributos, data de
+
+111
+00:04:14,294 --> 00:04:18,894
+aquisição de do exemplar, que é do tipo
+
+112
+00:04:16,494 --> 00:04:21,194
+date, letra maiúscula quer dizer que são
+
+113
+00:04:18,894 --> 00:04:23,294
+tipo que pertence a uma classe,
+
+114
+00:04:21,194 --> 00:04:25,594
+e situação do exemplar,
+
+115
+00:04:23,294 --> 00:04:27,094
+que é do tipo situação, S maiúsculo,
+
+116
+00:04:25,594 --> 00:04:29,394
+então ele também é um atributo que na
+
+117
+00:04:27,094 --> 00:04:32,394
+verdade pertence a uma classe.
+
+118
+00:04:29,394 --> 00:04:34,194
+Hã, mas vocês vão notar que ao lado da
+
+119
+00:04:32,394 --> 00:04:35,794
+classe exemplar existe uma classe
+
+120
+00:04:34,194 --> 00:04:37,994
+situação.
+
+121
+00:04:35,794 --> 00:04:41,994
+Essa classe situação, acima do nome
+
+122
+00:04:37,994 --> 00:04:44,294
+dela, entre sinais de menor e maior,
+
+123
+00:04:41,994 --> 00:04:45,494
+existe a palavra enumeration. Isso
+
+124
+00:04:44,294 --> 00:04:48,594
+significa que essa é uma classe
+
+125
+00:04:45,494 --> 00:04:50,194
+especial, é uma classe estereotipada.
+
+126
+00:04:48,594 --> 00:04:52,294
+Este aqui o estereótipo enumeration que
+
+127
+00:04:50,194 --> 00:04:55,394
+serve para declarar que essa é uma
+
+128
+00:04:52,294 --> 00:04:57,394
+classe de enumeração.
+
+129
+00:04:55,394 --> 00:04:58,994
+Então ela tem um comportamento diferente
+
+130
+00:04:57,394 --> 00:05:00,594
+das classes normais.
+
+131
+00:04:58,994 --> 00:05:01,894
+Os seus atributos na verdade são
+
+132
+00:05:00,594 --> 00:05:04,594
+literais
+
+133
+00:05:01,894 --> 00:05:08,894
+possíveis, valores possíveis que podem
+
+134
+00:05:04,594 --> 00:05:10,494
+hã pertencer ao aos atributos de outras
+
+135
+00:05:08,894 --> 00:05:13,094
+classes.
+
+136
+00:05:10,494 --> 00:05:15,094
+Esse é um estereótipo de texto, é um
+
+137
+00:05:13,094 --> 00:05:16,994
+estereótipo que não modifica o desenho
+
+138
+00:05:15,094 --> 00:05:18,894
+padrão do componente. Existem
+
+139
+00:05:16,994 --> 00:05:20,394
+estereótipos gráficos que modificam o
+
+140
+00:05:18,894 --> 00:05:23,294
+desenho padrão, como a gente vai ver ao
+
+141
+00:05:20,394 --> 00:05:26,694
+longo dessa aula e em outras aulas.
+
+142
+00:05:23,294 --> 00:05:28,994
+Então a a classe situação, a classe de
+
+143
+00:05:26,694 --> 00:05:31,394
+enumeração situação possui quatro
+
+144
+00:05:28,994 --> 00:05:33,394
+literais, disponível, emprestado,
+
+145
+00:05:31,394 --> 00:05:35,994
+reservado e consulta local. Isso
+
+146
+00:05:33,394 --> 00:05:38,194
+significa que um exemplar ele pode estar
+
+147
+00:05:35,994 --> 00:05:40,294
+disponível para empréstimo, pode estar
+
+148
+00:05:38,194 --> 00:05:42,394
+emprestado, pode estar reservado, logo
+
+149
+00:05:40,294 --> 00:05:44,494
+não pode ser emprestado,
+
+150
+00:05:42,394 --> 00:05:45,994
+e pode ser de somente consulta local,
+
+151
+00:05:44,494 --> 00:05:47,794
+ele não pode ser emprestado, tem que ser
+
+152
+00:05:45,994 --> 00:05:50,094
+consultado na biblioteca.
+
+153
+00:05:47,794 --> 00:05:51,994
+Então esse tipo de
+
+154
+00:05:50,094 --> 00:05:54,094
+hã
+
+155
+00:05:51,994 --> 00:05:56,194
+o atributo situação exemplar da classe
+
+156
+00:05:54,094 --> 00:05:57,894
+exemplar é do tipo situação.
+
+157
+00:05:56,194 --> 00:05:59,894
+Isso significa então que esse atributo
+
+158
+00:05:57,894 --> 00:06:01,394
+só pode possuir um desses quatro
+
+159
+00:05:59,894 --> 00:06:04,694
+valores.
+
+160
+00:06:01,394 --> 00:06:04,694
+Nenhum outro valor é aceito.
+
+161
+00:06:05,294 --> 00:06:09,495
+Bom,
+
+162
+00:06:06,194 --> 00:06:11,595
+e hã eu falar um pouquinho de sinais.
+
+163
+00:06:09,495 --> 00:06:14,495
+Sinais, eles
+
+164
+00:06:11,595 --> 00:06:16,195
+determinam que há um tipo de comunicação
+
+165
+00:06:14,495 --> 00:06:19,495
+entre objetos.
+
+166
+00:06:16,195 --> 00:06:22,395
+Mas a reação a esses objetos, ela é
+
+167
+00:06:19,495 --> 00:06:23,495
+assíncrona. Isso significa que
+
+168
+00:06:22,395 --> 00:06:25,995
+ah,
+
+169
+00:06:23,495 --> 00:06:27,595
+a reação não precisa ser imediata.
+
+170
+00:06:25,995 --> 00:06:29,395
+O sinal não precisa necessariamente ser
+
+171
+00:06:27,595 --> 00:06:31,895
+respondido.
+
+172
+00:06:29,395 --> 00:06:34,695
+Então, como não é preciso aguardar pela
+
+173
+00:06:31,895 --> 00:06:36,995
+resposta a um determinado sinal, então o
+
+174
+00:06:34,695 --> 00:06:39,295
+remetente, ele pode continuar enviando
+
+175
+00:06:36,995 --> 00:06:42,095
+quantos sinais ele quiser.
+
+176
+00:06:39,295 --> 00:06:45,195
+Ah, e os dados comunicados, eles são
+
+177
+00:06:42,095 --> 00:06:47,195
+representados como atributo do sinal.
+
+178
+00:06:45,195 --> 00:06:49,495
+Então aqui nós temos uma classe que eu
+
+179
+00:06:47,195 --> 00:06:52,195
+chamei de depósito recebido,
+
+180
+00:06:49,495 --> 00:06:53,395
+ela tem o estereótipo signal.
+
+181
+00:06:52,195 --> 00:06:54,795
+Então isso significa que ela é uma
+
+182
+00:06:53,395 --> 00:06:56,395
+classe de sinal.
+
+183
+00:06:54,795 --> 00:07:00,295
+Ela tem dois atributos, nome do
+
+184
+00:06:56,395 --> 00:07:02,495
+depositante e valor depositado.
+
+185
+00:07:00,295 --> 00:07:05,095
+Vamos entender melhor para que ela serve
+
+186
+00:07:02,495 --> 00:07:07,595
+daqui a pouquinho.
+
+187
+00:07:05,095 --> 00:07:09,995
+E agora eu vou falar sobre recepções.
+
+188
+00:07:07,595 --> 00:07:12,995
+Recepções, elas
+
+189
+00:07:09,995 --> 00:07:15,095
+determinam que uma classe, ela é capaz
+
+190
+00:07:12,995 --> 00:07:16,895
+de receber e reagir a sinais
+
+191
+00:07:15,095 --> 00:07:17,995
+assíncronos.
+
+192
+00:07:16,895 --> 00:07:20,495
+Então
+
+193
+00:07:17,995 --> 00:07:23,695
+essas recepções, elas são
+
+194
+00:07:20,495 --> 00:07:25,295
+representadas quando existem na quarta
+
+195
+00:07:23,695 --> 00:07:27,495
+divisão de uma classe.
+
+196
+00:07:25,295 --> 00:07:29,995
+Na verdade, pouca gente sabe que uma
+
+197
+00:07:27,495 --> 00:07:33,095
+classe UML pode ter uma quarta divisão.
+
+198
+00:07:29,995 --> 00:07:35,295
+Na verdade, ela pode ter até uma quinta.
+
+199
+00:07:33,095 --> 00:07:36,895
+Mas elas são bem mais raras, tanto a
+
+200
+00:07:35,295 --> 00:07:38,995
+quarta como a quinta divisões são mais
+
+201
+00:07:36,895 --> 00:07:41,595
+raras de serem utilizadas.
+
+202
+00:07:38,995 --> 00:07:44,095
+Eh, normalmente se trabalha somente com
+
+203
+00:07:41,595 --> 00:07:45,095
+nomes, no as divisões para conter o
+
+204
+00:07:44,095 --> 00:07:48,195
+nome,
+
+205
+00:07:45,095 --> 00:07:51,995
+atributos e operações da classe. Mas eu
+
+206
+00:07:48,195 --> 00:07:54,295
+posso, quando uma classe precisa ter uma
+
+207
+00:07:51,995 --> 00:07:56,895
+recepção de um sinal,
+
+208
+00:07:54,295 --> 00:07:58,995
+representar essa essa recepção na quarta
+
+209
+00:07:56,895 --> 00:08:00,595
+divisão da classe.
+
+210
+00:07:58,995 --> 00:08:02,295
+Para que haja
+
+211
+00:08:00,595 --> 00:08:04,895
+uma recepção,
+
+212
+00:08:02,295 --> 00:08:07,295
+é necessário que haja um ou mais sinais.
+
+213
+00:08:04,895 --> 00:08:09,497
+Então para isso eu tenho que ter criado
+
+214
+00:08:07,295 --> 00:08:12,397
+também uma classe do tipo signal
+
+215
+00:08:09,497 --> 00:08:15,097
+nesse modelo ou em outro associado ao
+
+216
+00:08:12,397 --> 00:08:16,297
+modelo em questão.
+
+217
+00:08:15,097 --> 00:08:19,697
+Então aqui eu tenho uma classe de
+
+218
+00:08:16,297 --> 00:08:21,297
+recepção, que é a classe pessoa física.
+
+219
+00:08:19,697 --> 00:08:23,397
+A primeira divisão contém o nome da
+
+220
+00:08:21,297 --> 00:08:25,997
+classe, a segunda divisão contém seus
+
+221
+00:08:23,397 --> 00:08:30,097
+atributos, a terceira divisão contém
+
+222
+00:08:25,997 --> 00:08:33,097
+suas operações e a quarta divisão contém
+
+223
+00:08:30,097 --> 00:08:34,997
+os seus as suas recepções.
+
+224
+00:08:33,097 --> 00:08:36,297
+Aqui tem o texto
+
+225
+00:08:34,997 --> 00:08:37,397
+quer dizer que aqui estão as recepções
+
+226
+00:08:36,297 --> 00:08:40,697
+da classe.
+
+227
+00:08:37,397 --> 00:08:42,797
+Então aqui eu posso notar que
+
+228
+00:08:40,697 --> 00:08:44,797
+a pessoa é uma classe pessoa física, os
+
+229
+00:08:42,797 --> 00:08:47,997
+objetos da classe pessoa física
+
+230
+00:08:44,797 --> 00:08:49,397
+podem receber o sinal de que um depósito
+
+231
+00:08:47,997 --> 00:08:51,997
+foi recebido.
+
+232
+00:08:49,397 --> 00:08:56,697
+Ele vem com o estereótipo
+
+233
+00:08:51,997 --> 00:08:58,297
+na a à esquerda do nome do
+
+234
+00:08:56,697 --> 00:08:59,297
+da recepção.
+
+235
+00:08:58,297 --> 00:09:01,197
+E
+
+236
+00:08:59,297 --> 00:09:02,097
+e recebe como parâmetro uma string e um
+
+237
+00:09:01,197 --> 00:09:03,997
+double.
+
+238
+00:09:02,097 --> 00:09:06,297
+Notem que
+
+239
+00:09:03,997 --> 00:09:07,697
+esses são os mesmos atributos da classe
+
+240
+00:09:06,297 --> 00:09:08,597
+depósito recebido que foi explicado
+
+241
+00:09:07,697 --> 00:09:10,197
+antes.
+
+242
+00:09:08,597 --> 00:09:12,197
+Então a string representa o nome do
+
+243
+00:09:10,197 --> 00:09:14,397
+depositante e o double o valor que foi
+
+244
+00:09:12,197 --> 00:09:17,597
+depositado. O nome do do depositante
+
+245
+00:09:14,397 --> 00:09:19,897
+pode ser considerado opcional.
+
+246
+00:09:17,597 --> 00:09:21,497
+Então aqui nós temos um exemplo de
+
+247
+00:09:19,897 --> 00:09:23,697
+de recepções
+
+248
+00:09:21,497 --> 00:09:24,797
+hã contidas na quarta divisão de uma
+
+249
+00:09:23,697 --> 00:09:28,097
+classe.
+
+250
+00:09:24,797 --> 00:09:31,697
+Isso é bem mais raro de hã ocorrer, mas
+
+251
+00:09:28,097 --> 00:09:31,697
+ele é utilizado nessas situações.
+
+252
+00:09:31,797 --> 00:09:35,097
+E eu vou falar um pouquinho sobre os
+
+253
+00:09:32,897 --> 00:09:37,997
+estereótipos para projeto navegacional.
+
+254
+00:09:35,097 --> 00:09:40,497
+Então eu posso hã criar um modelo
+
+255
+00:09:37,997 --> 00:09:44,897
+navegacional para representar um sistema
+
+256
+00:09:40,497 --> 00:09:45,897
+que hã roda na na web, por exemplo.
+
+257
+00:09:44,897 --> 00:09:48,897
+Hã,
+
+258
+00:09:45,897 --> 00:09:51,197
+então existe o estereótipo
+
+259
+00:09:48,897 --> 00:09:53,197
+hã basicamente esse estereótipo ele
+
+260
+00:09:51,197 --> 00:09:56,697
+determina que
+
+261
+00:09:53,197 --> 00:10:01,097
+uma classe ela representa uma página web
+
+262
+00:09:56,697 --> 00:10:02,397
+que executa scripts em por um servidor,
+
+263
+00:10:01,097 --> 00:10:03,797
+que possui scripts executados por um
+
+264
+00:10:02,397 --> 00:10:05,797
+servidor.
+
+265
+00:10:03,797 --> 00:10:09,697
+Então o estereótipo que representa esse
+
+266
+00:10:05,797 --> 00:10:13,398
+tipo de classe é essa engrenagem
+
+267
+00:10:09,697 --> 00:10:14,998
+hã no que é que está contida no canto
+
+268
+00:10:13,398 --> 00:10:15,998
+superior direito.
+
+269
+00:10:14,998 --> 00:10:17,898
+Então aqui eu tenho a classe página
+
+270
+00:10:15,998 --> 00:10:21,498
+servidor, quando tiver esse símbolo
+
+271
+00:10:17,898 --> 00:10:23,898
+aqui, eu sei que isso representa uma
+
+272
+00:10:21,498 --> 00:10:25,998
+página uma página
+
+273
+00:10:23,898 --> 00:10:27,698
+ah, servidora.
+
+274
+00:10:25,998 --> 00:10:29,298
+Ah,
+
+275
+00:10:27,698 --> 00:10:32,998
+então isso é um estereótipo gráfico que
+
+276
+00:10:29,298 --> 00:10:35,298
+modifica o desenho padrão do componente.
+
+277
+00:10:32,998 --> 00:10:37,898
+E existe o estereótipo client page que
+
+278
+00:10:35,298 --> 00:10:40,198
+representa uma basicamente uma página
+
+279
+00:10:37,898 --> 00:10:42,098
+HTML que precisa ser carregada no
+
+280
+00:10:40,198 --> 00:10:44,898
+navegador do usuário.
+
+281
+00:10:42,098 --> 00:10:47,398
+Ela possui um estereótipo que lembra uma
+
+282
+00:10:44,898 --> 00:10:48,798
+página ah, carregada na máquina do
+
+283
+00:10:47,398 --> 00:10:50,598
+usuário.
+
+284
+00:10:48,798 --> 00:10:52,898
+Então isso aqui é um estereótipo gráfico
+
+285
+00:10:50,598 --> 00:10:54,798
+que determina que esta é uma página
+
+286
+00:10:52,898 --> 00:10:56,598
+ah, que esta é uma client page. Essa
+
+287
+00:10:54,798 --> 00:11:00,298
+classe representa uma client page, uma
+
+288
+00:10:56,598 --> 00:11:02,398
+página do cliente, uma página HTML.
+
+289
+00:11:00,298 --> 00:11:03,798
+E nós temos o estereótipo form. O
+
+290
+00:11:02,398 --> 00:11:06,198
+estereótipo form representa um
+
+291
+00:11:03,798 --> 00:11:09,698
+formulário que deve ser que deve ser
+
+292
+00:11:06,198 --> 00:11:12,298
+preenchido ah, em uma página web.
+
+293
+00:11:09,698 --> 00:11:14,098
+Normalmente ah, estereótipos form,
+
+294
+00:11:12,298 --> 00:11:16,798
+classes com estereótipos form
+
+295
+00:11:14,098 --> 00:11:17,798
+complementam classes do do tipo client
+
+296
+00:11:16,798 --> 00:11:19,098
+page.
+
+297
+00:11:17,798 --> 00:11:20,398
+Então isso aqui também é um estereótipo
+
+298
+00:11:19,098 --> 00:11:21,898
+gráfico
+
+299
+00:11:20,398 --> 00:11:23,498
+que utiliza este símbolo aqui para
+
+300
+00:11:21,898 --> 00:11:26,298
+representar que esta não é uma classe
+
+301
+00:11:23,498 --> 00:11:28,598
+normal, é uma classe do tipo formulário
+
+302
+00:11:26,298 --> 00:11:28,598
+web.
+
+303
+00:11:28,798 --> 00:11:32,998
+E aqui nós temos um exemplo de diagrama
+
+304
+00:11:30,598 --> 00:11:34,398
+de classes representando um projeto
+
+305
+00:11:32,998 --> 00:11:35,898
+navegacional.
+
+306
+00:11:34,398 --> 00:11:37,598
+Então como eu falei já anteriormente, eu
+
+307
+00:11:35,898 --> 00:11:39,098
+posso ter n tipos de diagramas de
+
+308
+00:11:37,598 --> 00:11:40,398
+classes. Isso não é um modelo
+
+309
+00:11:39,098 --> 00:11:41,398
+conceitual, isso não é um modelo
+
+310
+00:11:40,398 --> 00:11:43,198
+domínio,
+
+311
+00:11:41,398 --> 00:11:45,398
+isto é um diagrama de classes
+
+312
+00:11:43,198 --> 00:11:47,998
+representando um projeto navegacional
+
+313
+00:11:45,398 --> 00:11:51,398
+utilizando classes estereotipadas.
+
+314
+00:11:47,998 --> 00:11:54,498
+Então esse exemplo representa
+
+315
+00:11:51,398 --> 00:11:56,898
+ah, o conjunto de páginas de um sistema
+
+316
+00:11:54,498 --> 00:11:58,698
+de submissão de trabalhos científicos
+
+317
+00:11:56,898 --> 00:12:02,198
+ah, via internet.
+
+318
+00:11:58,698 --> 00:12:03,598
+Então eu tenho uma classe chamada página
+
+319
+00:12:02,198 --> 00:12:05,598
+de congresso que recebeu o estereótipo
+
+320
+00:12:03,598 --> 00:12:07,898
+client page, é uma página que é
+
+321
+00:12:05,598 --> 00:12:10,598
+carregada na máquina do usuário
+
+322
+00:12:07,898 --> 00:12:13,298
+e ela possui associações com três outras
+
+323
+00:12:10,598 --> 00:12:16,499
+classes. Página login, página submissão
+
+324
+00:12:13,298 --> 00:12:17,699
+e página consulta, que também são
+
+325
+00:12:16,499 --> 00:12:19,999
+Notem que
+
+326
+00:12:17,699 --> 00:12:21,199
+existe uma navegabilidade nessa
+
+327
+00:12:19,999 --> 00:12:22,999
+associação.
+
+328
+00:12:21,199 --> 00:12:25,099
+Isso determina que as informações vão da
+
+329
+00:12:22,999 --> 00:12:27,299
+página do congresso para a página login
+
+330
+00:12:25,099 --> 00:12:29,699
+ou página submissão ou página consulta,
+
+331
+00:12:27,299 --> 00:12:31,699
+mas a recíproca não é verdadeira.
+
+332
+00:12:29,699 --> 00:12:33,499
+E que essa associação recebeu um
+
+333
+00:12:31,699 --> 00:12:34,999
+estereótipo também, estereótipo link,
+
+334
+00:12:33,499 --> 00:12:36,399
+quer dizer que isso representa um link
+
+335
+00:12:34,999 --> 00:12:38,699
+web,
+
+336
+00:12:36,399 --> 00:12:40,299
+um link HTML. Então quando a página
+
+337
+00:12:38,699 --> 00:12:41,999
+congresso, ela vai ter um link para
+
+338
+00:12:40,299 --> 00:12:43,299
+página login, página submissão e página
+
+339
+00:12:41,999 --> 00:12:44,999
+consulta.
+
+340
+00:12:43,299 --> 00:12:46,699
+Então a partir desse link eu será
+
+341
+00:12:44,999 --> 00:12:48,899
+carregado uma outra página na máquina do
+
+342
+00:12:46,699 --> 00:12:50,199
+usuário.
+
+343
+00:12:48,899 --> 00:12:52,399
+Notem que
+
+344
+00:12:50,199 --> 00:12:54,499
+ah as páginas
+
+345
+00:12:52,399 --> 00:12:56,699
+login, submissão e consulta
+
+346
+00:12:54,499 --> 00:12:58,799
+possuem associações de agregação
+
+347
+00:12:56,699 --> 00:13:00,899
+com com as classes formulário login,
+
+348
+00:12:58,799 --> 00:13:02,499
+formulário submissão e formulário
+
+349
+00:13:00,899 --> 00:13:04,499
+consulta submissão.
+
+350
+00:13:02,499 --> 00:13:06,799
+Então essas são classes que receberam
+
+351
+00:13:04,499 --> 00:13:07,899
+estereótipo form, então são formulários
+
+352
+00:13:06,799 --> 00:13:10,099
+web.
+
+353
+00:13:07,899 --> 00:13:12,099
+Elas estão associadas às páginas client
+
+354
+00:13:10,099 --> 00:13:14,299
+por meio de uma associação de agregação.
+
+355
+00:13:12,099 --> 00:13:16,999
+Isso significa que elas complementam a
+
+356
+00:13:14,299 --> 00:13:18,599
+informação da página login,
+
+357
+00:13:16,999 --> 00:13:19,799
+da página submissão e da página
+
+358
+00:13:18,599 --> 00:13:21,099
+consulta.
+
+359
+00:13:19,799 --> 00:13:22,799
+Por isso essa agregação. Quer dizer,
+
+360
+00:13:21,099 --> 00:13:24,599
+quando eu carregar uma página login, eu
+
+361
+00:13:22,799 --> 00:13:25,999
+vou carregar também o formulário login.
+
+362
+00:13:24,599 --> 00:13:27,199
+Quando eu carregar a página submissão,
+
+363
+00:13:25,999 --> 00:13:28,499
+eu vou carregar também o formulário
+
+364
+00:13:27,199 --> 00:13:30,399
+submissão.
+
+365
+00:13:28,499 --> 00:13:32,099
+E quando eu carregar a página consulta,
+
+366
+00:13:30,399 --> 00:13:34,199
+eu também carregarei o formulário
+
+367
+00:13:32,099 --> 00:13:35,899
+consulta submissão.
+
+368
+00:13:34,199 --> 00:13:38,599
+Então a página login permite que o
+
+369
+00:13:35,899 --> 00:13:40,699
+usuário se logue no sistema, a página
+
+370
+00:13:38,599 --> 00:13:41,999
+submissão permite que o usuário submeta
+
+371
+00:13:40,699 --> 00:13:43,499
+um trabalho
+
+372
+00:13:41,999 --> 00:13:45,099
+ao congresso
+
+373
+00:13:43,499 --> 00:13:47,099
+e a página consulta permite que o
+
+374
+00:13:45,099 --> 00:13:49,599
+usuário consulte a situação das suas
+
+375
+00:13:47,099 --> 00:13:52,399
+submissões.
+
+376
+00:13:49,599 --> 00:13:53,999
+Ah, vocês notem que esses
+
+377
+00:13:52,399 --> 00:13:56,999
+classes formulário, elas possuem
+
+378
+00:13:53,999 --> 00:13:58,099
+associações com uma com a classe página
+
+379
+00:13:56,999 --> 00:13:59,699
+de servidor,
+
+380
+00:13:58,099 --> 00:14:02,499
+que tem o estereótipo server page, ou
+
+381
+00:13:59,699 --> 00:14:04,099
+seja, é uma página servidor.
+
+382
+00:14:02,499 --> 00:14:05,699
+E essas associações, elas possuem
+
+383
+00:14:04,099 --> 00:14:08,099
+estereótipo sub met, quer dizer que o
+
+384
+00:14:05,699 --> 00:14:10,199
+conteúdo do formulário é submetido ao
+
+385
+00:14:08,099 --> 00:14:12,499
+servidor.
+
+386
+00:14:10,199 --> 00:14:13,899
+Ah, também existe uma navegabilidade na
+
+387
+00:14:12,499 --> 00:14:16,201
+associação, isso significa que a
+
+388
+00:14:13,899 --> 00:14:17,301
+informação trafega somente na direção do
+
+389
+00:14:16,201 --> 00:14:19,701
+servidor,
+
+390
+00:14:17,301 --> 00:14:21,801
+mas o contrário não é verdadeiro.
+
+391
+00:14:19,701 --> 00:14:24,701
+Porém, a página servidor possui uma
+
+392
+00:14:21,801 --> 00:14:26,401
+associação com a página consulta, que é
+
+393
+00:14:24,701 --> 00:14:29,001
+do tipo build.
+
+394
+00:14:26,401 --> 00:14:30,601
+Ou seja, a página servidor manda essa
+
+395
+00:14:29,001 --> 00:14:31,801
+página client ser reconstruída,
+
+396
+00:14:30,601 --> 00:14:33,201
+recarregada.
+
+397
+00:14:31,801 --> 00:14:35,701
+Então, quando ela tiver o resultado da
+
+398
+00:14:33,201 --> 00:14:37,701
+consulta da submissão, ela recarrega a
+
+399
+00:14:35,701 --> 00:14:39,401
+página de consulta com os resultados.
+
+400
+00:14:37,701 --> 00:14:42,201
+Então, isso aqui é um exemplo de projeto
+
+401
+00:14:39,401 --> 00:14:45,101
+navegacional utilizando classes UML
+
+402
+00:14:42,201 --> 00:14:47,901
+estereotipadas.
+
+403
+00:14:45,101 --> 00:14:49,401
+E nós terminamos mais essa aula.
+
+404
+00:14:47,901 --> 00:14:51,501
+Concluímos a primeira parte sobre
+
+405
+00:14:49,401 --> 00:14:54,401
+estereótipos, iremos apresentar outros
+
+406
+00:14:51,501 --> 00:14:57,201
+estereótipos nos vídeos seguintes.
+
+407
+00:14:54,401 --> 00:14:58,501
+Eu espero que essa aula tenha sido útil
+
+408
+00:14:57,201 --> 00:15:00,201
+para vocês.
+
+409
+00:14:58,501 --> 00:15:02,001
+Se vocês gostaram dessa aula, eu peço
+
+410
+00:15:00,201 --> 00:15:04,301
+que vocês curtam,
+
+411
+00:15:02,001 --> 00:15:06,501
+hã compartilhem esse vídeo com quem
+
+412
+00:15:04,301 --> 00:15:07,901
+possa se interessar com ele, e se ainda
+
+413
+00:15:06,501 --> 00:15:09,501
+não se inscreveram, eu peço que vocês se
+
+414
+00:15:07,901 --> 00:15:12,701
+inscrevam no canal.
+
+415
+00:15:09,501 --> 00:15:12,701
+Obrigado pela atenção.
+

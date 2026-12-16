@@ -1,0 +1,2244 @@
+1
+00:00:00,920 --> 00:00:03,840
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:02,320 --> 00:00:06,040
+Engenharia de Software com ênfase em
+
+3
+00:00:03,840 --> 00:00:07,400
+UML. Eu sou o professor Gilianes Guedes
+
+4
+00:00:06,040 --> 00:00:09,520
+e eu já atuo na área de modelagem de
+
+5
+00:00:07,400 --> 00:00:11,080
+software há vários anos. Eu tenho quatro
+
+6
+00:00:09,520 --> 00:00:13,040
+livros publicados sobre o assunto e eu
+
+7
+00:00:11,080 --> 00:00:14,560
+já ministrei diversas palestras e cursos
+
+8
+00:00:13,040 --> 00:00:15,920
+sobre modelagem de software utilizando a
+
+9
+00:00:14,560 --> 00:00:18,480
+linguagem UML.
+
+10
+00:00:15,920 --> 00:00:20,720
+Na aula de hoje, eu vou apresentar uma
+
+11
+00:00:18,480 --> 00:00:23,200
+introdução ao diagrama de classes. Na
+
+12
+00:00:20,720 --> 00:00:25,800
+verdade, essa é a terceira edição dessa
+
+13
+00:00:23,200 --> 00:00:28,320
+aula. Eu fiz algumas melhorias,
+
+14
+00:00:25,800 --> 00:00:29,680
+então resolvi gravar um vídeo novo sobre
+
+15
+00:00:28,320 --> 00:00:33,520
+esse assunto.
+
+16
+00:00:29,680 --> 00:00:33,520
+Mas vamos iniciar a nossa aula.
+
+17
+00:00:35,520 --> 00:00:38,880
+Então, como eu falei,
+
+18
+00:00:36,760 --> 00:00:40,960
+eu vou apresentar uma introdução ao
+
+19
+00:00:38,880 --> 00:00:42,680
+diagrama de classes, uma introdução a
+
+20
+00:00:40,960 --> 00:00:44,540
+alguns conceitos básicos de orientação a
+
+21
+00:00:42,680 --> 00:00:45,040
+objetos também.
+
+22
+00:00:44,540 --> 00:00:47,160
+>> [roncando]
+
+23
+00:00:45,040 --> 00:00:48,720
+>> Como eu falei, eu já publiquei quatro
+
+24
+00:00:47,160 --> 00:00:51,040
+livros sobre o assunto. O meu primeiro
+
+25
+00:00:48,720 --> 00:00:54,040
+livro foi o UML Uma Abordagem Prática,
+
+26
+00:00:51,040 --> 00:00:56,520
+que na época tratava da UML 1.5 e que já
+
+27
+00:00:54,040 --> 00:00:58,040
+incluía a UML 2 que estava surgindo na
+
+28
+00:00:56,520 --> 00:01:00,280
+época.
+
+29
+00:00:58,040 --> 00:01:02,560
+Depois eu lancei um livro, um guia de
+
+30
+00:01:00,280 --> 00:01:04,120
+consulta rápida exclusivo sobre o UML
+
+31
+00:01:02,560 --> 00:01:05,800
+2.0.
+
+32
+00:01:04,120 --> 00:01:07,560
+Em seguida eu transformei esse guia num
+
+33
+00:01:05,800 --> 00:01:08,840
+livro mais completo, que foi o UML 2
+
+34
+00:01:07,560 --> 00:01:10,440
+Guia Prático.
+
+35
+00:01:08,840 --> 00:01:13,080
+E finalmente eu lancei o meu livro mais
+
+36
+00:01:10,440 --> 00:01:14,840
+completo, mais atualizado, que é o UML 2
+
+37
+00:01:13,080 --> 00:01:16,560
+Uma Abordagem Prática, que se encontra
+
+38
+00:01:14,840 --> 00:01:19,640
+na terceira edição.
+
+39
+00:01:16,560 --> 00:01:21,880
+Mas vamos ao nosso conteúdo.
+
+40
+00:01:19,640 --> 00:01:23,960
+Então, nós vamos falar, iniciar a falar
+
+41
+00:01:21,880 --> 00:01:26,000
+sobre o diagrama de classes. O diagrama
+
+42
+00:01:23,960 --> 00:01:29,760
+de classes é provavelmente o mais
+
+43
+00:01:26,000 --> 00:01:32,760
+importante e mais utilizado da UML.
+
+44
+00:01:29,760 --> 00:01:34,480
+Como o nome diz, ele permite visualizar
+
+45
+00:01:32,760 --> 00:01:36,840
+as classes que irão
+
+46
+00:01:34,480 --> 00:01:38,120
+compor o sistema, que irão fazer parte
+
+47
+00:01:36,840 --> 00:01:41,120
+do sistema,
+
+48
+00:01:38,120 --> 00:01:44,240
+com seus atributos e métodos.
+
+49
+00:01:41,120 --> 00:01:46,160
+Além de demonstrar como essas classes se
+
+50
+00:01:44,240 --> 00:01:49,280
+relacionam entre si,
+
+51
+00:01:46,160 --> 00:01:51,920
+se complementam, transmitem informações,
+
+52
+00:01:49,280 --> 00:01:52,920
+esse tipo de coisa.
+
+53
+00:01:51,920 --> 00:01:54,400
+Bom,
+
+54
+00:01:52,920 --> 00:01:56,800
+ah, o diagrama de classes ele é um
+
+55
+00:01:54,400 --> 00:01:58,800
+diagrama estrutural da UML.
+
+56
+00:01:56,800 --> 00:02:00,320
+Então, ele apresenta uma visão estática
+
+57
+00:01:58,800 --> 00:02:03,440
+de como as classes estão estão
+
+58
+00:02:00,320 --> 00:02:05,640
+organizadas. Ele não se preocupa em
+
+59
+00:02:03,440 --> 00:02:07,200
+demonstrar como os objetos da das
+
+60
+00:02:05,640 --> 00:02:09,280
+classes irão se comportar em
+
+61
+00:02:07,200 --> 00:02:11,480
+determinados processos. Isso não faz
+
+62
+00:02:09,280 --> 00:02:13,720
+parte do objetivo desse diagrama.
+
+63
+00:02:11,480 --> 00:02:16,520
+O objetivo do diagrama de classes é
+
+64
+00:02:13,720 --> 00:02:18,680
+definir a estrutura lógica dessas
+
+65
+00:02:16,520 --> 00:02:21,240
+classes.
+
+66
+00:02:18,680 --> 00:02:24,680
+E esse diagrama, por ser um diagrama
+
+67
+00:02:21,240 --> 00:02:26,880
+muito importante para a UML,
+
+68
+00:02:24,680 --> 00:02:30,160
+ele serve como base para construção de
+
+69
+00:02:26,880 --> 00:02:31,280
+diversos outros diagramas da linguagem,
+
+70
+00:02:30,160 --> 00:02:33,760
+como, por exemplo, o diagrama de
+
+71
+00:02:31,280 --> 00:02:36,040
+sequência, que nós iremos ver em outras
+
+72
+00:02:33,760 --> 00:02:36,040
+aulas.
+
+73
+00:02:36,840 --> 00:02:42,160
+Na verdade, eu posso produzir diversos
+
+74
+00:02:39,600 --> 00:02:44,200
+tipos de diagramas de classes.
+
+75
+00:02:42,160 --> 00:02:47,040
+Os mais comuns são os os modelos
+
+76
+00:02:44,200 --> 00:02:49,400
+conceituais e os modelos de projeto.
+
+77
+00:02:47,040 --> 00:02:51,600
+Durante o desenvolvimento do software,
+
+78
+00:02:49,400 --> 00:02:55,000
+dependendo da etapa em que eu me
+
+79
+00:02:51,600 --> 00:02:57,280
+encontrar no ciclo de desenvolvimento,
+
+80
+00:02:55,000 --> 00:02:59,519
+e dependendo do escopo que se deseja
+
+81
+00:02:57,280 --> 00:03:01,640
+alcançar pelo diagrama,
+
+82
+00:02:59,519 --> 00:03:02,800
+eu posso criar diagramas de classes
+
+83
+00:03:01,640 --> 00:03:05,600
+diferentes.
+
+84
+00:03:02,800 --> 00:03:08,080
+Então, por exemplo, eu posso criar
+
+85
+00:03:05,600 --> 00:03:09,800
+modelos conceituais, que são produzidos
+
+86
+00:03:08,080 --> 00:03:11,080
+durante a fase de engenharia de
+
+87
+00:03:09,800 --> 00:03:12,680
+requisitos.
+
+88
+00:03:11,080 --> 00:03:15,360
+A fase de engenharia de requisitos se
+
+89
+00:03:12,680 --> 00:03:17,120
+preocupa em entender o problema,
+
+90
+00:03:15,360 --> 00:03:18,280
+se preocupa em entender o que precisa
+
+91
+00:03:17,120 --> 00:03:19,680
+ser feito.
+
+92
+00:03:18,280 --> 00:03:21,400
+E eu posso criar também modelos de
+
+93
+00:03:19,680 --> 00:03:23,680
+projeto. Modelos de projeto são uma
+
+94
+00:03:21,400 --> 00:03:25,560
+evolução dos modelos conceituais, que
+
+95
+00:03:23,680 --> 00:03:28,200
+são produzidos, como o nome já diz,
+
+96
+00:03:25,560 --> 00:03:29,840
+durante a fase de projeto.
+
+97
+00:03:28,200 --> 00:03:31,920
+Ah,
+
+98
+00:03:29,840 --> 00:03:33,760
+eu costumava utilizar, anteriormente, o
+
+99
+00:03:31,920 --> 00:03:35,959
+termo modelo de domínio.
+
+100
+00:03:33,760 --> 00:03:37,519
+Alguns autores usam o termo de domínio,
+
+101
+00:03:35,959 --> 00:03:39,440
+usam o termo modelo de domínio e outros
+
+102
+00:03:37,519 --> 00:03:40,800
+usam o termo modelo de projeto. Mas eu
+
+103
+00:03:39,440 --> 00:03:42,680
+cheguei à conclusão que modelo de
+
+104
+00:03:40,800 --> 00:03:47,120
+projeto é mais intuitivo, então vou
+
+105
+00:03:42,680 --> 00:03:47,120
+passar a adotar essa terminologia.
+
+106
+00:03:47,480 --> 00:03:50,720
+Bom, como eu já falei, o modelo
+
+107
+00:03:49,400 --> 00:03:52,920
+conceitual,
+
+108
+00:03:50,720 --> 00:03:55,360
+ele é um diagrama de classes
+
+109
+00:03:52,920 --> 00:03:57,360
+produzido durante a fase de engenharia
+
+110
+00:03:55,360 --> 00:03:59,880
+de requisitos.
+
+111
+00:03:57,360 --> 00:04:02,080
+E esse modelo tem como objetivo
+
+112
+00:03:59,880 --> 00:04:03,080
+identificar as classes de entidade do
+
+113
+00:04:02,080 --> 00:04:04,800
+software.
+
+114
+00:04:03,080 --> 00:04:06,240
+Classes de entidades são classes que
+
+115
+00:04:04,800 --> 00:04:08,360
+estão relacionadas diretamente ao
+
+116
+00:04:06,240 --> 00:04:11,280
+domínio do problema que nós estamos
+
+117
+00:04:08,360 --> 00:04:13,120
+tentando compreender.
+
+118
+00:04:11,280 --> 00:04:15,959
+Ou seja, essas classes de entidades
+
+119
+00:04:13,120 --> 00:04:18,280
+representam conceitos relacionados ao
+
+120
+00:04:15,959 --> 00:04:19,959
+domínio do problema.
+
+121
+00:04:18,280 --> 00:04:22,640
+Por isso que o modelo se chama modelo
+
+122
+00:04:19,959 --> 00:04:25,280
+conceitual. Representa os conceitos
+
+123
+00:04:22,640 --> 00:04:27,240
+relacionados ao problema.
+
+124
+00:04:25,280 --> 00:04:29,880
+O modelo conceitual, ele não contém
+
+125
+00:04:27,240 --> 00:04:32,760
+métodos. As classes contidas no modelo
+
+126
+00:04:29,880 --> 00:04:35,240
+conceitual não possuem métodos. Por quê?
+
+127
+00:04:32,760 --> 00:04:37,520
+Porque os métodos já fazem parte da
+
+128
+00:04:35,240 --> 00:04:40,360
+solução do problema. E a solução do
+
+129
+00:04:37,520 --> 00:04:43,000
+problema só é tratada durante a fase de
+
+130
+00:04:40,360 --> 00:04:43,000
+projeto.
+
+131
+00:04:43,440 --> 00:04:47,560
+Já o modelo de projeto
+
+132
+00:04:45,360 --> 00:04:48,680
+também é um diagrama de classes.
+
+133
+00:04:47,560 --> 00:04:51,360
+Ele é
+
+134
+00:04:48,680 --> 00:04:53,640
+uma evolução do modelo conceitual.
+
+135
+00:04:51,360 --> 00:04:55,880
+E como o nome já diz, ele é produzido
+
+136
+00:04:53,640 --> 00:04:57,640
+durante a fase de projeto de software.
+
+137
+00:04:55,880 --> 00:04:59,440
+Então, nesse
+
+138
+00:04:57,640 --> 00:05:00,680
+modelo de classes,
+
+139
+00:04:59,440 --> 00:05:02,360
+eu
+
+140
+00:05:00,680 --> 00:05:04,680
+ele é mais completo.
+
+141
+00:05:02,360 --> 00:05:06,320
+As classes possuem mais informações do
+
+142
+00:05:04,680 --> 00:05:08,919
+que no modelo conceitual
+
+143
+00:05:06,320 --> 00:05:11,600
+e elas contêm, por exemplo, métodos. Os
+
+144
+00:05:08,919 --> 00:05:12,560
+métodos já fazem parte da solução do
+
+145
+00:05:11,600 --> 00:05:14,200
+problema.
+
+146
+00:05:12,560 --> 00:05:16,560
+Representam parte da solução do
+
+147
+00:05:14,200 --> 00:05:20,160
+problema. E eu posso conter outros tipos
+
+148
+00:05:16,560 --> 00:05:20,160
+de classes além das classes de entidade.
+
+149
+00:05:21,040 --> 00:05:24,760
+Bom, falar um pouquinho sobre orientação
+
+150
+00:05:23,440 --> 00:05:26,919
+a objetos.
+
+151
+00:05:24,760 --> 00:05:27,919
+A orientação a objetos trabalha em torno
+
+152
+00:05:26,919 --> 00:05:29,480
+de
+
+153
+00:05:27,919 --> 00:05:32,760
+três conceitos principais:
+
+154
+00:05:29,480 --> 00:05:34,480
+classificação, abstração e instanciação.
+
+155
+00:05:32,760 --> 00:05:36,720
+Na verdade, o ser humano, quando ele
+
+156
+00:05:34,480 --> 00:05:39,960
+começa a aprender,
+
+157
+00:05:36,720 --> 00:05:42,560
+ele trabalha muito com classificação.
+
+158
+00:05:39,960 --> 00:05:45,080
+Nós classificamos praticamente tudo.
+
+159
+00:05:42,560 --> 00:05:46,400
+Enquanto [roncando] que abstração,
+
+160
+00:05:45,080 --> 00:05:48,680
+ela
+
+161
+00:05:46,400 --> 00:05:51,000
+é a forma como nós raciocinamos, como
+
+162
+00:05:48,680 --> 00:05:52,680
+nós compreendemos um conceito.
+
+163
+00:05:51,000 --> 00:05:54,720
+Na verdade, classificação e abstração
+
+164
+00:05:52,680 --> 00:05:57,400
+estão intimamente relacionadas.
+
+165
+00:05:54,720 --> 00:06:00,200
+Então, na orientação objetos, eu
+
+166
+00:05:57,400 --> 00:06:02,560
+abstraio conceitos representando eles
+
+167
+00:06:00,200 --> 00:06:05,320
+principalmente por meio de classes.
+
+168
+00:06:02,560 --> 00:06:08,200
+Classes nada mais são do que grupos.
+
+169
+00:06:05,320 --> 00:06:10,960
+Grupos que contêm elementos que têm
+
+170
+00:06:08,200 --> 00:06:15,040
+características semelhantes entre si.
+
+171
+00:06:10,960 --> 00:06:19,240
+Então, quando ah uma criança, ela começa
+
+172
+00:06:15,040 --> 00:06:21,600
+a aprender, ela vai encontrar elementos
+
+173
+00:06:19,240 --> 00:06:23,600
+com cabeça, tronco e membros que se
+
+174
+00:06:21,600 --> 00:06:25,680
+locomovem de um lugar para outro.
+
+175
+00:06:23,600 --> 00:06:27,360
+E ele vai perguntar: "O que é isso?" A
+
+176
+00:06:25,680 --> 00:06:29,520
+resposta que ele vai receber é: "Uma
+
+177
+00:06:27,360 --> 00:06:32,480
+pessoa".
+
+178
+00:06:29,520 --> 00:06:34,680
+Mas daí a mais um tempo, ele vê um outro
+
+179
+00:06:32,480 --> 00:06:35,960
+elemento também contendo cabeça, tronco
+
+180
+00:06:34,680 --> 00:06:38,000
+e membros
+
+181
+00:06:35,960 --> 00:06:40,640
+com características semelhantes ao
+
+182
+00:06:38,000 --> 00:06:42,640
+outro, mas não iguais. A altura é um
+
+183
+00:06:40,640 --> 00:06:45,120
+pouco diferente, o peso é um pouco
+
+184
+00:06:42,640 --> 00:06:47,360
+diferente, a idade é um pouco diferente.
+
+185
+00:06:45,120 --> 00:06:49,080
+E ele vai perguntar: "E aquilo que é?"
+
+186
+00:06:47,360 --> 00:06:51,760
+E aí ele vai receber como resposta:
+
+187
+00:06:49,080 --> 00:06:54,040
+"Isso é outra pessoa". Então aí ele vai
+
+188
+00:06:51,760 --> 00:06:56,200
+perceber que
+
+189
+00:06:54,040 --> 00:06:57,640
+na verdade, pessoa não se refere a um
+
+190
+00:06:56,200 --> 00:06:59,240
+elemento individual, mas sim a um
+
+191
+00:06:57,640 --> 00:07:01,880
+conjunto de elementos.
+
+192
+00:06:59,240 --> 00:07:03,880
+Ou seja, uma classe.
+
+193
+00:07:01,880 --> 00:07:06,960
+Então, nesse momento ele fez uma está
+
+194
+00:07:03,880 --> 00:07:08,640
+uma abstração. Ele definiu um conceito.
+
+195
+00:07:06,960 --> 00:07:10,320
+Todo elemento que tem cabeça, tronco e
+
+196
+00:07:08,640 --> 00:07:12,360
+membros e pode se locomover de um lugar
+
+197
+00:07:10,320 --> 00:07:14,800
+para o outro é uma pessoa.
+
+198
+00:07:12,360 --> 00:07:17,120
+Mas as suas características, embora
+
+199
+00:07:14,800 --> 00:07:18,280
+todos possuam, variam de elemento para
+
+200
+00:07:17,120 --> 00:07:20,760
+elemento.
+
+201
+00:07:18,280 --> 00:07:25,200
+Cada pessoa vai ter uma determinada
+
+202
+00:07:20,760 --> 00:07:27,120
+idade, um nome, um CPF, etc.
+
+203
+00:07:25,200 --> 00:07:28,760
+Ainda falando sobre abstração.
+
+204
+00:07:27,120 --> 00:07:30,520
+Então, abstração é uma forma de definir
+
+205
+00:07:28,760 --> 00:07:32,840
+conceitos. Então, nós podemos, por
+
+206
+00:07:30,520 --> 00:07:34,320
+exemplo, elaborar a planta de uma casa.
+
+207
+00:07:32,840 --> 00:07:37,760
+Quando nós criamos uma planta de uma
+
+208
+00:07:34,320 --> 00:07:39,560
+casa, nós estamos abstraindo. Agora,
+
+209
+00:07:37,760 --> 00:07:40,680
+ninguém pode morar na planta de uma
+
+210
+00:07:39,560 --> 00:07:42,200
+casa.
+
+211
+00:07:40,680 --> 00:07:45,120
+E aí vem o terceiro conceito:
+
+212
+00:07:42,200 --> 00:07:47,400
+instanciação. Instanciação, basicamente,
+
+213
+00:07:45,120 --> 00:07:49,600
+é criar um exemplo de algo. Uma
+
+214
+00:07:47,400 --> 00:07:51,560
+instância é um exemplo de.
+
+215
+00:07:49,600 --> 00:07:54,120
+Então, instanciar significa criar um
+
+216
+00:07:51,560 --> 00:07:55,040
+exemplo a partir de um conceito.
+
+217
+00:07:54,120 --> 00:07:57,480
+Então,
+
+218
+00:07:55,040 --> 00:08:00,080
+eu posso, por exemplo,
+
+219
+00:07:57,480 --> 00:08:01,800
+construir uma casa a partir de uma
+
+220
+00:08:00,080 --> 00:08:03,360
+planta.
+
+221
+00:08:01,800 --> 00:08:04,880
+Aí alguém vai perguntar: "Tá, mas então
+
+222
+00:08:03,360 --> 00:08:06,920
+por que que se chama orientação a
+
+223
+00:08:04,880 --> 00:08:08,320
+objetos e não orientação a classes?"
+
+224
+00:08:06,920 --> 00:08:09,920
+Porque as classes representam o
+
+225
+00:08:08,320 --> 00:08:11,600
+conceito,
+
+226
+00:08:09,920 --> 00:08:13,560
+enquanto que os objetos existem
+
+227
+00:08:11,600 --> 00:08:15,000
+realmente no mundo real. Como eu falei,
+
+228
+00:08:13,560 --> 00:08:17,720
+eu não posso morar na planta de uma
+
+229
+00:08:15,000 --> 00:08:19,520
+casa, mas eu posso, a partir da planta
+
+230
+00:08:17,720 --> 00:08:21,840
+dessa casa, construir quantas casas eu
+
+231
+00:08:19,520 --> 00:08:21,840
+quiser.
+
+232
+00:08:21,880 --> 00:08:26,080
+Bom, continuando.
+
+233
+00:08:24,120 --> 00:08:29,280
+Na UML, as classes elas são
+
+234
+00:08:26,080 --> 00:08:31,640
+representadas por retângulos, contendo
+
+235
+00:08:29,280 --> 00:08:33,760
+até cinco divisões. Mas nessa aula nós
+
+236
+00:08:31,640 --> 00:08:35,960
+vamos estudar somente as três primeiras.
+
+237
+00:08:33,760 --> 00:08:36,960
+As duas últimas são um pouco mais raras
+
+238
+00:08:35,960 --> 00:08:39,360
+e
+
+239
+00:08:36,960 --> 00:08:42,800
+mais avançadas, vão ser estudadas em
+
+240
+00:08:39,360 --> 00:08:45,240
+outras aulas, ah, mais adiante.
+
+241
+00:08:42,800 --> 00:08:46,760
+Então, uma classe ela é representada
+
+242
+00:08:45,240 --> 00:08:48,839
+como um retângulo,
+
+243
+00:08:46,760 --> 00:08:51,600
+como eu falei, ela pode conter até cinco
+
+244
+00:08:48,839 --> 00:08:53,480
+divisões, mas no mínimo uma, que contém
+
+245
+00:08:51,600 --> 00:08:56,040
+o nome da classe. Então, aqui nós
+
+246
+00:08:53,480 --> 00:08:59,040
+podemos perceber que o nome dessa classe
+
+247
+00:08:56,040 --> 00:09:00,800
+se chama pessoa. Ela representa um grupo
+
+248
+00:08:59,040 --> 00:09:03,120
+de elementos
+
+249
+00:09:00,800 --> 00:09:05,400
+que representam as características
+
+250
+00:09:03,120 --> 00:09:06,480
+das pessoas.
+
+251
+00:09:05,400 --> 00:09:08,880
+Bom,
+
+252
+00:09:06,480 --> 00:09:11,720
+ah, as classes elas também podem conter
+
+253
+00:09:08,880 --> 00:09:13,080
+atributos ou propriedades
+
+254
+00:09:11,720 --> 00:09:15,360
+e métodos
+
+255
+00:09:13,080 --> 00:09:19,200
+ou comportamentos ou operações.
+
+256
+00:09:15,360 --> 00:09:21,600
+Operações é o termo mais correto na UML.
+
+257
+00:09:19,200 --> 00:09:23,560
+Bom, os atributos ou propriedades
+
+258
+00:09:21,600 --> 00:09:26,400
+representam as características
+
+259
+00:09:23,560 --> 00:09:28,440
+que um objeto de uma classe possui.
+
+260
+00:09:26,400 --> 00:09:31,360
+Então, todo objeto da classe pessoa
+
+261
+00:09:28,440 --> 00:09:34,680
+terá, ah, características como nome,
+
+262
+00:09:31,360 --> 00:09:35,839
+idade, altura, peso, CPF, esse tipo de
+
+263
+00:09:34,680 --> 00:09:37,560
+coisa.
+
+264
+00:09:35,839 --> 00:09:40,280
+Já os métodos
+
+265
+00:09:37,560 --> 00:09:43,320
+ou comportamentos ou operações
+
+266
+00:09:40,280 --> 00:09:45,800
+representam as ações, as atividades que
+
+267
+00:09:43,320 --> 00:09:48,360
+um objeto de uma determinada classe pode
+
+268
+00:09:45,800 --> 00:09:48,360
+executar.
+
+269
+00:09:48,520 --> 00:09:51,880
+Bom,
+
+270
+00:09:49,280 --> 00:09:54,080
+aqui nós temos a mesma classe pessoa, só
+
+271
+00:09:51,880 --> 00:09:56,800
+que agora com uma segunda divisão,
+
+272
+00:09:54,080 --> 00:09:58,320
+contendo os atributos dessa classe. Os
+
+273
+00:09:56,800 --> 00:10:00,040
+atributos de uma classe são sempre
+
+274
+00:09:58,320 --> 00:10:01,000
+representados na segunda divisão da
+
+275
+00:10:00,040 --> 00:10:02,480
+classe.
+
+276
+00:10:01,000 --> 00:10:05,000
+Então aqui nós percebemos que a classe
+
+277
+00:10:02,480 --> 00:10:08,840
+pessoa possui os atributos CPF, nome,
+
+278
+00:10:05,000 --> 00:10:08,840
+idade, altura e peso.
+
+279
+00:10:09,600 --> 00:10:14,200
+E aqui nós temos a mesma classe, só que
+
+280
+00:10:11,240 --> 00:10:16,880
+agora contendo uma terceira divisão,
+
+281
+00:10:14,200 --> 00:10:20,640
+que é contém
+
+282
+00:10:16,880 --> 00:10:22,760
+os as operações ou os métodos que os
+
+283
+00:10:20,640 --> 00:10:25,680
+objetos dessa classe pode executar.
+
+284
+00:10:22,760 --> 00:10:27,960
+Então aqui nós temos o método pensar.
+
+285
+00:10:25,680 --> 00:10:30,440
+Todo objeto da classe pessoa é capaz de
+
+286
+00:10:27,960 --> 00:10:30,440
+pensar.
+
+287
+00:10:32,160 --> 00:10:35,720
+Vamos falar um pouquinho sobre
+
+288
+00:10:33,000 --> 00:10:37,840
+visibilidade. A visibilidade, ela
+
+289
+00:10:35,720 --> 00:10:41,000
+determina qual é o nível de
+
+290
+00:10:37,840 --> 00:10:42,600
+acessibilidade de um atributo ou um
+
+291
+00:10:41,000 --> 00:10:45,320
+método.
+
+292
+00:10:42,600 --> 00:10:48,200
+Basicamente, quem pode enxergar, quem
+
+293
+00:10:45,320 --> 00:10:50,080
+pode acessar, quem pode modificar, quem
+
+294
+00:10:48,200 --> 00:10:51,600
+pode executar um determinado atributo ou
+
+295
+00:10:50,080 --> 00:10:53,080
+método.
+
+296
+00:10:51,600 --> 00:10:56,560
+Então existem
+
+297
+00:10:53,080 --> 00:10:57,680
+quatro modos de visibilidade na UML.
+
+298
+00:10:56,560 --> 00:10:58,960
+Privado,
+
+299
+00:10:57,680 --> 00:11:00,160
+que é representado por um sinal de
+
+300
+00:10:58,960 --> 00:11:01,880
+menos,
+
+301
+00:11:00,160 --> 00:11:03,560
+protegido, que é representado por um
+
+302
+00:11:01,880 --> 00:11:05,400
+sinal de sustenido,
+
+303
+00:11:03,560 --> 00:11:07,640
+público, que é representado por um sinal
+
+304
+00:11:05,400 --> 00:11:09,560
+de mais, e pacote, que é representado
+
+305
+00:11:07,640 --> 00:11:11,839
+por um til.
+
+306
+00:11:09,560 --> 00:11:14,120
+Ah, o atributo privado,
+
+307
+00:11:11,839 --> 00:11:19,240
+aliás, a visibilidade privada,
+
+308
+00:11:14,120 --> 00:11:21,680
+normalmente é atribuída aos atributos.
+
+309
+00:11:19,240 --> 00:11:23,360
+Isso significa que somente objetos
+
+310
+00:11:21,680 --> 00:11:26,000
+daquela classe
+
+311
+00:11:23,360 --> 00:11:28,640
+podem enxergar os atributos.
+
+312
+00:11:26,000 --> 00:11:31,880
+Isso é útil para manter a encapsu o
+
+313
+00:11:28,640 --> 00:11:35,240
+encapsulamento da classe.
+
+314
+00:11:31,880 --> 00:11:37,640
+As pessoas sabem o que a classe faz, mas
+
+315
+00:11:35,240 --> 00:11:39,720
+não o seu comportamento interno.
+
+316
+00:11:37,640 --> 00:11:41,280
+Não o valor que seus atributos contêm,
+
+317
+00:11:39,720 --> 00:11:42,760
+por exemplo.
+
+318
+00:11:41,280 --> 00:11:44,880
+Ah.
+
+319
+00:11:42,760 --> 00:11:48,080
+A visibilidade protegida,
+
+320
+00:11:44,880 --> 00:11:50,760
+ela permite que objetos da classe ou
+
+321
+00:11:48,080 --> 00:11:52,680
+objetos de suas subclasses, classes
+
+322
+00:11:50,760 --> 00:11:56,200
+derivadas a partir
+
+323
+00:11:52,680 --> 00:11:58,640
+da classe em questão, possam enxergar os
+
+324
+00:11:56,200 --> 00:12:00,600
+atributos ou métodos.
+
+325
+00:11:58,640 --> 00:12:02,600
+Então, se eu tenho uma hierarquia de
+
+326
+00:12:00,600 --> 00:12:04,920
+classes, tenho classes derivadas a
+
+327
+00:12:02,600 --> 00:12:07,680
+partir da minha classe, eu posso querer
+
+328
+00:12:04,920 --> 00:12:09,480
+utilizar a visibilidade protegida para
+
+329
+00:12:07,680 --> 00:12:11,800
+que os objetos das subclasses possam
+
+330
+00:12:09,480 --> 00:12:14,440
+enxergar os atributos da minha
+
+331
+00:12:11,800 --> 00:12:14,440
+superclasse.
+
+332
+00:12:14,680 --> 00:12:19,400
+A visibilidade pública permite que
+
+333
+00:12:16,720 --> 00:12:23,120
+qualquer objeto enxergue os métodos ou
+
+334
+00:12:19,400 --> 00:12:25,640
+os atributos. Em geral, ela é aplicada
+
+335
+00:12:23,120 --> 00:12:29,440
+aos métodos. Não é recomendado que ela
+
+336
+00:12:25,640 --> 00:12:31,600
+seja aplicado a aos atributos, porque aí
+
+337
+00:12:29,440 --> 00:12:33,960
+qualquer objeto pode enxergar e
+
+338
+00:12:31,600 --> 00:12:36,360
+modificar o valor desses atributos e
+
+339
+00:12:33,960 --> 00:12:37,560
+isso pode prejudicar o encapsulamento da
+
+340
+00:12:36,360 --> 00:12:39,400
+classe.
+
+341
+00:12:37,560 --> 00:12:41,240
+E eu tenho da visibilidade pacote, que é
+
+342
+00:12:39,400 --> 00:12:44,200
+representada por um til,
+
+343
+00:12:41,240 --> 00:12:46,800
+que significa que qualquer objeto de uma
+
+344
+00:12:44,200 --> 00:12:50,800
+classe contida em um determinado pacote
+
+345
+00:12:46,800 --> 00:12:50,800
+enxerga os atributos ou métodos.
+
+346
+00:12:50,960 --> 00:12:56,440
+Bom, aqui nós temos um exemplo de uso de
+
+347
+00:12:54,120 --> 00:12:58,160
+atributos. Então,
+
+348
+00:12:56,440 --> 00:13:01,480
+nós podemos perceber
+
+349
+00:12:58,160 --> 00:13:06,000
+que os atributos da classe pessoa
+
+350
+00:13:01,480 --> 00:13:06,000
+é contém a visibilidade
+
+351
+00:13:06,440 --> 00:13:08,920
+privada,
+
+352
+00:13:07,640 --> 00:13:10,000
+que é representada por esse símbolo de
+
+353
+00:13:08,920 --> 00:13:11,800
+menos.
+
+354
+00:13:10,000 --> 00:13:14,640
+Enquanto que o método
+
+355
+00:13:11,800 --> 00:13:15,720
+contém a visibilidade
+
+356
+00:13:14,640 --> 00:13:19,109
+pública,
+
+357
+00:13:15,720 --> 00:13:19,560
+que é representada pelo símbolo de mais.
+
+358
+00:13:19,109 --> 00:13:21,280
+>> [roncando]
+
+359
+00:13:19,560 --> 00:13:23,280
+>> Ah.
+
+360
+00:13:21,280 --> 00:13:25,600
+Vamos falar um pouquinho sobre herança.
+
+361
+00:13:23,280 --> 00:13:27,120
+Herança é uma característica muito
+
+362
+00:13:25,600 --> 00:13:29,680
+poderosa
+
+363
+00:13:27,120 --> 00:13:32,720
+da orientação objetos,
+
+364
+00:13:29,680 --> 00:13:35,600
+ela me permite,
+
+365
+00:13:32,720 --> 00:13:38,440
+entre outras coisas, reaproveitar
+
+366
+00:13:35,600 --> 00:13:40,240
+atributos e métodos que já foram criados
+
+367
+00:13:38,440 --> 00:13:42,680
+em superclasses.
+
+368
+00:13:40,240 --> 00:13:45,280
+Então, no momento que eu derivo uma nova
+
+369
+00:13:42,680 --> 00:13:48,280
+classe a partir de uma classe original,
+
+370
+00:13:45,280 --> 00:13:50,200
+ela herda os atributos e métodos que a
+
+371
+00:13:48,280 --> 00:13:53,320
+classe original possuía.
+
+372
+00:13:50,200 --> 00:13:54,880
+Isso me permite uma otimização no tempo
+
+373
+00:13:53,320 --> 00:13:57,120
+de desenvolvimento,
+
+374
+00:13:54,880 --> 00:13:59,520
+me permite diminuir a quantidade de
+
+375
+00:13:57,120 --> 00:14:00,720
+linhas de código que precisam ser
+
+376
+00:13:59,520 --> 00:14:03,680
+escritas
+
+377
+00:14:00,720 --> 00:14:07,000
+e me facilita a futuras manutenções. No
+
+378
+00:14:03,680 --> 00:14:09,800
+momento em que eu preciso mexer somente
+
+379
+00:14:07,000 --> 00:14:12,880
+num método contido na superclasse, eu
+
+380
+00:14:09,800 --> 00:14:15,040
+evito retrabalho na subclasse. Modifico
+
+381
+00:14:12,880 --> 00:14:19,000
+somente na superclasse e automaticamente
+
+382
+00:14:15,040 --> 00:14:19,000
+a subclasse já enxerga a modificação.
+
+383
+00:14:19,680 --> 00:14:25,280
+Aqui nós temos um exemplo de herança.
+
+384
+00:14:22,240 --> 00:14:26,440
+Certo? Aqui eu criei uma classe animal,
+
+385
+00:14:25,280 --> 00:14:27,760
+que ela tem
+
+386
+00:14:26,440 --> 00:14:30,680
+a
+
+387
+00:14:27,760 --> 00:14:32,120
+a operação, o método alimentar. Todo
+
+388
+00:14:30,680 --> 00:14:33,280
+objeto da classe animal é capaz de se
+
+389
+00:14:32,120 --> 00:14:35,320
+alimentar.
+
+390
+00:14:33,280 --> 00:14:37,720
+E eu, a partir da classe animal, eu
+
+391
+00:14:35,320 --> 00:14:40,400
+especializei três classes:
+
+392
+00:14:37,720 --> 00:14:43,080
+terrestre, aquático e aéreo.
+
+393
+00:14:40,400 --> 00:14:46,240
+Este símbolo, estas esta seta mais
+
+394
+00:14:43,080 --> 00:14:49,120
+grossa, é o símbolo de especialização.
+
+395
+00:14:46,240 --> 00:14:50,720
+Ele representa, ele demonstra que a
+
+396
+00:14:49,120 --> 00:14:53,280
+classe, que as classes terrestre,
+
+397
+00:14:50,720 --> 00:14:55,360
+aquático e aéreo foram especializadas a
+
+398
+00:14:53,280 --> 00:14:57,560
+partir da classe animal.
+
+399
+00:14:55,360 --> 00:14:58,520
+Então, elas são subclasses da classe
+
+400
+00:14:57,560 --> 00:15:01,160
+animal.
+
+401
+00:14:58,520 --> 00:15:04,040
+Então, terrestre possui o atributo
+
+402
+00:15:01,160 --> 00:15:06,760
+número de patas e é capaz de andar.
+
+403
+00:15:04,040 --> 00:15:08,120
+Aquático possui o atributo tipo de nado
+
+404
+00:15:06,760 --> 00:15:10,440
+e é capaz de nadar.
+
+405
+00:15:08,120 --> 00:15:12,200
+Aéreo possui o atributo envergadura da
+
+406
+00:15:10,440 --> 00:15:15,560
+asa e é capaz de voar.
+
+407
+00:15:12,200 --> 00:15:16,920
+E todas essas classes possuem a
+
+408
+00:15:15,560 --> 00:15:19,200
+operação,
+
+409
+00:15:16,920 --> 00:15:20,960
+o método alimentar.
+
+410
+00:15:19,200 --> 00:15:22,840
+Não está declarado explicitamente nessas
+
+411
+00:15:20,960 --> 00:15:25,600
+classes, mas não é necessário porque
+
+412
+00:15:22,840 --> 00:15:28,680
+elas herdaram esse atributo.
+
+413
+00:15:25,600 --> 00:15:30,720
+Ah, esta aqui é um exemplo de hierarquia
+
+414
+00:15:28,680 --> 00:15:31,680
+de classes, de duas camadas, onde eu
+
+415
+00:15:30,720 --> 00:15:34,080
+tenho
+
+416
+00:15:31,680 --> 00:15:37,600
+uma superclasse e uma segunda camada
+
+417
+00:15:34,080 --> 00:15:40,240
+contendo as subclasses dessa, ah,
+
+418
+00:15:37,600 --> 00:15:41,880
+superclasse.
+
+419
+00:15:40,240 --> 00:15:44,760
+E aqui eu tenho um exemplo de herança
+
+420
+00:15:41,880 --> 00:15:47,920
+múltipla, onde eu criei uma nova classe,
+
+421
+00:15:44,760 --> 00:15:50,320
+eu criei a classe pato que foi derivada
+
+422
+00:15:47,920 --> 00:15:51,280
+a partir das classes terrestre, aquático
+
+423
+00:15:50,320 --> 00:15:52,880
+e aéreo.
+
+424
+00:15:51,280 --> 00:15:55,320
+Por isso herança múltipla. Então ela
+
+425
+00:15:52,880 --> 00:15:56,440
+herda os atributos e métodos dessas três
+
+426
+00:15:55,320 --> 00:15:58,800
+classes.
+
+427
+00:15:56,440 --> 00:15:59,880
+Então, um objeto da classe pato, ele
+
+428
+00:15:58,800 --> 00:16:01,440
+possui
+
+429
+00:15:59,880 --> 00:16:03,840
+um número de patas,
+
+430
+00:16:01,440 --> 00:16:06,080
+um tipo de nado,
+
+431
+00:16:03,840 --> 00:16:08,080
+uma envergadura da asa
+
+432
+00:16:06,080 --> 00:16:10,920
+e ele é capaz de andar, de nadar e de
+
+433
+00:16:08,080 --> 00:16:14,000
+voar e de se alimentar.
+
+434
+00:16:10,920 --> 00:16:15,640
+Então, ele herdou características de
+
+435
+00:16:14,000 --> 00:16:18,200
+três classes, por isso isso aqui
+
+436
+00:16:15,640 --> 00:16:20,320
+caracteriza uma herança múltipla, além
+
+437
+00:16:18,200 --> 00:16:22,560
+das características da superclasse
+
+438
+00:16:20,320 --> 00:16:24,920
+animal. Então aqui nós temos também uma
+
+439
+00:16:22,560 --> 00:16:26,920
+hierarquia de classes de três níveis.
+
+440
+00:16:24,920 --> 00:16:28,880
+Nós temos uma superclasse animal,
+
+441
+00:16:26,920 --> 00:16:30,839
+três subclasses terrestre, aquático e
+
+442
+00:16:28,880 --> 00:16:32,160
+aéreo derivadas a partir da superclasse
+
+443
+00:16:30,839 --> 00:16:35,320
+animal.
+
+444
+00:16:32,160 --> 00:16:38,200
+E eu tenho a subclasse pato que foi
+
+445
+00:16:35,320 --> 00:16:40,440
+derivada da super, da superclasse
+
+446
+00:16:38,200 --> 00:16:41,640
+terrestre, aquático e aéreo.
+
+447
+00:16:40,440 --> 00:16:44,320
+Mas espera um pouquinho, terrestre,
+
+448
+00:16:41,640 --> 00:16:46,839
+aquático e aéreo não eram super,
+
+449
+00:16:44,320 --> 00:16:48,880
+subclasse de animal? Em relação a
+
+450
+00:16:46,839 --> 00:16:51,600
+animal, elas são subclasses, mas em
+
+451
+00:16:48,880 --> 00:16:54,400
+relação a pato, elas são superclasses.
+
+452
+00:16:51,600 --> 00:16:56,120
+Uma vez que pato herda as suas
+
+453
+00:16:54,400 --> 00:16:58,839
+características, os seus atributos, os
+
+454
+00:16:56,120 --> 00:16:58,839
+seus métodos.
+
+455
+00:16:59,280 --> 00:17:02,800
+E nós temos também uma característica
+
+456
+00:17:00,640 --> 00:17:04,480
+muito importante da orientação a objetos
+
+457
+00:17:02,800 --> 00:17:07,079
+que é o polimorfismo.
+
+458
+00:17:04,480 --> 00:17:09,560
+O polimorfi, o polimorfismo, ele permite
+
+459
+00:17:07,079 --> 00:17:11,280
+a sobrescrita de métodos.
+
+460
+00:17:09,560 --> 00:17:12,880
+Permite que uma subclasse, ela
+
+461
+00:17:11,280 --> 00:17:14,880
+sobrescreva
+
+462
+00:17:12,880 --> 00:17:16,000
+um método que foi herdado de uma
+
+463
+00:17:14,880 --> 00:17:18,920
+superclasse,
+
+464
+00:17:16,000 --> 00:17:20,680
+mas mantendo o nome original.
+
+465
+00:17:18,920 --> 00:17:23,560
+Dessa forma,
+
+466
+00:17:20,680 --> 00:17:25,520
+métodos que possuem um nome idêntico
+
+467
+00:17:23,560 --> 00:17:28,520
+podem ter comportamentos diferentes,
+
+468
+00:17:25,520 --> 00:17:31,400
+dependendo de qual objeto que está
+
+469
+00:17:28,520 --> 00:17:31,400
+chamando o método.
+
+470
+00:17:31,440 --> 00:17:34,800
+Ah,
+
+471
+00:17:32,680 --> 00:17:36,320
+como se determina qual método vai ser
+
+472
+00:17:34,800 --> 00:17:39,000
+executado,
+
+473
+00:17:36,320 --> 00:17:40,760
+é por meio de um mecanismo denominado
+
+474
+00:17:39,000 --> 00:17:42,720
+despacho dinâmico.
+
+475
+00:17:40,760 --> 00:17:45,040
+Então, esse esse mecanismo, ele
+
+476
+00:17:42,720 --> 00:17:47,120
+determina que
+
+477
+00:17:45,040 --> 00:17:48,480
+ele permite que objetos de classes
+
+478
+00:17:47,120 --> 00:17:50,960
+diferentes
+
+479
+00:17:48,480 --> 00:17:53,600
+possam ser tratados da mesma forma,
+
+480
+00:17:50,960 --> 00:17:56,840
+mas com comportamentos diferentes,
+
+481
+00:17:53,600 --> 00:17:56,840
+comportamentos distintos.
+
+482
+00:17:56,880 --> 00:18:01,880
+Então, aqui nós temos um exemplo de
+
+483
+00:17:58,800 --> 00:18:03,760
+polimorfismo. Aqui nós temos uma outra
+
+484
+00:18:01,880 --> 00:18:05,640
+hierarquia de classes, onde eu criei a
+
+485
+00:18:03,760 --> 00:18:07,640
+classe conta comum,
+
+486
+00:18:05,640 --> 00:18:08,840
+que possui o atributo saldo do tipo
+
+487
+00:18:07,640 --> 00:18:11,400
+double
+
+488
+00:18:08,840 --> 00:18:14,200
+e o método saque. Notem que o atributo
+
+489
+00:18:11,400 --> 00:18:16,200
+saldo possui a visibilidade protegida,
+
+490
+00:18:14,200 --> 00:18:18,760
+quer dizer que ele pode ser enxergado
+
+491
+00:18:16,200 --> 00:18:21,160
+pelos objetos das subclasses, derivados
+
+492
+00:18:18,760 --> 00:18:23,240
+a partir da classe conta comum.
+
+493
+00:18:21,160 --> 00:18:24,840
+Eu especializei conta comum, como de
+
+494
+00:18:23,240 --> 00:18:27,000
+como demonstra esse símbolo de
+
+495
+00:18:24,840 --> 00:18:29,720
+especialização, nas classes conta
+
+496
+00:18:27,000 --> 00:18:31,680
+especial e conta poupança.
+
+497
+00:18:29,720 --> 00:18:33,480
+Contas Conta poupança possui o atributo
+
+498
+00:18:31,680 --> 00:18:36,040
+aniversário,
+
+499
+00:18:33,480 --> 00:18:37,960
+vai possuir o atributo saldo, que herdou
+
+500
+00:18:36,040 --> 00:18:38,920
+por herança, e vai possuir o método
+
+501
+00:18:37,960 --> 00:18:40,400
+saque.
+
+502
+00:18:38,920 --> 00:18:43,760
+Conta especial
+
+503
+00:18:40,400 --> 00:18:46,240
+possui também o atributo saldo, além do
+
+504
+00:18:43,760 --> 00:18:49,560
+seu atributo limite.
+
+505
+00:18:46,240 --> 00:18:51,640
+E apesar de ela herdar o método saque,
+
+506
+00:18:49,560 --> 00:18:55,280
+pode se notar que ela redeclarou, ela
+
+507
+00:18:51,640 --> 00:18:56,800
+sobrescreveu o método saque, ah,
+
+508
+00:18:55,280 --> 00:18:57,840
+nessa classe.
+
+509
+00:18:56,800 --> 00:18:59,200
+Por quê?
+
+510
+00:18:57,840 --> 00:19:02,000
+Porque,
+
+511
+00:18:59,200 --> 00:19:03,760
+ah, diferente de uma conta comum ou de
+
+512
+00:19:02,000 --> 00:19:07,640
+uma conta poupança,
+
+513
+00:19:03,760 --> 00:19:10,000
+que só permite sacar o valor máximo
+
+514
+00:19:07,640 --> 00:19:12,280
+contido no saldo,
+
+515
+00:19:10,000 --> 00:19:14,600
+numa conta especial, além do valor total
+
+516
+00:19:12,280 --> 00:19:16,000
+contido no saldo, eu posso sacar também
+
+517
+00:19:14,600 --> 00:19:18,440
+um limite extra.
+
+518
+00:19:16,000 --> 00:19:21,800
+Isso significa então que o algoritmo do
+
+519
+00:19:18,440 --> 00:19:25,040
+método saque da classe conta especial é
+
+520
+00:19:21,800 --> 00:19:26,200
+diferente do algoritmo da classe conta
+
+521
+00:19:25,040 --> 00:19:27,600
+comum.
+
+522
+00:19:26,200 --> 00:19:30,520
+Então, por isso é necessário
+
+523
+00:19:27,600 --> 00:19:33,200
+sobreescrever esse método.
+
+524
+00:19:30,520 --> 00:19:35,480
+Mas então, como saber qual método
+
+525
+00:19:33,200 --> 00:19:36,880
+executar? Aí é que entra o mecanismo do
+
+526
+00:19:35,480 --> 00:19:38,400
+despacho dinâmico.
+
+527
+00:19:36,880 --> 00:19:40,200
+Ele vai verificar
+
+528
+00:19:38,400 --> 00:19:43,400
+o objeto
+
+529
+00:19:40,200 --> 00:19:45,200
+que chamou contém o método? O o a classe
+
+530
+00:19:43,400 --> 00:19:47,640
+do objeto que chamou o método contém
+
+531
+00:19:45,200 --> 00:19:50,800
+esse método? Sim ou não?
+
+532
+00:19:47,640 --> 00:19:52,720
+Se contém, executa o método da classe.
+
+533
+00:19:50,800 --> 00:19:55,600
+Se não, verifica se há uma superclasse e
+
+534
+00:19:52,720 --> 00:19:57,680
+se ela contiver o método, executa o
+
+535
+00:19:55,600 --> 00:20:01,000
+método contido na superclasse.
+
+536
+00:19:57,680 --> 00:20:03,280
+Então, se eu chamar um método saque em
+
+537
+00:20:01,000 --> 00:20:05,520
+um objeto da classe conta poupança,
+
+538
+00:20:03,280 --> 00:20:06,840
+eu vou verificar: existe esse método
+
+539
+00:20:05,520 --> 00:20:08,720
+saque em um objeto da classe conta
+
+540
+00:20:06,840 --> 00:20:10,400
+poupança? Não.
+
+541
+00:20:08,720 --> 00:20:12,360
+Essa classe conta poupança é uma
+
+542
+00:20:10,400 --> 00:20:15,520
+subclasse? Sim.
+
+543
+00:20:12,360 --> 00:20:17,560
+Na subclasse da conta poupança, no caso
+
+544
+00:20:15,520 --> 00:20:19,760
+da classe conta comum, existe o método
+
+545
+00:20:17,560 --> 00:20:20,880
+saque? Sim. Então, se executa esse
+
+546
+00:20:19,760 --> 00:20:23,440
+método.
+
+547
+00:20:20,880 --> 00:20:25,640
+Já se eu chamar o método saque em um
+
+548
+00:20:23,440 --> 00:20:27,800
+objeto da classe conta especial,
+
+549
+00:20:25,640 --> 00:20:29,880
+o meu mecanismo de despacho dinâmico vai
+
+550
+00:20:27,800 --> 00:20:32,160
+verificar que o método existe na classe
+
+551
+00:20:29,880 --> 00:20:35,120
+conta especial. Então, dessa forma, será
+
+552
+00:20:32,160 --> 00:20:36,040
+executado este método.
+
+553
+00:20:35,120 --> 00:20:38,320
+Então, esse é um exemplo de
+
+554
+00:20:36,040 --> 00:20:42,280
+polimorfismo. Existem outras formas de
+
+555
+00:20:38,320 --> 00:20:42,280
+polimorfismo. Esta é a mais básica.
+
+556
+00:20:42,720 --> 00:20:48,000
+E nós concluímos a nossa aula. Eu espero
+
+557
+00:20:44,800 --> 00:20:49,760
+que essa aula tenha sido agradável para
+
+558
+00:20:48,000 --> 00:20:50,840
+vocês. Eu espero que se vocês que vocês
+
+559
+00:20:49,760 --> 00:20:53,360
+gostaram
+
+560
+00:20:50,840 --> 00:20:58,320
+tenham gostado. E nós nos vemos nas
+
+561
+00:20:53,360 --> 00:20:58,320
+próximas aulas. Obrigado pela atenção.
+

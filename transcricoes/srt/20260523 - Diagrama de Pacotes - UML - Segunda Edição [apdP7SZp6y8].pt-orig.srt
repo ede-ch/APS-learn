@@ -1,0 +1,3048 @@
+1
+00:00:01,320 --> 00:00:03,960
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:02,600 --> 00:00:06,000
+Engenharia de Software com ênfase em
+
+3
+00:00:03,960 --> 00:00:07,240
+UML. Eu sou o professor Genes Guetes e
+
+4
+00:00:06,000 --> 00:00:09,000
+eu já estou na área de modelagem de
+
+5
+00:00:07,240 --> 00:00:10,880
+software há vários anos. Eu tenho quatro
+
+6
+00:00:09,000 --> 00:00:12,560
+livros publicados sobre o assunto e eu
+
+7
+00:00:10,880 --> 00:00:14,120
+já ministrei diversas palestras e cursos
+
+8
+00:00:12,560 --> 00:00:15,400
+técnicos sobre a linguagem de modelagem
+
+9
+00:00:14,120 --> 00:00:18,320
+UML.
+
+10
+00:00:15,400 --> 00:00:20,400
+Na aula de hoje, eu pretendo abordar o
+
+11
+00:00:18,320 --> 00:00:22,680
+diagrama de pacotes, um diagrama muito
+
+12
+00:00:20,400 --> 00:00:23,840
+utilizado para modelar arquiteturas de
+
+13
+00:00:22,680 --> 00:00:27,160
+software.
+
+14
+00:00:23,840 --> 00:00:27,160
+Então, vamos iniciar a nossa aula.
+
+15
+00:00:31,280 --> 00:00:34,720
+Então, como eu falei,
+
+16
+00:00:32,720 --> 00:00:37,360
+hoje nós vamos tratar sobre o diagrama
+
+17
+00:00:34,720 --> 00:00:37,360
+de pacotes.
+
+18
+00:00:37,680 --> 00:00:42,160
+Eu gosto sempre de fazer uma pequena
+
+19
+00:00:39,640 --> 00:00:44,240
+propaganda, como eu falei, eu já
+
+20
+00:00:42,160 --> 00:00:46,240
+eh, publiquei quatro livros sobre a
+
+21
+00:00:44,240 --> 00:00:48,360
+linguagem UML. O meu primeiro livro foi
+
+22
+00:00:46,240 --> 00:00:51,160
+o UML Uma Abordagem Prática, que na
+
+23
+00:00:48,360 --> 00:00:53,760
+época tratava da UML 1.5, mas que já
+
+24
+00:00:51,160 --> 00:00:55,760
+abordava a UML 2.
+
+25
+00:00:53,760 --> 00:00:59,360
+Esse livro teve várias
+
+26
+00:00:55,760 --> 00:01:02,080
+várias reimpressões e três edições.
+
+27
+00:00:59,360 --> 00:01:03,640
+Depois eu lancei um meu livro UML 2 Guia
+
+28
+00:01:02,080 --> 00:01:05,840
+de Consulta Rápida, que era exclusivo
+
+29
+00:01:03,640 --> 00:01:08,360
+sobre a UML 2.
+
+30
+00:01:05,840 --> 00:01:10,800
+Esse livro também teve duas edições.
+
+31
+00:01:08,360 --> 00:01:12,280
+E em seguida eu lancei o meu livro UML 2
+
+32
+00:01:10,800 --> 00:01:14,520
+Guia Prático,
+
+33
+00:01:12,280 --> 00:01:16,120
+que também teve várias reimpressões e
+
+34
+00:01:14,520 --> 00:01:18,040
+duas edições.
+
+35
+00:01:16,120 --> 00:01:20,360
+Finalmente, eu lancei o meu livro mais
+
+36
+00:01:18,040 --> 00:01:22,160
+completo, que é o UML 2 Uma Abordagem
+
+37
+00:01:20,360 --> 00:01:23,560
+Prática, que se encontra na terceira
+
+38
+00:01:22,160 --> 00:01:26,400
+edição.
+
+39
+00:01:23,560 --> 00:01:27,720
+Mas vamos ao conteúdo da nossa aula.
+
+40
+00:01:26,400 --> 00:01:28,760
+Então, nós vamos falar sobre diagrama de
+
+41
+00:01:27,720 --> 00:01:29,960
+pacotes.
+
+42
+00:01:28,760 --> 00:01:31,840
+Então, o diagrama de pacotes, como eu
+
+43
+00:01:29,960 --> 00:01:33,480
+falei, ele é muito utilizado para
+
+44
+00:01:31,840 --> 00:01:36,160
+representação
+
+45
+00:01:33,480 --> 00:01:38,240
+da arquitetura do software, embora possa
+
+46
+00:01:36,160 --> 00:01:40,600
+ter outras aplicações.
+
+47
+00:01:38,240 --> 00:01:43,320
+Então, o esse diagrama, ele descreve
+
+48
+00:01:40,600 --> 00:01:46,080
+como os elementos do modelo está estarão
+
+49
+00:01:43,320 --> 00:01:48,520
+organizados em divisões lógicas. Uma
+
+50
+00:01:46,080 --> 00:01:51,960
+arquitetura de software, basicamente, é
+
+51
+00:01:48,520 --> 00:01:55,000
+uma estrutura que divide a lógica do
+
+52
+00:01:51,960 --> 00:01:57,040
+software em diversas camadas, módulos ou
+
+53
+00:01:55,000 --> 00:01:57,840
+outro tipo de divisão lógica.
+
+54
+00:01:57,040 --> 00:01:59,360
+Então,
+
+55
+00:01:57,840 --> 00:02:00,960
+no diagrama de pacotes, essas divisões
+
+56
+00:01:59,360 --> 00:02:03,400
+lógicas
+
+57
+00:02:00,960 --> 00:02:06,720
+elas são denominadas pacotes.
+
+58
+00:02:03,400 --> 00:02:09,800
+Ah, o diagrama também representa a forma
+
+59
+00:02:06,720 --> 00:02:13,600
+de dependência, como uma divisão depende
+
+60
+00:02:09,800 --> 00:02:15,720
+de outra na lógica da arquitetura.
+
+61
+00:02:13,600 --> 00:02:17,200
+Então, lembrando que uma arquitetura de
+
+62
+00:02:15,720 --> 00:02:20,320
+software
+
+63
+00:02:17,200 --> 00:02:23,640
+é representa a estrutura
+
+64
+00:02:20,320 --> 00:02:27,240
+geral em que o software está organizado.
+
+65
+00:02:23,640 --> 00:02:29,000
+Ela é o esqueleto do software.
+
+66
+00:02:27,240 --> 00:02:31,040
+Ah,
+
+67
+00:02:29,000 --> 00:02:33,000
+pacotes também eles são utilizados para
+
+68
+00:02:31,040 --> 00:02:34,720
+agrupar elementos e fornecer
+
+69
+00:02:33,000 --> 00:02:37,840
+denominações para esses grupos, como a
+
+70
+00:02:34,720 --> 00:02:40,280
+gente vai ver ao longo dessa aula.
+
+71
+00:02:37,840 --> 00:02:42,640
+Então, um pacote ele pode representar,
+
+72
+00:02:40,280 --> 00:02:43,800
+entre várias outras possibilidades, um
+
+73
+00:02:42,640 --> 00:02:46,720
+sistema,
+
+74
+00:02:43,800 --> 00:02:49,840
+um subsistema, uma biblioteca
+
+75
+00:02:46,720 --> 00:02:51,440
+ou um módulo, camada ou qualquer outro
+
+76
+00:02:49,840 --> 00:02:53,280
+tipo de divisão lógica de uma
+
+77
+00:02:51,440 --> 00:02:55,280
+arquitetura.
+
+78
+00:02:53,280 --> 00:02:57,040
+E um pacote ele pode, inclusive, conter
+
+79
+00:02:55,280 --> 00:02:59,720
+outros pacotes, como a gente vai ver ao
+
+80
+00:02:57,040 --> 00:02:59,720
+longo dessa aula.
+
+81
+00:02:59,840 --> 00:03:03,519
+Aqui nós temos um exemplo de pacote. Um
+
+82
+00:03:01,440 --> 00:03:06,000
+pacote ele é representado por um
+
+83
+00:03:03,519 --> 00:03:08,160
+retângulo contendo uma aba em cima dele
+
+84
+00:03:06,000 --> 00:03:11,400
+que contém o título do pacote. Nesse
+
+85
+00:03:08,160 --> 00:03:13,360
+caso, esse pacote representa um sistema
+
+86
+00:03:11,400 --> 00:03:15,600
+de controle bancário. Ele contém, ele
+
+87
+00:03:13,360 --> 00:03:17,480
+representa todo o sistema nessa
+
+88
+00:03:15,600 --> 00:03:20,600
+situação.
+
+89
+00:03:17,480 --> 00:03:22,680
+Ah, um pacote ele pode conter elementos
+
+90
+00:03:20,600 --> 00:03:25,680
+internos que pode ser classes ou
+
+91
+00:03:22,680 --> 00:03:27,840
+componentes ou outros pacotes.
+
+92
+00:03:25,680 --> 00:03:30,640
+Então, aqui eu tenho um exemplo de
+
+93
+00:03:27,840 --> 00:03:32,400
+pacotes com elementos internos. No caso,
+
+94
+00:03:30,640 --> 00:03:34,360
+o pacote sistema de controle bancário,
+
+95
+00:03:32,400 --> 00:03:37,640
+ele vai conter
+
+96
+00:03:34,360 --> 00:03:39,600
+as classes referentes a esse sistema,
+
+97
+00:03:37,640 --> 00:03:42,480
+tá? Que foi, já foi, ah,
+
+98
+00:03:39,600 --> 00:03:44,160
+descrito em outras aulas. Mas
+
+99
+00:03:42,480 --> 00:03:46,280
+basicamente, ele vai conter as classes
+
+100
+00:03:44,160 --> 00:03:47,959
+pessoa, que são especializadas em pessoa
+
+101
+00:03:46,280 --> 00:03:49,480
+física e pessoa jurídica,
+
+102
+00:03:47,959 --> 00:03:51,040
+conta comum, que é especializada em
+
+103
+00:03:49,480 --> 00:03:54,040
+conta especial e conta poupança, e
+
+104
+00:03:51,040 --> 00:03:55,920
+movimento, conforme já foi apresentado
+
+105
+00:03:54,040 --> 00:03:59,360
+em aulas anteriores em que nós
+
+106
+00:03:55,920 --> 00:04:00,280
+utilizamos esse sistema como exemplo.
+
+107
+00:03:59,360 --> 00:04:02,280
+Bom,
+
+108
+00:04:00,280 --> 00:04:05,480
+ah, uma outra forma de representar os
+
+109
+00:04:02,280 --> 00:04:07,160
+elementos contidos em um pacote é por
+
+110
+00:04:05,480 --> 00:04:09,680
+meio do conector de aninhamento, que é
+
+111
+00:04:07,160 --> 00:04:12,040
+esse círculo com uma cruz dentro dele.
+
+112
+00:04:09,680 --> 00:04:13,600
+Basicamente representa a mesma coisa.
+
+113
+00:04:12,040 --> 00:04:15,400
+Aqui representa quais são os componentes
+
+114
+00:04:13,600 --> 00:04:16,720
+internos do pacote
+
+115
+00:04:15,400 --> 00:04:19,519
+ah, que representam o sistema de
+
+116
+00:04:16,720 --> 00:04:19,519
+controle bancário.
+
+117
+00:04:19,560 --> 00:04:22,720
+Ah,
+
+118
+00:04:20,959 --> 00:04:26,320
+um diagrama de pacotes também pode
+
+119
+00:04:22,720 --> 00:04:28,240
+conter um modelo completo.
+
+120
+00:04:26,320 --> 00:04:30,919
+Na, nos exemplos anteriores eu apenas
+
+121
+00:04:28,240 --> 00:04:32,240
+mostrava as classes sem detalhamento.
+
+122
+00:04:30,919 --> 00:04:35,640
+Aqui eu estou mostrando, estou
+
+123
+00:04:32,240 --> 00:04:39,280
+representando o módulo de visão,
+
+124
+00:04:35,640 --> 00:04:41,480
+ah, que é uma das divisões lógicas da
+
+125
+00:04:39,280 --> 00:04:43,280
+arquitetura de software em que o sistema
+
+126
+00:04:41,480 --> 00:04:45,919
+de controle bancário vai ser
+
+127
+00:04:43,280 --> 00:04:48,040
+estruturado.
+
+128
+00:04:45,919 --> 00:04:49,520
+Então esse módulo de visão, esse módulo
+
+129
+00:04:48,040 --> 00:04:50,919
+de modelo, aliás, desculpa, eu falei
+
+130
+00:04:49,520 --> 00:04:52,120
+módulo de visão, mas não, é o módulo de
+
+131
+00:04:50,919 --> 00:04:54,880
+modelo.
+
+132
+00:04:52,120 --> 00:04:56,919
+Esse módulo de modelo, ele conterá as
+
+133
+00:04:54,880 --> 00:04:58,840
+classes de entidade
+
+134
+00:04:56,919 --> 00:05:00,800
+referentes ao sistema de controle
+
+135
+00:04:58,840 --> 00:05:02,760
+bancário, ou seja, as classes
+
+136
+00:05:00,800 --> 00:05:03,960
+relacionadas diretamente ao domínio do
+
+137
+00:05:02,760 --> 00:05:05,240
+problema,
+
+138
+00:05:03,960 --> 00:05:08,080
+que representam os conceitos que
+
+139
+00:05:05,240 --> 00:05:10,120
+precisam ser trabalhados pelo, pelo
+
+140
+00:05:08,080 --> 00:05:11,800
+software. No caso,
+
+141
+00:05:10,120 --> 00:05:13,960
+os conceitos de conta comum, conta
+
+142
+00:05:11,800 --> 00:05:15,440
+especial, conta poupança, pessoa física,
+
+143
+00:05:13,960 --> 00:05:18,480
+pessoa jurídica e os movimentos que
+
+144
+00:05:15,440 --> 00:05:18,480
+ocorrem sobre as contas.
+
+145
+00:05:18,560 --> 00:05:20,520
+Bom,
+
+146
+00:05:19,720 --> 00:05:21,960
+falar um pouquinho sobre nomes
+
+147
+00:05:20,520 --> 00:05:23,880
+qualificados.
+
+148
+00:05:21,960 --> 00:05:26,120
+Ah, utilizar nomes qualificados é uma
+
+149
+00:05:23,880 --> 00:05:29,560
+outra forma de demonstrar quando um
+
+150
+00:05:26,120 --> 00:05:32,240
+elemento está contido em um pacote.
+
+151
+00:05:29,560 --> 00:05:34,680
+Ah, então, um nome qualificado, ele
+
+152
+00:05:32,240 --> 00:05:37,320
+apresenta o nome do pacote que contém um
+
+153
+00:05:34,680 --> 00:05:40,000
+elemento ou outro pacote
+
+154
+00:05:37,320 --> 00:05:42,600
+e o nome do elemento propriamente dito.
+
+155
+00:05:40,000 --> 00:05:44,200
+E, eh, esses, essas informações são
+
+156
+00:05:42,600 --> 00:05:46,640
+separadas por dois símbolos de dois
+
+157
+00:05:44,200 --> 00:05:46,640
+pontos.
+
+158
+00:05:47,000 --> 00:05:51,640
+Então aqui vocês vão notar que
+
+159
+00:05:49,680 --> 00:05:52,880
+eu tenho exemplo de nome qualificado.
+
+160
+00:05:51,640 --> 00:05:54,560
+Aqui tá escrito sistema de controle
+
+161
+00:05:52,880 --> 00:05:56,480
+bancário dois pontos dois pontos módulo
+
+162
+00:05:54,560 --> 00:05:58,680
+de modelo. Isso significa que o módulo
+
+163
+00:05:56,480 --> 00:06:00,480
+de modelo está contido dentro do pacote
+
+164
+00:05:58,680 --> 00:06:04,120
+sistema de controle bancário.
+
+165
+00:06:00,480 --> 00:06:05,160
+Dentro do módulo de modelo eu ainda
+
+166
+00:06:04,120 --> 00:06:07,800
+eh
+
+167
+00:06:05,160 --> 00:06:10,120
+representei a classe conta comum.
+
+168
+00:06:07,800 --> 00:06:11,840
+Aqui ela foi eh representada de forma
+
+169
+00:06:10,120 --> 00:06:13,520
+explícita. Eu podia ter colocado dois
+
+170
+00:06:11,840 --> 00:06:15,400
+pontos dois pontos conta comum do lado
+
+171
+00:06:13,520 --> 00:06:17,320
+do módulo de modelo também.
+
+172
+00:06:15,400 --> 00:06:19,160
+Mas basicamente isso aqui se leria:
+
+173
+00:06:17,320 --> 00:06:21,560
+conta comum está contida dentro do
+
+174
+00:06:19,160 --> 00:06:25,160
+módulo de modelo que está contida dentro
+
+175
+00:06:21,560 --> 00:06:25,160
+de sistema com de controle bancário.
+
+176
+00:06:25,919 --> 00:06:29,880
+Ah, aqui eu tenho um exemplo de pacotes
+
+177
+00:06:28,200 --> 00:06:32,400
+contendo pacotes.
+
+178
+00:06:29,880 --> 00:06:34,200
+Então aqui eu tenho módulo de modelo
+
+179
+00:06:32,400 --> 00:06:35,640
+com as classes
+
+180
+00:06:34,200 --> 00:06:37,720
+que ele contém
+
+181
+00:06:35,640 --> 00:06:39,880
+detalhadas.
+
+182
+00:06:37,720 --> 00:06:42,080
+E dentro desse módulo eu ainda tenho um
+
+183
+00:06:39,880 --> 00:06:44,400
+pacote repositório
+
+184
+00:06:42,080 --> 00:06:47,160
+que contém classes do tipo repository,
+
+185
+00:06:44,400 --> 00:06:51,200
+que seguem o padrão repository, ou seja,
+
+186
+00:06:47,160 --> 00:06:52,919
+gerenciam coleções de objetos. Então ah
+
+187
+00:06:51,200 --> 00:06:55,840
+é uma forma de
+
+188
+00:06:52,919 --> 00:06:57,800
+eh gerenciar coleções de objetos das
+
+189
+00:06:55,840 --> 00:07:01,280
+classes de entidade em memória. Não é
+
+190
+00:06:57,800 --> 00:07:02,960
+uma persistência real, é uma pseudo eh
+
+191
+00:07:01,280 --> 00:07:05,600
+persistência.
+
+192
+00:07:02,960 --> 00:07:07,320
+Mas é é útil para gerenciamento de
+
+193
+00:07:05,600 --> 00:07:09,200
+coleções de objetos para evitar ter que
+
+194
+00:07:07,320 --> 00:07:11,960
+estar constantemente gravando
+
+195
+00:07:09,200 --> 00:07:14,600
+informações em disco. Ah, então classes
+
+196
+00:07:11,960 --> 00:07:17,200
+repository elas gerenciam conjuntos de
+
+197
+00:07:14,600 --> 00:07:20,280
+objetos, coleções de objetos em memória
+
+198
+00:07:17,200 --> 00:07:22,840
+e eventualmente solicitam a persistência
+
+199
+00:07:20,280 --> 00:07:24,400
+real desses desses objetos para classes
+
+200
+00:07:22,840 --> 00:07:27,080
+DAO.
+
+201
+00:07:24,400 --> 00:07:28,400
+O padrão repository já foi ensinado em
+
+202
+00:07:27,080 --> 00:07:30,480
+outras aulas.
+
+203
+00:07:28,400 --> 00:07:32,120
+Então aqui a classe de ah o pacote
+
+204
+00:07:30,480 --> 00:07:33,600
+repositório contendo as classes de
+
+205
+00:07:32,120 --> 00:07:36,200
+repositório. Aqui eu tenho uma classe
+
+206
+00:07:33,600 --> 00:07:37,480
+repositório para cada classe concreta
+
+207
+00:07:36,200 --> 00:07:40,040
+deste modelo
+
+208
+00:07:37,480 --> 00:07:42,400
+está contido dentro do pacote módulo de
+
+209
+00:07:40,040 --> 00:07:42,400
+modelo.
+
+210
+00:07:43,440 --> 00:07:45,920
+Bom, vamos falar um pouco sobre
+
+211
+00:07:44,280 --> 00:07:47,840
+dependência. Dependência já foi
+
+212
+00:07:45,920 --> 00:07:50,920
+explicado em outras aulas,
+
+213
+00:07:47,840 --> 00:07:53,480
+mas no caso do do diagrama de pacotes,
+
+214
+00:07:50,920 --> 00:07:55,520
+elas representam as dependências que um
+
+215
+00:07:53,480 --> 00:07:57,360
+que os pacotes têm entre si.
+
+216
+00:07:55,520 --> 00:07:59,760
+Então, um relacionamento de dependência,
+
+217
+00:07:57,360 --> 00:08:02,800
+ele vai informar que um elemento
+
+218
+00:07:59,760 --> 00:08:05,280
+dependente necessita de alguma maneira
+
+219
+00:08:02,800 --> 00:08:07,000
+do elemento do qual ele depende.
+
+220
+00:08:05,280 --> 00:08:09,720
+Em outras palavras,
+
+221
+00:08:07,000 --> 00:08:12,600
+algum elemento interno de um dos pacotes
+
+222
+00:08:09,720 --> 00:08:15,000
+depende de alguma maneira de elementos
+
+223
+00:08:12,600 --> 00:08:17,000
+do outro pacote.
+
+224
+00:08:15,000 --> 00:08:17,805
+Nós vamos ver exemplos.
+
+225
+00:08:17,000 --> 00:08:19,160
+Então,
+
+226
+00:08:17,805 --> 00:08:21,760
+>> [limpando a garganta]
+
+227
+00:08:19,160 --> 00:08:23,560
+>> aqui eu tenho um conjunto de sistemas
+
+228
+00:08:21,760 --> 00:08:24,520
+integrados. Eu tenho um pacote
+
+229
+00:08:23,560 --> 00:08:26,640
+representando o sistema de
+
+230
+00:08:24,520 --> 00:08:28,160
+contabilidade, outro representando o
+
+231
+00:08:26,640 --> 00:08:29,760
+sistema de controle de estoque e um
+
+232
+00:08:28,160 --> 00:08:31,120
+terceiro representando mais um sistema
+
+233
+00:08:29,760 --> 00:08:33,680
+de folha de pagamento.
+
+234
+00:08:31,120 --> 00:08:36,000
+Essa seta tracejada representa a
+
+235
+00:08:33,680 --> 00:08:37,560
+dependência. Isso aqui significa que
+
+236
+00:08:36,000 --> 00:08:39,640
+sistema de controle de estoque e sistema
+
+237
+00:08:37,560 --> 00:08:41,680
+de folha de pagamento dependem de alguma
+
+238
+00:08:39,640 --> 00:08:44,120
+maneira do sistema de contabilidade.
+
+239
+00:08:41,680 --> 00:08:46,320
+Eles vão solicitar serviços, vão
+
+240
+00:08:44,120 --> 00:08:48,080
+depender que esse sistema faça algo por
+
+241
+00:08:46,320 --> 00:08:49,839
+eles.
+
+242
+00:08:48,080 --> 00:08:52,480
+Então, isso aqui é um exemplo simples de
+
+243
+00:08:49,839 --> 00:08:52,480
+dependência.
+
+244
+00:08:54,200 --> 00:08:58,080
+Eu posso utilizar a dependência também
+
+245
+00:08:56,080 --> 00:08:59,600
+para importar elementos de outros
+
+246
+00:08:58,080 --> 00:09:01,640
+pacotes.
+
+247
+00:08:59,600 --> 00:09:05,360
+Eu posso fazer fazer isso utilizando
+
+248
+00:09:01,640 --> 00:09:07,280
+estereótipos como access e import.
+
+249
+00:09:05,360 --> 00:09:08,880
+Então, você sabe que estereótipos
+
+250
+00:09:07,280 --> 00:09:11,480
+atribuem uma característica é uma
+
+251
+00:09:08,880 --> 00:09:13,400
+característica extra a um elemento da
+
+252
+00:09:11,480 --> 00:09:15,800
+UML.
+
+253
+00:09:13,400 --> 00:09:18,760
+Neste caso, ao
+
+254
+00:09:15,800 --> 00:09:19,680
+a a dependência.
+
+255
+00:09:18,760 --> 00:09:21,480
+Então,
+
+256
+00:09:19,680 --> 00:09:24,320
+quando eu importo elementos utilizando
+
+257
+00:09:21,480 --> 00:09:26,680
+estereótipo access, isso significa que o
+
+258
+00:09:24,320 --> 00:09:29,560
+elemento é importado para o pacote, mas
+
+259
+00:09:26,680 --> 00:09:31,280
+não possuirá visibilidade pública.
+
+260
+00:09:29,560 --> 00:09:34,200
+O que significa isso? Significa que o
+
+261
+00:09:31,280 --> 00:09:35,960
+elemento, ele poderá ser visto
+
+262
+00:09:34,200 --> 00:09:37,720
+internamente no pacote, poderá ser
+
+263
+00:09:35,960 --> 00:09:40,200
+visto, trabalhado, utilizado,
+
+264
+00:09:37,720 --> 00:09:42,040
+relacionado dentro do pacote, mas ele
+
+265
+00:09:40,200 --> 00:09:43,960
+não será visível
+
+266
+00:09:42,040 --> 00:09:46,360
+fora do pacote.
+
+267
+00:09:43,960 --> 00:09:50,320
+E o elemento que foi importado não
+
+268
+00:09:46,360 --> 00:09:52,960
+poderá ser importado por outros pacotes.
+
+269
+00:09:50,320 --> 00:09:56,400
+Já se eu utilizar uma dependência com o
+
+270
+00:09:52,960 --> 00:09:57,840
+estereótipo import, isso significa que o
+
+271
+00:09:56,400 --> 00:09:59,840
+elemento em questão possuirá a
+
+272
+00:09:57,840 --> 00:10:02,200
+visibilidade pública e poderá ser
+
+273
+00:09:59,840 --> 00:10:04,600
+importado por outros pacotes
+
+274
+00:10:02,200 --> 00:10:05,640
+no futuro.
+
+275
+00:10:04,600 --> 00:10:07,040
+Hã,
+
+276
+00:10:05,640 --> 00:10:08,400
+aqui eu tenho um exemplo de dependência
+
+277
+00:10:07,040 --> 00:10:10,000
+com importação.
+
+278
+00:10:08,400 --> 00:10:11,480
+Aqui eu tenho o pacote representando o
+
+279
+00:10:10,000 --> 00:10:13,680
+meu sistema de controle bancário e eu
+
+280
+00:10:11,480 --> 00:10:15,600
+tenho um pacote representando tipos.
+
+281
+00:10:13,680 --> 00:10:18,640
+Dentro desse pacote tipos, eu tenho três
+
+282
+00:10:15,600 --> 00:10:20,680
+classes com estereótipo data type.
+
+283
+00:10:18,640 --> 00:10:22,080
+Lembrando novamente, um estereótipo ele
+
+284
+00:10:20,680 --> 00:10:24,560
+atribui uma característica uma
+
+285
+00:10:22,080 --> 00:10:26,760
+característica especial a um elemento, a
+
+286
+00:10:24,560 --> 00:10:28,640
+um componente da UML.
+
+287
+00:10:26,760 --> 00:10:31,200
+Então essas classes representam tipos de
+
+288
+00:10:28,640 --> 00:10:33,480
+dados. Então eu tenho o tipo de dados do
+
+289
+00:10:31,200 --> 00:10:35,720
+tipo string, do tipo date e do tipo
+
+290
+00:10:33,480 --> 00:10:38,560
+time, que são tipos que não são
+
+291
+00:10:35,720 --> 00:10:40,560
+primitivos, ou seja, não são, hã,
+
+292
+00:10:38,560 --> 00:10:42,360
+suportados
+
+293
+00:10:40,560 --> 00:10:44,800
+pela linguagem UML. Se eu quiser
+
+294
+00:10:42,360 --> 00:10:46,880
+utilizar esse tipo de dados, eu tenho
+
+295
+00:10:44,800 --> 00:10:50,400
+que criar uma classe para eles, ou então
+
+296
+00:10:46,880 --> 00:10:52,600
+importar de, hã, algum pacote que já os
+
+297
+00:10:50,400 --> 00:10:54,680
+tenha declarado.
+
+298
+00:10:52,600 --> 00:10:57,040
+Então aqui, o meu pacote sistema de
+
+299
+00:10:54,680 --> 00:10:59,640
+controle bancário, ele está,
+
+300
+00:10:57,040 --> 00:11:02,280
+ele tem uma dependência com
+
+301
+00:10:59,640 --> 00:11:03,400
+o tipo de dados string,
+
+302
+00:11:02,280 --> 00:11:06,800
+mas como vocês podem ver pelo
+
+303
+00:11:03,400 --> 00:11:08,320
+estereótipo access, ele está importando
+
+304
+00:11:06,800 --> 00:11:10,720
+esse tipo de dados para dentro desse
+
+305
+00:11:08,320 --> 00:11:12,280
+pacote. Porém,
+
+306
+00:11:10,720 --> 00:11:14,760
+ele não, esse tipo de dados não vai ser
+
+307
+00:11:12,280 --> 00:11:17,560
+visível por elementos externos ao pacote
+
+308
+00:11:14,760 --> 00:11:19,120
+e nem poderá ser importado por elementos
+
+309
+00:11:17,560 --> 00:11:20,600
+externos
+
+310
+00:11:19,120 --> 00:11:21,839
+por meio do pacote sistema de controle
+
+311
+00:11:20,600 --> 00:11:23,640
+bancário.
+
+312
+00:11:21,839 --> 00:11:26,600
+Já aqui, eu tenho uma dependência do
+
+313
+00:11:23,640 --> 00:11:28,000
+tipo import com o estereótipo
+
+314
+00:11:26,600 --> 00:11:31,200
+hã, com o estereótipo não, com o
+
+315
+00:11:28,000 --> 00:11:33,160
+elemento, com o tipo, com a classe date,
+
+316
+00:11:31,200 --> 00:11:34,680
+com o tipo de dados date.
+
+317
+00:11:33,160 --> 00:11:36,200
+Isso significa que
+
+318
+00:11:34,680 --> 00:11:37,640
+o sistema de controle bancário vai poder
+
+319
+00:11:36,200 --> 00:11:41,240
+trabalhar com esse tipo, eu vou poder
+
+320
+00:11:37,640 --> 00:11:43,760
+criar atributos do tipo date.
+
+321
+00:11:41,240 --> 00:11:45,920
+E esse tipo, ele vai ser visível por
+
+322
+00:11:43,760 --> 00:11:48,040
+elementos de fora do pacote e poderá ser
+
+323
+00:11:45,920 --> 00:11:49,720
+importado por elementos de fora do
+
+324
+00:11:48,040 --> 00:11:51,240
+pacote.
+
+325
+00:11:49,720 --> 00:11:53,360
+Essa é basicamente a diferença entre o
+
+326
+00:11:51,240 --> 00:11:54,720
+access e o import.
+
+327
+00:11:53,360 --> 00:11:56,720
+Ah
+
+328
+00:11:54,720 --> 00:12:00,800
+eu também posso mesclar elementos de um
+
+329
+00:11:56,720 --> 00:12:03,680
+pacote em um outro pacote utilizando ah
+
+330
+00:12:00,800 --> 00:12:05,280
+a dependência com o estereótipo merge.
+
+331
+00:12:03,680 --> 00:12:07,440
+Então, quando eu utilizo o estereótipo
+
+332
+00:12:05,280 --> 00:12:08,560
+uma dependência com o estereótipo merge,
+
+333
+00:12:07,440 --> 00:12:09,960
+eu estou
+
+334
+00:12:08,560 --> 00:12:12,800
+mesclando
+
+335
+00:12:09,960 --> 00:12:15,360
+todos os elementos do pacote ah do qual
+
+336
+00:12:12,800 --> 00:12:16,680
+a dependência se refere.
+
+337
+00:12:15,360 --> 00:12:18,560
+Então aqui
+
+338
+00:12:16,680 --> 00:12:20,280
+ah eu estou utilizando o mesmo exemplo,
+
+339
+00:12:18,560 --> 00:12:22,040
+só que dessa vez o meu pacote sistema de
+
+340
+00:12:20,280 --> 00:12:24,320
+controle bancário, ele está ele possui
+
+341
+00:12:22,040 --> 00:12:26,480
+uma dependência com o estereótipo merge
+
+342
+00:12:24,320 --> 00:12:28,200
+com pacote tipos. Isso significa que ele
+
+343
+00:12:26,480 --> 00:12:31,080
+está mesclando todos os elementos
+
+344
+00:12:28,200 --> 00:12:33,920
+internos do pacote tipos e colocando
+
+345
+00:12:31,080 --> 00:12:35,240
+ah unindo ao seu aos elementos que já
+
+346
+00:12:33,920 --> 00:12:37,640
+que o sistema de controle bancário já
+
+347
+00:12:35,240 --> 00:12:37,640
+possui.
+
+348
+00:12:38,520 --> 00:12:42,680
+Eu também posso utilizar estereótipos
+
+349
+00:12:40,640 --> 00:12:44,520
+aos pacotes propriamente ditos.
+
+350
+00:12:42,680 --> 00:12:48,000
+Então, existem diversos estereótipos que
+
+351
+00:12:44,520 --> 00:12:50,120
+eu posso ah aplicar a pacotes como por
+
+352
+00:12:48,000 --> 00:12:51,880
+exemplo system, ou seja, para deixar
+
+353
+00:12:50,120 --> 00:12:53,000
+claro que o pacote se refere a um
+
+354
+00:12:51,880 --> 00:12:54,800
+sistema,
+
+355
+00:12:53,000 --> 00:12:56,320
+framework para indicar que o pacote se
+
+356
+00:12:54,800 --> 00:12:58,240
+refere a um arcabouço,
+
+357
+00:12:56,320 --> 00:13:00,480
+subsistema que utiliza esse símbolo
+
+358
+00:12:58,240 --> 00:13:02,560
+aqui, esse
+
+359
+00:13:00,480 --> 00:13:04,120
+garfo com dois dentes,
+
+360
+00:13:02,560 --> 00:13:07,520
+que é um estereótipo gráfico, né? Ele
+
+361
+00:13:04,120 --> 00:13:08,600
+modifica o desenho padrão do elemento.
+
+362
+00:13:07,520 --> 00:13:10,640
+E
+
+363
+00:13:08,600 --> 00:13:12,880
+módulo de modelo, que é representado por
+
+364
+00:13:10,640 --> 00:13:15,000
+esse triângulo. Isso significa que o
+
+365
+00:13:12,880 --> 00:13:16,880
+pacote representa um modelo
+
+366
+00:13:15,000 --> 00:13:19,240
+utilizado por uma arquitetura, por
+
+367
+00:13:16,880 --> 00:13:19,240
+exemplo.
+
+368
+00:13:19,764 --> 00:13:22,400
+>> [limpando a garganta]
+
+369
+00:13:20,360 --> 00:13:24,200
+>> Aqui eu tenho um exemplo de diagrama de
+
+370
+00:13:22,400 --> 00:13:27,120
+pacotes representando uma arquitetura
+
+371
+00:13:24,200 --> 00:13:29,200
+MVC. A arquitetura MVC já foi explicada
+
+372
+00:13:27,120 --> 00:13:30,920
+em outras aulas, é a abreviatura de
+
+373
+00:13:29,200 --> 00:13:33,240
+Model View Control,
+
+374
+00:13:30,920 --> 00:13:35,240
+que ela divide a arquitetura do sistema
+
+375
+00:13:33,240 --> 00:13:37,160
+em três módulos básicos, um módulo de
+
+376
+00:13:35,240 --> 00:13:38,200
+visão, um módulo de controle e um módulo
+
+377
+00:13:37,160 --> 00:13:40,440
+de modelo.
+
+378
+00:13:38,200 --> 00:13:43,600
+O módulo de visão contém as classes que
+
+379
+00:13:40,440 --> 00:13:45,440
+interagem com os usuários.
+
+380
+00:13:43,600 --> 00:13:47,320
+O módulo de controle contém as classes
+
+381
+00:13:45,440 --> 00:13:49,000
+de controle que interpretam os eventos
+
+382
+00:13:47,320 --> 00:13:51,200
+que ocorrem na visão e se achar
+
+383
+00:13:49,000 --> 00:13:54,000
+necessário, solicita a execução de
+
+384
+00:13:51,200 --> 00:13:56,080
+métodos pelas classes de entidade.
+
+385
+00:13:54,000 --> 00:13:58,960
+E o módulo de modelo que contém essas
+
+386
+00:13:56,080 --> 00:13:58,960
+classes de entidade.
+
+387
+00:13:59,080 --> 00:14:04,040
+No na arquitetura MVC,
+
+388
+00:14:01,120 --> 00:14:06,400
+pode haver, ah, interação direta entre o
+
+389
+00:14:04,040 --> 00:14:08,680
+modelo e visão, mas somente em situações
+
+390
+00:14:06,400 --> 00:14:10,680
+específicas quando a visão quer saber se
+
+391
+00:14:08,680 --> 00:14:12,800
+os dados que ela já está apresentando
+
+392
+00:14:10,680 --> 00:14:15,120
+sofreram alterações e precisam ser
+
+393
+00:14:12,800 --> 00:14:16,640
+recarregados e o modelo pode também
+
+394
+00:14:15,120 --> 00:14:18,960
+avisar a visão
+
+395
+00:14:16,640 --> 00:14:20,720
+que houve atualização dos dados. Então,
+
+396
+00:14:18,960 --> 00:14:24,400
+somente para
+
+397
+00:14:20,720 --> 00:14:26,000
+ah, refrescamento das das interfaces,
+
+398
+00:14:24,400 --> 00:14:28,200
+dos dados apresentados na interface da
+
+399
+00:14:26,000 --> 00:14:29,839
+visão, pode haver essa interação direta
+
+400
+00:14:28,200 --> 00:14:32,720
+entre o módulo de visão e modelo.
+
+401
+00:14:29,839 --> 00:14:35,400
+Qualquer outra coisa mais complexa que,
+
+402
+00:14:32,720 --> 00:14:37,640
+ah, envolva a interpretação de eventos
+
+403
+00:14:35,400 --> 00:14:39,640
+que o usuário realize sobre alguma das
+
+404
+00:14:37,640 --> 00:14:41,480
+visões, tem que passar pelo módulo de
+
+405
+00:14:39,640 --> 00:14:44,120
+controle.
+
+406
+00:14:41,480 --> 00:14:46,120
+Então, isso aqui é um exemplo simples de
+
+407
+00:14:44,120 --> 00:14:48,480
+arquitetura MVC representada por
+
+408
+00:14:46,120 --> 00:14:50,760
+pacotes. Notem que os pacotes receberam
+
+409
+00:14:48,480 --> 00:14:52,200
+o estereótipo de modelo, então eles
+
+410
+00:14:50,760 --> 00:14:53,800
+representam modelos da minha
+
+411
+00:14:52,200 --> 00:14:57,320
+arquitetura.
+
+412
+00:14:53,800 --> 00:14:59,160
+Certo? Então, ah, o funcionamento dessa
+
+413
+00:14:57,320 --> 00:15:01,040
+arquitetura basicamente é:
+
+414
+00:14:59,160 --> 00:15:02,880
+a visão repassa eventos para
+
+415
+00:15:01,040 --> 00:15:05,040
+controladora, a controladora, quando
+
+416
+00:15:02,880 --> 00:15:07,200
+acha necessário, executa, solicita a
+
+417
+00:15:05,040 --> 00:15:10,400
+execução de operações pelo modelo
+
+418
+00:15:07,200 --> 00:15:13,160
+e apresenta os resultados, ah, em
+
+419
+00:15:10,400 --> 00:15:14,880
+formulários na visão.
+
+420
+00:15:13,160 --> 00:15:16,880
+Eventualmente o modelo pode comunicar
+
+421
+00:15:14,880 --> 00:15:19,240
+direto com a visão e a visão pode
+
+422
+00:15:16,880 --> 00:15:20,600
+comunicar direto com o modelo,
+
+423
+00:15:19,240 --> 00:15:22,880
+mas só para solicitação de
+
+424
+00:15:20,600 --> 00:15:23,760
+refrescamento.
+
+425
+00:15:22,880 --> 00:15:25,320
+Bom,
+
+426
+00:15:23,760 --> 00:15:27,840
+ah, notem que
+
+427
+00:15:25,320 --> 00:15:31,280
+existe um pa um subpacote, um pacote
+
+428
+00:15:27,840 --> 00:15:33,000
+interno no pacote modelo, que representa
+
+429
+00:15:31,280 --> 00:15:35,600
+os repositórios,
+
+430
+00:15:33,000 --> 00:15:39,120
+as classes utilizando padrão repository
+
+431
+00:15:35,600 --> 00:15:41,160
+para gerenciar coleções de objetos das
+
+432
+00:15:39,120 --> 00:15:43,040
+classes de entidade.
+
+433
+00:15:41,160 --> 00:15:44,520
+Como eu falei, classes de entidade são
+
+434
+00:15:43,040 --> 00:15:45,920
+classes relacionadas diretamente ao
+
+435
+00:15:44,520 --> 00:15:48,560
+domínio do problema,
+
+436
+00:15:45,920 --> 00:15:50,960
+são elas referem aos conceitos
+
+437
+00:15:48,560 --> 00:15:52,360
+trabalhados pelo sistema, normalmente
+
+438
+00:15:50,960 --> 00:15:54,440
+elas são persistentes, ou seja, seus
+
+439
+00:15:52,360 --> 00:15:56,080
+objetos precisam ser gravados em disco,
+
+440
+00:15:54,440 --> 00:15:59,480
+eles vão possuir e vão possuir uma
+
+441
+00:15:56,080 --> 00:15:59,480
+grande quantidade de objetos.
+
+442
+00:15:59,520 --> 00:16:02,200
+Bom,
+
+443
+00:16:00,600 --> 00:16:04,920
+aqui nós [limpando a garganta] temos
+
+444
+00:16:02,200 --> 00:16:07,360
+uma evolução do exemplo anterior, ainda
+
+445
+00:16:04,920 --> 00:16:09,160
+é uma arquitetura MVC, mas com pacote
+
+446
+00:16:07,360 --> 00:16:10,920
+extra de persistência.
+
+447
+00:16:09,160 --> 00:16:12,520
+Então, eu acrescentei um pacote de
+
+448
+00:16:10,920 --> 00:16:15,400
+persistência, onde eu coloquei as minhas
+
+449
+00:16:12,520 --> 00:16:18,360
+classes DAO, classes que contêm a lógica
+
+450
+00:16:15,400 --> 00:16:19,640
+específica para persistência de objetos,
+
+451
+00:16:18,360 --> 00:16:21,800
+ah,
+
+452
+00:16:19,640 --> 00:16:24,240
+das minhas classes de entidade.
+
+453
+00:16:21,800 --> 00:16:25,960
+Então, aqui já não se trata mais de
+
+454
+00:16:24,240 --> 00:16:27,520
+gerenciamento de memória e sim para
+
+455
+00:16:25,960 --> 00:16:30,200
+gravação e recuperação de informação em
+
+456
+00:16:27,520 --> 00:16:31,600
+disco. Claro que muitas vezes elas vão
+
+457
+00:16:30,200 --> 00:16:32,720
+interagir com sistema gerenciador de
+
+458
+00:16:31,600 --> 00:16:34,440
+banco de dados.
+
+459
+00:16:32,720 --> 00:16:36,080
+Ah, a
+
+460
+00:16:34,440 --> 00:16:37,800
+esse pacote de persistência, ele não faz
+
+461
+00:16:36,080 --> 00:16:41,440
+parte da
+
+462
+00:16:37,800 --> 00:16:43,760
+da MVC clássica, mas normalmente ele é
+
+463
+00:16:41,440 --> 00:16:47,720
+acrescido uma vez que eu preciso, em
+
+464
+00:16:43,760 --> 00:16:49,160
+geral, ah, persistir as informações das
+
+465
+00:16:47,720 --> 00:16:51,839
+minhas classes, os objetos das minhas
+
+466
+00:16:49,160 --> 00:16:51,839
+classes de entidade.
+
+467
+00:16:52,280 --> 00:16:56,200
+Aqui eu tenho outro diagrama de pacotes,
+
+468
+00:16:54,680 --> 00:16:57,680
+agora representando uma arquitetura em
+
+469
+00:16:56,200 --> 00:17:00,280
+camadas.
+
+470
+00:16:57,680 --> 00:17:01,839
+Então, aqui eu tenho quatro camadas,
+
+471
+00:17:00,280 --> 00:17:03,040
+cada uma representada por pacote
+
+472
+00:17:01,839 --> 00:17:04,640
+diferente. Eu tenho a camada de
+
+473
+00:17:03,040 --> 00:17:06,040
+apresentação, que contém as minhas
+
+474
+00:17:04,640 --> 00:17:07,480
+classes de visão,
+
+475
+00:17:06,040 --> 00:17:10,560
+minhas classes que vão as classes que
+
+476
+00:17:07,480 --> 00:17:12,079
+vão interagir com os usuários do
+
+477
+00:17:10,560 --> 00:17:13,640
+sistema.
+
+478
+00:17:12,079 --> 00:17:15,560
+Ah, eu tenho uma camada de aplicação,
+
+479
+00:17:13,640 --> 00:17:18,199
+que vai conter as classes de controle,
+
+480
+00:17:15,560 --> 00:17:21,120
+que vão verificar os eventos que ocorrem
+
+481
+00:17:18,199 --> 00:17:22,720
+sobre as os objetos das classes de
+
+482
+00:17:21,120 --> 00:17:24,640
+visão.
+
+483
+00:17:22,720 --> 00:17:27,240
+Eu tenho uma camada de domínio
+
+484
+00:17:24,640 --> 00:17:28,680
+que vai conter as classes de entidade.
+
+485
+00:17:27,240 --> 00:17:31,560
+Dentro da camada de domínio eu tenho
+
+486
+00:17:28,680 --> 00:17:33,320
+novamente um pacote interno que contém
+
+487
+00:17:31,560 --> 00:17:34,760
+as classes de repositório.
+
+488
+00:17:33,320 --> 00:17:37,640
+E eu tenho uma camada de persistência
+
+489
+00:17:34,760 --> 00:17:41,200
+que contém as minhas classes DAO.
+
+490
+00:17:37,640 --> 00:17:43,760
+As minhas classes que contém a a lógica
+
+491
+00:17:41,200 --> 00:17:45,480
+específica para persistir os objetos das
+
+492
+00:17:43,760 --> 00:17:47,520
+classes de entidade.
+
+493
+00:17:45,480 --> 00:17:49,080
+É parecido com a com a arquitetura MVC?
+
+494
+00:17:47,520 --> 00:17:51,640
+Sim.
+
+495
+00:17:49,080 --> 00:17:54,360
+Porém, diferente da arquitetura de MVC
+
+496
+00:17:51,640 --> 00:17:56,240
+a a camada de apresentação, ela não pode
+
+497
+00:17:54,360 --> 00:17:57,600
+entrar em contato com a camada de
+
+498
+00:17:56,240 --> 00:17:59,280
+domínio.
+
+499
+00:17:57,600 --> 00:18:01,560
+Mesmo que seja só para solicitar
+
+500
+00:17:59,280 --> 00:18:04,080
+refrescamento de informações. Na camada
+
+501
+00:18:01,560 --> 00:18:05,200
+de na desculpe, na arquitetura em
+
+502
+00:18:04,080 --> 00:18:06,640
+camadas
+
+503
+00:18:05,200 --> 00:18:10,600
+a
+
+504
+00:18:06,640 --> 00:18:12,160
+a comunicação é de cima para baixo.
+
+505
+00:18:10,600 --> 00:18:13,960
+A camada de apresentação comunica com a
+
+506
+00:18:12,160 --> 00:18:15,200
+com a camada de aplicação, a camada de
+
+507
+00:18:13,960 --> 00:18:17,480
+aplicação comunica com a camada de
+
+508
+00:18:15,200 --> 00:18:18,920
+domínio, a camada de domínio
+
+509
+00:18:17,480 --> 00:18:21,480
+comunica com a camada de persistência se
+
+510
+00:18:18,920 --> 00:18:24,000
+for necessário. Mas uma camada a camada
+
+511
+00:18:21,480 --> 00:18:26,280
+de apresentação não pode pular etapas,
+
+512
+00:18:24,000 --> 00:18:27,600
+ela não pode passar pela camada não pode
+
+513
+00:18:26,280 --> 00:18:29,960
+pular a camada de aplicação, por
+
+514
+00:18:27,600 --> 00:18:29,960
+exemplo.
+
+515
+00:18:30,080 --> 00:18:32,080
+Bom.
+
+516
+00:18:30,892 --> 00:18:33,720
+>> [limpando a garganta]
+
+517
+00:18:32,080 --> 00:18:35,240
+>> Aqui nós temos um outro exemplo de
+
+518
+00:18:33,720 --> 00:18:37,200
+diagrama de pacotes representando um
+
+519
+00:18:35,240 --> 00:18:38,840
+outro tipo de arquitetura, dessa vez uma
+
+520
+00:18:37,200 --> 00:18:42,040
+arquitetura limpa.
+
+521
+00:18:38,840 --> 00:18:44,800
+A lógica da arquitetura limpa é que
+
+522
+00:18:42,040 --> 00:18:47,440
+os as informações mais importantes, elas
+
+523
+00:18:44,800 --> 00:18:50,360
+estão nos círculos mais internos.
+
+524
+00:18:47,440 --> 00:18:53,800
+Enquanto que as informações os
+
+525
+00:18:50,360 --> 00:18:57,000
+as instruções mais gerais, as a as
+
+526
+00:18:53,800 --> 00:18:59,480
+ferramentas, os os softwares, os
+
+527
+00:18:57,000 --> 00:19:02,120
+frameworks, os drivers ficam no círculo
+
+528
+00:18:59,480 --> 00:19:05,800
+mais externo.
+
+529
+00:19:02,120 --> 00:19:08,320
+E a dependência é sempre na direção do
+
+530
+00:19:05,800 --> 00:19:09,640
+círculo mais geral para o círculo mais
+
+531
+00:19:08,320 --> 00:19:11,520
+interno.
+
+532
+00:19:09,640 --> 00:19:13,360
+No círculo de de entidades eu tenho a
+
+533
+00:19:11,520 --> 00:19:14,960
+lógica de negócio, independente da
+
+534
+00:19:13,360 --> 00:19:16,720
+aplicação, a lógica de negócio mais
+
+535
+00:19:14,960 --> 00:19:18,640
+específica.
+
+536
+00:19:16,720 --> 00:19:20,400
+No círculo de caso de uso, opa,
+
+537
+00:19:18,640 --> 00:19:23,120
+desculpe. No círculo de caso de uso, eu
+
+538
+00:19:20,400 --> 00:19:24,520
+tenho a lógica específica da aplicação.
+
+539
+00:19:23,120 --> 00:19:26,520
+Eu tenho o detalhamento de cada
+
+540
+00:19:24,520 --> 00:19:29,840
+processo, como vão ser as respostas
+
+541
+00:19:26,520 --> 00:19:31,760
+entre os atores e o sistema, quais ações
+
+542
+00:19:29,840 --> 00:19:33,800
+os atores vão realizar e que respostas
+
+543
+00:19:31,760 --> 00:19:36,040
+os sistemas vai o sistema vai dar.
+
+544
+00:19:33,800 --> 00:19:37,080
+O círculo de adaptadores de interface,
+
+545
+00:19:36,040 --> 00:19:40,360
+ele
+
+546
+00:19:37,080 --> 00:19:43,080
+possui classes responsáveis por adaptar
+
+547
+00:19:40,360 --> 00:19:45,040
+as informações específicas das
+
+548
+00:19:43,080 --> 00:19:46,760
+tecnologias utilizadas no círculo mais
+
+549
+00:19:45,040 --> 00:19:48,400
+externo, de forma que ele possa ser
+
+550
+00:19:46,760 --> 00:19:50,680
+compreendida pelos círculos mais
+
+551
+00:19:48,400 --> 00:19:52,880
+internos.
+
+552
+00:19:50,680 --> 00:19:54,960
+E no círculo de frameworks e drives, eu
+
+553
+00:19:52,880 --> 00:19:58,160
+tenho as tecnologias externas que podem
+
+554
+00:19:54,960 --> 00:20:00,360
+ser substituídas sem prejuízo dos
+
+555
+00:19:58,160 --> 00:20:02,480
+círculos mais internos. Então, aqui eu
+
+556
+00:20:00,360 --> 00:20:04,640
+tenho a
+
+557
+00:20:02,480 --> 00:20:08,600
+interface homem-computador, as classes
+
+558
+00:20:04,640 --> 00:20:10,520
+responsáveis por interagir com ah os
+
+559
+00:20:08,600 --> 00:20:15,200
+meus usuários,
+
+560
+00:20:10,520 --> 00:20:16,880
+páginas web, etc. Eu tenho frameworks,
+
+561
+00:20:15,200 --> 00:20:19,120
+eu tenho sistemas gerenciadores de banco
+
+562
+00:20:16,880 --> 00:20:22,640
+de dados, tenho as classes responsáveis
+
+563
+00:20:19,120 --> 00:20:23,680
+pelas pela persistência e etc.
+
+564
+00:20:22,640 --> 00:20:24,520
+Então,
+
+565
+00:20:23,680 --> 00:20:26,840
+ah
+
+566
+00:20:24,520 --> 00:20:29,480
+vocês podem notar pelas dependências que
+
+567
+00:20:26,840 --> 00:20:32,320
+o círculo mais externo depende
+
+568
+00:20:29,480 --> 00:20:34,760
+do círculo de adaptadores de interface e
+
+569
+00:20:32,320 --> 00:20:36,640
+esse depende do círculo de caso de uso e
+
+570
+00:20:34,760 --> 00:20:39,080
+esse depende do círculo de entidade.
+
+571
+00:20:36,640 --> 00:20:41,000
+A dependência vai num sentido só.
+
+572
+00:20:39,080 --> 00:20:42,680
+As entidades não têm conhecimento sobre
+
+573
+00:20:41,000 --> 00:20:44,040
+os casos de uso, os casos de uso não têm
+
+574
+00:20:42,680 --> 00:20:46,200
+conhecimento sobre os adaptadores de
+
+575
+00:20:44,040 --> 00:20:48,000
+interface e os adaptadores de interface,
+
+576
+00:20:46,200 --> 00:20:50,440
+eles não têm conhecimento sobre as
+
+577
+00:20:48,000 --> 00:20:53,040
+tecnologias utilizadas. A função deles é
+
+578
+00:20:50,440 --> 00:20:55,040
+apenas fazer conversões
+
+579
+00:20:53,040 --> 00:20:56,640
+das informações que vêm do círculo mais
+
+580
+00:20:55,040 --> 00:20:58,440
+externo, para que possam ser
+
+581
+00:20:56,640 --> 00:21:00,920
+compreendidas pelos círculos mais
+
+582
+00:20:58,440 --> 00:21:00,920
+internos.
+
+583
+00:21:01,400 --> 00:21:04,080
+Bom,
+
+584
+00:21:02,760 --> 00:21:06,040
+aqui nós temos um outro diagrama de
+
+585
+00:21:04,080 --> 00:21:07,960
+pacotes representando uma arquitetura de
+
+586
+00:21:06,040 --> 00:21:09,000
+componentes
+
+587
+00:21:07,960 --> 00:21:10,520
+Então,
+
+588
+00:21:09,000 --> 00:21:11,720
+aqui o na arquitetura de componentes
+
+589
+00:21:10,520 --> 00:21:12,880
+distribuídos, eu preciso de um
+
+590
+00:21:11,720 --> 00:21:14,720
+middleware, um middleware de
+
+591
+00:21:12,880 --> 00:21:16,720
+comunicação, um software que sirva de
+
+592
+00:21:14,720 --> 00:21:19,360
+intermediário entre os elementos
+
+593
+00:21:16,720 --> 00:21:20,920
+contidos nos outros, nas outras divisões
+
+594
+00:21:19,360 --> 00:21:22,840
+lógicas da arquitetura.
+
+595
+00:21:20,920 --> 00:21:24,280
+Então, representei o mi esse esse
+
+596
+00:21:22,840 --> 00:21:25,880
+middleware como um pacote, chamei de
+
+597
+00:21:24,280 --> 00:21:28,000
+middleware de comunicação.
+
+598
+00:21:25,880 --> 00:21:29,480
+E eu tenho um módulo de visão, um módulo
+
+599
+00:21:28,000 --> 00:21:31,560
+de gerenciamento e um módulo de
+
+600
+00:21:29,480 --> 00:21:32,920
+persistência. O módulo de visão contém
+
+601
+00:21:31,560 --> 00:21:35,080
+as classes de visão,
+
+602
+00:21:32,920 --> 00:21:38,040
+o módulo de gerenciamento contém as
+
+603
+00:21:35,080 --> 00:21:40,800
+classes de controle e de entidade, além
+
+604
+00:21:38,040 --> 00:21:42,600
+da de um pacote interno contendo as
+
+605
+00:21:40,800 --> 00:21:45,160
+classes repositório, e o módulo de
+
+606
+00:21:42,600 --> 00:21:46,720
+persistência contém as classes DAO.
+
+607
+00:21:45,160 --> 00:21:49,680
+O middleware de comunicação, ele é
+
+608
+00:21:46,720 --> 00:21:51,840
+responsável por fazer a comunicação
+
+609
+00:21:49,680 --> 00:21:55,080
+entre esses elementos,
+
+610
+00:21:51,840 --> 00:21:56,040
+esses esses componentes.
+
+611
+00:21:55,080 --> 00:21:57,880
+Bom,
+
+612
+00:21:56,040 --> 00:21:59,480
+ah, aqui nós temos um outro exemplo de
+
+613
+00:21:57,880 --> 00:22:01,520
+diagrama de pacotes representando uma
+
+614
+00:21:59,480 --> 00:22:02,520
+arquitetura de microserviços. No caso,
+
+615
+00:22:01,520 --> 00:22:04,360
+já não é um sistema de controle
+
+616
+00:22:02,520 --> 00:22:07,440
+bancário, é um sistema de visualização
+
+617
+00:22:04,360 --> 00:22:09,400
+de vi de vídeos. Então, na arquitetura
+
+618
+00:22:07,440 --> 00:22:10,680
+de microserviços, que já foi explicado
+
+619
+00:22:09,400 --> 00:22:12,160
+em outro vídeo,
+
+620
+00:22:10,680 --> 00:22:14,200
+cada
+
+621
+00:22:12,160 --> 00:22:17,400
+pequeno serviço vai ter uma
+
+622
+00:22:14,200 --> 00:22:20,600
+independência em relação aos outros.
+
+623
+00:22:17,400 --> 00:22:23,880
+Ah, além disso, eu preciso ter uma API
+
+624
+00:22:20,600 --> 00:22:25,480
+Gateway para interpretar as solicitações
+
+625
+00:22:23,880 --> 00:22:26,840
+dos clientes externos.
+
+626
+00:22:25,480 --> 00:22:28,440
+Aqui eu criei dois pacotes, um para
+
+627
+00:22:26,840 --> 00:22:31,120
+representar os clientes desktop e outros
+
+628
+00:22:28,440 --> 00:22:33,280
+para representar os clientes mobile.
+
+629
+00:22:31,120 --> 00:22:35,360
+Então, essa API Gateway, ela recebe
+
+630
+00:22:33,280 --> 00:22:37,920
+essas solicitações e quando for
+
+631
+00:22:35,360 --> 00:22:40,720
+necessário, ela repassa para o serviço
+
+632
+00:22:37,920 --> 00:22:42,440
+correspondente à solicitação.
+
+633
+00:22:40,720 --> 00:22:45,480
+Então, aqui eu estou representando um
+
+634
+00:22:42,440 --> 00:22:47,960
+sistema para visualização de vídeos, um
+
+635
+00:22:45,480 --> 00:22:49,760
+como o YouTube, por exemplo.
+
+636
+00:22:47,960 --> 00:22:51,840
+Então, eu criei um pacote para
+
+637
+00:22:49,760 --> 00:22:53,960
+representar cada uma cada um dos
+
+638
+00:22:51,840 --> 00:22:56,120
+serviços oferecidos. Então, eu tenho um
+
+639
+00:22:53,960 --> 00:22:58,080
+serviço para adição de vídeos,
+
+640
+00:22:56,120 --> 00:22:59,560
+um serviço para visualização de vídeos e
+
+641
+00:22:58,080 --> 00:23:02,200
+um serviço para pagamento de
+
+642
+00:22:59,560 --> 00:23:05,120
+visualizações.
+
+643
+00:23:02,200 --> 00:23:08,000
+Então, cada, ah, serviço, ele vai
+
+644
+00:23:05,120 --> 00:23:09,600
+implementar uma microarquitetura em
+
+645
+00:23:08,000 --> 00:23:11,200
+camada. Então, eu tenho um pacote
+
+646
+00:23:09,600 --> 00:23:13,640
+apresentação, um pacote controle, um
+
+647
+00:23:11,200 --> 00:23:16,040
+pacote negócio e um pacote persistência
+
+648
+00:23:13,640 --> 00:23:17,800
+para cada microserviço. Porém, no pacote
+
+649
+00:23:16,040 --> 00:23:19,800
+apresentação, só vai ter as visões
+
+650
+00:23:17,800 --> 00:23:21,360
+relacionadas àquele microserviço. O
+
+651
+00:23:19,800 --> 00:23:22,680
+pacote controle só vai ter as
+
+652
+00:23:21,360 --> 00:23:24,960
+controladoras necessárias àquele
+
+653
+00:23:22,680 --> 00:23:26,960
+microserviço. O pacote negócio só vai
+
+654
+00:23:24,960 --> 00:23:28,360
+ter as classes entidades necessárias
+
+655
+00:23:26,960 --> 00:23:30,800
+especificamente para para aquele
+
+656
+00:23:28,360 --> 00:23:32,880
+microserviço. E o pacote persistência só
+
+657
+00:23:30,800 --> 00:23:34,320
+vai ter as classes DAO necessárias
+
+658
+00:23:32,880 --> 00:23:37,120
+àquele microserviço.
+
+659
+00:23:34,320 --> 00:23:38,560
+Além disso, cada microserviço, na
+
+660
+00:23:37,120 --> 00:23:41,320
+arquitetura de microserviço, ele possui
+
+661
+00:23:38,560 --> 00:23:42,920
+um banco de dados próprio.
+
+662
+00:23:41,320 --> 00:23:45,400
+Então, aqui eu tenho um banco de dados
+
+663
+00:23:42,920 --> 00:23:46,920
+para cada um dos três microserviços aqui
+
+664
+00:23:45,400 --> 00:23:49,480
+representados.
+
+665
+00:23:46,920 --> 00:23:51,960
+Ah, vocês vão notar que
+
+666
+00:23:49,480 --> 00:23:54,720
+algumas informações se repetem.
+
+667
+00:23:51,960 --> 00:23:56,800
+Isso não está errado, faz parte da dessa
+
+668
+00:23:54,720 --> 00:23:59,280
+arquitetura. Eventualmente, deve haver
+
+669
+00:23:56,800 --> 00:24:00,640
+comunicação entre os pacotes para, ah,
+
+670
+00:23:59,280 --> 00:24:03,200
+entre os pacotes representando os
+
+671
+00:24:00,640 --> 00:24:04,640
+microserviços para atualizar essas
+
+672
+00:24:03,200 --> 00:24:07,040
+informações.
+
+673
+00:24:04,640 --> 00:24:09,160
+É o que se chama consistência eventual
+
+674
+00:24:07,040 --> 00:24:12,080
+nessa arquitetura. Isso é feito por meio
+
+675
+00:24:09,160 --> 00:24:14,840
+de solicitações à API Gateway pelos
+
+676
+00:24:12,080 --> 00:24:14,840
+microserviços.
+
+677
+00:24:15,480 --> 00:24:19,640
+Aqui eu tenho mais uma arquitetura,
+
+678
+00:24:17,960 --> 00:24:21,200
+que é a arquitetura hexagonal,
+
+679
+00:24:19,640 --> 00:24:24,040
+representando o sistema de controle de
+
+680
+00:24:21,200 --> 00:24:25,880
+bolsa de valores. Então, a arquitetura
+
+681
+00:24:24,040 --> 00:24:27,880
+hexagonal, ela tem um conceito
+
+682
+00:24:25,880 --> 00:24:30,800
+semelhante à arquitetura limpa. Ela
+
+683
+00:24:27,880 --> 00:24:34,440
+isola os elementos mais essenciais do
+
+684
+00:24:30,800 --> 00:24:36,080
+sistema num hexágono mais interno. Aqui
+
+685
+00:24:34,440 --> 00:24:38,160
+foi representado pelo pacote caso de
+
+686
+00:24:36,080 --> 00:24:40,040
+uso, contendo dentro dele o pacote de
+
+687
+00:24:38,160 --> 00:24:42,160
+entidades.
+
+688
+00:24:40,040 --> 00:24:44,680
+Então, ah,
+
+689
+00:24:42,160 --> 00:24:46,880
+no pacote de entidades estão contidas as
+
+690
+00:24:44,680 --> 00:24:49,400
+classes relacionadas
+
+691
+00:24:46,880 --> 00:24:53,200
+às entidades do sistema.
+
+692
+00:24:49,400 --> 00:24:55,560
+Como já falei, classe entidade, ah,
+
+693
+00:24:53,200 --> 00:24:58,520
+contém a lógica do negócio.
+
+694
+00:24:55,560 --> 00:25:00,600
+Ah, são classes relacionadas diretamente
+
+695
+00:24:58,520 --> 00:25:02,640
+ao domínio do problema. Muitas vezes
+
+696
+00:25:00,600 --> 00:25:04,680
+elas precisam ser classes persistentes.
+
+697
+00:25:02,640 --> 00:25:06,120
+Em geral, elas têm muitos objetos.
+
+698
+00:25:04,680 --> 00:25:08,960
+Elas representam os conceitos que
+
+699
+00:25:06,120 --> 00:25:12,240
+precisam ser trabalhados pelo sistema.
+
+700
+00:25:08,960 --> 00:25:15,720
+Ah, o pacote caso de uso, ele contém
+
+701
+00:25:12,240 --> 00:25:19,000
+ah, uma lógica mais, ah, referente à
+
+702
+00:25:15,720 --> 00:25:20,400
+aplicação. Parecido com o conceito da
+
+703
+00:25:19,000 --> 00:25:23,440
+arquitetura limpa que a gente acabou de
+
+704
+00:25:20,400 --> 00:25:25,320
+ver. Então, lá também tem uma série de,
+
+705
+00:25:23,440 --> 00:25:27,680
+ah, classes de caso de uso que
+
+706
+00:25:25,320 --> 00:25:31,080
+representam a lógica necessária para
+
+707
+00:25:27,680 --> 00:25:32,400
+cada funcionalidade do sistema.
+
+708
+00:25:31,080 --> 00:25:34,240
+Então, aqui nos casos de uso eu tenho
+
+709
+00:25:32,400 --> 00:25:36,680
+uma classe para cada funcionalidade
+
+710
+00:25:34,240 --> 00:25:38,400
+oferecida pelo sistema. Então, tem uma
+
+711
+00:25:36,680 --> 00:25:41,040
+funcionalidade para abrir uma conta,
+
+712
+00:25:38,400 --> 00:25:44,440
+para comprar ações, para vender ações,
+
+713
+00:25:41,040 --> 00:25:46,840
+para, ah, transferir valores, etc.
+
+714
+00:25:44,440 --> 00:25:46,840
+Ah.
+
+715
+00:25:47,080 --> 00:25:52,440
+E ainda, o arquitetura hexagonal,
+
+716
+00:25:50,840 --> 00:25:54,240
+ela, [roncando] em geral, é representada
+
+717
+00:25:52,440 --> 00:25:56,480
+com dois hexágonos.
+
+718
+00:25:54,240 --> 00:25:58,360
+E os hexágonos externos, eles se comuni,
+
+719
+00:25:56,480 --> 00:26:01,160
+são, se comunicam com o hexágono interno
+
+720
+00:25:58,360 --> 00:26:03,000
+por meio de portas de saída.
+
+721
+00:26:01,160 --> 00:26:04,800
+Então, ah,
+
+722
+00:26:03,000 --> 00:26:07,560
+portas, aliás, portas de saída e portas
+
+723
+00:26:04,800 --> 00:26:09,080
+de entrada. E por meio de adaptadores.
+
+724
+00:26:07,560 --> 00:26:11,000
+Então, nessa arquitetura, eu tenho um
+
+725
+00:26:09,080 --> 00:26:14,200
+pacote representando a interface web que
+
+726
+00:26:11,000 --> 00:26:16,680
+contém, ah, formulários e páginas web,
+
+727
+00:26:14,200 --> 00:26:19,160
+por meio das, dos quais os usuários
+
+728
+00:26:16,680 --> 00:26:20,520
+interagem com o sistema.
+
+729
+00:26:19,160 --> 00:26:22,800
+E eu tenho um pacote representando os
+
+730
+00:26:20,520 --> 00:26:24,840
+adaptadores de entrada, que contém
+
+731
+00:26:22,800 --> 00:26:27,320
+classe de visão e classe de controle,
+
+732
+00:26:24,840 --> 00:26:30,120
+que, ah, interpreta os eventos que
+
+733
+00:26:27,320 --> 00:26:31,120
+ocorrem nos formulários.
+
+734
+00:26:30,120 --> 00:26:33,520
+Ah,
+
+735
+00:26:31,120 --> 00:26:35,960
+eu tenho um pacote porta de entrada que
+
+736
+00:26:33,520 --> 00:26:38,200
+con, contém uma série de interfaces
+
+737
+00:26:35,960 --> 00:26:40,240
+lógicas para
+
+738
+00:26:38,200 --> 00:26:42,120
+que os adaptadores de entrada possam se
+
+739
+00:26:40,240 --> 00:26:43,600
+comunicar, enviar solicitações para os
+
+740
+00:26:42,120 --> 00:26:45,920
+casos de uso.
+
+741
+00:26:43,600 --> 00:26:49,920
+E eu tenho um pacote representando,
+
+742
+00:26:45,920 --> 00:26:51,640
+chamado porta de saída, que contém
+
+743
+00:26:49,920 --> 00:26:55,280
+que faz as, que, que contém os
+
+744
+00:26:51,640 --> 00:26:58,600
+repositórios necessários para ah gerir
+
+745
+00:26:55,280 --> 00:27:02,360
+as coleções de objetos ah produzidas
+
+746
+00:26:58,600 --> 00:27:03,600
+durante a execução dos casos de uso.
+
+747
+00:27:02,360 --> 00:27:04,880
+Finalmente, eu tenho o adaptador de
+
+748
+00:27:03,600 --> 00:27:06,600
+saída
+
+749
+00:27:04,880 --> 00:27:10,080
+que vai conter as classes de
+
+750
+00:27:06,600 --> 00:27:11,040
+persistência para persistir fisicamente
+
+751
+00:27:10,080 --> 00:27:13,720
+ah
+
+752
+00:27:11,040 --> 00:27:15,720
+os objetos geridos pelos repositórios e
+
+753
+00:27:13,720 --> 00:27:17,480
+eu tenho aqui um pacote externo que
+
+754
+00:27:15,720 --> 00:27:19,960
+representa o sistema gerenciador de
+
+755
+00:27:17,480 --> 00:27:23,160
+banco de dados com a qual as classes
+
+756
+00:27:19,960 --> 00:27:23,160
+irão se comunicar.
+
+757
+00:27:23,600 --> 00:27:29,680
+Bom, e nós terminamos mais essa aula. Eu
+
+758
+00:27:25,680 --> 00:27:31,360
+espero que vocês tenham gostado desta
+
+759
+00:27:29,680 --> 00:27:34,840
+apresentação.
+
+760
+00:27:31,360 --> 00:27:38,200
+Ah espero que ela tenha sido útil.
+
+761
+00:27:34,840 --> 00:27:41,360
+Eu agradeço a atenção de todos. Nós nos
+
+762
+00:27:38,200 --> 00:27:41,360
+vemos na próxima aula.
+

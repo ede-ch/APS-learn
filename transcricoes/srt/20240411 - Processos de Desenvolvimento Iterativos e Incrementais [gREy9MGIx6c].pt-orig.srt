@@ -1,0 +1,2584 @@
+1
+00:00:05,560 --> 00:00:09,880
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,640 --> 00:00:12,320
+de software com ênfase a IML Eu sou
+
+3
+00:00:09,880 --> 00:00:14,280
+professor julianes getes e eu já atuo na
+
+4
+00:00:12,320 --> 00:00:16,279
+área de modelagem de software há vários
+
+5
+00:00:14,280 --> 00:00:18,520
+anos eu tenho quatro livros publicado
+
+6
+00:00:16,279 --> 00:00:20,039
+sobre o assunto eu já ministrei diversas
+
+7
+00:00:18,520 --> 00:00:21,480
+palestras e cursos técnicos sobre
+
+8
+00:00:20,039 --> 00:00:24,920
+modelagem de software utilizando a
+
+9
+00:00:21,480 --> 00:00:27,119
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:24,920 --> 00:00:29,400
+continuidade ao tema de processos de
+
+11
+00:00:27,119 --> 00:00:34,239
+desenvolvimento de software dessa vez
+
+12
+00:00:29,400 --> 00:00:34,239
+abord os processos iterativos E
+
+13
+00:00:35,719 --> 00:00:38,920
+incrementais então vamos dar início a
+
+14
+00:00:37,920 --> 00:00:41,079
+nossa
+
+15
+00:00:38,920 --> 00:00:44,320
+aula então
+
+16
+00:00:41,079 --> 00:00:47,879
+ah os processos iterativos e
+
+17
+00:00:44,320 --> 00:00:50,879
+incrementais eles se se caracterizam por
+
+18
+00:00:47,879 --> 00:00:53,000
+serem compostos de por diversos ciclos
+
+19
+00:00:50,879 --> 00:00:55,719
+de
+
+20
+00:00:53,000 --> 00:00:57,239
+desenvolvimento diferente dos processos
+
+21
+00:00:55,719 --> 00:01:00,280
+prescritivos
+
+22
+00:00:57,239 --> 00:01:03,320
+tradicionais em que havia um único ciclo
+
+23
+00:01:00,280 --> 00:01:05,840
+de desenvolvimento e que cada etapa
+
+24
+00:01:03,320 --> 00:01:08,759
+precisava ser totalmente concluída para
+
+25
+00:01:05,840 --> 00:01:12,400
+se passar para a etapa seguinte e nos
+
+26
+00:01:08,759 --> 00:01:14,159
+quais o o produto o software só era
+
+27
+00:01:12,400 --> 00:01:18,600
+entregue quando todo o ciclo fosse
+
+28
+00:01:14,159 --> 00:01:21,320
+desenvolvido nessa abordagem existem
+
+29
+00:01:18,600 --> 00:01:24,520
+diversos ciclos de desenvolvimento por
+
+30
+00:01:21,320 --> 00:01:26,479
+isso ela é chamada de iterativa por
+
+31
+00:01:24,520 --> 00:01:28,920
+possui várias iterações
+
+32
+00:01:26,479 --> 00:01:33,119
+e em cada
+
+33
+00:01:28,920 --> 00:01:36,880
+ciclo algum valor alguma característica
+
+34
+00:01:33,119 --> 00:01:39,720
+alguma funcionalidade algum artefato é
+
+35
+00:01:36,880 --> 00:01:43,680
+acrescentado ao produto em em
+
+36
+00:01:39,720 --> 00:01:47,399
+desenvolvimento então a cada ciclo é
+
+37
+00:01:43,680 --> 00:01:50,600
+adicionado algum recurso ao software por
+
+38
+00:01:47,399 --> 00:01:53,600
+isso ele essa abordagem é chamada de
+
+39
+00:01:50,600 --> 00:01:53,600
+incremental
+
+40
+00:01:53,920 --> 00:02:00,320
+eh então como eu falei
+
+41
+00:01:56,399 --> 00:02:03,079
+a os processos iterativos incrementais
+
+42
+00:02:00,320 --> 00:02:05,920
+eles são desenvolvidos em vários Passos
+
+43
+00:02:03,079 --> 00:02:07,959
+similares ou vários ciclos similares por
+
+44
+00:02:05,920 --> 00:02:12,840
+isso eles são chamados de
+
+45
+00:02:07,959 --> 00:02:15,599
+iterativos e em cada ciclo o sistema
+
+46
+00:02:12,840 --> 00:02:18,239
+ganha novas funcionalidades por isso ele
+
+47
+00:02:15,599 --> 00:02:20,599
+é chamado de incremental eventualmente
+
+48
+00:02:18,239 --> 00:02:23,000
+ele não ganha novas funcionalidades mas
+
+49
+00:02:20,599 --> 00:02:27,000
+as funcionalidades elas são melhoradas
+
+50
+00:02:23,000 --> 00:02:30,360
+são refaturar ou novos artefatos são
+
+51
+00:02:27,000 --> 00:02:33,840
+produzidos como esp aplicações
+
+52
+00:02:30,360 --> 00:02:36,239
+requisitos modelos de software H casos
+
+53
+00:02:33,840 --> 00:02:40,519
+de teste esse tipo de coisa
+
+54
+00:02:36,239 --> 00:02:43,040
+Ah essa abordagem incentiva mais a
+
+55
+00:02:40,519 --> 00:02:44,920
+participação das partes interessadas uma
+
+56
+00:02:43,040 --> 00:02:47,000
+parte interessada é qualquer pessoa que
+
+57
+00:02:44,920 --> 00:02:50,519
+tenha interesse no desenvolvimento do
+
+58
+00:02:47,000 --> 00:02:53,319
+software e isso diminui a possibilidade
+
+59
+00:02:50,519 --> 00:02:57,560
+de erros nos requisitos como
+
+60
+00:02:53,319 --> 00:03:00,000
+interpretações erradas eh ambiguidades
+
+61
+00:02:57,560 --> 00:03:04,959
+conflitos e outras anomalias que que
+
+62
+00:03:00,000 --> 00:03:04,959
+pode ocorrer nos requisitos de software
+
+63
+00:03:05,120 --> 00:03:12,519
+Ah então nessa abordagem o o processo de
+
+64
+00:03:09,840 --> 00:03:16,159
+desenvolvimento ele é dividido em vários
+
+65
+00:03:12,519 --> 00:03:19,200
+ciclos e a cada ciclo se considera um
+
+66
+00:03:16,159 --> 00:03:23,120
+conjunto de requisitos esses requisitos
+
+67
+00:03:19,200 --> 00:03:26,200
+eles são agrupados por ordem de
+
+68
+00:03:23,120 --> 00:03:29,120
+priorização considerando a importância
+
+69
+00:03:26,200 --> 00:03:32,360
+para o cliente e o risco que eles
+
+70
+00:03:29,120 --> 00:03:36,280
+carregam em termos de complexidade que
+
+71
+00:03:32,360 --> 00:03:40,599
+pode ser subestimada em termos de
+
+72
+00:03:36,280 --> 00:03:44,879
+requisitos que podem sofrer mudanças bom
+
+73
+00:03:40,599 --> 00:03:48,640
+Ah então a cada ciclo um novo conjunto
+
+74
+00:03:44,879 --> 00:03:51,560
+de requisitos ele é considerado e ao
+
+75
+00:03:48,640 --> 00:03:54,319
+final de cada um desses pequenos ciclos
+
+76
+00:03:51,560 --> 00:03:58,040
+é produzido um novo incremento para o
+
+77
+00:03:54,319 --> 00:04:01,040
+sistema contendo extensões
+
+78
+00:03:58,040 --> 00:04:05,720
+refinamentos novas novas funcionalidades
+
+79
+00:04:01,040 --> 00:04:09,439
+ou novos Artefatos em relação ao sistema
+
+80
+00:04:05,720 --> 00:04:11,799
+anterior essa abordagem ela somente é
+
+81
+00:04:09,439 --> 00:04:14,920
+viável se realmente for possível dividir
+
+82
+00:04:11,799 --> 00:04:17,320
+os requisitos em diversos grupos e
+
+83
+00:04:14,920 --> 00:04:19,919
+alocar cada um desses grupos H um
+
+84
+00:04:17,320 --> 00:04:22,639
+determinado ciclo de desenvolvimento
+
+85
+00:04:19,919 --> 00:04:24,919
+eventualmente isso pode não ser possível
+
+86
+00:04:22,639 --> 00:04:27,160
+em situações em que os requisitos eles
+
+87
+00:04:24,919 --> 00:04:31,479
+possuem muitas interdependências entre
+
+88
+00:04:27,160 --> 00:04:35,080
+si por exemplo bom os requisitos eles
+
+89
+00:04:31,479 --> 00:04:36,720
+são alocados como já foi falado em
+
+90
+00:04:35,080 --> 00:04:39,440
+função da sua
+
+91
+00:04:36,720 --> 00:04:43,759
+prioridade com relação à importância
+
+92
+00:04:39,440 --> 00:04:47,280
+para o cliente e em função do risco que
+
+93
+00:04:43,759 --> 00:04:50,919
+está agregado a eles em termos de
+
+94
+00:04:47,280 --> 00:04:53,680
+complexidade ou instabilidade em termos
+
+95
+00:04:50,919 --> 00:04:55,800
+que eles podem sofrer muitas mudanças
+
+96
+00:04:53,680 --> 00:04:55,800
+Por
+
+97
+00:04:56,080 --> 00:05:00,320
+exemplo agora nós vamos falar um
+
+98
+00:04:58,160 --> 00:05:04,080
+pouquinho sobre processo Unificado ou
+
+99
+00:05:00,320 --> 00:05:07,160
+unified process que é um dos melhores
+
+100
+00:05:04,080 --> 00:05:10,320
+exemplos de processo iterativo e
+
+101
+00:05:07,160 --> 00:05:13,560
+incremental esse processo ele foi criado
+
+102
+00:05:10,320 --> 00:05:17,000
+em conjunto com o ML ele possui quatro
+
+103
+00:05:13,560 --> 00:05:18,600
+fases a fase de concepção elaboração
+
+104
+00:05:17,000 --> 00:05:21,560
+construção e
+
+105
+00:05:18,600 --> 00:05:24,759
+transição cada uma dessas fases possui
+
+106
+00:05:21,560 --> 00:05:27,840
+diversos ciclos o exceção da fase de
+
+107
+00:05:24,759 --> 00:05:31,440
+concepção que ela pode ser concluída em
+
+108
+00:05:27,840 --> 00:05:34,319
+um ciclo só mas na impede que ela seja
+
+109
+00:05:31,440 --> 00:05:38,759
+dividida em mais de um ciclo
+
+110
+00:05:34,319 --> 00:05:41,600
+ah a fase de concepção ela é responsável
+
+111
+00:05:38,759 --> 00:05:44,800
+por identificar os requisitos de negócio
+
+112
+00:05:41,600 --> 00:05:47,960
+e por determinar a viabilidade do
+
+113
+00:05:44,800 --> 00:05:49,960
+desenvolvimento do software se realmente
+
+114
+00:05:47,960 --> 00:05:51,880
+vale a pena desenvolver o software
+
+115
+00:05:49,960 --> 00:05:55,600
+considerando as restrições
+
+116
+00:05:51,880 --> 00:05:58,759
+orçamentárias de cronograma de expertise
+
+117
+00:05:55,600 --> 00:06:01,639
+da equipe de recurso de hardware e de
+
+118
+00:05:58,759 --> 00:06:01,639
+software
+
+119
+00:06:02,240 --> 00:06:07,599
+etc já a fase de elaboração é
+
+120
+00:06:05,639 --> 00:06:11,360
+provavelmente a fase mais importante do
+
+121
+00:06:07,599 --> 00:06:13,599
+processo Unificado onde os requisitos eh
+
+122
+00:06:11,360 --> 00:06:15,120
+mais arriscados e mais importantes são
+
+123
+00:06:13,599 --> 00:06:18,639
+desenvolvidos
+
+124
+00:06:15,120 --> 00:06:21,560
+e onde grande parte da complexidade do
+
+125
+00:06:18,639 --> 00:06:24,039
+software é resolvida a fase de
+
+126
+00:06:21,560 --> 00:06:28,560
+construção embora muitas vezes tenha
+
+127
+00:06:24,039 --> 00:06:30,800
+mais ciclos e se desenvolva mais código
+
+128
+00:06:28,560 --> 00:06:35,880
+ela
+
+129
+00:06:30,800 --> 00:06:38,639
+requisitos de dificuldade Média a fácil
+
+130
+00:06:35,880 --> 00:06:43,560
+então ela é mais uma fácil uma fase de
+
+131
+00:06:38,639 --> 00:06:47,000
+trabalho do que uma fase difícil já a
+
+132
+00:06:43,560 --> 00:06:51,080
+fase de transição é uma fase em que o
+
+133
+00:06:47,000 --> 00:06:55,919
+software ele é basicamente implantado no
+
+134
+00:06:51,080 --> 00:07:00,120
+cliente ela ainda vai ter alguma análise
+
+135
+00:06:55,919 --> 00:07:03,560
+projeto e alguma implementação mas em
+
+136
+00:07:00,120 --> 00:07:06,039
+menor grau É nessa fase que o software
+
+137
+00:07:03,560 --> 00:07:07,840
+costuma ser realmente o software
+
+138
+00:07:06,039 --> 00:07:10,639
+finalizado costuma realmente ser
+
+139
+00:07:07,840 --> 00:07:13,120
+implantado no cliente são feitos
+
+140
+00:07:10,639 --> 00:07:17,960
+Treinamentos e conversões de
+
+141
+00:07:13,120 --> 00:07:19,199
+dados bom em cada fase são executadas
+
+142
+00:07:17,960 --> 00:07:21,879
+diversas
+
+143
+00:07:19,199 --> 00:07:24,160
+disciplinas as disciplinas mais comuns
+
+144
+00:07:21,879 --> 00:07:27,360
+são modelagem de negócio requisitos
+
+145
+00:07:24,160 --> 00:07:29,800
+análise e projeto implementação teste
+
+146
+00:07:27,360 --> 00:07:31,879
+implantação gerenciamento e configura
+
+147
+00:07:29,800 --> 00:07:35,120
+mudança gerenciamento de projeto e
+
+148
+00:07:31,879 --> 00:07:37,840
+ambiente em cada uma dessas fases essas
+
+149
+00:07:35,120 --> 00:07:41,000
+disciplinas são executadas em maior ou
+
+150
+00:07:37,840 --> 00:07:43,440
+menor grau em alguns casos elas não ser
+
+151
+00:07:41,000 --> 00:07:46,599
+não chegam a ser
+
+152
+00:07:43,440 --> 00:07:49,440
+executadas bom então pode-se perceber
+
+153
+00:07:46,599 --> 00:07:51,599
+que na fase de concepção há uma ênfase
+
+154
+00:07:49,440 --> 00:07:54,919
+muito forte nas disciplinas de modelagem
+
+155
+00:07:51,599 --> 00:07:57,680
+de negócio e de requisitos já começa a
+
+156
+00:07:54,919 --> 00:08:01,400
+haver alguma análise projeto começa a
+
+157
+00:07:57,680 --> 00:08:05,080
+ter um pouquinho de entação quase nada
+
+158
+00:08:01,400 --> 00:08:07,919
+algum teste não há nenhuma implantação
+
+159
+00:08:05,080 --> 00:08:10,440
+Ah há um pouco de gerenciamento de
+
+160
+00:08:07,919 --> 00:08:12,680
+configuração e mudança onde começa a
+
+161
+00:08:10,440 --> 00:08:15,479
+surgir as primeiras versões do software
+
+162
+00:08:12,680 --> 00:08:18,319
+mas bem Inicial há o gerenciamento do
+
+163
+00:08:15,479 --> 00:08:22,400
+projeto que ele é constante durante todo
+
+164
+00:08:18,319 --> 00:08:25,479
+o processo Unificado o gerenciamento de
+
+165
+00:08:22,400 --> 00:08:28,879
+projeto ele tenta garantir que os ciclos
+
+166
+00:08:25,479 --> 00:08:33,760
+sejam alocados corretamente que o
+
+167
+00:08:28,879 --> 00:08:36,279
+processo Siga os pasos siga o Mantenha o
+
+168
+00:08:33,760 --> 00:08:39,159
+orçamento que o software desenvolvido eh
+
+169
+00:08:36,279 --> 00:08:40,760
+tenha qualidade eh a feito é feito um
+
+170
+00:08:39,159 --> 00:08:43,240
+gerenciamento de riscos esse tipo de
+
+171
+00:08:40,760 --> 00:08:45,640
+coisa e o ambiente são feitas as
+
+172
+00:08:43,240 --> 00:08:49,680
+configurações necessárias para que a
+
+173
+00:08:45,640 --> 00:08:52,440
+equipe consiga eh ter um bom trabalho de
+
+174
+00:08:49,680 --> 00:08:55,519
+desenvolvimento bom durante a concepção
+
+175
+00:08:52,440 --> 00:08:57,480
+Como já foi falado eh é feito um estudo
+
+176
+00:08:55,519 --> 00:08:59,640
+de viabilidade se vale a pena
+
+177
+00:08:57,480 --> 00:09:03,839
+desenvolver o software dentro da das
+
+178
+00:08:59,640 --> 00:09:06,760
+restrições H impostas àquele projeto
+
+179
+00:09:03,839 --> 00:09:10,720
+então basicamente A modelagem de negócio
+
+180
+00:09:06,760 --> 00:09:13,720
+ela tenta entender as características da
+
+181
+00:09:10,720 --> 00:09:17,839
+organização a que o software se destina
+
+182
+00:09:13,720 --> 00:09:22,800
+H tenta compreender o processo
+
+183
+00:09:17,839 --> 00:09:25,720
+eh que o software irá auxiliar e tenta
+
+184
+00:09:22,800 --> 00:09:28,480
+identificar a os requisitos de negócio
+
+185
+00:09:25,720 --> 00:09:32,160
+que basicamente justificam o
+
+186
+00:09:28,480 --> 00:09:36,000
+desenvolvimento do software em termos de
+
+187
+00:09:32,160 --> 00:09:40,320
+lucro vantagens que o software trará trá
+
+188
+00:09:36,000 --> 00:09:41,560
+hum trará para empresa ou ã prejuízos
+
+189
+00:09:40,320 --> 00:09:43,920
+que serão
+
+190
+00:09:41,560 --> 00:09:46,360
+evitados eventualmente a empresa é
+
+191
+00:09:43,920 --> 00:09:48,160
+obrigada a desenvolver um software caso
+
+192
+00:09:46,360 --> 00:09:50,480
+contrário será multada por
+
+193
+00:09:48,160 --> 00:09:53,440
+exemplo então basicamente a fase de
+
+194
+00:09:50,480 --> 00:09:55,920
+concepção ela estabelece a viabilidade e
+
+195
+00:09:53,440 --> 00:09:58,519
+as justificativas para desenvolver o
+
+196
+00:09:55,920 --> 00:10:00,959
+software a fase requisitos ela
+
+197
+00:09:58,519 --> 00:10:03,120
+corresponde principalmente a elicitação
+
+198
+00:10:00,959 --> 00:10:05,560
+de requisitos que aqui é muito forte na
+
+199
+00:10:03,120 --> 00:10:07,600
+concepção uma vez que os requisitos eles
+
+200
+00:10:05,560 --> 00:10:10,760
+têm que ser descobertos de maneira
+
+201
+00:10:07,600 --> 00:10:12,640
+abrangente nessa fase para tentarse
+
+202
+00:10:10,760 --> 00:10:15,600
+determinar a
+
+203
+00:10:12,640 --> 00:10:17,839
+complexidade o escopo do software e a
+
+204
+00:10:15,600 --> 00:10:21,279
+complexidade de maneira geral dos
+
+205
+00:10:17,839 --> 00:10:23,160
+requisitos é feit uma uma análise e
+
+206
+00:10:21,279 --> 00:10:25,279
+projeto já começa a ha ver uma análise e
+
+207
+00:10:23,160 --> 00:10:28,399
+projeto os requisitos considerados mais
+
+208
+00:10:25,279 --> 00:10:32,959
+arriscados são detalhados com mais
+
+209
+00:10:28,399 --> 00:10:35,000
+profundidade Ah para auxiliar na
+
+210
+00:10:32,959 --> 00:10:37,440
+definição da
+
+211
+00:10:35,000 --> 00:10:41,480
+viabilidade alguma pequena implementação
+
+212
+00:10:37,440 --> 00:10:43,920
+pode ser feita alguns poucos testes e
+
+213
+00:10:41,480 --> 00:10:47,600
+algum e um pouco de gerenciamento de
+
+214
+00:10:43,920 --> 00:10:49,760
+configuração e mudança em termos de
+
+215
+00:10:47,600 --> 00:10:53,279
+versões que começam a ser desenvolvidas
+
+216
+00:10:49,760 --> 00:10:55,720
+por exemplo bom Como foi falado na
+
+217
+00:10:53,279 --> 00:10:58,040
+elaboração se enfocam os requisitos
+
+218
+00:10:55,720 --> 00:10:59,959
+considerados mais arriscados e mais
+
+219
+00:10:58,040 --> 00:11:01,639
+importantes pro cliente
+
+220
+00:10:59,959 --> 00:11:03,480
+então podee perceber que ainda há
+
+221
+00:11:01,639 --> 00:11:06,839
+bastante modelagem de negócio embora ela
+
+222
+00:11:03,480 --> 00:11:09,279
+vá diminuindo ainda há muito
+
+223
+00:11:06,839 --> 00:11:11,880
+levantamento de requisitos embora eles
+
+224
+00:11:09,279 --> 00:11:16,240
+também diminuam um pouco ao longo dos
+
+225
+00:11:11,880 --> 00:11:18,760
+ciclos há muita análise e projeto de
+
+226
+00:11:16,240 --> 00:11:21,560
+software há muito há muito engenharia de
+
+227
+00:11:18,760 --> 00:11:23,519
+requisitos e muito projeto uma vez que
+
+228
+00:11:21,560 --> 00:11:25,120
+esses são os requisitos mais importantes
+
+229
+00:11:23,519 --> 00:11:26,360
+eles têm que ser muito bem analisados e
+
+230
+00:11:25,120 --> 00:11:29,959
+muito bem
+
+231
+00:11:26,360 --> 00:11:31,720
+projetados há muita implementação
+
+232
+00:11:29,959 --> 00:11:34,079
+Não tanto quanto na fase de construção
+
+233
+00:11:31,720 --> 00:11:36,519
+mas essa implementação mais importante e
+
+234
+00:11:34,079 --> 00:11:39,279
+mais arriscada aqui nós estamos
+
+235
+00:11:36,519 --> 00:11:41,360
+desenvolvendo os requisitos mais
+
+236
+00:11:39,279 --> 00:11:44,079
+importantes e mais
+
+237
+00:11:41,360 --> 00:11:46,600
+complexos já há alguma implantação uma
+
+238
+00:11:44,079 --> 00:11:48,279
+vez que esse é um processo incremental
+
+239
+00:11:46,600 --> 00:11:49,920
+já algumas funcionalidades são
+
+240
+00:11:48,279 --> 00:11:52,519
+implantadas no cliente ele já pode
+
+241
+00:11:49,920 --> 00:11:54,399
+começar a trabalhar com o software uma
+
+242
+00:11:52,519 --> 00:11:55,440
+vez que os requisitos mais importantes
+
+243
+00:11:54,399 --> 00:12:02,000
+estão sendo
+
+244
+00:11:55,440 --> 00:12:03,480
+desenvolvidos já começa a a haver H
+
+245
+00:12:02,000 --> 00:12:06,200
+também alguns
+
+246
+00:12:03,480 --> 00:12:10,480
+testes o gerenciamento de configuração e
+
+247
+00:12:06,200 --> 00:12:12,399
+mudança ele aumenta o gerenciamento de
+
+248
+00:12:10,480 --> 00:12:15,480
+projeto é constante em todas as fases e
+
+249
+00:12:12,399 --> 00:12:17,760
+o ambiente também na fase de construção
+
+250
+00:12:15,480 --> 00:12:22,519
+Como já foi falado se identificam os
+
+251
+00:12:17,760 --> 00:12:25,480
+requisitos ã de nível médio e fácil
+
+252
+00:12:22,519 --> 00:12:27,720
+ã se implementa os requisitos de nível
+
+253
+00:12:25,480 --> 00:12:30,199
+médio e fácil então A modelagem de
+
+254
+00:12:27,720 --> 00:12:32,600
+negócio já é bem menor uma vez que os
+
+255
+00:12:30,199 --> 00:12:35,519
+requisitos Eles já foram quase todos
+
+256
+00:12:32,600 --> 00:12:38,399
+definidos ah a elicitação de requisitos
+
+257
+00:12:35,519 --> 00:12:41,480
+diminui bastante embora sigue existindo
+
+258
+00:12:38,399 --> 00:12:44,320
+A análise de projeto ela diminui um
+
+259
+00:12:41,480 --> 00:12:49,880
+pouco também mas ela ainda é importante
+
+260
+00:12:44,320 --> 00:12:52,399
+a implementação é muito alta nessa fase
+
+261
+00:12:49,880 --> 00:12:56,880
+mas como eu já falei é mais uma fase de
+
+262
+00:12:52,399 --> 00:12:59,199
+trabalho do que uma fase eh difícil
+
+263
+00:12:56,880 --> 00:13:01,360
+porque os requisitos Eles já não TM
+
+264
+00:12:59,199 --> 00:13:04,600
+normalmente uma grande
+
+265
+00:13:01,360 --> 00:13:07,480
+complexidade os testes aumentam e a
+
+266
+00:13:04,600 --> 00:13:09,160
+implantação se torna bem maior muito
+
+267
+00:13:07,480 --> 00:13:10,639
+Muitas mais funcionalidades são
+
+268
+00:13:09,160 --> 00:13:13,079
+implantadas no cliente
+
+269
+00:13:10,639 --> 00:13:14,920
+Ah o gerenciamento de configuração e
+
+270
+00:13:13,079 --> 00:13:18,000
+mudança aumenta uma vez que várias
+
+271
+00:13:14,920 --> 00:13:20,240
+versões estão estão sendo
+
+272
+00:13:18,000 --> 00:13:23,519
+desenvolvidas gerenciamento de projeto e
+
+273
+00:13:20,240 --> 00:13:26,199
+ambiente é constante na transição quase
+
+274
+00:13:23,519 --> 00:13:28,560
+não há mais modelagem de negócio quase
+
+275
+00:13:26,199 --> 00:13:31,399
+não há mais elicitação de requisitos
+
+276
+00:13:28,560 --> 00:13:34,639
+análise de projeto também está quase
+
+277
+00:13:31,399 --> 00:13:37,120
+finalizada há ainda alguma implementação
+
+278
+00:13:34,639 --> 00:13:40,120
+referente principalmente a algumas
+
+279
+00:13:37,120 --> 00:13:42,880
+pequenas adaptações que foram eh
+
+280
+00:13:40,120 --> 00:13:44,680
+identificadas pelo cliente os testes
+
+281
+00:13:42,880 --> 00:13:47,360
+também diminuem bastante mas a
+
+282
+00:13:44,680 --> 00:13:50,120
+implementação a implantação é bastante
+
+283
+00:13:47,360 --> 00:13:52,120
+grande ah essa
+
+284
+00:13:50,120 --> 00:13:54,120
+implementação envolve também as
+
+285
+00:13:52,120 --> 00:13:57,199
+conversões
+
+286
+00:13:54,120 --> 00:13:59,839
+há ainda bastante gerenciamento de
+
+287
+00:13:57,199 --> 00:14:04,360
+configuração e mudança bastante
+
+288
+00:13:59,839 --> 00:14:04,360
+gerenciamento de projeto e o ambiente é
+
+289
+00:14:05,000 --> 00:14:10,160
+constante bom então falar um pouquinho
+
+290
+00:14:07,880 --> 00:14:11,399
+mais sobre processo Unificado ele é
+
+291
+00:14:10,160 --> 00:14:15,800
+iterativo
+
+292
+00:14:11,399 --> 00:14:20,240
+incremental ele é fortemente focado em
+
+293
+00:14:15,800 --> 00:14:25,560
+riscos ele é dirigido por caso de uso e
+
+294
+00:14:20,240 --> 00:14:29,440
+ele é fortemente centrado na arquitetura
+
+295
+00:14:25,560 --> 00:14:32,000
+Ah então como foi falado ele dirigido
+
+296
+00:14:29,440 --> 00:14:34,519
+por caso de uso Isso significa que os
+
+297
+00:14:32,000 --> 00:14:37,720
+casos de uso eles devem definir todas as
+
+298
+00:14:34,519 --> 00:14:40,160
+funcionalidades do software Como já foi
+
+299
+00:14:37,720 --> 00:14:44,079
+demonstrado em outros vídeos os casos de
+
+300
+00:14:40,160 --> 00:14:47,360
+uso identificam requisitos funcionais do
+
+301
+00:14:44,079 --> 00:14:50,120
+software eh os casos de uso
+
+302
+00:14:47,360 --> 00:14:52,079
+identificam os requisitos e quem pode
+
+303
+00:14:50,120 --> 00:14:56,040
+utilizá-los os
+
+304
+00:14:52,079 --> 00:14:58,880
+atores eh os casos de uso eles auxiliam
+
+305
+00:14:56,040 --> 00:15:01,560
+na definição e validação da arquitetura
+
+306
+00:14:58,880 --> 00:15:04,560
+do do sistema que é extremamente
+
+307
+00:15:01,560 --> 00:15:06,519
+importante a arquitetura ela é a
+
+308
+00:15:04,560 --> 00:15:10,079
+estrutura do software o esqueleto do
+
+309
+00:15:06,519 --> 00:15:12,440
+software e ela é pouco passível à
+
+310
+00:15:10,079 --> 00:15:13,800
+mudança Então ela tem que ser feita com
+
+311
+00:15:12,440 --> 00:15:17,399
+muita seriedade
+
+312
+00:15:13,800 --> 00:15:20,880
+ah mudanças na arquitetura pode afetar
+
+313
+00:15:17,399 --> 00:15:23,079
+muito o projeto então deve-se evitar
+
+314
+00:15:20,880 --> 00:15:25,240
+mudanças por isso que a decisão da
+
+315
+00:15:23,079 --> 00:15:27,560
+arquitetura é muito
+
+316
+00:15:25,240 --> 00:15:29,839
+importante os casos de uso também
+
+317
+00:15:27,560 --> 00:15:32,759
+auxiliam no planejamento da as diversas
+
+318
+00:15:29,839 --> 00:15:36,160
+iterações e na criação dos casos de
+
+319
+00:15:32,759 --> 00:15:39,800
+teste E além disso eles servem de base
+
+320
+00:15:36,160 --> 00:15:43,240
+para documentação do software
+
+321
+00:15:39,800 --> 00:15:45,279
+eh o processo Unificado ele é centrado
+
+322
+00:15:43,240 --> 00:15:47,120
+na arquitetura como eu falei a
+
+323
+00:15:45,279 --> 00:15:49,680
+arquitetura é algo extremamente
+
+324
+00:15:47,120 --> 00:15:51,279
+importante para um projeto de software
+
+325
+00:15:49,680 --> 00:15:55,360
+então
+
+326
+00:15:51,279 --> 00:15:57,920
+ah o processo Unificado ele enfatiza o
+
+327
+00:15:55,360 --> 00:16:01,480
+desenvolvimento de uma arquitetura
+
+328
+00:15:57,920 --> 00:16:04,920
+sólida uma arquitetura bem consolidada e
+
+329
+00:16:01,480 --> 00:16:08,160
+que atenda aos requisitos não funcionais
+
+330
+00:16:04,920 --> 00:16:12,880
+Ah e a medida que os casos de uso eles
+
+331
+00:16:08,160 --> 00:16:16,759
+vão sendo identificados e detalhados e
+
+332
+00:16:12,880 --> 00:16:19,480
+implementados eles vão sendo integrados
+
+333
+00:16:16,759 --> 00:16:20,600
+incrementalmente ao longo dos ciclos na
+
+334
+00:16:19,480 --> 00:16:23,560
+arquitetura
+
+335
+00:16:20,600 --> 00:16:25,800
+Ah esse em geral esses casos de uso eles
+
+336
+00:16:23,560 --> 00:16:27,600
+são inseridos dentro de componentes
+
+337
+00:16:25,800 --> 00:16:31,399
+módulos ou pacotes que estão
+
+338
+00:16:27,600 --> 00:16:35,920
+distribuídos né essa arquitetura
+
+339
+00:16:31,399 --> 00:16:37,759
+eh então a cada iteração se incorpora a
+
+340
+00:16:35,920 --> 00:16:38,759
+arquitetura os as funcionalidades que
+
+341
+00:16:37,759 --> 00:16:43,120
+foram
+
+342
+00:16:38,759 --> 00:16:47,000
+eh identificadas com a análise e
+
+343
+00:16:43,120 --> 00:16:49,959
+implementadas ao longo dos ciclos
+
+344
+00:16:47,000 --> 00:16:53,079
+ah os casos de uso eles são priorizados
+
+345
+00:16:49,959 --> 00:16:56,480
+de tal maneira que os mais críticos
+
+346
+00:16:53,079 --> 00:16:59,839
+arriscados ou complexos sejam enfocados
+
+347
+00:16:56,480 --> 00:17:02,120
+nos primeiros ciclos então aqui se
+
+348
+00:16:59,839 --> 00:17:05,640
+aplicam técnicas de priorização como a
+
+349
+00:17:02,120 --> 00:17:09,520
+Moscou por exemplo que identificam os
+
+350
+00:17:05,640 --> 00:17:11,799
+requisitos que precisam ser eh
+
+351
+00:17:09,520 --> 00:17:14,600
+desenvolvidos ou seja os requisitos que
+
+352
+00:17:11,799 --> 00:17:17,679
+são essenciais sem eles o software não é
+
+353
+00:17:14,600 --> 00:17:17,679
+útil para o cliente
+
+354
+00:17:18,199 --> 00:17:24,880
+Ah então com isso eu tenho o mínimo
+
+355
+00:17:22,319 --> 00:17:26,880
+produto viável uma vez que eu sei quais
+
+356
+00:17:24,880 --> 00:17:29,000
+são os requisitos essenciais eu sei que
+
+357
+00:17:26,880 --> 00:17:31,240
+são esses requisitos precisam ser des
+
+358
+00:17:29,000 --> 00:17:33,919
+envolvidos primeiro e precisam ser
+
+359
+00:17:31,240 --> 00:17:38,600
+implementados Obrigatoriamente senão o
+
+360
+00:17:33,919 --> 00:17:39,799
+software não será útil também eh em
+
+361
+00:17:38,600 --> 00:17:44,480
+seguida
+
+362
+00:17:39,799 --> 00:17:48,120
+se identificam os requisitos desejáveis
+
+363
+00:17:44,480 --> 00:17:51,559
+que são requisitos que agregam valor mas
+
+364
+00:17:48,120 --> 00:17:54,120
+que não são realmente obrigatórios podem
+
+365
+00:17:51,559 --> 00:17:57,840
+ser em último caso deixados por uma
+
+366
+00:17:54,120 --> 00:18:01,919
+segunda versão caso o cronograma não
+
+367
+00:17:57,840 --> 00:18:05,520
+permita os em seguida se identificam os
+
+368
+00:18:01,919 --> 00:18:08,640
+requisitos opcionais que poderiam ser
+
+369
+00:18:05,520 --> 00:18:11,120
+eh desenvolvidos mas que agregariam
+
+370
+00:18:08,640 --> 00:18:13,400
+pouco valor ao software Então realmente
+
+371
+00:18:11,120 --> 00:18:17,880
+seriam os primeiros a serem deixados
+
+372
+00:18:13,400 --> 00:18:19,480
+eh para novas versões e os requisitos
+
+373
+00:18:17,880 --> 00:18:22,360
+que estão fora do
+
+374
+00:18:19,480 --> 00:18:25,159
+escopo requisitos que não deverão ser
+
+375
+00:18:22,360 --> 00:18:27,720
+implementados porque eles estão fora do
+
+376
+00:18:25,159 --> 00:18:29,400
+objetivo do software e é útil
+
+377
+00:18:27,720 --> 00:18:32,480
+identificar esse requis
+
+378
+00:18:29,400 --> 00:18:34,760
+para não dar falsas expectativas ao
+
+379
+00:18:32,480 --> 00:18:38,679
+cliente já deixar claro Logo no início
+
+380
+00:18:34,760 --> 00:18:41,280
+esses requisitos eles não são não fazem
+
+381
+00:18:38,679 --> 00:18:44,280
+parte do escopo do software Isso faz
+
+382
+00:18:41,280 --> 00:18:46,600
+parte de um projeto separado então
+
+383
+00:18:44,280 --> 00:18:50,559
+técnicas de priorização como a Moscou
+
+384
+00:18:46,600 --> 00:18:52,400
+que identificam esse tipo de de esse que
+
+385
+00:18:50,559 --> 00:18:54,919
+classificam que priorizam os requisitos
+
+386
+00:18:52,400 --> 00:18:57,720
+elas são bastante úteis e devem ser
+
+387
+00:18:54,919 --> 00:19:00,720
+aplicados nesses processos interativos
+
+388
+00:18:57,720 --> 00:19:00,720
+incrementais
+
+389
+00:19:03,039 --> 00:19:09,720
+hã bom o desenvolvimento Como já foi já
+
+390
+00:19:06,200 --> 00:19:12,600
+foi falado é baseado em ciclos
+
+391
+00:19:09,720 --> 00:19:15,720
+iterativos e como já foi falado a cada
+
+392
+00:19:12,600 --> 00:19:17,240
+iteração se incorpora a arquitetura as
+
+393
+00:19:15,720 --> 00:19:21,159
+funcionalidades
+
+394
+00:19:17,240 --> 00:19:24,360
+ah relativas aos casos de uso abordados
+
+395
+00:19:21,159 --> 00:19:26,840
+no ciclo em questão cada ciclo
+
+396
+00:19:24,360 --> 00:19:29,840
+acrescenta algo ao projeto como por
+
+397
+00:19:26,840 --> 00:19:31,799
+exemplo eh a adição de conhecimento
+
+398
+00:19:29,840 --> 00:19:34,200
+sobre os requisitos e a
+
+399
+00:19:31,799 --> 00:19:37,559
+arquitetura criação de
+
+400
+00:19:34,200 --> 00:19:40,000
+modelos como modelos de
+
+401
+00:19:37,559 --> 00:19:41,200
+projeto modelos de classe modelos de
+
+402
+00:19:40,000 --> 00:19:45,080
+interação
+
+403
+00:19:41,200 --> 00:19:46,039
+Ah e desenvolvimento ou melhoria de
+
+404
+00:19:45,080 --> 00:19:50,440
+código
+
+405
+00:19:46,039 --> 00:19:53,760
+eh do código que está sendo desenvolvido
+
+406
+00:19:50,440 --> 00:19:56,679
+ah em cada interação todas as
+
+407
+00:19:53,760 --> 00:20:00,280
+disciplinas relativas àquela fase devem
+
+408
+00:19:56,679 --> 00:20:03,640
+ser executadas no no grau exigido por
+
+409
+00:20:00,280 --> 00:20:06,679
+Aquela fase Então como já foi falado na
+
+410
+00:20:03,640 --> 00:20:10,200
+quando nós explicamos a figura anterior
+
+411
+00:20:06,679 --> 00:20:13,679
+no na fase de concepção
+
+412
+00:20:10,200 --> 00:20:17,240
+eh o modelo de negócio os requisitos de
+
+413
+00:20:13,679 --> 00:20:19,320
+negócio eles são uma disciplina que eh
+
+414
+00:20:17,240 --> 00:20:21,960
+possui um grau de importância muito
+
+415
+00:20:19,320 --> 00:20:25,360
+grande enquanto que a disciplina de
+
+416
+00:20:21,960 --> 00:20:29,000
+implantação praticamente não é eh útil
+
+417
+00:20:25,360 --> 00:20:32,240
+para essa fase Então essas disciplinas
+
+418
+00:20:29,000 --> 00:20:35,039
+elas variam de importância Ah para cada
+
+419
+00:20:32,240 --> 00:20:38,559
+uma das fases do processo Unificado
+
+420
+00:20:35,039 --> 00:20:41,600
+a a integração contínua ela reduz os
+
+421
+00:20:38,559 --> 00:20:43,880
+riscos facilita os testes e melhora o
+
+422
+00:20:41,600 --> 00:20:48,480
+aprendizado da equipe a respeito do
+
+423
+00:20:43,880 --> 00:20:52,200
+software eh isso é bastante percebido no
+
+424
+00:20:48,480 --> 00:20:55,960
+início quando é preciso tomar decisões
+
+425
+00:20:52,200 --> 00:20:58,039
+bastante críticas e ainda pouco
+
+426
+00:20:55,960 --> 00:21:00,600
+conhecimento sobre a complexidade dos
+
+427
+00:20:58,039 --> 00:21:00,600
+requisitos
+
+428
+00:21:01,200 --> 00:21:07,039
+bom o processo Unificado ele é focado em
+
+429
+00:21:04,120 --> 00:21:08,960
+riscos Isso significa que Como já foi
+
+430
+00:21:07,039 --> 00:21:12,279
+falado são
+
+431
+00:21:08,960 --> 00:21:15,480
+enfocados são implementados os casos de
+
+432
+00:21:12,279 --> 00:21:18,880
+uso mais críticos os considerados mais
+
+433
+00:21:15,480 --> 00:21:24,159
+arriscados mais complexos mais instáveis
+
+434
+00:21:18,880 --> 00:21:27,640
+no início e se tenta desenvolver os eh
+
+435
+00:21:24,159 --> 00:21:29,240
+casos de uso mais arriscados quando o
+
+436
+00:21:27,640 --> 00:21:33,039
+custo para
+
+437
+00:21:29,240 --> 00:21:37,120
+resolver a ocorrência de riscos ainda e
+
+438
+00:21:33,039 --> 00:21:38,480
+baixo e o tempo para se adaptar a a
+
+439
+00:21:37,120 --> 00:21:40,480
+situações
+
+440
+00:21:38,480 --> 00:21:44,120
+eh
+
+441
+00:21:40,480 --> 00:21:49,200
+não não ideais como complexidade maior
+
+442
+00:21:44,120 --> 00:21:52,760
+do que havia sido pensado
+
+443
+00:21:49,200 --> 00:21:55,400
+ainda ainda está no início
+
+444
+00:21:52,760 --> 00:21:56,520
+então é necessário se adaptar a
+
+445
+00:21:55,400 --> 00:21:59,840
+situações
+
+446
+00:21:56,520 --> 00:22:02,120
+eh não ideais e nós temos tempo ainda
+
+447
+00:21:59,840 --> 00:22:06,600
+para isso por isso os requisitos mais
+
+448
+00:22:02,120 --> 00:22:06,600
+arriscados são enfocados nos primeiros
+
+449
+00:22:06,679 --> 00:22:11,960
+ciclos falar um pouquinho sobre cada
+
+450
+00:22:09,039 --> 00:22:13,080
+fase a fase vamos começar pela fase de
+
+451
+00:22:11,960 --> 00:22:16,600
+concepção
+
+452
+00:22:13,080 --> 00:22:18,000
+eh ela costuma ser rápida normalmente
+
+453
+00:22:16,600 --> 00:22:22,039
+tem um ciclo
+
+454
+00:22:18,000 --> 00:22:26,000
+só ela como já foi falado determina a
+
+455
+00:22:22,039 --> 00:22:29,240
+viabilidade de desenvolver o software
+
+456
+00:22:26,000 --> 00:22:33,400
+identific os principais riscos o escopo
+
+457
+00:22:29,240 --> 00:22:36,200
+básico ã do software de tal forma que
+
+458
+00:22:33,400 --> 00:22:38,559
+possa se determinar se é válido
+
+459
+00:22:36,200 --> 00:22:40,799
+desenvolver o projeto ou não os
+
+460
+00:22:38,559 --> 00:22:43,840
+requisitos Eles são analisados de forma
+
+461
+00:22:40,799 --> 00:22:47,039
+abrangente mas não em profundidade a
+
+462
+00:22:43,840 --> 00:22:49,600
+profundidade será avaliada será
+
+463
+00:22:47,039 --> 00:22:52,000
+desenvolvida se o software for
+
+464
+00:22:49,600 --> 00:22:55,120
+considerado viável nas fases seguintes
+
+465
+00:22:52,000 --> 00:22:57,480
+de elaboração
+
+466
+00:22:55,120 --> 00:23:00,120
+principalmente Então as principais
+
+467
+00:22:57,480 --> 00:23:02,520
+atividades da F de concepção são a
+
+468
+00:23:00,120 --> 00:23:06,080
+produção de um seminário curto de
+
+469
+00:23:02,520 --> 00:23:07,640
+requisitos os atores e casos de uso
+
+470
+00:23:06,080 --> 00:23:10,840
+devem ser
+
+471
+00:23:07,640 --> 00:23:13,240
+identificados pelo menos a maioria deles
+
+472
+00:23:10,840 --> 00:23:16,559
+os atores Como já foi visto em outros
+
+473
+00:23:13,240 --> 00:23:18,640
+vídeos relacionados ao ml representam
+
+474
+00:23:16,559 --> 00:23:20,919
+grupos de usuários que podem utilizar
+
+475
+00:23:18,640 --> 00:23:22,799
+determinadas funcionalidades do sistema
+
+476
+00:23:20,919 --> 00:23:25,960
+e os casos de uso representa as
+
+477
+00:23:22,799 --> 00:23:28,000
+funcionalidades propriamente ditas ah a
+
+478
+00:23:25,960 --> 00:23:31,720
+maioria dos casos de uso ela é escrita
+
+479
+00:23:28,000 --> 00:23:35,480
+em um formato resumido mais
+
+480
+00:23:31,720 --> 00:23:38,640
+identificando requisitos de usuário e os
+
+481
+00:23:35,480 --> 00:23:41,240
+H casos de usos percebidos como mais
+
+482
+00:23:38,640 --> 00:23:44,159
+complexos mais arriscados eles são
+
+483
+00:23:41,240 --> 00:23:46,720
+escritos com maior nível de
+
+484
+00:23:44,159 --> 00:23:50,200
+detalhe Então são desenvolvidos aqui
+
+485
+00:23:46,720 --> 00:23:53,159
+requisitos desse sistema
+
+486
+00:23:50,200 --> 00:23:57,600
+ah os requisitos mais importantes e mais
+
+487
+00:23:53,159 --> 00:24:01,000
+riscados eles devem ser identificados e
+
+488
+00:23:57,600 --> 00:24:02,600
+se produz uma lista de riscos quais a as
+
+489
+00:24:01,000 --> 00:24:04,480
+possibilidades da ocorrência de um
+
+490
+00:24:02,600 --> 00:24:07,799
+determinado risco
+
+491
+00:24:04,480 --> 00:24:11,640
+e já pode se pensar em alguma forma de
+
+492
+00:24:07,799 --> 00:24:14,720
+tentar resolvê-los e evitá-los
+
+493
+00:24:11,640 --> 00:24:17,240
+Ah ainda são produzidos protótipos
+
+494
+00:24:14,720 --> 00:24:19,799
+protótipos são muito úteis para ajudar a
+
+495
+00:24:17,240 --> 00:24:22,600
+compreender o problema e a facilitar a
+
+496
+00:24:19,799 --> 00:24:25,919
+comunicação com os clientes para evitar
+
+497
+00:24:22,600 --> 00:24:27,919
+ambiguidade e soluções de conflitos
+
+498
+00:24:25,919 --> 00:24:30,360
+Então os protótipos eles são produzidos
+
+499
+00:24:27,919 --> 00:24:32,960
+para para ajudar na compreensão dos
+
+500
+00:24:30,360 --> 00:24:37,320
+requisitos funcionais e para demonstrar
+
+501
+00:24:32,960 --> 00:24:38,720
+conceitos técnicos e são feitas eh
+
+502
+00:24:37,320 --> 00:24:41,960
+investigações
+
+503
+00:24:38,720 --> 00:24:44,159
+para determinar se realmente alguns
+
+504
+00:24:41,960 --> 00:24:47,080
+requisitos em especial
+
+505
+00:24:44,159 --> 00:24:49,919
+eh possuem viabilidade técnica para
+
+506
+00:24:47,080 --> 00:24:53,279
+serem desenvolvidos
+
+507
+00:24:49,919 --> 00:24:55,919
+Ah ainda são feitas algumas
+
+508
+00:24:53,279 --> 00:24:58,960
+recomendações sobre possíveis
+
+509
+00:24:55,919 --> 00:25:01,399
+componentes que podem ser reutilizados
+
+510
+00:24:58,960 --> 00:25:03,000
+ou comprados e quais devem ser
+
+511
+00:25:01,399 --> 00:25:05,760
+construídos
+
+512
+00:25:03,000 --> 00:25:07,600
+eh reuso de software é uma
+
+513
+00:25:05,760 --> 00:25:09,039
+característica muito útil que permite
+
+514
+00:25:07,600 --> 00:25:12,880
+apressar o
+
+515
+00:25:09,039 --> 00:25:15,960
+desenvolvimento de de um sistema e
+
+516
+00:25:12,880 --> 00:25:18,520
+diminuir a possibilidade de riscos Desde
+
+517
+00:25:15,960 --> 00:25:21,960
+que seja possível reutilizar o código em
+
+518
+00:25:18,520 --> 00:25:25,840
+termos de que pouca adaptação Deva ser
+
+519
+00:25:21,960 --> 00:25:28,360
+feita eventualmente pode-se
+
+520
+00:25:25,840 --> 00:25:32,000
+comprar componentes já prontos que
+
+521
+00:25:28,360 --> 00:25:35,880
+Existem muitos disponíveis no mercado
+
+522
+00:25:32,000 --> 00:25:40,320
+Ah ainda se produz uma proposta de nível
+
+523
+00:25:35,880 --> 00:25:43,200
+alto de uma possível arquitetura para os
+
+524
+00:25:40,320 --> 00:25:44,880
+requisitos não funcionais do sistema
+
+525
+00:25:43,200 --> 00:25:47,679
+requisitos não funcionais identificam
+
+526
+00:25:44,880 --> 00:25:50,240
+características gerais do sistema como
+
+527
+00:25:47,679 --> 00:25:52,919
+ã nível necessário de
+
+528
+00:25:50,240 --> 00:25:56,480
+escalabilidade de confiabilidade de
+
+529
+00:25:52,919 --> 00:26:00,520
+proteção de segurança de desempenho de
+
+530
+00:25:56,480 --> 00:26:03,240
+usabilidade esse tipo de coisa uma outra
+
+531
+00:26:00,520 --> 00:26:06,840
+atividade é elaborar um plano para a
+
+532
+00:26:03,240 --> 00:26:08,919
+primeira interação e se gerar uma lista
+
+533
+00:26:06,840 --> 00:26:10,480
+das possíveis ferramentas que poderão
+
+534
+00:26:08,919 --> 00:26:13,520
+ser utilizadas para o desenvolvimento do
+
+535
+00:26:10,480 --> 00:26:17,159
+software em termos de ferramentas Case
+
+536
+00:26:13,520 --> 00:26:19,320
+em termos de ferramentas para ã
+
+537
+00:26:17,159 --> 00:26:21,760
+desenvolvimento de interface Human
+
+538
+00:26:19,320 --> 00:26:23,080
+computador H sistema gerenciador de
+
+539
+00:26:21,760 --> 00:26:25,480
+banco de dados mais
+
+540
+00:26:23,080 --> 00:26:27,240
+adequado linguagem de programação mais
+
+541
+00:26:25,480 --> 00:26:29,840
+adequada esse tipo de
+
+542
+00:26:27,240 --> 00:26:32,559
+coisa
+
+543
+00:26:29,840 --> 00:26:35,640
+depois nós temos a fase de elaboração
+
+544
+00:26:32,559 --> 00:26:38,600
+que como eu já disse é provavelmente a
+
+545
+00:26:35,640 --> 00:26:41,240
+fase mais importante do processo onde
+
+546
+00:26:38,600 --> 00:26:44,000
+são trabalhados os requisitos mais
+
+547
+00:26:41,240 --> 00:26:45,440
+arriscados mais importantes para o
+
+548
+00:26:44,000 --> 00:26:49,000
+cliente
+
+549
+00:26:45,440 --> 00:26:50,880
+Ah é onde começam realmente a haver
+
+550
+00:26:49,000 --> 00:26:53,480
+iterações normalmente a fase de
+
+551
+00:26:50,880 --> 00:26:55,039
+concepção só tem um
+
+552
+00:26:53,480 --> 00:26:59,559
+ciclo
+
+553
+00:26:55,039 --> 00:27:02,360
+então nessas iterações do da fase de
+
+554
+00:26:59,559 --> 00:27:06,240
+elaboração a maioria dos requisitos é
+
+555
+00:27:02,360 --> 00:27:10,039
+realmente descoberta e estabilizada
+
+556
+00:27:06,240 --> 00:27:11,600
+ah problemas encontrados com eles são
+
+557
+00:27:10,039 --> 00:27:16,360
+solucionados
+
+558
+00:27:11,600 --> 00:27:19,279
+a arquitetura central e de risco alto é
+
+559
+00:27:16,360 --> 00:27:20,600
+programada e testada os principais
+
+560
+00:27:19,279 --> 00:27:23,640
+riscos são
+
+561
+00:27:20,600 --> 00:27:25,960
+identificados mitigados Ou seja a
+
+562
+00:27:23,640 --> 00:27:28,919
+possibilidade dees ocorrer
+
+563
+00:27:25,960 --> 00:27:31,399
+é diminuía
+
+564
+00:27:28,919 --> 00:27:34,240
+ou totalmente eliminados Se isso for
+
+565
+00:27:31,399 --> 00:27:38,399
+possível também se criam
+
+566
+00:27:34,240 --> 00:27:40,840
+ah planos de contingência para caso
+
+567
+00:27:38,399 --> 00:27:43,200
+algum risco realmente ocorra esse tipo
+
+568
+00:27:40,840 --> 00:27:43,200
+de coisa
+
+569
+00:27:43,320 --> 00:27:49,399
+Ah é importante lembrar que nesse
+
+570
+00:27:46,679 --> 00:27:51,240
+processo risco inclui também valor de
+
+571
+00:27:49,399 --> 00:27:53,799
+negócio então
+
+572
+00:27:51,240 --> 00:27:56,000
+Eh na fase de elaboração podem ser
+
+573
+00:27:53,799 --> 00:27:59,240
+implementados funcionalidades que na
+
+574
+00:27:56,000 --> 00:28:03,399
+verdade não são tão complexas mas que
+
+575
+00:27:59,240 --> 00:28:07,960
+agregam valor para o cliente a
+
+576
+00:28:03,399 --> 00:28:12,240
+elaboração ela possui em geral duas ou
+
+577
+00:28:07,960 --> 00:28:16,559
+mais interações e cada uma delas ocupa
+
+578
+00:28:12,240 --> 00:28:16,559
+cerca de duas a seis semanas
+
+579
+00:28:16,720 --> 00:28:22,679
+ah na elaboração são analisados o
+
+580
+00:28:20,200 --> 00:28:25,880
+domínio do problema de forma bem mais
+
+581
+00:28:22,679 --> 00:28:30,120
+profunda e a arquitetura é consolidada
+
+582
+00:28:25,880 --> 00:28:30,120
+é estabelecida em definitivo
+
+583
+00:28:31,039 --> 00:28:37,159
+Como já foi falado a priorização dos
+
+584
+00:28:32,720 --> 00:28:40,240
+casos de uso mais complexos e permite
+
+585
+00:28:37,159 --> 00:28:42,840
+eliminar Ou pelo menos diminuir o
+
+586
+00:28:40,240 --> 00:28:45,519
+impacto da ocorrência de riscos Então se
+
+587
+00:28:42,840 --> 00:28:50,559
+existem casos de uso funcionalidades
+
+588
+00:28:45,519 --> 00:28:54,120
+arriscadas elas devem ser enfocadas
+
+589
+00:28:50,559 --> 00:28:58,080
+primeiro e o processo Unificado ele
+
+590
+00:28:54,120 --> 00:28:59,440
+tenta diminuir o impacto de mudanças ele
+
+591
+00:28:58,080 --> 00:29:02,640
+Valha com a perspectiva que elas
+
+592
+00:28:59,440 --> 00:29:07,039
+ocorrerão mas tenta diminuir o seu
+
+593
+00:29:02,640 --> 00:29:09,679
+impacto no projeto caso elas realmente
+
+594
+00:29:07,039 --> 00:29:13,000
+ocorram na fase de construção
+
+595
+00:29:09,679 --> 00:29:16,440
+ã são trabalhados os requisitos que
+
+596
+00:29:13,000 --> 00:29:18,919
+Ainda faltam ela possui mais ciclos em
+
+597
+00:29:16,440 --> 00:29:22,360
+geral que a elaboração Mas ela é mais
+
+598
+00:29:18,919 --> 00:29:24,360
+uma fase de trabalho do que uma fase
+
+599
+00:29:22,360 --> 00:29:28,679
+difícil complexa
+
+600
+00:29:24,360 --> 00:29:31,279
+eh se completa o projeto sistema
+
+601
+00:29:28,679 --> 00:29:35,240
+eh como já foi falado os requisitos aqui
+
+602
+00:29:31,279 --> 00:29:38,000
+enfocados são de nível médio a fácil
+
+603
+00:29:35,240 --> 00:29:41,279
+eh tenta garantir que o software atenda
+
+604
+00:29:38,000 --> 00:29:44,360
+as necessidades dos usuários e que ele
+
+605
+00:29:41,279 --> 00:29:47,200
+se encaixe corretamente no contexto da
+
+606
+00:29:44,360 --> 00:29:49,679
+organização completa o desenvolvimento e
+
+607
+00:29:47,200 --> 00:29:53,440
+os testes doos componentes desenvolve
+
+608
+00:29:49,679 --> 00:29:56,320
+versões úteis do sistema e ao final da
+
+609
+00:29:53,440 --> 00:29:58,919
+fase de construção um produto completo e
+
+610
+00:29:56,320 --> 00:30:02,200
+utilizável deve estar desenvolvido
+
+611
+00:29:58,919 --> 00:30:04,559
+testado e pronto para uso pelo usuário
+
+612
+00:30:02,200 --> 00:30:07,760
+final
+
+613
+00:30:04,559 --> 00:30:09,320
+ah como já foi falado nessa fase são
+
+614
+00:30:07,760 --> 00:30:13,279
+trabalhados os casos de uso de
+
+615
+00:30:09,320 --> 00:30:15,440
+complexidade média e baixa que não vão
+
+616
+00:30:13,279 --> 00:30:19,159
+impactar normalmente na arquitetura
+
+617
+00:30:15,440 --> 00:30:23,679
+Ah o esforço de análise e projeto é bem
+
+618
+00:30:19,159 --> 00:30:25,120
+menor nesta fase embora ocorra e a maior
+
+619
+00:30:23,679 --> 00:30:27,440
+parte do trabalho se refere à
+
+620
+00:30:25,120 --> 00:30:28,799
+implementação e teste dos componentes da
+
+621
+00:30:27,440 --> 00:30:32,480
+arquitetura
+
+622
+00:30:28,799 --> 00:30:35,960
+que se refere a esses casos de
+
+623
+00:30:32,480 --> 00:30:39,640
+uso finalmente na fase de transição o
+
+624
+00:30:35,960 --> 00:30:43,039
+software é implantado no seu ambiente
+
+625
+00:30:39,640 --> 00:30:45,919
+final são realizados testes de aceitação
+
+626
+00:30:43,039 --> 00:30:47,200
+com as partes interessadas os usuários
+
+627
+00:30:45,919 --> 00:30:50,720
+são
+
+628
+00:30:47,200 --> 00:30:52,880
+treinados pode haver algumas conversões
+
+629
+00:30:50,720 --> 00:30:55,919
+algumas desculpe algumas adaptações
+
+630
+00:30:52,880 --> 00:30:58,279
+podem ainda ser necessárias e
+
+631
+00:30:55,919 --> 00:31:03,159
+provavelmente devem ser feitas algumas
+
+632
+00:30:58,279 --> 00:31:03,159
+de dados de sistemas anteriores sistemas
+
+633
+00:31:03,440 --> 00:31:11,440
+legados e agora então nós terminamos
+
+634
+00:31:08,080 --> 00:31:14,120
+o o vídeo a aula sobre processo de
+
+635
+00:31:11,440 --> 00:31:16,360
+desenvolvimento iterativos e
+
+636
+00:31:14,120 --> 00:31:19,880
+incrementais eu espero que esse vídeo
+
+637
+00:31:16,360 --> 00:31:23,080
+tenha sido útil para vocês eu agradeço a
+
+638
+00:31:19,880 --> 00:31:26,919
+atenção de todos e se esse se essa aula
+
+639
+00:31:23,080 --> 00:31:30,159
+foi considerada útil eu peço que vocês
+
+640
+00:31:26,919 --> 00:31:32,279
+curtam compartilhem esse conteúdo com
+
+641
+00:31:30,159 --> 00:31:34,720
+quem possa ter interesse e se ainda não
+
+642
+00:31:32,279 --> 00:31:37,360
+estiverem inscritos eu gostaria de
+
+643
+00:31:34,720 --> 00:31:39,519
+solicitar que você se inscrevam no canal
+
+644
+00:31:37,360 --> 00:31:42,480
+novamente obrigado pela atenção nós nos
+
+645
+00:31:39,519 --> 00:31:42,480
+vemos nos próximos
+
+646
+00:31:45,039 --> 00:31:48,039
+vídeos
+

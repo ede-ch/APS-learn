@@ -1,0 +1,2572 @@
+1
+00:00:01,599 --> 00:00:05,960
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,800 --> 00:00:07,799
+de software com ênfase o ML eu sou o
+
+3
+00:00:05,960 --> 00:00:09,400
+professor J Denis Gets e eu já atuo na
+
+4
+00:00:07,799 --> 00:00:11,200
+área de modelagem de software há vários
+
+5
+00:00:09,400 --> 00:00:12,599
+anos eu tenho quatro livros publicados
+
+6
+00:00:11,200 --> 00:00:14,120
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,599 --> 00:00:15,639
+diversas palestras e cursos técnicos
+
+8
+00:00:14,120 --> 00:00:18,760
+sobre modelagem de software utilizando a
+
+9
+00:00:15,639 --> 00:00:20,359
+linguagem ML na aula de hoje eu vou dar
+
+10
+00:00:18,760 --> 00:00:23,439
+continuidade ao tema sobre qualidade
+
+11
+00:00:20,359 --> 00:00:26,240
+software dessa vez falando sobre
+
+12
+00:00:23,439 --> 00:00:31,840
+organismos normativos e as normas de
+
+13
+00:00:26,240 --> 00:00:35,879
+qualidade ISO 25.000 a ISO Square então
+
+14
+00:00:31,840 --> 00:00:35,879
+Eh vamos iniciar a nossa
+
+15
+00:00:37,480 --> 00:00:41,680
+aula então como eu falei essa vai ser a
+
+16
+00:00:40,160 --> 00:00:44,120
+nossa segunda aula sobre qualidade de
+
+17
+00:00:41,680 --> 00:00:46,719
+software dessa vez eu vou abordar Então
+
+18
+00:00:44,120 --> 00:00:49,399
+os organismos normativos e as normas de
+
+19
+00:00:46,719 --> 00:00:52,440
+qualidade da ISO 25000
+
+20
+00:00:49,399 --> 00:00:54,800
+eh Então vamos começar falando sobre
+
+21
+00:00:52,440 --> 00:00:57,480
+organismos normativos organismos
+
+22
+00:00:54,800 --> 00:01:00,280
+normativos são instituições são
+
+23
+00:00:57,480 --> 00:01:03,359
+organizações que
+
+24
+00:01:00,280 --> 00:01:05,320
+normas que criam padrões nacionais ou
+
+25
+00:01:03,359 --> 00:01:09,200
+internacionais que
+
+26
+00:01:05,320 --> 00:01:12,680
+estabelecem regras
+
+27
+00:01:09,200 --> 00:01:14,520
+diretrizes sugestões de como
+
+28
+00:01:12,680 --> 00:01:18,280
+determinados procedimentos devem ser
+
+29
+00:01:14,520 --> 00:01:21,320
+realizados no caso nós vamos nessa aula
+
+30
+00:01:18,280 --> 00:01:24,799
+nos concentrar em normas para qualidade
+
+31
+00:01:21,320 --> 00:01:27,560
+de software Mas nós vamos falar sobre
+
+32
+00:01:24,799 --> 00:01:29,920
+alguns Alguns organismos normativos que
+
+33
+00:01:27,560 --> 00:01:33,200
+existem mundialmente
+
+34
+00:01:29,920 --> 00:01:36,439
+então um dos mais conhecidos é a ISO
+
+35
+00:01:33,200 --> 00:01:39,560
+barra IEC que é a que significa
+
+36
+00:01:36,439 --> 00:01:41,840
+International organization for
+
+37
+00:01:39,560 --> 00:01:44,079
+standardization bar International
+
+38
+00:01:41,840 --> 00:01:46,719
+electrotechnical commission que
+
+39
+00:01:44,079 --> 00:01:47,759
+significa eh organização internacional
+
+40
+00:01:46,719 --> 00:01:50,240
+para
+
+41
+00:01:47,759 --> 00:01:53,079
+padronização Barra comissão
+
+42
+00:01:50,240 --> 00:01:55,840
+eletrotécnica internacional Na verdade
+
+43
+00:01:53,079 --> 00:01:57,640
+são duas instituições dois organismos
+
+44
+00:01:55,840 --> 00:02:01,719
+mas que eles costumam trabalhar em
+
+45
+00:01:57,640 --> 00:02:04,320
+conjunto para criar normas relacionadas
+
+46
+00:02:01,719 --> 00:02:08,640
+à qualidade e segurança de software como
+
+47
+00:02:04,320 --> 00:02:11,480
+por exemplo a ISO 25.000 a ISO bar IEC
+
+48
+00:02:08,640 --> 00:02:13,680
+25.000 que foca na qualidade do produto
+
+49
+00:02:11,480 --> 00:02:13,680
+de
+
+50
+00:02:13,920 --> 00:02:18,480
+software e nós temos também a
+
+51
+00:02:16,640 --> 00:02:22,239
+instituição
+
+52
+00:02:18,480 --> 00:02:25,519
+i3e que significa institute of Electro
+
+53
+00:02:22,239 --> 00:02:28,560
+and Electronics engineers ou Instituto
+
+54
+00:02:25,519 --> 00:02:31,519
+de Engenheiros elétricos e eletrônicos
+
+55
+00:02:28,560 --> 00:02:34,720
+que ela estabelece normas que são
+
+56
+00:02:31,519 --> 00:02:38,599
+bastante adotadas na área de engenharia
+
+57
+00:02:34,720 --> 00:02:40,599
+de software como por exemplo a I3 830
+
+58
+00:02:38,599 --> 00:02:42,680
+que foca na especificação de de
+
+59
+00:02:40,599 --> 00:02:44,239
+requisitos de software que estabelece
+
+60
+00:02:42,680 --> 00:02:46,760
+normas para especificação de requisitos
+
+61
+00:02:44,239 --> 00:02:50,959
+de software e aí 3
+
+62
+00:02:46,760 --> 00:02:54,159
+12207 que enfoca o ciclo de vida do
+
+63
+00:02:50,959 --> 00:02:56,319
+software nós temos também a nist a
+
+64
+00:02:54,159 --> 00:02:58,400
+National institute of standards and
+
+65
+00:02:56,319 --> 00:03:00,920
+technology que é uma instituição
+
+66
+00:02:58,400 --> 00:03:04,720
+americana significa fica Instituto
+
+67
+00:03:00,920 --> 00:03:06,680
+Nacional de padrões e tecnologias que
+
+68
+00:03:04,720 --> 00:03:09,319
+ela foca principalmente em normas de
+
+69
+00:03:06,680 --> 00:03:12,239
+segurança de Tecnologia de Informação e
+
+70
+00:03:09,319 --> 00:03:16,000
+a sua norma mais conhecida é a nist
+
+71
+00:03:12,239 --> 00:03:18,879
+Cyber Security Framework que é voltada
+
+72
+00:03:16,000 --> 00:03:22,920
+para cibersegurança
+
+73
+00:03:18,879 --> 00:03:25,480
+Ah nós temos a anzi que significa
+
+74
+00:03:22,920 --> 00:03:27,480
+American National standards institute o
+
+75
+00:03:25,480 --> 00:03:30,319
+Instituto de padrões nacionais
+
+76
+00:03:27,480 --> 00:03:31,319
+americanos que com o nome diz é uma
+
+77
+00:03:30,319 --> 00:03:33,000
+instituição
+
+78
+00:03:31,319 --> 00:03:35,239
+eh
+
+79
+00:03:33,000 --> 00:03:38,000
+norte-americana Então ela atua
+
+80
+00:03:35,239 --> 00:03:40,599
+Principalmente nos Estados Unidos e na
+
+81
+00:03:38,000 --> 00:03:42,280
+verdade com relação à qualidade de
+
+82
+00:03:40,599 --> 00:03:46,599
+software
+
+83
+00:03:42,280 --> 00:03:52,120
+ela não propõe tanto normas mas apoia a
+
+84
+00:03:46,599 --> 00:03:56,319
+adoção de normas como as da i3e e da
+
+85
+00:03:52,120 --> 00:03:59,040
+ISO nós temos também a bsi Ou seja a
+
+86
+00:03:56,319 --> 00:04:02,200
+brid standards institution ou
+
+87
+00:03:59,040 --> 00:04:04,239
+instituição de padrões britânica que nós
+
+88
+00:04:02,200 --> 00:04:08,439
+percebemos que é um organismo
+
+89
+00:04:04,239 --> 00:04:10,560
+ã de padrões Nacional do Reino Unido que
+
+90
+00:04:08,439 --> 00:04:13,040
+ela é conhecida principalmente pelo
+
+91
+00:04:10,560 --> 00:04:16,880
+padrão BS
+
+92
+00:04:13,040 --> 00:04:20,000
+7925 que é voltado para estabelecer
+
+93
+00:04:16,880 --> 00:04:21,840
+normas para testes de software e nós
+
+94
+00:04:20,000 --> 00:04:24,320
+temos a
+
+95
+00:04:21,840 --> 00:04:26,960
+etsi que significa European
+
+96
+00:04:24,320 --> 00:04:28,759
+telecommunications standards institute o
+
+97
+00:04:26,960 --> 00:04:30,240
+Instituto de padrões de telecomunicação
+
+98
+00:04:28,759 --> 00:04:33,479
+europeu
+
+99
+00:04:30,240 --> 00:04:37,120
+como o nome já diz ela está localizada
+
+100
+00:04:33,479 --> 00:04:39,199
+na Europa e estabelece padrões para
+
+101
+00:04:37,120 --> 00:04:44,039
+interoperabilidade e segurança de
+
+102
+00:04:39,199 --> 00:04:48,120
+software voltado para telecomunicações
+
+103
+00:04:44,039 --> 00:04:50,240
+Ah então as suas normas mais conhecidas
+
+104
+00:04:48,120 --> 00:04:52,479
+são as voltadas para sistemas de
+
+105
+00:04:50,240 --> 00:04:57,240
+comunicação móvel que estabelece as
+
+106
+00:04:52,479 --> 00:05:00,240
+normas para a comunicação 3G 4G 5g e 6G
+
+107
+00:04:57,240 --> 00:05:00,240
+Ahã
+
+108
+00:05:01,160 --> 00:05:07,720
+nós temos ainda a otan que é uma
+
+109
+00:05:04,800 --> 00:05:09,240
+organização bastante conhecida otan
+
+110
+00:05:07,720 --> 00:05:12,880
+significa organização do tratado do
+
+111
+00:05:09,240 --> 00:05:16,759
+Atlântico Norte que é uma
+
+112
+00:05:12,880 --> 00:05:20,880
+organização político-militar de defesa
+
+113
+00:05:16,759 --> 00:05:25,199
+que ela adota as normas como a
+
+114
+00:05:20,880 --> 00:05:27,000
+a aqap ou a
+
+115
+00:05:25,199 --> 00:05:30,199
+oq
+
+116
+00:05:27,000 --> 00:05:32,000
+significa quality assurance ou
+
+117
+00:05:30,199 --> 00:05:34,960
+publicações de garantia de qualidade
+
+118
+00:05:32,000 --> 00:05:38,199
+aliadas Então essa Norma ela tenta
+
+119
+00:05:34,960 --> 00:05:41,199
+padronizar requisitos de
+
+120
+00:05:38,199 --> 00:05:44,520
+qualidade para software e sistemas
+
+121
+00:05:41,199 --> 00:05:46,440
+relacionados a ambientes de defesa então
+
+122
+00:05:44,520 --> 00:05:49,360
+Tent estabelecer
+
+123
+00:05:46,440 --> 00:05:51,880
+como definir a qualidade como medir a
+
+124
+00:05:49,360 --> 00:05:54,479
+qualidade de softwares para ambientes de
+
+125
+00:05:51,880 --> 00:05:56,440
+defesa nós temos também aomg que
+
+126
+00:05:54,479 --> 00:05:58,080
+significa Object Management group ou
+
+127
+00:05:56,440 --> 00:06:00,880
+grupo de gerenciamento de
+
+128
+00:05:58,080 --> 00:06:03,479
+objetos que ela define uma grande
+
+129
+00:06:00,880 --> 00:06:06,360
+quantidade de padrões Como por exemplo o
+
+130
+00:06:03,479 --> 00:06:08,240
+padrão uml que significa unified Modern
+
+131
+00:06:06,360 --> 00:06:09,840
+language ou linguagem de modelagem
+
+132
+00:06:08,240 --> 00:06:12,160
+unificada que é linguagem padrão de
+
+133
+00:06:09,840 --> 00:06:14,599
+modelagem adotada pel pela engenheiria
+
+134
+00:06:12,160 --> 00:06:16,919
+de software ela também define o padrão
+
+135
+00:06:14,599 --> 00:06:19,800
+BPMN o
+
+136
+00:06:16,919 --> 00:06:22,759
+BPM que significa Business process Model
+
+137
+00:06:19,800 --> 00:06:25,160
+Ann notation que é modelo e notação de
+
+138
+00:06:22,759 --> 00:06:27,280
+processo de negócio e várias outros
+
+139
+00:06:25,160 --> 00:06:30,039
+vários outros padrões como o padrão
+
+140
+00:06:27,280 --> 00:06:34,039
+corba cwm
+
+141
+00:06:30,039 --> 00:06:37,680
+mof entre outros
+
+142
+00:06:34,039 --> 00:06:41,240
+Eh agora nós vamos falar sobre a norma
+
+143
+00:06:37,680 --> 00:06:45,000
+ISO IEC 25000 também conhecida como
+
+144
+00:06:41,240 --> 00:06:47,400
+Square o Square é abreviatura de
+
+145
+00:06:45,000 --> 00:06:50,479
+software product Quality requirements
+
+146
+00:06:47,400 --> 00:06:53,919
+and evaluation ou requisitos e avaliação
+
+147
+00:06:50,479 --> 00:06:57,120
+de qualidade produto de software então a
+
+148
+00:06:53,919 --> 00:07:00,720
+ISO 25000 na verdade ela se divide ou
+
+149
+00:06:57,120 --> 00:07:03,319
+ela abrange uma grande quantidade de
+
+150
+00:07:00,720 --> 00:07:06,840
+normas internacionais que são voltadas
+
+151
+00:07:03,319 --> 00:07:09,879
+para estabelecer e medir a qualidade de
+
+152
+00:07:06,840 --> 00:07:10,759
+produtos de software Então ela tenta
+
+153
+00:07:09,879 --> 00:07:15,080
+criar
+
+154
+00:07:10,759 --> 00:07:17,479
+ã diretrizes e modelos que ajudem a
+
+155
+00:07:15,080 --> 00:07:21,199
+garantir a qualidade e medir essa
+
+156
+00:07:17,479 --> 00:07:23,720
+qualidade com relação a muitos aspectos
+
+157
+00:07:21,199 --> 00:07:26,520
+do ciclo de vida de desenvolvimento de
+
+158
+00:07:23,720 --> 00:07:28,800
+software
+
+159
+00:07:26,520 --> 00:07:32,360
+Eh vamos falar um pouquinho sobre os
+
+160
+00:07:28,800 --> 00:07:36,280
+benefícios e importância da ISO 25000 da
+
+161
+00:07:32,360 --> 00:07:40,360
+ISO Square Então ela ajuda a garantir a
+
+162
+00:07:36,280 --> 00:07:44,319
+consistência e clareza em como a
+
+163
+00:07:40,360 --> 00:07:47,159
+qualidade será avaliada e ela oferece
+
+164
+00:07:44,319 --> 00:07:50,520
+uma abordagem estruturada que permita
+
+165
+00:07:47,159 --> 00:07:53,919
+identificar medir e melhorar aspectos de
+
+166
+00:07:50,520 --> 00:07:56,800
+qualidade de um produto de software Além
+
+167
+00:07:53,919 --> 00:08:00,039
+disso no momento em que ela define
+
+168
+00:07:56,800 --> 00:08:01,960
+critérios Claros de qualidade e
+
+169
+00:08:00,039 --> 00:08:05,919
+critérios claros para métodos de
+
+170
+00:08:01,960 --> 00:08:09,159
+avaliação ela também permite uma
+
+171
+00:08:05,919 --> 00:08:12,479
+melhoria na comunicação entre a equipe
+
+172
+00:08:09,159 --> 00:08:15,039
+de desenvolvimento os clientes e outras
+
+173
+00:08:12,479 --> 00:08:17,639
+partes interessadas Lembrando que parte
+
+174
+00:08:15,039 --> 00:08:20,800
+interessada é qualquer pessoa que será
+
+175
+00:08:17,639 --> 00:08:22,840
+afetada pelo software ou tem interesse
+
+176
+00:08:20,800 --> 00:08:25,120
+no desenvolvimento de software ou afeta
+
+177
+00:08:22,840 --> 00:08:28,159
+o desenvolvimento desse software
+
+178
+00:08:25,120 --> 00:08:30,039
+Ah então vão desde usuários Chaves
+
+179
+00:08:28,159 --> 00:08:31,840
+usuários que tem tem bastante
+
+180
+00:08:30,039 --> 00:08:34,880
+conhecimento sobre o domínio do problema
+
+181
+00:08:31,840 --> 00:08:38,399
+e tem um certo poder de decisão até os
+
+182
+00:08:34,880 --> 00:08:39,599
+usuários finais que simplesmente terão
+
+183
+00:08:38,399 --> 00:08:42,919
+que utilizar o
+
+184
+00:08:39,599 --> 00:08:44,880
+software bom mas esses esses critérios
+
+185
+00:08:42,919 --> 00:08:46,560
+eles contribuem paraa comunicação entre
+
+186
+00:08:44,880 --> 00:08:49,000
+os desenvolvedores e as partes
+
+187
+00:08:46,560 --> 00:08:52,160
+interessadas ajudam a alinhar suas
+
+188
+00:08:49,000 --> 00:08:55,600
+expectativas e garantir que os produtos
+
+189
+00:08:52,160 --> 00:08:58,320
+finais realmente atendam aos requisitos
+
+190
+00:08:55,600 --> 00:08:58,320
+esperados
+
+191
+00:08:58,440 --> 00:09:04,720
+Ahã com relação à aplicação da ISO
+
+192
+00:09:01,360 --> 00:09:07,839
+Square no ciclo de vida do software
+
+193
+00:09:04,720 --> 00:09:10,800
+esse as isos essas normas esse conjunto
+
+194
+00:09:07,839 --> 00:09:13,480
+de normas são utilizadas desde as etapas
+
+195
+00:09:10,800 --> 00:09:16,480
+iniciais do projeto onde são enfocados
+
+196
+00:09:13,480 --> 00:09:18,839
+os requisitos de qualidade requisitos de
+
+197
+00:09:16,480 --> 00:09:21,480
+qualidade podem ser diversos e
+
+198
+00:09:18,839 --> 00:09:23,560
+estabelece O que é considerado qualidade
+
+199
+00:09:21,480 --> 00:09:26,200
+ou que qual é o nível de esperado de
+
+200
+00:09:23,560 --> 00:09:28,360
+qualidade para determinados requisitos
+
+201
+00:09:26,200 --> 00:09:31,399
+esses requisitos vão desde a qualidade
+
+202
+00:09:28,360 --> 00:09:34,320
+de especificação eh dos requisitos do
+
+203
+00:09:31,399 --> 00:09:37,360
+software até a qualidade do projeto até
+
+204
+00:09:34,320 --> 00:09:39,880
+a qualidade do código cobrindo diversos
+
+205
+00:09:37,360 --> 00:09:44,360
+requisitos não funcionais como
+
+206
+00:09:39,880 --> 00:09:46,370
+desempenho portabilidade escalabilidade
+
+207
+00:09:44,360 --> 00:09:47,880
+confiabilidade manutenibilidade
+
+208
+00:09:46,370 --> 00:09:51,360
+[Música]
+
+209
+00:09:47,880 --> 00:09:53,760
+usabilidade entre outros então eles vão
+
+210
+00:09:51,360 --> 00:09:55,800
+desde as etapas a Square é utilizada
+
+211
+00:09:53,760 --> 00:09:57,440
+desde as etapas iniciais do projeto
+
+212
+00:09:55,800 --> 00:10:00,240
+passando pela avaliação dos produtos
+
+213
+00:09:57,440 --> 00:10:04,480
+finais e a implementação de
+
+214
+00:10:00,240 --> 00:10:08,360
+melhorias relacionada à evolução então
+
+215
+00:10:04,480 --> 00:10:11,160
+a essa essas normas elas são essenciais
+
+216
+00:10:08,360 --> 00:10:15,880
+para empresas que buscam certificações
+
+217
+00:10:11,160 --> 00:10:18,480
+de qualidade como cmmi ou msbr e o seu
+
+218
+00:10:15,880 --> 00:10:20,360
+alinhamento com as melhores práticas
+
+219
+00:10:18,480 --> 00:10:22,399
+globais de desenvolvimento e qualidade
+
+220
+00:10:20,360 --> 00:10:25,720
+de software
+
+221
+00:10:22,399 --> 00:10:29,320
+Ah então como eu falei a ISO 25000 na
+
+222
+00:10:25,720 --> 00:10:31,360
+verdade é uma família de normas então AL
+
+223
+00:10:29,320 --> 00:10:33,839
+engloba as normas
+
+224
+00:10:31,360 --> 00:10:37,279
+25.010 que foca no modelo de qualidade
+
+225
+00:10:33,839 --> 00:10:40,959
+do produto e qualidade em uso do produto
+
+226
+00:10:37,279 --> 00:10:45,360
+a 25.12 que enfoca o modelo de qualidade
+
+227
+00:10:40,959 --> 00:10:48,880
+de dados a a série 25.20 A
+
+228
+00:10:45,360 --> 00:10:52,760
+25.29 que leva em consideração medidas e
+
+229
+00:10:48,880 --> 00:10:55,480
+avaliação de qualidade a 2.030 que
+
+230
+00:10:52,760 --> 00:10:56,399
+enfoca em requisitos de qualidade e a
+
+231
+00:10:55,480 --> 00:10:57,920
+série
+
+232
+00:10:56,399 --> 00:11:02,040
+25.040
+
+233
+00:10:57,920 --> 00:11:04,360
+2545 que que trabalha com o processo de
+
+234
+00:11:02,040 --> 00:11:09,440
+avaliação de qualidade
+
+235
+00:11:04,360 --> 00:11:12,760
+eh é importante eh lembrar que as normas
+
+236
+00:11:09,440 --> 00:11:17,639
+Square na verdade elas não são gratuitas
+
+237
+00:11:12,760 --> 00:11:20,800
+elas são pagas ela a ISO ela fornece
+
+238
+00:11:17,639 --> 00:11:26,800
+alguns documentos hum relativamente
+
+239
+00:11:20,800 --> 00:11:30,720
+superficiais sobre h a essas ISO Mas se
+
+240
+00:11:26,800 --> 00:11:33,839
+nós quisermos ver detalhes sobre elas eh
+
+241
+00:11:30,720 --> 00:11:37,399
+é necessário comprar o acesso a esses
+
+242
+00:11:33,839 --> 00:11:40,120
+documentos certo há uma parte deles está
+
+243
+00:11:37,399 --> 00:11:42,639
+disponível mas de forma resumida certo
+
+244
+00:11:40,120 --> 00:11:44,920
+para nós podermos nos aar aprofundar
+
+245
+00:11:42,639 --> 00:11:48,120
+seria necessário comprar
+
+246
+00:11:44,920 --> 00:11:50,839
+eh o acesso a esses padrões o acesso a
+
+247
+00:11:48,120 --> 00:11:54,800
+essas normas Mas nós vamos falar
+
+248
+00:11:50,839 --> 00:11:57,399
+Ã brevemente sobre cada uma dessas ISO
+
+249
+00:11:54,800 --> 00:12:00,160
+considerando que H uma maior
+
+250
+00:11:57,399 --> 00:12:02,880
+profundidade Como já foi falado
+
+251
+00:12:00,160 --> 00:12:06,639
+eh é necessário para ter uma maior
+
+252
+00:12:02,880 --> 00:12:08,000
+profundidade adquirir pagar por acesso a
+
+253
+00:12:06,639 --> 00:12:10,519
+essa
+
+254
+00:12:08,000 --> 00:12:12,160
+informação bom então nós vamos falar
+
+255
+00:12:10,519 --> 00:12:15,600
+sobre a ISO
+
+256
+00:12:12,160 --> 00:12:16,519
+2510 cuja última versão É bem recente é
+
+257
+00:12:15,600 --> 00:12:20,160
+a
+
+258
+00:12:16,519 --> 00:12:22,320
+2023 ela fornece uma base para avaliar a
+
+259
+00:12:20,160 --> 00:12:25,440
+qualidade do software
+
+260
+00:12:22,320 --> 00:12:27,680
+ela tem dois ela se divide em dois
+
+261
+00:12:25,440 --> 00:12:29,839
+grupos uma enfocando o modelo de
+
+262
+00:12:27,680 --> 00:12:32,959
+qualidade do produto e a outro enfocando
+
+263
+00:12:29,839 --> 00:12:34,839
+a qualidade em uso Ah o primeiro grupo
+
+264
+00:12:32,959 --> 00:12:36,800
+foca nove características de qualidade
+
+265
+00:12:34,839 --> 00:12:38,680
+interna e externa do software e o
+
+266
+00:12:36,800 --> 00:12:41,399
+segundo Grupo Cinco características de
+
+267
+00:12:38,680 --> 00:12:44,160
+qualidade em uso e asas características
+
+268
+00:12:41,399 --> 00:12:47,040
+elas servem como base para estabelecer
+
+269
+00:12:44,160 --> 00:12:49,000
+métricas e critérios de avaliação para
+
+270
+00:12:47,040 --> 00:12:52,440
+analisar a qualidade do produto e
+
+271
+00:12:49,000 --> 00:12:55,880
+melhorar a qualidade do produto do
+
+272
+00:12:52,440 --> 00:12:58,199
+software Então vamos falar sobre as nove
+
+273
+00:12:55,880 --> 00:12:59,760
+características da relativas à qualidade
+
+274
+00:12:58,199 --> 00:13:02,320
+interna externa do Sol
+
+275
+00:12:59,760 --> 00:13:06,199
+bom elas cobrem
+
+276
+00:13:02,320 --> 00:13:08,480
+funcionalidade desempenho eficiência
+
+277
+00:13:06,199 --> 00:13:11,680
+compatibilidade usabilidade
+
+278
+00:13:08,480 --> 00:13:15,160
+confiabilidade proteção e ou segurança
+
+279
+00:13:11,680 --> 00:13:16,760
+manutenibilidade portabilidade e
+
+280
+00:13:15,160 --> 00:13:19,360
+sustentabilidade vamos falar um
+
+281
+00:13:16,760 --> 00:13:22,079
+pouquinho sobre cada uma delas então a
+
+282
+00:13:19,360 --> 00:13:24,639
+característica de funcionalidade ela é
+
+283
+00:13:22,079 --> 00:13:27,320
+avaliada considerando a capacidade do
+
+284
+00:13:24,639 --> 00:13:29,399
+software atender a requisitos funcionais
+
+285
+00:13:27,320 --> 00:13:31,279
+específicos Lembrando que requisit exito
+
+286
+00:13:29,399 --> 00:13:33,279
+funcional é uma funcionalidade um
+
+287
+00:13:31,279 --> 00:13:36,519
+serviço uma função que o software
+
+288
+00:13:33,279 --> 00:13:38,160
+oferece a seus usuários com relação à
+
+289
+00:13:36,519 --> 00:13:40,880
+característica de desempenho e
+
+290
+00:13:38,160 --> 00:13:44,279
+eficiência essa Norma ela considera a
+
+291
+00:13:40,880 --> 00:13:47,839
+rapidez de resposta às solicitações dos
+
+292
+00:13:44,279 --> 00:13:50,720
+usuários e como os recursos do sistema
+
+293
+00:13:47,839 --> 00:13:52,079
+são utilizados com relação à
+
+294
+00:13:50,720 --> 00:13:55,399
+compatibilidade
+
+295
+00:13:52,079 --> 00:13:58,199
+eh ela é mais voltada para sistemas
+
+296
+00:13:55,399 --> 00:14:01,320
+integrados mas pode ser aplicada a
+
+297
+00:13:58,199 --> 00:14:04,279
+pratical ente qualquer sistema que
+
+298
+00:14:01,320 --> 00:14:07,839
+interaja com outros softwares outras
+
+299
+00:14:04,279 --> 00:14:10,399
+bibliotecas outros pacotes e leva em
+
+300
+00:14:07,839 --> 00:14:13,040
+consideração a capacidade de
+
+301
+00:14:10,399 --> 00:14:17,199
+interoperabilidade e coexistência entre
+
+302
+00:14:13,040 --> 00:14:21,759
+vários softwares integrados ah determina
+
+303
+00:14:17,199 --> 00:14:23,519
+o quão compatíveis esses softwares são
+
+304
+00:14:21,759 --> 00:14:26,040
+obviamente eles devem ser o mais
+
+305
+00:14:23,519 --> 00:14:29,639
+compatíveis possíveis possível para que
+
+306
+00:14:26,040 --> 00:14:32,959
+eh eles possam se integrar
+
+307
+00:14:29,639 --> 00:14:35,360
+ã há uma outra característica é a de
+
+308
+00:14:32,959 --> 00:14:37,920
+usabilidade que leva em consideração a
+
+309
+00:14:35,360 --> 00:14:40,800
+capacidade dos usuários utilizar o
+
+310
+00:14:37,920 --> 00:14:43,639
+software de maneira intuitiva e
+
+311
+00:14:40,800 --> 00:14:46,160
+fácil além de também cobrir questões de
+
+312
+00:14:43,639 --> 00:14:48,560
+acessibilidade e inclusão para pessoas
+
+313
+00:14:46,160 --> 00:14:50,800
+que Talvez tenham eh algum tipo de
+
+314
+00:14:48,560 --> 00:14:52,800
+deficiência nós temos a característica
+
+315
+00:14:50,800 --> 00:14:54,839
+de confiabilidade que leva em
+
+316
+00:14:52,800 --> 00:14:57,959
+consideração a capacidade do software
+
+317
+00:14:54,839 --> 00:14:59,759
+operar sem que falhas ocorram ou se
+
+318
+00:14:57,959 --> 00:15:02,160
+ocorrerem a capacidade dele Seguir
+
+319
+00:14:59,759 --> 00:15:03,800
+funcionando apesar da dessas falhas e
+
+320
+00:15:02,160 --> 00:15:06,560
+conseguir
+
+321
+00:15:03,800 --> 00:15:08,839
+eh corrigir essas falhas o mais breve
+
+322
+00:15:06,560 --> 00:15:11,440
+possível nós temos a característica de
+
+323
+00:15:08,839 --> 00:15:13,920
+proteção e segurança proteção barra
+
+324
+00:15:11,440 --> 00:15:17,440
+segurança que na verdade leva em
+
+325
+00:15:13,920 --> 00:15:21,199
+consideração a capacidade do software eh
+
+326
+00:15:17,440 --> 00:15:25,040
+suportar ataques e ameaças Isso inclui
+
+327
+00:15:21,199 --> 00:15:27,279
+proteção de dados e e privacidade esses
+
+328
+00:15:25,040 --> 00:15:29,519
+dados nós temos a característica de
+
+329
+00:15:27,279 --> 00:15:32,000
+manutenibilidade que capacidade do
+
+330
+00:15:29,519 --> 00:15:35,680
+software H ser
+
+331
+00:15:32,000 --> 00:15:37,959
+alterado atualizado adaptado e evoluído
+
+332
+00:15:35,680 --> 00:15:40,120
+sem produzir contraindicações de
+
+333
+00:15:37,959 --> 00:15:43,079
+manutenção ou seja que outras partes do
+
+334
+00:15:40,120 --> 00:15:47,480
+software deixem de funcionar então
+
+335
+00:15:43,079 --> 00:15:49,639
+Eh nesse quisito se considera quão fácil
+
+336
+00:15:47,480 --> 00:15:52,440
+é manter e evoluir o
+
+337
+00:15:49,639 --> 00:15:54,920
+software uma outra característica é de
+
+338
+00:15:52,440 --> 00:15:57,519
+portabilidade Ou seja a capacidade do
+
+339
+00:15:54,920 --> 00:15:59,680
+software ser executado em diversas
+
+340
+00:15:57,519 --> 00:16:02,279
+plataformas diversos ambientes
+
+341
+00:15:59,680 --> 00:16:04,199
+diversos sistemas operacionais e
+
+342
+00:16:02,279 --> 00:16:06,240
+Finalmente nós temos a característica de
+
+343
+00:16:04,199 --> 00:16:09,839
+sustentabilidade que leva a consideração
+
+344
+00:16:06,240 --> 00:16:12,480
+em prática sustentáveis ele considera
+
+345
+00:16:09,839 --> 00:16:15,319
+quão Qual é o recurso Qual é o impacto
+
+346
+00:16:12,480 --> 00:16:17,759
+ambiental que os recursos computacionais
+
+347
+00:16:15,319 --> 00:16:21,959
+eh necessários ao funcionamento do
+
+348
+00:16:17,759 --> 00:16:24,720
+software causam no meio ambiente
+
+349
+00:16:21,959 --> 00:16:27,000
+ã e nós temos as características de
+
+350
+00:16:24,720 --> 00:16:30,880
+qualidade em uso que
+
+351
+00:16:27,000 --> 00:16:33,160
+são eficácia eficiência
+
+352
+00:16:30,880 --> 00:16:35,360
+satisfação prevenção de riscos e
+
+353
+00:16:33,160 --> 00:16:37,279
+cobertura de contexto vamos falar um
+
+354
+00:16:35,360 --> 00:16:38,959
+pouquinho sobre cada uma delas a
+
+355
+00:16:37,279 --> 00:16:41,199
+característica de eficácia leva em
+
+356
+00:16:38,959 --> 00:16:43,319
+consideração a capacidade do usuário
+
+357
+00:16:41,199 --> 00:16:45,600
+Alcançar objetivos com precisão e
+
+358
+00:16:43,319 --> 00:16:47,800
+completude a característica de
+
+359
+00:16:45,600 --> 00:16:49,680
+eficiência leva em
+
+360
+00:16:47,800 --> 00:16:53,120
+consideração Qual a quantidade de
+
+361
+00:16:49,680 --> 00:16:56,399
+recursos gastos com relação ao tempo
+
+362
+00:16:53,120 --> 00:16:58,240
+para realizar cada tarefa e a
+
+363
+00:16:56,399 --> 00:17:00,399
+característica de satisfação o nome já
+
+364
+00:16:58,240 --> 00:17:01,800
+diz leva em consideração a satisfação do
+
+365
+00:17:00,399 --> 00:17:05,720
+usuário leva em consideração a
+
+366
+00:17:01,800 --> 00:17:08,880
+experiência do usuário o quão feliz o
+
+367
+00:17:05,720 --> 00:17:10,480
+quão engajado o qu quão satisfeito ele
+
+368
+00:17:08,880 --> 00:17:13,000
+fica em utilizar o
+
+369
+00:17:10,480 --> 00:17:15,120
+software Além disso nós temos a a
+
+370
+00:17:13,000 --> 00:17:18,600
+característica de prevenção de riscos
+
+371
+00:17:15,120 --> 00:17:21,240
+que leva em consideração como o software
+
+372
+00:17:18,600 --> 00:17:24,480
+é capaz de evitar impactos negativos que
+
+373
+00:17:21,240 --> 00:17:27,079
+possam eh causar problemas ao software
+
+374
+00:17:24,480 --> 00:17:29,440
+então leva em consideração
+
+375
+00:17:27,079 --> 00:17:32,960
+eh a
+
+376
+00:17:29,440 --> 00:17:36,200
+que esses riscos ocorram ou Cao causo
+
+377
+00:17:32,960 --> 00:17:40,200
+causo ou caso eles ocorram como software
+
+378
+00:17:36,200 --> 00:17:42,360
+capaz de mitigar a o seu Impacto então
+
+379
+00:17:40,200 --> 00:17:44,120
+isso leva em consideração segurança e
+
+380
+00:17:42,360 --> 00:17:46,160
+proteção em diversos
+
+381
+00:17:44,120 --> 00:17:47,760
+contextos Finalmente nós temos a
+
+382
+00:17:46,160 --> 00:17:49,080
+cobertura de contexto que leva em
+
+383
+00:17:47,760 --> 00:17:51,120
+consideração a adaptabilidade do
+
+384
+00:17:49,080 --> 00:17:54,039
+software de que maneira o software é
+
+385
+00:17:51,120 --> 00:17:57,320
+capaz de se adaptar a ambientes diversos
+
+386
+00:17:54,039 --> 00:17:57,320
+e situações de uso
+
+387
+00:17:57,840 --> 00:18:05,000
+diversas agora nós vamos falar sobre a
+
+388
+00:18:00,360 --> 00:18:07,280
+ISO 25.12 cuja última versão é a de 2008
+
+389
+00:18:05,000 --> 00:18:11,000
+que enfoca no modelo de qualidade de
+
+390
+00:18:07,280 --> 00:18:12,880
+dados Então ela descreve
+
+391
+00:18:11,000 --> 00:18:15,799
+características voltadas para a
+
+392
+00:18:12,880 --> 00:18:18,039
+qualidade de dados que se dividem em
+
+393
+00:18:15,799 --> 00:18:21,400
+duas categorias as categorias inerentes
+
+394
+00:18:18,039 --> 00:18:23,120
+e as categorias Ah e as aliás as que
+
+395
+00:18:21,400 --> 00:18:25,679
+encob que envolvem duas categorias que
+
+396
+00:18:23,120 --> 00:18:27,720
+englobam características inerentes e
+
+397
+00:18:25,679 --> 00:18:30,240
+características dependentes do sistema
+
+398
+00:18:27,720 --> 00:18:32,559
+as características inerentes elas levam
+
+399
+00:18:30,240 --> 00:18:35,880
+em consideração a qualidade dos dados
+
+400
+00:18:32,559 --> 00:18:38,159
+como eles são de maneira independente do
+
+401
+00:18:35,880 --> 00:18:40,000
+contexto em que eles são usados já as
+
+402
+00:18:38,159 --> 00:18:41,720
+características dependentes do sistema
+
+403
+00:18:40,000 --> 00:18:44,080
+leva em consideração a qualidade dos
+
+404
+00:18:41,720 --> 00:18:47,120
+dados considerando o contexto em que o
+
+405
+00:18:44,080 --> 00:18:49,360
+sistema utiliza esses
+
+406
+00:18:47,120 --> 00:18:50,960
+dados Então vamos falar sobre as
+
+407
+00:18:49,360 --> 00:18:52,919
+características inerentes as
+
+408
+00:18:50,960 --> 00:18:54,240
+características inerentes elas cobrem
+
+409
+00:18:52,919 --> 00:18:55,760
+precisão
+
+410
+00:18:54,240 --> 00:18:59,039
+atualidade
+
+411
+00:18:55,760 --> 00:19:00,600
+completude consistência credibilidade e
+
+412
+00:18:59,039 --> 00:19:03,480
+facilidade de
+
+413
+00:19:00,600 --> 00:19:06,919
+entendimento com relação à precisão essa
+
+414
+00:19:03,480 --> 00:19:11,200
+característica ela reflete quão corretos
+
+415
+00:19:06,919 --> 00:19:13,400
+e livres de erros os dados estão com
+
+416
+00:19:11,200 --> 00:19:16,720
+relação a uma determinada fonte ou um
+
+417
+00:19:13,400 --> 00:19:20,440
+determinado padrão a característica de
+
+418
+00:19:16,720 --> 00:19:21,880
+atualidade determina se os dados eles
+
+419
+00:19:20,440 --> 00:19:25,240
+estão
+
+420
+00:19:21,880 --> 00:19:28,919
+atualizados com relação ao momento atual
+
+421
+00:19:25,240 --> 00:19:30,880
+de referência com relação à completude
+
+422
+00:19:28,919 --> 00:19:33,760
+essa característica tenta determinar se
+
+423
+00:19:30,880 --> 00:19:36,360
+todos os dados necessários Estão
+
+424
+00:19:33,760 --> 00:19:38,520
+realmente
+
+425
+00:19:36,360 --> 00:19:40,760
+presentes já a característica de
+
+426
+00:19:38,520 --> 00:19:43,679
+consistência ela determina a
+
+427
+00:19:40,760 --> 00:19:45,440
+uniformidade e a coerência entre os
+
+428
+00:19:43,679 --> 00:19:48,159
+dados a
+
+429
+00:19:45,440 --> 00:19:49,600
+credibilidade leva em consideração a
+
+430
+00:19:48,159 --> 00:19:53,159
+confiabilidade
+
+431
+00:19:49,600 --> 00:19:56,000
+eh dos dados com relação à sua origem ou
+
+432
+00:19:53,159 --> 00:19:59,159
+a sua qualidade e a facilidade de
+
+433
+00:19:56,000 --> 00:20:01,960
+entendimento se refere a a a clareza e
+
+434
+00:19:59,159 --> 00:20:06,480
+simplicidade dos dados quão fácil eles
+
+435
+00:20:01,960 --> 00:20:08,559
+são de eh serem compreendidos pelos
+
+436
+00:20:06,480 --> 00:20:11,559
+usuários já as características
+
+437
+00:20:08,559 --> 00:20:14,960
+dependentes do sistema elas cobrem
+
+438
+00:20:11,559 --> 00:20:18,440
+acessibilidade conformidade
+
+439
+00:20:14,960 --> 00:20:20,960
+eficiência portabilidade precisão de
+
+440
+00:20:18,440 --> 00:20:22,600
+representação recuperabilidade
+
+441
+00:20:20,960 --> 00:20:25,280
+segurança
+
+442
+00:20:22,600 --> 00:20:27,679
+rastreabilidade relevância
+
+443
+00:20:25,280 --> 00:20:30,120
+ã e nós vamos falar um pouquinho sobre
+
+444
+00:20:27,679 --> 00:20:32,120
+cada uma delas então a acessibilidade
+
+445
+00:20:30,120 --> 00:20:34,480
+leva em consideração a facilidade com
+
+446
+00:20:32,120 --> 00:20:38,760
+que os usuários que TM autorização
+
+447
+00:20:34,480 --> 00:20:42,360
+obviamente conseguem acessar os dados a
+
+448
+00:20:38,760 --> 00:20:46,000
+conformidade verifica se os dados eh
+
+449
+00:20:42,360 --> 00:20:49,080
+seguem normas e e regulamentações
+
+450
+00:20:46,000 --> 00:20:51,760
+estabelecidas garantindo o cumprimento
+
+451
+00:20:49,080 --> 00:20:55,280
+de determinadas políticas de dados a
+
+452
+00:20:51,760 --> 00:20:58,200
+eficiência ela avalia o desempenho de do
+
+453
+00:20:55,280 --> 00:21:00,559
+acesso e da da manipulação dos dados no
+
+454
+00:20:58,200 --> 00:21:04,280
+sistema
+
+455
+00:21:00,559 --> 00:21:07,120
+a portabilidade determina quão fácil
+
+456
+00:21:04,280 --> 00:21:09,760
+é que os dados possam ser transferidos
+
+457
+00:21:07,120 --> 00:21:12,200
+entre sistemas a precisão de
+
+458
+00:21:09,760 --> 00:21:14,919
+representação ela tenta garantir que os
+
+459
+00:21:12,200 --> 00:21:17,720
+dados sejam apresentados em formato
+
+460
+00:21:14,919 --> 00:21:21,039
+adequado e claro para o uso a que ele se
+
+461
+00:21:17,720 --> 00:21:26,600
+destina a a recuperabilidade
+
+462
+00:21:21,039 --> 00:21:30,279
+ela mé a capacidade de dados perdidos ou
+
+463
+00:21:26,600 --> 00:21:34,840
+corrompidos serem
+
+464
+00:21:30,279 --> 00:21:37,919
+operados a segurança ela tenta garantir
+
+465
+00:21:34,840 --> 00:21:41,320
+que eh usuários não
+
+466
+00:21:37,919 --> 00:21:44,440
+autorizados não possam acessar
+
+467
+00:21:41,320 --> 00:21:47,760
+eh determinados dados e garante que
+
+468
+00:21:44,440 --> 00:21:50,520
+esses dados permaneçam íntegros a
+
+469
+00:21:47,760 --> 00:21:53,559
+rastreabilidade ela determina a
+
+470
+00:21:50,520 --> 00:21:54,840
+capacidade de se rastrear a origem dos
+
+471
+00:21:53,559 --> 00:21:58,000
+dados
+
+472
+00:21:54,840 --> 00:22:01,679
+e o conjunto de alterações que esses que
+
+473
+00:21:58,000 --> 00:22:03,799
+esses dados sofreram ao longo do uso e a
+
+474
+00:22:01,679 --> 00:22:06,679
+relevância
+
+475
+00:22:03,799 --> 00:22:08,880
+determina quão úteis esses dados
+
+476
+00:22:06,679 --> 00:22:11,919
+Realmente são e como eles podem ser
+
+477
+00:22:08,880 --> 00:22:13,559
+aplicáveis ao contexto de uso essa é uma
+
+478
+00:22:11,919 --> 00:22:16,039
+medição um pouco mais complexa Na minha
+
+479
+00:22:13,559 --> 00:22:20,440
+opinião
+
+480
+00:22:16,039 --> 00:22:25,320
+Ah agora nós vamos falar da série 2520 a
+
+481
+00:22:20,440 --> 00:22:27,520
+2529 na verdade a série vai até
+
+482
+00:22:25,320 --> 00:22:34,240
+a
+
+483
+00:22:27,520 --> 00:22:36,520
+25.000 e 24 da 25.025 a 28 elas ainda
+
+484
+00:22:34,240 --> 00:22:38,679
+estão no desenvolvimento depois ela pula
+
+485
+00:22:36,520 --> 00:22:41,240
+para 25.29
+
+486
+00:22:38,679 --> 00:22:44,279
+eh então
+
+487
+00:22:41,240 --> 00:22:47,279
+Eh essa série ela estabelece normas
+
+488
+00:22:44,279 --> 00:22:49,240
+específicas para que permitam determinar
+
+489
+00:22:47,279 --> 00:22:50,720
+que permitam aliás que permitam avaliar
+
+490
+00:22:49,240 --> 00:22:52,440
+a qualidade do software então elas
+
+491
+00:22:50,720 --> 00:22:55,640
+estabelecem padrões de medidas de
+
+492
+00:22:52,440 --> 00:22:58,559
+qualidade então a ISO
+
+493
+00:22:55,640 --> 00:23:03,240
+2520 ela tenta fornecer orientações
+
+494
+00:22:58,559 --> 00:23:06,520
+Gerais para que possa se eh estabelecer
+
+495
+00:23:03,240 --> 00:23:09,000
+o processo de como medir a qualidade
+
+496
+00:23:06,520 --> 00:23:11,320
+do Isso inclui
+
+497
+00:23:09,000 --> 00:23:15,760
+diretrizes ou
+
+498
+00:23:11,320 --> 00:23:19,240
+seja instruções sobre Como selecionar e
+
+499
+00:23:15,760 --> 00:23:22,960
+como aplicar os métodos de medição a a
+
+500
+00:23:19,240 --> 00:23:25,360
+sua última versão é a de
+
+501
+00:23:22,960 --> 00:23:31,039
+2019 já
+
+502
+00:23:25,360 --> 00:23:33,400
+ISO 2521 ela introduz elementos de de
+
+503
+00:23:31,039 --> 00:23:35,520
+medida de qualidade que incluem medidas
+
+504
+00:23:33,400 --> 00:23:37,640
+de qualidade base e medidas de qualidade
+
+505
+00:23:35,520 --> 00:23:41,159
+derivadas a partir das medidas de
+
+506
+00:23:37,640 --> 00:23:44,000
+qualidade base ah essas medidas elas
+
+507
+00:23:41,159 --> 00:23:46,120
+procuram facilitar as avaliações de de
+
+508
+00:23:44,000 --> 00:23:48,840
+qualidade mais sistemáticas e
+
+509
+00:23:46,120 --> 00:23:50,320
+padronizadas e a sua última versão é a
+
+510
+00:23:48,840 --> 00:23:53,440
+de
+
+511
+00:23:50,320 --> 00:23:56,760
+2012 nós temos também a
+
+512
+00:23:53,440 --> 00:23:59,240
+25022 que foca em medidas de qualidades
+
+513
+00:23:56,760 --> 00:24:01,320
+externas que busca com avaliar o
+
+514
+00:23:59,240 --> 00:24:04,039
+comportamento e o desempenho do software
+
+515
+00:24:01,320 --> 00:24:06,320
+em ambientes reais de operação Ou seja
+
+516
+00:24:04,039 --> 00:24:11,120
+no ambiente do cliente no ambiente dos
+
+517
+00:24:06,320 --> 00:24:14,400
+usuários e a sua última versão é de
+
+518
+00:24:11,120 --> 00:24:17,440
+2016 e nós temos também a
+
+519
+00:24:14,400 --> 00:24:18,880
+25.23 que se preocupa com medidas de
+
+520
+00:24:17,440 --> 00:24:23,400
+qualidade interna que leva em
+
+521
+00:24:18,880 --> 00:24:26,039
+consideração eh quão bem o código foi
+
+522
+00:24:23,400 --> 00:24:30,320
+escrito e estruturado de tal maneira que
+
+523
+00:24:26,039 --> 00:24:33,880
+possa ser possível mantê-lo testá-lo e
+
+524
+00:24:30,320 --> 00:24:38,679
+inspecioná-lo o quão eficiente é esse é
+
+525
+00:24:33,880 --> 00:24:44,000
+esse código a sua última versão é a
+
+526
+00:24:38,679 --> 00:24:47,240
+2016 e nós temos a ISO 25 1024 que se
+
+527
+00:24:44,000 --> 00:24:49,720
+concentra em medidas de qualidade em uso
+
+528
+00:24:47,240 --> 00:24:51,880
+para determinar Qual a satisfação do
+
+529
+00:24:49,720 --> 00:24:54,520
+usuário levando em consideração a
+
+530
+00:24:51,880 --> 00:24:57,360
+efetividade a eficiência e a
+
+531
+00:24:54,520 --> 00:24:58,840
+produtividade do usuário durante a sua
+
+532
+00:24:57,360 --> 00:25:02,159
+interação com o software
+
+533
+00:24:58,840 --> 00:25:06,159
+a sua última versão é a
+
+534
+00:25:02,159 --> 00:25:08,080
+2015 E aí nós temos a 25.29 lembrando
+
+535
+00:25:06,159 --> 00:25:11,880
+que a
+
+536
+00:25:08,080 --> 00:25:13,840
+25.025 até a 25.28 são normas que ainda
+
+537
+00:25:11,880 --> 00:25:17,399
+não foram concluídas estão em
+
+538
+00:25:13,840 --> 00:25:21,600
+desenvolvimento então a 25.29 ela
+
+539
+00:25:17,399 --> 00:25:24,440
+fornece diretrizes para como eh avaliar
+
+540
+00:25:21,600 --> 00:25:26,520
+a qualidade ela tem o objetivo de
+
+541
+00:25:24,440 --> 00:25:29,440
+garantir que as avaliações elas sejam
+
+542
+00:25:26,520 --> 00:25:32,600
+consistentes e que possam ser repetidas
+
+543
+00:25:29,440 --> 00:25:35,159
+de tal forma que isso possa aumentar a
+
+544
+00:25:32,600 --> 00:25:38,919
+confiança nos resultados a sua última
+
+545
+00:25:35,159 --> 00:25:38,919
+versão é a 2015
+
+546
+00:25:39,320 --> 00:25:45,480
+eh vou falar um pouquinho sobre a ISO
+
+547
+00:25:42,440 --> 00:25:48,600
+230 a última versão dessa norma é a de
+
+548
+00:25:45,480 --> 00:25:51,600
+2019 ela enfoque em requisitos de
+
+549
+00:25:48,600 --> 00:25:53,640
+qualidade Então ela tenta fornecer
+
+550
+00:25:51,600 --> 00:25:55,679
+diretrizes que permitam identificar
+
+551
+00:25:53,640 --> 00:25:57,640
+documentar e utilizar requisitos de
+
+552
+00:25:55,679 --> 00:25:59,840
+qualidade no desenvolvimento de software
+
+553
+00:25:57,640 --> 00:26:02,679
+de de tal forma que seja possível
+
+554
+00:25:59,840 --> 00:26:05,120
+auxiliar a garantir que o produto final
+
+555
+00:26:02,679 --> 00:26:07,440
+Realmente realmente atenda à
+
+556
+00:26:05,120 --> 00:26:10,840
+expectativas de
+
+557
+00:26:07,440 --> 00:26:12,960
+qualidade Então ela recomenda boas
+
+558
+00:26:10,840 --> 00:26:15,640
+práticas para a definição de requisitos
+
+559
+00:26:12,960 --> 00:26:17,399
+de qualidade durante o processo de
+
+560
+00:26:15,640 --> 00:26:19,360
+especificação de requisitos e de
+
+561
+00:26:17,399 --> 00:26:22,520
+desenvolvimento
+
+562
+00:26:19,360 --> 00:26:24,440
+ah auxilia na comunicação entre as
+
+563
+00:26:22,520 --> 00:26:26,799
+partes interessadas Lembrando que parte
+
+564
+00:26:24,440 --> 00:26:29,039
+interessada é qualquer pessoa que tenha
+
+565
+00:26:26,799 --> 00:26:30,799
+interesse no desenvolvimento sof
+
+566
+00:26:29,039 --> 00:26:32,000
+afetará o seu desenvolvimento ou será
+
+567
+00:26:30,799 --> 00:26:34,760
+afetado por
+
+568
+00:26:32,000 --> 00:26:36,880
+ele também destaca a importância de
+
+569
+00:26:34,760 --> 00:26:39,760
+definir os requisitos de maneira clara e
+
+570
+00:26:36,880 --> 00:26:43,279
+mensurável Ou seja que eles possam ser
+
+571
+00:26:39,760 --> 00:26:45,720
+medidos e aborda diversos aspectos entre
+
+572
+00:26:43,279 --> 00:26:47,640
+eles segurança desempenho confiabilidade
+
+573
+00:26:45,720 --> 00:26:49,679
+e
+
+574
+00:26:47,640 --> 00:26:51,679
+usabilidade então os principais
+
+575
+00:26:49,679 --> 00:26:54,679
+objetivos da ISO
+
+576
+00:26:51,679 --> 00:26:59,520
+230 são garantir que os requisitos de
+
+577
+00:26:54,679 --> 00:27:02,320
+qualidade sejam tratados desde início
+
+578
+00:26:59,520 --> 00:27:05,279
+desenvolvimento também reduzir riscos
+
+579
+00:27:02,320 --> 00:27:07,320
+Associados a que o os requisitos de
+
+580
+00:27:05,279 --> 00:27:09,320
+qualidade sejam insuficientes ou tenham
+
+581
+00:27:07,320 --> 00:27:12,320
+sido mal definidos
+
+582
+00:27:09,320 --> 00:27:14,559
+e facilitar a verificação e validação do
+
+583
+00:27:12,320 --> 00:27:15,799
+software de forma garantir a
+
+584
+00:27:14,559 --> 00:27:17,840
+conformidade com os requisitos de
+
+585
+00:27:15,799 --> 00:27:20,279
+qualidade estabelecidos Lembrando que
+
+586
+00:27:17,840 --> 00:27:22,919
+verificação determina se o software está
+
+587
+00:27:20,279 --> 00:27:25,679
+de acordo com os requisitos e validação
+
+588
+00:27:22,919 --> 00:27:27,159
+é que esses requisitos realmente sejam
+
+589
+00:27:25,679 --> 00:27:30,039
+úteis para
+
+590
+00:27:27,159 --> 00:27:32,679
+hã os usuários a que o software se
+
+591
+00:27:30,039 --> 00:27:32,679
+destinam
+
+592
+00:27:33,440 --> 00:27:41,679
+Eh vamos falar agora da série 2540 2545
+
+593
+00:27:38,240 --> 00:27:44,240
+que leva em conta considera o processo
+
+594
+00:27:41,679 --> 00:27:46,799
+de avaliação de qualidade então elas
+
+595
+00:27:44,240 --> 00:27:49,360
+descrevem o processo de avaliação e
+
+596
+00:27:46,799 --> 00:27:52,679
+oferecem orientações diretrizes para
+
+597
+00:27:49,360 --> 00:27:58,480
+organizar e realizar essas avaliações de
+
+598
+00:27:52,679 --> 00:28:01,279
+qualidade Então as normas eh 25.040 2545
+
+599
+00:27:58,480 --> 00:28:05,320
+elas focam no planejamento execução e
+
+600
+00:28:01,279 --> 00:28:07,880
+documentação de avaliações de qualidade
+
+601
+00:28:05,320 --> 00:28:11,000
+Ah então a ISO
+
+602
+00:28:07,880 --> 00:28:13,360
+240 ela sugere uma estrutura para o
+
+603
+00:28:11,000 --> 00:28:15,640
+processo de avariação de qualidade ela
+
+604
+00:28:13,360 --> 00:28:18,240
+fornece uma visão Geral das etapas e
+
+605
+00:28:15,640 --> 00:28:21,159
+atividades envolvidas nesse processo e a
+
+606
+00:28:18,240 --> 00:28:25,200
+sua última versão é a
+
+607
+00:28:21,159 --> 00:28:27,279
+2024 a já ISO 2541 ela fornece
+
+608
+00:28:25,200 --> 00:28:30,320
+diretrizes detalhadas para o
+
+609
+00:28:27,279 --> 00:28:33,080
+planejamento e gestão de avaliações de
+
+610
+00:28:30,320 --> 00:28:35,519
+qualidade Isso inclui a preparação
+
+611
+00:28:33,080 --> 00:28:39,039
+execução e monitoramento das avaliações
+
+612
+00:28:35,519 --> 00:28:42,159
+a última versão dessa norma é a
+
+613
+00:28:39,039 --> 00:28:45,799
+2012 a ISO
+
+614
+00:28:42,159 --> 00:28:48,799
+242 ela propõe métodos específicos para
+
+615
+00:28:45,799 --> 00:28:51,200
+realizar avaliações de qualidade oferece
+
+616
+00:28:48,799 --> 00:28:55,559
+critérios e técnicas aplicáveis em
+
+617
+00:28:51,200 --> 00:28:58,480
+vários contextos a sua última versão é a
+
+618
+00:28:55,559 --> 00:29:00,559
+2019 finalmente aiso
+
+619
+00:28:58,480 --> 00:29:05,120
+2543 a
+
+620
+00:29:00,559 --> 00:29:07,480
+2545 elas oferecem o elas propõem
+
+621
+00:29:05,120 --> 00:29:09,880
+orientações técnicas adicionais sobre
+
+622
+00:29:07,480 --> 00:29:11,399
+processo de avariação Isso inclui
+
+623
+00:29:09,880 --> 00:29:13,320
+detalhamentos específicos para
+
+624
+00:29:11,399 --> 00:29:17,039
+determinadas áreas ou abordagem de
+
+625
+00:29:13,320 --> 00:29:20,279
+qualidade elas estão nas versões 2013
+
+626
+00:29:17,039 --> 00:29:23,679
+2024 e 2010
+
+627
+00:29:20,279 --> 00:29:26,120
+respectivamente então nós concluímos
+
+628
+00:29:23,679 --> 00:29:28,840
+essa introdução aos organismos
+
+629
+00:29:26,120 --> 00:29:30,559
+normativos e as normas de qualidade
+
+630
+00:29:28,840 --> 00:29:34,440
+Square ISO
+
+631
+00:29:30,559 --> 00:29:37,240
+eec 25000 Lembrando que para detalhes
+
+632
+00:29:34,440 --> 00:29:40,399
+mais profundos é necessário pagar para
+
+633
+00:29:37,240 --> 00:29:44,200
+ter essa informação O que é liberado
+
+634
+00:29:40,399 --> 00:29:48,840
+gratuitamente gratuitamente ao público
+
+635
+00:29:44,200 --> 00:29:51,840
+é um conjunto de informações mais Gerais
+
+636
+00:29:48,840 --> 00:29:54,200
+bom eu espero que vocês tenham gostado
+
+637
+00:29:51,840 --> 00:29:56,760
+dessa aula Espero que o conteúdo tenha
+
+638
+00:29:54,200 --> 00:29:58,360
+sido considerado útil se vocês gostaram
+
+639
+00:29:56,760 --> 00:30:00,600
+desse vídeo eu peço que você vocês
+
+640
+00:29:58,360 --> 00:30:02,880
+curtam esse vídeo Compartilhe o conteúdo
+
+641
+00:30:00,600 --> 00:30:05,240
+com quem possa interessar e nós nos
+
+642
+00:30:02,880 --> 00:30:08,240
+vemos nas próximas aulas obrigado pela
+
+643
+00:30:05,240 --> 00:30:08,240
+atenção
+

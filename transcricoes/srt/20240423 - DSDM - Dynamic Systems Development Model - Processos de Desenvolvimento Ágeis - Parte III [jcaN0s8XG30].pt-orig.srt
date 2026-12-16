@@ -1,0 +1,2016 @@
+1
+00:00:05,520 --> 00:00:09,760
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,439 --> 00:00:11,679
+de software com enfas o ML Eu sou
+
+3
+00:00:09,760 --> 00:00:13,280
+professor julianes gues e eu já atuo na
+
+4
+00:00:11,679 --> 00:00:15,519
+área de modelagem de software há vários
+
+5
+00:00:13,280 --> 00:00:17,439
+anos eu tenho quatro livos publicados
+
+6
+00:00:15,519 --> 00:00:19,359
+sobre o assunto e eu já ministrei
+
+7
+00:00:17,439 --> 00:00:20,880
+diversas palestras e cursos técnicos so
+
+8
+00:00:19,359 --> 00:00:24,439
+modelagem de software utilizando a
+
+9
+00:00:20,880 --> 00:00:26,800
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:24,439 --> 00:00:28,960
+continuidade ao tema de processos de
+
+11
+00:00:26,800 --> 00:00:31,599
+desenvolvimento de software mais
+
+12
+00:00:28,960 --> 00:00:34,640
+exatamente sobre processos de
+
+13
+00:00:31,599 --> 00:00:37,719
+desenvolvimento ágeis Então vamos dar
+
+14
+00:00:34,640 --> 00:00:37,719
+início à nossa
+
+15
+00:00:39,600 --> 00:00:46,160
+aula essa é então a terceira aula sobre
+
+16
+00:00:43,360 --> 00:00:47,760
+processos ágeis dessa vez eu vou falar
+
+17
+00:00:46,160 --> 00:00:51,000
+sobre o processo
+
+18
+00:00:47,760 --> 00:00:54,199
+dsdm que é a abreviatura de dynamic
+
+19
+00:00:51,000 --> 00:00:55,920
+Systems development method o método de
+
+20
+00:00:54,199 --> 00:00:59,920
+desenvolvimento de sistemas
+
+21
+00:00:55,920 --> 00:00:59,920
+dinâmicos ah
+
+22
+00:01:00,320 --> 00:01:06,080
+Aqui nós temos então uma figura
+
+23
+00:01:03,119 --> 00:01:10,920
+ilustrando o processo como um todo
+
+24
+00:01:06,080 --> 00:01:13,520
+ah na verdade o dsdm ele tem três fases
+
+25
+00:01:10,920 --> 00:01:16,759
+principais a fase de
+
+26
+00:01:13,520 --> 00:01:21,200
+pré-projeto a fase de ciclo de vida onde
+
+27
+00:01:16,759 --> 00:01:24,960
+ocorre o o processo propriamente dito e
+
+28
+00:01:21,200 --> 00:01:27,799
+a fase de pós-projeto Na verdade o
+
+29
+00:01:24,960 --> 00:01:30,560
+principal do dsdm está no ciclo de vida
+
+30
+00:01:27,799 --> 00:01:32,399
+do projeto mas antes de de se iniciar
+
+31
+00:01:30,560 --> 00:01:35,040
+esse ciclo existe uma fase de
+
+32
+00:01:32,399 --> 00:01:37,680
+pré-projeto onde é feito uma
+
+33
+00:01:35,040 --> 00:01:40,479
+identificação inicial do projeto é feito
+
+34
+00:01:37,680 --> 00:01:43,640
+uma negociação dos requisitos é
+
+35
+00:01:40,479 --> 00:01:46,280
+estabelecido um orçamento e é feito uma
+
+36
+00:01:43,640 --> 00:01:47,360
+assinatura do contrato é importante
+
+37
+00:01:46,280 --> 00:01:52,520
+chamar
+
+38
+00:01:47,360 --> 00:01:56,280
+atenção que o dsdm é um método ágil que
+
+39
+00:01:52,520 --> 00:01:57,840
+é voltado que é que é baseado num
+
+40
+00:01:56,280 --> 00:02:00,360
+contrato diferente do que algumas
+
+41
+00:01:57,840 --> 00:02:02,759
+pessoas podem pensar existem métodos
+
+42
+00:02:00,360 --> 00:02:04,119
+ágeis que estabelece um contrato um
+
+43
+00:02:02,759 --> 00:02:07,159
+deles é o
+
+44
+00:02:04,119 --> 00:02:09,759
+dsdm bom no ciclo de vida do projeto
+
+45
+00:02:07,159 --> 00:02:12,440
+propriamente dito existe um estudo de
+
+46
+00:02:09,759 --> 00:02:14,599
+viabilidade obviamente se não for
+
+47
+00:02:12,440 --> 00:02:18,840
+considerado viável desenvolver o
+
+48
+00:02:14,599 --> 00:02:21,280
+software ele vai ser
+
+49
+00:02:18,840 --> 00:02:24,560
+encerrado caso contrário depois do
+
+50
+00:02:21,280 --> 00:02:27,360
+estudo de viabilidade é feito estudo de
+
+51
+00:02:24,560 --> 00:02:30,360
+negócio onde se estuda um pouco mais
+
+52
+00:02:27,360 --> 00:02:33,400
+profundamente o negócio para o qual
+
+53
+00:02:30,360 --> 00:02:35,959
+o software se destina a organização
+
+54
+00:02:33,400 --> 00:02:40,000
+Empresarial depois é produzido o modelo
+
+55
+00:02:35,959 --> 00:02:42,720
+funcional em seguida se passa para o
+
+56
+00:02:40,000 --> 00:02:45,200
+projeto em construção e depois para a
+
+57
+00:02:42,720 --> 00:02:49,599
+implementação esses três
+
+58
+00:02:45,200 --> 00:02:52,440
+últimos estágios na verdade eles são um
+
+59
+00:02:49,599 --> 00:02:54,760
+conjunto de iterações cada um deles é um
+
+60
+00:02:52,440 --> 00:02:57,800
+conjunto de iteração de interações com
+
+61
+00:02:54,760 --> 00:03:00,239
+diversos Passos como nós vamos
+
+62
+00:02:57,800 --> 00:03:02,840
+estudar então se for considerar
+
+63
+00:03:00,239 --> 00:03:03,920
+necessário pode se voltar para o estudo
+
+64
+00:03:02,840 --> 00:03:07,159
+de
+
+65
+00:03:03,920 --> 00:03:09,840
+negócio ou pode se voltar para o modelo
+
+66
+00:03:07,159 --> 00:03:13,360
+funcional pode repetir o processo de
+
+67
+00:03:09,840 --> 00:03:17,760
+modelo ou passo de modelo funcional
+
+68
+00:03:13,360 --> 00:03:20,159
+ã E caso contrário caso o software tenha
+
+69
+00:03:17,760 --> 00:03:23,120
+sido considerado concluído Então se
+
+70
+00:03:20,159 --> 00:03:25,840
+passa paraa fase de pós-projeto onde o
+
+71
+00:03:23,120 --> 00:03:26,879
+software passa a ser utilizado
+
+72
+00:03:25,840 --> 00:03:29,799
+totalmente
+
+73
+00:03:26,879 --> 00:03:32,319
+H existem eventualmente
+
+74
+00:03:29,799 --> 00:03:34,640
+algumas manutenções e já se começa a
+
+75
+00:03:32,319 --> 00:03:35,799
+pensar nas fases seguintes na evolução
+
+76
+00:03:34,640 --> 00:03:40,000
+do
+
+77
+00:03:35,799 --> 00:03:43,120
+software bom Aqui nós temos uma figura
+
+78
+00:03:40,000 --> 00:03:46,319
+onde se detalha melhor o ciclo de vida
+
+79
+00:03:43,120 --> 00:03:53,319
+desse processo sem levar em consideração
+
+80
+00:03:46,319 --> 00:03:53,319
+a a fase A pré-fórmula
+
+81
+00:04:00,040 --> 00:04:04,439
+depois que o software for considerado o
+
+82
+00:04:02,239 --> 00:04:07,319
+projeto for considerado viável então nós
+
+83
+00:04:04,439 --> 00:04:09,360
+temos um estudo de negócio e aí Nós
+
+84
+00:04:07,319 --> 00:04:13,680
+entramos após estudo de negócio Nós
+
+85
+00:04:09,360 --> 00:04:16,880
+entramos no na iteração do modelo
+
+86
+00:04:13,680 --> 00:04:19,079
+funcional onde nós temos as etapas de
+
+87
+00:04:16,880 --> 00:04:23,759
+identificar o protótipo
+
+88
+00:04:19,079 --> 00:04:26,040
+funcional determinar a ordem em que
+
+89
+00:04:23,759 --> 00:04:27,520
+Quais tarefas e em que ordem elas e
+
+90
+00:04:26,040 --> 00:04:30,840
+quando elas serão
+
+91
+00:04:27,520 --> 00:04:34,240
+desenvolvidas criação de um óp funcional
+
+92
+00:04:30,840 --> 00:04:36,960
+e revisão do protótipo funcional esse
+
+93
+00:04:34,240 --> 00:04:38,840
+ciclo pode se repetir muitas vezes e
+
+94
+00:04:36,960 --> 00:04:42,160
+quando o protótipo funcional for
+
+95
+00:04:38,840 --> 00:04:43,800
+considerado razoável se passa para fase
+
+96
+00:04:42,160 --> 00:04:47,240
+de projeto e
+
+97
+00:04:43,800 --> 00:04:50,240
+construção onde é feito como o nome já
+
+98
+00:04:47,240 --> 00:04:52,680
+diz é feito basicamente o projeto do
+
+99
+00:04:50,240 --> 00:04:56,639
+software onde se identifica O protótipo
+
+100
+00:04:52,680 --> 00:04:59,880
+do software aliás O protótipo do projeto
+
+101
+00:04:56,639 --> 00:05:02,639
+se elabora se determina um plano de
+
+102
+00:04:59,880 --> 00:05:04,840
+tarefas onde vai se vão se definir Quais
+
+103
+00:05:02,639 --> 00:05:08,560
+tarefas serão desenvolvidas em que ordem
+
+104
+00:05:04,840 --> 00:05:11,520
+e em que datas se cria um protótipo do
+
+105
+00:05:08,560 --> 00:05:14,000
+projeto e depois revisa O protótipo do
+
+106
+00:05:11,520 --> 00:05:16,600
+projeto esse ciclo pode se repetir
+
+107
+00:05:14,000 --> 00:05:18,600
+várias vezes quando o protótipo for
+
+108
+00:05:16,600 --> 00:05:19,720
+considerado razoável se passa para a
+
+109
+00:05:18,600 --> 00:05:23,199
+fase de
+
+110
+00:05:19,720 --> 00:05:25,960
+implementação onde o protótipo ele é
+
+111
+00:05:23,199 --> 00:05:28,639
+aprovado juntamente com diretrizes de
+
+112
+00:05:25,960 --> 00:05:30,319
+como desenvolvê-lo os usuários são
+
+113
+00:05:28,639 --> 00:05:32,400
+treinados
+
+114
+00:05:30,319 --> 00:05:34,840
+há uma forte
+
+115
+00:05:32,400 --> 00:05:38,080
+implementação embora a implementação
+
+116
+00:05:34,840 --> 00:05:39,360
+também ocorra nas fases anteriores e são
+
+117
+00:05:38,080 --> 00:05:43,120
+após
+
+118
+00:05:39,360 --> 00:05:45,800
+a aquele grupo de requisitos for tiver
+
+119
+00:05:43,120 --> 00:05:49,160
+sido implementado são revisados aspectos
+
+120
+00:05:45,800 --> 00:05:52,039
+do negócio e se verifica se o projeto
+
+121
+00:05:49,160 --> 00:05:55,199
+pode ser encerrado ou se é necessário um
+
+122
+00:05:52,039 --> 00:05:58,240
+estudo do negócio ou se é necessário
+
+123
+00:05:55,199 --> 00:06:01,880
+revisar o protótipo funcional ou se é
+
+124
+00:05:58,240 --> 00:06:05,240
+necessário revisar O protótipo do
+
+125
+00:06:01,880 --> 00:06:09,199
+projeto Então esse aqui é a figura Geral
+
+126
+00:06:05,240 --> 00:06:12,240
+do processo dsdm do ciclo de vida do
+
+127
+00:06:09,199 --> 00:06:15,880
+processo dsdm
+
+128
+00:06:12,240 --> 00:06:20,360
+Ah então o
+
+129
+00:06:15,880 --> 00:06:23,240
+dsdm é um projeto que é é um processo
+
+130
+00:06:20,360 --> 00:06:27,800
+que foi desenvolvido com vistas
+
+131
+00:06:23,240 --> 00:06:32,680
+a projetos que possuam cronogramas
+
+132
+00:06:27,800 --> 00:06:35,120
+curtos e orçamentos fixos que não
+
+133
+00:06:32,680 --> 00:06:38,240
+aceitam mudanças Ou pelo menos não
+
+134
+00:06:35,120 --> 00:06:41,560
+aceitam grandes mudanças então o
+
+135
+00:06:38,240 --> 00:06:44,120
+objetivo é garantir que o que o projeto
+
+136
+00:06:41,560 --> 00:06:46,800
+seja desenvolvido dentro do cronograma e
+
+137
+00:06:44,120 --> 00:06:47,960
+orçamentos estabelecidos porém sem
+
+138
+00:06:46,800 --> 00:06:51,440
+perder
+
+139
+00:06:47,960 --> 00:06:55,840
+qualidade para isso é necessário que a
+
+140
+00:06:51,440 --> 00:06:57,479
+equipe esteja fortemente eh integrada e
+
+141
+00:06:55,840 --> 00:06:59,800
+que
+
+142
+00:06:57,479 --> 00:07:02,080
+interaja tenha muita capacidade de
+
+143
+00:06:59,800 --> 00:07:06,199
+interação
+
+144
+00:07:02,080 --> 00:07:08,680
+ã Além disso que eles possam interagir
+
+145
+00:07:06,199 --> 00:07:11,440
+com os usuários finais e os gestores do
+
+146
+00:07:08,680 --> 00:07:13,560
+projeto que haja também uma capacidade
+
+147
+00:07:11,440 --> 00:07:16,120
+de definir os requisitos de forma
+
+148
+00:07:13,560 --> 00:07:18,960
+bastante Clara e que seja possível
+
+149
+00:07:16,120 --> 00:07:21,599
+priorizá-los de maneira a determinar em
+
+150
+00:07:18,960 --> 00:07:23,720
+que ordem Eles serão implementados e
+
+151
+00:07:21,599 --> 00:07:26,400
+também que serja possível decompor os
+
+152
+00:07:23,720 --> 00:07:30,000
+requisitos em módulos Essas são algumas
+
+153
+00:07:26,400 --> 00:07:32,840
+condições para que o dsdm possa ser
+
+154
+00:07:30,000 --> 00:07:32,840
+executado com
+
+155
+00:07:33,199 --> 00:07:38,560
+sucesso existe algumas situações para os
+
+156
+00:07:35,960 --> 00:07:41,360
+quais para as quais o dsdm não é
+
+157
+00:07:38,560 --> 00:07:44,319
+apropriado por exemplo projetos
+
+158
+00:07:41,360 --> 00:07:47,639
+complexos em que é muito difícil
+
+159
+00:07:44,319 --> 00:07:50,360
+decompor os requisitos bom e a
+
+160
+00:07:47,639 --> 00:07:53,360
+decomposição dos requisitos é uma
+
+161
+00:07:50,360 --> 00:07:56,680
+condição para o sucesso dsdm se isso não
+
+162
+00:07:53,360 --> 00:07:58,960
+é possível o dsdm não é apropriado uma
+
+163
+00:07:56,680 --> 00:08:02,080
+outra situação projetos em que os
+
+164
+00:07:58,960 --> 00:08:05,280
+requisitos estão pouco claros ou que
+
+165
+00:08:02,080 --> 00:08:09,800
+eles não possam ser priorizados
+
+166
+00:08:05,280 --> 00:08:12,240
+eh isso torna o dsdm muitas vezes não
+
+167
+00:08:09,800 --> 00:08:14,800
+apropriado porque pode acontecer do
+
+168
+00:08:12,240 --> 00:08:18,440
+projeto ultrapassar o prazo e o
+
+169
+00:08:14,800 --> 00:08:19,479
+orçamento estipulado e também outra
+
+170
+00:08:18,440 --> 00:08:23,560
+situação
+
+171
+00:08:19,479 --> 00:08:27,919
+é projetos em que haja uma ênfase muito
+
+172
+00:08:23,560 --> 00:08:30,680
+grande na segurança então isso exige
+
+173
+00:08:27,919 --> 00:08:34,320
+para satisfazer esse Ito não funcional
+
+174
+00:08:30,680 --> 00:08:37,159
+se exige muitos testes em vários níveis
+
+175
+00:08:34,320 --> 00:08:39,120
+muitos testes validações verificações E
+
+176
+00:08:37,159 --> 00:08:41,640
+isso também pode colidir com os
+
+177
+00:08:39,120 --> 00:08:44,519
+objetivos da dsdm que é o de cumprir
+
+178
+00:08:41,640 --> 00:08:46,640
+prazos de orçamentos Então dependendo do
+
+179
+00:08:44,519 --> 00:08:48,720
+nível de teste o nível de verificação
+
+180
+00:08:46,640 --> 00:08:51,560
+nível de validação necessário Isso pode
+
+181
+00:08:48,720 --> 00:08:55,440
+impactar nos prazos e nos e no orçamento
+
+182
+00:08:51,560 --> 00:09:00,720
+e vai contra o objetivo da da dsdm então
+
+183
+00:08:55,440 --> 00:09:02,760
+dsdm é voltada para projetos com
+
+184
+00:09:00,720 --> 00:09:06,560
+orçamentos e prazos
+
+185
+00:09:02,760 --> 00:09:09,120
+fixos Então ela não pode ser utilizada
+
+186
+00:09:06,560 --> 00:09:11,360
+em situações muito complexas ou em
+
+187
+00:09:09,120 --> 00:09:14,279
+situações que não é possível decompor os
+
+188
+00:09:11,360 --> 00:09:18,600
+requisitos ou em situações em que são
+
+189
+00:09:14,279 --> 00:09:18,600
+necessárias um nível de testes muito
+
+190
+00:09:18,680 --> 00:09:24,160
+alto então aos vou falar um pouco sobre
+
+191
+00:09:22,760 --> 00:09:27,760
+a filosofia do
+
+192
+00:09:24,160 --> 00:09:29,760
+dsdm Então se recomenda que haja um
+
+193
+00:09:27,760 --> 00:09:32,760
+envolvimento do usuário durante todo o
+
+194
+00:09:29,760 --> 00:09:36,760
+tempo do projeto isso como eu já falei
+
+195
+00:09:32,760 --> 00:09:36,760
+em outros vídeos nem sempre é fácil
+
+196
+00:09:37,079 --> 00:09:42,839
+eh para muitas
+
+197
+00:09:39,279 --> 00:09:45,480
+empresas destacar um usuário chave ou um
+
+198
+00:09:42,839 --> 00:09:49,800
+conjunto de usuários para trabalhar todo
+
+199
+00:09:45,480 --> 00:09:52,040
+o tempo num projeto é algo às vezes
+
+200
+00:09:49,800 --> 00:09:53,360
+inviável do ponto de vista econômico nem
+
+201
+00:09:52,040 --> 00:09:55,959
+sempre isso é
+
+202
+00:09:53,360 --> 00:09:58,519
+possível uma outra filosofia os
+
+203
+00:09:55,959 --> 00:10:01,760
+desenvolvedores precisam ter autonomia
+
+204
+00:09:58,519 --> 00:10:04,440
+para tomar decisões Eles não precisam
+
+205
+00:10:01,760 --> 00:10:06,680
+estar constantemente consultando eh
+
+206
+00:10:04,440 --> 00:10:09,640
+níveis superiores para
+
+207
+00:10:06,680 --> 00:10:13,200
+eh que as suas decisões sejam
+
+208
+00:10:09,640 --> 00:10:17,720
+aprovadas uma outra característica do
+
+209
+00:10:13,200 --> 00:10:21,600
+dsdm é que ele recomenda entregas
+
+210
+00:10:17,720 --> 00:10:25,120
+frequentes boas o suficiente
+
+211
+00:10:21,600 --> 00:10:28,320
+eh de tal forma que seja possível
+
+212
+00:10:25,120 --> 00:10:32,120
+produzir um software adequado
+
+213
+00:10:28,320 --> 00:10:35,519
+eh se acredita que postergar entregas
+
+214
+00:10:32,120 --> 00:10:37,839
+pode aumentar o risco de que o produto
+
+215
+00:10:35,519 --> 00:10:41,399
+final não seja o que o cliente deseja
+
+216
+00:10:37,839 --> 00:10:42,399
+Então o a constante entrega de software
+
+217
+00:10:41,399 --> 00:10:46,040
+funcionando
+
+218
+00:10:42,399 --> 00:10:48,600
+eh retorna pareceres feedbacks dos
+
+219
+00:10:46,040 --> 00:10:51,920
+usuários então a equipe sabe se está no
+
+220
+00:10:48,600 --> 00:10:51,920
+caminho certo ou não
+
+221
+00:10:53,160 --> 00:10:59,279
+ah uma outra uma outra característica da
+
+222
+00:10:56,279 --> 00:11:01,120
+filosofia D sdm é a eficácia das
+
+223
+00:10:59,279 --> 00:11:04,519
+entregas na solução de problemas de
+
+224
+00:11:01,120 --> 00:11:06,279
+negócio então as primeiras entregas elas
+
+225
+00:11:04,519 --> 00:11:09,040
+se concentram nos requisitos mais
+
+226
+00:11:06,279 --> 00:11:12,200
+importantes então elas vão ser mais
+
+227
+00:11:09,040 --> 00:11:14,760
+eficazes para o para o negócio vão
+
+228
+00:11:12,200 --> 00:11:17,160
+entregar requisitos mais essenciais mais
+
+229
+00:11:14,760 --> 00:11:20,839
+prioritários pro cliente
+
+230
+00:11:17,160 --> 00:11:24,160
+Ah também deve haver pareceres dos dos
+
+231
+00:11:20,839 --> 00:11:27,600
+usuários o mais constante possível de
+
+232
+00:11:24,160 --> 00:11:31,000
+maneira a realimentar o processo de
+
+233
+00:11:27,600 --> 00:11:33,600
+desenvolvimento então se entrega algumas
+
+234
+00:11:31,000 --> 00:11:36,240
+funcionalidades e se recebe parecer dos
+
+235
+00:11:33,600 --> 00:11:37,839
+pareceres dos usuários a respeito se
+
+236
+00:11:36,240 --> 00:11:39,639
+essas funcionalidades estão de acordo
+
+237
+00:11:37,839 --> 00:11:43,519
+com o que
+
+238
+00:11:39,639 --> 00:11:44,959
+h a empresa tem necessidade se elas
+
+239
+00:11:43,519 --> 00:11:46,959
+estão corretas se elas estão
+
+240
+00:11:44,959 --> 00:11:50,440
+satisfazendo os usuários caso contrário
+
+241
+00:11:46,959 --> 00:11:52,760
+elas precisam ser revistas
+
+242
+00:11:50,440 --> 00:11:55,240
+refatorado deve ser possível também
+
+243
+00:11:52,760 --> 00:11:57,639
+reverter todas as ações realizadas
+
+244
+00:11:55,240 --> 00:11:59,920
+durante o processo de desenvolvimento
+
+245
+00:11:57,639 --> 00:12:01,000
+para para isso é preciso preciso de um
+
+246
+00:11:59,920 --> 00:12:03,760
+sistema
+
+247
+00:12:01,000 --> 00:12:06,200
+de gerenciamento
+
+248
+00:12:03,760 --> 00:12:08,000
+de versões e
+
+249
+00:12:06,200 --> 00:12:12,079
+mudanças
+
+250
+00:12:08,000 --> 00:12:14,279
+Ah também eh deve haver uma
+
+251
+00:12:12,079 --> 00:12:16,680
+previsibilidade para garantir que o
+
+252
+00:12:14,279 --> 00:12:19,720
+escopo e os objetivos das interações
+
+253
+00:12:16,680 --> 00:12:21,560
+sejam conhecidos antes de se iniciar e
+
+254
+00:12:19,720 --> 00:12:24,320
+determinar quando eles devem ser
+
+255
+00:12:21,560 --> 00:12:26,880
+concluídos e deve haver comunicação de
+
+256
+00:12:24,320 --> 00:12:30,560
+boa qualidade Entre todos os envolvidos
+
+257
+00:12:26,880 --> 00:12:35,160
+entre a equipe e entre as interessados
+
+258
+00:12:30,560 --> 00:12:37,639
+de tal forma que o projeto possa ser bem
+
+259
+00:12:35,160 --> 00:12:40,320
+sucedido vou falar sobre alguns papéis
+
+260
+00:12:37,639 --> 00:12:42,920
+do dsde então o primeiro deles é o
+
+261
+00:12:40,320 --> 00:12:44,600
+campeão do projeto ele é o equivalente a
+
+262
+00:12:42,920 --> 00:12:47,320
+um gerente
+
+263
+00:12:44,600 --> 00:12:49,680
+executivo é uma pessoa com capacidade de
+
+264
+00:12:47,320 --> 00:12:52,639
+administrar prazos e tomar decisões
+
+265
+00:12:49,680 --> 00:12:55,040
+Então esse o nome campeão é um prazo é
+
+266
+00:12:52,639 --> 00:12:57,760
+porque é um papel muito importante e ele
+
+267
+00:12:55,040 --> 00:13:00,639
+tem que garantir que o software Vá ser
+
+268
+00:12:57,760 --> 00:13:02,880
+entregue dentro do prazo
+
+269
+00:13:00,639 --> 00:13:04,440
+um outro papel é o do visionário o
+
+270
+00:13:02,880 --> 00:13:09,279
+visionário
+
+271
+00:13:04,440 --> 00:13:12,360
+Ele É alguém capaz de eh determinar se
+
+272
+00:13:09,279 --> 00:13:15,079
+os requisitos iniciais eles são
+
+273
+00:13:12,360 --> 00:13:19,120
+adequados para que o projeto possa
+
+274
+00:13:15,079 --> 00:13:22,839
+começar Além disso ele age como uma
+
+275
+00:13:19,120 --> 00:13:25,519
+espécie de engenheiro do processo e ele
+
+276
+00:13:22,839 --> 00:13:29,399
+tenta manter as atividades de acordo com
+
+277
+00:13:25,519 --> 00:13:29,399
+a filosofia do dsdm
+
+278
+00:13:30,000 --> 00:13:35,320
+um outro papel é do intermediador ele é
+
+279
+00:13:33,480 --> 00:13:38,079
+o responsável pela interface da equipe
+
+280
+00:13:35,320 --> 00:13:41,000
+de desenvolvimento com os clientes é ele
+
+281
+00:13:38,079 --> 00:13:43,680
+que faz a comunicação entre os clientes
+
+282
+00:13:41,000 --> 00:13:45,360
+os usuários especialistas de domínio com
+
+283
+00:13:43,680 --> 00:13:47,560
+a equipe de
+
+284
+00:13:45,360 --> 00:13:50,880
+desenvolvimento e o
+
+285
+00:13:47,560 --> 00:13:54,120
+anunciante é um papel opcional mas muito
+
+286
+00:13:50,880 --> 00:13:57,199
+importante que é qualquer usuário que
+
+287
+00:13:54,120 --> 00:13:59,480
+ele tenha algum algum ponto de vista
+
+288
+00:13:57,199 --> 00:14:03,079
+importante que ele possa trazer
+
+289
+00:13:59,480 --> 00:14:04,639
+informações que possam ser úteis para o
+
+290
+00:14:03,079 --> 00:14:08,240
+desenvolvimento do projeto
+
+291
+00:14:04,639 --> 00:14:12,120
+preferencialmente de forma diária
+
+292
+00:14:08,240 --> 00:14:15,160
+Ah ainda nós temos o gerente de projeto
+
+293
+00:14:12,120 --> 00:14:17,160
+que ele gera as atividades do projeto
+
+294
+00:14:15,160 --> 00:14:19,560
+tenta cumprir os prazos manter o
+
+295
+00:14:17,160 --> 00:14:22,079
+orçamento e a qualidade necessária
+
+296
+00:14:19,560 --> 00:14:24,000
+existe o coordenador técnico que é o
+
+297
+00:14:22,079 --> 00:14:26,320
+responsável pelo projeto da arquitetura
+
+298
+00:14:24,000 --> 00:14:27,920
+do sistema e seus aspectos técnicos Como
+
+299
+00:14:26,320 --> 00:14:29,560
+já foi falado a arquitetura do sistema é
+
+300
+00:14:27,920 --> 00:14:31,759
+o esqueleto do soft
+
+301
+00:14:29,560 --> 00:14:33,680
+por meio do qual todos os módulos do
+
+302
+00:14:31,759 --> 00:14:35,519
+software estarão organizados se
+
+303
+00:14:33,680 --> 00:14:38,079
+determina como eles se comunicarão que
+
+304
+00:14:35,519 --> 00:14:40,360
+tipos de funcionalidades eles conterão
+
+305
+00:14:38,079 --> 00:14:44,639
+esse tipo de coisa e tem o líder de
+
+306
+00:14:40,360 --> 00:14:46,800
+equipe que é o desenvolvedor que tenta
+
+307
+00:14:44,639 --> 00:14:49,839
+manter
+
+308
+00:14:46,800 --> 00:14:54,639
+a a
+
+309
+00:14:49,839 --> 00:14:54,639
+equipe motivada e em
+
+310
+00:14:54,839 --> 00:15:02,079
+harmonia ainda nós temos o desenvolvedor
+
+311
+00:14:58,560 --> 00:15:04,519
+que são os programadores basicamente os
+
+312
+00:15:02,079 --> 00:15:07,000
+os desenvolvedores propriamente ditos os
+
+313
+00:15:04,519 --> 00:15:10,759
+que transformam os requisitos e modelos
+
+314
+00:15:07,000 --> 00:15:12,120
+em código nós temos os testadores que
+
+315
+00:15:10,759 --> 00:15:16,920
+testam o
+
+316
+00:15:12,120 --> 00:15:19,839
+software escrivães que tomam notas para
+
+317
+00:15:16,920 --> 00:15:22,000
+registrar os requisitos identificados
+
+318
+00:15:19,839 --> 00:15:26,040
+Quais foram as decisões tomadas ao longo
+
+319
+00:15:22,000 --> 00:15:28,440
+do projeto e o facilitador que
+
+320
+00:15:26,040 --> 00:15:29,480
+basicamente ele é responsável por
+
+321
+00:15:28,440 --> 00:15:31,920
+garantir
+
+322
+00:15:29,480 --> 00:15:36,040
+um ambiente de trabalho adequado e
+
+323
+00:15:31,920 --> 00:15:39,880
+também avaliar o progresso das
+
+324
+00:15:36,040 --> 00:15:41,319
+equipes bom Como já foi falado a o dsdm
+
+325
+00:15:39,880 --> 00:15:43,959
+ele tem três fases principais
+
+326
+00:15:41,319 --> 00:15:46,839
+pré-projeto ciclo de vida e pós-projeto
+
+327
+00:15:43,959 --> 00:15:51,680
+o mais importante é o ciclo de vida mas
+
+328
+00:15:46,839 --> 00:15:55,360
+o pré-projeto ele é onde o projeto é
+
+329
+00:15:51,680 --> 00:15:58,000
+identificado e negociado com o cliente
+
+330
+00:15:55,360 --> 00:16:00,160
+onde se estabelece um orçamento e onde é
+
+331
+00:15:58,000 --> 00:16:01,720
+assinado o contrato
+
+332
+00:16:00,160 --> 00:16:04,759
+o ciclo de vida é o processo
+
+333
+00:16:01,720 --> 00:16:07,480
+propriamente dito ele tem uma análise de
+
+334
+00:16:04,759 --> 00:16:09,560
+viabilidade de negócio e aí depois ele
+
+335
+00:16:07,480 --> 00:16:11,240
+tem vários ciclos iterativos de
+
+336
+00:16:09,560 --> 00:16:14,160
+desenvolvimento que nós vamos estudar
+
+337
+00:16:11,240 --> 00:16:16,560
+daqui a pouco e nós temos o pós-projeto
+
+338
+00:16:14,160 --> 00:16:19,600
+eh quando o software passa a ser
+
+339
+00:16:16,560 --> 00:16:21,560
+utilizado E já começa a se pensar em
+
+340
+00:16:19,600 --> 00:16:25,319
+como ele vai ser mantido e como ele vai
+
+341
+00:16:21,560 --> 00:16:27,279
+ser evoluído então a evolução do dsdm é
+
+342
+00:16:25,319 --> 00:16:29,880
+considerado uma continuação do processo
+
+343
+00:16:27,279 --> 00:16:34,000
+de desenvolvimento
+
+344
+00:16:29,880 --> 00:16:36,639
+bom Ah então os estágios do ciclo de
+
+345
+00:16:34,000 --> 00:16:38,639
+vida do dsdm São estudo de viabilidade
+
+346
+00:16:36,639 --> 00:16:40,920
+estudo de negócio iteração do modelo
+
+347
+00:16:38,639 --> 00:16:43,880
+funcional iteração de projeto e
+
+348
+00:16:40,920 --> 00:16:43,880
+construção e
+
+349
+00:16:44,519 --> 00:16:49,120
+implementação o estudo de viabilidade
+
+350
+00:16:47,079 --> 00:16:50,440
+Como já se como o nome já diz determina
+
+351
+00:16:49,120 --> 00:16:52,880
+se é viável ou não desenvolver o
+
+352
+00:16:50,440 --> 00:16:56,160
+software as saídas dele são um relatório
+
+353
+00:16:52,880 --> 00:16:59,199
+de viabilidade um protótipo inicial de
+
+354
+00:16:56,160 --> 00:17:02,680
+viabilidade um plano de desenvolvimento
+
+355
+00:16:59,199 --> 00:17:06,160
+e uma lista de riscos e como tentar
+
+356
+00:17:02,680 --> 00:17:09,880
+evitá-los como tentar mitigá-los
+
+357
+00:17:06,160 --> 00:17:12,120
+já o estudo de negócio como o nome já
+
+358
+00:17:09,880 --> 00:17:15,360
+diz ele estuda as características do
+
+359
+00:17:12,120 --> 00:17:18,079
+negócio e determina quais seriam as
+
+360
+00:17:15,360 --> 00:17:20,319
+tecnologias mais adequadas a ser
+
+361
+00:17:18,079 --> 00:17:27,240
+utilizadas no projeto
+
+362
+00:17:20,319 --> 00:17:31,919
+os os requisitos eles são priorizados e
+
+363
+00:17:27,240 --> 00:17:35,320
+é sugerir uma arquitetura Inicial
+
+364
+00:17:31,919 --> 00:17:38,480
+Então como priorização dos requisitos se
+
+365
+00:17:35,320 --> 00:17:40,880
+usa uma se usa técnicas como a Moscou a
+
+366
+00:17:38,480 --> 00:17:43,000
+técnica Moscou ela permite determinar
+
+367
+00:17:40,880 --> 00:17:45,280
+Quais são os requisitos essenciais os
+
+368
+00:17:43,000 --> 00:17:47,720
+requisitos do tipo must os que devem ser
+
+369
+00:17:45,280 --> 00:17:50,480
+desenvolvidos os requisitos desejáveis
+
+370
+00:17:47,720 --> 00:17:53,200
+os requisitos do tipo should requisitos
+
+371
+00:17:50,480 --> 00:17:55,200
+que deveriam ser desenvolvidos mas em
+
+372
+00:17:53,200 --> 00:17:58,080
+último caso poderiam ser Deixados para
+
+373
+00:17:55,200 --> 00:18:00,600
+uma segunda versão os requisitos
+
+374
+00:17:58,080 --> 00:18:03,840
+opcionais os requisitos do Tipo C que
+
+375
+00:18:00,600 --> 00:18:05,760
+poderiam ser desenvolvidos mas que se
+
+376
+00:18:03,840 --> 00:18:07,799
+não fossem o impacto do não
+
+377
+00:18:05,760 --> 00:18:10,039
+desenvolvimento seria pequeno e os
+
+378
+00:18:07,799 --> 00:18:11,960
+requisitos que não fazem parte do escopo
+
+379
+00:18:10,039 --> 00:18:14,320
+do software os requisitos ood que não
+
+380
+00:18:11,960 --> 00:18:17,159
+deverão ser desenvolvidos também se
+
+381
+00:18:14,320 --> 00:18:20,280
+aplica uma técnica de time Boxing que é
+
+382
+00:18:17,159 --> 00:18:24,400
+para estabelecer o prazo e o orçamento
+
+383
+00:18:20,280 --> 00:18:27,080
+previamente Então se sabe que o software
+
+384
+00:18:24,400 --> 00:18:30,280
+tem que ser desenvolvido dentro daquele
+
+385
+00:18:27,080 --> 00:18:31,919
+cronograma dentro daquele orçamento
+
+386
+00:18:30,280 --> 00:18:34,760
+então por isso a importância da
+
+387
+00:18:31,919 --> 00:18:38,080
+priorização caso alguns requisitos não
+
+388
+00:18:34,760 --> 00:18:40,600
+possam ser desenvolvidos sabe--se que ao
+
+389
+00:18:38,080 --> 00:18:45,080
+determinar Quais são os essenciais Quais
+
+390
+00:18:40,600 --> 00:18:47,520
+são os desejáveis e etc a gente sabe
+
+391
+00:18:45,080 --> 00:18:50,600
+quais deveri poderiam ser descartados em
+
+392
+00:18:47,520 --> 00:18:54,760
+último caso Então pelo menos se entrega
+
+393
+00:18:50,600 --> 00:18:58,280
+um produto eh minimamente viável
+
+394
+00:18:54,760 --> 00:18:59,360
+então Eh se trabalha com princípio de
+
+395
+00:18:58,280 --> 00:19:02,360
+paret
+
+396
+00:18:59,360 --> 00:19:04,320
+que nesse sentido afirma que 20% dos
+
+397
+00:19:02,360 --> 00:19:06,520
+requisitos vão corresponder a 80% do
+
+398
+00:19:04,320 --> 00:19:09,159
+software então desenvolvendo os
+
+399
+00:19:06,520 --> 00:19:12,280
+requisitos mais importantes já se
+
+400
+00:19:09,159 --> 00:19:14,360
+consegue satisfazer razoavelmente o
+
+401
+00:19:12,280 --> 00:19:17,280
+cliente
+
+402
+00:19:14,360 --> 00:19:20,159
+Ah então nós vamos trabalhar com as
+
+403
+00:19:17,280 --> 00:19:23,240
+atividades do estágio de iteração do
+
+404
+00:19:20,159 --> 00:19:25,760
+modelo funcional Então ela tem quatro
+
+405
+00:19:23,240 --> 00:19:29,280
+fases A primeira é identificar o
+
+406
+00:19:25,760 --> 00:19:30,799
+protótipo funcional onde se ficam as
+
+407
+00:19:29,280 --> 00:19:33,480
+funcionalidades que deverão ser
+
+408
+00:19:30,799 --> 00:19:36,480
+implementadas naquele ciclo
+
+409
+00:19:33,480 --> 00:19:41,440
+Ahã então para isso se trabalha com
+
+410
+00:19:36,480 --> 00:19:42,799
+modelo funcional que é um resultado da
+
+411
+00:19:41,440 --> 00:19:46,720
+análise de
+
+412
+00:19:42,799 --> 00:19:50,000
+negócio que basicamente é o conjunto de
+
+413
+00:19:46,720 --> 00:19:52,480
+funcionalidades que vão H ser
+
+414
+00:19:50,000 --> 00:19:54,679
+desenvolvidas depois se acorda um plano
+
+415
+00:19:52,480 --> 00:19:57,600
+de tarefas basicamente se determina
+
+416
+00:19:54,679 --> 00:19:59,240
+quando e como cada uma das
+
+417
+00:19:57,600 --> 00:20:00,840
+funcionalidades
+
+418
+00:19:59,240 --> 00:20:03,520
+será
+
+419
+00:20:00,840 --> 00:20:06,720
+implementada depois se cria um protótipo
+
+420
+00:20:03,520 --> 00:20:11,159
+funcional que é a implementação
+
+421
+00:20:06,720 --> 00:20:13,840
+preliminar das funcionalidades que foram
+
+422
+00:20:11,159 --> 00:20:17,360
+estabelecidas de acordo com a
+
+423
+00:20:13,840 --> 00:20:21,960
+agenda em seguida se revisa O protótipo
+
+424
+00:20:17,360 --> 00:20:25,480
+funcional essas revisões eh são feitas a
+
+425
+00:20:21,960 --> 00:20:27,919
+partir da documentação produzida e
+
+426
+00:20:25,480 --> 00:20:29,240
+também a partir da avaliação do usuário
+
+427
+00:20:27,919 --> 00:20:32,720
+final
+
+428
+00:20:29,240 --> 00:20:35,640
+h e o resultado dessa atividade é o
+
+429
+00:20:32,720 --> 00:20:37,559
+documento de revisão do protótipo
+
+430
+00:20:35,640 --> 00:20:42,320
+funcional
+
+431
+00:20:37,559 --> 00:20:44,640
+ah aí depois nós temos a iteração de
+
+432
+00:20:42,320 --> 00:20:47,760
+projeto e construção Ela também tem
+
+433
+00:20:44,640 --> 00:20:50,600
+quatro subfases A primeira é identificar
+
+434
+00:20:47,760 --> 00:20:52,640
+o protótipo do projeto onde deve-se
+
+435
+00:20:50,600 --> 00:20:54,400
+identificar os requisitos funcionais e
+
+436
+00:20:52,640 --> 00:20:56,720
+não funcionais que devem estar no
+
+437
+00:20:54,400 --> 00:20:59,120
+sistema final requisitos funcionais são
+
+438
+00:20:56,720 --> 00:21:00,400
+as funcionalidades priamente ditas e
+
+439
+00:20:59,120 --> 00:21:02,400
+requisitos não funcionais são
+
+440
+00:21:00,400 --> 00:21:04,159
+características do gerais do sistema
+
+441
+00:21:02,400 --> 00:21:06,159
+como nível de desempenho nível de
+
+442
+00:21:04,159 --> 00:21:08,799
+segurança nível de escalabilidade nível
+
+443
+00:21:06,159 --> 00:21:11,400
+de confiabilidade nível de usabilidade e
+
+444
+00:21:08,799 --> 00:21:14,600
+assim por diante
+
+445
+00:21:11,400 --> 00:21:17,640
+Então as evidências dos Testes que foram
+
+446
+00:21:14,600 --> 00:21:20,360
+obtidas a partir do protótipo da Etapa
+
+447
+00:21:17,640 --> 00:21:23,640
+anterior vão ser usadas para criar a
+
+448
+00:21:20,360 --> 00:21:27,240
+estratégia de implementação nesse
+
+449
+00:21:23,640 --> 00:21:29,320
+estágio depois se produz um outro plano
+
+450
+00:21:27,240 --> 00:21:31,360
+de tarefas é acordado um novo plano de
+
+451
+00:21:29,320 --> 00:21:34,679
+tarefas onde basicamente se determina
+
+452
+00:21:31,360 --> 00:21:37,559
+quando e como vão ser implementados os
+
+453
+00:21:34,679 --> 00:21:40,720
+requisitos depois se cria O protótipo de
+
+454
+00:21:37,559 --> 00:21:42,919
+projeto se cria O protótipo de sistema
+
+455
+00:21:40,720 --> 00:21:46,000
+que pode ser utilizado pelos usuários
+
+456
+00:21:42,919 --> 00:21:48,840
+finais e também vai servir para
+
+457
+00:21:46,000 --> 00:21:51,360
+testes e finalmente se revisa O
+
+458
+00:21:48,840 --> 00:21:53,919
+protótipo de projeto então O protótipo
+
+459
+00:21:51,360 --> 00:21:55,960
+ele deve ser testado e revisado e isso
+
+460
+00:21:53,919 --> 00:21:57,679
+vai produzir dois artefatos a
+
+461
+00:21:55,960 --> 00:22:02,400
+documentação para usuário e as
+
+462
+00:21:57,679 --> 00:22:02,400
+evidências que os testes foram ah
+
+463
+00:22:02,440 --> 00:22:08,679
+aprovados depois nós temos o estágio de
+
+464
+00:22:05,320 --> 00:22:12,480
+implantação que é mais uma iteração que
+
+465
+00:22:08,679 --> 00:22:17,039
+também é composta de quatro fases onde é
+
+466
+00:22:12,480 --> 00:22:19,200
+feita o O protótipo gerado na eh no
+
+467
+00:22:17,039 --> 00:22:22,240
+estágio anterior ele é aprovado pelos
+
+468
+00:22:19,200 --> 00:22:24,640
+usuários e juntamente com as diretrizes
+
+469
+00:22:22,240 --> 00:22:28,640
+de que devem ser seguidas no seu
+
+470
+00:22:24,640 --> 00:22:28,640
+desenvolvimento então
+
+471
+00:22:28,720 --> 00:22:32,000
+basicamente nessa fase os usuários
+
+472
+00:22:30,240 --> 00:22:35,480
+finais eles aprovam o protótipo O
+
+473
+00:22:32,000 --> 00:22:37,240
+protótipo final que vai ser o sistema
+
+474
+00:22:35,480 --> 00:22:40,679
+definitivo
+
+475
+00:22:37,240 --> 00:22:43,480
+a depois que essa que depois que a fase
+
+476
+00:22:40,679 --> 00:22:47,200
+de implantação for H
+
+477
+00:22:43,480 --> 00:22:49,279
+concluída os usuários eles são treinados
+
+478
+00:22:47,200 --> 00:22:52,320
+Então os usuários finais eles são
+
+479
+00:22:49,279 --> 00:22:55,880
+treinados para uso do sistema
+
+480
+00:22:52,320 --> 00:22:58,000
+ã o treinamento dos usuários produz o
+
+481
+00:22:55,880 --> 00:23:00,440
+artefato de saída que é usuários
+
+482
+00:22:58,000 --> 00:23:00,440
+treinado
+
+483
+00:23:00,559 --> 00:23:06,559
+depois se passa para a fase de
+
+484
+00:23:03,679 --> 00:23:09,640
+implementação onde o produto é
+
+485
+00:23:06,559 --> 00:23:13,440
+implementado implantado e liberado para
+
+486
+00:23:09,640 --> 00:23:16,480
+uso pelos usuários finais então aqui se
+
+487
+00:23:13,440 --> 00:23:18,440
+produz o artefato de sistema entregue e
+
+488
+00:23:16,480 --> 00:23:20,960
+finalmente se passa paraa fase revisar
+
+489
+00:23:18,440 --> 00:23:23,200
+os aspectos do negócio se avalia o
+
+490
+00:23:20,960 --> 00:23:27,720
+impacto do sistema sobre os objetivos de
+
+491
+00:23:23,200 --> 00:23:30,799
+negócio e de acordo com o resultado se
+
+492
+00:23:27,720 --> 00:23:33,200
+pode passar para um novo ciclo ou
+
+493
+00:23:30,799 --> 00:23:35,880
+reiniciar o mesmo ciclo para refinar e
+
+494
+00:23:33,200 --> 00:23:35,880
+melhorar os
+
+495
+00:23:36,799 --> 00:23:42,520
+resultados então nós concluímos
+
+496
+00:23:39,679 --> 00:23:46,159
+a o processo
+
+497
+00:23:42,520 --> 00:23:48,840
+dsdm eu espero que esse conteúdo tenha
+
+498
+00:23:46,159 --> 00:23:50,159
+sido útil se vocês gostaram dessa aula
+
+499
+00:23:48,840 --> 00:23:53,559
+eu peço que
+
+500
+00:23:50,159 --> 00:23:55,640
+vocês curtam compartilhem com quem possa
+
+501
+00:23:53,559 --> 00:23:57,159
+se interessar e se ainda não estiverem
+
+502
+00:23:55,640 --> 00:24:02,000
+inscritos eu peço que vocês se inscrevam
+
+503
+00:23:57,159 --> 00:24:02,000
+no canal o obrigado pela atenção
+
+504
+00:24:03,090 --> 00:24:06,890
+[Música]
+

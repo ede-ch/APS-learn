@@ -1,0 +1,2000 @@
+1
+00:00:01,000 --> 00:00:05,080
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,879 --> 00:00:07,040
+de software com ênfase uml Eu sou
+
+3
+00:00:05,080 --> 00:00:08,599
+professor Janes gues e eu já atuo na
+
+4
+00:00:07,040 --> 00:00:10,559
+área de modelagem de software há vários
+
+5
+00:00:08,599 --> 00:00:12,080
+anos eu tenho quatro livos publicados
+
+6
+00:00:10,559 --> 00:00:13,639
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,080 --> 00:00:15,200
+diversas palestras e cursos técnicos
+
+8
+00:00:13,639 --> 00:00:18,279
+sobre modelagem de software utilizando a
+
+9
+00:00:15,200 --> 00:00:20,840
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:18,279 --> 00:00:23,599
+continuidade ao tema de elicitação de
+
+11
+00:00:20,840 --> 00:00:26,679
+requisitos dessa vez abordando a técnica
+
+12
+00:00:23,599 --> 00:00:29,960
+de entrevistas Então vamos iniciar o
+
+13
+00:00:26,679 --> 00:00:29,960
+nosso conteúdo
+
+14
+00:00:32,000 --> 00:00:36,360
+bom essa é a segunda aula sobre o tema
+
+15
+00:00:34,440 --> 00:00:38,200
+de elicitação de requisitos na aula
+
+16
+00:00:36,360 --> 00:00:39,760
+anterior eu introduzi eu introduzir
+
+17
+00:00:38,200 --> 00:00:42,000
+alguns conceitos técnicos sobre a
+
+18
+00:00:39,760 --> 00:00:44,239
+elicitação e agora vou começar a falar
+
+19
+00:00:42,000 --> 00:00:46,520
+sobre algumas técnicas de elicitação na
+
+20
+00:00:44,239 --> 00:00:48,640
+aula de hoje como eu falei eu vou falar
+
+21
+00:00:46,520 --> 00:00:50,239
+sobre as técnicas de
+
+22
+00:00:48,640 --> 00:00:54,120
+entrevistas
+
+23
+00:00:50,239 --> 00:00:57,280
+bom então a técnica de entrevista é a
+
+24
+00:00:54,120 --> 00:00:58,920
+técnica mais comum e mais antiga de
+
+25
+00:00:57,280 --> 00:01:02,840
+elicitação
+
+26
+00:00:58,920 --> 00:01:06,760
+provavelmente eh ela basicamente se
+
+27
+00:01:02,840 --> 00:01:10,119
+trata de uma conversa direta sobre um
+
+28
+00:01:06,760 --> 00:01:12,920
+conjunto de perguntas ou um conjunto de
+
+29
+00:01:10,119 --> 00:01:15,040
+tópicos eventualmente ela é guiada para
+
+30
+00:01:12,920 --> 00:01:18,040
+um roteiro dependendo do tipo de
+
+31
+00:01:15,040 --> 00:01:21,360
+entrevista e o objetivo da entrevista é
+
+32
+00:01:18,040 --> 00:01:23,880
+obter informações de uma pessoa ou grupo
+
+33
+00:01:21,360 --> 00:01:26,520
+de pessoas normalmente partes
+
+34
+00:01:23,880 --> 00:01:29,280
+interessadas partes interessadas
+
+35
+00:01:26,520 --> 00:01:32,200
+constituem pessoas que têm algum
+
+36
+00:01:29,280 --> 00:01:35,439
+interesse ou serão afetadas pelo
+
+37
+00:01:32,200 --> 00:01:38,600
+desenvolvimento do produto as respostas
+
+38
+00:01:35,439 --> 00:01:41,280
+obtidas dessas pessoas Elas serão
+
+39
+00:01:38,600 --> 00:01:44,200
+registradas para posterior análise
+
+40
+00:01:41,280 --> 00:01:48,360
+ah a entrevista pode ser um encontro
+
+41
+00:01:44,200 --> 00:01:53,960
+formal onde a linguagem e o protocolo
+
+42
+00:01:48,360 --> 00:01:53,960
+são mais rígidos ou mais flexível mais
+
+43
+00:01:54,759 --> 00:02:00,439
+informal as entrevistas elas podem ser
+
+44
+00:01:57,920 --> 00:02:04,200
+basicamente de três tipos entrevistas
+
+45
+00:02:00,439 --> 00:02:07,879
+não estruturadas ou abertas entrevistas
+
+46
+00:02:04,200 --> 00:02:10,080
+estruturadas ou fechadas e entrevistas
+
+47
+00:02:07,879 --> 00:02:14,080
+semiestruturadas as entrevistas Não
+
+48
+00:02:10,080 --> 00:02:15,879
+estruturadas elas são bastante informais
+
+49
+00:02:14,080 --> 00:02:18,920
+provavelmente é o tipo de entrevista
+
+50
+00:02:15,879 --> 00:02:22,000
+mais antigo e elas não trabalham com
+
+51
+00:02:18,920 --> 00:02:25,200
+questões pré-definidas elas deixam que o
+
+52
+00:02:22,000 --> 00:02:28,840
+entrevistado H desenvolva melhor o seu
+
+53
+00:02:25,200 --> 00:02:30,840
+raciocínio fale mais se sinta mais livre
+
+54
+00:02:28,840 --> 00:02:33,560
+para se expressar
+
+55
+00:02:30,840 --> 00:02:36,280
+já as entrevistas estruturadas elas são
+
+56
+00:02:33,560 --> 00:02:39,080
+mais focadas e elas se baseiam em um
+
+57
+00:02:36,280 --> 00:02:40,800
+conjunto de questões pré-definidas e as
+
+58
+00:02:39,080 --> 00:02:43,480
+entrevistas semiestruturadas são uma
+
+59
+00:02:40,800 --> 00:02:46,400
+combinação das duas elas contêm questões
+
+60
+00:02:43,480 --> 00:02:49,360
+pré-definidas e questões não planejadas
+
+61
+00:02:46,400 --> 00:02:49,360
+ou questões
+
+62
+00:02:50,280 --> 00:02:55,040
+abertas Então vamos começar a falar
+
+63
+00:02:52,920 --> 00:02:57,920
+sobre as entrevistas não estruturadas
+
+64
+00:02:55,040 --> 00:03:00,959
+então como eu falei elas são as mais
+
+65
+00:02:57,920 --> 00:03:02,599
+flexíveis mais informais dos tipos de
+
+66
+00:03:00,959 --> 00:03:06,280
+entrevistas
+
+67
+00:03:02,599 --> 00:03:12,319
+elas basicamente elas se caracterizam
+
+68
+00:03:06,280 --> 00:03:15,080
+por uma ou mais conversas com uma ou
+
+69
+00:03:12,319 --> 00:03:17,200
+mais partes interessadas e tentam
+
+70
+00:03:15,080 --> 00:03:19,319
+determinar Quais são as expectativas
+
+71
+00:03:17,200 --> 00:03:20,760
+dessas partes interessadas sobre o
+
+72
+00:03:19,319 --> 00:03:23,799
+produto que vai ser desenvolvido Quais
+
+73
+00:03:20,760 --> 00:03:26,400
+são as suas necessidades eh Quais são os
+
+74
+00:03:23,799 --> 00:03:30,640
+problemas que o software poderia eh
+
+75
+00:03:26,400 --> 00:03:33,840
+ajudar a solucionar eh
+
+76
+00:03:30,640 --> 00:03:37,200
+por ser mais flexível e mais informal as
+
+77
+00:03:33,840 --> 00:03:40,080
+perguntas costumam surgir H ao longo das
+
+78
+00:03:37,200 --> 00:03:42,519
+entrevistas e esse tipo de entrevista
+
+79
+00:03:40,080 --> 00:03:45,920
+ela é focada em adquirir dados
+
+80
+00:03:42,519 --> 00:03:49,640
+qualitativos ou seja eh informações de
+
+81
+00:03:45,920 --> 00:03:53,360
+qualidade não tanto quantidade mas mais
+
+82
+00:03:49,640 --> 00:03:55,360
+qualidade eh a respeito do tema que se
+
+83
+00:03:53,360 --> 00:03:57,640
+está discutindo
+
+84
+00:03:55,360 --> 00:04:00,200
+eh enquanto que as abordagens
+
+85
+00:03:57,640 --> 00:04:03,959
+estruturadas e semiestruturadas elas em
+
+86
+00:04:00,200 --> 00:04:06,840
+geral eh focam mais em dados
+
+87
+00:04:03,959 --> 00:04:09,400
+quantitativos
+
+88
+00:04:06,840 --> 00:04:12,640
+ah como eu já falei as entrevistas Não
+
+89
+00:04:09,400 --> 00:04:16,160
+estruturadas elas possuem um enfoque bem
+
+90
+00:04:12,640 --> 00:04:19,600
+mais informal Elas têm um nível de
+
+91
+00:04:16,160 --> 00:04:21,479
+restrição bem pequeno elas não têm
+
+92
+00:04:19,600 --> 00:04:24,520
+muitas restrições sobre o escopo e o
+
+93
+00:04:21,479 --> 00:04:27,360
+contexto do que está sendo discutido E
+
+94
+00:04:24,520 --> 00:04:30,479
+Não Há questões pré-definidas então o
+
+95
+00:04:27,360 --> 00:04:33,840
+estilo é conversacional e o controle da
+
+96
+00:04:30,479 --> 00:04:36,280
+entrevista ela ele é menos rígido da
+
+97
+00:04:33,840 --> 00:04:36,280
+parte do
+
+98
+00:04:36,960 --> 00:04:41,360
+entrevistador como eu falei os dados
+
+99
+00:04:39,039 --> 00:04:43,960
+reunidos eles são
+
+100
+00:04:41,360 --> 00:04:46,880
+qualitativos Porém uma vez que as
+
+101
+00:04:43,960 --> 00:04:49,759
+entrevistas elas são informais esses
+
+102
+00:04:46,880 --> 00:04:52,039
+dados são difíceis de replicar já que
+
+103
+00:04:49,759 --> 00:04:55,320
+não tem um roteiro não tem um conjunto
+
+104
+00:04:52,039 --> 00:04:57,440
+de perguntas o entrevistado ele é
+
+105
+00:04:55,320 --> 00:05:02,120
+deixado livre para se expressar para
+
+106
+00:04:57,440 --> 00:05:03,960
+formular ideias então é difícil replicar
+
+107
+00:05:02,120 --> 00:05:06,919
+uma mesma situação
+
+108
+00:05:03,960 --> 00:05:10,160
+eh pode consumir mais tempo para
+
+109
+00:05:06,919 --> 00:05:12,199
+produzir dados Já que as respostas elas
+
+110
+00:05:10,160 --> 00:05:14,400
+são mais informais variam muito de
+
+111
+00:05:12,199 --> 00:05:17,080
+entrevistado para entrevistado então
+
+112
+00:05:14,400 --> 00:05:19,039
+recuperar os dados produzir informação a
+
+113
+00:05:17,080 --> 00:05:20,160
+partir das respostas pode ser um pouco
+
+114
+00:05:19,039 --> 00:05:24,039
+mais complexa
+
+115
+00:05:20,160 --> 00:05:27,039
+eh porém Em algumas situações as
+
+116
+00:05:24,039 --> 00:05:30,319
+informações recuperadas são mais
+
+117
+00:05:27,039 --> 00:05:32,639
+valiosas ou podem produzir ideias novas
+
+118
+00:05:30,319 --> 00:05:35,919
+que não haviam sido pensadas
+
+119
+00:05:32,639 --> 00:05:38,039
+anteriormente porém existe eventualmente
+
+120
+00:05:35,919 --> 00:05:40,120
+a possibilidade de haver um certo viés
+
+121
+00:05:38,039 --> 00:05:43,560
+da parte do entrevistador principalmente
+
+122
+00:05:40,120 --> 00:05:43,560
+se ele for inexperiente
+
+123
+00:05:44,280 --> 00:05:49,240
+Ah então por esse motivo os
+
+124
+00:05:46,720 --> 00:05:50,520
+entrevistadores eles precisam possuir um
+
+125
+00:05:49,240 --> 00:05:52,800
+certo grau de
+
+126
+00:05:50,520 --> 00:05:55,000
+experiência já devem ter participado de
+
+127
+00:05:52,800 --> 00:05:57,800
+outras entrevistas mesmo que tenha sido
+
+128
+00:05:55,000 --> 00:06:00,759
+como ouvinte e eles devem saber como
+
+129
+00:05:57,800 --> 00:06:03,240
+elaborar as questões como pergun ar para
+
+130
+00:06:00,759 --> 00:06:04,720
+o entrevistado ah como eu falei as
+
+131
+00:06:03,240 --> 00:06:07,039
+questões elas normalmente elas são
+
+132
+00:06:04,720 --> 00:06:09,080
+elaboradas na hora então ele tem que
+
+133
+00:06:07,039 --> 00:06:11,680
+saber como elaborar essas questões como
+
+134
+00:06:09,080 --> 00:06:14,800
+perguntar ele não deve fazer perguntas
+
+135
+00:06:11,680 --> 00:06:17,520
+simples como o que se deseja que o
+
+136
+00:06:14,800 --> 00:06:19,160
+sistema faça isso é muito geral Quais
+
+137
+00:06:17,520 --> 00:06:22,160
+são os seus requisitos na maioria das
+
+138
+00:06:19,160 --> 00:06:24,800
+vezes os as partes interessadas elas não
+
+139
+00:06:22,160 --> 00:06:26,880
+têm uma ideia completa uma ideia
+
+140
+00:06:24,800 --> 00:06:29,080
+concreta do que elas querem do sistema
+
+141
+00:06:26,880 --> 00:06:31,759
+NS vezes elas têm um conjunto de ideias
+
+142
+00:06:29,080 --> 00:06:33,840
+muito gulosas então é função do
+
+143
+00:06:31,759 --> 00:06:36,880
+engenheiro de requisitos ajudar
+
+144
+00:06:33,840 --> 00:06:40,440
+a as partes interessadas
+
+145
+00:06:36,880 --> 00:06:43,120
+a conseguir traduzir os seus requisitos
+
+146
+00:06:40,440 --> 00:06:45,160
+produzir os seus requisitos então fazer
+
+147
+00:06:43,120 --> 00:06:47,520
+perguntas genéricas
+
+148
+00:06:45,160 --> 00:06:48,759
+de por exemplo o que você deseja que o
+
+149
+00:06:47,520 --> 00:06:50,440
+sistema faça ou Quais são os seus
+
+150
+00:06:48,759 --> 00:06:53,199
+requisitos
+
+151
+00:06:50,440 --> 00:06:54,520
+eh São perguntas que deixam toda
+
+152
+00:06:53,199 --> 00:06:56,800
+responsabilidades para as partes
+
+153
+00:06:54,520 --> 00:06:58,960
+interessadas e elas podem ter muita
+
+154
+00:06:56,800 --> 00:07:01,520
+dificuldade de expressar as suas
+
+155
+00:06:58,960 --> 00:07:01,520
+necessidades
+
+156
+00:07:02,000 --> 00:07:06,720
+então devee tentar fazer com que as
+
+157
+00:07:04,560 --> 00:07:07,400
+partes interessadas organizem melhor
+
+158
+00:07:06,720 --> 00:07:09,840
+seus
+
+159
+00:07:07,400 --> 00:07:12,280
+pensamentos de forma que elas consigam
+
+160
+00:07:09,840 --> 00:07:15,000
+transformar as ideias vagas que elas têm
+
+161
+00:07:12,280 --> 00:07:17,120
+em requisitos na verdade eh o
+
+162
+00:07:15,000 --> 00:07:19,720
+entrevistador muitas vezes ele precisa
+
+163
+00:07:17,120 --> 00:07:21,599
+sugerir várias ideias como eu falei num
+
+164
+00:07:19,720 --> 00:07:23,680
+vídeo anterior às vezes é necessário
+
+165
+00:07:21,599 --> 00:07:25,960
+prestar uma espécie de consultoria
+
+166
+00:07:23,680 --> 00:07:30,360
+sugerir muitas das funcionalidades que o
+
+167
+00:07:25,960 --> 00:07:33,479
+software poderia oferecer aos usuários
+
+168
+00:07:30,360 --> 00:07:38,280
+ainda com certo cuidado e sempre que for
+
+169
+00:07:33,479 --> 00:07:43,000
+possível eh pode-se sugerir alternativas
+
+170
+00:07:38,280 --> 00:07:46,400
+para as os requisitos que o as partes
+
+171
+00:07:43,000 --> 00:07:47,560
+interessadas produziram ou de repente
+
+172
+00:07:46,400 --> 00:07:51,759
+colocar
+
+173
+00:07:47,560 --> 00:07:53,840
+eh que uma uma possível abordagem
+
+174
+00:07:51,759 --> 00:07:57,720
+sugerida talvez não funcione em
+
+175
+00:07:53,840 --> 00:08:00,960
+determinadas situações é preciso ter eh
+
+176
+00:07:57,720 --> 00:08:04,039
+um certo tato para
+
+177
+00:08:00,960 --> 00:08:05,879
+Ah fazer esse tipo de afirmação ou fazer
+
+178
+00:08:04,039 --> 00:08:08,800
+esse tipo de
+
+179
+00:08:05,879 --> 00:08:10,159
+sugestão por isso a experiência do
+
+180
+00:08:08,800 --> 00:08:12,039
+entrevistador é importante
+
+181
+00:08:10,159 --> 00:08:14,599
+principalmente com se tratando de
+
+182
+00:08:12,039 --> 00:08:18,680
+entrevistas não estruturadas
+
+183
+00:08:14,599 --> 00:08:20,879
+Ah ainda é muito importante isso vale
+
+184
+00:08:18,680 --> 00:08:24,440
+para praticamente todas as técnicas de
+
+185
+00:08:20,879 --> 00:08:26,759
+licitação que as entrevistas não sejam
+
+186
+00:08:24,440 --> 00:08:30,479
+feitas apenas para os
+
+187
+00:08:26,759 --> 00:08:33,200
+clientes clientes são as pessoas que
+
+188
+00:08:30,479 --> 00:08:35,279
+solicitam e que pagam pelo produto mas
+
+189
+00:08:33,200 --> 00:08:36,680
+que muitas vezes não vão utilizar o
+
+190
+00:08:35,279 --> 00:08:40,200
+software
+
+191
+00:08:36,680 --> 00:08:42,479
+diretamente e que muitas vezes eh
+
+192
+00:08:40,200 --> 00:08:45,959
+existem usuários que têm mais
+
+193
+00:08:42,479 --> 00:08:48,399
+conhecimento eh sobre uma determinada
+
+194
+00:08:45,959 --> 00:08:50,760
+faceta um determinado setor ou um
+
+195
+00:08:48,399 --> 00:08:53,320
+determinado processo da empresa do que o
+
+196
+00:08:50,760 --> 00:08:57,200
+cliente do que o do que o cliente do que
+
+197
+00:08:53,320 --> 00:09:00,399
+o chefe da empresa então é preciso
+
+198
+00:08:57,200 --> 00:09:03,240
+envolver uma maior número possível de
+
+199
+00:09:00,399 --> 00:09:04,839
+partes interessadas Principalmente as
+
+200
+00:09:03,240 --> 00:09:06,760
+partes interessadas que possuem
+
+201
+00:09:04,839 --> 00:09:08,920
+conhecimento sobre o domínio do problema
+
+202
+00:09:06,760 --> 00:09:11,160
+ou seja os usuários Chaves que já
+
+203
+00:09:08,920 --> 00:09:15,120
+trabalham na empresa há um certo tempo
+
+204
+00:09:11,160 --> 00:09:16,640
+ã tem um certo grau de chefia e tem
+
+205
+00:09:15,120 --> 00:09:18,920
+bastante conhecimento sobre um
+
+206
+00:09:16,640 --> 00:09:21,160
+determinado setor um determinado
+
+207
+00:09:18,920 --> 00:09:23,440
+departamento determinado processo ou
+
+208
+00:09:21,160 --> 00:09:26,560
+Sobre o domínio do negócio domínio do
+
+209
+00:09:23,440 --> 00:09:30,360
+problema que se está tentando solucionar
+
+210
+00:09:26,560 --> 00:09:33,000
+e também envolver os usuários que irão
+
+211
+00:09:30,360 --> 00:09:35,959
+efetivamente utilizar o software ou seja
+
+212
+00:09:33,000 --> 00:09:38,839
+os usuários finais é
+
+213
+00:09:35,959 --> 00:09:40,839
+importante entrevistar essas pessoas
+
+214
+00:09:38,839 --> 00:09:44,440
+perguntar quais necessidades eles
+
+215
+00:09:40,839 --> 00:09:44,440
+possuem como software poderia
+
+216
+00:09:45,399 --> 00:09:49,120
+auxiliá-los agora vamos falar um
+
+217
+00:09:47,279 --> 00:09:51,600
+pouquinho sobre as entrevistas
+
+218
+00:09:49,120 --> 00:09:53,360
+estruturadas Então as estruturas as
+
+219
+00:09:51,600 --> 00:09:56,240
+entrevistas estruturadas elas são mais
+
+220
+00:09:53,360 --> 00:09:59,800
+rígidas costumam ser mais formais Elas
+
+221
+00:09:56,240 --> 00:10:03,519
+costumam seguir um roteiro as questões
+
+222
+00:09:59,800 --> 00:10:06,720
+elas são fechadas ou seja ah os
+
+223
+00:10:03,519 --> 00:10:09,519
+entrevistados eles não podem falar nada
+
+224
+00:10:06,720 --> 00:10:13,320
+além do que está sendo perguntado nada
+
+225
+00:10:09,519 --> 00:10:17,920
+fora do contexto e do escopo do projeto
+
+226
+00:10:13,320 --> 00:10:21,920
+então às vezes ISO limita a capacidade
+
+227
+00:10:17,920 --> 00:10:24,640
+do do entrevistado produzir novas ideias
+
+228
+00:10:21,920 --> 00:10:25,959
+ou requisitos que não haviam sido ã
+
+229
+00:10:24,640 --> 00:10:28,480
+pensados
+
+230
+00:10:25,959 --> 00:10:31,680
+anteriormente então nessa abordagem as
+
+231
+00:10:28,480 --> 00:10:33,839
+perguntas elas são predefinidas e
+
+232
+00:10:31,680 --> 00:10:36,279
+eventualmente pode-se produzir um
+
+233
+00:10:33,839 --> 00:10:38,279
+conjunto de opções de resposta para cada
+
+234
+00:10:36,279 --> 00:10:40,000
+pergunta Principalmente quando se
+
+235
+00:10:38,279 --> 00:10:41,639
+utiliza a técnica de questionários
+
+236
+00:10:40,000 --> 00:10:43,240
+juntamente com a técnica de entrevistas
+
+237
+00:10:41,639 --> 00:10:45,120
+nós vamos falar sobre a técnica de
+
+238
+00:10:43,240 --> 00:10:47,760
+questionário em outro
+
+239
+00:10:45,120 --> 00:10:49,680
+vídeo e principalmente quando se
+
+240
+00:10:47,760 --> 00:10:51,399
+trabalha em conjunto com questionários
+
+241
+00:10:49,680 --> 00:10:54,760
+esse tipo de entrevista
+
+242
+00:10:51,399 --> 00:10:58,720
+ela costuma reunir dados quantitativos
+
+243
+00:10:54,760 --> 00:10:58,720
+mais fáceis de tabular
+
+244
+00:10:59,639 --> 00:11:04,959
+e esse tipo de entrevista permite
+
+245
+00:11:02,920 --> 00:11:06,839
+entrevistar múltiplas pessoas como eu
+
+246
+00:11:04,959 --> 00:11:09,920
+falei Principalmente quando se trabalha
+
+247
+00:11:06,839 --> 00:11:12,680
+em conjunto com a técnica de
+
+248
+00:11:09,920 --> 00:11:14,760
+questionário os dados reunidos como eu
+
+249
+00:11:12,680 --> 00:11:18,200
+falei são mais fáceis de tabular e
+
+250
+00:11:14,760 --> 00:11:20,399
+analisar e o entrevist o entrevistador
+
+251
+00:11:18,200 --> 00:11:22,519
+ele tem um controle melhor sobre a
+
+252
+00:11:20,399 --> 00:11:25,320
+entrevista por exemplo porque as
+
+253
+00:11:22,519 --> 00:11:28,399
+questões elas estão pré-definidas e
+
+254
+00:11:25,320 --> 00:11:31,240
+são apresentadas aos entrevistados em
+
+255
+00:11:28,399 --> 00:11:31,240
+uma ordem
+
+256
+00:11:31,480 --> 00:11:37,320
+específica Aqui nós temos o exemplo
+
+257
+00:11:34,440 --> 00:11:39,240
+simples de entrevista estruturada Ah
+
+258
+00:11:37,320 --> 00:11:43,120
+para uma empresa de entregas mundiais
+
+259
+00:11:39,240 --> 00:11:45,480
+que entrega encomendas a nível Global
+
+260
+00:11:43,120 --> 00:11:48,399
+claro que como eu falei é um exemplo bem
+
+261
+00:11:45,480 --> 00:11:50,639
+simples e tá está bastante limitado
+
+262
+00:11:48,399 --> 00:11:53,040
+Ah e como nós ainda não estamos
+
+263
+00:11:50,639 --> 00:11:55,160
+trabalhando com questionários é eu não
+
+264
+00:11:53,040 --> 00:11:57,800
+existem várias não existem opções de
+
+265
+00:11:55,160 --> 00:11:59,959
+resposta mas mas então Aqui nós temos um
+
+266
+00:11:57,800 --> 00:12:03,519
+roteiro um conjunto con junto de
+
+267
+00:11:59,959 --> 00:12:06,680
+perguntas que poderiam ser apresentadas
+
+268
+00:12:03,519 --> 00:12:09,600
+para os entrevistados durante uma
+
+269
+00:12:06,680 --> 00:12:11,600
+entrevista estruturada então aqui nós
+
+270
+00:12:09,600 --> 00:12:13,519
+selecionamos seis perguntas a primeira
+
+271
+00:12:11,600 --> 00:12:18,000
+as encomendas possuem uma limitação
+
+272
+00:12:13,519 --> 00:12:21,160
+mínima ou máxima de peso ou dimensões
+
+273
+00:12:18,000 --> 00:12:23,079
+quais Existe algum tipo de item além dos
+
+274
+00:12:21,160 --> 00:12:25,600
+Ilegais ou proibidos em determinado país
+
+275
+00:12:23,079 --> 00:12:27,079
+ou região que a empresa se recusa a
+
+276
+00:12:25,600 --> 00:12:30,240
+entregar
+
+277
+00:12:27,079 --> 00:12:32,279
+quais como será feita verificação de uma
+
+278
+00:12:30,240 --> 00:12:36,000
+encomenda para determinar Que Um item é
+
+279
+00:12:32,279 --> 00:12:38,519
+inválido seria ilegal proibido ou seja
+
+280
+00:12:36,000 --> 00:12:40,800
+um item que a empresa se recusa a
+
+281
+00:12:38,519 --> 00:12:43,240
+entregar existe um tempo máximo de
+
+282
+00:12:40,800 --> 00:12:45,880
+entrega Qual o critério para determinar
+
+283
+00:12:43,240 --> 00:12:46,959
+esse tempo a empresa garante a entrega
+
+284
+00:12:45,880 --> 00:12:49,480
+de qualquer
+
+285
+00:12:46,959 --> 00:12:52,199
+encomenda Existe algum tipo de seguro
+
+286
+00:12:49,480 --> 00:12:55,079
+dos itens enviados como esse seguro é
+
+287
+00:12:52,199 --> 00:12:58,120
+calculado então aqui algumas perguntas
+
+288
+00:12:55,079 --> 00:13:00,240
+que podem ser feitas para uma entrevista
+
+289
+00:12:58,120 --> 00:13:02,399
+estruturada para esse tipo de sistema
+
+290
+00:13:00,240 --> 00:13:06,000
+obviamente deveriam haver muito mais
+
+291
+00:13:02,399 --> 00:13:09,519
+perguntas mas uma limitação de espaço a
+
+292
+00:13:06,000 --> 00:13:11,680
+gente colocou somente essas
+
+293
+00:13:09,519 --> 00:13:13,240
+Ah agora nós vamos falar sobre
+
+294
+00:13:11,680 --> 00:13:15,079
+entrevistas semiestruturadas que
+
+295
+00:13:13,240 --> 00:13:17,639
+basicamente são uma mescla das duas
+
+296
+00:13:15,079 --> 00:13:20,240
+entrevistas que a gente já eh viu
+
+297
+00:13:17,639 --> 00:13:22,760
+anteriormente então uma entrevista
+
+298
+00:13:20,240 --> 00:13:24,959
+semiestruturada ela costuma conter um
+
+299
+00:13:22,760 --> 00:13:27,000
+conjunto de questões pré-definidas e um
+
+300
+00:13:24,959 --> 00:13:29,839
+conjunto de questões
+
+301
+00:13:27,000 --> 00:13:32,720
+espontâneas questões pré-definidas Elas
+
+302
+00:13:29,839 --> 00:13:35,279
+têm o objetivo de estabelecer diretrizes
+
+303
+00:13:32,720 --> 00:13:37,040
+para uma entrevista um roteiro um
+
+304
+00:13:35,279 --> 00:13:40,519
+conjunto de questões que precisam ser
+
+305
+00:13:37,040 --> 00:13:43,000
+respondidas e ela produz dados
+
+306
+00:13:40,519 --> 00:13:45,120
+quantitativos já as questões espontâneas
+
+307
+00:13:43,000 --> 00:13:46,920
+Elas têm como objetivo descobrir os
+
+308
+00:13:45,120 --> 00:13:49,759
+interesses dos respondentes fazer com
+
+309
+00:13:46,920 --> 00:13:52,600
+que novas ideias novos requisitos possam
+
+310
+00:13:49,759 --> 00:13:55,480
+surgir Então ela combina um pouco das
+
+311
+00:13:52,600 --> 00:13:55,480
+duas entrevistas
+
+312
+00:13:55,639 --> 00:14:01,560
+anteriores também pode seguir um roteiro
+
+313
+00:13:59,079 --> 00:14:05,959
+Ger Durante a entrevista Aqui nós temos
+
+314
+00:14:01,560 --> 00:14:10,480
+um exemplo são basicamente as mesmas eh
+
+315
+00:14:05,959 --> 00:14:12,040
+tópicos só que ã mais não tão rígidos
+
+316
+00:14:10,480 --> 00:14:14,040
+Então são tópicos que precisam ser
+
+317
+00:14:12,040 --> 00:14:15,839
+seguidos pelo roteiro então deve-se
+
+318
+00:14:14,040 --> 00:14:17,880
+falar sobre os limites mínimos e máximos
+
+319
+00:14:15,839 --> 00:14:20,199
+das encomendas Quais são os itens que
+
+320
+00:14:17,880 --> 00:14:22,240
+podem não ser aceitos como esses itens
+
+321
+00:14:20,199 --> 00:14:24,800
+serão verificados Qual é o tempo máximo
+
+322
+00:14:22,240 --> 00:14:27,680
+de entrega se existe a garantia de
+
+323
+00:14:24,800 --> 00:14:30,680
+entrega se existe seguro dos itens E aí
+
+324
+00:14:27,680 --> 00:14:33,000
+depois incentivar os entrevistados a
+
+325
+00:14:30,680 --> 00:14:35,720
+expressarem outras necessidades outras
+
+326
+00:14:33,000 --> 00:14:37,639
+ideias novamente isso aqui é um roteiro
+
+327
+00:14:35,720 --> 00:14:40,160
+bem
+
+328
+00:14:37,639 --> 00:14:42,360
+resumido
+
+329
+00:14:40,160 --> 00:14:44,959
+Ah agora nós vamos fazer uma breve
+
+330
+00:14:42,360 --> 00:14:47,160
+comparação entre os tipos de entrevistas
+
+331
+00:14:44,959 --> 00:14:50,040
+com relação às entrevistas
+
+332
+00:14:47,160 --> 00:14:53,079
+estruturadas elas em geral são mais
+
+333
+00:14:50,040 --> 00:14:57,519
+trabalhosas para elaborar as perguntas
+
+334
+00:14:53,079 --> 00:14:59,959
+porém elas dão um caminho mais eh fácil
+
+335
+00:14:57,519 --> 00:15:01,600
+de ser seguido pelo entrevistador e isso
+
+336
+00:14:59,959 --> 00:15:03,399
+é bom Principalmente quando ele tem
+
+337
+00:15:01,600 --> 00:15:06,600
+pouca experiência
+
+338
+00:15:03,399 --> 00:15:09,920
+Ah esse roteiro ele também ajuda a
+
+339
+00:15:06,600 --> 00:15:12,399
+organizar melhor as ideias e a se
+
+340
+00:15:09,920 --> 00:15:14,240
+refletir sobre as funcionalidades e as
+
+341
+00:15:12,399 --> 00:15:16,399
+respostas Elas costumam ser mais
+
+342
+00:15:14,240 --> 00:15:19,959
+homogêneas mais compreensíveis mais
+
+343
+00:15:16,399 --> 00:15:23,279
+fáceis de quantificar e analisar
+
+344
+00:15:19,959 --> 00:15:25,880
+Ah já com relação às entrevistas não
+
+345
+00:15:23,279 --> 00:15:28,160
+estruturadas o entrevistador ele sofre
+
+346
+00:15:25,880 --> 00:15:32,040
+uma uma restrição menor Então ele pode
+
+347
+00:15:28,160 --> 00:15:34,120
+dar resposta mais amplas mais variadas
+
+348
+00:15:32,040 --> 00:15:36,639
+existe uma liberdade maior
+
+349
+00:15:34,120 --> 00:15:39,120
+Ah para que as partes interessadas
+
+350
+00:15:36,639 --> 00:15:41,920
+possam se expressar
+
+351
+00:15:39,120 --> 00:15:44,639
+então o entrevistador ele pode ter
+
+352
+00:15:41,920 --> 00:15:45,839
+ideias ao longo da entrevista e produzir
+
+353
+00:15:44,639 --> 00:15:48,959
+novas
+
+354
+00:15:45,839 --> 00:15:51,920
+perguntas e produzir informações que não
+
+355
+00:15:48,959 --> 00:15:54,319
+haviam sido previstas
+
+356
+00:15:51,920 --> 00:15:57,600
+inicialmente e esse tipo de entrevista
+
+357
+00:15:54,319 --> 00:16:00,680
+porém ela é mais afetada positiva ou
+
+358
+00:15:57,600 --> 00:16:02,920
+negativamente pela experiência e pelas
+
+359
+00:16:00,680 --> 00:16:04,560
+habilidades do entrevistador Então como
+
+360
+00:16:02,920 --> 00:16:05,959
+já foi falado é bom que o entrevistador
+
+361
+00:16:04,560 --> 00:16:07,680
+ele seja
+
+362
+00:16:05,959 --> 00:16:10,279
+experiente
+
+363
+00:16:07,680 --> 00:16:14,959
+ah alguns meios de registro das
+
+364
+00:16:10,279 --> 00:16:16,560
+entrevistas Então os meios mais comuns
+
+365
+00:16:14,959 --> 00:16:19,800
+de
+
+366
+00:16:16,560 --> 00:16:23,720
+ã elaborar uma entrevista são cara a
+
+367
+00:16:19,800 --> 00:16:26,319
+cara ou seja diretamente pessoalmente
+
+368
+00:16:23,720 --> 00:16:27,920
+com os entrevistados As entrevistas
+
+369
+00:16:26,319 --> 00:16:32,399
+podem ser feitas também por meio de
+
+370
+00:16:27,920 --> 00:16:33,920
+telefone eh e atualmente ainda mais
+
+371
+00:16:32,399 --> 00:16:36,319
+comum por meio de videoconferências
+
+372
+00:16:33,920 --> 00:16:39,720
+outros meios de comunicação síncrona
+
+373
+00:16:36,319 --> 00:16:42,480
+também pode ser utilizados
+
+374
+00:16:39,720 --> 00:16:45,000
+Ah e com relação ao registro dessas
+
+375
+00:16:42,480 --> 00:16:47,319
+entrevistas eles podem ser registrados
+
+376
+00:16:45,000 --> 00:16:49,639
+por meio de anotações por meio de
+
+377
+00:16:47,319 --> 00:16:54,480
+gravações de áudio ou gravações de áudio
+
+378
+00:16:49,639 --> 00:16:58,360
+e vídeo esses dois últimos eles precisam
+
+379
+00:16:54,480 --> 00:16:59,519
+ser é necessário consentimento explícito
+
+380
+00:16:58,360 --> 00:17:03,560
+do
+
+381
+00:16:59,519 --> 00:17:03,560
+entrevistado preferencialmente por
+
+382
+00:17:03,880 --> 00:17:07,640
+escrito fala um pouquinho sobre o
+
+383
+00:17:06,240 --> 00:17:11,120
+processo de entrevista
+
+384
+00:17:07,640 --> 00:17:13,360
+ah as entrevistas elas precisam ser
+
+385
+00:17:11,120 --> 00:17:16,160
+elaboradas levando em consideração a
+
+386
+00:17:13,360 --> 00:17:18,120
+disponibilidade do entrevistado e o
+
+387
+00:17:16,160 --> 00:17:21,720
+processo de entrevista possui quatro
+
+388
+00:17:18,120 --> 00:17:25,280
+etapas principais abertura condução
+
+389
+00:17:21,720 --> 00:17:25,280
+finalização e pós
+
+390
+00:17:25,600 --> 00:17:33,000
+entrevista na abertura é onde o
+
+391
+00:17:29,200 --> 00:17:35,640
+entrevistador ele se apresenta ele
+
+392
+00:17:33,000 --> 00:17:38,120
+destaca Qual é o propósito da entrevista
+
+393
+00:17:35,640 --> 00:17:40,840
+ao entrevistado
+
+394
+00:17:38,120 --> 00:17:42,919
+e ele tenta fazer uma apresentação
+
+395
+00:17:40,840 --> 00:17:47,679
+amigável de maneira
+
+396
+00:17:42,919 --> 00:17:51,160
+a de remir qualquer preocupação Inicial
+
+397
+00:17:47,679 --> 00:17:54,280
+que o entrevistado possua esclarecer
+
+398
+00:17:51,160 --> 00:17:56,280
+qualquer dúvidas que ele tenha e o
+
+399
+00:17:54,280 --> 00:17:59,120
+entrevistador ele deve explicar como a
+
+400
+00:17:56,280 --> 00:18:00,880
+entrevista vai ser registrada e que e os
+
+401
+00:17:59,120 --> 00:18:03,120
+registros eles vão ser compartilhados
+
+402
+00:18:00,880 --> 00:18:05,679
+com o entrevistado para que ele
+
+403
+00:18:03,120 --> 00:18:08,120
+confirme as respostas que ele deu as
+
+404
+00:18:05,679 --> 00:18:12,039
+afirmações que ele
+
+405
+00:18:08,120 --> 00:18:14,240
+forneceu durante a condução do processo
+
+406
+00:18:12,039 --> 00:18:17,720
+quaisquer preocupações do entrevistado
+
+407
+00:18:14,240 --> 00:18:20,679
+devem ser atendidas e ou documentadas
+
+408
+00:18:17,720 --> 00:18:24,640
+para serem atendidas na pós entrevista
+
+409
+00:18:20,679 --> 00:18:27,000
+Ah o entrevistador ele segue o roteiro e
+
+410
+00:18:24,640 --> 00:18:30,120
+faz uma
+
+411
+00:18:27,000 --> 00:18:32,720
+escuta uma escuta basicamente ela é uma
+
+412
+00:18:30,120 --> 00:18:35,360
+técnica em que o entrevist entrevistador
+
+413
+00:18:32,720 --> 00:18:37,600
+ele realmente ele presta atenção ao que
+
+414
+00:18:35,360 --> 00:18:41,320
+está sendo dito
+
+415
+00:18:37,600 --> 00:18:43,880
+ele presta realmente ele ele realmente
+
+416
+00:18:41,320 --> 00:18:46,679
+acompanha o que o entrevistado está
+
+417
+00:18:43,880 --> 00:18:49,360
+falando quando necessário ele faz
+
+418
+00:18:46,679 --> 00:18:52,440
+perguntas e ele tenta garantir que
+
+419
+00:18:49,360 --> 00:18:55,520
+entendeu o que está sendo
+
+420
+00:18:52,440 --> 00:18:58,080
+informado durante a finalização o
+
+421
+00:18:55,520 --> 00:19:02,880
+entrevistador Ele pergunta se alguma
+
+422
+00:18:58,080 --> 00:19:04,720
+área negligenciada ele resume a sessão
+
+423
+00:19:02,880 --> 00:19:08,840
+lembra que os registros deverão ser
+
+424
+00:19:04,720 --> 00:19:13,000
+revisados pelo entrevistado e agradece o
+
+425
+00:19:08,840 --> 00:19:16,200
+tempo que foi disponibilizado pelos
+
+426
+00:19:13,000 --> 00:19:18,039
+entrevistados na pós entrevista Então os
+
+427
+00:19:16,200 --> 00:19:19,640
+registros eles são organizados levando
+
+428
+00:19:18,039 --> 00:19:22,000
+em consideração o contexto e as
+
+429
+00:19:19,640 --> 00:19:24,440
+respostas esses registros eles são
+
+430
+00:19:22,000 --> 00:19:27,799
+enviados aos entrevistados para que eles
+
+431
+00:19:24,440 --> 00:19:32,200
+revisem e confirmem as suas respostas e
+
+432
+00:19:27,799 --> 00:19:36,679
+isso é útil porque essa revisão ela pode
+
+433
+00:19:32,200 --> 00:19:39,280
+elucidar pode apontar que algum item
+
+434
+00:19:36,679 --> 00:19:40,919
+está incorreto que algum elemento está
+
+435
+00:19:39,280 --> 00:19:43,679
+ausente que algo deixou de ser
+
+436
+00:19:40,919 --> 00:19:45,919
+perguntado e pode fazer com que o
+
+437
+00:19:43,679 --> 00:19:48,640
+entrevistado ele pense melhor nas suas
+
+438
+00:19:45,919 --> 00:19:51,360
+respostas talvez Elabore e corrija essas
+
+439
+00:19:48,640 --> 00:19:53,960
+respostas acrescente algo que ele eh não
+
+440
+00:19:51,360 --> 00:19:53,960
+havia pensado
+
+441
+00:19:54,159 --> 00:19:58,320
+anteriormente alguns fatores de sucesso
+
+442
+00:19:56,600 --> 00:19:59,320
+sobre as entrevistas vamos falar sobre
+
+443
+00:19:58,320 --> 00:20:01,799
+algum
+
+444
+00:19:59,320 --> 00:20:03,520
+deles nível de compreensão do domínio
+
+445
+00:20:01,799 --> 00:20:05,559
+por entrevistador para explorar as
+
+446
+00:20:03,520 --> 00:20:07,320
+respostas quanto mais compreensão Sobre
+
+447
+00:20:05,559 --> 00:20:09,640
+o domínio do problema entrevistador
+
+448
+00:20:07,320 --> 00:20:11,480
+tiver melhor ele consegue elaborar
+
+449
+00:20:09,640 --> 00:20:13,919
+melhor as respostas consegue analisar
+
+450
+00:20:11,480 --> 00:20:15,919
+melhor as respostas aliás consegue ele
+
+451
+00:20:13,919 --> 00:20:18,840
+consegue elaborar melhor as perguntas e
+
+452
+00:20:15,919 --> 00:20:20,280
+analisar melhor as respostas ah a
+
+453
+00:20:18,840 --> 00:20:22,720
+habilidade do entrevistador em
+
+454
+00:20:20,280 --> 00:20:25,799
+documentar O que foi discutido e as
+
+455
+00:20:22,720 --> 00:20:29,559
+respostas produzidas é útil mesmo porque
+
+456
+00:20:25,799 --> 00:20:33,159
+eh essa documentação será revista pelos
+
+457
+00:20:29,559 --> 00:20:35,480
+entrevistados Então ela precisa est bem
+
+458
+00:20:33,159 --> 00:20:37,520
+descrita Como já foi falado a
+
+459
+00:20:35,480 --> 00:20:39,200
+experiência do entrevistador pesa muito
+
+460
+00:20:37,520 --> 00:20:42,200
+nas entrevistas Principalmente quando
+
+461
+00:20:39,200 --> 00:20:45,240
+elas forem não estruturadas a empatia
+
+462
+00:20:42,200 --> 00:20:47,880
+entre o entrevistador e entrevistado
+
+463
+00:20:45,240 --> 00:20:50,720
+também pesa muito no sucesso das
+
+464
+00:20:47,880 --> 00:20:55,200
+entrevistas e também
+
+465
+00:20:50,720 --> 00:20:57,280
+a a capacidade ou a vontade do
+
+466
+00:20:55,200 --> 00:21:00,679
+entrevistado em realmente oferecer
+
+467
+00:20:57,280 --> 00:21:03,240
+informações relevantes para Ah o
+
+468
+00:21:00,679 --> 00:21:04,960
+entrevistador Às vezes tem entrevistados
+
+469
+00:21:03,240 --> 00:21:07,600
+que não querem fornecer
+
+470
+00:21:04,960 --> 00:21:10,200
+eh informações relevantes porque eles
+
+471
+00:21:07,600 --> 00:21:12,400
+podem sentir ameaçados pelo novo
+
+472
+00:21:10,200 --> 00:21:14,640
+software que está sendo desenvolvido ou
+
+473
+00:21:12,400 --> 00:21:18,000
+simplesmente não querem aprender um novo
+
+474
+00:21:14,640 --> 00:21:19,960
+software e também o último item o
+
+475
+00:21:18,000 --> 00:21:22,080
+domínio que o entrevistado possui com
+
+476
+00:21:19,960 --> 00:21:23,279
+relação ao domínio do problema ao
+
+477
+00:21:22,080 --> 00:21:25,520
+negócio que
+
+478
+00:21:23,279 --> 00:21:30,159
+eh sobre o qual
+
+479
+00:21:25,520 --> 00:21:30,159
+eh Versa a entrevista
+
+480
+00:21:31,919 --> 00:21:36,559
+umas a últimas considerações sobre
+
+481
+00:21:34,200 --> 00:21:39,840
+entrevistas as entrevistas elas permitem
+
+482
+00:21:36,559 --> 00:21:42,000
+reunir dados ricos e detalhados e
+
+483
+00:21:39,840 --> 00:21:45,480
+produzem uma visão holística ou seja
+
+484
+00:21:42,000 --> 00:21:47,640
+abrangente do sistema como um todo porém
+
+485
+00:21:45,480 --> 00:21:50,080
+Elas têm algumas limitações
+
+486
+00:21:47,640 --> 00:21:53,080
+Principalmente quando é necessário
+
+487
+00:21:50,080 --> 00:21:56,480
+reunir dados de uma grande quantidade de
+
+488
+00:21:53,080 --> 00:21:58,200
+pessoas e os e quando os dados precisam
+
+489
+00:21:56,480 --> 00:22:00,559
+ser coletados muito rapidamente então
+
+490
+00:21:58,200 --> 00:22:02,919
+isso pode ser um pouco problemático para
+
+491
+00:22:00,559 --> 00:22:06,080
+as
+
+492
+00:22:02,919 --> 00:22:09,480
+entrevistas então nós terminamos mais
+
+493
+00:22:06,080 --> 00:22:14,240
+essa aula eu espero que ela tenha sido
+
+494
+00:22:09,480 --> 00:22:16,039
+útil eu agradeço a atenção de todos e eu
+
+495
+00:22:14,240 --> 00:22:18,520
+peço para os que ainda não estão
+
+496
+00:22:16,039 --> 00:22:21,400
+inscritos que se inscrevam no canal se
+
+497
+00:22:18,520 --> 00:22:23,080
+esse conteúdo foi foi considerado útil
+
+498
+00:22:21,400 --> 00:22:25,440
+eu peço que vocês compartilhe com que
+
+499
+00:22:23,080 --> 00:22:30,880
+possa interessar por ele e eu agradeço
+
+500
+00:22:25,440 --> 00:22:30,880
+novamente a atenção de todos Obrigado l
+

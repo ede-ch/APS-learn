@@ -1,0 +1,2136 @@
+1
+00:00:01,760 --> 00:00:05,600
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,560 --> 00:00:07,319
+de software com ênfase o ML eu sou o
+
+3
+00:00:05,600 --> 00:00:08,880
+professor Janes gues e eu já atuo na
+
+4
+00:00:07,319 --> 00:00:10,759
+área de modelagem de software há vários
+
+5
+00:00:08,880 --> 00:00:12,120
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,759 --> 00:00:13,599
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,120 --> 00:00:15,280
+diversas palestras e cursos técnicos
+
+8
+00:00:13,599 --> 00:00:18,320
+sobre modelagem de software utilizando a
+
+9
+00:00:15,280 --> 00:00:21,240
+linguagem em na aula de hoje eu vou
+
+10
+00:00:18,320 --> 00:00:23,680
+apresentar o diagrama de comunicação que
+
+11
+00:00:21,240 --> 00:00:26,160
+é um diagrama de interação semelhante ao
+
+12
+00:00:23,680 --> 00:00:28,920
+diagrama de sequência porém com menos
+
+13
+00:00:26,160 --> 00:00:30,960
+recursos no entanto um pouco mais
+
+14
+00:00:28,920 --> 00:00:35,040
+simples de produzir
+
+15
+00:00:30,960 --> 00:00:35,040
+Vamos então dar início a esse
+
+16
+00:00:37,120 --> 00:00:41,640
+conteúdo eu gosto sempre de fazer uma
+
+17
+00:00:39,200 --> 00:00:43,760
+pequena propaganda eu como falei já
+
+18
+00:00:41,640 --> 00:00:45,520
+publiquei quatro livros sobre o Mr meu
+
+19
+00:00:43,760 --> 00:00:49,079
+primeiro livro foi o Mr uma abordagem
+
+20
+00:00:45,520 --> 00:00:53,520
+prática que na época tratava da umr 1.5
+
+21
+00:00:49,079 --> 00:00:55,840
+mas que já abrangia a m2 no final depois
+
+22
+00:00:53,520 --> 00:00:58,519
+eu lancei um livro exclusivo sobre o ml2
+
+23
+00:00:55,840 --> 00:01:00,600
+que foi o ml2 guia de consulta rápida
+
+24
+00:00:58,519 --> 00:01:02,559
+Poucos Anos depois eu trans me esse guia
+
+25
+00:01:00,600 --> 00:01:06,360
+num livro mais completo que foi o em2
+
+26
+00:01:02,559 --> 00:01:08,200
+guia prático e finalmente eu lancei o
+
+27
+00:01:06,360 --> 00:01:10,439
+meu livro mais completo mais atualizado
+
+28
+00:01:08,200 --> 00:01:13,640
+que é o ml2 uma abordagem prática que se
+
+29
+00:01:10,439 --> 00:01:15,360
+encontra na terceira Edição Mas vamos
+
+30
+00:01:13,640 --> 00:01:18,560
+iniciar a nossa
+
+31
+00:01:15,360 --> 00:01:21,159
+aula então eu vou começar a falar sobre
+
+32
+00:01:18,560 --> 00:01:23,640
+o diagrama de comunicação como eu falei
+
+33
+00:01:21,159 --> 00:01:26,280
+o diagrama de comunicação ele é também
+
+34
+00:01:23,640 --> 00:01:28,560
+um diagrama de interação semelhante ao
+
+35
+00:01:26,280 --> 00:01:30,520
+diagrama de sequência na verdade as
+
+36
+00:01:28,560 --> 00:01:32,759
+informações apresentadas do diagrama de
+
+37
+00:01:30,520 --> 00:01:34,200
+comunicação são muitas vezes a mesma as
+
+38
+00:01:32,759 --> 00:01:36,840
+mesmas apresentadas o diagrama de
+
+39
+00:01:34,200 --> 00:01:40,720
+sequência porém com o enfoque um pouco
+
+40
+00:01:36,840 --> 00:01:43,600
+diferente e talvez um pouco mais simples
+
+41
+00:01:40,720 --> 00:01:46,040
+Ah esse diagrama ele era conhecido como
+
+42
+00:01:43,600 --> 00:01:48,360
+diagrama de colaboração até a versão 1.5
+
+43
+00:01:46,040 --> 00:01:49,640
+da oml a partir da versão dois ele
+
+44
+00:01:48,360 --> 00:01:52,040
+passou a se chamar diagrama de
+
+45
+00:01:49,640 --> 00:01:52,040
+comunicação
+
+46
+00:01:52,119 --> 00:01:57,759
+Ahã as informações mostradas como eu
+
+47
+00:01:55,040 --> 00:02:00,439
+falei elas são bastante semelhantes às
+
+48
+00:01:57,759 --> 00:02:02,600
+do diagrama de sequência mas mas o
+
+49
+00:02:00,439 --> 00:02:04,560
+diagrama de comunicação ele não tenha
+
+50
+00:02:02,600 --> 00:02:07,439
+preocupação com temporalidade do
+
+51
+00:02:04,560 --> 00:02:10,560
+processo como é uma característica do
+
+52
+00:02:07,439 --> 00:02:12,360
+diagrama de sequência a única informação
+
+53
+00:02:10,560 --> 00:02:14,319
+sobre temporalidade que existe no
+
+54
+00:02:12,360 --> 00:02:17,360
+diagrama de comunicação é a numeração
+
+55
+00:02:14,319 --> 00:02:20,560
+das mensagens que se consegue perceber a
+
+56
+00:02:17,360 --> 00:02:22,840
+ordem em que elas são disparadas
+
+57
+00:02:20,560 --> 00:02:24,640
+ah mas basicamente o diagrama de
+
+58
+00:02:22,840 --> 00:02:26,920
+comunicação ele se concent em como os
+
+59
+00:02:24,640 --> 00:02:29,879
+elementos desse diagrama eles estão
+
+60
+00:02:26,920 --> 00:02:32,120
+vinculados entre si e quais as mensagens
+
+61
+00:02:29,879 --> 00:02:35,239
+eles troca durante um determinado
+
+62
+00:02:32,120 --> 00:02:37,959
+processo o diagrama de comunicação
+
+63
+00:02:35,239 --> 00:02:39,400
+apesar de mais simples ou Justamente por
+
+64
+00:02:37,959 --> 00:02:42,120
+isso pode ser considerado uma
+
+65
+00:02:39,400 --> 00:02:44,599
+alternativa quando não se deseja fazer
+
+66
+00:02:42,120 --> 00:02:45,959
+um diagrama tão complexo sobre como o
+
+67
+00:02:44,599 --> 00:02:48,720
+diagrama de sequência o diagrama de
+
+68
+00:02:45,959 --> 00:02:51,239
+sequência é muito útil porém ele é um
+
+69
+00:02:48,720 --> 00:02:53,159
+pouco trabalhoso às vezes ser produzido
+
+70
+00:02:51,239 --> 00:02:55,800
+então o diagrama de comunicação pode ser
+
+71
+00:02:53,159 --> 00:03:00,200
+uma alternativa para quem quer
+
+72
+00:02:55,800 --> 00:03:02,760
+representar uma as mensagens trocadas
+
+73
+00:03:00,200 --> 00:03:07,280
+entre os objetos envolvidos em um
+
+74
+00:03:02,760 --> 00:03:09,080
+processo mas por algum motivo eh deseja
+
+75
+00:03:07,280 --> 00:03:11,760
+fazer isso com um pouco menos de esforço
+
+76
+00:03:09,080 --> 00:03:11,760
+por exemplo
+
+77
+00:03:11,920 --> 00:03:18,680
+eh então Eh o diagrama de comunicação
+
+78
+00:03:16,159 --> 00:03:20,760
+ele utiliza componentes semelhantes aos
+
+79
+00:03:18,680 --> 00:03:23,040
+do diagrama de sequência como por
+
+80
+00:03:20,760 --> 00:03:26,000
+exemplo atores e objetos ou seja
+
+81
+00:03:23,040 --> 00:03:28,120
+lifelines e ele suporta também os
+
+82
+00:03:26,000 --> 00:03:30,439
+estereótipos de Fronteira controle e
+
+83
+00:03:28,120 --> 00:03:31,959
+entidade que já foram ensinar
+
+84
+00:03:30,439 --> 00:03:36,360
+em outros
+
+85
+00:03:31,959 --> 00:03:38,280
+vídeos porém os objetos ou lifelines do
+
+86
+00:03:36,360 --> 00:03:42,159
+diagrama de comunicação eles não possuem
+
+87
+00:03:38,280 --> 00:03:44,159
+linhas de vida eles também não suportam
+
+88
+00:03:42,159 --> 00:03:46,480
+ocorrências de interação ou seja não é
+
+89
+00:03:44,159 --> 00:03:48,360
+possível fazer referência a outros
+
+90
+00:03:46,480 --> 00:03:50,239
+diagramas e eles também não suportam
+
+91
+00:03:48,360 --> 00:03:53,239
+fragmentos combinados Então não é
+
+92
+00:03:50,239 --> 00:03:57,840
+possível ã representar por exemplo
+
+93
+00:03:53,239 --> 00:04:00,720
+testes ou paralelismo ou eh operações
+
+94
+00:03:57,840 --> 00:04:02,879
+atômicas ou tratamento de sessões nesse
+
+95
+00:04:00,720 --> 00:04:05,000
+diagrama de comunicação não pelo menos
+
+96
+00:04:02,879 --> 00:04:06,760
+não com tanta facilidade quanto no
+
+97
+00:04:05,000 --> 00:04:09,200
+diagrama de
+
+98
+00:04:06,760 --> 00:04:10,879
+sequência e da mesma forma que no
+
+99
+00:04:09,200 --> 00:04:13,040
+diagrama de comunicação ele costuma
+
+100
+00:04:10,879 --> 00:04:14,040
+enfocar um processo baseado em um caso
+
+101
+00:04:13,040 --> 00:04:17,040
+de
+
+102
+00:04:14,040 --> 00:04:20,400
+uso bom vamos falar sobre lifelines
+
+103
+00:04:17,040 --> 00:04:22,880
+lifelines são exatamente as mesmas do
+
+104
+00:04:20,400 --> 00:04:26,840
+diagrama de sequência ou seja
+
+105
+00:04:22,880 --> 00:04:30,180
+representam objetos que existem no em um
+
+106
+00:04:26,840 --> 00:04:31,840
+processo durante um determinado tempo
+
+107
+00:04:30,180 --> 00:04:35,360
+[Música]
+
+108
+00:04:31,840 --> 00:04:37,360
+porém apesar de de se chamarem lifelines
+
+109
+00:04:35,360 --> 00:04:39,680
+as lifelines do diagrama de comunicação
+
+110
+00:04:37,360 --> 00:04:41,880
+não possuem linhas de vida nem foco de
+
+111
+00:04:39,680 --> 00:04:44,120
+controle como ocorre no diagrama de
+
+112
+00:04:41,880 --> 00:04:46,520
+sequência elas usam a mesma
+
+113
+00:04:44,120 --> 00:04:48,400
+representação do diagrama de objetos
+
+114
+00:04:46,520 --> 00:04:50,479
+incluindo as mesmas regras de
+
+115
+00:04:48,400 --> 00:04:53,039
+nomenclatura Desde que eu não esteja
+
+116
+00:04:50,479 --> 00:04:54,639
+aplicando um estereótipo como o
+
+117
+00:04:53,039 --> 00:04:56,280
+entity
+
+118
+00:04:54,639 --> 00:04:58,800
+nelas
+
+119
+00:04:56,280 --> 00:05:00,360
+então por mesma representação eu quero
+
+120
+00:04:58,800 --> 00:05:03,320
+dizer um
+
+121
+00:05:00,360 --> 00:05:06,080
+ângulo representando o objeto e dentro
+
+122
+00:05:03,320 --> 00:05:07,880
+dele A nomenclatura segue o padrão nome
+
+123
+00:05:06,080 --> 00:05:10,080
+do objeto em minúsculo dois pontos o
+
+124
+00:05:07,880 --> 00:05:13,039
+nome da classe que inicia sempre com
+
+125
+00:05:10,080 --> 00:05:15,520
+maiúsculo ah na verdade a única
+
+126
+00:05:13,039 --> 00:05:18,720
+informação realmente obrigatória é o
+
+127
+00:05:15,520 --> 00:05:20,880
+nome da classe o nome do objeto
+
+128
+00:05:18,720 --> 00:05:22,280
+opcional ainda um outro detalhe com
+
+129
+00:05:20,880 --> 00:05:24,080
+relação ao diagrama de sequência não
+
+130
+00:05:22,280 --> 00:05:27,440
+existe detalhamento dos valores os
+
+131
+00:05:24,080 --> 00:05:29,759
+atributos no diagrama de de
+
+132
+00:05:27,440 --> 00:05:33,400
+comunicação então Aqui nós temos um
+
+133
+00:05:29,759 --> 00:05:37,039
+exemplo de lifeline Então aqui tem um
+
+134
+00:05:33,400 --> 00:05:39,039
+objeto comum pertencente à classe conta
+
+135
+00:05:37,039 --> 00:05:41,560
+comum como eu falei o nome do objeto
+
+136
+00:05:39,039 --> 00:05:43,479
+opcional a única informação obrigatória
+
+137
+00:05:41,560 --> 00:05:46,400
+é o nome da
+
+138
+00:05:43,479 --> 00:05:49,319
+classe os vínculos falar sobre vínculos
+
+139
+00:05:46,400 --> 00:05:52,319
+agora os vínculos são instâncias de uma
+
+140
+00:05:49,319 --> 00:05:55,160
+associação é a mesma lógica do diagrama
+
+141
+00:05:52,319 --> 00:05:58,960
+de objetos pode existir
+
+142
+00:05:55,160 --> 00:06:00,960
+o vínculos entre os objetos mas somente
+
+143
+00:05:58,960 --> 00:06:03,600
+envolvendo dois
+
+144
+00:06:00,960 --> 00:06:05,720
+objetos e esses vínculos eles
+
+145
+00:06:03,600 --> 00:06:07,560
+representam são uma Instância de uma
+
+146
+00:06:05,720 --> 00:06:10,639
+associação representada no diagrama de
+
+147
+00:06:07,560 --> 00:06:13,560
+classes basicamente um vínculo determina
+
+148
+00:06:10,639 --> 00:06:16,280
+que existe um um elo uma ligação entre
+
+149
+00:06:13,560 --> 00:06:18,960
+duas lifelines que estão participando de
+
+150
+00:06:16,280 --> 00:06:21,800
+um processo então o vínculo ele
+
+151
+00:06:18,960 --> 00:06:24,720
+determina que essas duas lifelines elas
+
+152
+00:06:21,800 --> 00:06:27,639
+colaboram entre si de alguma maneira por
+
+153
+00:06:24,720 --> 00:06:31,560
+meio do envio de mensagens seja pelo
+
+154
+00:06:27,639 --> 00:06:31,560
+envio ou pelo recebimento de mensag
+
+155
+00:06:31,680 --> 00:06:36,680
+então Aqui nós temos o exemplo de vinco
+
+156
+00:06:33,599 --> 00:06:40,160
+basicamente é uma linha que liga duas
+
+157
+00:06:36,680 --> 00:06:42,280
+lifelines aqui eu tenho duas lifelines
+
+158
+00:06:40,160 --> 00:06:44,759
+da mesma forma que no exemplo anterior
+
+159
+00:06:42,280 --> 00:06:47,479
+só que foram elas receberam estereótipos
+
+160
+00:06:44,759 --> 00:06:50,120
+então aqui eu ten uma uma lifeline da
+
+161
+00:06:47,479 --> 00:06:52,639
+classe controlem saldo que recebeu
+
+162
+00:06:50,120 --> 00:06:55,160
+estereótipo control ou seja representa
+
+163
+00:06:52,639 --> 00:06:57,199
+um objeto de uma classe controle uma
+
+164
+00:06:55,160 --> 00:07:00,039
+classe que interpreta os eventos
+
+165
+00:06:57,199 --> 00:07:02,440
+ocorridos na visão e se necessário
+
+166
+00:07:00,039 --> 00:07:03,960
+solicita que classe de entidade disparem
+
+167
+00:07:02,440 --> 00:07:07,160
+executem
+
+168
+00:07:03,960 --> 00:07:09,360
+métodos e aqui tem um objeto o mesmo
+
+169
+00:07:07,160 --> 00:07:11,879
+objeto da classe conta comum o objeto
+
+170
+00:07:09,360 --> 00:07:14,560
+que eu chamei de comum um só que ele
+
+171
+00:07:11,879 --> 00:07:16,840
+recebeu o estereótipo entity Lembrando
+
+172
+00:07:14,560 --> 00:07:19,639
+que uma classe que recebe stereotipo
+
+173
+00:07:16,840 --> 00:07:21,599
+entity é uma classe de entidade ou seja
+
+174
+00:07:19,639 --> 00:07:24,440
+uma classe relacionada diretamente ao
+
+175
+00:07:21,599 --> 00:07:26,840
+domínio do problema que contém a lógica
+
+176
+00:07:24,440 --> 00:07:29,759
+do negócio vai provavelmente possuir
+
+177
+00:07:26,840 --> 00:07:31,280
+muitos objetos e esses objetos
+
+178
+00:07:29,759 --> 00:07:33,759
+precisarão ser persistidos de alguma
+
+179
+00:07:31,280 --> 00:07:35,759
+maneira Mas de qualquer forma Aqui nós
+
+180
+00:07:33,759 --> 00:07:38,520
+temos um exemplo de vínculo basicamente
+
+181
+00:07:35,759 --> 00:07:40,680
+uma linha unindo duas
+
+182
+00:07:38,520 --> 00:07:43,879
+lifelines agora vou falar sobre
+
+183
+00:07:40,680 --> 00:07:45,639
+mensagens como já foi falado as
+
+184
+00:07:43,879 --> 00:07:47,479
+lifelines no diagrama de comunicação
+
+185
+00:07:45,639 --> 00:07:50,800
+trocam mensagens entre
+
+186
+00:07:47,479 --> 00:07:53,960
+si em geral essas mensagens elas são
+
+187
+00:07:50,800 --> 00:07:54,840
+chamadas são elas representam a chamada
+
+188
+00:07:53,960 --> 00:07:57,639
+de
+
+189
+00:07:54,840 --> 00:08:01,159
+métodos não existe como eu já falei
+
+190
+00:07:57,639 --> 00:08:03,599
+preocupação com a temporalidade como é
+
+191
+00:08:01,159 --> 00:08:06,639
+uma característica do diagrama de
+
+192
+00:08:03,599 --> 00:08:08,639
+sequência o que importa é que as
+
+193
+00:08:06,639 --> 00:08:12,120
+mensagens sejam disparadas entre os
+
+194
+00:08:08,639 --> 00:08:14,960
+elementos envolvidos no processo porém
+
+195
+00:08:12,120 --> 00:08:18,840
+existe uma certa noção
+
+196
+00:08:14,960 --> 00:08:21,000
+temporal representada pela numeração das
+
+197
+00:08:18,840 --> 00:08:23,879
+mensagens então Aqui nós temos um
+
+198
+00:08:21,000 --> 00:08:27,479
+exemplo de mensagens então sobre o
+
+199
+00:08:23,879 --> 00:08:30,280
+vínculo nós conseguimos perceber que o a
+
+200
+00:08:27,479 --> 00:08:31,519
+lifeline da classe controle emitir saldo
+
+201
+00:08:30,280 --> 00:08:36,120
+dispara
+
+202
+00:08:31,519 --> 00:08:39,120
+ã uma mensagem na lifeline da classe de
+
+203
+00:08:36,120 --> 00:08:40,680
+entidade conta comum então a primeira
+
+204
+00:08:39,120 --> 00:08:43,479
+mensagem
+
+205
+00:08:40,680 --> 00:08:45,240
+ela dispara solicita a execução do
+
+206
+00:08:43,479 --> 00:08:47,279
+método consultar conta passando com
+
+207
+00:08:45,240 --> 00:08:49,600
+parmetro Long que é o número da conta
+
+208
+00:08:47,279 --> 00:08:54,720
+para o objeto da classe conta comum
+
+209
+00:08:49,600 --> 00:08:57,040
+então a seta ela indica a direção da a
+
+210
+00:08:54,720 --> 00:08:59,839
+para onde a mensagem é disparada Então
+
+211
+00:08:57,040 --> 00:09:02,000
+ela é disparada da a partir do da
+
+212
+00:08:59,839 --> 00:09:04,920
+lifeline da controle em da da classe
+
+213
+00:09:02,000 --> 00:09:08,720
+controle emitir saldo para a lifeline da
+
+214
+00:09:04,920 --> 00:09:12,839
+classe conta comum e nós temos mensagens
+
+215
+00:09:08,720 --> 00:09:16,600
+de retorno que são representados por uma
+
+216
+00:09:12,839 --> 00:09:18,839
+seta aberta cuja linha tracejada e tem a
+
+217
+00:09:16,600 --> 00:09:20,519
+mesma função das mensagens de retorno do
+
+218
+00:09:18,839 --> 00:09:24,519
+diagrama de sequência apresentar o
+
+219
+00:09:20,519 --> 00:09:27,640
+resultado da chamada de um método então
+
+220
+00:09:24,519 --> 00:09:31,560
+o resultado da do disparo do método
+
+221
+00:09:27,640 --> 00:09:34,040
+consultar conta no objeto conta comum é
+
+222
+00:09:31,560 --> 00:09:36,160
+verdadeiro quer dizer que o método foi e
+
+223
+00:09:34,040 --> 00:09:39,120
+executado com sucesso Ou seja a conta
+
+224
+00:09:36,160 --> 00:09:41,720
+foi encontrada na verdade o texto que
+
+225
+00:09:39,120 --> 00:09:43,640
+vem antes dos dois pontos verdadeiro não
+
+226
+00:09:41,720 --> 00:09:46,279
+era necessariamente obrigatório somente
+
+227
+00:09:43,640 --> 00:09:48,720
+o tipo de retorno tá que está retornando
+
+228
+00:09:46,279 --> 00:09:51,279
+um inteiro cujo valor zero seria falso e
+
+229
+00:09:48,720 --> 00:09:52,560
+um seria verdadeiro Ah podia ser um
+
+230
+00:09:51,279 --> 00:09:56,040
+boolean
+
+231
+00:09:52,560 --> 00:09:58,680
+também bom e vamos falar sobre os atores
+
+232
+00:09:56,040 --> 00:10:00,399
+os atores são os mesmos representados no
+
+233
+00:09:58,680 --> 00:10:02,399
+diagrama de sequência ou seja são
+
+234
+00:10:00,399 --> 00:10:05,200
+instâncias dos atores do diagrama de
+
+235
+00:10:02,399 --> 00:10:06,440
+caso de uso então elas representam
+
+236
+00:10:05,200 --> 00:10:09,640
+entidades
+
+237
+00:10:06,440 --> 00:10:12,399
+externas que interagem com o sistema de
+
+238
+00:10:09,640 --> 00:10:14,440
+alguma maneira da mesma forma que as
+
+239
+00:10:12,399 --> 00:10:16,839
+lifelines do diagrama de comunicação os
+
+240
+00:10:14,440 --> 00:10:19,160
+atores desse diagrama não possuem linha
+
+241
+00:10:16,839 --> 00:10:21,519
+de vida nem foco de
+
+242
+00:10:19,160 --> 00:10:23,959
+controle então Aqui nós temos o exemplo
+
+243
+00:10:21,519 --> 00:10:27,160
+de ator é o mesmo símbolo utilizado no
+
+244
+00:10:23,959 --> 00:10:31,399
+diagrama de caso de uso e no diagrama de
+
+245
+00:10:27,160 --> 00:10:33,880
+sequência ele se diferencia do do
+
+246
+00:10:31,399 --> 00:10:36,600
+símbolo utilizado no diagrama de caso de
+
+247
+00:10:33,880 --> 00:10:39,560
+uso porque o nome do ator vem antecedido
+
+248
+00:10:36,600 --> 00:10:42,839
+de dois pontos ou seja isso representa
+
+249
+00:10:39,560 --> 00:10:46,000
+que este ator na verdade é uma Instância
+
+250
+00:10:42,839 --> 00:10:48,040
+do ator eh representado o diagrama de
+
+251
+00:10:46,000 --> 00:10:50,000
+caso de uso enquanto o ator do diagrama
+
+252
+00:10:48,040 --> 00:10:52,240
+de caso de uso representa um grupo de
+
+253
+00:10:50,000 --> 00:10:54,519
+usuários o ator do diagrama de
+
+254
+00:10:52,240 --> 00:10:58,320
+comunicação representa um usuário
+
+255
+00:10:54,519 --> 00:11:01,040
+específico no caso então um usuário que
+
+256
+00:10:58,320 --> 00:11:03,839
+representa o cliente
+
+257
+00:11:01,040 --> 00:11:06,519
+Ah então Aqui nós temos esse exemplo de
+
+258
+00:11:03,839 --> 00:11:09,240
+ator ele possui um vínculo com um objeto
+
+259
+00:11:06,519 --> 00:11:11,279
+uma lifeline da classe visão emitir
+
+260
+00:11:09,240 --> 00:11:14,399
+saldo e ele
+
+261
+00:11:11,279 --> 00:11:16,600
+ah enviou uma mensagem para essa
+
+262
+00:11:14,399 --> 00:11:19,279
+lifeline representando o evento de
+
+263
+00:11:16,600 --> 00:11:22,320
+informar o número da
+
+264
+00:11:19,279 --> 00:11:24,639
+conta nós temos também Auto chamadas uma
+
+265
+00:11:22,320 --> 00:11:29,279
+aut chamada é quando uma lifeline
+
+266
+00:11:24,639 --> 00:11:29,279
+dispara uma mensagem nela própria ã
+
+267
+00:11:29,639 --> 00:11:33,839
+então Aqui nós temos o exemplo de auto
+
+268
+00:11:31,160 --> 00:11:36,519
+chamada onde um objeto da classe pessoa
+
+269
+00:11:33,839 --> 00:11:39,959
+física ele possui um vínculo consigo
+
+270
+00:11:36,519 --> 00:11:41,440
+próprio e dispara o método validar CPF
+
+271
+00:11:39,959 --> 00:11:43,760
+passando com parâmetro long que
+
+272
+00:11:41,440 --> 00:11:46,760
+representa o CPF propriamente
+
+273
+00:11:43,760 --> 00:11:48,720
+dito Aqui nós temos um exemplo simples
+
+274
+00:11:46,760 --> 00:11:51,040
+de diagrama de comunicação enfocando o
+
+275
+00:11:48,720 --> 00:11:54,079
+processo de emissão de saldo então nós
+
+276
+00:11:51,040 --> 00:11:56,880
+temos uma Instância dor cliente uma
+
+277
+00:11:54,079 --> 00:11:59,040
+lifeline da classe visão emitir salto
+
+278
+00:11:56,880 --> 00:12:02,440
+uma lifeline da classe controle emitir
+
+279
+00:11:59,040 --> 00:12:05,200
+sal salto uma lifeline da classe conta
+
+280
+00:12:02,440 --> 00:12:06,760
+comum eh Lembrando que foram aplicados
+
+281
+00:12:05,200 --> 00:12:08,000
+estereótipos dessas lifelines por isso
+
+282
+00:12:06,760 --> 00:12:09,680
+que elas não são representados como
+
+283
+00:12:08,000 --> 00:12:12,839
+retângulos então
+
+284
+00:12:09,680 --> 00:12:14,199
+ah na lifeline da classe visão emitir
+
+285
+00:12:12,839 --> 00:12:16,680
+saldo foi aplicado o estereótipo
+
+286
+00:12:14,199 --> 00:12:18,560
+boundary ou seja isso identifica que ele
+
+287
+00:12:16,680 --> 00:12:20,560
+é um objeto de uma classe de visão ou
+
+288
+00:12:18,560 --> 00:12:23,880
+seja uma classe de fronteira que serve
+
+289
+00:12:20,560 --> 00:12:26,920
+de intermédio entre o ator e o sistema
+
+290
+00:12:23,880 --> 00:12:28,760
+na lifeline da classe contol emite saldo
+
+291
+00:12:26,920 --> 00:12:32,440
+foi aplicado o estereótipo control por
+
+292
+00:12:28,760 --> 00:12:35,120
+isso que passa a a receber a apresentar
+
+293
+00:12:32,440 --> 00:12:37,320
+este símbolo ao invés do retângulo Isso
+
+294
+00:12:35,120 --> 00:12:39,760
+significa que ele pertence a uma classe
+
+295
+00:12:37,320 --> 00:12:41,639
+que deve cujas instâncias devem
+
+296
+00:12:39,760 --> 00:12:44,240
+interpretar os eventos que ocorrem nas
+
+297
+00:12:41,639 --> 00:12:46,800
+visões E se for necessário solicitar o
+
+298
+00:12:44,240 --> 00:12:48,399
+disparo de métodos em classe de entidade
+
+299
+00:12:46,800 --> 00:12:50,240
+e depois solicitar que as visões
+
+300
+00:12:48,399 --> 00:12:53,320
+apresentem os
+
+301
+00:12:50,240 --> 00:12:55,399
+resultados e Aqui nós temos uma lifeline
+
+302
+00:12:53,320 --> 00:12:57,320
+da classe conta comum que recebeu
+
+303
+00:12:55,399 --> 00:12:59,199
+estereótipo entity ou seja ela é uma
+
+304
+00:12:57,320 --> 00:13:01,639
+classe de ela pertence a uma classe
+
+305
+00:12:59,199 --> 00:13:04,680
+entidade e ela contém a lógica do
+
+306
+00:13:01,639 --> 00:13:07,160
+negócio do sistema então vocês vão notar
+
+307
+00:13:04,680 --> 00:13:10,839
+que eh existe um vínculo ent ator
+
+308
+00:13:07,160 --> 00:13:13,000
+cliente e a lifeline visame ti saldo
+
+309
+00:13:10,839 --> 00:13:15,600
+existe um vínculo entre lifeline visame
+
+310
+00:13:13,000 --> 00:13:17,560
+ti saldo e a lifeline controle emitir
+
+311
+00:13:15,600 --> 00:13:19,279
+saldo e existe um vínculo entre a
+
+312
+00:13:17,560 --> 00:13:22,160
+lifeline contol emitir saldo e a
+
+313
+00:13:19,279 --> 00:13:25,639
+lifeline da classe conta
+
+314
+00:13:22,160 --> 00:13:28,560
+comum ã então nós
+
+315
+00:13:25,639 --> 00:13:29,959
+temos duas sequências principais de
+
+316
+00:13:28,560 --> 00:13:33,639
+mensagem
+
+317
+00:13:29,959 --> 00:13:36,000
+que são trocadas entre entre esses
+
+318
+00:13:33,639 --> 00:13:37,920
+objetos que nós podemos perceber pela
+
+319
+00:13:36,000 --> 00:13:40,240
+numeração então a prim a primeira
+
+320
+00:13:37,920 --> 00:13:43,079
+mensagem ela representa o evento em que
+
+321
+00:13:40,240 --> 00:13:47,480
+o cliente ele informa o número da conta
+
+322
+00:13:43,079 --> 00:13:50,199
+por isso elada como um a visão Repassa
+
+323
+00:13:47,480 --> 00:13:51,680
+esse evento PR controladora Então ela
+
+324
+00:13:50,199 --> 00:13:55,639
+informa que o número da conta foi
+
+325
+00:13:51,680 --> 00:13:59,480
+informada é a mensagem 1.1 em
+
+326
+00:13:55,639 --> 00:14:02,079
+resposta a controladora ela solicita do
+
+327
+00:13:59,480 --> 00:14:05,199
+método consultar conta no objeto da
+
+328
+00:14:02,079 --> 00:14:07,639
+classe conta comum e o esse essa
+
+329
+00:14:05,199 --> 00:14:10,399
+lifeline ela retorna verdadeiro
+
+330
+00:14:07,639 --> 00:14:13,000
+informando que a conta foi
+
+331
+00:14:10,399 --> 00:14:17,519
+encontrada a partir daí a controladora
+
+332
+00:14:13,000 --> 00:14:21,040
+manda a visão a solicitar a senha para o
+
+333
+00:14:17,519 --> 00:14:24,360
+cliente isso inicia o segundo grupo de
+
+334
+00:14:21,040 --> 00:14:27,040
+mensagens cliente então Informa a senha
+
+335
+00:14:24,360 --> 00:14:29,480
+em resposta a visão ela Repassa ser
+
+336
+00:14:27,040 --> 00:14:32,800
+informada pra controladora controladora
+
+337
+00:14:29,480 --> 00:14:36,199
+em resposta solicita que a a lifeline da
+
+338
+00:14:32,800 --> 00:14:38,519
+classe conta comum valide a senha ela
+
+339
+00:14:36,199 --> 00:14:41,240
+irá executar o método validar senha e
+
+340
+00:14:38,519 --> 00:14:44,759
+aqui ela retorna verdadeiro significando
+
+341
+00:14:41,240 --> 00:14:47,399
+que a senha é válida e a controladora em
+
+342
+00:14:44,759 --> 00:14:50,160
+resposta pede que seja emitido o saldo é
+
+343
+00:14:47,399 --> 00:14:54,040
+solicitada a execução do método emitir
+
+344
+00:14:50,160 --> 00:14:58,360
+saldo a classe Aliás a lifeline da
+
+345
+00:14:54,040 --> 00:15:02,519
+classe conta comum ela retorna o saldo
+
+346
+00:14:58,360 --> 00:15:05,560
+da conta consultada do tipo Double e a
+
+347
+00:15:02,519 --> 00:15:09,040
+lifeline da classe contro emitir saldo
+
+348
+00:15:05,560 --> 00:15:11,519
+manda solicita que a visão Apresente o
+
+349
+00:15:09,040 --> 00:15:13,279
+saldo para o cliente então esse aqui é
+
+350
+00:15:11,519 --> 00:15:16,279
+um exemplo simples do processo de
+
+351
+00:15:13,279 --> 00:15:19,240
+emissão de saldo semelhante ao diagrama
+
+352
+00:15:16,279 --> 00:15:21,000
+de sequência em algumas em algumas
+
+353
+00:15:19,240 --> 00:15:23,480
+características as informações são
+
+354
+00:15:21,000 --> 00:15:28,519
+basicamente as mesas os métodos são os
+
+355
+00:15:23,480 --> 00:15:31,560
+mesmos H só não há tanto detalhe em na
+
+356
+00:15:28,519 --> 00:15:34,720
+hora em que as mensagens são
+
+357
+00:15:31,560 --> 00:15:37,440
+disparadas é um diagrama mais simples
+
+358
+00:15:34,720 --> 00:15:39,199
+como eu falei pode ser uma opção para
+
+359
+00:15:37,440 --> 00:15:41,600
+queem não quer ter tanto trabalho quanto
+
+360
+00:15:39,199 --> 00:15:43,920
+o diagrama de
+
+361
+00:15:41,600 --> 00:15:45,680
+sequência vamos falar um pouquinho sobre
+
+362
+00:15:43,920 --> 00:15:48,000
+condições de guarda e iterações
+
+363
+00:15:45,680 --> 00:15:50,519
+condições de guarda Como já foi ensinado
+
+364
+00:15:48,000 --> 00:15:53,199
+em outros vídeos São textos entre
+
+365
+00:15:50,519 --> 00:15:55,759
+colchetes que determinam uma condição
+
+366
+00:15:53,199 --> 00:15:58,040
+para que uma mensagem seja
+
+367
+00:15:55,759 --> 00:15:59,440
+enviada ou para que uma mensagem se
+
+368
+00:15:58,040 --> 00:16:01,680
+repita
+
+369
+00:15:59,440 --> 00:16:03,600
+e as interações representam uma situação
+
+370
+00:16:01,680 --> 00:16:06,240
+em que a mensagem pode ser disparada
+
+371
+00:16:03,600 --> 00:16:09,880
+várias vezes então ela pode corresponder
+
+372
+00:16:06,240 --> 00:16:11,040
+em geral a um laço e essas interações no
+
+373
+00:16:09,880 --> 00:16:12,959
+diagrama de comunicação elas são
+
+374
+00:16:11,040 --> 00:16:15,639
+representadas por um asterisco na frente
+
+375
+00:16:12,959 --> 00:16:17,800
+da mensagem e muitas vezes elas precisam
+
+376
+00:16:15,639 --> 00:16:21,120
+ser apoiadas por condições de guarda na
+
+377
+00:16:17,800 --> 00:16:22,560
+verdade a esse recurso de asterisco
+
+378
+00:16:21,120 --> 00:16:24,440
+também é suportado pelo diagrama de
+
+379
+00:16:22,560 --> 00:16:28,120
+sequência Esse é um recurso antigo que
+
+380
+00:16:24,440 --> 00:16:29,880
+já existia na uml 1.5 mas depois houve a
+
+381
+00:16:28,120 --> 00:16:33,199
+evolução dos frag entos combinados que
+
+382
+00:16:29,880 --> 00:16:35,880
+tornaram os laços mais explícitos mais
+
+383
+00:16:33,199 --> 00:16:37,319
+fáceis de representar eu pessoalmente
+
+384
+00:16:35,880 --> 00:16:39,079
+prefiro fragmentos combinados mas
+
+385
+00:16:37,319 --> 00:16:40,959
+asteriscos também são suportados pelo
+
+386
+00:16:39,079 --> 00:16:42,480
+diagrama de sequência já o diagrama de
+
+387
+00:16:40,959 --> 00:16:45,120
+comunicação não teve evolução dos
+
+388
+00:16:42,480 --> 00:16:47,800
+fragmentos combinados ele só suporta
+
+389
+00:16:45,120 --> 00:16:50,800
+esse tipo de representação com asterisco
+
+390
+00:16:47,800 --> 00:16:53,399
+para representar um laço uma
+
+391
+00:16:50,800 --> 00:16:55,560
+iteração então Aqui nós temos o exemplo
+
+392
+00:16:53,399 --> 00:16:58,279
+de diagrama de comunicação utilizando
+
+393
+00:16:55,560 --> 00:16:59,920
+condições de guarda e iterações aqui nós
+
+394
+00:16:58,279 --> 00:17:02,360
+estamos em colocando o processo de
+
+395
+00:16:59,920 --> 00:17:06,199
+emissão de extrato então nós temos três
+
+396
+00:17:02,360 --> 00:17:09,400
+grupos de mensagens Ah nós temos uma
+
+397
+00:17:06,199 --> 00:17:11,240
+Instância do ator cliente uma lifeline
+
+398
+00:17:09,400 --> 00:17:13,559
+da classe divisão emitir saldo uma
+
+399
+00:17:11,240 --> 00:17:15,799
+lifeline da classe controle emitir saldo
+
+400
+00:17:13,559 --> 00:17:18,199
+uma lifeline da classe de entidade conta
+
+401
+00:17:15,799 --> 00:17:20,079
+comum uma lifeline da classe de entidade
+
+402
+00:17:18,199 --> 00:17:22,880
+movimento vocês vão notar aqui novamente
+
+403
+00:17:20,079 --> 00:17:26,360
+se utilizar estereótipos então a
+
+404
+00:17:22,880 --> 00:17:28,880
+lifeline da classe de visão emitir exato
+
+405
+00:17:26,360 --> 00:17:31,000
+ela é ela recebeu o estereótipo boundary
+
+406
+00:17:28,880 --> 00:17:33,919
+representa uma classe de Fronteira a
+
+407
+00:17:31,000 --> 00:17:36,240
+lifeline da classe de controle ela
+
+408
+00:17:33,919 --> 00:17:40,120
+recebeu estereótipo control Ou seja é
+
+409
+00:17:36,240 --> 00:17:42,160
+uma Instância de uma classe de controle
+
+410
+00:17:40,120 --> 00:17:43,600
+e as outras duas lifeline movimento
+
+411
+00:17:42,160 --> 00:17:46,200
+conta comum receber o estereótipos
+
+412
+00:17:43,600 --> 00:17:48,320
+entity ou seja são eh instâncias de
+
+413
+00:17:46,200 --> 00:17:52,039
+classe entidade que contém a lógica do
+
+414
+00:17:48,320 --> 00:17:54,280
+negócio relacionadas a esse processo bom
+
+415
+00:17:52,039 --> 00:17:58,440
+então o cliente ele inicia com uma
+
+416
+00:17:54,280 --> 00:18:01,880
+mensagem disparada na na na lifelines de
+
+417
+00:17:58,440 --> 00:18:04,880
+da classe de visão ah onde é informado o
+
+418
+00:18:01,880 --> 00:18:06,760
+número da conta em resposta a visão
+
+419
+00:18:04,880 --> 00:18:09,559
+Envia o número da conta para
+
+420
+00:18:06,760 --> 00:18:11,280
+controladora a controladora em resposta
+
+421
+00:18:09,559 --> 00:18:14,200
+solicita que
+
+422
+00:18:11,280 --> 00:18:17,559
+a a conta seja consultada é disparado o
+
+423
+00:18:14,200 --> 00:18:20,799
+método consultar conta na classe no na
+
+424
+00:18:17,559 --> 00:18:22,960
+lifeline da classe conta comum ela
+
+425
+00:18:20,799 --> 00:18:24,320
+retorna verdadeiro quer dizer que a
+
+426
+00:18:22,960 --> 00:18:28,960
+conta
+
+427
+00:18:24,320 --> 00:18:31,200
+existe em resposta ã
+
+428
+00:18:28,960 --> 00:18:35,440
+o a controladora ela solicita que a
+
+429
+00:18:31,200 --> 00:18:36,919
+visão peça a senha ao cliente o cliente
+
+430
+00:18:35,440 --> 00:18:39,840
+então inicia o segundo grupo de
+
+431
+00:18:36,919 --> 00:18:41,400
+mensagens ele Informa a senha a senha
+
+432
+00:18:39,840 --> 00:18:43,880
+informada é repassada paraa controladora
+
+433
+00:18:41,400 --> 00:18:46,120
+a controladora em resposta solicita que
+
+434
+00:18:43,880 --> 00:18:48,159
+a senha seja validada é disparado método
+
+435
+00:18:46,120 --> 00:18:51,320
+validar senha recebido com com parâmetro
+
+436
+00:18:48,159 --> 00:18:53,600
+um inteiro que contém a senha a a
+
+437
+00:18:51,320 --> 00:18:55,360
+lifeline da classe conta como retorna
+
+438
+00:18:53,600 --> 00:18:57,280
+verdadeiro indicando que a senha é
+
+439
+00:18:55,360 --> 00:19:00,559
+válida
+
+440
+00:18:57,280 --> 00:19:04,039
+ã e e a controladora Então avisa paraa
+
+441
+00:19:00,559 --> 00:19:08,480
+visão que a senha é
+
+442
+00:19:04,039 --> 00:19:11,280
+válida então o cliente ele vai informar
+
+443
+00:19:08,480 --> 00:19:13,840
+o período Inicial e final do
+
+444
+00:19:11,280 --> 00:19:16,760
+extrato vai iniciar o terceiro grupo de
+
+445
+00:19:13,840 --> 00:19:19,400
+mensagens H os períodos informados são
+
+446
+00:19:16,760 --> 00:19:22,159
+repassados paraa controladora a
+
+447
+00:19:19,400 --> 00:19:24,039
+controladora Então ela dispara o método
+
+448
+00:19:22,159 --> 00:19:26,960
+emitir extrato passando com parâmetros
+
+449
+00:19:24,039 --> 00:19:29,360
+os períodos iniciais e finais para a
+
+450
+00:19:26,960 --> 00:19:32,000
+lifeline da
+
+451
+00:19:29,360 --> 00:19:35,679
+classe conta comum e a classe conta
+
+452
+00:19:32,000 --> 00:19:38,760
+comum ela dispara um método numa
+
+453
+00:19:35,679 --> 00:19:41,240
+lifeline da classe movimento Mas esse
+
+454
+00:19:38,760 --> 00:19:42,480
+método ele é um método um pouco
+
+455
+00:19:41,240 --> 00:19:44,080
+diferente porque você podem ver que
+
+456
+00:19:42,480 --> 00:19:46,320
+existe um asterisco e uma condição de
+
+457
+00:19:44,080 --> 00:19:47,840
+guarda na frente do método Então esse
+
+458
+00:19:46,320 --> 00:19:48,520
+asterístico identifica que isso vai ser
+
+459
+00:19:47,840 --> 00:19:50,799
+uma
+
+460
+00:19:48,520 --> 00:19:52,840
+interação ou seja essa mensagem vai se
+
+461
+00:19:50,799 --> 00:19:55,760
+repetir várias vezes e a condição para
+
+462
+00:19:52,840 --> 00:19:58,440
+que ela se se repita é para cada
+
+463
+00:19:55,760 --> 00:20:00,039
+movimento do período informado Então vai
+
+464
+00:19:58,440 --> 00:20:02,080
+ser disparado o método consultar
+
+465
+00:20:00,039 --> 00:20:04,480
+movimento passando como parâmetro o
+
+466
+00:20:02,080 --> 00:20:10,360
+período
+
+467
+00:20:04,480 --> 00:20:13,679
+ah então ah o o a classe da a lifeline
+
+468
+00:20:10,360 --> 00:20:15,360
+da classe movimento ela
+
+469
+00:20:13,679 --> 00:20:20,080
+vai
+
+470
+00:20:15,360 --> 00:20:23,120
+ã retornar o movimento para a classe
+
+471
+00:20:20,080 --> 00:20:25,559
+para a lifeline da classe contra comum e
+
+472
+00:20:23,120 --> 00:20:27,320
+a classe A lifeline da classe cont comum
+
+473
+00:20:25,559 --> 00:20:28,880
+Irá retornar o extrato para a
+
+474
+00:20:27,320 --> 00:20:30,760
+controladora
+
+475
+00:20:28,880 --> 00:20:33,080
+que solicitará a visão que apresente o
+
+476
+00:20:30,760 --> 00:20:35,559
+extrato para o cliente então esse aqui é
+
+477
+00:20:33,080 --> 00:20:37,640
+um exemplo um outro exemplo de diagrama
+
+478
+00:20:35,559 --> 00:20:39,799
+de comunicação enfocando dessa vez o
+
+479
+00:20:37,640 --> 00:20:42,320
+processo de emissão de extrato é
+
+480
+00:20:39,799 --> 00:20:43,919
+importante lembrar que da mesma forma
+
+481
+00:20:42,320 --> 00:20:46,120
+que no diagrama de sequência as
+
+482
+00:20:43,919 --> 00:20:48,919
+mensagens trocadas entre a visão e a
+
+483
+00:20:46,120 --> 00:20:52,120
+controladora elas também
+
+484
+00:20:48,919 --> 00:20:54,520
+eh representam o disparo de métodos mas
+
+485
+00:20:52,120 --> 00:20:56,720
+eu não costumo representar esses métodos
+
+486
+00:20:54,520 --> 00:20:59,039
+porque eles dependem muito da
+
+487
+00:20:56,720 --> 00:21:01,840
+arquitetura que foi escolhida no caso
+
+488
+00:20:59,039 --> 00:21:03,200
+aqui a gente tá utilizando mvc mas eu me
+
+489
+00:21:01,840 --> 00:21:05,600
+eu me
+
+490
+00:21:03,200 --> 00:21:06,960
+concentro nos métodos relacionados à
+
+491
+00:21:05,600 --> 00:21:09,520
+lógica do
+
+492
+00:21:06,960 --> 00:21:11,640
+negócio certo eu não costumo detalhar os
+
+493
+00:21:09,520 --> 00:21:12,600
+métodos entre as visões e as
+
+494
+00:21:11,640 --> 00:21:16,159
+controladoras
+
+495
+00:21:12,600 --> 00:21:18,360
+ã um outro detalhe da mesma forma que no
+
+496
+00:21:16,159 --> 00:21:21,200
+diagrama de sequência eu não represento
+
+497
+00:21:18,360 --> 00:21:23,039
+nem Gets nem sets nem no diagrama de
+
+498
+00:21:21,200 --> 00:21:24,720
+classes também não se representa no mrr
+
+499
+00:21:23,039 --> 00:21:26,559
+get set por serem mensagens muito
+
+500
+00:21:24,720 --> 00:21:28,720
+simples que não acrescentam muita
+
+501
+00:21:26,559 --> 00:21:30,919
+informação e Porque vão deixar um
+
+502
+00:21:28,720 --> 00:21:34,279
+diagrama muito extenso
+
+503
+00:21:30,919 --> 00:21:36,039
+para representar número vai vai exigir
+
+504
+00:21:34,279 --> 00:21:38,520
+um número de mensagens muito grandes e
+
+505
+00:21:36,039 --> 00:21:40,320
+que não acrescenta muita informação
+
+506
+00:21:38,520 --> 00:21:43,559
+então aqui por exemplo o método
+
+507
+00:21:40,320 --> 00:21:46,880
+consultar movimento Ok ele vai na
+
+508
+00:21:43,559 --> 00:21:50,200
+verdade hum Teoricamente na prática
+
+509
+00:21:46,880 --> 00:21:51,960
+Aliás ele deveria H ser deveriam ser
+
+510
+00:21:50,200 --> 00:21:55,039
+disparados vários gats para retornar as
+
+511
+00:21:51,960 --> 00:21:59,080
+informações eh completas do
+
+512
+00:21:55,039 --> 00:22:00,880
+movimento mas aqui nós eh
+
+513
+00:21:59,080 --> 00:22:03,000
+agrupamos tudo no método chamando
+
+514
+00:22:00,880 --> 00:22:04,960
+consultó movimento então Aqui estamos
+
+515
+00:22:03,000 --> 00:22:06,880
+retornando todo todas as informações
+
+516
+00:22:04,960 --> 00:22:09,000
+relacionadas a cada movimento num
+
+517
+00:22:06,880 --> 00:22:14,080
+retorno de mensagem só para não deixar
+
+518
+00:22:09,000 --> 00:22:16,400
+um exemplo muito grande com e difícil de
+
+519
+00:22:14,080 --> 00:22:18,760
+entender certo então esse aqui é um
+
+520
+00:22:16,400 --> 00:22:21,799
+exemplo de diagrama de comunicação dessa
+
+521
+00:22:18,760 --> 00:22:24,799
+vez enfocando condições de guarda e
+
+522
+00:22:21,799 --> 00:22:26,640
+interações então nós concluímos esse
+
+523
+00:22:24,799 --> 00:22:30,440
+vídeo sobre o diagrama de
+
+524
+00:22:26,640 --> 00:22:34,080
+comunicação eu espero que vocês tenham
+
+525
+00:22:30,440 --> 00:22:36,120
+considerado essa aula válida útil se
+
+526
+00:22:34,080 --> 00:22:38,919
+vocês gostaram do vídeo eu peço que
+
+527
+00:22:36,120 --> 00:22:40,480
+vocês curtam esse esse vídeo
+
+528
+00:22:38,919 --> 00:22:42,240
+compartilhem com quem possa se
+
+529
+00:22:40,480 --> 00:22:43,840
+interessar sobre o assunto e se ainda
+
+530
+00:22:42,240 --> 00:22:47,679
+não estiverem inscritos eu peço que se
+
+531
+00:22:43,840 --> 00:22:48,840
+inscrevam no canal obrigado pela atenção
+
+532
+00:22:47,679 --> 00:22:52,320
+nós nos
+
+533
+00:22:48,840 --> 00:22:56,320
+vemos nas nos noss n nossas próximas
+
+534
+00:22:52,320 --> 00:22:56,320
+aulas nos próximos vídeos
+

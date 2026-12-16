@@ -1,0 +1,2904 @@
+1
+00:00:01,079 --> 00:00:05,080
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,960 --> 00:00:06,759
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,080 --> 00:00:08,240
+professor J Denis Gets e eu já atuo na
+
+4
+00:00:06,759 --> 00:00:10,160
+área de modelagem de software a vários
+
+5
+00:00:08,240 --> 00:00:11,400
+anos eu tenho quatro vos publicados
+
+6
+00:00:10,160 --> 00:00:12,880
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,400 --> 00:00:14,440
+diversas palestras e cursos técnicos
+
+8
+00:00:12,880 --> 00:00:17,680
+sobre modelagem de software utilizando a
+
+9
+00:00:14,440 --> 00:00:19,880
+linguagem um na aula de hoje eu vou dar
+
+10
+00:00:17,680 --> 00:00:22,840
+continuidade ao tema de verificação e
+
+11
+00:00:19,880 --> 00:00:24,680
+validação dessa vez abordando inspeções
+
+12
+00:00:22,840 --> 00:00:27,199
+de código baseadas em listas de
+
+13
+00:00:24,680 --> 00:00:30,199
+verificação Então vamos iniciar a nossa
+
+14
+00:00:27,199 --> 00:00:30,199
+aula
+
+15
+00:00:34,040 --> 00:00:40,280
+bom então
+
+16
+00:00:35,680 --> 00:00:43,879
+eh a primeira proposta formal para
+
+17
+00:00:40,280 --> 00:00:48,239
+inspecionar código o primeiro processo
+
+18
+00:00:43,879 --> 00:00:51,600
+de inspeção de código eh foi apresentado
+
+19
+00:00:48,239 --> 00:00:54,760
+por Michael fangan em
+
+20
+00:00:51,600 --> 00:00:56,800
+1976 esse processo foi conhecido como
+
+21
+00:00:54,760 --> 00:01:00,120
+inspeções de fagan
+
+22
+00:00:56,800 --> 00:01:02,440
+ah então essa inspeção esse processo
+
+23
+00:01:00,120 --> 00:01:05,280
+inspeção era composto por pelo menos
+
+24
+00:01:02,440 --> 00:01:08,159
+quatro papéis moderador projetista
+
+25
+00:01:05,280 --> 00:01:10,400
+codificador e testador vamos falar sobre
+
+26
+00:01:08,159 --> 00:01:13,920
+esses papéis
+
+27
+00:01:10,400 --> 00:01:17,840
+agora então o moderador na inspeção de
+
+28
+00:01:13,920 --> 00:01:20,680
+código ele exerce o papel chave que é
+
+29
+00:01:17,840 --> 00:01:23,720
+essencial para o sucesso da inspeção
+
+30
+00:01:20,680 --> 00:01:27,600
+então ele tem um uma função de
+
+31
+00:01:23,720 --> 00:01:30,200
+facilitador e deve muito
+
+32
+00:01:27,600 --> 00:01:33,799
+preferencialmente não ter participado do
+
+33
+00:01:30,200 --> 00:01:37,360
+desenvolvimento do código isso garante
+
+34
+00:01:33,799 --> 00:01:39,759
+que ele faça uma análise Imparcial então
+
+35
+00:01:37,360 --> 00:01:42,479
+a função do moderador é gerenciar e
+
+36
+00:01:39,759 --> 00:01:45,600
+liderar a equipe de inspeção e facilitar
+
+37
+00:01:42,479 --> 00:01:49,000
+a comunicação entre os
+
+38
+00:01:45,600 --> 00:01:51,000
+participantes o moderador um bom
+
+39
+00:01:49,000 --> 00:01:54,079
+moderador ele precisa ter habilidades
+
+40
+00:01:51,000 --> 00:01:56,960
+interpessoais tais como sensibilidade e
+
+41
+00:01:54,079 --> 00:01:59,240
+tato e ser capaz de motivar a equipe de
+
+42
+00:01:56,960 --> 00:02:01,399
+maneira equilibrada promovendo a
+
+43
+00:01:59,240 --> 00:02:04,640
+sinergia no grupo e facilitando a
+
+44
+00:02:01,399 --> 00:02:07,160
+colaboração entre os seus membros isso é
+
+45
+00:02:04,640 --> 00:02:09,319
+importante para que a reunião possa ser
+
+46
+00:02:07,160 --> 00:02:13,480
+produtiva e garantir que os
+
+47
+00:02:09,319 --> 00:02:13,480
+participantes se concentrem nas metas da
+
+48
+00:02:13,519 --> 00:02:20,920
+inspeção entre os deveres do moderador
+
+49
+00:02:17,160 --> 00:02:23,760
+ele deve agendar as inspeções registrar
+
+50
+00:02:20,920 --> 00:02:26,280
+os resultados embora às vezes haj um
+
+51
+00:02:23,760 --> 00:02:29,000
+papel específico para isso e acompanhar
+
+52
+00:02:26,280 --> 00:02:33,120
+o retrabalho para que as mudanças que
+
+53
+00:02:29,000 --> 00:02:36,239
+foram eh identificadas sejam realmente
+
+54
+00:02:33,120 --> 00:02:39,080
+executadas é crucial que o moderador
+
+55
+00:02:36,239 --> 00:02:41,519
+seja bem treinado ele deve conhecer bem
+
+56
+00:02:39,080 --> 00:02:45,200
+o processo de inspeção para poder
+
+57
+00:02:41,519 --> 00:02:45,200
+liderar a equipe com
+
+58
+00:02:45,440 --> 00:02:50,519
+eficácia nós temos também o projetista
+
+59
+00:02:48,200 --> 00:02:53,080
+que é o responsável por desenvolver o
+
+60
+00:02:50,519 --> 00:02:55,720
+projeto de software então ele produz a
+
+61
+00:02:53,080 --> 00:02:58,200
+arquitetura e o projeto detalhado para o
+
+62
+00:02:55,720 --> 00:03:01,920
+código que irá ser implementado e
+
+63
+00:02:58,200 --> 00:03:05,400
+obviamente nós temos o codificador que é
+
+64
+00:03:01,920 --> 00:03:07,280
+quem a partir do projeto desenvolve o
+
+65
+00:03:05,400 --> 00:03:09,319
+código então ele implementa as
+
+66
+00:03:07,280 --> 00:03:12,519
+funcionalidades e especificações que
+
+67
+00:03:09,319 --> 00:03:15,920
+foram definidas pelo
+
+68
+00:03:12,519 --> 00:03:17,799
+projetista e nós temos o testador que
+
+69
+00:03:15,920 --> 00:03:20,879
+obviamente o nome já diz ele é
+
+70
+00:03:17,799 --> 00:03:23,200
+responsável por escrever e ou executar
+
+71
+00:03:20,879 --> 00:03:26,080
+casos de testes que validem a
+
+72
+00:03:23,200 --> 00:03:28,080
+funcionalidade e a integridade do código
+
+73
+00:03:26,080 --> 00:03:31,760
+ele basicamente ele deve verificar se o
+
+74
+00:03:28,080 --> 00:03:31,760
+código atende aos requisitos definidos
+
+75
+00:03:35,000 --> 00:03:43,599
+na verdade é importante que todos os
+
+76
+00:03:39,640 --> 00:03:47,200
+membros da equipe não estejam realmente
+
+77
+00:03:43,599 --> 00:03:52,120
+envolvidos não não participaram
+
+78
+00:03:47,200 --> 00:03:53,959
+da da codificação do software e Aqui nós
+
+79
+00:03:52,120 --> 00:03:56,799
+temos o papel de codificador e
+
+80
+00:03:53,959 --> 00:03:59,280
+obviamente Ele é uma pessoa que sabe
+
+81
+00:03:56,799 --> 00:04:02,959
+codificar código mas ele não deve não
+
+82
+00:03:59,280 --> 00:04:05,799
+Dev pelo menos estar envolvido no na
+
+83
+00:04:02,959 --> 00:04:09,640
+codificação do código fonte que irá ser
+
+84
+00:04:05,799 --> 00:04:12,200
+analisado Porque isso pode
+
+85
+00:04:09,640 --> 00:04:14,599
+eh fazer com que ele tenha um
+
+86
+00:04:12,200 --> 00:04:18,199
+comportamento uma
+
+87
+00:04:14,599 --> 00:04:20,680
+tendência que pode deixar de descobrir
+
+88
+00:04:18,199 --> 00:04:24,120
+certos erros uma vez que ele foi o autor
+
+89
+00:04:20,680 --> 00:04:27,000
+eh existe uma característica psicológica
+
+90
+00:04:24,120 --> 00:04:29,360
+que quem desenvolve o código eh
+
+91
+00:04:27,000 --> 00:04:33,360
+simplesmente passa por certos erros sem
+
+92
+00:04:29,360 --> 00:04:35,720
+enxergar eles porque ele simplesmente
+
+93
+00:04:33,360 --> 00:04:38,639
+não consegue enxergar aqueles erros como
+
+94
+00:04:35,720 --> 00:04:42,440
+sendo erros para ele está tudo
+
+95
+00:04:38,639 --> 00:04:44,960
+correto então Originalmente essa técnica
+
+96
+00:04:42,440 --> 00:04:48,000
+os próprios codificadores do código
+
+97
+00:04:44,960 --> 00:04:50,160
+participavam da inspeção atualmente se
+
+98
+00:04:48,000 --> 00:04:52,360
+recomenda que nenhum membro da equipe
+
+99
+00:04:50,160 --> 00:04:56,120
+tenha participado da codificação do
+
+100
+00:04:52,360 --> 00:04:58,400
+código está s analizado é o ideal bom
+
+101
+00:04:56,120 --> 00:05:03,240
+além desses quatro papéis pode existir
+
+102
+00:04:58,400 --> 00:05:07,880
+também em ões posteriores em
+
+103
+00:05:03,240 --> 00:05:10,520
+eh melhorias ou versões baseadas nas
+
+104
+00:05:07,880 --> 00:05:14,120
+inspeções de fagan pode existir também
+
+105
+00:05:10,520 --> 00:05:18,160
+os papéis de leitor inspetor e
+
+106
+00:05:14,120 --> 00:05:20,400
+Escriba então leitor é alguém que vai
+
+107
+00:05:18,160 --> 00:05:23,240
+ler o código em voz alta
+
+108
+00:05:20,400 --> 00:05:25,639
+eh Possivelmente ele poderá apresentar o
+
+109
+00:05:23,240 --> 00:05:28,199
+código linha por linha para equipe por
+
+110
+00:05:25,639 --> 00:05:31,120
+meio de uma apresentação através de um
+
+111
+00:05:28,199 --> 00:05:34,240
+data show por exemplo
+
+112
+00:05:31,120 --> 00:05:37,919
+então ele procede com uma uma revisão de
+
+113
+00:05:34,240 --> 00:05:39,319
+apresentação Walk through Ah que já foi
+
+114
+00:05:37,919 --> 00:05:41,600
+ensinado em outras aulas que é
+
+115
+00:05:39,319 --> 00:05:43,800
+basicamente apresentar o artefato no
+
+116
+00:05:41,600 --> 00:05:46,400
+caso o código fonte para os membros da
+
+117
+00:05:43,800 --> 00:05:48,680
+equipe e a correção a identificação dos
+
+118
+00:05:46,400 --> 00:05:51,400
+erros é feito ao longo da
+
+119
+00:05:48,680 --> 00:05:54,160
+apresentação Então esse papel ele ajuda
+
+120
+00:05:51,400 --> 00:05:56,479
+a manter toda a equipe
+
+121
+00:05:54,160 --> 00:05:59,680
+sincronizada e permite uma análise
+
+122
+00:05:56,479 --> 00:06:02,080
+estruturada do código muitas vezes ele é
+
+123
+00:05:59,680 --> 00:06:05,000
+assumido por um codificador Mas como eu
+
+124
+00:06:02,080 --> 00:06:08,840
+já falei o ideal seria que o leitor não
+
+125
+00:06:05,000 --> 00:06:08,840
+esteja envolvido na produção do
+
+126
+00:06:12,720 --> 00:06:21,199
+código e nós temos O inspetor O inspetor
+
+127
+00:06:16,960 --> 00:06:23,440
+é o profissional responsável aliás um
+
+128
+00:06:21,199 --> 00:06:25,880
+dos um grupo de de profissionais são
+
+129
+00:06:23,440 --> 00:06:27,599
+responsáveis por analisar
+
+130
+00:06:25,880 --> 00:06:30,759
+criteriosamente o
+
+131
+00:06:27,599 --> 00:06:33,479
+código eles devem procurar problemas e
+
+132
+00:06:30,759 --> 00:06:36,800
+inconsistências tomando com base uma
+
+133
+00:06:33,479 --> 00:06:39,360
+lista de verificação Ah o tema da nossa
+
+134
+00:06:36,800 --> 00:06:42,080
+aula é inspeção baseada em verificação a
+
+135
+00:06:39,360 --> 00:06:43,680
+técnica do fagan foi a primeira que
+
+136
+00:06:42,080 --> 00:06:45,759
+formalmente utilizou uma lista de
+
+137
+00:06:43,680 --> 00:06:49,880
+verificação nós vamos ver variações
+
+138
+00:06:45,759 --> 00:06:53,080
+dessa técnica e nós vamos ver também uma
+
+139
+00:06:49,880 --> 00:06:54,720
+sugestão de lista de verificação existem
+
+140
+00:06:53,080 --> 00:06:57,800
+outras técnicas mas a lista de
+
+141
+00:06:54,720 --> 00:07:01,080
+verificação é a mais antiga e a mais
+
+142
+00:06:57,800 --> 00:07:03,520
+comum a mais utilizada
+
+143
+00:07:01,080 --> 00:07:05,039
+então o papel de inspetor muitas vezes
+
+144
+00:07:03,520 --> 00:07:08,199
+pode ser confundido com o papel do
+
+145
+00:07:05,039 --> 00:07:10,919
+leitor Mas eles têm funções diferentes
+
+146
+00:07:08,199 --> 00:07:13,840
+eh O inspetor ele está voltado
+
+147
+00:07:10,919 --> 00:07:17,479
+especificamente para identificar
+
+148
+00:07:13,840 --> 00:07:19,720
+defeitos já o Escriba o nome já diz ele
+
+149
+00:07:17,479 --> 00:07:23,560
+é responsável por documentar os
+
+150
+00:07:19,720 --> 00:07:24,759
+problemas os erros as anomalias as
+
+151
+00:07:23,560 --> 00:07:28,440
+faltas de
+
+152
+00:07:24,759 --> 00:07:30,360
+padronização e quaisquer outros outras
+
+153
+00:07:28,440 --> 00:07:33,800
+falhas que sej
+
+154
+00:07:30,360 --> 00:07:37,080
+descobertas no código
+
+155
+00:07:33,800 --> 00:07:39,680
+então ele deve registrar todas essas
+
+156
+00:07:37,080 --> 00:07:42,919
+possíveis fales quando o papel de
+
+157
+00:07:39,680 --> 00:07:45,840
+Escriba isso é assumido pelo
+
+158
+00:07:42,919 --> 00:07:50,240
+moderador Aqui nós temos as fases daação
+
+159
+00:07:45,840 --> 00:07:53,520
+de fagan que se divide em planejamento
+
+160
+00:07:50,240 --> 00:07:55,960
+visão geral preparação inspeção
+
+161
+00:07:53,520 --> 00:07:58,560
+retrabalho e acompanhamento nós vamos
+
+162
+00:07:55,960 --> 00:08:01,000
+falar um pouquinho sobre cada uma delas
+
+163
+00:07:58,560 --> 00:08:03,680
+então a fase de planejamento ela
+
+164
+00:08:01,000 --> 00:08:06,520
+executada pelo moderador E durante essa
+
+165
+00:08:03,680 --> 00:08:09,639
+fase o moderador ele Verifica o material
+
+166
+00:08:06,520 --> 00:08:12,759
+a ser inspecionado seleciona a equipe de
+
+167
+00:08:09,639 --> 00:08:15,639
+inspeção e agenda a data e o local onde
+
+168
+00:08:12,759 --> 00:08:15,639
+a inspeção irá
+
+169
+00:08:16,400 --> 00:08:24,680
+ocorrer já durante a fase de visão geral
+
+170
+00:08:21,120 --> 00:08:28,440
+ela é realizada por toda a equipe
+
+171
+00:08:24,680 --> 00:08:31,039
+executada por toda a equipe onde o
+
+172
+00:08:28,440 --> 00:08:33,719
+projetista em primeiro momento apresenta
+
+173
+00:08:31,039 --> 00:08:37,399
+uma visão Ampla do software ou
+
+174
+00:08:33,719 --> 00:08:40,479
+componente que se pretende
+
+175
+00:08:37,399 --> 00:08:44,080
+inspecionar então o projetista ele
+
+176
+00:08:40,479 --> 00:08:46,320
+apresenta o propósito do artefato do
+
+177
+00:08:44,080 --> 00:08:50,959
+software ou do componente e o contexto
+
+178
+00:08:46,320 --> 00:08:53,600
+geral a que ele se destina em seguida o
+
+179
+00:08:50,959 --> 00:08:56,800
+projetista ele apresenta a área
+
+180
+00:08:53,600 --> 00:08:59,720
+específica que foi por ele Projetada e
+
+181
+00:08:56,800 --> 00:09:02,079
+que será foco da inspeção
+
+182
+00:08:59,720 --> 00:09:04,079
+a documentação do projeto é distribuída
+
+183
+00:09:02,079 --> 00:09:06,560
+para os
+
+184
+00:09:04,079 --> 00:09:09,160
+participantes depois nós temos a fase de
+
+185
+00:09:06,560 --> 00:09:10,480
+preparação onde cada participante
+
+186
+00:09:09,160 --> 00:09:13,560
+individualmente
+
+187
+00:09:10,480 --> 00:09:16,640
+estuda o projeto e o código que está
+
+188
+00:09:13,560 --> 00:09:19,440
+associado a ele para poder
+
+189
+00:09:16,640 --> 00:09:22,040
+compreendê-lo nessa fase já podem ser
+
+190
+00:09:19,440 --> 00:09:24,519
+encontrados erros esses erros devem ser
+
+191
+00:09:22,040 --> 00:09:27,399
+anotados e
+
+192
+00:09:24,519 --> 00:09:29,440
+a e eles devem ser trazidos para a
+
+193
+00:09:27,399 --> 00:09:32,279
+discussão durante a reunião de inspeção
+
+194
+00:09:29,440 --> 00:09:35,760
+propriamente dito Ah uma análise
+
+195
+00:09:32,279 --> 00:09:38,240
+cuidadosa Durante a preparação auxilia a
+
+196
+00:09:35,760 --> 00:09:41,240
+que a equipe conduza uma inspeção mais
+
+197
+00:09:38,240 --> 00:09:41,240
+eficiente e
+
+198
+00:09:42,000 --> 00:09:46,880
+focada depois nós temos a fase inspeção
+
+199
+00:09:45,399 --> 00:09:49,000
+que é onde é feita a inspeção
+
+200
+00:09:46,880 --> 00:09:52,040
+propriamente dita ela se divide em
+
+201
+00:09:49,000 --> 00:09:55,600
+várias etapas então durante essa fase a
+
+202
+00:09:52,040 --> 00:09:58,560
+equipe se reúne e busca examinar e
+
+203
+00:09:55,600 --> 00:10:01,440
+discutir o código tentando encontrar
+
+204
+00:09:58,560 --> 00:10:04,120
+erros anomalias desvios de padrões
+
+205
+00:10:01,440 --> 00:10:08,880
+desvios de Convenções maus cheiros de
+
+206
+00:10:04,120 --> 00:10:12,120
+código falhas inconsistências
+
+207
+00:10:08,880 --> 00:10:13,880
+conflitos qualquer outro possível
+
+208
+00:10:12,120 --> 00:10:16,440
+problema que possa comprometer a
+
+209
+00:10:13,880 --> 00:10:16,440
+qualidade do
+
+210
+00:10:17,000 --> 00:10:22,680
+software durante então como eu falei
+
+211
+00:10:19,320 --> 00:10:25,680
+durante a a fase de inspeção nós temos
+
+212
+00:10:22,680 --> 00:10:28,200
+quatro atividades que são condução da
+
+213
+00:10:25,680 --> 00:10:30,040
+inspeção pelo moderador análise
+
+214
+00:10:28,200 --> 00:10:32,279
+detalhada e sistematizada
+
+215
+00:10:30,040 --> 00:10:36,279
+registros defeitos pelo Escriba e
+
+216
+00:10:32,279 --> 00:10:36,279
+finalização e consolidação dos
+
+217
+00:10:36,440 --> 00:10:40,519
+resultados durante a condução da
+
+218
+00:10:38,440 --> 00:10:43,320
+inspeção pelo moderador então o
+
+219
+00:10:40,519 --> 00:10:45,880
+moderador ele irá liderar a reunião e
+
+220
+00:10:43,320 --> 00:10:48,800
+ele procura garantir que todos os papéis
+
+221
+00:10:45,880 --> 00:10:52,279
+sejam executados de maneira correta e
+
+222
+00:10:48,800 --> 00:10:56,639
+que a discussão Não fuja do foco
+
+223
+00:10:52,279 --> 00:10:58,240
+eh ele organiza a sequência de como a a
+
+224
+00:10:56,639 --> 00:11:01,240
+revisão será realizada
+
+225
+00:10:58,240 --> 00:11:04,720
+eh decide a ordem em que o código será
+
+226
+00:11:01,240 --> 00:11:08,839
+discutido e controla o ritmo de forma
+
+227
+00:11:04,720 --> 00:11:11,880
+que a inspeção se mantenha
+
+228
+00:11:08,839 --> 00:11:15,320
+produtiva durante a análise detalhada e
+
+229
+00:11:11,880 --> 00:11:18,800
+sistematizada é onde o código é
+
+230
+00:11:15,320 --> 00:11:21,760
+inspecionado H realmente então o código
+
+231
+00:11:18,800 --> 00:11:24,079
+ele é revisado linha por linha os
+
+232
+00:11:21,760 --> 00:11:26,560
+participantes Eles procuram por
+
+233
+00:11:24,079 --> 00:11:28,200
+problemas potenciais ou desvio das
+
+234
+00:11:26,560 --> 00:11:29,600
+especificações ou desvio das
+
+235
+00:11:28,200 --> 00:11:33,160
+padronizações
+
+236
+00:11:29,600 --> 00:11:36,560
+eh se existir o papel de leitor isso ele
+
+237
+00:11:33,160 --> 00:11:39,519
+irá ajudar a guiar a leitura e a
+
+238
+00:11:36,560 --> 00:11:41,240
+explicação do código para o grupo e irá
+
+239
+00:11:39,519 --> 00:11:44,279
+garantir que todos compreendam as
+
+240
+00:11:41,240 --> 00:11:48,600
+sessões que estão sendo
+
+241
+00:11:44,279 --> 00:11:50,800
+analisadas H Unos inspetores então eles
+
+242
+00:11:48,600 --> 00:11:52,760
+tentam identificar defeitos como erros
+
+243
+00:11:50,800 --> 00:11:55,200
+de codificação problemas lógicos ma
+
+244
+00:11:52,760 --> 00:11:56,200
+cheiros de código ma cheiros de código
+
+245
+00:11:55,200 --> 00:11:59,560
+são
+
+246
+00:11:56,200 --> 00:12:01,839
+eh programação pobre que pode
+
+247
+00:11:59,560 --> 00:12:05,160
+futuramente levar a erros ou dificultar
+
+248
+00:12:01,839 --> 00:12:07,279
+a manutenção reutilização do código eh
+
+249
+00:12:05,160 --> 00:12:10,120
+também buscam por desvios de padrões e
+
+250
+00:12:07,279 --> 00:12:13,199
+Convenções e toda a característica que
+
+251
+00:12:10,120 --> 00:12:15,199
+possa afetar negativamente o código ou
+
+252
+00:12:13,199 --> 00:12:17,680
+comprometer requisitos não funcionais
+
+253
+00:12:15,199 --> 00:12:22,199
+como H manutenibilidade
+
+254
+00:12:17,680 --> 00:12:25,199
+confiabilidade reusabilidade desempenho
+
+255
+00:12:22,199 --> 00:12:30,199
+proteção escalabilidade
+
+256
+00:12:25,199 --> 00:12:30,199
+eh compatibilidade etc
+
+257
+00:12:31,199 --> 00:12:37,240
+depois são feitos os registros dos
+
+258
+00:12:33,279 --> 00:12:40,880
+defeitos pelo Escriba então o Escriba o
+
+259
+00:12:37,240 --> 00:12:41,920
+documentador ele registra quaisquer
+
+260
+00:12:40,880 --> 00:12:44,839
+problemas
+
+261
+00:12:41,920 --> 00:12:48,880
+identificados cada erro sugestão de
+
+262
+00:12:44,839 --> 00:12:51,959
+melhoria ou ponto de dúvida é registrado
+
+263
+00:12:48,880 --> 00:12:54,240
+de forma que o autor do do código e a
+
+264
+00:12:51,959 --> 00:12:55,959
+equipe de desenvolvimento possam
+
+265
+00:12:54,240 --> 00:12:58,519
+consultar esses erros na fase de
+
+266
+00:12:55,959 --> 00:13:01,639
+retrabalho o registro inclui descrições
+
+267
+00:12:58,519 --> 00:13:03,600
+de problemas a localização do código e
+
+268
+00:13:01,639 --> 00:13:07,440
+eventualmente sugestões para corrigir os
+
+269
+00:13:03,600 --> 00:13:09,040
+defeitos também muitas vezes H deve deve
+
+270
+00:13:07,440 --> 00:13:11,199
+estar Clara a categoria do defeito que
+
+271
+00:13:09,040 --> 00:13:11,199
+foi
+
+272
+00:13:11,760 --> 00:13:16,920
+encontrado depois nós temos a atividade
+
+273
+00:13:15,279 --> 00:13:20,440
+de finalização e consolidação dos
+
+274
+00:13:16,920 --> 00:13:24,040
+resultados onde o moderador ele faz um
+
+275
+00:13:20,440 --> 00:13:25,800
+resumo dos resultados da inspeção ah
+
+276
+00:13:24,040 --> 00:13:28,480
+tentando garantir que todos os pontos
+
+277
+00:13:25,800 --> 00:13:30,839
+críticos Eles foram registrados e o
+
+278
+00:13:28,480 --> 00:13:35,360
+moderador ele orienta a equipe sobre os
+
+279
+00:13:30,839 --> 00:13:37,760
+próximos passos Passos durante a fase de
+
+280
+00:13:35,360 --> 00:13:41,079
+retrabalho nessa fase da fase de
+
+281
+00:13:37,760 --> 00:13:44,120
+retrabalho os erros e problemas falhas
+
+282
+00:13:41,079 --> 00:13:46,199
+anomalias etc que foram descobertos eles
+
+283
+00:13:44,120 --> 00:13:48,360
+são resolvidos pelo projetista e pelos
+
+284
+00:13:46,199 --> 00:13:50,560
+codificadores e durante a fase de
+
+285
+00:13:48,360 --> 00:13:53,079
+acompanhamento o moderador ele verifica
+
+286
+00:13:50,560 --> 00:13:56,199
+se os erros encontrados Eles foram
+
+287
+00:13:53,079 --> 00:13:58,360
+corrigidos realmente e se a quantidade
+
+288
+00:13:56,199 --> 00:14:01,440
+de erros for muito grande então o
+
+289
+00:13:58,360 --> 00:14:04,839
+moderador ele pode precisar convocar
+
+290
+00:14:01,440 --> 00:14:07,120
+outra inspeção uma outra sessão de
+
+291
+00:14:04,839 --> 00:14:10,519
+inspeção vou falar um pouquinho sobre a
+
+292
+00:14:07,120 --> 00:14:15,120
+abordagem de grade e fun Slack de
+
+293
+00:14:10,519 --> 00:14:17,920
+1994 que evoluiu a abordagem do fagan
+
+294
+00:14:15,120 --> 00:14:20,920
+onde ele propunha seis papéis da equipe
+
+295
+00:14:17,920 --> 00:14:23,320
+autor inspetor leitor relator que é o
+
+296
+00:14:20,920 --> 00:14:25,560
+equivalente ao Escriba Presidente e
+
+297
+00:14:23,320 --> 00:14:28,199
+moderador chefe na verdade autor
+
+298
+00:14:25,560 --> 00:14:30,320
+inspetor e leitor e relator eh não
+
+299
+00:14:28,199 --> 00:14:31,839
+mudaram muito já foram explicados
+
+300
+00:14:30,320 --> 00:14:35,600
+anteriormente
+
+301
+00:14:31,839 --> 00:14:39,240
+ah basicamente o autor é quem produziu o
+
+302
+00:14:35,600 --> 00:14:39,240
+código fonte o autor ou autores
+
+303
+00:14:39,320 --> 00:14:44,880
+ã já o presidente é mais ou menos
+
+304
+00:14:41,920 --> 00:14:48,360
+equivalente ao moderador e o moderador
+
+305
+00:14:44,880 --> 00:14:50,000
+chefe seria o moderador geral que
+
+306
+00:14:48,360 --> 00:14:51,639
+controla
+
+307
+00:14:50,000 --> 00:14:56,480
+a
+
+308
+00:14:51,639 --> 00:14:59,440
+o a função da inspeção como um todo bom
+
+309
+00:14:56,480 --> 00:15:01,600
+Ahã então o presidente ele precisa
+
+310
+00:14:59,440 --> 00:15:05,120
+gerenciar o processo de inspeção
+
+311
+00:15:01,600 --> 00:15:07,199
+facilitar a a inspeção facilitar que os
+
+312
+00:15:05,120 --> 00:15:09,680
+membros consigam inspecionar o código de
+
+313
+00:15:07,199 --> 00:15:12,880
+forma correta e relatar os resultados do
+
+314
+00:15:09,680 --> 00:15:12,880
+processo ao moderador
+
+315
+00:15:13,040 --> 00:15:19,880
+chefe e o moderador chefe ele precisa
+
+316
+00:15:17,120 --> 00:15:22,240
+aprimorar o processo de inspeção e
+
+317
+00:15:19,880 --> 00:15:24,600
+sempre que achar necessário atualizar a
+
+318
+00:15:22,240 --> 00:15:24,600
+lista de
+
+319
+00:15:25,480 --> 00:15:30,720
+verificação bom
+
+320
+00:15:27,959 --> 00:15:33,560
+então fazendo o resumo a inspeção de
+
+321
+00:15:30,720 --> 00:15:37,319
+código baseada em lista de verificação
+
+322
+00:15:33,560 --> 00:15:39,959
+ela é uma técnica sistemática que tenta
+
+323
+00:15:37,319 --> 00:15:43,880
+assegurar a qualidade do código fonte
+
+324
+00:15:39,959 --> 00:15:46,000
+ela é muito popular é a mais antiga e
+
+325
+00:15:43,880 --> 00:15:49,639
+provavelmente a mais utilizado
+
+326
+00:15:46,000 --> 00:15:51,800
+Ah E durante sua espação ela como já foi
+
+327
+00:15:49,639 --> 00:15:53,959
+falado ela Verifica o código se o código
+
+328
+00:15:51,800 --> 00:15:55,759
+ele segue padrões convenções e boas
+
+329
+00:15:53,959 --> 00:15:59,079
+práticas pré-estabelecidas se ele está
+
+330
+00:15:55,759 --> 00:15:59,079
+livre de os
+
+331
+00:15:59,279 --> 00:16:04,959
+essa técnica é Popular porque ela
+
+332
+00:16:01,240 --> 00:16:08,920
+fornece um roteiro objetivo e detalhado
+
+333
+00:16:04,959 --> 00:16:11,279
+e que permite que os revisores eh sigam
+
+334
+00:16:08,920 --> 00:16:13,959
+para que eles possam identificar
+
+335
+00:16:11,279 --> 00:16:16,079
+determinados problemas de maneira
+
+336
+00:16:13,959 --> 00:16:18,399
+eficiente esse tipo de inspeção ele
+
+337
+00:16:16,079 --> 00:16:20,440
+permite que erros comuns eles sejam
+
+338
+00:16:18,399 --> 00:16:22,480
+identificados de forma rápida o que
+
+339
+00:16:20,440 --> 00:16:24,880
+reduz que o tempo necessário para
+
+340
+00:16:22,480 --> 00:16:27,880
+revisão e melhora a consistência do
+
+341
+00:16:24,880 --> 00:16:31,560
+código de novo existem outras técnicas
+
+342
+00:16:27,880 --> 00:16:34,079
+Essa é a mais antiga e mais
+
+343
+00:16:31,560 --> 00:16:37,759
+popular talvez a mais fácil de
+
+344
+00:16:34,079 --> 00:16:40,000
+implementar também bom então listas de
+
+345
+00:16:37,759 --> 00:16:42,319
+verificação Com erros típicos de
+
+346
+00:16:40,000 --> 00:16:43,360
+programação auxiliam o processo de
+
+347
+00:16:42,319 --> 00:16:48,160
+inspeção
+
+348
+00:16:43,360 --> 00:16:51,160
+ah cada organização precisa manter a a
+
+349
+00:16:48,160 --> 00:16:53,720
+sua lista de verificação atualizada
+
+350
+00:16:51,160 --> 00:16:56,759
+tomando como base os padrões locais de
+
+351
+00:16:53,720 --> 00:16:59,440
+desenvolvimento a prática e experiência
+
+352
+00:16:56,759 --> 00:17:00,880
+de inspeções passadas e levando em
+
+353
+00:16:59,440 --> 00:17:04,760
+consideração também
+
+354
+00:17:00,880 --> 00:17:07,640
+eh questões técnicas como a linguagem de
+
+355
+00:17:04,760 --> 00:17:09,120
+programação utilizada e a arquitetura
+
+356
+00:17:07,640 --> 00:17:11,839
+adotada para o
+
+357
+00:17:09,120 --> 00:17:13,400
+software Então pode haver listas de
+
+358
+00:17:11,839 --> 00:17:15,760
+verificação diferentes dependendo da
+
+359
+00:17:13,400 --> 00:17:19,000
+linguagem de programação adotada ou
+
+360
+00:17:15,760 --> 00:17:21,600
+mesmo dependendo da arquitetura
+
+361
+00:17:19,000 --> 00:17:25,760
+adotada então Aqui nós temos uma lista
+
+362
+00:17:21,600 --> 00:17:29,679
+de verificação inspirada em dalb
+
+363
+00:17:25,760 --> 00:17:32,280
+ahã não é uma lista exaustiva ela também
+
+364
+00:17:29,679 --> 00:17:34,919
+não é uma lista rígida ela pode sof
+
+365
+00:17:32,280 --> 00:17:36,760
+sofrer modificações perguntas podem ser
+
+366
+00:17:34,919 --> 00:17:39,919
+retiradas e perguntas podem ser
+
+367
+00:17:36,760 --> 00:17:43,120
+acrescentadas então eu tomei a lista de
+
+368
+00:17:39,919 --> 00:17:45,320
+verificação proposta por dab e fiz
+
+369
+00:17:43,120 --> 00:17:47,919
+algumas modificações algumas adaptações
+
+370
+00:17:45,320 --> 00:17:49,960
+algumas evoluções algumas atualizações
+
+371
+00:17:47,919 --> 00:17:52,080
+acrescentei algumas perguntas
+
+372
+00:17:49,960 --> 00:17:54,360
+principalmente com relação a ma cheiros
+
+373
+00:17:52,080 --> 00:17:58,039
+Então vou apresentar essa sugestão de
+
+374
+00:17:54,360 --> 00:18:01,320
+lista de verificação mas de novo ã vocês
+
+375
+00:17:58,039 --> 00:18:04,440
+podem se sentir livre para modificar
+
+376
+00:18:01,320 --> 00:18:08,000
+essa lista de acordo com a realidade
+
+377
+00:18:04,440 --> 00:18:10,320
+ã da empresa com a realidade da equipe
+
+378
+00:18:08,000 --> 00:18:13,640
+com a realidade do
+
+379
+00:18:10,320 --> 00:18:15,679
+código Então primeiramente a lista foi
+
+380
+00:18:13,640 --> 00:18:18,440
+foi dividida em vários tópicos o
+
+381
+00:18:15,679 --> 00:18:22,520
+primeiro tópico é a é o de especificação
+
+382
+00:18:18,440 --> 00:18:24,280
+ou e e projeto então algumas perguntas a
+
+383
+00:18:22,520 --> 00:18:25,799
+funcionalidade descrita na especificação
+
+384
+00:18:24,280 --> 00:18:30,520
+de requisitos está totalmente
+
+385
+00:18:25,799 --> 00:18:32,960
+implementada pelo código sim ou não
+
+386
+00:18:30,520 --> 00:18:36,120
+então caso negativo é necessário
+
+387
+00:18:32,960 --> 00:18:38,679
+identificar ã que falas na especificação
+
+388
+00:18:36,120 --> 00:18:41,320
+que problemas que características da
+
+389
+00:18:38,679 --> 00:18:44,480
+especificação não foram eh implementadas
+
+390
+00:18:41,320 --> 00:18:46,559
+pelo código outra pergunta Há alguma
+
+391
+00:18:44,480 --> 00:18:48,799
+funcionalidade extra no código não
+
+392
+00:18:46,559 --> 00:18:51,159
+descrita na especificação de requisitos
+
+393
+00:18:48,799 --> 00:18:54,480
+nesse caso existe uma inconsistência
+
+394
+00:18:51,159 --> 00:18:56,679
+entre especificação e o código e ela e a
+
+395
+00:18:54,480 --> 00:19:00,400
+especificação precisa ser atualizada com
+
+396
+00:18:56,679 --> 00:19:02,280
+relação ao código senão a essa
+
+397
+00:19:00,400 --> 00:19:05,280
+inconsistência ela vai trazer problemas
+
+398
+00:19:02,280 --> 00:19:07,760
+na hora da manutenção um mapa errado é
+
+399
+00:19:05,280 --> 00:19:10,320
+pior do que mapa nenhum então a
+
+400
+00:19:07,760 --> 00:19:13,080
+especificação de requisitos só é só é
+
+401
+00:19:10,320 --> 00:19:16,240
+correta só é válida só é útil se ela
+
+402
+00:19:13,080 --> 00:19:19,320
+estiver ah atualizada e consistente com
+
+403
+00:19:16,240 --> 00:19:21,120
+código fonte outra pergunta o código
+
+404
+00:19:19,320 --> 00:19:23,520
+atende a todos os critérios de aceitação
+
+405
+00:19:21,120 --> 00:19:26,679
+definidos pela especificação então é uma
+
+406
+00:19:23,520 --> 00:19:29,280
+forma de determinar se eh os critérios
+
+407
+00:19:26,679 --> 00:19:34,280
+que vão ser utilizados nos testes de
+
+408
+00:19:29,280 --> 00:19:34,280
+aceitação estão sendo cobertos pelo
+
+409
+00:19:34,640 --> 00:19:42,280
+código ainda é importante H destacar que
+
+410
+00:19:39,200 --> 00:19:45,080
+inspeção de código é diferente de teste
+
+411
+00:19:42,280 --> 00:19:49,760
+Isso significa que eu posso examinar o
+
+412
+00:19:45,080 --> 00:19:49,760
+código sem precisar realmente executá-lo
+
+413
+00:19:50,880 --> 00:19:57,360
+hã nós temos agora perguntas relativas à
+
+414
+00:19:54,600 --> 00:20:00,600
+iniciação e declarações todas as
+
+415
+00:19:57,360 --> 00:20:03,200
+variáveis globais e locais são iniciadas
+
+416
+00:20:00,600 --> 00:20:05,440
+antes de seu uso as variáveis doos
+
+417
+00:20:03,200 --> 00:20:08,520
+atributos de classe são do tipo correto
+
+418
+00:20:05,440 --> 00:20:12,600
+e possuem visibilidade apropriada todas
+
+419
+00:20:08,520 --> 00:20:12,600
+as declarações de importação estão
+
+420
+00:20:17,120 --> 00:20:21,159
+incluídas ainda perguntando sobre
+
+421
+00:20:19,640 --> 00:20:23,760
+iniciação e
+
+422
+00:20:21,159 --> 00:20:26,640
+declarações nomes de variáveis ou
+
+423
+00:20:23,760 --> 00:20:29,039
+atributos seguem o padrão correto um
+
+424
+00:20:26,640 --> 00:20:31,880
+método construtor é chamado sempre que
+
+425
+00:20:29,039 --> 00:20:35,280
+um novo objeto é necessário nenhum tipo
+
+426
+00:20:31,880 --> 00:20:36,559
+de dados primitivo estão definidos como
+
+427
+00:20:35,280 --> 00:20:39,559
+nul ou
+
+428
+00:20:36,559 --> 00:20:39,559
+empt
+
+429
+00:20:39,760 --> 00:20:44,760
+H com relação a constantes elas são
+
+430
+00:20:43,240 --> 00:20:46,400
+utilizadas em vez de números
+
+431
+00:20:44,760 --> 00:20:49,000
+posicionados no código de maneira a
+
+432
+00:20:46,400 --> 00:20:52,080
+melhorar a legibilidade e
+
+433
+00:20:49,000 --> 00:20:54,039
+manutenção A palavra-chave static está
+
+434
+00:20:52,080 --> 00:20:55,960
+sendo utilizada somente em contextos
+
+435
+00:20:54,039 --> 00:20:59,600
+adequados como métodos auxiliares ou
+
+436
+00:20:55,960 --> 00:20:59,600
+variáveis de classe
+
+437
+00:21:00,120 --> 00:21:06,280
+agora falando sobre o tópico chamado de
+
+438
+00:21:03,280 --> 00:21:09,640
+métodos os parâmetros estão declarados
+
+439
+00:21:06,280 --> 00:21:12,520
+na ordem correta e inspirada pelo método
+
+440
+00:21:09,640 --> 00:21:14,840
+os parâmetros são do tipo apropriado o
+
+441
+00:21:12,520 --> 00:21:17,600
+método chamado é o correto
+
+442
+00:21:14,840 --> 00:21:21,840
+ou deveria ser um deveria haver um
+
+443
+00:21:17,600 --> 00:21:21,840
+método diferente talvez com nome
+
+444
+00:21:23,600 --> 00:21:28,760
+similar os valores de retorno do método
+
+445
+00:21:26,279 --> 00:21:30,799
+são usados de forma apropriada de forma
+
+446
+00:21:28,760 --> 00:21:34,159
+correta coerções
+
+447
+00:21:30,799 --> 00:21:36,440
+conhecidas como casts são feitas para o
+
+448
+00:21:34,159 --> 00:21:36,440
+tipo
+
+449
+00:21:37,559 --> 00:21:43,159
+necessário falando sobre vetores e
+
+450
+00:21:40,520 --> 00:21:47,440
+listas de vetores arrays e Array lists
+
+451
+00:21:43,159 --> 00:21:49,919
+há erros off By One primeiro ou último
+
+452
+00:21:47,440 --> 00:21:50,960
+elemento quando o primeiro elemento de
+
+453
+00:21:49,919 --> 00:21:54,080
+Vetor não
+
+454
+00:21:50,960 --> 00:21:56,679
+é acessado ou o último elemento não é
+
+455
+00:21:54,080 --> 00:21:59,200
+cessado Ou as duas situações então
+
+456
+00:21:56,679 --> 00:22:03,080
+existem a erros off by
+
+457
+00:21:59,200 --> 00:22:06,000
+na indexão do vetor os índices pode
+
+458
+00:22:03,080 --> 00:22:08,000
+estar fora do fora dos limites um
+
+459
+00:22:06,000 --> 00:22:10,480
+construtor é chamado quando o novo item
+
+460
+00:22:08,000 --> 00:22:10,480
+de Vetor é
+
+461
+00:22:11,400 --> 00:22:18,200
+necessário ainda as declarações do vetor
+
+462
+00:22:14,640 --> 00:22:20,480
+estão sintaticamente corretas a linha e
+
+463
+00:22:18,200 --> 00:22:23,960
+coluna estão sendo executadas na ordem
+
+464
+00:22:20,480 --> 00:22:23,960
+correta em vetores de duas
+
+465
+00:22:24,360 --> 00:22:29,039
+dimensões podem haver acessos
+
+466
+00:22:26,520 --> 00:22:33,159
+concorrentes aos vetores isso
+
+467
+00:22:29,039 --> 00:22:37,919
+é complexo às vezes e pode ser perigoso
+
+468
+00:22:33,159 --> 00:22:37,919
+há índices nulos ou não
+
+469
+00:22:38,679 --> 00:22:44,000
+iniciados falando sobre comparação de
+
+470
+00:22:40,760 --> 00:22:46,799
+objetos todos objetos incluindo Strings
+
+471
+00:22:44,000 --> 00:22:50,440
+são comparados com funções do tipo
+
+472
+00:22:46,799 --> 00:22:53,279
+equals e não com operadores de
+
+473
+00:22:50,440 --> 00:22:53,279
+comparação igual
+
+474
+00:22:53,799 --> 00:22:58,799
+igual com relação ao formato de saída há
+
+475
+00:22:56,799 --> 00:23:01,400
+erros gramaticais
+
+476
+00:22:58,799 --> 00:23:04,039
+nas saídas do software as saídas estão
+
+477
+00:23:01,400 --> 00:23:04,039
+formatadas
+
+478
+00:23:04,600 --> 00:23:10,440
+corretamente com relação a a computação
+
+479
+00:23:07,600 --> 00:23:12,880
+comparações e atribuições todas as
+
+480
+00:23:10,440 --> 00:23:17,200
+declarações terminam com ponto e vírgula
+
+481
+00:23:12,880 --> 00:23:20,520
+a ordem de de computação ou avaliação
+
+482
+00:23:17,200 --> 00:23:23,120
+presidência precedência de operador e
+
+483
+00:23:20,520 --> 00:23:26,120
+partição estão
+
+484
+00:23:23,120 --> 00:23:27,799
+corretos o denominador de uma divisão
+
+485
+00:23:26,120 --> 00:23:28,960
+pode conter o valor zero em algum
+
+486
+00:23:27,799 --> 00:23:31,919
+momento
+
+487
+00:23:28,960 --> 00:23:34,720
+isso é um erro
+
+488
+00:23:31,919 --> 00:23:37,200
+problemático a aritmética de inteiros
+
+489
+00:23:34,720 --> 00:23:39,640
+especialmente a divisão é usada
+
+490
+00:23:37,200 --> 00:23:42,400
+inapropriadamente causando truncamento
+
+491
+00:23:39,640 --> 00:23:45,000
+arredondamento de valores de forma
+
+492
+00:23:42,400 --> 00:23:46,960
+Inesperada os operadores relacionais e
+
+493
+00:23:45,000 --> 00:23:49,760
+lógicos corretos estão estão sendo
+
+494
+00:23:46,960 --> 00:23:49,760
+usados em cada
+
+495
+00:23:50,080 --> 00:23:56,760
+condição o código Depende de algum tipo
+
+496
+00:23:53,840 --> 00:24:00,919
+implícito de conversões as expressões
+
+497
+00:23:56,760 --> 00:24:03,919
+banas são Claras e não possuem
+
+498
+00:24:00,919 --> 00:24:06,720
+redundância falando sobre exceções todas
+
+499
+00:24:03,919 --> 00:24:09,640
+as exceções relevantes foram codificadas
+
+500
+00:24:06,720 --> 00:24:13,200
+a ação apropriada é tomada em cada bloco
+
+501
+00:24:09,640 --> 00:24:15,640
+catch as mensagens de erro são Claras e
+
+502
+00:24:13,200 --> 00:24:19,080
+fornecem contexto
+
+503
+00:24:15,640 --> 00:24:22,760
+suficiente em declarações sutch todo
+
+504
+00:24:19,080 --> 00:24:25,399
+Case é terminado por Break ou return
+
+505
+00:24:22,760 --> 00:24:26,720
+todas as declarações Switch tem como um
+
+506
+00:24:25,399 --> 00:24:30,200
+tem um ramo
+
+507
+00:24:26,720 --> 00:24:33,320
+de nenhuma declaração if aninhada possui
+
+508
+00:24:30,200 --> 00:24:33,320
+problemas de else
+
+509
+00:24:33,559 --> 00:24:38,679
+pendente todos os laços estão formados
+
+510
+00:24:36,600 --> 00:24:41,960
+corretamente com as expressões de
+
+511
+00:24:38,679 --> 00:24:44,799
+iniciação término e incremento
+
+512
+00:24:41,960 --> 00:24:46,600
+apropriados os parênteses de abertura
+
+513
+00:24:44,799 --> 00:24:50,240
+fechamento e os colchetes estão
+
+514
+00:24:46,600 --> 00:24:53,640
+colocados apropriadamente combinados e
+
+515
+00:24:50,240 --> 00:24:55,799
+combinando desculpem ah as expressões
+
+516
+00:24:53,640 --> 00:24:59,039
+lógicas avaliam os valores verdadeiros e
+
+517
+00:24:55,799 --> 00:25:01,799
+falsos corretos os métodos os bule anos
+
+518
+00:24:59,039 --> 00:25:04,760
+retorna aos valores corretos existem
+
+519
+00:25:01,799 --> 00:25:08,000
+laços ou recurs que podem ter o
+
+520
+00:25:04,760 --> 00:25:11,720
+potencial de não ser não serem
+
+521
+00:25:08,000 --> 00:25:14,919
+encerradas nunca entrarem em Laço
+
+522
+00:25:11,720 --> 00:25:17,559
+infinito falando sobre arquivos todos os
+
+523
+00:25:14,919 --> 00:25:19,640
+arquivos estão declarados e são abertos
+
+524
+00:25:17,559 --> 00:25:22,000
+apropriadamente todos os arquivos são
+
+525
+00:25:19,640 --> 00:25:23,480
+fechados apropriadamente mesmo no caso
+
+526
+00:25:22,000 --> 00:25:27,279
+de um
+
+527
+00:25:23,480 --> 00:25:30,760
+erro há tratamento adequado para falhas
+
+528
+00:25:27,279 --> 00:25:33,520
+ao abrir ou gravar arquivos as condições
+
+529
+00:25:30,760 --> 00:25:35,399
+de End of file são detectadas e
+
+530
+00:25:33,520 --> 00:25:37,480
+manuseadas
+
+531
+00:25:35,399 --> 00:25:40,039
+corretamente todas as exceções de
+
+532
+00:25:37,480 --> 00:25:40,039
+arquivo são
+
+533
+00:25:40,440 --> 00:25:44,960
+capturadas o código falando sobre
+
+534
+00:25:42,960 --> 00:25:46,520
+padronização e Convenções de código O
+
+535
+00:25:44,960 --> 00:25:49,000
+código segue As convenções de
+
+536
+00:25:46,520 --> 00:25:51,480
+nomenclatura definidas o código Evita
+
+537
+00:25:49,000 --> 00:25:55,000
+duplicações o código reutiliza
+
+538
+00:25:51,480 --> 00:25:58,480
+corretamente funções e métodos
+
+539
+00:25:55,000 --> 00:26:00,440
+existentes ainda o código está indentado
+
+540
+00:25:58,480 --> 00:26:04,520
+de forma consistente e segue o padrão
+
+541
+00:26:00,440 --> 00:26:06,840
+acordado da organização espaços ou tabs
+
+542
+00:26:04,520 --> 00:26:08,240
+linhas de código longas foram divididas
+
+543
+00:26:06,840 --> 00:26:10,880
+para melhorar a
+
+544
+00:26:08,240 --> 00:26:15,200
+legibilidade as aberturas e fechamentos
+
+545
+00:26:10,880 --> 00:26:17,760
+de blocos como Chaves e parênteses estão
+
+546
+00:26:15,200 --> 00:26:17,760
+corretamente
+
+547
+00:26:19,200 --> 00:26:23,320
+alinhadas agora vamos falar sobre maus
+
+548
+00:26:21,600 --> 00:26:26,080
+cheiros de código ma cheos de código
+
+549
+00:26:23,320 --> 00:26:29,039
+Como já fori apresentado em outras aulas
+
+550
+00:26:26,080 --> 00:26:32,399
+são características do código que a
+
+551
+00:26:29,039 --> 00:26:35,200
+que identificam programação pobre
+
+552
+00:26:32,399 --> 00:26:38,240
+programação feita as pressas e que
+
+553
+00:26:35,200 --> 00:26:41,159
+embora o código funcione futuramente
+
+554
+00:26:38,240 --> 00:26:43,679
+pode levar a ocorrência de erros e ou
+
+555
+00:26:41,159 --> 00:26:46,600
+dificuldade de manutenção e reuso de
+
+556
+00:26:43,679 --> 00:26:48,919
+código então algumas perguntas há
+
+557
+00:26:46,600 --> 00:26:51,720
+métodos longos com muitas linhas de
+
+558
+00:26:48,919 --> 00:26:54,039
+código Isso é uma característica de
+
+559
+00:26:51,720 --> 00:26:56,120
+macheiro outras possíveis perguntas
+
+560
+00:26:54,039 --> 00:26:57,559
+relacionadas à machas de código há
+
+561
+00:26:56,120 --> 00:27:00,159
+classes grandes com múltiplas
+
+562
+00:26:57,559 --> 00:27:02,399
+responsabilidades
+
+563
+00:27:00,159 --> 00:27:04,399
+princípio da responsabilidade única
+
+564
+00:27:02,399 --> 00:27:05,919
+preferencialmente uma classe deve ter
+
+565
+00:27:04,399 --> 00:27:09,200
+apenas uma
+
+566
+00:27:05,919 --> 00:27:12,640
+responsabilidade há uso excessivo de
+
+567
+00:27:09,200 --> 00:27:15,360
+tipos de dados primitivos
+
+568
+00:27:12,640 --> 00:27:19,039
+eh obsessão primitiva Se não me engano
+
+569
+00:27:15,360 --> 00:27:22,360
+esse erro esse mau cheiro há métodos com
+
+570
+00:27:19,039 --> 00:27:22,360
+longas listas de parâmetros
+
+571
+00:27:22,840 --> 00:27:30,240
+continuando H Suits ou ifs
+
+572
+00:27:27,159 --> 00:27:33,679
+complexos há Campos temporários há
+
+573
+00:27:30,240 --> 00:27:37,799
+subclasses que utilizam apenas parte do
+
+574
+00:27:33,679 --> 00:27:37,799
+que erdam de suas
+
+575
+00:27:38,720 --> 00:27:44,519
+superclasses o código é muito difícil de
+
+576
+00:27:41,840 --> 00:27:47,240
+manter e mudanças em uma parte do código
+
+577
+00:27:44,519 --> 00:27:49,480
+exigem eh mudanças em diversas outras
+
+578
+00:27:47,240 --> 00:27:53,039
+partes isso é característica dos
+
+579
+00:27:49,480 --> 00:27:55,159
+impedidores ou bloqueadores de mudança
+
+580
+00:27:53,039 --> 00:27:57,559
+Existem algumas alguns tipos de macheiro
+
+581
+00:27:55,159 --> 00:28:00,919
+de código que impedem ou dificultam
+
+582
+00:27:57,559 --> 00:28:02,799
+muito as alterações no código h tristo
+
+583
+00:28:00,919 --> 00:28:04,519
+de código ou comentários que são
+
+584
+00:28:02,799 --> 00:28:07,000
+totalmente inúteis
+
+585
+00:28:04,519 --> 00:28:09,360
+há uso excessivo de comentários para
+
+586
+00:28:07,000 --> 00:28:12,600
+explicar o código
+
+587
+00:28:09,360 --> 00:28:14,919
+há código duplicado ou trechos de código
+
+588
+00:28:12,600 --> 00:28:18,440
+muito semelhantes há classes com
+
+589
+00:28:14,919 --> 00:28:21,440
+responsabilidades limitadas há variáveis
+
+590
+00:28:18,440 --> 00:28:22,919
+parâmetros Campos métodos ou classes que
+
+591
+00:28:21,440 --> 00:28:26,760
+não estão mais em
+
+592
+00:28:22,919 --> 00:28:28,679
+uso há classes métodos Campos ou
+
+593
+00:28:26,760 --> 00:28:32,600
+parâmetros que foram adicionados com uma
+
+594
+00:28:28,679 --> 00:28:33,640
+finalidade futura mas eles não estão em
+
+595
+00:28:32,600 --> 00:28:36,960
+uso
+
+596
+00:28:33,640 --> 00:28:38,519
+atualmente a classe contendo apenas
+
+597
+00:28:36,960 --> 00:28:40,240
+atributos e métodos simples para
+
+598
+00:28:38,519 --> 00:28:42,480
+acessá-los esse tipo de macheira é
+
+599
+00:28:40,240 --> 00:28:43,840
+chamado de classe de dados identifica
+
+600
+00:28:42,480 --> 00:28:46,960
+classe de entidades
+
+601
+00:28:43,840 --> 00:28:49,279
+anêmicas um erro comum onde se coloca
+
+602
+00:28:46,960 --> 00:28:50,840
+muito Da Lógica nos controladores e usa
+
+603
+00:28:49,279 --> 00:28:53,840
+as classes de entidad somente como
+
+604
+00:28:50,840 --> 00:28:55,360
+repositório de dados O que é errado o
+
+605
+00:28:53,840 --> 00:28:58,320
+certo é que as classes de dados
+
+606
+00:28:55,360 --> 00:29:00,360
+contenham as funcionalidades relativas a
+
+607
+00:28:58,320 --> 00:29:03,360
+sua a lógica do negócio também
+
+608
+00:29:00,360 --> 00:29:05,399
+Ahã há métodos que acessam dados de
+
+609
+00:29:03,360 --> 00:29:06,880
+outros objetos mais do que os dados de
+
+610
+00:29:05,399 --> 00:29:08,399
+sua própria
+
+611
+00:29:06,880 --> 00:29:11,480
+Classe
+
+612
+00:29:08,399 --> 00:29:14,880
+A classe acessando diretamente métodos
+
+613
+00:29:11,480 --> 00:29:16,840
+ou Campos internos de outra classe há
+
+614
+00:29:14,880 --> 00:29:18,840
+objetos fazendo séries de chamadas
+
+615
+00:29:16,840 --> 00:29:22,279
+encadeadas em sequências de outros
+
+616
+00:29:18,840 --> 00:29:25,240
+objetos há classes vindo apenas como
+
+617
+00:29:22,279 --> 00:29:27,039
+intermediárias sem muito processamento
+
+618
+00:29:25,240 --> 00:29:31,480
+ou processamento nenhum
+
+619
+00:29:27,039 --> 00:29:33,399
+ah Ah então esse foi um exemplo de lista
+
+620
+00:29:31,480 --> 00:29:37,399
+de verificação essa é uma lista de
+
+621
+00:29:33,399 --> 00:29:40,760
+verificação baseada na linguagem Java
+
+622
+00:29:37,399 --> 00:29:42,399
+ã se for utilizada outra linguagem
+
+623
+00:29:40,760 --> 00:29:44,640
+provavelmente é necessário fazer
+
+624
+00:29:42,399 --> 00:29:46,440
+adaptações nessa lista e como eu falei
+
+625
+00:29:44,640 --> 00:29:47,640
+essa é uma sugestão é uma lista não
+
+626
+00:29:46,440 --> 00:29:51,000
+exaustiva
+
+627
+00:29:47,640 --> 00:29:53,039
+ã novas perguntas podem ser incluídas
+
+628
+00:29:51,000 --> 00:29:55,600
+outras perguntas podem podem ser
+
+629
+00:29:53,039 --> 00:29:58,360
+retiradas e perguntas podem ser
+
+630
+00:29:55,600 --> 00:30:00,120
+alteradas ou atualizadas Essa é apenas
+
+631
+00:29:58,360 --> 00:30:02,399
+uma sugestão de
+
+632
+00:30:00,120 --> 00:30:03,880
+inspeção bom então vamos falar um
+
+633
+00:30:02,399 --> 00:30:06,360
+pouquinho sobre a análise estática
+
+634
+00:30:03,880 --> 00:30:08,760
+automatizada Como já foi visto inspeções
+
+635
+00:30:06,360 --> 00:30:10,519
+de código tradicionalmente utilizam
+
+636
+00:30:08,760 --> 00:30:14,039
+listas de verificação as primeiras
+
+637
+00:30:10,519 --> 00:30:16,440
+inspeções as as inspeções clássicas
+
+638
+00:30:14,039 --> 00:30:17,840
+usavam e ainda usam listas de
+
+639
+00:30:16,440 --> 00:30:22,000
+verificação uma vez que esse tipo de
+
+640
+00:30:17,840 --> 00:30:24,559
+inspeção é muito popular então Eh se
+
+641
+00:30:22,000 --> 00:30:27,200
+notou que é possível automatizar esse
+
+642
+00:30:24,559 --> 00:30:29,799
+processo de inspeção para alguns tipos
+
+643
+00:30:27,200 --> 00:30:33,000
+específicos de erros
+
+644
+00:30:29,799 --> 00:30:35,039
+Ah então Existem os os analisadores
+
+645
+00:30:33,000 --> 00:30:39,960
+estáticos que são softwares ou seja
+
+646
+00:30:35,039 --> 00:30:43,120
+ferramentas que varrem o código fonte eh
+
+647
+00:30:39,960 --> 00:30:47,760
+esmiúçam o código fonte procurando por
+
+648
+00:30:43,120 --> 00:30:50,760
+defeitos an anomalias falhas eh erros de
+
+649
+00:30:47,760 --> 00:30:53,080
+padronização qualquer tipo de eh
+
+650
+00:30:50,760 --> 00:30:55,480
+problema que o código fonte possa ter
+
+651
+00:30:53,080 --> 00:30:58,559
+eles suplementam as inspeções eles não
+
+652
+00:30:55,480 --> 00:31:02,519
+substituem são auxiliares e complemento
+
+653
+00:30:58,559 --> 00:31:05,559
+recursos para de detecção do
+
+654
+00:31:02,519 --> 00:31:08,399
+compilador então A análise estática
+
+655
+00:31:05,559 --> 00:31:11,360
+automatizada possui alguns estágios tais
+
+656
+00:31:08,399 --> 00:31:15,559
+como análise de fluxo de controle
+
+657
+00:31:11,360 --> 00:31:19,120
+eh onde Laços que tem vários pontos de
+
+658
+00:31:15,559 --> 00:31:21,080
+saída e ou entrada e possivelmente
+
+659
+00:31:19,120 --> 00:31:23,279
+código inacessível são
+
+660
+00:31:21,080 --> 00:31:25,799
+identificados análise de uso de dados
+
+661
+00:31:23,279 --> 00:31:29,240
+que busca Verificar como as variáveis
+
+662
+00:31:25,799 --> 00:31:32,159
+são utilizadas a análise de interface
+
+663
+00:31:29,240 --> 00:31:35,200
+que verifica a consistência entre a
+
+664
+00:31:32,159 --> 00:31:38,480
+definição e o uso de rotinas algoritmos
+
+665
+00:31:35,200 --> 00:31:39,840
+métodos ou procedimentos do código e
+
+666
+00:31:38,480 --> 00:31:42,320
+tenta garantir que os elementos que
+
+667
+00:31:39,840 --> 00:31:44,960
+compõem a interface de interação entre
+
+668
+00:31:42,320 --> 00:31:48,880
+as diferentes partes do programa estejam
+
+669
+00:31:44,960 --> 00:31:54,080
+alinhados então aqui é interface lógica
+
+670
+00:31:48,880 --> 00:31:57,480
+entre componentes módulos classes etc
+
+671
+00:31:54,080 --> 00:32:00,880
+que eh fazem parte do código análise
+
+672
+00:31:57,480 --> 00:32:02,840
+deux de informações identifica eh
+
+673
+00:32:00,880 --> 00:32:03,559
+dependências entre variáveis de entrada
+
+674
+00:32:02,840 --> 00:32:06,799
+e
+
+675
+00:32:03,559 --> 00:32:10,000
+saída e nós temos a análise de caminho
+
+676
+00:32:06,799 --> 00:32:12,480
+que procura eh identificar todos os
+
+677
+00:32:10,000 --> 00:32:14,399
+caminhos possíveis do programa e
+
+678
+00:32:12,480 --> 00:32:17,080
+determina quais instruções são
+
+679
+00:32:14,399 --> 00:32:19,440
+executadas quando cada caminho é
+
+680
+00:32:17,080 --> 00:32:22,600
+escolhido então Aqui nós temos exemplo
+
+681
+00:32:19,440 --> 00:32:24,720
+de três caminhos possíveis se I for
+
+682
+00:32:22,600 --> 00:32:28,440
+igual a 2 se executa o método 1 passando
+
+683
+00:32:24,720 --> 00:32:30,519
+os parâmetros A e B senão se i for maior
+
+684
+00:32:28,440 --> 00:32:34,279
+que dois se executa o método dois
+
+685
+00:32:30,519 --> 00:32:36,600
+passando os parâmetros A C e D se não se
+
+686
+00:32:34,279 --> 00:32:40,240
+I for menor que dois se executo o método
+
+687
+00:32:36,600 --> 00:32:44,080
+três passando com o parâmetro b então
+
+688
+00:32:40,240 --> 00:32:47,600
+isso aqui é um exemplo de três possíveis
+
+689
+00:32:44,080 --> 00:32:51,320
+eh fluxos ou caminhos
+
+690
+00:32:47,600 --> 00:32:54,000
+possíveis e bom então
+
+691
+00:32:51,320 --> 00:32:57,840
+Eh Existem algumas ferramentas no
+
+692
+00:32:54,000 --> 00:33:01,120
+mercado que permitem A análise estática
+
+693
+00:32:57,840 --> 00:33:03,960
+automatizado então Ah podemos citar
+
+694
+00:33:01,120 --> 00:33:08,399
+algumas ferramentas de código aberto é o
+
+695
+00:33:03,960 --> 00:33:13,039
+existe o sonar cube o Spot bugs pmd
+
+696
+00:33:08,399 --> 00:33:16,279
+check Style e o Code climate e há também
+
+697
+00:33:13,039 --> 00:33:21,159
+ferramentas comerciais ferramentas
+
+698
+00:33:16,279 --> 00:33:24,760
+eh pagas como clockwork o coverity o
+
+699
+00:33:21,159 --> 00:33:28,639
+fortify static code analyzer e o
+
+700
+00:33:24,760 --> 00:33:30,000
+parasoft static analysis então ess aqui
+
+701
+00:33:28,639 --> 00:33:33,240
+são exemplos de algumas ferramentas de
+
+702
+00:33:30,000 --> 00:33:35,240
+análise estática automatizada que também
+
+703
+00:33:33,240 --> 00:33:38,840
+se baseiam em listas de
+
+704
+00:33:35,240 --> 00:33:40,679
+verificação Possivelmente h não tão
+
+705
+00:33:38,840 --> 00:33:42,960
+completas quanto a lista inspeção que é
+
+706
+00:33:40,679 --> 00:33:45,279
+feita passo a passo essas ferramentas
+
+707
+00:33:42,960 --> 00:33:47,480
+elas não substituem as inspeções mas
+
+708
+00:33:45,279 --> 00:33:50,080
+servem de auxílio uma forma de
+
+709
+00:33:47,480 --> 00:33:52,919
+complementar e facilitar a inspeção às
+
+710
+00:33:50,080 --> 00:33:55,639
+vezes os códigos são muito extensos
+
+711
+00:33:52,919 --> 00:33:58,480
+e ferramentas pode ajudar a encontrar
+
+712
+00:33:55,639 --> 00:34:01,320
+erros mais simples enquanto que as pões
+
+713
+00:33:58,480 --> 00:34:04,440
+manuais pode se dedicar a erros mais
+
+714
+00:34:01,320 --> 00:34:06,279
+complexos mais profundos mais difíceis
+
+715
+00:34:04,440 --> 00:34:09,079
+para uma ferramenta
+
+716
+00:34:06,279 --> 00:34:11,720
+encontrar e nós terminamos mais essa
+
+717
+00:34:09,079 --> 00:34:14,520
+aula sobre verificação e
+
+718
+00:34:11,720 --> 00:34:17,599
+validação eu espero que vocês tenham
+
+719
+00:34:14,520 --> 00:34:19,879
+achado essa aula útil útil eu espero que
+
+720
+00:34:17,599 --> 00:34:22,359
+vocês tenham gostado da aula Se vocês
+
+721
+00:34:19,879 --> 00:34:24,599
+gostaram desse vídeo eu peço que vocês
+
+722
+00:34:22,359 --> 00:34:26,639
+curtam o vídeo compartilhem com quem
+
+723
+00:34:24,599 --> 00:34:28,480
+possa se interessar sobre o assunto e se
+
+724
+00:34:26,639 --> 00:34:30,800
+ainda não estiverem inscrito eu peço que
+
+725
+00:34:28,480 --> 00:34:35,679
+se inscrevam no canal obrigado pela
+
+726
+00:34:30,800 --> 00:34:35,679
+atenção nós nos vemos nas próximas aulas
+

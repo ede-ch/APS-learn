@@ -1,0 +1,2824 @@
+1
+00:00:01,439 --> 00:00:05,319
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,280 --> 00:00:07,359
+de software com ênfase uml Eu sou
+
+3
+00:00:05,319 --> 00:00:09,320
+professor jis getes e eu já atuo na área
+
+4
+00:00:07,359 --> 00:00:10,920
+de modelagem de software há vários anos
+
+5
+00:00:09,320 --> 00:00:12,360
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,920 --> 00:00:13,759
+o assunto eu já ministrei diversas
+
+7
+00:00:12,360 --> 00:00:15,120
+palestras de cursos técnicos so
+
+8
+00:00:13,759 --> 00:00:18,359
+modelagem de software utilizando a
+
+9
+00:00:15,120 --> 00:00:21,439
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:18,359 --> 00:00:24,000
+continuidade ao tema sobre elicitação de
+
+11
+00:00:21,439 --> 00:00:26,960
+requisitos dessa vez abordando as
+
+12
+00:00:24,000 --> 00:00:29,400
+técnicas de análise de interfaces E
+
+13
+00:00:26,960 --> 00:00:31,960
+prototipação então vamos iniciar a nossa
+
+14
+00:00:29,400 --> 00:00:31,960
+aula
+
+15
+00:00:38,320 --> 00:00:45,199
+então como eu falei essa é a Sétima aula
+
+16
+00:00:42,719 --> 00:00:48,800
+sobre técnicas de licitação
+
+17
+00:00:45,199 --> 00:00:52,399
+e dessa vez nós vamos abordar análise de
+
+18
+00:00:48,800 --> 00:00:52,399
+interfaces e
+
+19
+00:00:52,440 --> 00:00:58,199
+prototipação bom Vamos começar com duas
+
+20
+00:00:55,359 --> 00:01:00,640
+pequenas historinhas do Gilbert que
+
+21
+00:00:58,199 --> 00:01:04,400
+enfocam a questão de interface
+
+22
+00:01:00,640 --> 00:01:06,600
+então o Gilbert é esse rapaz de vermelho
+
+23
+00:01:04,400 --> 00:01:08,119
+que está conversando com o chefe dele
+
+24
+00:01:06,600 --> 00:01:11,080
+que está à
+
+25
+00:01:08,119 --> 00:01:14,479
+esquerda então ele fala que os clientes
+
+26
+00:01:11,080 --> 00:01:17,119
+eles estão reclamando porque nossa
+
+27
+00:01:14,479 --> 00:01:21,400
+interface de usuário é confusa por
+
+28
+00:01:17,119 --> 00:01:23,280
+exemplo na o nossa a nossa alternativa
+
+29
+00:01:21,400 --> 00:01:27,200
+do menu
+
+30
+00:01:23,280 --> 00:01:30,439
+para excluir um arquivo está rotulado
+
+31
+00:01:27,200 --> 00:01:33,360
+Salvar arquivo E aí o chefe del ele diz
+
+32
+00:01:30,439 --> 00:01:36,680
+é por isso que nós temos um menu de
+
+33
+00:01:33,360 --> 00:01:40,680
+ajuda e o Dilbert responde o nosso menu
+
+34
+00:01:36,680 --> 00:01:43,159
+de ajuda está rotulado reformatar disco
+
+35
+00:01:40,680 --> 00:01:46,040
+rígido e Aqui nós temos uma outra
+
+36
+00:01:43,159 --> 00:01:50,360
+historinha em que o Gilbert ele dialoga
+
+37
+00:01:46,040 --> 00:01:52,759
+com um outro funcionário ele fala que
+
+38
+00:01:50,360 --> 00:01:56,039
+você projetou o nosso hardware com
+
+39
+00:01:52,759 --> 00:01:58,479
+botões pretos numa caixa preta a
+
+40
+00:01:56,039 --> 00:02:01,880
+interface do usuário será Invisível em
+
+41
+00:01:58,479 --> 00:02:05,600
+Luz normal E aí o outro funcionário
+
+42
+00:02:01,880 --> 00:02:07,200
+responde mas mais importante vai ficar
+
+43
+00:02:05,600 --> 00:02:10,959
+Fantástico
+
+44
+00:02:07,200 --> 00:02:13,800
+ah e o Dilbert fala você não sabe o que
+
+45
+00:02:10,959 --> 00:02:17,360
+importante significa você
+
+46
+00:02:13,800 --> 00:02:20,599
+sabe e o outro funcionário responde isso
+
+47
+00:02:17,360 --> 00:02:23,560
+sua nerd Eu me formei em
+
+48
+00:02:20,599 --> 00:02:25,400
+arte então dois exemplos da importância
+
+49
+00:02:23,560 --> 00:02:28,519
+das interface por meio de historinhas do
+
+50
+00:02:25,400 --> 00:02:30,519
+diob bom mas vamos começar nossa aula
+
+51
+00:02:28,519 --> 00:02:33,080
+primeiramente vamos falar do final
+
+52
+00:02:30,519 --> 00:02:37,280
+usuário final é aquele que realmente vai
+
+53
+00:02:33,080 --> 00:02:40,840
+utilizar o software então é muito
+
+54
+00:02:37,280 --> 00:02:43,200
+importante na verdade uma das eh
+
+55
+00:02:40,840 --> 00:02:45,360
+características mais importante uma um
+
+56
+00:02:43,200 --> 00:02:48,640
+dos uma das considerações mais
+
+57
+00:02:45,360 --> 00:02:50,440
+importantes é determinar quem é o
+
+58
+00:02:48,640 --> 00:02:54,000
+usuário final quem vai utilizar o
+
+59
+00:02:50,440 --> 00:02:56,080
+software então é importante saber para
+
+60
+00:02:54,000 --> 00:02:59,000
+quem está se desenvolvendo o produto
+
+61
+00:02:56,080 --> 00:03:02,959
+para quem a para quem ele se destina e
+
+62
+00:02:59,000 --> 00:03:06,400
+quem irá utilizar o software
+
+63
+00:03:02,959 --> 00:03:09,879
+realmente por quê Porque se o software
+
+64
+00:03:06,400 --> 00:03:12,599
+aliás Porque se o usuário não gostar do
+
+65
+00:03:09,879 --> 00:03:15,159
+produto mesmo que ele tenha sido muito
+
+66
+00:03:12,599 --> 00:03:18,400
+bem feito mesmo que tudo funcione como
+
+67
+00:03:15,159 --> 00:03:21,720
+foi solicitado mesmo que seja um grande
+
+68
+00:03:18,400 --> 00:03:24,480
+software se o usuário não gostar dele
+
+69
+00:03:21,720 --> 00:03:28,319
+existe um risco muito alto que o produto
+
+70
+00:03:24,480 --> 00:03:31,519
+fracasse por não ser aceito pelo usuário
+
+71
+00:03:28,319 --> 00:03:34,280
+por por usuário não gostar da aparência
+
+72
+00:03:31,519 --> 00:03:36,760
+dele por ele ser difícil de entender ser
+
+73
+00:03:34,280 --> 00:03:36,760
+difícil de
+
+74
+00:03:36,879 --> 00:03:42,879
+usar bom uma forma de identificar
+
+75
+00:03:39,959 --> 00:03:44,519
+usuários finais não uma forma mas uma
+
+76
+00:03:42,879 --> 00:03:47,080
+mas uma maneira de auxiliar a
+
+77
+00:03:44,519 --> 00:03:48,680
+identificar usuários finais é utilizando
+
+78
+00:03:47,080 --> 00:03:50,319
+por exemplo diagramas de caso de uso
+
+79
+00:03:48,680 --> 00:03:52,920
+porque os diagramas de caso de uso eles
+
+80
+00:03:50,319 --> 00:03:55,040
+identificam os atores ou seja grupos de
+
+81
+00:03:52,920 --> 00:03:58,200
+usuários que utilizam funcionalidad do
+
+82
+00:03:55,040 --> 00:04:01,640
+sistema então o diagrama de caso de uso
+
+83
+00:03:58,200 --> 00:04:04,200
+é um diagrama do ML onde e os ã outros
+
+84
+00:04:01,640 --> 00:04:06,360
+atores são representados por bonecos
+
+85
+00:04:04,200 --> 00:04:09,560
+magros enquanto que as funcionalidades
+
+86
+00:04:06,360 --> 00:04:11,000
+são representadas por elipses Ah então
+
+87
+00:04:09,560 --> 00:04:13,079
+aqui nós conseguimos identificar
+
+88
+00:04:11,000 --> 00:04:14,760
+diversos atores para o sistema de
+
+89
+00:04:13,079 --> 00:04:17,280
+controle de encomenda que nós temos
+
+90
+00:04:14,760 --> 00:04:19,959
+utilizado como exemplo em diversas de
+
+91
+00:04:17,280 --> 00:04:23,120
+nossas aulas então eu sei que eu terei
+
+92
+00:04:19,959 --> 00:04:26,440
+clientes eu sei que eu terei atendentes
+
+93
+00:04:23,120 --> 00:04:28,960
+eu sei que eu terei gerentes eh gerentes
+
+94
+00:04:26,440 --> 00:04:32,080
+de filial gerentes Gerais que eu terei
+
+95
+00:04:28,960 --> 00:04:34,479
+entregadores ou distribuidoras que eu
+
+96
+00:04:32,080 --> 00:04:37,120
+terei eh destinatários pessoas que
+
+97
+00:04:34,479 --> 00:04:40,360
+receberão as encomendas esse tipo de
+
+98
+00:04:37,120 --> 00:04:40,360
+coisa bom
+
+99
+00:04:40,400 --> 00:04:45,759
+ah existem pesquisas que afirmam que os
+
+100
+00:04:43,560 --> 00:04:48,360
+usuários eles se sentem muito mais
+
+101
+00:04:45,759 --> 00:04:51,280
+confortáveis quando utilizam um produto
+
+102
+00:04:48,360 --> 00:04:52,680
+Medíocre mas que eles sabem como operar
+
+103
+00:04:51,280 --> 00:04:56,800
+sabem como
+
+104
+00:04:52,680 --> 00:04:59,160
+navegar ao passo que eles não se sentem
+
+105
+00:04:56,800 --> 00:05:01,560
+tão confortáveis em utilizar um produto
+
+106
+00:04:59,160 --> 00:05:03,520
+mesmo que Seja superior mas que seja
+
+107
+00:05:01,560 --> 00:05:05,880
+novo para eles que eles tenham que
+
+108
+00:05:03,520 --> 00:05:09,919
+aprender algo novo na
+
+109
+00:05:05,880 --> 00:05:11,560
+verdade a maioria das pessoas não diria
+
+110
+00:05:09,919 --> 00:05:13,880
+a maioria mas uma um percentual
+
+111
+00:05:11,560 --> 00:05:16,680
+importante delas não gosta de aprender
+
+112
+00:05:13,880 --> 00:05:19,600
+coisas novas porque aprender é um
+
+113
+00:05:16,680 --> 00:05:21,759
+esforço é um esforço físico ele causa
+
+114
+00:05:19,600 --> 00:05:23,720
+desconforto na verdade quando nós temos
+
+115
+00:05:21,759 --> 00:05:26,960
+que aprender algo novo o nosso cérebro
+
+116
+00:05:23,720 --> 00:05:31,560
+precisa alocar uma série de neurônios
+
+117
+00:05:26,960 --> 00:05:36,600
+para criar novas sinapses e isso gera
+
+118
+00:05:31,560 --> 00:05:39,199
+esforço gera mau humor gera cansaço é
+
+119
+00:05:36,600 --> 00:05:40,720
+desgastante para a pessoa as pessoas só
+
+120
+00:05:39,199 --> 00:05:43,120
+gostam de aprender o que elas realmente
+
+121
+00:05:40,720 --> 00:05:46,120
+têm interesse quando não é do interesse
+
+122
+00:05:43,120 --> 00:05:47,479
+delas ã aprender algo novo pode ser algo
+
+123
+00:05:46,120 --> 00:05:53,000
+que as
+
+124
+00:05:47,479 --> 00:05:56,919
+irrite pode ser algo desagradável então
+
+125
+00:05:53,000 --> 00:05:58,720
+Eh se há um produto superior mas que não
+
+126
+00:05:56,919 --> 00:06:01,600
+que elas não conhecem elas podem
+
+127
+00:05:58,720 --> 00:06:05,880
+preferir o utilizar um produto inferior
+
+128
+00:06:01,600 --> 00:06:09,800
+mas que elas sabem como utilizar então
+
+129
+00:06:05,880 --> 00:06:11,400
+Ahã se houver um produto que seja mais
+
+130
+00:06:09,800 --> 00:06:14,599
+fácil de usar
+
+131
+00:06:11,400 --> 00:06:18,440
+eh do que o que nós estamos oferecendo
+
+132
+00:06:14,599 --> 00:06:21,520
+Ah o usuário irá preferir utilizar esse
+
+133
+00:06:18,440 --> 00:06:23,639
+a facilidade de uso pesa muito para o
+
+134
+00:06:21,520 --> 00:06:27,400
+usuário
+
+135
+00:06:23,639 --> 00:06:29,840
+final então é muito importante investir
+
+136
+00:06:27,400 --> 00:06:32,400
+na interface humana computador Na
+
+137
+00:06:29,840 --> 00:06:35,720
+verdade o termo interface ele é um termo
+
+138
+00:06:32,400 --> 00:06:38,720
+um tanto genérico na
+
+139
+00:06:35,720 --> 00:06:41,160
+computação porque interface pode
+
+140
+00:06:38,720 --> 00:06:43,560
+significar interface humano computador
+
+141
+00:06:41,160 --> 00:06:46,319
+ou seja basicamente a forma como os
+
+142
+00:06:43,560 --> 00:06:48,000
+usuários interagiram com o sistema mas
+
+143
+00:06:46,319 --> 00:06:50,240
+pode também querer dizer interface de
+
+144
+00:06:48,000 --> 00:06:52,800
+software que significa a forma de
+
+145
+00:06:50,240 --> 00:06:57,800
+comunicação lógica entre módulos de
+
+146
+00:06:52,800 --> 00:06:57,800
+software ou softwares integrados
+
+147
+00:06:58,520 --> 00:07:02,240
+eh quando eu me refiro a módulos de
+
+148
+00:07:00,560 --> 00:07:04,599
+software quer dizer módulos do mesmo
+
+149
+00:07:02,240 --> 00:07:06,479
+sistema interface também pode querer
+
+150
+00:07:04,599 --> 00:07:08,680
+dizer interface de hardware a
+
+151
+00:07:06,479 --> 00:07:12,400
+comunicação física entre elementos de
+
+152
+00:07:08,680 --> 00:07:16,280
+hardware e pode inclusive querer dizer
+
+153
+00:07:12,400 --> 00:07:18,680
+um tipo de de classe na orientação
+
+154
+00:07:16,280 --> 00:07:20,759
+objetos em algumas linguagens então ele
+
+155
+00:07:18,680 --> 00:07:22,680
+é um termo um pouco genérico mas aqui
+
+156
+00:07:20,759 --> 00:07:26,520
+nós estamos nos referindo principalmente
+
+157
+00:07:22,680 --> 00:07:29,680
+à interface humano computador
+
+158
+00:07:26,520 --> 00:07:33,080
+Ahã então investir nessa interface é
+
+159
+00:07:29,680 --> 00:07:35,199
+muito importante porque isso implica
+
+160
+00:07:33,080 --> 00:07:38,400
+fortemente em um produto que irá
+
+161
+00:07:35,199 --> 00:07:41,759
+satisfazer o usuário ou não
+
+162
+00:07:38,400 --> 00:07:44,879
+Ah então se se for dedicado
+
+163
+00:07:41,759 --> 00:07:47,159
+ã um tempo razoável para produzir uma
+
+164
+00:07:44,879 --> 00:07:49,599
+interface adequada a probabilidade que o
+
+165
+00:07:47,159 --> 00:07:51,400
+produto seja aceito que satisfaça o
+
+166
+00:07:49,599 --> 00:07:55,159
+usuário final é bem
+
+167
+00:07:51,400 --> 00:07:57,960
+maior então uma interface com o usuário
+
+168
+00:07:55,159 --> 00:08:01,440
+pode ser definida como qualquer coisa
+
+169
+00:07:57,960 --> 00:08:04,039
+que o usuário vê quando utiliza a
+
+170
+00:08:01,440 --> 00:08:06,639
+aplicação Então nesse sentido a
+
+171
+00:08:04,039 --> 00:08:09,520
+usabilidade Ou seja a facilidade de uso
+
+172
+00:08:06,639 --> 00:08:11,319
+a facilidade com que o usuário consegue
+
+173
+00:08:09,520 --> 00:08:13,159
+interagir com o sistema consegue
+
+174
+00:08:11,319 --> 00:08:16,240
+entender intuitivamente como ele
+
+175
+00:08:13,159 --> 00:08:18,199
+funciona é um requisito não funcional
+
+176
+00:08:16,240 --> 00:08:19,680
+muito importante Lembrando que existem
+
+177
+00:08:18,199 --> 00:08:21,879
+requisitos funcionais e requisitos não
+
+178
+00:08:19,680 --> 00:08:23,960
+funcionais um requisito não um requisito
+
+179
+00:08:21,879 --> 00:08:26,240
+funcional H se refere a uma
+
+180
+00:08:23,960 --> 00:08:28,199
+funcionalidade a uma função uma tarefa
+
+181
+00:08:26,240 --> 00:08:30,560
+um serviço que o sistema deve oferecer
+
+182
+00:08:28,199 --> 00:08:32,200
+enquanto que requisito não funcional el
+
+183
+00:08:30,560 --> 00:08:34,519
+se refere a uma característica mais
+
+184
+00:08:32,200 --> 00:08:36,360
+Geral do sistema como por exemplo a
+
+185
+00:08:34,519 --> 00:08:38,120
+usabilidade que deve ser uma
+
+186
+00:08:36,360 --> 00:08:39,519
+característica que todo que o sistema
+
+187
+00:08:38,120 --> 00:08:42,320
+como um todo deve
+
+188
+00:08:39,519 --> 00:08:45,080
+atender bom
+
+189
+00:08:42,320 --> 00:08:47,680
+ah bom então o usuário ele deve
+
+190
+00:08:45,080 --> 00:08:49,839
+compreender como o produto funciona aqui
+
+191
+00:08:47,680 --> 00:08:53,000
+se colocou uma uma figurinha não me faça
+
+192
+00:08:49,839 --> 00:08:54,720
+pensar eh isso reflete o que eu estava
+
+193
+00:08:53,000 --> 00:08:56,720
+dizendo anteriormente as pessoas não
+
+194
+00:08:54,720 --> 00:08:59,040
+gostam de aprender coisas
+
+195
+00:08:56,720 --> 00:09:00,079
+novas pelo menos uma parcela importante
+
+196
+00:08:59,040 --> 00:09:02,200
+dela
+
+197
+00:09:00,079 --> 00:09:04,440
+a não ser quando seja da área de
+
+198
+00:09:02,200 --> 00:09:06,839
+realmente interesse dela caso contrário
+
+199
+00:09:04,440 --> 00:09:09,160
+elas não têm interesse em aprender algo
+
+200
+00:09:06,839 --> 00:09:12,640
+novo não gosta de fazer um esforço
+
+201
+00:09:09,160 --> 00:09:14,440
+aprender é um esforço físico e às vezes
+
+202
+00:09:12,640 --> 00:09:18,519
+muito
+
+203
+00:09:14,440 --> 00:09:21,600
+grande então elas não gostam de ter que
+
+204
+00:09:18,519 --> 00:09:22,959
+se esforçar muito por isso o produto ele
+
+205
+00:09:21,600 --> 00:09:25,320
+precisa oferecer um aprendizado
+
+206
+00:09:22,959 --> 00:09:28,320
+intuitivo e ele precisa ser fácil de
+
+207
+00:09:25,320 --> 00:09:30,240
+usar esses aspectos precisam
+
+208
+00:09:28,320 --> 00:09:32,320
+Obrigatoriamente ser considerados
+
+209
+00:09:30,240 --> 00:09:34,800
+durante o desenvolvimento do produto por
+
+210
+00:09:32,320 --> 00:09:37,440
+Como já foi dito eles podem implicar no
+
+211
+00:09:34,800 --> 00:09:40,720
+fracasso ou no sucesso do produto na
+
+212
+00:09:37,440 --> 00:09:43,040
+aceitação ou não aceitação do
+
+213
+00:09:40,720 --> 00:09:46,399
+produto Então nós vamos falar sobre a
+
+214
+00:09:43,040 --> 00:09:49,320
+técnica de análise de interfaces então
+
+215
+00:09:46,399 --> 00:09:51,920
+Eh nessa técnica os requisitos eles são
+
+216
+00:09:49,320 --> 00:09:55,160
+definidos a partir das interfaces entre
+
+217
+00:09:51,920 --> 00:09:56,959
+os usuários e o produto e também entre
+
+218
+00:09:55,160 --> 00:09:58,800
+outros elementos de software hardware
+
+219
+00:09:56,959 --> 00:10:00,760
+entre o produto e outros softwares e
+
+220
+00:09:58,800 --> 00:10:02,320
+entre o produto e outros hardwares
+
+221
+00:10:00,760 --> 00:10:04,360
+eventualmente
+
+222
+00:10:02,320 --> 00:10:08,320
+pode ocorrer
+
+223
+00:10:04,360 --> 00:10:09,959
+também então H muitas vezes essa técnica
+
+224
+00:10:08,320 --> 00:10:12,480
+trabalha em conjunto com a técnica de
+
+225
+00:10:09,959 --> 00:10:14,440
+prototipação e às vezes se confunde um
+
+226
+00:10:12,480 --> 00:10:17,240
+pouco com ela
+
+227
+00:10:14,440 --> 00:10:19,720
+Ah e essa técnica análise de interface
+
+228
+00:10:17,240 --> 00:10:21,959
+também pode ser aplicada na compreensão
+
+229
+00:10:19,720 --> 00:10:24,399
+de sistemas antigos sistemas legados
+
+230
+00:10:21,959 --> 00:10:26,720
+sistemas que estão na empresa já há um
+
+231
+00:10:24,399 --> 00:10:28,279
+certo tempo e que muitas vezes a equipe
+
+232
+00:10:26,720 --> 00:10:30,120
+que desenvolveu já não trabalha mais na
+
+233
+00:10:28,279 --> 00:10:32,440
+empresa
+
+234
+00:10:30,120 --> 00:10:34,519
+então A análise de interface pode ser
+
+235
+00:10:32,440 --> 00:10:37,279
+aplicada e na compressão dos sistemas
+
+236
+00:10:34,519 --> 00:10:38,880
+antigos para se produzir novas versões
+
+237
+00:10:37,279 --> 00:10:42,399
+desses sistemas ou mesmo para
+
+238
+00:10:38,880 --> 00:10:42,399
+substituí-las por softwares
+
+239
+00:10:42,720 --> 00:10:48,120
+novos as interfaces como eu já havia
+
+240
+00:10:45,920 --> 00:10:53,000
+falado elas podem incluir interfac com
+
+241
+00:10:48,120 --> 00:10:56,160
+usuário ou seja user interfaces ou ui ah
+
+242
+00:10:53,000 --> 00:10:58,800
+interfaces externas que são pontos de
+
+243
+00:10:56,160 --> 00:11:01,959
+comunicação entre o software com outro
+
+244
+00:10:58,800 --> 00:11:04,160
+software ou com dispositivos de hardware
+
+245
+00:11:01,959 --> 00:11:07,279
+e que descrevem como essas conexões
+
+246
+00:11:04,160 --> 00:11:11,240
+serão estabelecidas por meio de mídia
+
+247
+00:11:07,279 --> 00:11:13,920
+protocolos formatos e níveis de
+
+248
+00:11:11,240 --> 00:11:17,639
+compatibilidade
+
+249
+00:11:13,920 --> 00:11:20,240
+Ah bom então Eh estabelecer requisitos
+
+250
+00:11:17,639 --> 00:11:22,800
+relacionados às fronteiras do sistema
+
+251
+00:11:20,240 --> 00:11:24,880
+permitem muitas vezes ajudam a
+
+252
+00:11:22,800 --> 00:11:27,560
+compreender os requisitos necessários
+
+253
+00:11:24,880 --> 00:11:30,160
+das partes interessadas e também avidar
+
+254
+00:11:27,560 --> 00:11:33,279
+os requisitos com estas partes uma vez
+
+255
+00:11:30,160 --> 00:11:36,240
+que apresentando a propostas de
+
+256
+00:11:33,279 --> 00:11:38,360
+interface eh se pode confirmar com as
+
+257
+00:11:36,240 --> 00:11:40,399
+partes interessadas se a equipe está
+
+258
+00:11:38,360 --> 00:11:43,360
+entendendo o que elas
+
+259
+00:11:40,399 --> 00:11:46,480
+desejam e a análise interfaces também
+
+260
+00:11:43,360 --> 00:11:49,920
+ajuda a garantir que haja uma
+
+261
+00:11:46,480 --> 00:11:52,760
+interoperabilidade adequada ou seja
+
+262
+00:11:49,920 --> 00:11:55,279
+interoperabilidade deve ocorrer quando
+
+263
+00:11:52,760 --> 00:11:58,839
+existem vários softwares que precisam
+
+264
+00:11:55,279 --> 00:12:01,560
+trabalhar em conjunto E a análise
+
+265
+00:11:58,839 --> 00:12:06,200
+interface também ajuda a garantir a
+
+266
+00:12:01,560 --> 00:12:06,200
+usabilidade adequada para os
+
+267
+00:12:07,440 --> 00:12:13,279
+usuários Então essa técnica ela possui
+
+268
+00:12:10,880 --> 00:12:16,199
+uma certa intersecção entre as fases de
+
+269
+00:12:13,279 --> 00:12:17,720
+elicitação e análise de requisitos ela é
+
+270
+00:12:16,199 --> 00:12:21,240
+considerada
+
+271
+00:12:17,720 --> 00:12:23,920
+uma técnica de licitação mas ela
+
+272
+00:12:21,240 --> 00:12:27,000
+trabalha bastante também com a fase de
+
+273
+00:12:23,920 --> 00:12:28,560
+análise requisitos na verdade a análise
+
+274
+00:12:27,000 --> 00:12:30,560
+requisitos ela também pode produzir
+
+275
+00:12:28,560 --> 00:12:32,279
+novos
+
+276
+00:12:30,560 --> 00:12:36,399
+então
+
+277
+00:12:32,279 --> 00:12:38,800
+ah por que ela é uma intersecção porque
+
+278
+00:12:36,399 --> 00:12:40,760
+muitas vezes é preciso que haja uma
+
+279
+00:12:38,800 --> 00:12:43,480
+elicitação inicial para que se possam
+
+280
+00:12:40,760 --> 00:12:47,480
+elaborar as interfaces e as interfaces
+
+281
+00:12:43,480 --> 00:12:49,959
+elas são o resultado daqu de uma análise
+
+282
+00:12:47,480 --> 00:12:52,600
+de requisitos Inicial então houve uma
+
+283
+00:12:49,959 --> 00:12:55,079
+elicitação se produziu uma análise e se
+
+284
+00:12:52,600 --> 00:12:56,639
+faz uma proposta de interface como eu
+
+285
+00:12:55,079 --> 00:13:00,360
+falei isso pode se confundir um pouco
+
+286
+00:12:56,639 --> 00:13:02,079
+com prototipação é uma forma de validar
+
+287
+00:13:00,360 --> 00:13:04,880
+os requisitos que foram entendidos com
+
+288
+00:13:02,079 --> 00:13:04,880
+os usuários
+
+289
+00:13:05,720 --> 00:13:10,399
+ah análise de interfaces ela não é muito
+
+290
+00:13:08,639 --> 00:13:12,959
+diferente da análise de documentos que
+
+291
+00:13:10,399 --> 00:13:15,880
+já foi estudada anteriormente mas ela se
+
+292
+00:13:12,959 --> 00:13:17,720
+concentra em três itens primeiro
+
+293
+00:13:15,880 --> 00:13:21,360
+identificar quais serão os os
+
+294
+00:13:17,720 --> 00:13:24,720
+dispositivos de interação e como deverá
+
+295
+00:13:21,360 --> 00:13:27,480
+ser a interação com os usuários isso
+
+296
+00:13:24,720 --> 00:13:30,360
+deverá ser consolidado pela prototipação
+
+297
+00:13:27,480 --> 00:13:32,199
+que nós vamos estudar da daqui a
+
+298
+00:13:30,360 --> 00:13:35,720
+pouco dois
+
+299
+00:13:32,199 --> 00:13:40,320
+Ah ela também é útil para identificar
+
+300
+00:13:35,720 --> 00:13:43,160
+possíveis sistemas integrados softwares
+
+301
+00:13:40,320 --> 00:13:45,079
+ou que interagem com o meu com o meu
+
+302
+00:13:43,160 --> 00:13:47,959
+produto de alguma maneira que troca
+
+303
+00:13:45,079 --> 00:13:50,279
+informações ou compartilhem serviços se
+
+304
+00:13:47,959 --> 00:13:52,800
+houver se existir esse tipo de software
+
+305
+00:13:50,279 --> 00:13:55,360
+Então deve se determinar como se dará a
+
+306
+00:13:52,800 --> 00:13:57,639
+comunicação Entre esses softwares
+
+307
+00:13:55,360 --> 00:14:00,639
+integrados e o sistema que está so
+
+308
+00:13:57,639 --> 00:14:00,639
+desenvolvimento
+
+309
+00:14:01,480 --> 00:14:06,399
+e três identificar quais serão as os
+
+310
+00:14:04,720 --> 00:14:08,399
+possíveis dispositivos de hardware que
+
+311
+00:14:06,399 --> 00:14:11,440
+estarão conectados ao meu software que o
+
+312
+00:14:08,399 --> 00:14:13,360
+meu software precisará interagir sem o
+
+313
+00:14:11,440 --> 00:14:16,120
+auxílio do sistema operacional ou por
+
+314
+00:14:13,360 --> 00:14:17,920
+meio dele eventualmente e deve-se
+
+315
+00:14:16,120 --> 00:14:22,360
+determinar como ocorrerá a comunicação
+
+316
+00:14:17,920 --> 00:14:22,360
+entre entre esses dispositivos e o
+
+317
+00:14:23,240 --> 00:14:27,399
+produto Vamos falar agora sobre processo
+
+318
+00:14:25,720 --> 00:14:30,800
+de análise
+
+319
+00:14:27,399 --> 00:14:33,199
+requisitos então eh ele possui três
+
+320
+00:14:30,800 --> 00:14:35,720
+fases principais preparação
+
+321
+00:14:33,199 --> 00:14:37,560
+identificação de interfaces e definição
+
+322
+00:14:35,720 --> 00:14:40,519
+de
+
+323
+00:14:37,560 --> 00:14:43,440
+detalhes na preparação toda a
+
+324
+00:14:40,519 --> 00:14:46,880
+documentação ela é revisada O objetivo
+
+325
+00:14:43,440 --> 00:14:50,560
+dessa dessa revisão é identificar os
+
+326
+00:14:46,880 --> 00:14:53,759
+agentes externos Ou seja todos os
+
+327
+00:14:50,560 --> 00:14:57,199
+agentes principalmente usuários que irão
+
+328
+00:14:53,759 --> 00:15:00,639
+interagir com o sistema de alguma
+
+329
+00:14:57,199 --> 00:15:02,959
+maneira na na fase de identificação de
+
+330
+00:15:00,639 --> 00:15:06,440
+interfaces para cada agente interno que
+
+331
+00:15:02,959 --> 00:15:09,519
+foi identificado É necessário analisar
+
+332
+00:15:06,440 --> 00:15:12,040
+as interfaces possíveis com o sistema
+
+333
+00:15:09,519 --> 00:15:14,880
+descrever o propósito daquela
+
+334
+00:15:12,040 --> 00:15:16,759
+interface indicar se a interface é uma
+
+335
+00:15:14,880 --> 00:15:18,920
+interface com usuário uma interface
+
+336
+00:15:16,759 --> 00:15:21,399
+humano computador uma interface com
+
+337
+00:15:18,920 --> 00:15:24,040
+softwares externos ou uma interface com
+
+338
+00:15:21,399 --> 00:15:24,040
+dispositivos de
+
+339
+00:15:24,199 --> 00:15:29,600
+hardware e na fase de definição de
+
+340
+00:15:26,839 --> 00:15:31,880
+detalhes quando se tratar de interface
+
+341
+00:15:29,600 --> 00:15:35,199
+com usuário Então deve se aplicar a
+
+342
+00:15:31,880 --> 00:15:38,000
+técnica de prototipação com objetivo de
+
+343
+00:15:35,199 --> 00:15:41,480
+estabelecer Como vai ser a interação
+
+344
+00:15:38,000 --> 00:15:41,480
+entre os usuários e o
+
+345
+00:15:41,759 --> 00:15:47,759
+software já quando se tratar de
+
+346
+00:15:44,600 --> 00:15:50,120
+interfaces de software e ou
+
+347
+00:15:47,759 --> 00:15:52,959
+hardware então é preciso definir os
+
+348
+00:15:50,120 --> 00:15:55,639
+protocolos de comunicação como vão ser
+
+349
+00:15:52,959 --> 00:15:57,079
+entradas e saídas válidas e todas as
+
+350
+00:15:55,639 --> 00:16:01,720
+possíveis regras e validações
+
+351
+00:15:57,079 --> 00:16:01,720
+necessárias a esse tipo de
+
+352
+00:16:03,519 --> 00:16:08,600
+comunicação agora vamos falar sobre
+
+353
+00:16:05,720 --> 00:16:10,920
+prototipação muitas vezes não é possível
+
+354
+00:16:08,600 --> 00:16:13,959
+descobrir todos os requisitos
+
+355
+00:16:10,920 --> 00:16:17,279
+h durante as primeiras
+
+356
+00:16:13,959 --> 00:16:21,600
+elicita então eh a técnica de
+
+357
+00:16:17,279 --> 00:16:23,399
+prototipação ela tenta produzir e
+
+358
+00:16:21,600 --> 00:16:26,319
+apresentar protótipos das partes
+
+359
+00:16:23,399 --> 00:16:28,120
+interessadas com objetivo de demonstrar
+
+360
+00:16:26,319 --> 00:16:29,959
+como os requisitos que foram elicitados
+
+361
+00:16:28,120 --> 00:16:32,839
+inicialmente foram
+
+362
+00:16:29,959 --> 00:16:36,040
+interpretados para validar a
+
+363
+00:16:32,839 --> 00:16:37,600
+interpretação dos requisitos e também
+
+364
+00:16:36,040 --> 00:16:39,720
+eventualmente para produzir novos
+
+365
+00:16:37,600 --> 00:16:41,440
+requisitos É frequente que durante a
+
+366
+00:16:39,720 --> 00:16:43,600
+prototipação durante a apresentação de
+
+367
+00:16:41,440 --> 00:16:45,959
+protótipos novos requisitos surjam novas
+
+368
+00:16:43,600 --> 00:16:48,959
+ideias
+
+369
+00:16:45,959 --> 00:16:51,360
+surjam então apresentar protótipos às
+
+370
+00:16:48,959 --> 00:16:54,480
+partes interessadas é uma forma de
+
+371
+00:16:51,360 --> 00:16:56,720
+facilitar a comunicação com elas eh Como
+
+372
+00:16:54,480 --> 00:16:59,399
+já dizia um chinês uma imagem vale mais
+
+373
+00:16:56,720 --> 00:17:02,079
+do que 1000 palavras
+
+374
+00:16:59,399 --> 00:17:04,439
+então a apresentação visual de como se
+
+375
+00:17:02,079 --> 00:17:06,679
+pretende que seja o comportamento do
+
+376
+00:17:04,439 --> 00:17:09,319
+software ajuda muito
+
+377
+00:17:06,679 --> 00:17:10,959
+a estabelecer comunicação com as partes
+
+378
+00:17:09,319 --> 00:17:13,559
+interessadas ajuda muito a que elas
+
+379
+00:17:10,959 --> 00:17:14,480
+entendam como a equipe compreendeu as
+
+380
+00:17:13,559 --> 00:17:16,520
+ideias
+
+381
+00:17:14,480 --> 00:17:19,079
+dela
+
+382
+00:17:16,520 --> 00:17:23,799
+então a partir
+
+383
+00:17:19,079 --> 00:17:28,480
+dessa dessa comunicação é possível
+
+384
+00:17:23,799 --> 00:17:28,480
+esclarecer possíveis Mal entendidos
+
+385
+00:17:29,200 --> 00:17:35,000
+que modificações sejam sugeridas e que
+
+386
+00:17:31,640 --> 00:17:35,000
+novos requisitos sejam
+
+387
+00:17:35,880 --> 00:17:41,320
+concebidos então a prototipação na
+
+388
+00:17:38,679 --> 00:17:45,000
+verdade ela mescla características de
+
+389
+00:17:41,320 --> 00:17:47,520
+todas as fases de G requisitos por quê
+
+390
+00:17:45,000 --> 00:17:50,400
+Porque protótipos eles são são resultado
+
+391
+00:17:47,520 --> 00:17:52,160
+de uma análise requisitos ainda que uma
+
+392
+00:17:50,400 --> 00:17:55,080
+análise requisitos
+
+393
+00:17:52,160 --> 00:17:57,039
+Inicial e que é produzida obviamente a
+
+394
+00:17:55,080 --> 00:17:59,320
+partir de requisitos elicitados
+
+395
+00:17:57,039 --> 00:18:02,720
+anteriormente
+
+396
+00:17:59,320 --> 00:18:05,000
+todavia Como já foi dito protótipos eles
+
+397
+00:18:02,720 --> 00:18:08,440
+permitem que novos requisitos sejam
+
+398
+00:18:05,000 --> 00:18:10,760
+produzidos Então nesse nesse momento a
+
+399
+00:18:08,440 --> 00:18:12,919
+prototipação também age como uma técnica
+
+400
+00:18:10,760 --> 00:18:12,919
+de
+
+401
+00:18:13,799 --> 00:18:18,039
+licitação produzir protótipos também é
+
+402
+00:18:16,080 --> 00:18:20,360
+uma maneira de especificar de documentar
+
+403
+00:18:18,039 --> 00:18:23,000
+os requisitos que foram elicitados e
+
+404
+00:18:20,360 --> 00:18:24,919
+analisados e uma vez que os protótipos
+
+405
+00:18:23,000 --> 00:18:27,039
+eles permitem validar requisitos com as
+
+406
+00:18:24,919 --> 00:18:28,799
+partes interessadas Eles já se
+
+407
+00:18:27,039 --> 00:18:29,880
+caracterizam como uma técnica de
+
+408
+00:18:28,799 --> 00:18:33,720
+validação de
+
+409
+00:18:29,880 --> 00:18:36,440
+requisitos então eles permitem
+
+410
+00:18:33,720 --> 00:18:39,200
+eh validar os requisitos a partir da
+
+411
+00:18:36,440 --> 00:18:42,280
+demonstração dos protótipos produzidos e
+
+412
+00:18:39,200 --> 00:18:47,120
+da explicação de qual será o
+
+413
+00:18:42,280 --> 00:18:47,120
+comportamento eh pretendido para esses
+
+414
+00:18:47,480 --> 00:18:53,039
+requisitos então a prototipação
+
+415
+00:18:50,360 --> 00:18:55,320
+basicamente envolve todas as quatro
+
+416
+00:18:53,039 --> 00:18:57,120
+fases principais da Eng da engenharia de
+
+417
+00:18:55,320 --> 00:19:00,600
+quisitos em maior ou menor
+
+418
+00:18:57,120 --> 00:19:04,000
+grau bom ainda falando sobre protótipos
+
+419
+00:19:00,600 --> 00:19:06,799
+um protótipo ele pode ser simplesmente
+
+420
+00:19:04,000 --> 00:19:08,039
+uma proposta geral uma proposta inicial
+
+421
+00:19:06,799 --> 00:19:12,559
+de
+
+422
+00:19:08,039 --> 00:19:15,240
+interface que vai demonstrar como será a
+
+423
+00:19:12,559 --> 00:19:17,559
+aparência pretendida das Telas e
+
+424
+00:19:15,240 --> 00:19:19,840
+formulários para as partes
+
+425
+00:19:17,559 --> 00:19:21,640
+interessadas ilustrando como se pretende
+
+426
+00:19:19,840 --> 00:19:23,520
+que os dados sejam inseridos como as
+
+427
+00:19:21,640 --> 00:19:26,280
+informações serão transformadas e
+
+428
+00:19:23,520 --> 00:19:29,720
+produzidas e contendo alguns exemplos
+
+429
+00:19:26,280 --> 00:19:29,720
+com dados fictícios
+
+430
+00:19:31,640 --> 00:19:36,760
+os protótipos eles apresentam algumas
+
+431
+00:19:34,240 --> 00:19:39,120
+vantagens uma delas ele que é que eles
+
+432
+00:19:36,760 --> 00:19:42,480
+podem produzir muita informação
+
+433
+00:19:39,120 --> 00:19:43,679
+detalhada de maneira rápida e
+
+434
+00:19:42,480 --> 00:19:46,080
+relativamente
+
+435
+00:19:43,679 --> 00:19:48,280
+barata isso é obtido por meio dos
+
+436
+00:19:46,080 --> 00:19:50,360
+pareceres que as partes interessadas
+
+437
+00:19:48,280 --> 00:19:51,679
+produzem quando os protótipos são
+
+438
+00:19:50,360 --> 00:19:55,120
+apresentados a
+
+439
+00:19:51,679 --> 00:19:56,960
+elas Ah esses pareceres podem ser
+
+440
+00:19:55,120 --> 00:19:59,840
+produzidos por escrito ou podem ser
+
+441
+00:19:56,960 --> 00:20:01,799
+simplesmente ã falados pelas partes
+
+442
+00:19:59,840 --> 00:20:04,039
+interessadas muitas vezes é interessante
+
+443
+00:20:01,799 --> 00:20:06,360
+gravar as reuniões em que os protótipos
+
+444
+00:20:04,039 --> 00:20:09,640
+são apresentados desde que as partes
+
+445
+00:20:06,360 --> 00:20:12,360
+interessadas concordem em ser gravadas
+
+446
+00:20:09,640 --> 00:20:14,320
+obviamente A prototipação então ela
+
+447
+00:20:12,360 --> 00:20:16,240
+permite Como já foi falado uma uma
+
+448
+00:20:14,320 --> 00:20:18,679
+participação e uma comunicação maior das
+
+449
+00:20:16,240 --> 00:20:21,799
+partes interessadas e permite que as
+
+450
+00:20:18,679 --> 00:20:25,200
+partes interessadas exponham o que
+
+451
+00:20:21,799 --> 00:20:28,000
+gostaram o que não gostaram O que foi
+
+452
+00:20:25,200 --> 00:20:30,960
+mal compreendido eventualmente foi mal
+
+453
+00:20:28,000 --> 00:20:33,600
+compreendido e o que não foi
+
+454
+00:20:30,960 --> 00:20:36,360
+mencionado muitas vezes na Como já foi
+
+455
+00:20:33,600 --> 00:20:38,799
+falado nas licitações iniciais
+
+456
+00:20:36,360 --> 00:20:41,720
+eh algumas informações podem ser
+
+457
+00:20:38,799 --> 00:20:44,640
+esquecidas então durante a prototipação
+
+458
+00:20:41,720 --> 00:20:47,080
+as partes interessadas podem se lembrar
+
+459
+00:20:44,640 --> 00:20:49,840
+de mencionar certas informações que
+
+460
+00:20:47,080 --> 00:20:52,039
+haviam esquecido não haviam julgado
+
+461
+00:20:49,840 --> 00:20:55,440
+necessário na
+
+462
+00:20:52,039 --> 00:20:57,600
+época mas que perceberam a importância
+
+463
+00:20:55,440 --> 00:21:00,600
+no momento que o protótipo
+
+464
+00:20:57,600 --> 00:21:00,600
+apresentado
+
+465
+00:21:01,000 --> 00:21:06,919
+ah os protótipos também airiam as partes
+
+466
+00:21:04,039 --> 00:21:08,760
+interessadas a expressar melhor o que
+
+467
+00:21:06,919 --> 00:21:11,559
+elas realmente querem que o produto
+
+468
+00:21:08,760 --> 00:21:14,760
+produto faça os protótipos ajudam elas a
+
+469
+00:21:11,559 --> 00:21:17,159
+ter ideias a conceberem melhor a suas
+
+470
+00:21:14,760 --> 00:21:19,440
+necessidades expressarem melhor as suas
+
+471
+00:21:17,159 --> 00:21:21,559
+necessidades também ajuda elas a
+
+472
+00:21:19,440 --> 00:21:24,480
+produzir novas ideias
+
+473
+00:21:21,559 --> 00:21:26,880
+a avidar a aparência e o comportamento
+
+474
+00:21:24,480 --> 00:21:29,200
+software com
+
+475
+00:21:26,880 --> 00:21:31,960
+usuários e também
+
+476
+00:21:29,200 --> 00:21:35,600
+para identificar problemas de interação
+
+477
+00:21:31,960 --> 00:21:35,600
+ou problemas na realização de
+
+478
+00:21:35,720 --> 00:21:40,520
+tarefas então após a apresentação de um
+
+479
+00:21:38,400 --> 00:21:43,559
+protótipo as partes interessadas elas
+
+480
+00:21:40,520 --> 00:21:45,799
+devem produzir pareceres sobre protótipo
+
+481
+00:21:43,559 --> 00:21:47,679
+destacando os pontos positivos e os
+
+482
+00:21:45,799 --> 00:21:51,360
+pontos negativos que podem
+
+483
+00:21:47,679 --> 00:21:54,400
+incluir falhas de compreensão por parte
+
+484
+00:21:51,360 --> 00:21:59,000
+da equipe sugestões de melhorias e
+
+485
+00:21:54,400 --> 00:21:59,000
+eventualmente possível novos requisitos
+
+486
+00:21:59,520 --> 00:22:04,200
+eh então a prototipação é muito útil
+
+487
+00:22:02,720 --> 00:22:05,960
+para o desenvolvimento de aplicações
+
+488
+00:22:04,200 --> 00:22:09,240
+novas
+
+489
+00:22:05,960 --> 00:22:10,480
+eh principalmente Sobretudo com
+
+490
+00:22:09,240 --> 00:22:12,919
+referência ao desenvolvimento de
+
+491
+00:22:10,480 --> 00:22:15,799
+interface humano
+
+492
+00:22:12,919 --> 00:22:17,480
+computador porém os protótipos eles
+
+493
+00:22:15,799 --> 00:22:19,600
+precisam ser utilizados em conjunto com
+
+494
+00:22:17,480 --> 00:22:22,320
+outras técnicas de licitação na verdade
+
+495
+00:22:19,600 --> 00:22:23,960
+O protótipo é uma técnica secundária de
+
+496
+00:22:22,320 --> 00:22:26,000
+licitação uma vez que eles são
+
+497
+00:22:23,960 --> 00:22:29,520
+resultados de técnicas de licitação
+
+498
+00:22:26,000 --> 00:22:31,960
+iniciais e na verdade os protótipos são
+
+499
+00:22:29,520 --> 00:22:33,840
+frequentemente utilizados durante a fase
+
+500
+00:22:31,960 --> 00:22:35,440
+de análise de requisitos quando os
+
+501
+00:22:33,840 --> 00:22:37,120
+requisitos estão tentando quando a
+
+502
+00:22:35,440 --> 00:22:39,320
+quando a equipe está tentando verificar
+
+503
+00:22:37,120 --> 00:22:41,159
+se realmente compreendeu os compreender
+
+504
+00:22:39,320 --> 00:22:42,600
+os requisitos que foram el citados
+
+505
+00:22:41,159 --> 00:22:45,360
+anteriormente como eu falei a
+
+506
+00:22:42,600 --> 00:22:47,679
+prototipação combina eh pode ser
+
+507
+00:22:45,360 --> 00:22:50,320
+utilizada pelas quatro fases da
+
+508
+00:22:47,679 --> 00:22:50,320
+engenharia de
+
+509
+00:22:50,720 --> 00:22:56,039
+requisitos agora é necessário sempre
+
+510
+00:22:54,360 --> 00:22:57,919
+ficar muito claro para as partes
+
+511
+00:22:56,039 --> 00:23:01,320
+interessadas que o protótipo é apenas
+
+512
+00:22:57,919 --> 00:23:03,440
+isso protótipo uma uma proposta Inicial
+
+513
+00:23:01,320 --> 00:23:05,159
+ainda passível de falhas que está sendo
+
+514
+00:23:03,440 --> 00:23:08,360
+apresentada para validar o que foi
+
+515
+00:23:05,159 --> 00:23:10,279
+entendido e que Muito provavelmente se
+
+516
+00:23:08,360 --> 00:23:13,400
+espera que ela sofra muitas modificações
+
+517
+00:23:10,279 --> 00:23:15,720
+Além disso deve-se deixar bem claro Logo
+
+518
+00:23:13,400 --> 00:23:17,960
+no início que a que um protótipo pode
+
+519
+00:23:15,720 --> 00:23:20,400
+não passar de uma maquete simples de
+
+520
+00:23:17,960 --> 00:23:23,000
+como o software será como se pretende
+
+521
+00:23:20,400 --> 00:23:25,520
+que o software seja
+
+522
+00:23:23,000 --> 00:23:28,520
+Ah e que esse protótipo ele apresenta
+
+523
+00:23:25,520 --> 00:23:30,600
+dados fictícios não dados reais sem
+
+524
+00:23:28,520 --> 00:23:32,360
+Compromisso nenhum com a exatidão isso é
+
+525
+00:23:30,600 --> 00:23:34,200
+importante deixar claro Logo no início
+
+526
+00:23:32,360 --> 00:23:35,799
+para que já não cause uma má impressão
+
+527
+00:23:34,200 --> 00:23:37,760
+nas partes interessadas e alguém chegue
+
+528
+00:23:35,799 --> 00:23:39,679
+e afirme olha esse software tá todo
+
+529
+00:23:37,760 --> 00:23:41,200
+errado nunca poderia apresentar dados
+
+530
+00:23:39,679 --> 00:23:43,799
+desse tipo tem que chegar e deixar bem
+
+531
+00:23:41,200 --> 00:23:45,799
+claro são Dados fictícios eles não são
+
+532
+00:23:43,799 --> 00:23:49,520
+Dados
+
+533
+00:23:45,799 --> 00:23:52,520
+reais um protótipo ele pode ser de baixa
+
+534
+00:23:49,520 --> 00:23:54,679
+fidelidade ou de Alta alta fidelidade
+
+535
+00:23:52,520 --> 00:23:57,159
+vamos falar um pouquinho sobre cada um
+
+536
+00:23:54,679 --> 00:23:59,080
+deles então protótipos de baixa
+
+537
+00:23:57,159 --> 00:24:01,960
+fidelidade são são desenvolvidos com
+
+538
+00:23:59,080 --> 00:24:04,039
+ferramentas simples cujo propósito é
+
+539
+00:24:01,960 --> 00:24:06,720
+deixar bem claro que são realmente
+
+540
+00:24:04,039 --> 00:24:09,440
+protótipos algumas ferramentas fazem
+
+541
+00:24:06,720 --> 00:24:11,240
+protótipos com baixa qualidade de forma
+
+542
+00:24:09,440 --> 00:24:13,320
+proposital para deixar claro que eles
+
+543
+00:24:11,240 --> 00:24:15,840
+não passam de
+
+544
+00:24:13,320 --> 00:24:18,039
+maquetes esses protótipos eles se
+
+545
+00:24:15,840 --> 00:24:21,039
+concentram nas ideias mais fundamentais
+
+546
+00:24:18,039 --> 00:24:23,600
+do desenho como o conteúdo que a
+
+547
+00:24:21,039 --> 00:24:26,799
+interface irá conter o posicionamento
+
+548
+00:24:23,600 --> 00:24:30,159
+dos elementos da interface a forma da
+
+549
+00:24:26,799 --> 00:24:32,720
+interface que cores ela serão utilizadas
+
+550
+00:24:30,159 --> 00:24:35,559
+quando apresentam cores e de que forma
+
+551
+00:24:32,720 --> 00:24:37,960
+vai ser estrutura de
+
+552
+00:24:35,559 --> 00:24:40,919
+navegação os protótipos de baixa
+
+553
+00:24:37,960 --> 00:24:42,799
+fidelidade eles são descartáveis são
+
+554
+00:24:40,919 --> 00:24:44,679
+construídos rapidamente e descartados
+
+555
+00:24:42,799 --> 00:24:46,720
+rapidamente seu objetivo principal é
+
+556
+00:24:44,679 --> 00:24:49,200
+validar requisitos com as partes
+
+557
+00:24:46,720 --> 00:24:52,039
+interessadas eles são usados no processo
+
+558
+00:24:49,200 --> 00:24:54,279
+de elaboração da interface
+
+559
+00:24:52,039 --> 00:24:56,200
+raramente seriam confundidos com o
+
+560
+00:24:54,279 --> 00:24:58,799
+sistema real como eu falei algumas
+
+561
+00:24:56,200 --> 00:25:00,320
+ferramentas produzem protótipos
+
+562
+00:24:58,799 --> 00:25:04,159
+propositalmente
+
+563
+00:25:00,320 --> 00:25:06,799
+eh de na forma de
+
+564
+00:25:04,159 --> 00:25:08,480
+rascunho eles costumam ser mais
+
+565
+00:25:06,799 --> 00:25:11,039
+utilizados no início da engenharia de
+
+566
+00:25:08,480 --> 00:25:15,159
+requisitos e estão mais Associados à
+
+567
+00:25:11,039 --> 00:25:17,880
+elicitação e análise inicial de
+
+568
+00:25:15,159 --> 00:25:19,799
+requisitos Aqui nós temos o exemplo de
+
+569
+00:25:17,880 --> 00:25:22,559
+protótipo do formulário de envio de
+
+570
+00:25:19,799 --> 00:25:24,720
+encomendas aqui foi utilizado balsamic
+
+571
+00:25:22,559 --> 00:25:27,480
+como você pode utilizar a interface Ela
+
+572
+00:25:24,720 --> 00:25:29,360
+é bem simples A as caixas de texto por
+
+573
+00:25:27,480 --> 00:25:31,799
+exemplo são produzidos para dar ideia
+
+574
+00:25:29,360 --> 00:25:34,960
+que foi feita a caneta notem que as
+
+575
+00:25:31,799 --> 00:25:38,080
+linhas são mais grossas não são tão
+
+576
+00:25:34,960 --> 00:25:40,720
+uniformes como ferramentas de qualidade
+
+577
+00:25:38,080 --> 00:25:43,120
+mais alta o objetivo é Deixa claro que
+
+578
+00:25:40,720 --> 00:25:45,480
+isso é um protótipo apenas uma maquete
+
+579
+00:25:43,120 --> 00:25:47,960
+apenas serve para validar a os
+
+580
+00:25:45,480 --> 00:25:50,159
+requisitos e a uma proposta inicial de
+
+581
+00:25:47,960 --> 00:25:53,080
+interface com os
+
+582
+00:25:50,159 --> 00:25:55,320
+usuários Então esse aqui esse formulário
+
+583
+00:25:53,080 --> 00:25:56,960
+apresentado ele enfoca o processo de
+
+584
+00:25:55,320 --> 00:25:59,520
+envio de encomendas onde ele tem uma
+
+585
+00:25:56,960 --> 00:26:01,960
+divisão para ser informados os dados do
+
+586
+00:25:59,520 --> 00:26:04,520
+cliente onde vai se formar o nome o
+
+587
+00:26:01,960 --> 00:26:07,919
+logrador o endereço o CP o telefone o
+
+588
+00:26:04,520 --> 00:26:10,200
+bairro a cidade o está e o país da do do
+
+589
+00:26:07,919 --> 00:26:12,120
+cliente depois nós temos uma divisão
+
+590
+00:26:10,200 --> 00:26:14,000
+para apresentar os dados de destinatário
+
+591
+00:26:12,120 --> 00:26:16,960
+com basicamente as mesmas
+
+592
+00:26:14,000 --> 00:26:18,320
+informações e depois nós temos uma uma
+
+593
+00:26:16,960 --> 00:26:20,000
+divisão para conter os dados da
+
+594
+00:26:18,320 --> 00:26:22,679
+encomenda onde vai se informar a altura
+
+595
+00:26:20,000 --> 00:26:25,000
+a largura e o peso da encomenda vai ter
+
+596
+00:26:22,679 --> 00:26:27,399
+um campo para declarar o
+
+597
+00:26:25,000 --> 00:26:28,799
+conteúdo um botão para calcular o valor
+
+598
+00:26:27,399 --> 00:26:30,480
+de encomenda
+
+599
+00:26:28,799 --> 00:26:34,360
+e um campo para apresentar o valor
+
+600
+00:26:30,480 --> 00:26:37,720
+calculado E aí se o o cliente concordar
+
+601
+00:26:34,360 --> 00:26:41,559
+com esse valor se confirma o envio da
+
+602
+00:26:37,720 --> 00:26:44,320
+encomenda aqui também tem algumas telas
+
+603
+00:26:41,559 --> 00:26:46,600
+representando as possíveis mensagens
+
+604
+00:26:44,320 --> 00:26:48,399
+dessa funcionalidade envio de encomendas
+
+605
+00:26:46,600 --> 00:26:50,880
+então Aqui nós temos uma mensagem para
+
+606
+00:26:48,399 --> 00:26:52,960
+que seja colocado a encomenda na esteira
+
+607
+00:26:50,880 --> 00:26:56,640
+para análise da embalagem ti quitação
+
+608
+00:26:52,960 --> 00:26:59,679
+envio no momento que o cliente concordar
+
+609
+00:26:56,640 --> 00:27:01,799
+que com o valor de da
+
+610
+00:26:59,679 --> 00:27:06,559
+encomenda então a encomenda será
+
+611
+00:27:01,799 --> 00:27:10,039
+analisada para determinar se ela possui
+
+612
+00:27:06,559 --> 00:27:12,679
+eh se o item é ser enviado é um item
+
+613
+00:27:10,039 --> 00:27:15,240
+aceito pela empresa se está dentro da
+
+614
+00:27:12,679 --> 00:27:18,559
+Lei também
+
+615
+00:27:15,240 --> 00:27:21,120
+H então Aqui nós temos uma mensagem de
+
+616
+00:27:18,559 --> 00:27:24,200
+situação positiva onde a encomenda foi
+
+617
+00:27:21,120 --> 00:27:27,520
+analisada embalada etiquetada e enviada
+
+618
+00:27:24,200 --> 00:27:30,520
+nós temos uma mensagem que é enviada
+
+619
+00:27:27,520 --> 00:27:32,600
+somente para o para o usuário do sistema
+
+620
+00:27:30,520 --> 00:27:35,039
+não para o cliente afirmando que o item
+
+621
+00:27:32,600 --> 00:27:38,240
+é roubado ilegal e que a que o sistema
+
+622
+00:27:35,039 --> 00:27:39,600
+da polícia foi acionado Ah e nós temos
+
+623
+00:27:38,240 --> 00:27:42,240
+uma mensagem que informa que não é
+
+624
+00:27:39,600 --> 00:27:43,840
+possível enviar encomenda porque a
+
+625
+00:27:42,240 --> 00:27:46,120
+encomenda contém Um item proibido ou
+
+626
+00:27:43,840 --> 00:27:48,200
+inválido e o pedido foi recusado então
+
+627
+00:27:46,120 --> 00:27:50,720
+como já foi falado em outras aulas eh
+
+628
+00:27:48,200 --> 00:27:53,919
+itens proibidos podem ser itens que
+
+629
+00:27:50,720 --> 00:27:56,559
+contenham líquido que contenham ã
+
+630
+00:27:53,919 --> 00:27:58,159
+elementos vivos que contenham elementos
+
+631
+00:27:56,559 --> 00:28:00,480
+frágeis
+
+632
+00:27:58,159 --> 00:28:03,679
+eh que contenham sementes esse tipo de
+
+633
+00:28:00,480 --> 00:28:05,760
+coisa então alguns exemplos de
+
+634
+00:28:03,679 --> 00:28:08,600
+protótipos para os para o processo de
+
+635
+00:28:05,760 --> 00:28:11,039
+envio de encomendas
+
+636
+00:28:08,600 --> 00:28:13,279
+ah existe os protótipos de alta
+
+637
+00:28:11,039 --> 00:28:15,399
+Fidelidade que eles são feitas com
+
+638
+00:28:13,279 --> 00:28:16,880
+ferramentas mais avançadas que
+
+639
+00:28:15,399 --> 00:28:18,799
+proporcionam uma aparência e um
+
+640
+00:28:16,880 --> 00:28:21,159
+comportamento similar similar ao sistema
+
+641
+00:28:18,799 --> 00:28:24,200
+real esse tipo de protótipo costuma ser
+
+642
+00:28:21,159 --> 00:28:26,120
+um pouco mais caro nem sempre à Existem
+
+643
+00:28:24,200 --> 00:28:27,399
+algumas algumas ferramentas de
+
+644
+00:28:26,120 --> 00:28:29,679
+desenvolvimento alguns ambientes de
+
+645
+00:28:27,399 --> 00:28:31,960
+desenvolvimento que possuem já
+
+646
+00:28:29,679 --> 00:28:34,880
+ã
+
+647
+00:28:31,960 --> 00:28:36,880
+uma uma ferramenta head que significa
+
+648
+00:28:34,880 --> 00:28:38,519
+rap application development
+
+649
+00:28:36,880 --> 00:28:41,840
+desenvolvimento rápido de aplicações que
+
+650
+00:28:38,519 --> 00:28:45,240
+permite produzir interfaces ã muito
+
+651
+00:28:41,840 --> 00:28:48,559
+semelhantes ao ao sistema final
+
+652
+00:28:45,240 --> 00:28:51,360
+praticamente iguais e que não tem um
+
+653
+00:28:48,559 --> 00:28:53,399
+alto custo mas existem existem
+
+654
+00:28:51,360 --> 00:28:57,360
+ferramentas para produzir protótipos de
+
+655
+00:28:53,399 --> 00:29:00,679
+eh alta qualidade e por terem uma alta
+
+656
+00:28:57,360 --> 00:29:02,960
+fidelidade eh elas podem ter um custo e
+
+657
+00:29:00,679 --> 00:29:06,480
+um tempo maior de
+
+658
+00:29:02,960 --> 00:29:08,600
+desenvolvimento então protótipos de alta
+
+659
+00:29:06,480 --> 00:29:10,760
+fidelidade eles são úteis para
+
+660
+00:29:08,600 --> 00:29:12,679
+avaliações finais mais detalhadas de
+
+661
+00:29:10,760 --> 00:29:14,760
+elementos do desenho levando em
+
+662
+00:29:12,679 --> 00:29:17,039
+consideração ícones que se pretendem
+
+663
+00:29:14,760 --> 00:29:19,240
+utilizar padrões de cores resolução e
+
+664
+00:29:17,039 --> 00:29:21,200
+tamanho de letras padrões de mensagem
+
+665
+00:29:19,240 --> 00:29:24,000
+então são protótipos mais avançados mais
+
+666
+00:29:21,200 --> 00:29:27,440
+detalhados que já estão sendo produzidos
+
+667
+00:29:24,000 --> 00:29:29,679
+ah em uma fase mais avançada e uma fase
+
+668
+00:29:27,440 --> 00:29:31,679
+final engenheiria de requisitos ou
+
+669
+00:29:29,679 --> 00:29:35,039
+segundoos autor alguns autores até
+
+670
+00:29:31,679 --> 00:29:36,720
+início da da fase de projeto existem
+
+671
+00:29:35,039 --> 00:29:38,480
+autores que consideram que o
+
+672
+00:29:36,720 --> 00:29:42,679
+desenvolvimento de protótipos de alta
+
+673
+00:29:38,480 --> 00:29:45,960
+fidelidade já são uma das fases do
+
+674
+00:29:42,679 --> 00:29:47,960
+projeto bom então eles são úteis para
+
+675
+00:29:45,960 --> 00:29:50,919
+auxiliar na consolidação do padrão da
+
+676
+00:29:47,960 --> 00:29:54,519
+interface padrão definitivo que vai ser
+
+677
+00:29:50,919 --> 00:29:57,200
+aplicado ao produto o custo de de
+
+678
+00:29:54,519 --> 00:30:00,240
+construção dependendo da ferramenta
+
+679
+00:29:57,200 --> 00:30:02,919
+dependendo do tipo de interface pode ser
+
+680
+00:30:00,240 --> 00:30:06,279
+elevado e existe o problema que se o
+
+681
+00:30:02,919 --> 00:30:07,919
+protótipo já for razoavelmente funcional
+
+682
+00:30:06,279 --> 00:30:10,159
+que as pessoas possam acreditar que ele
+
+683
+00:30:07,919 --> 00:30:14,799
+é o sistema final tem que deixar claro
+
+684
+00:30:10,159 --> 00:30:18,200
+que ele ainda não é o o produto
+
+685
+00:30:14,799 --> 00:30:21,240
+final e como eu falei por se tratar de
+
+686
+00:30:18,200 --> 00:30:23,760
+uma consolidação de interface esse tipo
+
+687
+00:30:21,240 --> 00:30:27,360
+de protótipo é considerado por alguns
+
+688
+00:30:23,760 --> 00:30:31,159
+autores como parte da fase de projeto já
+
+689
+00:30:27,360 --> 00:30:34,159
+que ele já enfoca a solução pretendida
+
+690
+00:30:31,159 --> 00:30:37,279
+para o software então protótipos de
+
+691
+00:30:34,159 --> 00:30:39,600
+baixa qualidade de baixa fidelidade eh
+
+692
+00:30:37,279 --> 00:30:42,360
+São eh técnicas de licitação de
+
+693
+00:30:39,600 --> 00:30:45,240
+requisitos alta fidelidade dependendo do
+
+694
+00:30:42,360 --> 00:30:46,880
+autor não são já são fase de projeto já
+
+695
+00:30:45,240 --> 00:30:49,960
+pertencem a fase de
+
+696
+00:30:46,880 --> 00:30:53,120
+projeto então nós concluímos mais essa
+
+697
+00:30:49,960 --> 00:30:55,200
+aula eu espero que ela tenha sido
+
+698
+00:30:53,120 --> 00:30:58,960
+considerada
+
+699
+00:30:55,200 --> 00:31:02,519
+útil para vocês eu espero que vocês
+
+700
+00:30:58,960 --> 00:31:04,919
+tenham gostado dessa aula Se vocês
+
+701
+00:31:02,519 --> 00:31:07,519
+gostaram dessa aula eu peço que vocês
+
+702
+00:31:04,919 --> 00:31:09,320
+curtam o vídeo que compartilhe com quem
+
+703
+00:31:07,519 --> 00:31:11,799
+possa ter interesse e se ainda não estão
+
+704
+00:31:09,320 --> 00:31:14,159
+inscritos que se inscrevam no canal
+
+705
+00:31:11,799 --> 00:31:17,399
+obrigado pela atenção nós nos vemos nas
+
+706
+00:31:14,159 --> 00:31:17,399
+próximas aulas
+

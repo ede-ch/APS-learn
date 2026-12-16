@@ -1,0 +1,3200 @@
+1
+00:00:05,560 --> 00:00:09,679
+Olá sejam bem-vindos ao canal engenheria
+
+2
+00:00:07,560 --> 00:00:11,639
+de software com ênfase em uml Eu sou
+
+3
+00:00:09,679 --> 00:00:13,280
+professor gilian Guedes e eu já atuo na
+
+4
+00:00:11,639 --> 00:00:15,360
+área de modelagem de software há vários
+
+5
+00:00:13,280 --> 00:00:17,320
+anos eu tenho quatro livros publicados
+
+6
+00:00:15,360 --> 00:00:18,920
+sobre o assunto e eu já ministrei
+
+7
+00:00:17,320 --> 00:00:20,760
+diversas palestras e cursos técnicos
+
+8
+00:00:18,920 --> 00:00:24,199
+sobre modelagem de software utilizando a
+
+9
+00:00:20,760 --> 00:00:26,720
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:24,199 --> 00:00:30,039
+segmento ao tema de processos de
+
+11
+00:00:26,720 --> 00:00:35,000
+desenvolvimento de software enfocando o
+
+12
+00:00:30,039 --> 00:00:39,559
+os processos eh ágeis eh Então hoje eu
+
+13
+00:00:35,000 --> 00:00:41,840
+vou falar sobre o processo fdd que é
+
+14
+00:00:39,559 --> 00:00:44,079
+abreviatura de feature driving
+
+15
+00:00:41,840 --> 00:00:46,600
+development ou desenvolvimento dirigido
+
+16
+00:00:44,079 --> 00:00:50,239
+a funcionalidades que é um tipo de
+
+17
+00:00:46,600 --> 00:00:53,199
+processo ágil voltado para projetos
+
+18
+00:00:50,239 --> 00:00:57,000
+grandes e com certo grau de complexidade
+
+19
+00:00:53,199 --> 00:00:57,000
+Então vamos iniciar a nossa
+
+20
+00:00:57,039 --> 00:01:02,960
+aula Então essa é a é a segunda aula
+
+21
+00:01:00,280 --> 00:01:07,960
+sobre processos de desenvolvimento ágeis
+
+22
+00:01:02,960 --> 00:01:11,720
+na primeira aula eu dei uma introdução
+
+23
+00:01:07,960 --> 00:01:13,280
+aos conceitos em princípios ágeis e
+
+24
+00:01:11,720 --> 00:01:16,600
+também sobre os problemas de se
+
+25
+00:01:13,280 --> 00:01:19,280
+implantar processos ágeis e hoje eu vou
+
+26
+00:01:16,600 --> 00:01:21,920
+iniciar a falar sobre um processo ágil
+
+27
+00:01:19,280 --> 00:01:23,640
+específico que é o fdd que como eu falei
+
+28
+00:01:21,920 --> 00:01:25,600
+é abreviatura de feature Drive
+
+29
+00:01:23,640 --> 00:01:26,479
+development ou desenvolvimento dirigido
+
+30
+00:01:25,600 --> 00:01:28,240
+a
+
+31
+00:01:26,479 --> 00:01:30,640
+funcionalidades Como eu disse
+
+32
+00:01:28,240 --> 00:01:33,759
+anteriormente esse
+
+33
+00:01:30,640 --> 00:01:38,680
+processo iria voltado principalmente
+
+34
+00:01:33,759 --> 00:01:40,119
+para projetos grandes com um uma
+
+35
+00:01:38,680 --> 00:01:43,399
+quantidade de
+
+36
+00:01:40,119 --> 00:01:46,920
+funcionalidades maior do que o normal e
+
+37
+00:01:43,399 --> 00:01:46,920
+com certo grau de
+
+38
+00:01:47,439 --> 00:01:53,640
+complexidade Então esse
+
+39
+00:01:50,600 --> 00:01:57,159
+tipo de processo
+
+40
+00:01:53,640 --> 00:01:59,920
+ele apesar de ser um processo ágil ele
+
+41
+00:01:57,159 --> 00:02:01,920
+gera bastante documentação e ele
+
+42
+00:01:59,920 --> 00:02:04,479
+trabalha muito com modelagem orientada a
+
+43
+00:02:01,920 --> 00:02:07,079
+objetos Então como já tinha falado
+
+44
+00:02:04,479 --> 00:02:09,239
+anteriormente não é que por ser um
+
+45
+00:02:07,079 --> 00:02:11,120
+processo ágil nós não vamos fazer
+
+46
+00:02:09,239 --> 00:02:13,319
+modelagem nós não vamos gerar
+
+47
+00:02:11,120 --> 00:02:15,000
+documentação nós não vamos produzir
+
+48
+00:02:13,319 --> 00:02:16,480
+modelos nós vamos fazer engen de
+
+49
+00:02:15,000 --> 00:02:20,200
+requisitos Não vamos não vamos fazer
+
+50
+00:02:16,480 --> 00:02:22,879
+projeto Isso é uma falácia isso tem
+
+51
+00:02:20,200 --> 00:02:25,840
+pessoas que afirmam Ah eu sou ágil então
+
+52
+00:02:22,879 --> 00:02:28,840
+eu não produzo documentação eu não faço
+
+53
+00:02:25,840 --> 00:02:30,440
+modelagem eu não faço projeto não faço
+
+54
+00:02:28,840 --> 00:02:33,000
+engenharia de requisito
+
+55
+00:02:30,440 --> 00:02:36,560
+e parto direto por código isso não é ser
+
+56
+00:02:33,000 --> 00:02:39,879
+ágil isso é desenvolver da forma
+
+57
+00:02:36,560 --> 00:02:43,840
+clássica de basicamente codificar e
+
+58
+00:02:39,879 --> 00:02:47,159
+testar certo então vocês podem ver que
+
+59
+00:02:43,840 --> 00:02:50,000
+existem processos ágeis que geram
+
+60
+00:02:47,159 --> 00:02:51,560
+bastante documentação e produzem muita
+
+61
+00:02:50,000 --> 00:02:54,239
+modelagem
+
+62
+00:02:51,560 --> 00:02:57,560
+Ah é importante falar que muito do
+
+63
+00:02:54,239 --> 00:03:00,280
+material dessa aula foi retirado foi
+
+64
+00:02:57,560 --> 00:03:03,000
+baseado no livro do professor Raul o vs
+
+65
+00:03:00,280 --> 00:03:05,879
+slavic sobre engenharia de
+
+66
+00:03:03,000 --> 00:03:07,360
+software bom então vamos começar a falar
+
+67
+00:03:05,879 --> 00:03:11,319
+sobre o processo
+
+68
+00:03:07,360 --> 00:03:13,959
+fdd então o processo fdd tem duas fases
+
+69
+00:03:11,319 --> 00:03:16,159
+principais a primeira fase é a de
+
+70
+00:03:13,959 --> 00:03:19,400
+concepção e planejamento e a segunda é a
+
+71
+00:03:16,159 --> 00:03:22,920
+de construção a fase de concepção e
+
+72
+00:03:19,400 --> 00:03:25,360
+planejamento ela trabalha principalmente
+
+73
+00:03:22,920 --> 00:03:27,400
+mas não somente a engenharia de
+
+74
+00:03:25,360 --> 00:03:32,080
+requisitos enquanto que a fase de
+
+75
+00:03:27,400 --> 00:03:34,640
+construção trabalha mais projeto e
+
+76
+00:03:32,080 --> 00:03:36,640
+codificação desenvolvimento e é também
+
+77
+00:03:34,640 --> 00:03:38,319
+na fase de construção que ocorrem as
+
+78
+00:03:36,640 --> 00:03:40,879
+iterações
+
+79
+00:03:38,319 --> 00:03:44,040
+ã então a fase de concepção e
+
+80
+00:03:40,879 --> 00:03:47,280
+planejamento ela tem como entrada
+
+81
+00:03:44,040 --> 00:03:51,840
+principalmente os requisitos e ela
+
+82
+00:03:47,280 --> 00:03:55,720
+possui eh quatro aliás três subfases
+
+83
+00:03:51,840 --> 00:03:59,040
+três estágios que são o desenvolver
+
+84
+00:03:55,720 --> 00:04:00,239
+modelo abrangente o dma ou também por
+
+85
+00:03:59,040 --> 00:04:04,560
+alguns autores
+
+86
+00:04:00,239 --> 00:04:07,519
+desenvolver modelo geral o depois disso
+
+87
+00:04:04,560 --> 00:04:10,920
+é produzido é executada
+
+88
+00:04:07,519 --> 00:04:14,239
+a o estágio de construir lista de
+
+89
+00:04:10,920 --> 00:04:15,639
+funcionalidades e depois o estágio de
+
+90
+00:04:14,239 --> 00:04:19,639
+planejar por
+
+91
+00:04:15,639 --> 00:04:22,759
+funcionalidade isso gera entre outros
+
+92
+00:04:19,639 --> 00:04:26,560
+artefatos um modelo de classes ou mais
+
+93
+00:04:22,759 --> 00:04:30,280
+de um e um plano de desenvolvimento na
+
+94
+00:04:26,560 --> 00:04:34,320
+fase construção ela possui dois está
+
+95
+00:04:30,280 --> 00:04:36,720
+ou duas subfases que são a detalhar por
+
+96
+00:04:34,320 --> 00:04:38,440
+funcionalidade ou projetar por
+
+97
+00:04:36,720 --> 00:04:41,639
+funcionalidade ou modelar por
+
+98
+00:04:38,440 --> 00:04:44,320
+funcionalidade tem algumas variações e
+
+99
+00:04:41,639 --> 00:04:46,400
+construir por funcionalidade que é a
+
+100
+00:04:44,320 --> 00:04:49,880
+codificação priamente dita enquanto que
+
+101
+00:04:46,400 --> 00:04:53,199
+a o detalhar por funcionalidade é o
+
+102
+00:04:49,880 --> 00:04:55,720
+Projeto principalmente o
+
+103
+00:04:53,199 --> 00:04:59,800
+projeto bom então falar um pouquinho
+
+104
+00:04:55,720 --> 00:05:02,919
+sobre os membros da equipe da fdd
+
+105
+00:04:59,800 --> 00:05:06,639
+tem a fdd trabalha com equipes grandes
+
+106
+00:05:02,919 --> 00:05:09,600
+com vários papéis então alguns membros
+
+107
+00:05:06,639 --> 00:05:12,320
+são o gerente de projeto que como o nome
+
+108
+00:05:09,600 --> 00:05:15,479
+já diz né ele responsável pelos aspectos
+
+109
+00:05:12,320 --> 00:05:18,639
+administrativos do projeto ah gestão de
+
+110
+00:05:15,479 --> 00:05:20,280
+tarefas e de prazos garantir que o
+
+111
+00:05:18,639 --> 00:05:22,120
+cronograma está sendo cumprido que as
+
+112
+00:05:20,280 --> 00:05:25,639
+tarefas estão sendo cumpridas dentro do
+
+113
+00:05:22,120 --> 00:05:29,680
+que foi planejado ã operação do Centro
+
+114
+00:05:25,639 --> 00:05:31,639
+de Controle contato com o cliente e comp
+
+115
+00:05:29,680 --> 00:05:36,759
+ento do status do projeto
+
+116
+00:05:31,639 --> 00:05:39,639
+o a divulgação de como o projeto se
+
+117
+00:05:36,759 --> 00:05:42,240
+encontra um outro papel é o do arquiteto
+
+118
+00:05:39,639 --> 00:05:44,680
+chefe que ele é responsável por
+
+119
+00:05:42,240 --> 00:05:46,840
+estruturar o sistema ou seja
+
+120
+00:05:44,680 --> 00:05:48,600
+principalmente desenvolver a a
+
+121
+00:05:46,840 --> 00:05:51,039
+arquitetura do software que é o
+
+122
+00:05:48,600 --> 00:05:52,800
+esqueleto a partir do Qual o software
+
+123
+00:05:51,039 --> 00:05:55,479
+vai ser
+
+124
+00:05:52,800 --> 00:05:58,919
+desenvolvido que estabelece como os
+
+125
+00:05:55,479 --> 00:06:00,479
+módulos vão vão estar eh estruturados
+
+126
+00:05:58,919 --> 00:06:04,560
+dentro do sistema
+
+127
+00:06:00,479 --> 00:06:08,680
+eh também ele é responsável por grande
+
+128
+00:06:04,560 --> 00:06:11,919
+parte da modelagem do projeto e ele
+
+129
+00:06:08,680 --> 00:06:11,919
+gerencia os demais
+
+130
+00:06:12,360 --> 00:06:17,800
+arquitetos nós temos o papel de
+
+131
+00:06:14,520 --> 00:06:20,800
+programador Líder que como o nome já diz
+
+132
+00:06:17,800 --> 00:06:22,520
+ele lidera a equipe de programadores
+
+133
+00:06:20,800 --> 00:06:24,720
+eventualmente pode haver mais de um
+
+134
+00:06:22,520 --> 00:06:27,400
+programador Líder
+
+135
+00:06:24,720 --> 00:06:31,120
+eh nós temos o papel de gerente de
+
+136
+00:06:27,400 --> 00:06:33,560
+desenvolvimento que ele como o nome já
+
+137
+00:06:31,120 --> 00:06:34,800
+diz ele gerencia a equipe de
+
+138
+00:06:33,560 --> 00:06:38,000
+desenvolvedores
+
+139
+00:06:34,800 --> 00:06:39,919
+H ele tenta gerenciar os prazos de
+
+140
+00:06:38,000 --> 00:06:40,880
+sprints um Sprint é basicamente uma
+
+141
+00:06:39,919 --> 00:06:44,759
+iteração
+
+142
+00:06:40,880 --> 00:06:49,240
+eh coordena entregas e os relatórios
+
+143
+00:06:44,759 --> 00:06:52,599
+junt eh junto ao arquiteto chefe
+
+144
+00:06:49,240 --> 00:06:54,120
+eh o programador Líder
+
+145
+00:06:52,599 --> 00:06:56,400
+a
+
+146
+00:06:54,120 --> 00:07:00,360
+Ainda temos também o papel de
+
+147
+00:06:56,400 --> 00:07:03,639
+proprietário de classe que
+
+148
+00:07:00,360 --> 00:07:07,240
+ele é basicamente um desenvolvedor que
+
+149
+00:07:03,639 --> 00:07:09,639
+eh a ele são atribuídos uma ou mais
+
+150
+00:07:07,240 --> 00:07:12,000
+classes em que ele deve se
+
+151
+00:07:09,639 --> 00:07:14,000
+responsabilizar por desenvolver
+
+152
+00:07:12,000 --> 00:07:17,520
+eh ele tem
+
+153
+00:07:14,000 --> 00:07:22,080
+Ah um prazo relativamente rápido para
+
+154
+00:07:17,520 --> 00:07:22,080
+executar as suas tarefas cerca de duas
+
+155
+00:07:22,560 --> 00:07:28,000
+semanas e nós temos o especialista em
+
+156
+00:07:25,120 --> 00:07:31,639
+domínio o especialista de domínio eh são
+
+157
+00:07:28,000 --> 00:07:33,800
+os usuários Chaves Eh Ou seja é uma
+
+158
+00:07:31,639 --> 00:07:35,759
+pessoa que tem bastante conhecimento
+
+159
+00:07:33,800 --> 00:07:37,639
+sobre como funciona um um determinado
+
+160
+00:07:35,759 --> 00:07:40,840
+departamento determinado setor um
+
+161
+00:07:37,639 --> 00:07:43,639
+determinado processo da empresa ele tem
+
+162
+00:07:40,840 --> 00:07:46,639
+bastante experiência sobre uma
+
+163
+00:07:43,639 --> 00:07:49,360
+determinada área do negócio então ele
+
+164
+00:07:46,639 --> 00:07:52,319
+entende bastante do contexto do projeto
+
+165
+00:07:49,360 --> 00:07:54,520
+e deve contribuir para a otimização
+
+166
+00:07:52,319 --> 00:07:58,440
+desse projeto então especialista em
+
+167
+00:07:54,520 --> 00:08:02,159
+domínio é um uma das pessoas que mais
+
+168
+00:07:58,440 --> 00:08:04,680
+fornece eh insumos para a elicitação de
+
+169
+00:08:02,159 --> 00:08:06,879
+requisitos e para a compreensão desses
+
+170
+00:08:04,680 --> 00:08:09,520
+requisitos outros membros da equipe
+
+171
+00:08:06,879 --> 00:08:11,159
+podem ser testadores escritores técnicos
+
+172
+00:08:09,520 --> 00:08:12,800
+que podem escrever a especificação de
+
+173
+00:08:11,159 --> 00:08:15,720
+requisitos e outros documentos por
+
+174
+00:08:12,800 --> 00:08:17,319
+exemplo administradores de sistema
+
+175
+00:08:15,720 --> 00:08:20,520
+responsáveis pela configuração de
+
+176
+00:08:17,319 --> 00:08:21,360
+hardware software de apoio eh gestores
+
+177
+00:08:20,520 --> 00:08:24,039
+de
+
+178
+00:08:21,360 --> 00:08:25,840
+ferramentas que também tem mais ou menos
+
+179
+00:08:24,039 --> 00:08:29,840
+essa
+
+180
+00:08:25,840 --> 00:08:32,839
+função bom vamos falar sobre a de
+
+181
+00:08:29,840 --> 00:08:35,159
+concepção e planejamento Então ela se
+
+182
+00:08:32,839 --> 00:08:38,120
+baseia na premissa que se deve pensar
+
+183
+00:08:35,159 --> 00:08:41,959
+antes de começar a construir Como já foi
+
+184
+00:08:38,120 --> 00:08:45,680
+falado ela tem três subfases que são a
+
+185
+00:08:41,959 --> 00:08:47,880
+dma a clf e a PPF dma significa
+
+186
+00:08:45,680 --> 00:08:49,920
+desenvolver modelo abrangente alguns
+
+187
+00:08:47,880 --> 00:08:53,080
+autores falam de desenvolver modelo
+
+188
+00:08:49,920 --> 00:08:55,839
+geral em que basicamente se produz uma
+
+189
+00:08:53,080 --> 00:08:57,680
+modelagem orientada a objetos
+
+190
+00:08:55,839 --> 00:09:01,320
+Principalmente
+
+191
+00:08:57,680 --> 00:09:04,079
+uma relativa a engenharia de requisitos
+
+192
+00:09:01,320 --> 00:09:06,839
+Mas já tem um pouco de projeto nisso
+
+193
+00:09:04,079 --> 00:09:09,160
+ah depois tem a subfase de construir
+
+194
+00:09:06,839 --> 00:09:10,680
+lista de funcionalidades que basicamente
+
+195
+00:09:09,160 --> 00:09:13,399
+identifica as funcionalidades do
+
+196
+00:09:10,680 --> 00:09:17,279
+software ou seja as funções serviços que
+
+197
+00:09:13,399 --> 00:09:20,839
+o software deve oferecer aos seus
+
+198
+00:09:17,279 --> 00:09:23,079
+usuários nessa fase eventualmente pode
+
+199
+00:09:20,839 --> 00:09:25,760
+se aplicar decomposição funcional com
+
+200
+00:09:23,079 --> 00:09:29,560
+objetivo de dividir o projeto em Pates
+
+201
+00:09:25,760 --> 00:09:31,760
+menores e mais fáceis de gerenciar
+
+202
+00:09:29,560 --> 00:09:34,240
+e nós temos a fase de PPF que significa
+
+203
+00:09:31,760 --> 00:09:38,839
+planejar por funcionalidade em que se
+
+204
+00:09:34,240 --> 00:09:40,640
+faz um planejamento dos diversos ciclos
+
+205
+00:09:38,839 --> 00:09:45,399
+iterativos
+
+206
+00:09:40,640 --> 00:09:45,399
+para desenvolver determinadas
+
+207
+00:09:45,959 --> 00:09:51,760
+funcionalidades bom vou falar sobre as
+
+208
+00:09:49,240 --> 00:09:56,200
+atividades do processo
+
+209
+00:09:51,760 --> 00:09:58,680
+dma então primeira atividade formar a
+
+210
+00:09:56,200 --> 00:09:59,880
+equipe de modelagem é uma atividade
+
+211
+00:09:58,680 --> 00:10:01,640
+obrigatória
+
+212
+00:09:59,880 --> 00:10:05,959
+sob responsabilidade do gerente de
+
+213
+00:10:01,640 --> 00:10:10,320
+projeto então Eh o gerente ele deve
+
+214
+00:10:05,959 --> 00:10:13,880
+formar uma a equipe de modelagem
+
+215
+00:10:10,320 --> 00:10:16,839
+eh utilizando eh
+
+216
+00:10:13,880 --> 00:10:19,120
+convocando especialistas de domínio ou
+
+217
+00:10:16,839 --> 00:10:21,640
+especialistas de negócio ou seja usuário
+
+218
+00:10:19,120 --> 00:10:23,560
+Chaves que tem conhecimento sobre um
+
+219
+00:10:21,640 --> 00:10:26,600
+determinado domínio um determinado setor
+
+220
+00:10:23,560 --> 00:10:30,079
+do negócio da empresa para o qual se
+
+221
+00:10:26,600 --> 00:10:32,519
+destina o software clientes e
+
+222
+00:10:30,079 --> 00:10:35,200
+desenvolvedores
+
+223
+00:10:32,519 --> 00:10:37,720
+a a segunda atividade é o estudo
+
+224
+00:10:35,200 --> 00:10:40,279
+dirigido sobre domínio é uma atividade
+
+225
+00:10:37,720 --> 00:10:43,440
+obrigatória sob responsabilidade da
+
+226
+00:10:40,279 --> 00:10:46,200
+equipe de modelagem nessa nessa
+
+227
+00:10:43,440 --> 00:10:49,360
+atividade é realizado um domain
+
+228
+00:10:46,200 --> 00:10:53,480
+Walkthrough ou estudo dirigido de
+
+229
+00:10:49,360 --> 00:10:56,079
+domínio basicamente os usuários Chaves
+
+230
+00:10:53,480 --> 00:10:59,560
+os especialistas de domínio eles
+
+231
+00:10:56,079 --> 00:11:01,560
+apresentam a sua área de domínio os seu
+
+232
+00:10:59,560 --> 00:11:03,279
+conhecimento o conhecimento que eles
+
+233
+00:11:01,560 --> 00:11:04,279
+possuem sobre a sua área sobre o
+
+234
+00:11:03,279 --> 00:11:08,120
+processo
+
+235
+00:11:04,279 --> 00:11:10,560
+ã que eles dominam eles apresentam esse
+
+236
+00:11:08,120 --> 00:11:12,240
+conhecimento esse domínio paraa equipe
+
+237
+00:11:10,560 --> 00:11:16,279
+ã
+
+238
+00:11:12,240 --> 00:11:19,839
+principalmente dando ênfase aos aspectos
+
+239
+00:11:16,279 --> 00:11:21,480
+conceituais como falei aqui Ness no dma
+
+240
+00:11:19,839 --> 00:11:23,079
+se trabalha principalmente emeria de
+
+241
+00:11:21,480 --> 00:11:24,880
+requisitos Então os aspectos conceituais
+
+242
+00:11:23,079 --> 00:11:27,920
+são muito são muito importantes para
+
+243
+00:11:24,880 --> 00:11:30,920
+essa fase Ah então os especialistas de
+
+244
+00:11:27,920 --> 00:11:32,839
+domínio ou especialist de negócio eles
+
+245
+00:11:30,920 --> 00:11:35,880
+podem também apresentar uma visão do
+
+246
+00:11:32,839 --> 00:11:38,200
+produto uma visão Inicial H
+
+247
+00:11:35,880 --> 00:11:41,360
+estabelecendo um escopo inicial do que
+
+248
+00:11:38,200 --> 00:11:42,880
+se pretende alcançar com o
+
+249
+00:11:41,360 --> 00:11:45,399
+produto
+
+250
+00:11:42,880 --> 00:11:48,200
+aí depois nós temos a atividade de
+
+251
+00:11:45,399 --> 00:11:50,079
+estudo de documentação que é opcional
+
+252
+00:11:48,200 --> 00:11:53,959
+que também é responsabilidade da equipe
+
+253
+00:11:50,079 --> 00:11:56,920
+de modelagem se for necessário a equipe
+
+254
+00:11:53,959 --> 00:11:59,519
+Ela estuda documentos disponíveis
+
+255
+00:11:56,920 --> 00:12:01,920
+relativos ao domínio do problema e isso
+
+256
+00:11:59,519 --> 00:12:04,279
+pode incluir o estudo de possíveis
+
+257
+00:12:01,920 --> 00:12:07,480
+sistemas legados um sistema legado é um
+
+258
+00:12:04,279 --> 00:12:09,279
+software que já existe na empresa e que
+
+259
+00:12:07,480 --> 00:12:12,600
+muitas vezes não possui
+
+260
+00:12:09,279 --> 00:12:15,600
+documentação é um software antigo que
+
+261
+00:12:12,600 --> 00:12:19,399
+ainda está em uso e muitas vezes ele vai
+
+262
+00:12:15,600 --> 00:12:22,079
+ser sub vai ser substituído pelo novo
+
+263
+00:12:19,399 --> 00:12:24,800
+software e nós temos a atividade de
+
+264
+00:12:22,079 --> 00:12:27,720
+desenvolver o modelo que é atividade
+
+265
+00:12:24,800 --> 00:12:30,480
+obrigatória é responsabilidade de
+
+266
+00:12:27,720 --> 00:12:33,720
+equipes de modelagem específicas ou
+
+267
+00:12:30,480 --> 00:12:36,160
+equipes de modelagem menores eh a equipe
+
+268
+00:12:33,720 --> 00:12:38,920
+de modelagem ela é dividida em diversos
+
+269
+00:12:36,160 --> 00:12:42,800
+grupos contendo Não mais do que três
+
+270
+00:12:38,920 --> 00:12:47,040
+pessoas e esses eh grupos eles vão criar
+
+271
+00:12:42,800 --> 00:12:48,959
+diversos modelos candidatos para as suas
+
+272
+00:12:47,040 --> 00:12:53,800
+áreas de domínio
+
+273
+00:12:48,959 --> 00:12:56,519
+Ah o arquiteto Líder ele pode eh
+
+274
+00:12:53,800 --> 00:12:59,600
+fornecer um modelo base para as equipes
+
+275
+00:12:56,519 --> 00:13:01,320
+eh tomarem como exemplo para criar os
+
+276
+00:12:59,600 --> 00:13:04,480
+seus próprios
+
+277
+00:13:01,320 --> 00:13:06,240
+modelos e as equipes elas apresentam os
+
+278
+00:13:04,480 --> 00:13:09,160
+seus modelos ao final dessa atividade
+
+279
+00:13:06,240 --> 00:13:12,760
+esse modelos eles são refinados
+
+280
+00:13:09,160 --> 00:13:14,160
+corrigidos consolidados e Unidos em um
+
+281
+00:13:12,760 --> 00:13:17,040
+modelo
+
+282
+00:13:14,160 --> 00:13:20,480
+único H em
+
+283
+00:13:17,040 --> 00:13:23,519
+algumas alguns autores também falam que
+
+284
+00:13:20,480 --> 00:13:26,480
+às vezes o melhor modelo é escurido com
+
+285
+00:13:23,519 --> 00:13:28,120
+o modelo que vai ser eh utilizado como
+
+286
+00:13:26,480 --> 00:13:30,320
+modelo
+
+287
+00:13:28,120 --> 00:13:32,240
+único depois nós temos a atividade de
+
+288
+00:13:30,320 --> 00:13:35,000
+refinar o modelo de objetos abrangentes
+
+289
+00:13:32,240 --> 00:13:38,240
+é uma atividade obrigatória Mas pode
+
+290
+00:13:35,000 --> 00:13:39,760
+acontecer ou não ah em termos de Que bom
+
+291
+00:13:38,240 --> 00:13:42,120
+Primeiro ela é responsabilidade do
+
+292
+00:13:39,760 --> 00:13:45,560
+arquiteto líder e da equipe de modelagem
+
+293
+00:13:42,120 --> 00:13:48,040
+e pode ocorrer que as decisões que foram
+
+294
+00:13:45,560 --> 00:13:52,519
+tomadas durante o desenvolvimento dos
+
+295
+00:13:48,040 --> 00:13:55,320
+modelos específicos elas podem afetar a
+
+296
+00:13:52,519 --> 00:14:00,279
+o modelo Geral de negócio então se isso
+
+297
+00:13:55,320 --> 00:14:00,279
+ocorrer o modelo deve deve ser refinado
+
+298
+00:14:01,000 --> 00:14:06,079
+Quais são as saídas do processo de
+
+299
+00:14:04,040 --> 00:14:08,240
+desenvolver modelo geral ou modelo
+
+300
+00:14:06,079 --> 00:14:10,680
+abrangente é produzido o modelo
+
+301
+00:14:08,240 --> 00:14:12,959
+conceitual O que é o modelo conceitual o
+
+302
+00:14:10,680 --> 00:14:17,519
+modelo conceitual é basicamente um
+
+303
+00:14:12,959 --> 00:14:18,440
+diagrama de classes que ele identifica
+
+304
+00:14:17,519 --> 00:14:20,759
+os
+
+305
+00:14:18,440 --> 00:14:25,079
+conceitos relacionados ao domínio do
+
+306
+00:14:20,759 --> 00:14:28,120
+problema na forma de classes então
+
+307
+00:14:25,079 --> 00:14:30,560
+eh essas classes são basicamente classes
+
+308
+00:14:28,120 --> 00:14:32,320
+de Entidade que estão relacionadas
+
+309
+00:14:30,560 --> 00:14:35,040
+diretamente ao domínio do problema que
+
+310
+00:14:32,320 --> 00:14:37,079
+se tenta solucionar então o modelo
+
+311
+00:14:35,040 --> 00:14:39,199
+conceitual ele é frequentemente
+
+312
+00:14:37,079 --> 00:14:42,399
+produzido por pela engenharia de
+
+313
+00:14:39,199 --> 00:14:45,560
+requisitos e ele não contém métodos
+
+314
+00:14:42,399 --> 00:14:48,320
+porque são métodos já já são fazem parte
+
+315
+00:14:45,560 --> 00:14:52,560
+da solução porém além do modelo
+
+316
+00:14:48,320 --> 00:14:55,320
+conceitual a saída do dma pode também
+
+317
+00:14:52,560 --> 00:14:57,600
+produzir métodos e atributos nesse caso
+
+318
+00:14:55,320 --> 00:14:59,680
+já seria um início de modelo de domínio
+
+319
+00:14:57,600 --> 00:15:02,480
+que é um modelo conceitual Enrique
+
+320
+00:14:59,680 --> 00:15:05,959
+com detalhes de
+
+321
+00:15:02,480 --> 00:15:07,279
+solução Mas isso pode acontecer
+
+322
+00:15:05,959 --> 00:15:09,560
+eventualmente
+
+323
+00:15:07,279 --> 00:15:11,160
+principalmente atributos é mais comum os
+
+324
+00:15:09,560 --> 00:15:14,199
+métodos em geral São detalhados em
+
+325
+00:15:11,160 --> 00:15:16,720
+outras fases mas nesse caso eles
+
+326
+00:15:14,199 --> 00:15:19,279
+precisarão ser refinados e
+
+327
+00:15:16,720 --> 00:15:22,000
+revistos podem ser produzidos diagramas
+
+328
+00:15:19,279 --> 00:15:23,800
+de sequência ou de máquinas estados Se
+
+329
+00:15:22,000 --> 00:15:26,440
+isso for considerado
+
+330
+00:15:23,800 --> 00:15:29,480
+necessário para compreender melhor o
+
+331
+00:15:26,440 --> 00:15:33,199
+problema também são produzidos sobre
+
+332
+00:15:29,480 --> 00:15:35,880
+modelo que definem porque determinadas
+
+333
+00:15:33,199 --> 00:15:39,639
+decisões de projeto foram escolhidas em
+
+334
+00:15:35,880 --> 00:15:39,639
+detrimento de outras
+
+335
+00:15:39,839 --> 00:15:46,519
+ah bom ah agora vou falar sobre a
+
+336
+00:15:43,959 --> 00:15:49,240
+atividade de construir lista de
+
+337
+00:15:46,519 --> 00:15:49,240
+funcionalidades
+
+338
+00:15:50,279 --> 00:15:56,959
+eh atividade não subprocesso
+
+339
+00:15:54,079 --> 00:15:59,240
+eh basicamente ela possui uma única
+
+340
+00:15:56,959 --> 00:16:01,519
+atividade que é justamente construir a
+
+341
+00:15:59,240 --> 00:16:03,120
+lista de funcionalidades essa é uma
+
+342
+00:16:01,519 --> 00:16:05,120
+atividade obrigatória que é a
+
+343
+00:16:03,120 --> 00:16:07,639
+responsabilidade da equipe da lista de
+
+344
+00:16:05,120 --> 00:16:11,680
+funcionalidades essa equipe Ela é
+
+345
+00:16:07,639 --> 00:16:14,920
+formada por pelos programadores líder do
+
+346
+00:16:11,680 --> 00:16:18,800
+processo anterior
+
+347
+00:16:14,920 --> 00:16:18,800
+de definir modelo
+
+348
+00:16:18,959 --> 00:16:24,600
+abrangente se utiliza de se utiliza as
+
+349
+00:16:22,720 --> 00:16:29,079
+partes do produto que foram
+
+350
+00:16:24,600 --> 00:16:32,680
+identificadas no processo dma que são
+
+351
+00:16:29,079 --> 00:16:34,480
+adas áreas de negócio e a partir dessas
+
+352
+00:16:32,680 --> 00:16:37,319
+áreas de negócio o grupo precisa
+
+353
+00:16:34,480 --> 00:16:39,880
+identificar as atividades dessas áreas e
+
+354
+00:16:37,319 --> 00:16:42,880
+a partir dessas atividades Quais são as
+
+355
+00:16:39,880 --> 00:16:45,199
+funcionalidades que compõem cada
+
+356
+00:16:42,880 --> 00:16:47,319
+atividade então Aqui nós temos uma
+
+357
+00:16:45,199 --> 00:16:49,959
+figura para demonstrar a estrutura da
+
+358
+00:16:47,319 --> 00:16:52,880
+lista de funcionalidades nós temos uma
+
+359
+00:16:49,959 --> 00:16:55,199
+área de negócio mais geral ela é
+
+360
+00:16:52,880 --> 00:16:57,560
+composta diversas atividades de negócio
+
+361
+00:16:55,199 --> 00:16:59,519
+que por sua vez é composta por diversos
+
+362
+00:16:57,560 --> 00:17:01,720
+passos de negócio isto aqui é uma
+
+363
+00:16:59,519 --> 00:17:03,560
+associação de agregação significa que
+
+364
+00:17:01,720 --> 00:17:05,319
+esta classe ela precisa ser
+
+365
+00:17:03,560 --> 00:17:07,480
+complementada por informações dessas
+
+366
+00:17:05,319 --> 00:17:09,120
+desta classe e como Aqui nós temos uma
+
+367
+00:17:07,480 --> 00:17:11,199
+associação de agregação esta classe
+
+368
+00:17:09,120 --> 00:17:13,880
+também precisa ser complementada pelas
+
+369
+00:17:11,199 --> 00:17:17,559
+informações contidas dos Passos de
+
+370
+00:17:13,880 --> 00:17:20,319
+negócio bom as saídas do processo de
+
+371
+00:17:17,559 --> 00:17:22,240
+construir lista de funcionalidades são a
+
+372
+00:17:20,319 --> 00:17:25,280
+lista de áreas de negócio
+
+373
+00:17:22,240 --> 00:17:29,600
+Ah uma lista de atividades de negócio
+
+374
+00:17:25,280 --> 00:17:31,559
+para cada área de negócio e
+
+375
+00:17:29,600 --> 00:17:33,679
+para cada lista para cada uma das
+
+376
+00:17:31,559 --> 00:17:35,240
+atividades identificadas também é
+
+377
+00:17:33,679 --> 00:17:38,000
+produzido uma lista de passos de
+
+378
+00:17:35,240 --> 00:17:40,880
+atividade ou funcionalidades que
+
+379
+00:17:38,000 --> 00:17:43,880
+permitiriam realizar a atividade em
+
+380
+00:17:40,880 --> 00:17:46,120
+questão bom
+
+381
+00:17:43,880 --> 00:17:49,440
+eh agora eu vou falar sobre o
+
+382
+00:17:46,120 --> 00:17:50,880
+subprocesso de PPF que significa
+
+383
+00:17:49,440 --> 00:17:53,320
+planejar por
+
+384
+00:17:50,880 --> 00:17:55,640
+funcionalidade Então a primeira delas é
+
+385
+00:17:53,320 --> 00:17:57,600
+formar a equipe de planejamento é uma
+
+386
+00:17:55,640 --> 00:17:58,960
+atividade obrigatória sob
+
+387
+00:17:57,600 --> 00:18:03,760
+responsabilidade do gerente de do
+
+388
+00:17:58,960 --> 00:18:05,720
+projeto e ele forma uma equipe formada
+
+389
+00:18:03,760 --> 00:18:09,080
+que vai ser composta pelo gerente de
+
+390
+00:18:05,720 --> 00:18:12,320
+desenvolvimento e pelos programadores
+
+391
+00:18:09,080 --> 00:18:14,000
+Líder depois se determina a sequência de
+
+392
+00:18:12,320 --> 00:18:16,880
+desenvolvimento também é uma atividade
+
+393
+00:18:14,000 --> 00:18:19,919
+obrigatória é responsabilidade da equipe
+
+394
+00:18:16,880 --> 00:18:22,200
+de planejamento essa equipe ela precisa
+
+395
+00:18:19,919 --> 00:18:23,880
+determinar o Prazo de Conclusão do
+
+396
+00:18:22,200 --> 00:18:26,600
+desenvolvimento de cada uma das
+
+397
+00:18:23,880 --> 00:18:29,559
+atividades de negócio o que pode não ser
+
+398
+00:18:26,600 --> 00:18:31,960
+uma tarefa fácil Em algumas situações
+
+399
+00:18:29,559 --> 00:18:34,880
+E para isso eles se baseiam nas
+
+400
+00:18:31,960 --> 00:18:37,280
+dependências e na complexidade das
+
+401
+00:18:34,880 --> 00:18:40,240
+funcionalidades na própria equipe de
+
+402
+00:18:37,280 --> 00:18:42,880
+desenvolvimento e na carga horária
+
+403
+00:18:40,240 --> 00:18:42,880
+disponível
+
+404
+00:18:43,280 --> 00:18:48,919
+Ahã depois outra atividade
+
+405
+00:18:47,200 --> 00:18:52,000
+eh
+
+406
+00:18:48,919 --> 00:18:53,880
+aliás ainda continuando Continuando a
+
+407
+00:18:52,000 --> 00:18:56,960
+atividade determinar sequência de
+
+408
+00:18:53,880 --> 00:18:59,880
+desenvolvimento essa essa atividade é
+
+409
+00:18:56,960 --> 00:19:01,840
+precisa procurar eh tentar priorizar as
+
+410
+00:18:59,880 --> 00:19:05,760
+atividades com funcionalidades mais
+
+411
+00:19:01,840 --> 00:19:09,039
+complexas ou com risco considerado alto
+
+412
+00:19:05,760 --> 00:19:11,559
+eu sou um grande defensor da priorização
+
+413
+00:19:09,039 --> 00:19:13,960
+de atividades priorização de requisitos
+
+414
+00:19:11,559 --> 00:19:17,000
+aqui se pode trabalhar com alguma
+
+415
+00:19:13,960 --> 00:19:19,440
+técnica como a moscou para priorizar
+
+416
+00:19:17,000 --> 00:19:21,760
+Quais as atividades ou Quais as
+
+417
+00:19:19,440 --> 00:19:25,919
+funcionalidades mais
+
+418
+00:19:21,760 --> 00:19:28,039
+importantes ã alocar jun depois além
+
+419
+00:19:25,919 --> 00:19:31,080
+disso a a sequência de desenvolvimento
+
+420
+00:19:28,039 --> 00:19:33,200
+ela deve juntas atividades ou
+
+421
+00:19:31,080 --> 00:19:36,039
+funcionalidades que têm dependência uma
+
+422
+00:19:33,200 --> 00:19:38,480
+das outras eh deve-se considerar Marcos
+
+423
+00:19:36,039 --> 00:19:43,159
+externos quando isso for necessário para
+
+424
+00:19:38,480 --> 00:19:46,960
+determinar a as entregas e também
+
+425
+00:19:43,159 --> 00:19:48,679
+eh deve-se pensar na possibilidade de
+
+426
+00:19:46,960 --> 00:19:51,480
+distribuir o trabalho entre os
+
+427
+00:19:48,679 --> 00:19:51,480
+proprietários das
+
+428
+00:19:51,760 --> 00:19:56,720
+classes outra atividade se atribuem as
+
+429
+00:19:55,000 --> 00:20:00,159
+atividades negócio aos programadores
+
+430
+00:19:56,720 --> 00:20:01,480
+líderes é uma atividade obrigatória sob
+
+431
+00:20:00,159 --> 00:20:04,440
+responsabilidade da equipe de
+
+432
+00:20:01,480 --> 00:20:06,960
+planejamento e essa atividade ela
+
+433
+00:20:04,440 --> 00:20:09,080
+determina quais programadores Líder vão
+
+434
+00:20:06,960 --> 00:20:12,280
+ser proprietários de quais atividades de
+
+435
+00:20:09,080 --> 00:20:14,520
+negócio em uma em um segundo momento
+
+436
+00:20:12,280 --> 00:20:17,880
+esses programadores líderes vão
+
+437
+00:20:14,520 --> 00:20:21,320
+hã delegar algumas funções para as as
+
+438
+00:20:17,880 --> 00:20:21,320
+equipes de desenvolvimento
+
+439
+00:20:22,240 --> 00:20:29,360
+Ahã ainda dentro dessa atividade essa
+
+440
+00:20:25,960 --> 00:20:31,960
+atribuição de propriedade ela considera
+
+441
+00:20:29,360 --> 00:20:35,559
+a dependência entre as funcionalidades e
+
+442
+00:20:31,960 --> 00:20:38,520
+as classes que os programadores líderes
+
+443
+00:20:35,559 --> 00:20:40,360
+já são proprietários a sequência de
+
+444
+00:20:38,520 --> 00:20:44,280
+desenvolvimento que foi produzida na
+
+445
+00:20:40,360 --> 00:20:47,039
+atividade anterior a complexidade das
+
+446
+00:20:44,280 --> 00:20:49,080
+funcionalidades levando em consideração
+
+447
+00:20:47,039 --> 00:20:52,320
+também a carga de trabalho que foi
+
+448
+00:20:49,080 --> 00:20:52,320
+alocada aos programadores
+
+449
+00:20:53,600 --> 00:20:58,919
+líderes atividade seguinte atribuir
+
+450
+00:20:56,440 --> 00:21:01,360
+classe aos desenvolvedores é uma aidade
+
+451
+00:20:58,919 --> 00:21:05,039
+obrigatória sob responsabilidade da
+
+452
+00:21:01,360 --> 00:21:08,760
+equipe de planejamento ela deve atribuir
+
+453
+00:21:05,039 --> 00:21:08,760
+a propriedade das classes aos
+
+454
+00:21:10,200 --> 00:21:15,400
+desenvolvedores eles se baseiam nisso
+
+455
+00:21:13,320 --> 00:21:17,080
+eles se baseiam para isso eles se
+
+456
+00:21:15,400 --> 00:21:19,600
+baseiam na distribuição da carga de
+
+457
+00:21:17,080 --> 00:21:24,480
+trabalho que os desenvolvedores eh
+
+458
+00:21:19,600 --> 00:21:27,520
+possuem a complexidade das das classes
+
+459
+00:21:24,480 --> 00:21:30,559
+novamente deve-se priorizar as classes
+
+460
+00:21:27,520 --> 00:21:34,480
+de maior complexidade de maior
+
+461
+00:21:30,559 --> 00:21:36,159
+risco isso é útil para enfocar Quais são
+
+462
+00:21:34,480 --> 00:21:37,799
+as as as classes que deverão ser
+
+463
+00:21:36,159 --> 00:21:40,640
+desenvolvidas primeiro
+
+464
+00:21:37,799 --> 00:21:42,000
+Ah também a intensidade do uso das
+
+465
+00:21:40,640 --> 00:21:44,000
+classes quais classes são mais
+
+466
+00:21:42,000 --> 00:21:46,600
+utilizadas ou serão mais utilizadas O
+
+467
+00:21:44,000 --> 00:21:51,080
+sistema também deve se priorizar esse
+
+468
+00:21:46,600 --> 00:21:53,279
+tipo de classe e também eh ele se baseia
+
+469
+00:21:51,080 --> 00:21:56,520
+na sequência de
+
+470
+00:21:53,279 --> 00:21:59,440
+desenvolvimento as saídas do processo de
+
+471
+00:21:56,520 --> 00:22:01,320
+planejar por funcionalidade são os
+
+472
+00:21:59,440 --> 00:22:03,840
+prazos para a conclusão de
+
+473
+00:22:01,320 --> 00:22:05,679
+desenvolvimento que se refere a cada uma
+
+474
+00:22:03,840 --> 00:22:08,799
+das atividades de negócio
+
+475
+00:22:05,679 --> 00:22:11,760
+a atribuição dos programadores líderes a
+
+476
+00:22:08,799 --> 00:22:13,720
+cada uma das atividades de negócio os
+
+477
+00:22:11,760 --> 00:22:16,840
+prazos para a conclusão do
+
+478
+00:22:13,720 --> 00:22:19,480
+desenvolvimento eh referentes a cada uma
+
+479
+00:22:16,840 --> 00:22:22,320
+das áreas de negócio e a lista dos
+
+480
+00:22:19,480 --> 00:22:25,000
+desenvolvedores e das classes que eles
+
+481
+00:22:22,320 --> 00:22:28,720
+são proprietários e as classes que foram
+
+482
+00:22:25,000 --> 00:22:30,400
+atribuídas a eles
+
+483
+00:22:28,720 --> 00:22:32,919
+agora vou falar sobre os processos da
+
+484
+00:22:30,400 --> 00:22:37,159
+fase de construção
+
+485
+00:22:32,919 --> 00:22:40,600
+e é uma fase iterativa ou seja esse
+
+486
+00:22:37,159 --> 00:22:43,640
+ciclo pode se repetir várias vezes cada
+
+487
+00:22:40,600 --> 00:22:46,679
+ciclo eh em geral ocupa de uma a duas
+
+488
+00:22:43,640 --> 00:22:49,679
+semanas e tem dois processos ou dois
+
+489
+00:22:46,679 --> 00:22:53,200
+subprocessos principais que são o dpf
+
+490
+00:22:49,679 --> 00:22:56,000
+que é o detalhar ou modelar ou projetar
+
+491
+00:22:53,200 --> 00:22:59,240
+com funcionalidade onde o projeto
+
+492
+00:22:56,000 --> 00:23:01,400
+orientado a objeto será eh efetivamente
+
+493
+00:22:59,240 --> 00:23:05,480
+desenvolvido embora ele já tenha sido
+
+494
+00:23:01,400 --> 00:23:09,200
+iniciado na fase nas fases
+
+495
+00:23:05,480 --> 00:23:11,400
+anteriores e a outra o outro subprocesso
+
+496
+00:23:09,200 --> 00:23:13,720
+é o CPF que é o construir por
+
+497
+00:23:11,400 --> 00:23:16,279
+funcionalidade que é a codificação
+
+498
+00:23:13,720 --> 00:23:16,279
+propriamente
+
+499
+00:23:17,559 --> 00:23:25,039
+D Então as atividades do detalhar por
+
+500
+00:23:21,679 --> 00:23:27,840
+funcionalidade ou eh projetar por
+
+501
+00:23:25,039 --> 00:23:30,279
+funcionalidade o a primeira delas é
+
+502
+00:23:27,840 --> 00:23:32,080
+formar equipe de funcionalidades é uma
+
+503
+00:23:30,279 --> 00:23:35,480
+atividade obrigatória sob
+
+504
+00:23:32,080 --> 00:23:38,400
+responsabilidade do programador Líder
+
+505
+00:23:35,480 --> 00:23:39,960
+então cria um um pacote de
+
+506
+00:23:38,400 --> 00:23:42,080
+funcionalidades que precisaram ser
+
+507
+00:23:39,960 --> 00:23:44,520
+trabalhados naquele ciclo naquela
+
+508
+00:23:42,080 --> 00:23:44,520
+iteração
+
+509
+00:23:44,559 --> 00:23:51,000
+ã baseado nessas nas classes envolvidas
+
+510
+00:23:47,880 --> 00:23:54,159
+eh com essas funcionalidades se
+
+511
+00:23:51,000 --> 00:23:56,679
+estabelece a equipe de funcionalidades
+
+512
+00:23:54,159 --> 00:23:58,640
+que é composta pelos proprietários
+
+513
+00:23:56,679 --> 00:24:01,200
+dessas classes
+
+514
+00:23:58,640 --> 00:24:04,840
+e se atualiza o controle de andamento de
+
+515
+00:24:01,200 --> 00:24:07,520
+projeto determinando que o pacote de
+
+516
+00:24:04,840 --> 00:24:09,400
+funcionalidades atual que o pacote de
+
+517
+00:24:07,520 --> 00:24:12,919
+funcionalidades que foi produzido agora
+
+518
+00:24:09,400 --> 00:24:16,480
+nessa atividade eh está sendo trabalhado
+
+519
+00:24:12,919 --> 00:24:19,840
+correntemente então basicamente essa
+
+520
+00:24:16,480 --> 00:24:21,400
+atividade essa etapa Escolhe um conjunto
+
+521
+00:24:19,840 --> 00:24:25,720
+de funcionalidades que serão
+
+522
+00:24:21,400 --> 00:24:25,720
+desenvolvidas nesse ciclo nessa
+
+523
+00:24:25,880 --> 00:24:29,440
+interação depois se faz um estudo de
+
+524
+00:24:28,360 --> 00:24:32,520
+dirigido de
+
+525
+00:24:29,440 --> 00:24:34,520
+domínio isto é uma atividade
+
+526
+00:24:32,520 --> 00:24:36,120
+opcional responsabilidade do
+
+527
+00:24:34,520 --> 00:24:40,840
+especialista de domínio Ela será
+
+528
+00:24:36,120 --> 00:24:45,240
+realizada se ah as alguma funcionalidade
+
+529
+00:24:40,840 --> 00:24:47,399
+se demonstrar eh muito complexa então o
+
+530
+00:24:45,240 --> 00:24:50,159
+especialista domínio ele vai novamente
+
+531
+00:24:47,399 --> 00:24:54,440
+conduzir um estudo dirigido sobre
+
+532
+00:24:50,159 --> 00:24:56,440
+domínio com um pouco mais detalhe para
+
+533
+00:24:54,440 --> 00:24:58,480
+tentar detalhar melhor aquela
+
+534
+00:24:56,440 --> 00:24:59,760
+funcionalidade em questão ou o conjunto
+
+535
+00:24:58,480 --> 00:25:03,760
+de funcionalidades
+
+536
+00:24:59,760 --> 00:25:05,720
+eh antes que o projeto seja eh
+
+537
+00:25:03,760 --> 00:25:08,320
+efetivamente
+
+538
+00:25:05,720 --> 00:25:10,679
+iniciado para basicamente tornar a
+
+539
+00:25:08,320 --> 00:25:14,440
+compreensão daquela funcionalidade
+
+540
+00:25:10,679 --> 00:25:14,440
+eh mais fácil de
+
+541
+00:25:15,480 --> 00:25:20,279
+entender atividade seguinte é o estudo
+
+542
+00:25:18,440 --> 00:25:22,919
+da documentação de referência também é
+
+543
+00:25:20,279 --> 00:25:25,600
+opcional responsabilidade da equipe de
+
+544
+00:25:22,919 --> 00:25:30,720
+funcionalidades então se a complexidade
+
+545
+00:25:25,600 --> 00:25:33,679
+da funcionalidade for maior do que a o
+
+546
+00:25:30,720 --> 00:25:36,840
+esperado então a equipe pode ter que
+
+547
+00:25:33,679 --> 00:25:40,000
+estudar outros documentos
+
+548
+00:25:36,840 --> 00:25:42,640
+disponíveis e eventualmente estudar eh
+
+549
+00:25:40,000 --> 00:25:42,640
+softwares
+
+550
+00:25:44,000 --> 00:25:47,919
+legados em seguida se passa paraa
+
+551
+00:25:46,279 --> 00:25:50,080
+atividade de desenvolver os diagramas de
+
+552
+00:25:47,919 --> 00:25:52,799
+sequência os diagramas de sequência são
+
+553
+00:25:50,080 --> 00:25:54,720
+diagramas comportamentais da uml muito
+
+554
+00:25:52,799 --> 00:25:56,480
+úteis para detalhar um determinado
+
+555
+00:25:54,720 --> 00:25:59,120
+processo uma determinada
+
+556
+00:25:56,480 --> 00:26:01,600
+funcionalidade descobrir a ordem das
+
+557
+00:25:59,120 --> 00:26:04,600
+mensagens que serão disparadas entre os
+
+558
+00:26:01,600 --> 00:26:07,279
+objetos que comporão aquele processo e
+
+559
+00:26:04,600 --> 00:26:10,360
+que métodos deverão ser disparados entre
+
+560
+00:26:07,279 --> 00:26:11,960
+eles é uma atividade opcional sob
+
+561
+00:26:10,360 --> 00:26:15,919
+responsabilidade da equipe de
+
+562
+00:26:11,960 --> 00:26:17,799
+funcionalidades e eles modelam os
+
+563
+00:26:15,919 --> 00:26:20,600
+diagramas de sequência que são
+
+564
+00:26:17,799 --> 00:26:23,799
+necessários para descrever eh cada
+
+565
+00:26:20,600 --> 00:26:28,480
+funcionalidade a ser desenvolvida
+
+566
+00:26:23,799 --> 00:26:32,320
+Ah o modelo abrangente que foi eh
+
+567
+00:26:28,480 --> 00:26:36,720
+desenvolvido na dma na fase no no
+
+568
+00:26:32,320 --> 00:26:40,039
+subprocesso dma ele é refinado dessa vez
+
+569
+00:26:36,720 --> 00:26:42,039
+incluindo métodos ou seja os modelos
+
+570
+00:26:40,039 --> 00:26:44,520
+conceituais que haviam sido produzidos
+
+571
+00:26:42,039 --> 00:26:47,039
+na fase anterior passam a se tornar
+
+572
+00:26:44,520 --> 00:26:47,039
+modelos de
+
+573
+00:26:47,919 --> 00:26:53,919
+domínio depois se refina o modelo de
+
+574
+00:26:50,720 --> 00:26:55,919
+objetos ou modelo de domínio é uma
+
+575
+00:26:53,919 --> 00:26:59,760
+atividade obrigatória responsabilidade
+
+576
+00:26:55,919 --> 00:27:01,840
+do programador líder então utilizando o
+
+577
+00:26:59,760 --> 00:27:03,960
+sistema de controle de versões o
+
+578
+00:27:01,840 --> 00:27:07,200
+programador Líder ele cria uma área de
+
+579
+00:27:03,960 --> 00:27:11,480
+trabalho ã utilizando uma cópia das
+
+580
+00:27:07,200 --> 00:27:14,399
+classes necessárias para o modelo e essa
+
+581
+00:27:11,480 --> 00:27:16,520
+cópia Ela é disponibilizada para equipe
+
+582
+00:27:14,399 --> 00:27:16,520
+de
+
+583
+00:27:17,120 --> 00:27:22,520
+funcionalidades ainda dentro dessa
+
+584
+00:27:19,120 --> 00:27:25,720
+atividade a equipe de funcionalidade vai
+
+585
+00:27:22,520 --> 00:27:29,640
+ter um acesso compartilhado essa cópia
+
+586
+00:27:25,720 --> 00:27:33,360
+mas o restante da da das pessoas dos
+
+587
+00:27:29,640 --> 00:27:36,960
+H profissionais que participam do
+
+588
+00:27:33,360 --> 00:27:39,600
+projeto não terão acesso a essa cópia
+
+589
+00:27:36,960 --> 00:27:40,799
+Enquanto essa cópia não for salva com
+
+590
+00:27:39,600 --> 00:27:44,720
+uma nova versão
+
+591
+00:27:40,799 --> 00:27:48,039
+H das classes no Sistema de Controle de
+
+592
+00:27:44,720 --> 00:27:51,320
+versões a equipe de funcionalidades ela
+
+593
+00:27:48,039 --> 00:27:53,080
+adiciona métodos atributos associações e
+
+594
+00:27:51,320 --> 00:27:56,519
+novas classes que forem consideradas
+
+595
+00:27:53,080 --> 00:28:00,120
+necessárias ao modelo então vai se
+
+596
+00:27:56,519 --> 00:28:00,120
+refinando o modelo de domínio
+
+597
+00:28:01,320 --> 00:28:08,720
+ah a sexta atividade é a escrita das
+
+598
+00:28:05,480 --> 00:28:11,440
+interfaces e das assinaturas das classes
+
+599
+00:28:08,720 --> 00:28:13,519
+e métodos é uma atividade obrigatória
+
+600
+00:28:11,440 --> 00:28:16,279
+sobre responsabilidade da equipe de
+
+601
+00:28:13,519 --> 00:28:20,000
+funcionalidades então o proprietário de
+
+602
+00:28:16,279 --> 00:28:24,159
+cada classe ele escreve as interfaces
+
+603
+00:28:20,000 --> 00:28:26,200
+das classes isso também inclui os a
+
+604
+00:28:24,159 --> 00:28:29,720
+definição a escrita dos atributos e dos
+
+605
+00:28:26,200 --> 00:28:32,080
+seus tipos h a a Declaração dos métodos
+
+606
+00:28:29,720 --> 00:28:34,399
+e a assinatura desses métodos que inclui
+
+607
+00:28:32,080 --> 00:28:38,159
+os parâmetros que recebem e os valores
+
+608
+00:28:34,399 --> 00:28:42,320
+que eles Retornam H também se definem
+
+609
+00:28:38,159 --> 00:28:42,320
+possíveis exceções e mensagens
+
+610
+00:28:43,080 --> 00:28:48,559
+necessárias as saídas do processo
+
+611
+00:28:45,919 --> 00:28:52,279
+detalhar por funcionalidad são uma capa
+
+612
+00:28:48,559 --> 00:28:55,080
+com comentários que descreve o pacote de
+
+613
+00:28:52,279 --> 00:28:58,279
+funcionalidades de uma forma ã
+
+614
+00:28:55,080 --> 00:29:00,919
+razoavelmente Clara os requisitos que
+
+615
+00:28:58,279 --> 00:29:04,799
+estão sendo abordadas na por aquele
+
+616
+00:29:00,919 --> 00:29:07,399
+pacote naquela interação eh os diagramas
+
+617
+00:29:04,799 --> 00:29:08,960
+de sequência produzidos os possíveis
+
+618
+00:29:07,399 --> 00:29:12,240
+projetos alternativos Se isso for
+
+619
+00:29:08,960 --> 00:29:15,360
+considerado necessário h o modelo de
+
+620
+00:29:12,240 --> 00:29:18,320
+classes atualizado ou seja modelo de
+
+621
+00:29:15,360 --> 00:29:21,360
+domínio as interfaces de classe que
+
+622
+00:29:18,320 --> 00:29:24,120
+foram geradas e a lista de tarefas que
+
+623
+00:29:21,360 --> 00:29:26,519
+vão ser atribuídas aos desenvolvedores
+
+624
+00:29:24,120 --> 00:29:29,519
+que foi gerada em função dessas
+
+625
+00:29:26,519 --> 00:29:29,519
+atividades
+
+626
+00:29:30,200 --> 00:29:33,919
+e agora nós vamos trabalhar com o
+
+627
+00:29:31,960 --> 00:29:36,519
+subprocesso de construir por
+
+628
+00:29:33,919 --> 00:29:38,960
+funcionalidade a primeira atividade é
+
+629
+00:29:36,519 --> 00:29:41,360
+implementar classe métodos ela é
+
+630
+00:29:38,960 --> 00:29:43,919
+obrigatória so responsabilidade da
+
+631
+00:29:41,360 --> 00:29:46,120
+equipe de funcionalidades basicamente os
+
+632
+00:29:43,919 --> 00:29:48,320
+proprietários das classes vão codificar
+
+633
+00:29:46,120 --> 00:29:51,159
+as classes e os
+
+634
+00:29:48,320 --> 00:29:53,840
+métodos colaborando entre si para
+
+635
+00:29:51,159 --> 00:29:53,840
+concluir essa
+
+636
+00:29:54,320 --> 00:29:59,360
+atividade depois o código vai ser
+
+637
+00:29:57,039 --> 00:30:02,240
+inspecionado Isso é uma atividade muito
+
+638
+00:29:59,360 --> 00:30:03,919
+importante ela é obrigatória sob
+
+639
+00:30:02,240 --> 00:30:06,880
+responsabilidade da equipe de
+
+640
+00:30:03,919 --> 00:30:07,960
+funcionalidades ela é coordenada pelo
+
+641
+00:30:06,880 --> 00:30:11,240
+programador
+
+642
+00:30:07,960 --> 00:30:13,000
+Líder ela pode ser feita antes ou depois
+
+643
+00:30:11,240 --> 00:30:17,039
+dos Testes de
+
+644
+00:30:13,000 --> 00:30:20,799
+unidade e basicamente as inspeções como
+
+645
+00:30:17,039 --> 00:30:24,760
+o nome já diz elas inspecionam analisam
+
+646
+00:30:20,799 --> 00:30:26,399
+esquadram o código para determinar se os
+
+647
+00:30:24,760 --> 00:30:29,360
+padrões de codificação estão sendo
+
+648
+00:30:26,399 --> 00:30:33,000
+seguidos se o código está limpo fácil de
+
+649
+00:30:29,360 --> 00:30:35,440
+entender se ele é flexível a mudanças se
+
+650
+00:30:33,000 --> 00:30:38,440
+ele não possui maus cheiros de código se
+
+651
+00:30:35,440 --> 00:30:42,320
+o código é elegante e foi devidamente
+
+652
+00:30:38,440 --> 00:30:44,559
+refatorado as as inspeções elas podem
+
+653
+00:30:42,320 --> 00:30:47,000
+ser feitas por analistas externos O que
+
+654
+00:30:44,559 --> 00:30:49,000
+é o mais recomendável mas eventualmente
+
+655
+00:30:47,000 --> 00:30:51,080
+ela pode ser feita pela própria equipe
+
+656
+00:30:49,000 --> 00:30:53,120
+de
+
+657
+00:30:51,080 --> 00:30:54,720
+funcionalidades depois se passa ao teste
+
+658
+00:30:53,120 --> 00:30:56,840
+de unidade que é uma atividade
+
+659
+00:30:54,720 --> 00:30:58,679
+obrigatória sob responsabilidade da
+
+660
+00:30:56,840 --> 00:31:01,880
+equipe de funcionalidades
+
+661
+00:30:58,679 --> 00:31:05,360
+onde os proprietários das classes vão
+
+662
+00:31:01,880 --> 00:31:08,840
+estabelecer vão Criar e vão executar os
+
+663
+00:31:05,360 --> 00:31:12,799
+testes de unidade sobre as suas classes
+
+664
+00:31:08,840 --> 00:31:15,399
+procurando por defeitos anomalias ou
+
+665
+00:31:12,799 --> 00:31:19,639
+inadequação aos
+
+666
+00:31:15,399 --> 00:31:21,840
+requisitos então o programador Líder ele
+
+667
+00:31:19,639 --> 00:31:24,480
+pode determinar também teste de
+
+668
+00:31:21,840 --> 00:31:27,960
+integração para verificar se as classes
+
+669
+00:31:24,480 --> 00:31:30,240
+conseguem se comunicar quando ele julgar
+
+670
+00:31:27,960 --> 00:31:30,240
+isso
+
+671
+00:31:30,440 --> 00:31:36,720
+necessário depois eh se passa a
+
+672
+00:31:34,039 --> 00:31:39,200
+atividade de promover a versão atual
+
+673
+00:31:36,720 --> 00:31:41,200
+chamada build que é uma atividade
+
+674
+00:31:39,200 --> 00:31:43,960
+obrigatória sob responsabilidade do
+
+675
+00:31:41,200 --> 00:31:46,799
+programador Líder Então à medida que os
+
+676
+00:31:43,960 --> 00:31:48,600
+desenvolvedores eles vão
+
+677
+00:31:46,799 --> 00:31:52,039
+eh
+
+678
+00:31:48,600 --> 00:31:55,159
+afirmando declarando que os testes de
+
+679
+00:31:52,039 --> 00:31:57,519
+unidade Eles foram bem sucedidos o
+
+680
+00:31:55,159 --> 00:32:01,039
+programador Líder então promove a versão
+
+681
+00:31:57,519 --> 00:32:05,159
+atual de cada classe A
+
+682
+00:32:01,039 --> 00:32:06,799
+build mas antes é necessário que essas
+
+683
+00:32:05,159 --> 00:32:09,120
+classes passem pelos testes de
+
+684
+00:32:06,799 --> 00:32:12,919
+integração ou seja verificar se elas
+
+685
+00:32:09,120 --> 00:32:15,919
+estão eh se comunicando trabalhando
+
+686
+00:32:12,919 --> 00:32:17,919
+juntos as saídas do processo de
+
+687
+00:32:15,919 --> 00:32:20,080
+construir por funcionalidade são as
+
+688
+00:32:17,919 --> 00:32:22,600
+classes promovidas a versão
+
+689
+00:32:20,080 --> 00:32:24,880
+atual depois que foram aprovadas nos
+
+690
+00:32:22,600 --> 00:32:28,120
+testes de unidade de integração
+
+691
+00:32:24,880 --> 00:32:30,679
+Ah e um conjunto de funcionalidades um
+
+692
+00:32:28,120 --> 00:32:34,200
+valor agregado para o cliente que ele já
+
+693
+00:32:30,679 --> 00:32:36,760
+pode começar a utilizar Lembrando que
+
+694
+00:32:34,200 --> 00:32:39,519
+essa é uma das interações outras
+
+695
+00:32:36,760 --> 00:32:42,159
+iterações poderão ser realizadas se o
+
+696
+00:32:39,519 --> 00:32:46,120
+software ainda não tiver sido concluído
+
+697
+00:32:42,159 --> 00:32:48,919
+então volta-se a detal a etapa de
+
+698
+00:32:46,120 --> 00:32:51,600
+detalhar funcionalidade cria-se um novo
+
+699
+00:32:48,919 --> 00:32:53,919
+pacote funcionalidades se executam todas
+
+700
+00:32:51,600 --> 00:32:56,880
+as atividades da fase anterior e depois
+
+701
+00:32:53,919 --> 00:32:59,840
+passe novamente a fase de construir por
+
+702
+00:32:56,880 --> 00:33:02,639
+funcionalidade até que o software seja
+
+703
+00:32:59,840 --> 00:33:08,320
+concluído
+
+704
+00:33:02,639 --> 00:33:11,559
+a o processo de fdd ele pratica
+
+705
+00:33:08,320 --> 00:33:14,639
+algumas algumas boas práticas de
+
+706
+00:33:11,559 --> 00:33:16,880
+desenvolvimento que são A modelagem
+
+707
+00:33:14,639 --> 00:33:20,120
+orientada a objetos do domínio
+
+708
+00:33:16,880 --> 00:33:23,760
+eh o desenvolvimento por funcionalidade
+
+709
+00:33:20,120 --> 00:33:27,080
+ele estabelece classes proprietárias
+
+710
+00:33:23,760 --> 00:33:28,840
+individualmente então isso com isso se
+
+711
+00:33:27,080 --> 00:33:31,760
+tenta evitar conflitos na
+
+712
+00:33:28,840 --> 00:33:35,600
+equipe existem equipes de recurso que
+
+713
+00:33:31,760 --> 00:33:39,960
+são pequenas equipes que tentam auxiliar
+
+714
+00:33:35,600 --> 00:33:43,320
+na no desenvolvimento e fornecer suporte
+
+715
+00:33:39,960 --> 00:33:46,240
+para para o projeto isso em todas as
+
+716
+00:33:43,320 --> 00:33:48,399
+fases do projeto do fdd inspeções
+
+717
+00:33:46,240 --> 00:33:50,000
+constantes O que é muito importante para
+
+718
+00:33:48,399 --> 00:33:52,679
+garantir a qualidade do
+
+719
+00:33:50,000 --> 00:33:54,480
+código gerenciamento e configuração para
+
+720
+00:33:52,679 --> 00:33:58,039
+determinar quais são os componentes
+
+721
+00:33:54,480 --> 00:34:00,039
+necessários para produzir uma versão de
+
+722
+00:33:58,039 --> 00:34:02,159
+uma determinada versão da daquele
+
+723
+00:34:00,039 --> 00:34:04,519
+software quais são os componentes que
+
+724
+00:34:02,159 --> 00:34:07,800
+compõem Quais são as classes necessárias
+
+725
+00:34:04,519 --> 00:34:12,839
+e possíveis outros
+
+726
+00:34:07,800 --> 00:34:16,399
+ã softwares outros arquivos de apoio
+
+727
+00:34:12,839 --> 00:34:19,079
+eh com bibliotecas arquivos de ajuda
+
+728
+00:34:16,399 --> 00:34:22,359
+arquivos de configuração
+
+729
+00:34:19,079 --> 00:34:26,720
+etc integração contínua de forma que o
+
+730
+00:34:22,359 --> 00:34:30,359
+cliente consiga H visualizar a evolução
+
+731
+00:34:26,720 --> 00:34:33,879
+do desenvolvimento do do software e
+
+732
+00:34:30,359 --> 00:34:35,159
+também a visibilidade dos Progressos e
+
+733
+00:34:33,879 --> 00:34:37,839
+resultados do
+
+734
+00:34:35,159 --> 00:34:42,679
+desenvolvimento além
+
+735
+00:34:37,839 --> 00:34:47,480
+disso esse processo ele tem várias
+
+736
+00:34:42,679 --> 00:34:49,560
+vantagens ele é bastante adequado para
+
+737
+00:34:47,480 --> 00:34:53,720
+equipes
+
+738
+00:34:49,560 --> 00:34:53,720
+grandes e projetos
+
+739
+00:34:53,879 --> 00:34:59,839
+grandes ele é útil para produzir
+
+740
+00:34:56,720 --> 00:35:02,640
+projetos bem atados desde o início desde
+
+741
+00:34:59,839 --> 00:35:04,960
+a primeira fase permite que muitas
+
+742
+00:35:02,640 --> 00:35:07,079
+equipes trabalhem simultaneamente isso
+
+743
+00:35:04,960 --> 00:35:11,240
+reduz o tempo de execução do
+
+744
+00:35:07,079 --> 00:35:13,839
+projeto o processo ele produz muita
+
+745
+00:35:11,240 --> 00:35:17,520
+documentação o que permite que ele seja
+
+746
+00:35:13,839 --> 00:35:20,280
+muito rastreável a rastreabilidade eh
+
+747
+00:35:17,520 --> 00:35:22,440
+permite determinar a origem de requisito
+
+748
+00:35:20,280 --> 00:35:24,240
+que é a rastreabilidade para trás
+
+749
+00:35:22,440 --> 00:35:26,320
+determinando quem pediu porque pediu
+
+750
+00:35:24,240 --> 00:35:29,680
+quando pediu e a rastreabilidade para a
+
+751
+00:35:26,320 --> 00:35:32,040
+frente determina que fat serão alterados
+
+752
+00:35:29,680 --> 00:35:34,680
+pela mudança num requisito numa
+
+753
+00:35:32,040 --> 00:35:38,480
+funcionalidade
+
+754
+00:35:34,680 --> 00:35:40,800
+Ah esse essa grande documentação ela
+
+755
+00:35:38,480 --> 00:35:42,079
+torna mais fácil identificar lacunas e
+
+756
+00:35:40,800 --> 00:35:47,640
+corrigi-las
+
+757
+00:35:42,079 --> 00:35:51,760
+eh é importante destacar que isso
+
+758
+00:35:47,640 --> 00:35:54,640
+ã derruba o mito Que métodos ágeis não
+
+759
+00:35:51,760 --> 00:35:57,680
+possuem não produzem documentação Eles
+
+760
+00:35:54,640 --> 00:36:01,160
+produzem documentação fdd produz
+
+761
+00:35:57,680 --> 00:36:03,680
+bastante documentação a diferença com
+
+762
+00:36:01,160 --> 00:36:07,720
+relação aos processos prescritivos é que
+
+763
+00:36:03,680 --> 00:36:10,599
+eles não gostam não aceitam produzir
+
+764
+00:36:07,720 --> 00:36:13,880
+documentação burocrática ou inútil que
+
+765
+00:36:10,599 --> 00:36:17,000
+não ajuda a solucionar o problema ou a
+
+766
+00:36:13,880 --> 00:36:19,520
+compreender o problema mas fdd é um
+
+767
+00:36:17,000 --> 00:36:21,880
+método ágil que produz muita
+
+768
+00:36:19,520 --> 00:36:23,760
+documentação Outra vantagem é que as
+
+769
+00:36:21,880 --> 00:36:28,359
+equipes trabalham com as etapas de
+
+770
+00:36:23,760 --> 00:36:28,359
+desenvolvimento com bastante agilidade
+
+771
+00:36:28,640 --> 00:36:34,040
+agora tem as desvantagens Ah esse
+
+772
+00:36:31,599 --> 00:36:38,200
+processo ele não funciona bem com
+
+773
+00:36:34,040 --> 00:36:40,920
+equipes pequenas H porque o projeto fdd
+
+774
+00:36:38,200 --> 00:36:45,400
+ele tem muitas tarefas muitas
+
+775
+00:36:40,920 --> 00:36:49,079
+atividades e muitos papéis
+
+776
+00:36:45,400 --> 00:36:51,000
+eh pode não necessariamente é uma
+
+777
+00:36:49,079 --> 00:36:54,359
+desvantagem Na minha opinião não não
+
+778
+00:36:51,000 --> 00:36:58,800
+necessariamente é uma desvantagem mas
+
+779
+00:36:54,359 --> 00:37:02,160
+ã ele gera uma grande documentação
+
+780
+00:36:58,800 --> 00:37:03,960
+escrita nas primeiras fases do projeto e
+
+781
+00:37:02,160 --> 00:37:07,800
+por isso novamente é necessário uma
+
+782
+00:37:03,960 --> 00:37:09,599
+equipe grande e uma outra possível
+
+783
+00:37:07,800 --> 00:37:11,200
+desvantagem é que o projeto depende
+
+784
+00:37:09,599 --> 00:37:13,359
+muito das decisões dos programadores
+
+785
+00:37:11,200 --> 00:37:17,640
+líderes eles precisam ter bastante
+
+786
+00:37:13,359 --> 00:37:17,640
+experiência para desempenhar esse
+
+787
+00:37:17,720 --> 00:37:28,200
+papel e nós terminamos mais essa
+
+788
+00:37:22,480 --> 00:37:30,119
+aula nós vimos então o processo ágil
+
+789
+00:37:28,200 --> 00:37:33,640
+de desenvolvimento dirigido a
+
+790
+00:37:30,119 --> 00:37:36,640
+funcionalidades o fdd feature driving
+
+791
+00:37:33,640 --> 00:37:38,640
+development eu espero que vocês tenham
+
+792
+00:37:36,640 --> 00:37:41,119
+gostado dessa aula Espero que ela tenha
+
+793
+00:37:38,640 --> 00:37:42,880
+sido útil se vocês gostaram dessa aula
+
+794
+00:37:41,119 --> 00:37:45,240
+eu peço então que vocês curtam esse
+
+795
+00:37:42,880 --> 00:37:47,280
+vídeo compartilhem com quem possa se
+
+796
+00:37:45,240 --> 00:37:49,119
+interessar e se ainda não estão
+
+797
+00:37:47,280 --> 00:37:52,000
+inscritos eu peço que você se inscrevam
+
+798
+00:37:49,119 --> 00:37:54,920
+no canal obrigado pela atenção nós nos
+
+799
+00:37:52,000 --> 00:37:54,920
+vemos nas próximas
+
+800
+00:37:56,440 --> 00:38:00,480
+aulas Y
+

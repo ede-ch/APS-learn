@@ -1,0 +1,3420 @@
+1
+00:00:00,720 --> 00:00:03,440
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:02,040 --> 00:00:04,360
+Engenharia de Software com ênfase em
+
+3
+00:00:03,440 --> 00:00:05,760
+UML.
+
+4
+00:00:04,360 --> 00:00:07,600
+Eu sou o professor Juliano Guedes e eu
+
+5
+00:00:05,760 --> 00:00:09,680
+já atuo na área de modelagem de software
+
+6
+00:00:07,600 --> 00:00:11,400
+há vários anos. Eu tenho quatro livros
+
+7
+00:00:09,680 --> 00:00:12,920
+publicados sobre o assunto e eu já
+
+8
+00:00:11,400 --> 00:00:15,200
+ministrei diversas palestras, cursos
+
+9
+00:00:12,920 --> 00:00:16,520
+técnicos sobre a linguagem de modelagem
+
+10
+00:00:15,200 --> 00:00:18,280
+UML.
+
+11
+00:00:16,520 --> 00:00:20,520
+Na aula de hoje, nós vamos falar sobre o
+
+12
+00:00:18,280 --> 00:00:22,920
+diagrama de implantação, o diagrama com
+
+13
+00:00:20,520 --> 00:00:26,560
+a visão mais física da UML.
+
+14
+00:00:22,920 --> 00:00:26,560
+Então, vamos dar início à nossa aula.
+
+15
+00:00:27,640 --> 00:00:30,240
+Eu gosto sempre de fazer uma pequena
+
+16
+00:00:28,880 --> 00:00:31,760
+propaganda, como eu falei, eu já
+
+17
+00:00:30,240 --> 00:00:33,680
+publiquei quatro livros sobre a
+
+18
+00:00:31,760 --> 00:00:35,840
+linguagem UML. O meu primeiro livro foi
+
+19
+00:00:33,680 --> 00:00:38,720
+o UML uma abordagem prática, que na
+
+20
+00:00:35,840 --> 00:00:41,240
+época tratava sobre a UML 1.5, mas já
+
+21
+00:00:38,720 --> 00:00:44,120
+incluía a UML 2 no final.
+
+22
+00:00:41,240 --> 00:00:45,720
+Depois eu criei um guia exclusivamente
+
+23
+00:00:44,120 --> 00:00:47,480
+sobre o UML 2, que foi o guia de
+
+24
+00:00:45,720 --> 00:00:49,560
+consulta rápida.
+
+25
+00:00:47,480 --> 00:00:51,560
+Ah, poucos anos depois eu transformei
+
+26
+00:00:49,560 --> 00:00:54,000
+esse guia num livro mais completo, que
+
+27
+00:00:51,560 --> 00:00:56,160
+foi o UML 2 guia prático.
+
+28
+00:00:54,000 --> 00:00:57,280
+E depois eu lancei o meu livro mais
+
+29
+00:00:56,160 --> 00:00:58,440
+atual,
+
+30
+00:00:57,280 --> 00:01:00,600
+que
+
+31
+00:00:58,440 --> 00:01:03,680
+é o UML 2 uma abordagem prática que se
+
+32
+00:01:00,600 --> 00:01:05,600
+encontra na terceira edição.
+
+33
+00:01:03,680 --> 00:01:06,760
+Mas vamos ao conteúdo.
+
+34
+00:01:05,600 --> 00:01:08,280
+Então,
+
+35
+00:01:06,760 --> 00:01:10,120
+o diagrama de implantação, como eu já
+
+36
+00:01:08,280 --> 00:01:11,600
+falei, é o diagrama com a visão mais
+
+37
+00:01:10,120 --> 00:01:14,040
+física da UML.
+
+38
+00:01:11,600 --> 00:01:15,480
+Ele se concentra em representar os
+
+39
+00:01:14,040 --> 00:01:17,520
+servidores
+
+40
+00:01:15,480 --> 00:01:20,480
+e os ambientes de execução que irão
+
+41
+00:01:17,520 --> 00:01:22,480
+suportar os
+
+42
+00:01:20,480 --> 00:01:26,040
+ah, os artefatos
+
+43
+00:01:22,480 --> 00:01:28,400
+do meu sistema propriamente dito.
+
+44
+00:01:26,040 --> 00:01:30,120
+Então, ele foca a questão da organização
+
+45
+00:01:28,400 --> 00:01:32,640
+da estrutura,
+
+46
+00:01:30,120 --> 00:01:34,800
+a partir da qual o meu software vai ser
+
+47
+00:01:32,640 --> 00:01:37,720
+implantado e executado,
+
+48
+00:01:34,800 --> 00:01:40,960
+se concentrando em termos de hardware
+
+49
+00:01:37,720 --> 00:01:40,960
+e software de apoio.
+
+50
+00:01:42,000 --> 00:01:46,120
+Ah,
+
+51
+00:01:43,720 --> 00:01:49,440
+o diagrama de de implantação, ele pode
+
+52
+00:01:46,120 --> 00:01:52,680
+representar o hardware físico.
+
+53
+00:01:49,440 --> 00:01:55,320
+Como hardware físico, nós podemos, ah,
+
+54
+00:01:52,680 --> 00:01:56,240
+dizer computadores pessoais
+
+55
+00:01:55,320 --> 00:01:59,280
+ou os
+
+56
+00:01:56,240 --> 00:02:01,400
+que suportarão o sistema.
+
+57
+00:01:59,280 --> 00:02:02,800
+Como esses
+
+58
+00:02:01,400 --> 00:02:04,840
+computadores,
+
+59
+00:02:02,800 --> 00:02:07,560
+eles estarão conectados
+
+60
+00:02:04,840 --> 00:02:09,759
+e quais protocolos serão utilizados para
+
+61
+00:02:07,560 --> 00:02:12,520
+que eles se comuniquem e transmitam
+
+62
+00:02:09,759 --> 00:02:12,520
+informações.
+
+63
+00:02:13,080 --> 00:02:17,120
+Ele também, como eu falei, pode
+
+64
+00:02:14,680 --> 00:02:18,800
+representar ambientes de execução.
+
+65
+00:02:17,120 --> 00:02:21,520
+Ambientes de execução
+
+66
+00:02:18,800 --> 00:02:23,320
+é o software de apoio necessário para
+
+67
+00:02:21,520 --> 00:02:24,600
+suportar o sistema que irá ser
+
+68
+00:02:23,320 --> 00:02:26,800
+implantado.
+
+69
+00:02:24,600 --> 00:02:29,600
+Então, por exemplo, ambientes de
+
+70
+00:02:26,800 --> 00:02:31,320
+execução podem ser servidores web,
+
+71
+00:02:29,600 --> 00:02:32,720
+servidores de aplicação,
+
+72
+00:02:31,320 --> 00:02:35,280
+sistemas gerenciadores de banco de
+
+73
+00:02:32,720 --> 00:02:38,680
+dados, máquinas virtuais e até mesmo
+
+74
+00:02:35,280 --> 00:02:38,680
+sistemas operacionais.
+
+75
+00:02:40,040 --> 00:02:44,959
+E esse diagrama, ele também modela os
+
+76
+00:02:42,000 --> 00:02:47,560
+artefatos. Os artefatos, eles são os
+
+77
+00:02:44,959 --> 00:02:50,680
+elementos do sistema que vai ser
+
+78
+00:02:47,560 --> 00:02:54,400
+implantado. Eles são manifestações
+
+79
+00:02:50,680 --> 00:02:56,560
+dos módulos lógicos do meu sistema.
+
+80
+00:02:54,400 --> 00:02:58,800
+Então, o diagrama, ele modela esses
+
+81
+00:02:56,560 --> 00:03:01,680
+artefatos e determina onde, em que
+
+82
+00:02:58,800 --> 00:03:03,680
+servidores eles estarão
+
+83
+00:03:01,680 --> 00:03:05,239
+distribuídos, em que servidores eles
+
+84
+00:03:03,680 --> 00:03:08,400
+serão implantados
+
+85
+00:03:05,239 --> 00:03:11,239
+e eventualmente replicados, uma vez que
+
+86
+00:03:08,400 --> 00:03:15,239
+esses artefatos, eles podem estar
+
+87
+00:03:11,239 --> 00:03:15,239
+repetidos em vários servidores.
+
+88
+00:03:16,040 --> 00:03:20,600
+Ah, o diagrama de implantação,
+
+89
+00:03:18,440 --> 00:03:24,200
+ele costuma ser mais útil quando o
+
+90
+00:03:20,600 --> 00:03:26,680
+sistema, ele vai ser executado sobre
+
+91
+00:03:24,200 --> 00:03:30,200
+múltiplos servidores.
+
+92
+00:03:26,680 --> 00:03:31,959
+Onde alguns desses servidores executarão
+
+93
+00:03:30,200 --> 00:03:34,360
+determinados módulos do software e
+
+94
+00:03:31,959 --> 00:03:37,120
+outros outros módulos.
+
+95
+00:03:34,360 --> 00:03:40,519
+Ou que armazenem arquivos necessários
+
+96
+00:03:37,120 --> 00:03:43,480
+para que o o software rode.
+
+97
+00:03:40,519 --> 00:03:46,200
+Agora, se o software, ele foi projetado
+
+98
+00:03:43,480 --> 00:03:47,720
+para ser executado em uma máquina
+
+99
+00:03:46,200 --> 00:03:48,880
+individual,
+
+100
+00:03:47,720 --> 00:03:52,280
+que
+
+101
+00:03:48,880 --> 00:03:54,720
+não tenha comunicação com outro hardware
+
+102
+00:03:52,280 --> 00:03:57,240
+e que os módulos estejam, os módulos do
+
+103
+00:03:54,720 --> 00:03:59,240
+meu software estejam todos implantados
+
+104
+00:03:57,240 --> 00:04:01,040
+nessa máquina, muitas vezes não é
+
+105
+00:03:59,240 --> 00:04:03,640
+necessário criar um diagrama de
+
+106
+00:04:01,040 --> 00:04:03,640
+implantação.
+
+107
+00:04:04,640 --> 00:04:08,840
+Bom, vamos falar sobre nós.
+
+108
+00:04:07,040 --> 00:04:11,800
+Os nós, eles são os elementos mais
+
+109
+00:04:08,840 --> 00:04:13,640
+básicos do diagrama de implantação.
+
+110
+00:04:11,800 --> 00:04:15,400
+Um nó, ele representa um recurso
+
+111
+00:04:13,640 --> 00:04:16,400
+computacional.
+
+112
+00:04:15,400 --> 00:04:20,560
+Ah,
+
+113
+00:04:16,400 --> 00:04:22,320
+ou seja, ele é capaz de hospedar
+
+114
+00:04:20,560 --> 00:04:25,000
+artefatos,
+
+115
+00:04:22,320 --> 00:04:27,760
+ah, executar esses artefatos,
+
+116
+00:04:25,000 --> 00:04:30,800
+ah, e ele pode representar
+
+117
+00:04:27,760 --> 00:04:33,400
+um dispositivo, ou seja, um recurso de
+
+118
+00:04:30,800 --> 00:04:35,320
+hardware, ou um ambiente de execução,
+
+119
+00:04:33,400 --> 00:04:37,680
+um recurso de software. Aí, no caso,
+
+120
+00:04:35,320 --> 00:04:41,000
+seria um software de apoio.
+
+121
+00:04:37,680 --> 00:04:43,880
+Um dispositivo seria um hardware, um
+
+122
+00:04:41,000 --> 00:04:46,680
+dispositivo físico, um elemento físico
+
+123
+00:04:43,880 --> 00:04:48,640
+do, onde, ah, o meu software será
+
+124
+00:04:46,680 --> 00:04:50,320
+implantado.
+
+125
+00:04:48,640 --> 00:04:51,320
+E o ambiente de execução é um software
+
+126
+00:04:50,320 --> 00:04:56,080
+de apoio.
+
+127
+00:04:51,320 --> 00:05:00,400
+Um ambiente que permite, ah, executar os
+
+128
+00:04:56,080 --> 00:05:00,400
+artefatos, os módulos do meu sistema.
+
+129
+00:05:01,520 --> 00:05:06,120
+Como recurso de hardware, o nó, ele pode
+
+130
+00:05:03,720 --> 00:05:08,480
+representar um servidor físico de
+
+131
+00:05:06,120 --> 00:05:10,480
+aplicação, ou seja, uma máquina física
+
+132
+00:05:08,480 --> 00:05:13,400
+que rode uma aplicação,
+
+133
+00:05:10,480 --> 00:05:15,320
+ah, onde um ou mais módulos do software
+
+134
+00:05:13,400 --> 00:05:16,760
+que eu pretendo implantar serão
+
+135
+00:05:15,320 --> 00:05:18,320
+executados.
+
+136
+00:05:16,760 --> 00:05:20,120
+Ele pode representar também um servidor
+
+137
+00:05:18,320 --> 00:05:23,480
+físico de arquivos,
+
+138
+00:05:20,120 --> 00:05:26,760
+que é responsável pelo armazenamento dos
+
+139
+00:05:23,480 --> 00:05:29,280
+arquivos que são consultados ou gerados
+
+140
+00:05:26,760 --> 00:05:31,280
+pelos módulos do meu sistema.
+
+141
+00:05:29,280 --> 00:05:32,840
+Ele pode ser um servidor físico web, um
+
+142
+00:05:31,280 --> 00:05:35,080
+servidor físico de banco de dados, um
+
+143
+00:05:32,840 --> 00:05:37,600
+servidor físico de arquivos,
+
+144
+00:05:35,080 --> 00:05:39,080
+ah, uma estação de trabalho utilizado
+
+145
+00:05:37,600 --> 00:05:41,240
+por um usuário,
+
+146
+00:05:39,080 --> 00:05:44,240
+a própria máquina do, de um cliente, o
+
+147
+00:05:41,240 --> 00:05:47,320
+celular de um cliente,
+
+148
+00:05:44,240 --> 00:05:48,880
+esse tipo de coisa. Então, ah,
+
+149
+00:05:47,320 --> 00:05:51,200
+quando ele representa um de hardware,
+
+150
+00:05:48,880 --> 00:05:53,720
+quando ele é um dispositivo, ele pode,
+
+151
+00:05:51,200 --> 00:05:59,040
+ah, representar qualquer elemento físico
+
+152
+00:05:53,720 --> 00:05:59,040
+necessário à execução do meu sistema.
+
+153
+00:05:59,320 --> 00:06:03,240
+Já quando ele representa um ambiente de
+
+154
+00:06:01,960 --> 00:06:05,480
+execução,
+
+155
+00:06:03,240 --> 00:06:07,000
+um nó, ele vai representar
+
+156
+00:06:05,480 --> 00:06:09,080
+um software
+
+157
+00:06:07,000 --> 00:06:12,080
+que fornecerá serviços que são
+
+158
+00:06:09,080 --> 00:06:13,800
+necessários à execução de um ou mais
+
+159
+00:06:12,080 --> 00:06:15,640
+módulos do software que eu pretendo
+
+160
+00:06:13,800 --> 00:06:18,040
+implantar.
+
+161
+00:06:15,640 --> 00:06:19,960
+Então, ambientes de execução podem ser
+
+162
+00:06:18,040 --> 00:06:21,840
+sistemas operacionais, sistemas
+
+163
+00:06:19,960 --> 00:06:23,840
+gerenciadores de banco de dados,
+
+164
+00:06:21,840 --> 00:06:27,560
+máquinas virtuais, como como, por
+
+165
+00:06:23,840 --> 00:06:29,760
+exemplo, a Java Virtual Machine,
+
+166
+00:06:27,560 --> 00:06:34,000
+servidores lógicos,
+
+167
+00:06:29,760 --> 00:06:36,640
+ou seja, softwares que suportam, ah,
+
+168
+00:06:34,000 --> 00:06:39,000
+recursos lógicos do
+
+169
+00:06:36,640 --> 00:06:40,600
+dos para para suportar o sistema,
+
+170
+00:06:39,000 --> 00:06:43,400
+ah,
+
+171
+00:06:40,600 --> 00:06:46,440
+ou containers de aplicações,
+
+172
+00:06:43,400 --> 00:06:47,960
+navegadores web, que são, ah, executados
+
+173
+00:06:46,440 --> 00:06:50,400
+nas máquinas dos clientes, esse tipo de
+
+174
+00:06:47,960 --> 00:06:50,400
+coisa.
+
+175
+00:06:51,160 --> 00:06:56,040
+Ah, nós também podem conter outros nós.
+
+176
+00:06:54,440 --> 00:06:57,360
+Um nó, ele
+
+177
+00:06:56,040 --> 00:06:59,480
+um nó que representa um recurso de
+
+178
+00:06:57,360 --> 00:07:01,160
+hardware, ele pode, eventualmente,
+
+179
+00:06:59,480 --> 00:07:02,600
+conter um nó que representa um ambiente
+
+180
+00:07:01,160 --> 00:07:04,919
+de execução.
+
+181
+00:07:02,600 --> 00:07:05,919
+Muitas vezes nós vamos ver nós de
+
+182
+00:07:04,919 --> 00:07:06,840
+hardware,
+
+183
+00:07:05,919 --> 00:07:09,680
+ah,
+
+184
+00:07:06,840 --> 00:07:11,240
+contendo dentro deles nós de ambientes
+
+185
+00:07:09,680 --> 00:07:13,200
+de execução.
+
+186
+00:07:11,240 --> 00:07:15,160
+Ah, então, o nó que representa um
+
+187
+00:07:13,200 --> 00:07:17,760
+recurso de hardware, ele pode conter
+
+188
+00:07:15,160 --> 00:07:19,680
+outros nós representando outros recursos
+
+189
+00:07:17,760 --> 00:07:21,880
+de hardware
+
+190
+00:07:19,680 --> 00:07:23,200
+ou de software, e um nó que represente
+
+191
+00:07:21,880 --> 00:07:25,080
+um ambiente de execução pode,
+
+192
+00:07:23,200 --> 00:07:28,760
+eventualmente, conter outros nós
+
+193
+00:07:25,080 --> 00:07:28,760
+representando ambientes de execução.
+
+194
+00:07:29,560 --> 00:07:31,919
+Quando o nó representa um recurso de
+
+195
+00:07:30,919 --> 00:07:34,520
+hardware,
+
+196
+00:07:31,919 --> 00:07:36,600
+ele apresenta o estereótipo, ele pode
+
+197
+00:07:34,520 --> 00:07:38,280
+apresentar o estereótipo device, que é o
+
+198
+00:07:36,600 --> 00:07:40,240
+estereótipo mais básico. Existem outros
+
+199
+00:07:38,280 --> 00:07:42,280
+mais especializados.
+
+200
+00:07:40,240 --> 00:07:45,400
+Ah, então, o o nó com o estereótipo
+
+201
+00:07:42,280 --> 00:07:48,920
+device, ah, determina que aquilo, ah,
+
+202
+00:07:45,400 --> 00:07:51,240
+que aquele nó representa um hardware.
+
+203
+00:07:48,920 --> 00:07:53,680
+E quando o nó ele representa um ambiente
+
+204
+00:07:51,240 --> 00:07:56,160
+de execução, um software de apoio, ele
+
+205
+00:07:53,680 --> 00:07:58,880
+pode utilizar o estereótipo execution
+
+206
+00:07:56,160 --> 00:07:58,880
+environment.
+
+207
+00:07:59,800 --> 00:08:03,840
+Então, aqui nós temos um exemplo de nó
+
+208
+00:08:01,880 --> 00:08:05,760
+com o estereótipo device.
+
+209
+00:08:03,840 --> 00:08:07,320
+Então, os nós, eles são representados
+
+210
+00:08:05,760 --> 00:08:10,960
+como cubos,
+
+211
+00:08:07,320 --> 00:08:13,000
+contendo o nome do dispositivo
+
+212
+00:08:10,960 --> 00:08:15,080
+e, normalmente, o estereótipo. O
+
+213
+00:08:13,000 --> 00:08:17,760
+estereótipo mais genérico
+
+214
+00:08:15,080 --> 00:08:19,640
+seria o device. Quando um nó possui o
+
+215
+00:08:17,760 --> 00:08:22,520
+estereótipo device, nós sabemos que ele
+
+216
+00:08:19,640 --> 00:08:24,640
+é um item de hardware, um recurso de
+
+217
+00:08:22,520 --> 00:08:26,360
+hardware, uma máquina.
+
+218
+00:08:24,640 --> 00:08:29,800
+Mas, como eu falei, existem outros
+
+219
+00:08:26,360 --> 00:08:29,800
+estereótipos, como nós vamos ver.
+
+220
+00:08:30,240 --> 00:08:35,360
+Ah,
+
+221
+00:08:31,520 --> 00:08:38,200
+os nós, eles podem ter denominações.
+
+222
+00:08:35,360 --> 00:08:41,360
+Eu posso estabelecer que tipo de nó eu
+
+223
+00:08:38,200 --> 00:08:42,919
+estou, que tipo de dispositivo eu estou
+
+224
+00:08:41,360 --> 00:08:44,600
+representando.
+
+225
+00:08:42,919 --> 00:08:48,080
+Então, aqui eu tenho um servidor de
+
+226
+00:08:44,600 --> 00:08:50,080
+segurança que eu chamei de Kerberos.
+
+227
+00:08:48,080 --> 00:08:52,839
+O nome do, da máquina, o nome do
+
+228
+00:08:50,080 --> 00:08:55,400
+servidor é Kerberos e ele é um servidor
+
+229
+00:08:52,839 --> 00:08:55,400
+de segurança.
+
+230
+00:08:55,600 --> 00:08:59,520
+E os nós, eles também podem possuir
+
+231
+00:08:57,360 --> 00:09:00,960
+detalhes de configuração.
+
+232
+00:08:59,520 --> 00:09:03,520
+Então, aqui eu tenho um outro
+
+233
+00:09:00,960 --> 00:09:05,400
+dispositivo, que é o Pegasus,
+
+234
+00:09:03,520 --> 00:09:07,080
+é um servidor de comunicação
+
+235
+00:09:05,400 --> 00:09:08,720
+e ele tem alguns detalhes de
+
+236
+00:09:07,080 --> 00:09:10,839
+configuração. Esses detalhes, eles são
+
+237
+00:09:08,720 --> 00:09:12,440
+representados por meio de tags.
+
+238
+00:09:10,839 --> 00:09:15,280
+Então, aqui eu estou estabelecendo que o
+
+239
+00:09:12,440 --> 00:09:18,400
+disco desse dispositivo é de 64
+
+240
+00:09:15,280 --> 00:09:20,880
+terabytes, a memória é 128 giga.
+
+241
+00:09:18,400 --> 00:09:23,960
+Ele possui um processador com 16
+
+242
+00:09:20,880 --> 00:09:26,839
+núcleos, ah, com a velocidade de 3,8,
+
+243
+00:09:23,960 --> 00:09:29,120
+3,2 GHz.
+
+244
+00:09:26,839 --> 00:09:30,760
+Ah,
+
+245
+00:09:29,120 --> 00:09:32,560
+aqui nós temos o exemplo de nó contendo
+
+246
+00:09:30,760 --> 00:09:36,640
+outro nó.
+
+247
+00:09:32,560 --> 00:09:37,720
+Aqui, então, nós temos o,
+
+248
+00:09:36,640 --> 00:09:39,640
+um nó
+
+249
+00:09:37,720 --> 00:09:41,840
+representando um recurso de hardware,
+
+250
+00:09:39,640 --> 00:09:43,160
+que é o meu servidor de comunicação, o
+
+251
+00:09:41,840 --> 00:09:46,080
+Pegasus
+
+252
+00:09:43,160 --> 00:09:47,880
+e ele contém dentro dele um
+
+253
+00:09:46,080 --> 00:09:49,440
+ambiente de execução
+
+254
+00:09:47,880 --> 00:09:51,440
+um
+
+255
+00:09:49,440 --> 00:09:54,240
+elemento de software
+
+256
+00:09:51,440 --> 00:09:56,400
+então esse ele esse ambiente de execução
+
+257
+00:09:54,240 --> 00:09:58,520
+é um software de apoio, no caso aqui eu
+
+258
+00:09:56,400 --> 00:10:00,240
+estou representando um servidor web,
+
+259
+00:09:58,520 --> 00:10:02,960
+então dentro do meu hardware, dentro do
+
+260
+00:10:00,240 --> 00:10:06,720
+meu servidor Pegasus, eu tenho estou
+
+261
+00:10:02,960 --> 00:10:06,720
+rodando um servidor web
+
+262
+00:10:07,720 --> 00:10:12,720
+existem vários outros estereótipos
+
+263
+00:10:10,760 --> 00:10:13,720
+que podem ser aplicados a itens de
+
+264
+00:10:12,720 --> 00:10:15,680
+hardware
+
+265
+00:10:13,720 --> 00:10:17,360
+como por exemplo computer, que
+
+266
+00:10:15,680 --> 00:10:19,800
+representa um computador mais simples,
+
+267
+00:10:17,360 --> 00:10:22,080
+normalmente uma máquina do usuário
+
+268
+00:10:19,800 --> 00:10:23,480
+secure, que representa um hardware de
+
+269
+00:10:22,080 --> 00:10:25,560
+segurança
+
+270
+00:10:23,480 --> 00:10:26,880
+ou seja, ele tem a função de impedir
+
+271
+00:10:25,560 --> 00:10:29,800
+invasões
+
+272
+00:10:26,880 --> 00:10:31,600
+a a rede interna da organização, impedir
+
+273
+00:10:29,800 --> 00:10:34,040
+que ataques ocorram
+
+274
+00:10:31,600 --> 00:10:36,280
+server, que representa um servidor como
+
+275
+00:10:34,040 --> 00:10:40,080
+um servidor de aplicação
+
+276
+00:10:36,280 --> 00:10:41,839
+storage, que representa um servidor que
+
+277
+00:10:40,080 --> 00:10:44,240
+armazena dados
+
+278
+00:10:41,839 --> 00:10:45,520
+como por exemplo, um servidor de
+
+279
+00:10:44,240 --> 00:10:47,440
+arquivos ou um servidor de banco de
+
+280
+00:10:45,520 --> 00:10:49,440
+dados
+
+281
+00:10:47,440 --> 00:10:51,120
+e outros e outros exemplos, mas esses
+
+282
+00:10:49,440 --> 00:10:52,400
+são os mais comuns
+
+283
+00:10:51,120 --> 00:10:54,080
+ah
+
+284
+00:10:52,400 --> 00:10:55,000
+então aqui nós temos
+
+285
+00:10:54,080 --> 00:10:57,520
+ah
+
+286
+00:10:55,000 --> 00:10:59,160
+uma figura contendo quatro nós, cada um
+
+287
+00:10:57,520 --> 00:11:03,040
+com um estereótipo diferente
+
+288
+00:10:59,160 --> 00:11:04,760
+então o nó caixa eletrônico, ele contém
+
+289
+00:11:03,040 --> 00:11:08,680
+o estereótipo computer, que é o
+
+290
+00:11:04,760 --> 00:11:11,440
+estereótipo gráfico representado por um
+
+291
+00:11:08,680 --> 00:11:12,720
+um computador desktop
+
+292
+00:11:11,440 --> 00:11:14,440
+Kerberos
+
+293
+00:11:12,720 --> 00:11:17,200
+ele é um servidor de segurança e
+
+294
+00:11:14,440 --> 00:11:19,240
+portanto ele tem um cadeado no seu canto
+
+295
+00:11:17,200 --> 00:11:21,120
+superior direito
+
+296
+00:11:19,240 --> 00:11:22,839
+ou seja, o estereótipo dele é o
+
+297
+00:11:21,120 --> 00:11:25,400
+estereótipo secure
+
+298
+00:11:22,839 --> 00:11:26,920
+ele tem esse símbolo de cadeado
+
+299
+00:11:25,400 --> 00:11:30,200
+Poseidon é um servidor de aplicação,
+
+300
+00:11:26,920 --> 00:11:32,080
+então ele recebeu o estereótipo server
+
+301
+00:11:30,200 --> 00:11:33,760
+e Hera é um servidor de banco de dados,
+
+302
+00:11:32,080 --> 00:11:36,200
+por isso ele recebeu o estereótipo
+
+303
+00:11:33,760 --> 00:11:37,360
+storage, que é essa pilha de disquetes
+
+304
+00:11:36,200 --> 00:11:40,440
+aqui.
+
+305
+00:11:37,360 --> 00:11:43,520
+Enquanto que o o estereótipo server tem
+
+306
+00:11:40,440 --> 00:11:44,880
+essa torre representando um servidor.
+
+307
+00:11:43,520 --> 00:11:47,160
+Então esses são exemplos de alguns
+
+308
+00:11:44,880 --> 00:11:50,320
+estereótipos que eu posso utilizar no
+
+309
+00:11:47,160 --> 00:11:50,320
+meu diagrama de implantação.
+
+310
+00:11:50,400 --> 00:11:55,680
+Os nós eles podem ter associações.
+
+311
+00:11:52,960 --> 00:11:57,440
+Que são ligações físicas entre os nós,
+
+312
+00:11:55,680 --> 00:11:58,720
+que são utilizadas para que eles possam
+
+313
+00:11:57,440 --> 00:12:01,600
+se comunicar
+
+314
+00:11:58,720 --> 00:12:04,320
+e transmitirem informações entre eles.
+
+315
+00:12:01,600 --> 00:12:06,160
+Essas ligações se chamam associações,
+
+316
+00:12:04,320 --> 00:12:08,800
+elas são representadas por linhas que
+
+317
+00:12:06,160 --> 00:12:10,240
+ligam um nó ao outro.
+
+318
+00:12:08,800 --> 00:12:11,800
+Então aqui eu tenho um exemplo de
+
+319
+00:12:10,240 --> 00:12:14,240
+associação entre nós.
+
+320
+00:12:11,800 --> 00:12:16,680
+Que é esta linha ligando dois nós. Eu
+
+321
+00:12:14,240 --> 00:12:18,120
+consigo perceber por meio desta figura
+
+322
+00:12:16,680 --> 00:12:20,560
+que o meu servidor de segurança
+
+323
+00:12:18,120 --> 00:12:23,280
+Kerberos, ele possui uma associação com
+
+324
+00:12:20,560 --> 00:12:27,560
+meu servidor de comunicação Pegasus.
+
+325
+00:12:23,280 --> 00:12:29,360
+Certo? Ele tem esta associação física.
+
+326
+00:12:27,560 --> 00:12:33,480
+Aqui nós temos a mesma figura, só que
+
+327
+00:12:29,360 --> 00:12:35,480
+agora com ah um estereótipo acrescentado
+
+328
+00:12:33,480 --> 00:12:37,400
+à associação. Então acrescentei o
+
+329
+00:12:35,480 --> 00:12:39,200
+estereótipo TCP/IP a essa minha
+
+330
+00:12:37,400 --> 00:12:41,720
+associação, a essa minha ligação entre
+
+331
+00:12:39,200 --> 00:12:43,920
+os dois servidores. Isso significa que
+
+332
+00:12:41,720 --> 00:12:47,240
+nesta ligação física entre eles roda o
+
+333
+00:12:43,920 --> 00:12:47,240
+protocolo TCP/IP.
+
+334
+00:12:47,960 --> 00:12:51,440
+Aqui nós temos um exemplo simples de
+
+335
+00:12:50,000 --> 00:12:53,120
+diagrama de implantação para o sistema
+
+336
+00:12:51,440 --> 00:12:54,480
+de controle bancário.
+
+337
+00:12:53,120 --> 00:12:55,880
+Ah
+
+338
+00:12:54,480 --> 00:12:57,600
+Eu vou apresentar figuras mais
+
+339
+00:12:55,880 --> 00:12:58,640
+detalhadas porque aqui ficou um pouco
+
+340
+00:12:57,600 --> 00:13:00,320
+pequeno.
+
+341
+00:12:58,640 --> 00:13:04,880
+Tá? Mas aqui eu estou representando
+
+342
+00:13:00,320 --> 00:13:08,160
+todos os ah nós, todos os ah elementos
+
+343
+00:13:04,880 --> 00:13:09,800
+de hardware necessários para suportar o
+
+344
+00:13:08,160 --> 00:13:12,040
+sistema de controle bancário que eu
+
+345
+00:13:09,800 --> 00:13:13,160
+tenho modelado ao longo das minhas
+
+346
+00:13:12,040 --> 00:13:14,800
+aulas.
+
+347
+00:13:13,160 --> 00:13:16,200
+Esse
+
+348
+00:13:14,800 --> 00:13:19,520
+diagrama
+
+349
+00:13:16,200 --> 00:13:20,960
+ele é compatível com os diagramas de
+
+350
+00:13:19,520 --> 00:13:24,760
+componentes
+
+351
+00:13:20,960 --> 00:13:25,920
+e ah pacotes que eu apresentei nas aulas
+
+352
+00:13:24,760 --> 00:13:28,640
+sobre o diagrama de pacotes e de
+
+353
+00:13:25,920 --> 00:13:29,920
+componentes. Ah então ele é compatível
+
+354
+00:13:28,640 --> 00:13:32,680
+com
+
+355
+00:13:29,920 --> 00:13:35,000
+ah, uma arquitetura MVC ou uma
+
+356
+00:13:32,680 --> 00:13:36,520
+arquitetura em camadas e até com uma
+
+357
+00:13:35,000 --> 00:13:38,280
+arquitetura limpa.
+
+358
+00:13:36,520 --> 00:13:40,240
+Ele é suficiente para suportar esse tipo
+
+359
+00:13:38,280 --> 00:13:41,920
+de arquitetura.
+
+360
+00:13:40,240 --> 00:13:43,440
+Ah,
+
+361
+00:13:41,920 --> 00:13:45,360
+então aqui eu tenho a primeira parte
+
+362
+00:13:43,440 --> 00:13:47,560
+daquele diagrama.
+
+363
+00:13:45,360 --> 00:13:49,960
+Então aqui eu estou representando três
+
+364
+00:13:47,560 --> 00:13:51,240
+nós físicos, três itens de hardware, que
+
+365
+00:13:49,960 --> 00:13:52,960
+é o meu caixa eletrônico, caixa
+
+366
+00:13:51,240 --> 00:13:54,720
+eletrônico do meu banco,
+
+367
+00:13:52,960 --> 00:13:56,560
+um servidor de segurança
+
+368
+00:13:54,720 --> 00:13:59,400
+e um servidor de comunicação.
+
+369
+00:13:56,560 --> 00:14:01,000
+Então no caixa eletrônico roda um
+
+370
+00:13:59,400 --> 00:14:03,280
+ambiente de execução,
+
+371
+00:14:01,000 --> 00:14:05,080
+que é o meu meu navegador web.
+
+372
+00:14:03,280 --> 00:14:06,680
+No meu servidor de segurança ele roda
+
+373
+00:14:05,080 --> 00:14:08,680
+também um ambiente de execução, que é o
+
+374
+00:14:06,680 --> 00:14:10,280
+meu gateway de segurança, para tentar
+
+375
+00:14:08,680 --> 00:14:12,160
+impedir invasões.
+
+376
+00:14:10,280 --> 00:14:14,720
+E no meu servidor de comunicação, no
+
+377
+00:14:12,160 --> 00:14:17,600
+Pegasus, roda também um outro
+
+378
+00:14:14,720 --> 00:14:19,480
+ambiente de execução, que é o meu
+
+379
+00:14:17,600 --> 00:14:22,160
+servidor web.
+
+380
+00:14:19,480 --> 00:14:25,640
+Nós vamos detalhar isso depois com ah,
+
+381
+00:14:22,160 --> 00:14:26,680
+mais adiante durante essa apresentação.
+
+382
+00:14:25,640 --> 00:14:29,560
+Ah,
+
+383
+00:14:26,680 --> 00:14:32,560
+todos esses esses nós, eles estão
+
+384
+00:14:29,560 --> 00:14:34,280
+conectados entre si fisicamente e rodam
+
+385
+00:14:32,560 --> 00:14:37,440
+e ah, e o protocolo de comunicação
+
+386
+00:14:34,280 --> 00:14:39,040
+utilizado é o TCP/IP.
+
+387
+00:14:37,440 --> 00:14:40,520
+Aqui nós temos a continuação, onde eu
+
+388
+00:14:39,040 --> 00:14:42,920
+tenho os meus servidores de aplicação.
+
+389
+00:14:40,520 --> 00:14:45,640
+Eu tenho o Zeus e o Poseidon.
+
+390
+00:14:42,920 --> 00:14:48,160
+No no no Zeus roda o ambiente de
+
+391
+00:14:45,640 --> 00:14:49,760
+execução que supor, necessário a
+
+392
+00:14:48,160 --> 00:14:52,600
+suportar o módulo de gerenciamento de
+
+393
+00:14:49,760 --> 00:14:54,360
+contas e no outro roda o módulo de
+
+394
+00:14:52,600 --> 00:14:55,920
+atendimento, ou seja, ele suporta o
+
+395
+00:14:54,360 --> 00:14:57,240
+módulo de atendimento, de
+
+396
+00:14:55,920 --> 00:14:58,720
+autoatendimento do meu sistema de
+
+397
+00:14:57,240 --> 00:14:59,880
+controle bancário.
+
+398
+00:14:58,720 --> 00:15:02,360
+E eu tenho ainda um servidor de banco de
+
+399
+00:14:59,880 --> 00:15:03,720
+dados, que eu chamei de Hera, que roda
+
+400
+00:15:02,360 --> 00:15:05,560
+um sistema gerenciador de banco de
+
+401
+00:15:03,720 --> 00:15:07,000
+dados. Ele contém um ambiente de
+
+402
+00:15:05,560 --> 00:15:09,120
+execução
+
+403
+00:15:07,000 --> 00:15:11,720
+para suportar um sistema gerenciador de
+
+404
+00:15:09,120 --> 00:15:11,720
+banco de dados.
+
+405
+00:15:12,360 --> 00:15:15,800
+Ah,
+
+406
+00:15:13,839 --> 00:15:17,400
+eu vou falar um pouquinho sobre
+
+407
+00:15:15,800 --> 00:15:19,240
+artefatos.
+
+408
+00:15:17,400 --> 00:15:21,600
+Acho que eu pulei uma lâmina, isso.
+
+409
+00:15:19,240 --> 00:15:24,120
+Então os artefatos, eles são elementos
+
+410
+00:15:21,600 --> 00:15:26,000
+concretos, ou seja, eles realmente
+
+411
+00:15:24,120 --> 00:15:28,520
+existem no mundo real.
+
+412
+00:15:26,000 --> 00:15:30,200
+Eles são manifestações dos componentes
+
+413
+00:15:28,520 --> 00:15:31,320
+que foram representados no diagrama de
+
+414
+00:15:30,200 --> 00:15:33,120
+componentes.
+
+415
+00:15:31,320 --> 00:15:36,200
+Ah.
+
+416
+00:15:33,120 --> 00:15:38,400
+Na verdade, um artefato, ele pode, ah,
+
+417
+00:15:36,200 --> 00:15:40,760
+se manifestar em diversos servidores,
+
+418
+00:15:38,400 --> 00:15:43,160
+quando é necessário replicá-lo.
+
+419
+00:15:40,760 --> 00:15:44,920
+Então, um artefato, ele pode ser, entre
+
+420
+00:15:43,160 --> 00:15:47,640
+outras possibilidades, um arquivo
+
+421
+00:15:44,920 --> 00:15:50,080
+executável, um arquivo fonte, um arquivo
+
+422
+00:15:47,640 --> 00:15:53,440
+de configuração, um arquivo de ajuda, um
+
+423
+00:15:50,080 --> 00:15:56,080
+documento de texto, esse tipo de coisa.
+
+424
+00:15:53,440 --> 00:15:58,800
+E um artefato, ele precisa estar
+
+425
+00:15:56,080 --> 00:16:01,480
+implantado em um nó.
+
+426
+00:15:58,800 --> 00:16:04,040
+Então, os artefatos são as manifestações
+
+427
+00:16:01,480 --> 00:16:06,120
+do sistema que eu quero, ah, dos
+
+428
+00:16:04,040 --> 00:16:09,920
+componentes do sistema que eu quero
+
+429
+00:16:06,120 --> 00:16:11,640
+implantar nesse ambiente.
+
+430
+00:16:09,920 --> 00:16:13,560
+Então, aqui, eu tenho um exemplo de
+
+431
+00:16:11,640 --> 00:16:15,320
+artefato. Dentro do meu servidor de
+
+432
+00:16:13,560 --> 00:16:17,760
+aplicação Poseidon,
+
+433
+00:16:15,320 --> 00:16:20,080
+ah, rodando no meu ambiente de execução
+
+434
+00:16:17,760 --> 00:16:22,320
+módulo de autoatendimento, eu tenho meu
+
+435
+00:16:20,080 --> 00:16:24,320
+gerenciador de autoatendimento.
+
+436
+00:16:22,320 --> 00:16:25,560
+Se vocês assistiram a aula sobre o
+
+437
+00:16:24,320 --> 00:16:27,560
+diagrama de componentes, vocês vão
+
+438
+00:16:25,560 --> 00:16:29,400
+lembrar que o gerenciador de
+
+439
+00:16:27,560 --> 00:16:32,440
+autoatendimento, ele encapsula as
+
+440
+00:16:29,400 --> 00:16:34,760
+funcionalidades para que um cliente do
+
+441
+00:16:32,440 --> 00:16:37,160
+banco possa se,
+
+442
+00:16:34,760 --> 00:16:41,160
+ah, executar funcionalidades que não
+
+443
+00:16:37,160 --> 00:16:43,080
+dependem da ajuda de um funcionário.
+
+444
+00:16:41,160 --> 00:16:46,560
+Como, por exemplo, ah, verificar o
+
+445
+00:16:43,080 --> 00:16:48,880
+saldo, verificar o extrato, ah, sacar ou
+
+446
+00:16:46,560 --> 00:16:50,080
+depositar um valor.
+
+447
+00:16:48,880 --> 00:16:51,240
+Bom.
+
+448
+00:16:50,080 --> 00:16:52,640
+Ah.
+
+449
+00:16:51,240 --> 00:16:54,240
+Um artefato, como eu falei, ele é
+
+450
+00:16:52,640 --> 00:16:56,720
+manifestado a partir de um componente,
+
+451
+00:16:54,240 --> 00:16:58,440
+eu posso deixar isso explícito por meio
+
+452
+00:16:56,720 --> 00:17:00,120
+de uma associação de dependência com o
+
+453
+00:16:58,440 --> 00:17:01,320
+estereótipo manifest.
+
+454
+00:17:00,120 --> 00:17:02,720
+Então, aqui eu estou dizendo que o
+
+455
+00:17:01,320 --> 00:17:06,640
+componente gerenciador de
+
+456
+00:17:02,720 --> 00:17:08,880
+autoatendimento, ele é manifestado pelo
+
+457
+00:17:06,640 --> 00:17:12,160
+artefato gerenciador,
+
+458
+00:17:08,880 --> 00:17:14,480
+ah, de autoatendimento.
+
+459
+00:17:12,160 --> 00:17:14,480
+Ah.
+
+460
+00:17:14,520 --> 00:17:17,920
+E um artefato, ele é implementado,
+
+461
+00:17:15,920 --> 00:17:19,600
+implantado no servidor. Ele pode ser
+
+462
+00:17:17,920 --> 00:17:22,120
+representado diretamente dentro do
+
+463
+00:17:19,600 --> 00:17:24,600
+servidor.
+
+464
+00:17:22,120 --> 00:17:27,160
+Não necessariamente, mas em geral, ah,
+
+465
+00:17:24,600 --> 00:17:30,280
+dentro de um ambiente de execução.
+
+466
+00:17:27,160 --> 00:17:32,600
+Ou eu posso também, ah, ah, destacar que
+
+467
+00:17:30,280 --> 00:17:34,440
+ele está sendo implantado em um servidor
+
+468
+00:17:32,600 --> 00:17:37,160
+por meio de uma associação de
+
+469
+00:17:34,440 --> 00:17:39,160
+dependência com o estereótipo deploy,
+
+470
+00:17:37,160 --> 00:17:41,600
+deploy. Então aqui eu estou dizendo que
+
+471
+00:17:39,160 --> 00:17:45,000
+o artefato gerenciador
+
+472
+00:17:41,600 --> 00:17:49,040
+autoatendimento, ele está implantado no
+
+473
+00:17:45,000 --> 00:17:49,040
+meu servidor de aplicação Poseidon.
+
+474
+00:17:50,160 --> 00:17:53,520
+Falar um pouquinho sobre especificação
+
+475
+00:17:51,840 --> 00:17:55,120
+de implantação.
+
+476
+00:17:53,520 --> 00:17:57,960
+Ah, então uma especificação de
+
+477
+00:17:55,120 --> 00:17:59,280
+implantação é basicamente um arquivo de
+
+478
+00:17:57,960 --> 00:18:01,760
+configuração,
+
+479
+00:17:59,280 --> 00:18:04,640
+como por exemplo um arquivo XML.
+
+480
+00:18:01,760 --> 00:18:06,320
+E ele serve para fornecer algumas
+
+481
+00:18:04,640 --> 00:18:08,560
+diretrizes,
+
+482
+00:18:06,320 --> 00:18:11,880
+ah, que determinem como aquele artefato
+
+483
+00:18:08,560 --> 00:18:13,920
+precisa ser implementado em um nó.
+
+484
+00:18:11,880 --> 00:18:15,800
+Alguns detalhes de como ele deverá ser
+
+485
+00:18:13,920 --> 00:18:17,640
+implantado. E quando ele, como ele
+
+486
+00:18:15,800 --> 00:18:20,200
+deverá ser implementado.
+
+487
+00:18:17,640 --> 00:18:22,680
+Como ele deverá, ah, executar certas
+
+488
+00:18:20,200 --> 00:18:23,560
+funções.
+
+489
+00:18:22,680 --> 00:18:24,960
+Bom,
+
+490
+00:18:23,560 --> 00:18:26,960
+então aqui eu tenho um exemplo de
+
+491
+00:18:24,960 --> 00:18:29,840
+especificação de implantação.
+
+492
+00:18:26,960 --> 00:18:31,960
+No meu servidor de comunicação Pegasus,
+
+493
+00:18:29,840 --> 00:18:35,800
+dentro do meu ambiente de execução
+
+494
+00:18:31,960 --> 00:18:37,880
+servidor web, eu tenho três artefatos:
+
+495
+00:18:35,800 --> 00:18:39,760
+controle autoatendimento e controle
+
+496
+00:18:37,880 --> 00:18:42,360
+gerenciamento de contas,
+
+497
+00:18:39,760 --> 00:18:45,080
+que eles encapsulam as classes de
+
+498
+00:18:42,360 --> 00:18:46,640
+controle para que, ah, referente às
+
+499
+00:18:45,080 --> 00:18:47,920
+funcionalidades,
+
+500
+00:18:46,640 --> 00:18:50,880
+ah,
+
+501
+00:18:47,920 --> 00:18:52,800
+para que um cliente possa se autoatender
+
+502
+00:18:50,880 --> 00:18:54,600
+ou para que os funcionários do banco
+
+503
+00:18:52,800 --> 00:18:57,720
+possam gerenciar contas, como por
+
+504
+00:18:54,600 --> 00:19:00,840
+exemplo, abrir contas, excluir contas,
+
+505
+00:18:57,720 --> 00:19:02,520
+ah, atualizar o cadastro dos clientes,
+
+506
+00:19:00,840 --> 00:19:06,240
+esse tipo de coisa.
+
+507
+00:19:02,520 --> 00:19:09,760
+Mas eu tenho um artefato
+
+508
+00:19:06,240 --> 00:19:11,680
+que eu chamei de autenticação XML,
+
+509
+00:19:09,760 --> 00:19:14,720
+que ele contém o estereótipo deployment
+
+510
+00:19:11,680 --> 00:19:16,960
+spec, ou seja, ele é uma especificação
+
+511
+00:19:14,720 --> 00:19:18,240
+de implantação. Ele contém alguns
+
+512
+00:19:16,960 --> 00:19:21,120
+detalhes
+
+513
+00:19:18,240 --> 00:19:24,560
+que determinam como os usuários, como os
+
+514
+00:19:21,120 --> 00:19:26,680
+clientes e usuários do sistema poderão
+
+515
+00:19:24,560 --> 00:19:28,920
+se autenticar no controle
+
+516
+00:19:26,680 --> 00:19:30,320
+autoatendimento e no controle
+
+517
+00:19:28,920 --> 00:19:32,880
+gerenciamento de contas. Então aqui
+
+518
+00:19:30,320 --> 00:19:35,840
+estão os meus detalhes de configuração.
+
+519
+00:19:32,880 --> 00:19:38,440
+Que regras devem ser seguidas para que
+
+520
+00:19:35,840 --> 00:19:41,040
+seja permitido a autenticação desses
+
+521
+00:19:38,440 --> 00:19:41,040
+usuários?
+
+522
+00:19:41,440 --> 00:19:44,800
+Ah,
+
+523
+00:19:42,720 --> 00:19:46,520
+aqui eu tenho um ex, o mesmo exemplo do
+
+524
+00:19:44,800 --> 00:19:48,160
+diagrama de implantação, mas dessa vez
+
+525
+00:19:46,520 --> 00:19:49,200
+com os artefatos pro sistema de controle
+
+526
+00:19:48,160 --> 00:19:52,400
+bancário.
+
+527
+00:19:49,200 --> 00:19:54,920
+Aqui só a figura, ah, geral, só pra
+
+528
+00:19:52,400 --> 00:19:56,800
+vocês terem ideia, uma ideia de como é o
+
+529
+00:19:54,920 --> 00:20:01,320
+diagrama de implantação, mas eu vou
+
+530
+00:19:56,800 --> 00:20:01,320
+novamente dividir ele em duas figuras.
+
+531
+00:20:01,360 --> 00:20:06,600
+Então, aqui eu tenho a primeira parte,
+
+532
+00:20:03,920 --> 00:20:09,440
+onde eu estou, são os mesmos servidores
+
+533
+00:20:06,600 --> 00:20:12,640
+físicos, só que agora com, ah, os
+
+534
+00:20:09,440 --> 00:20:15,200
+artefatos, ou seja, os, as, as
+
+535
+00:20:12,640 --> 00:20:17,720
+manifestações dos componentes que eles,
+
+536
+00:20:15,200 --> 00:20:20,360
+ah, possuem, ah, efetivamente
+
+537
+00:20:17,720 --> 00:20:21,480
+implantados dentro deles.
+
+538
+00:20:20,360 --> 00:20:24,200
+Então,
+
+539
+00:20:21,480 --> 00:20:25,440
+no meu caixa eletrônico, o meu ambiente
+
+540
+00:20:24,200 --> 00:20:29,320
+de execução,
+
+541
+00:20:25,440 --> 00:20:31,680
+navegador web, ele roda os
+
+542
+00:20:29,320 --> 00:20:35,720
+módulos de visão autoatendimento e visão
+
+543
+00:20:31,680 --> 00:20:38,520
+gerenciamento contas. Basicamente são,
+
+544
+00:20:35,720 --> 00:20:42,520
+ah, as fronteiras, as visões por meio
+
+545
+00:20:38,520 --> 00:20:45,320
+das quais os meus usuários, eh,
+
+546
+00:20:42,520 --> 00:20:47,520
+interagem com o sistema.
+
+547
+00:20:45,320 --> 00:20:49,080
+Eu tenho o meu servidor de segurança,
+
+548
+00:20:47,520 --> 00:20:50,840
+que é o Kerberos,
+
+549
+00:20:49,080 --> 00:20:52,800
+e dentro do ambiente de execução gateway
+
+550
+00:20:50,840 --> 00:20:54,080
+de segurança, ele roda um artefato
+
+551
+00:20:52,800 --> 00:20:57,720
+gateway de segurança, gateway de
+
+552
+00:20:54,080 --> 00:21:00,120
+segurança, que tem a função de
+
+553
+00:20:57,720 --> 00:21:01,520
+impedir que pessoas não autorizadas,
+
+554
+00:21:00,120 --> 00:21:05,360
+ah,
+
+555
+00:21:01,520 --> 00:21:08,080
+entrem no sistema e executem, ah,
+
+556
+00:21:05,360 --> 00:21:10,360
+funcionalidades, realizem ações as
+
+557
+00:21:08,080 --> 00:21:13,000
+quais, ah não não lhes são não lhes são
+
+558
+00:21:10,360 --> 00:21:14,400
+permitidas.
+
+559
+00:21:13,000 --> 00:21:17,240
+E no meu servidor de comunicação
+
+560
+00:21:14,400 --> 00:21:18,200
+Pégasus, dentro do meu servidor web,
+
+561
+00:21:17,240 --> 00:21:19,720
+eu
+
+562
+00:21:18,200 --> 00:21:21,520
+tenho os artefatos controle
+
+563
+00:21:19,720 --> 00:21:24,960
+autoatendimento, controle gerenciamento
+
+564
+00:21:21,520 --> 00:21:26,800
+contas e o meu e a minha especificação
+
+565
+00:21:24,960 --> 00:21:28,920
+de implantação,
+
+566
+00:21:26,800 --> 00:21:31,440
+conforme eu expliquei já nas lâminas
+
+567
+00:21:28,920 --> 00:21:31,440
+anteriores.
+
+568
+00:21:31,720 --> 00:21:36,320
+E aqui eu tenho os meus servidores de
+
+569
+00:21:33,440 --> 00:21:38,560
+aplicação, o Zeus, o Poseidon
+
+570
+00:21:36,320 --> 00:21:39,800
+e ah o meu servidor de banco de dados
+
+571
+00:21:38,560 --> 00:21:42,760
+que é Hera.
+
+572
+00:21:39,800 --> 00:21:43,840
+Então, dentro do Zeus, eu tenho
+
+573
+00:21:42,760 --> 00:21:45,400
+ah
+
+574
+00:21:43,840 --> 00:21:47,240
+os artefatos gerenciador conta e
+
+575
+00:21:45,400 --> 00:21:48,920
+gerenciador gerenciador repositório e
+
+576
+00:21:47,240 --> 00:21:51,520
+gerenciador persistência.
+
+577
+00:21:48,920 --> 00:21:53,240
+Enquanto que no Poseidon, no módulo de
+
+578
+00:21:51,520 --> 00:21:55,760
+autoatendimento, eu tenho gerenciador
+
+579
+00:21:53,240 --> 00:21:57,720
+autoatendimento, gerenciador repositório
+
+580
+00:21:55,760 --> 00:22:00,440
+e gerenciador persistência.
+
+581
+00:21:57,720 --> 00:22:02,080
+Então, se os leitores lembram da aula
+
+582
+00:22:00,440 --> 00:22:03,640
+sobre o diagrama de componentes, vocês
+
+583
+00:22:02,080 --> 00:22:04,840
+vão lembrar que
+
+584
+00:22:03,640 --> 00:22:06,600
+ah
+
+585
+00:22:04,840 --> 00:22:11,200
+nas arquiteturas
+
+586
+00:22:06,600 --> 00:22:13,800
+MVC, nas arquiteturas ah
+
+587
+00:22:11,200 --> 00:22:15,560
+nas na arquitetura em camadas e até na
+
+588
+00:22:13,800 --> 00:22:17,280
+arquitetura limpa, eu tinha um
+
+589
+00:22:15,560 --> 00:22:18,840
+gerenciador contas,
+
+590
+00:22:17,280 --> 00:22:20,360
+um componente gerenciador contas que
+
+591
+00:22:18,840 --> 00:22:23,800
+encapsulava
+
+592
+00:22:20,360 --> 00:22:27,200
+ah a lógica de negócio para que
+
+593
+00:22:23,800 --> 00:22:28,840
+eu pudesse abrir uma conta ou ou ou
+
+594
+00:22:27,200 --> 00:22:30,640
+encerrar uma conta.
+
+595
+00:22:28,840 --> 00:22:32,040
+E no gerenciador de autoatendimento, ele
+
+596
+00:22:30,640 --> 00:22:34,280
+encapsulava
+
+597
+00:22:32,040 --> 00:22:36,600
+ah as classes entidade que continham a
+
+598
+00:22:34,280 --> 00:22:39,040
+lógica de negócio que me permitissem
+
+599
+00:22:36,600 --> 00:22:41,520
+sacar algum valor, depositar algum
+
+600
+00:22:39,040 --> 00:22:43,200
+valor, ah
+
+601
+00:22:41,520 --> 00:22:45,480
+emitir um saldo, emitir um extrato, esse
+
+602
+00:22:43,200 --> 00:22:47,240
+tipo de coisa.
+
+603
+00:22:45,480 --> 00:22:49,520
+Aqui eu tenho um gerenciador
+
+604
+00:22:47,240 --> 00:22:51,920
+repositório,
+
+605
+00:22:49,520 --> 00:22:54,320
+que é uma manifestação do meu componente
+
+606
+00:22:51,920 --> 00:22:55,640
+de gerenciador de repositório que
+
+607
+00:22:54,320 --> 00:22:57,720
+encapsula
+
+608
+00:22:55,640 --> 00:23:01,600
+as classes de repositório, ou seja,
+
+609
+00:22:57,720 --> 00:23:04,720
+classes que contêm ah a lógica para
+
+610
+00:23:01,600 --> 00:23:07,000
+gerenciar coleções de objetos gerados
+
+611
+00:23:04,720 --> 00:23:09,160
+pelo gerenciador contas.
+
+612
+00:23:07,000 --> 00:23:11,280
+E o meu gerenciador persistência, ele
+
+613
+00:23:09,160 --> 00:23:14,480
+contém as classes DAO, as classes que
+
+614
+00:23:11,280 --> 00:23:17,720
+contém a lógica para, ah, gravar e
+
+615
+00:23:14,480 --> 00:23:20,080
+recuperar, ah, objetos fisicamente em
+
+616
+00:23:17,720 --> 00:23:22,280
+disco.
+
+617
+00:23:20,080 --> 00:23:24,080
+Ah, esse sistema também é compatível com
+
+618
+00:23:22,280 --> 00:23:25,720
+a arquitetura limpa, mas para ficar
+
+619
+00:23:24,080 --> 00:23:28,560
+totalmente compatível teria que ter
+
+620
+00:23:25,720 --> 00:23:33,080
+ainda uma manifestação do, do domínio
+
+621
+00:23:28,560 --> 00:23:35,480
+contas no meu ah, servidor Zeus e no meu
+
+622
+00:23:33,080 --> 00:23:38,760
+servidor Poseidon, eu precisaria ter uma
+
+623
+00:23:35,480 --> 00:23:40,640
+manifestação do domínio autoatendimento.
+
+624
+00:23:38,760 --> 00:23:42,920
+Ah.
+
+625
+00:23:40,640 --> 00:23:44,360
+Então, finalmente aqui no meu servidor
+
+626
+00:23:42,920 --> 00:23:46,440
+de banco de dados,
+
+627
+00:23:44,360 --> 00:23:48,200
+dentro do ambiente de execução sistema
+
+628
+00:23:46,440 --> 00:23:52,720
+gerenciador de banco de dados, eu tenho
+
+629
+00:23:48,200 --> 00:23:52,720
+o artefato SGBD rodando nele.
+
+630
+00:23:52,880 --> 00:23:55,880
+Bom.
+
+631
+00:23:54,240 --> 00:23:58,720
+Ah.
+
+632
+00:23:55,880 --> 00:24:00,360
+Eu também posso representar nós de forma
+
+633
+00:23:58,720 --> 00:24:03,520
+que eles
+
+634
+00:24:00,360 --> 00:24:05,040
+representem ah, redes locais. Então aqui
+
+635
+00:24:03,520 --> 00:24:06,080
+eu tenho
+
+636
+00:24:05,040 --> 00:24:08,440
+ah,
+
+637
+00:24:06,080 --> 00:24:10,440
+uma situação em que o meu servidor de
+
+638
+00:24:08,440 --> 00:24:12,680
+comunicação,
+
+639
+00:24:10,440 --> 00:24:15,000
+ele se comunica com os meus servidores
+
+640
+00:24:12,680 --> 00:24:16,760
+de aplicação e a servidor e meus meus
+
+641
+00:24:15,000 --> 00:24:17,960
+dois servidores de aplicação por meio de
+
+642
+00:24:16,760 --> 00:24:19,720
+uma rede local,
+
+643
+00:24:17,960 --> 00:24:20,800
+que está sendo representada também como
+
+644
+00:24:19,720 --> 00:24:24,640
+um nó.
+
+645
+00:24:20,800 --> 00:24:27,080
+Notem que o Pegasus, ele ele possui um
+
+646
+00:24:24,640 --> 00:24:30,240
+protocolo de comunicação TCP IP, mas
+
+647
+00:24:27,080 --> 00:24:33,520
+depois que a a rede local captura as
+
+648
+00:24:30,240 --> 00:24:37,200
+solicitações do, do Pegasus, ela passa a
+
+649
+00:24:33,520 --> 00:24:39,920
+utilizar, ah, o protocolo internet nos
+
+650
+00:24:37,200 --> 00:24:42,160
+servidores de aplicação.
+
+651
+00:24:39,920 --> 00:24:46,000
+Bom, mas então eu posso utilizar nós
+
+652
+00:24:42,160 --> 00:24:46,000
+para representar redes locais também.
+
+653
+00:24:46,320 --> 00:24:52,680
+E os nós, eles podem conter pacotes.
+
+654
+00:24:50,040 --> 00:24:54,640
+Nós ensinamos pacotes numa aula sobre o
+
+655
+00:24:52,680 --> 00:24:57,760
+diagrama de pacotes.
+
+656
+00:24:54,640 --> 00:25:00,200
+Então um nó pode suportar subsistemas ou
+
+657
+00:24:57,760 --> 00:25:01,800
+mesmo sistemas inteiros.
+
+658
+00:25:00,200 --> 00:25:04,120
+E esses temas, eles podem ser
+
+659
+00:25:01,800 --> 00:25:06,480
+representados como pacotes
+
+660
+00:25:04,120 --> 00:25:08,120
+e estar contidos nesses nós.
+
+661
+00:25:06,480 --> 00:25:09,800
+Então, aqui eu tenho um exemplo,
+
+662
+00:25:08,120 --> 00:25:11,520
+onde eu tenho um
+
+663
+00:25:09,800 --> 00:25:13,400
+servidor
+
+664
+00:25:11,520 --> 00:25:16,560
+ah, de aplicação
+
+665
+00:25:13,400 --> 00:25:19,040
+que contém, que representa o, a máquina
+
+666
+00:25:16,560 --> 00:25:20,320
+do departamento de contabilidade.
+
+667
+00:25:19,040 --> 00:25:22,120
+E eu tenho outro servidor de aplicação
+
+668
+00:25:20,320 --> 00:25:23,680
+que representa a máquina do departamento
+
+669
+00:25:22,120 --> 00:25:25,720
+de vendas.
+
+670
+00:25:23,680 --> 00:25:27,720
+Então, no servidor de conta, de no, no
+
+671
+00:25:25,720 --> 00:25:29,680
+servidor de departamento de conta, de
+
+672
+00:25:27,720 --> 00:25:31,680
+contabilidade, roda o sistema de
+
+673
+00:25:29,680 --> 00:25:34,280
+contabilidade e o sistema de folha de
+
+674
+00:25:31,680 --> 00:25:36,120
+pagamento. Enquanto que no departa, no
+
+675
+00:25:34,280 --> 00:25:38,240
+servidor do departamento de vendas, roda
+
+676
+00:25:36,120 --> 00:25:40,200
+o sistema de controle de estoque.
+
+677
+00:25:38,240 --> 00:25:41,680
+E esses pacotes possuem dependências
+
+678
+00:25:40,200 --> 00:25:42,640
+entre si. O sistema de controle de
+
+679
+00:25:41,680 --> 00:25:44,400
+estoque e o sistema de folha de
+
+680
+00:25:42,640 --> 00:25:46,280
+pagamento possuem alguma dependência com
+
+681
+00:25:44,400 --> 00:25:48,480
+o sistema de contabilidade.
+
+682
+00:25:46,280 --> 00:25:49,960
+Esse exemplo já foi explicado no
+
+683
+00:25:48,480 --> 00:25:54,440
+diagrama de pacotes, mas agora eu tô
+
+684
+00:25:49,960 --> 00:25:56,000
+inserindo ele dentro, ah,
+
+685
+00:25:54,440 --> 00:25:59,400
+de nós
+
+686
+00:25:56,000 --> 00:25:59,400
+em um diagrama de implantação.
+
+687
+00:25:59,680 --> 00:26:03,800
+Aqui eu tenho um exemplo de diagrama de
+
+688
+00:26:01,880 --> 00:26:05,080
+implantação pro sistema de visualização
+
+689
+00:26:03,800 --> 00:26:06,880
+de vídeos,
+
+690
+00:26:05,080 --> 00:26:08,880
+um YouTube da vida,
+
+691
+00:26:06,880 --> 00:26:12,480
+que
+
+692
+00:26:08,880 --> 00:26:13,640
+também foi apresentado no diagrama, nas
+
+693
+00:26:12,480 --> 00:26:15,400
+aulas sobre o diagrama de pacotes e
+
+694
+00:26:13,640 --> 00:26:20,000
+diagrama de componentes. E agora eu tô
+
+695
+00:26:15,400 --> 00:26:23,000
+representando como ele seria implantado
+
+696
+00:26:20,000 --> 00:26:24,960
+fisicamente em um
+
+697
+00:26:23,000 --> 00:26:26,720
+ambiente de, em um ambiente físico,
+
+698
+00:26:24,960 --> 00:26:29,840
+ambiente de hardware.
+
+699
+00:26:26,720 --> 00:26:31,000
+Então, eu tenho aqui o nó que representa
+
+700
+00:26:29,840 --> 00:26:33,240
+a máquina,
+
+701
+00:26:31,000 --> 00:26:35,000
+ah, cliente desktop, um outro que
+
+702
+00:26:33,240 --> 00:26:36,640
+representa a máquina cliente mobile, ou
+
+703
+00:26:35,000 --> 00:26:38,160
+seja, o celular.
+
+704
+00:26:36,640 --> 00:26:40,040
+Notem que eles, eh, eles receberam o
+
+705
+00:26:38,160 --> 00:26:41,920
+estereótipo computer, são as máquinas
+
+706
+00:26:40,040 --> 00:26:44,480
+dos meus clientes.
+
+707
+00:26:41,920 --> 00:26:45,440
+Então, dentro deles roda o navegador
+
+708
+00:26:44,480 --> 00:26:46,360
+web,
+
+709
+00:26:45,440 --> 00:26:49,800
+certo?
+
+710
+00:26:46,360 --> 00:26:52,440
+E o, o nave, os navegadores dele, eles,
+
+711
+00:26:49,800 --> 00:26:55,600
+eh, imple, em, implantam,
+
+712
+00:26:52,440 --> 00:26:56,960
+ah, respectivamente, o cliente desktop e
+
+713
+00:26:55,600 --> 00:27:00,840
+o cliente mobile.
+
+714
+00:26:56,960 --> 00:27:03,960
+Os artefatos para acessar o sistema
+
+715
+00:27:00,840 --> 00:27:05,760
+por meio de, da máquina desktop ou por
+
+716
+00:27:03,960 --> 00:27:08,160
+meio de um celular.
+
+717
+00:27:05,760 --> 00:27:10,080
+Eu tenho o meu servidor de comunicação,
+
+718
+00:27:08,160 --> 00:27:12,680
+que eu chamei de Pegasus, novamente,
+
+719
+00:27:10,080 --> 00:27:15,560
+onde roda o servidor web.
+
+720
+00:27:12,680 --> 00:27:18,760
+E esse servidor web possui, eh,
+
+721
+00:27:15,560 --> 00:27:21,200
+suporta o meu artefato API Gateway, ou
+
+722
+00:27:18,760 --> 00:27:23,280
+seja, é uma
+
+723
+00:27:21,200 --> 00:27:24,920
+um software que deve receber as
+
+724
+00:27:23,280 --> 00:27:27,560
+solicitações dos clientes
+
+725
+00:27:24,920 --> 00:27:29,200
+e fazer as conversões de APIs quando
+
+726
+00:27:27,560 --> 00:27:32,320
+necessário.
+
+727
+00:27:29,200 --> 00:27:34,400
+Ah, eu tenho aqui
+
+728
+00:27:32,320 --> 00:27:36,960
+então, um servidor para cada um dos
+
+729
+00:27:34,400 --> 00:27:38,840
+microsserviços, lembrando que esse
+
+730
+00:27:36,960 --> 00:27:40,240
+sistema, ele rodava uma arquitetura de
+
+731
+00:27:38,840 --> 00:27:42,400
+microsserviços.
+
+732
+00:27:40,240 --> 00:27:45,680
+Então, eu criei um servidor para cada um
+
+733
+00:27:42,400 --> 00:27:47,640
+dos microsserviços, ah,
+
+734
+00:27:45,680 --> 00:27:50,000
+relacionados ao serviço que eu
+
+735
+00:27:47,640 --> 00:27:53,160
+representei no diagrama de componentes.
+
+736
+00:27:50,000 --> 00:27:55,080
+Então, eu tenho aqui os servidores Zeus,
+
+737
+00:27:53,160 --> 00:27:56,360
+Poseidon e Hermes, que são os
+
+738
+00:27:55,080 --> 00:27:57,360
+servidores,
+
+739
+00:27:56,360 --> 00:27:59,000
+ah,
+
+740
+00:27:57,360 --> 00:28:00,800
+de aplicação.
+
+741
+00:27:59,000 --> 00:28:04,080
+E dentro deles eu tenho, cada um deles
+
+742
+00:28:00,800 --> 00:28:06,920
+possui um ambiente de execução,
+
+743
+00:28:04,080 --> 00:28:08,200
+representando o microsserviço de adição
+
+744
+00:28:06,920 --> 00:28:10,400
+de vídeos,
+
+745
+00:28:08,200 --> 00:28:12,480
+de visualização de vídeos e de pagamento
+
+746
+00:28:10,400 --> 00:28:15,240
+de visualizações. E cada um deles
+
+747
+00:28:12,480 --> 00:28:16,680
+manifesta os componentes necessários
+
+748
+00:28:15,240 --> 00:28:19,600
+para aquele microsserviço. Então, por
+
+749
+00:28:16,680 --> 00:28:21,600
+exemplo, o microsserviço de adição de
+
+750
+00:28:19,600 --> 00:28:24,200
+vídeos,
+
+751
+00:28:21,600 --> 00:28:27,160
+ele possui, ah,
+
+752
+00:28:24,200 --> 00:28:29,560
+o, os artefatos para
+
+753
+00:28:27,160 --> 00:28:32,240
+a perquisição API adição,
+
+754
+00:28:29,560 --> 00:28:34,160
+ah, o controle adição, o domínio adição
+
+755
+00:28:32,240 --> 00:28:35,880
+e a persistência adição, que foram
+
+756
+00:28:34,160 --> 00:28:36,960
+explicados na aula sobre o diagrama de
+
+757
+00:28:35,880 --> 00:28:39,200
+componentes.
+
+758
+00:28:36,960 --> 00:28:41,600
+Além disso, esse servidor Zeus, ele
+
+759
+00:28:39,200 --> 00:28:43,960
+possui um ambiente de execução, onde
+
+760
+00:28:41,600 --> 00:28:45,120
+roda um sistema, ah, gerenciador de
+
+761
+00:28:43,960 --> 00:28:46,400
+banco de dados,
+
+762
+00:28:45,120 --> 00:28:47,280
+que contém,
+
+763
+00:28:46,400 --> 00:28:50,360
+que
+
+764
+00:28:47,280 --> 00:28:52,000
+gerencia o banco relacionado ao
+
+765
+00:28:50,360 --> 00:28:55,920
+microserviço de adição.
+
+766
+00:28:52,000 --> 00:28:56,800
+E a mesma coisa para o Poseidon e para o
+
+767
+00:28:55,920 --> 00:28:58,520
+Hermes.
+
+768
+00:28:56,800 --> 00:29:00,240
+No Poseidon roda o microserviço de
+
+769
+00:28:58,520 --> 00:29:02,880
+visualização de vídeos com os seus
+
+770
+00:29:00,240 --> 00:29:04,400
+respectivos artefatos e o seu banco de
+
+771
+00:29:02,880 --> 00:29:07,760
+dados particular. A mesma coisa
+
+772
+00:29:04,400 --> 00:29:09,200
+acontecendo com, ah, o Hermes onde roda
+
+773
+00:29:07,760 --> 00:29:11,440
+o microserviço de pagamento de
+
+774
+00:29:09,200 --> 00:29:13,480
+visualizações.
+
+775
+00:29:11,440 --> 00:29:16,720
+Então vocês vão, se vocês assistirem a
+
+776
+00:29:13,480 --> 00:29:18,200
+aula sobre o diagrama de ah, pacotes e o
+
+777
+00:29:16,720 --> 00:29:21,160
+diagrama de componentes, vocês vão ver
+
+778
+00:29:18,200 --> 00:29:22,640
+que esse diagrama de implantação, ele
+
+779
+00:29:21,160 --> 00:29:26,240
+suporta
+
+780
+00:29:22,640 --> 00:29:28,840
+aquele, aqueles, aqueles diagramas.
+
+781
+00:29:26,240 --> 00:29:30,280
+Suporta fisicamente.
+
+782
+00:29:28,840 --> 00:29:31,480
+Ah,
+
+783
+00:29:30,280 --> 00:29:32,880
+e aqui nós temos um diagrama de
+
+784
+00:29:31,480 --> 00:29:34,800
+implantação para o sistema de controle
+
+785
+00:29:32,880 --> 00:29:37,640
+de bolsa de valores que rodava uma
+
+786
+00:29:34,800 --> 00:29:40,440
+arquitetura hexadecimal. Então eu tenho
+
+787
+00:29:37,640 --> 00:29:42,920
+os servidores, máquina cliente, onde
+
+788
+00:29:40,440 --> 00:29:45,280
+roda, ah,
+
+789
+00:29:42,920 --> 00:29:47,040
+onde são suportados os formulários para
+
+790
+00:29:45,280 --> 00:29:48,680
+agenciamento de contas e para compra e
+
+791
+00:29:47,040 --> 00:29:50,560
+venda de ações.
+
+792
+00:29:48,680 --> 00:29:53,160
+Eu tenho o servidor de comunicação, onde
+
+793
+00:29:50,560 --> 00:29:54,480
+são manifestados a visão de agenciamento
+
+794
+00:29:53,160 --> 00:29:57,280
+de contas
+
+795
+00:29:54,480 --> 00:29:59,120
+e a visão compra e venda de ações, bem
+
+796
+00:29:57,280 --> 00:30:01,040
+como o controle de agenciamento de
+
+797
+00:29:59,120 --> 00:30:02,360
+contas e o controle compra e venda de
+
+798
+00:30:01,040 --> 00:30:03,960
+ações.
+
+799
+00:30:02,360 --> 00:30:07,360
+Ah, então
+
+800
+00:30:03,960 --> 00:30:09,840
+esses artefatos, eles são uma
+
+801
+00:30:07,360 --> 00:30:11,880
+manifestação dos componentes que
+
+802
+00:30:09,840 --> 00:30:14,800
+encapsulam
+
+803
+00:30:11,880 --> 00:30:17,560
+as classes de visão para que, ah, seja
+
+804
+00:30:14,800 --> 00:30:19,240
+possível gerenciar uma conta ou para que
+
+805
+00:30:17,560 --> 00:30:20,600
+o cliente ele possa comprar ou vender
+
+806
+00:30:19,240 --> 00:30:22,760
+ações.
+
+807
+00:30:20,600 --> 00:30:25,080
+E também, ah, os controladores, os
+
+808
+00:30:22,760 --> 00:30:26,760
+artefatos de controle,
+
+809
+00:30:25,080 --> 00:30:28,600
+eles são manifestações dos componentes
+
+810
+00:30:26,760 --> 00:30:29,720
+de controle que encapsulam as classes de
+
+811
+00:30:28,600 --> 00:30:32,040
+controle
+
+812
+00:30:29,720 --> 00:30:34,080
+para, ah, gerenciar os eventos que
+
+813
+00:30:32,040 --> 00:30:36,160
+ocorrem sobre as visões.
+
+814
+00:30:34,080 --> 00:30:39,120
+No meu servidor de aplicação Zeus, eu
+
+815
+00:30:36,160 --> 00:30:40,920
+tenho a mani, o a manifestação dos meus
+
+816
+00:30:39,120 --> 00:30:43,240
+casos de uso de compra e venda de ações
+
+817
+00:30:40,920 --> 00:30:48,760
+e casos de uso gerenciamento de contas,
+
+818
+00:30:43,240 --> 00:30:51,960
+além de uma especificação de implantação
+
+819
+00:30:48,760 --> 00:30:53,920
+e também os ah artefatos, as
+
+820
+00:30:51,960 --> 00:30:55,880
+manifestações do domínio compra e venda
+
+821
+00:30:53,920 --> 00:30:57,680
+de ações e do domínio gerenciamento de
+
+822
+00:30:55,880 --> 00:31:02,080
+contas e ainda
+
+823
+00:30:57,680 --> 00:31:04,960
+o artefato que manifesta ah o componente
+
+824
+00:31:02,080 --> 00:31:08,120
+de repositórios, que gerencia as
+
+825
+00:31:04,960 --> 00:31:10,800
+coleções de objetos dessas ah das
+
+826
+00:31:08,120 --> 00:31:13,240
+classes encapsuladas nesse artefato.
+
+827
+00:31:10,800 --> 00:31:15,800
+Conforme foi explicado na aula sobre o
+
+828
+00:31:13,240 --> 00:31:16,800
+diagrama de componentes.
+
+829
+00:31:15,800 --> 00:31:18,600
+Eu tenho ainda um servidor de
+
+830
+00:31:16,800 --> 00:31:21,600
+persistência, que é Atena,
+
+831
+00:31:18,600 --> 00:31:22,760
+que ele contém um artefato ah
+
+832
+00:31:21,600 --> 00:31:24,120
+representando o gerenciador de
+
+833
+00:31:22,760 --> 00:31:28,720
+persistência,
+
+834
+00:31:24,120 --> 00:31:31,800
+ou seja, uma manifestação do componente
+
+835
+00:31:28,720 --> 00:31:34,360
+que que encapsula as classes DAO
+
+836
+00:31:31,800 --> 00:31:38,440
+responsáveis por persistir os objetos
+
+837
+00:31:34,360 --> 00:31:40,960
+gerados no nos Zeus
+
+838
+00:31:38,440 --> 00:31:43,800
+pelos ah
+
+839
+00:31:40,960 --> 00:31:46,360
+pelos casos de uso e conti e gerenciados
+
+840
+00:31:43,800 --> 00:31:47,920
+pelos repositórios, pelo artefato
+
+841
+00:31:46,360 --> 00:31:49,920
+repositórios.
+
+842
+00:31:47,920 --> 00:31:51,480
+Ah
+
+843
+00:31:49,920 --> 00:31:53,680
+e eu tenho o servidor de banco de dados
+
+844
+00:31:51,480 --> 00:31:55,800
+Hera, que contém o sistema gerenciador
+
+845
+00:31:53,680 --> 00:32:00,080
+de banco de dados, onde realmente vão
+
+846
+00:31:55,800 --> 00:32:02,520
+ser gravados ah os objetos gerados por
+
+847
+00:32:00,080 --> 00:32:04,320
+esse sistema.
+
+848
+00:32:02,520 --> 00:32:07,160
+Então é isso, nós concluímos a aula
+
+849
+00:32:04,320 --> 00:32:09,040
+sobre o diagrama de implantação.
+
+850
+00:32:07,160 --> 00:32:11,520
+Eu espero que essa aula tenha sido
+
+851
+00:32:09,040 --> 00:32:13,600
+considerada
+
+852
+00:32:11,520 --> 00:32:16,520
+razoável por vocês
+
+853
+00:32:13,600 --> 00:32:18,360
+e agradeço a atenção de todos. Eu espero
+
+854
+00:32:16,520 --> 00:32:22,440
+que nós nos nós possamos nos ver nas
+
+855
+00:32:18,360 --> 00:32:22,440
+próximas aulas. Obrigado pela atenção.
+

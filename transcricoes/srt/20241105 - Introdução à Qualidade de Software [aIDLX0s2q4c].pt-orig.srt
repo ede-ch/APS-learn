@@ -1,0 +1,4992 @@
+1
+00:00:01,480 --> 00:00:05,560
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,360 --> 00:00:07,520
+de software com ênfase o mério eu sou o
+
+3
+00:00:05,560 --> 00:00:09,280
+professor Janes GS e eu já atuo na área
+
+4
+00:00:07,520 --> 00:00:10,920
+de modelagem de software há vários anos
+
+5
+00:00:09,280 --> 00:00:12,320
+eu tenho quatro líos publicados sobre o
+
+6
+00:00:10,920 --> 00:00:13,639
+assunto e eu já ministrei diversas
+
+7
+00:00:12,320 --> 00:00:15,000
+palestras e cursos técnicos sobre
+
+8
+00:00:13,639 --> 00:00:17,600
+modelagem de software utilizando a
+
+9
+00:00:15,000 --> 00:00:19,520
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:17,600 --> 00:00:22,160
+iniciar a falar sobre o tema de
+
+11
+00:00:19,520 --> 00:00:24,920
+qualidade de software Então vamos
+
+12
+00:00:22,160 --> 00:00:24,920
+iniciar a nossa
+
+13
+00:00:26,760 --> 00:00:31,720
+aula então essa vai ser uma aula
+
+14
+00:00:29,080 --> 00:00:34,200
+introdutória sobre qualidade software eu
+
+15
+00:00:31,720 --> 00:00:37,600
+vou apresentar alguns conceitos básicos
+
+16
+00:00:34,200 --> 00:00:39,800
+sobre esse tema e falar principalmente
+
+17
+00:00:37,600 --> 00:00:43,640
+sobre fatores que influenciam a
+
+18
+00:00:39,800 --> 00:00:46,520
+qualidade software entre outros assuntos
+
+19
+00:00:43,640 --> 00:00:49,120
+Então vamos iniciar com uma de algumas
+
+20
+00:00:46,520 --> 00:00:52,000
+algumas definições de conceito então de
+
+21
+00:00:49,120 --> 00:00:54,520
+acordo com presman qualidade software
+
+22
+00:00:52,000 --> 00:00:57,239
+pode ser definida como uma gestão de
+
+23
+00:00:54,520 --> 00:00:59,519
+qualidade efetiva aplicada de modo a
+
+24
+00:00:57,239 --> 00:01:01,399
+criar um produto útil que forneça valor
+
+25
+00:00:59,519 --> 00:01:04,239
+Men mensurável para aqueles que o
+
+26
+00:01:01,399 --> 00:01:06,119
+produzem e para aqueles que o utilizam
+
+27
+00:01:04,239 --> 00:01:10,159
+Essa é a definição do
+
+28
+00:01:06,119 --> 00:01:13,640
+prm já de acordo com summerville ah
+
+29
+00:01:10,159 --> 00:01:13,640
+qualidade software pode ser
+
+30
+00:01:13,720 --> 00:01:19,799
+eh um pouco subjetivo ele afirma que
+
+31
+00:01:17,960 --> 00:01:21,560
+avaliar a qualidade de software é um
+
+32
+00:01:19,799 --> 00:01:24,640
+processo objetivo
+
+33
+00:01:21,560 --> 00:01:27,439
+ã e que depende muito
+
+34
+00:01:24,640 --> 00:01:30,360
+da da própria equipe de gerenciamento de
+
+35
+00:01:27,439 --> 00:01:33,940
+qualidade para estabelecer
+
+36
+00:01:30,360 --> 00:01:35,159
+O que é software de qualidade
+
+37
+00:01:33,940 --> 00:01:39,920
+[Música]
+
+38
+00:01:35,159 --> 00:01:44,079
+hã então eh a partir disso
+
+39
+00:01:39,920 --> 00:01:46,600
+eh se propôs algumas perguntas para
+
+40
+00:01:44,079 --> 00:01:49,840
+determinar a qualidade do software essas
+
+41
+00:01:46,600 --> 00:01:52,799
+perguntas elas foram inspiradas em
+
+42
+00:01:49,840 --> 00:01:55,119
+summerville mas foram adaptadas não está
+
+43
+00:01:52,799 --> 00:01:57,399
+exatamente como no livro algumas
+
+44
+00:01:55,119 --> 00:02:00,399
+perguntas foram adicionadas outras foram
+
+45
+00:01:57,399 --> 00:02:02,640
+eh adaptadas modificadas
+
+46
+00:02:00,399 --> 00:02:06,640
+então algumas perguntas sobre as
+
+47
+00:02:02,640 --> 00:02:09,440
+características do software que ajudam a
+
+48
+00:02:06,640 --> 00:02:11,920
+determinar se o software tem qualidade
+
+49
+00:02:09,440 --> 00:02:14,480
+então primeiro o software atende aos
+
+50
+00:02:11,920 --> 00:02:16,080
+requisitos estabelecidos o software é
+
+51
+00:02:14,480 --> 00:02:18,840
+realmente útil para as partes
+
+52
+00:02:16,080 --> 00:02:22,000
+interessadas o software foi desenvolvido
+
+53
+00:02:18,840 --> 00:02:24,280
+foi devidamente inspecionado e testado o
+
+54
+00:02:22,000 --> 00:02:27,319
+software é bem estruturado compreensível
+
+55
+00:02:24,280 --> 00:02:30,959
+e Fácil de
+
+56
+00:02:27,319 --> 00:02:33,280
+usar os pões de documentação projeto e
+
+57
+00:02:30,959 --> 00:02:36,160
+programação foram seguidos durante o
+
+58
+00:02:33,280 --> 00:02:37,760
+processo de desenvolvimento o software é
+
+59
+00:02:36,160 --> 00:02:40,560
+suficientemente confiável para ser
+
+60
+00:02:37,760 --> 00:02:43,560
+colocado em uso o desempenho do software
+
+61
+00:02:40,560 --> 00:02:46,120
+é aceitável para uso o software foi
+
+62
+00:02:43,560 --> 00:02:49,040
+desenvolvido dentro dos prazos e custos
+
+63
+00:02:46,120 --> 00:02:51,400
+estimados o software é fácil de manter
+
+64
+00:02:49,040 --> 00:02:54,000
+evoluir e
+
+65
+00:02:51,400 --> 00:02:56,120
+reutilizar Então essas são algumas
+
+66
+00:02:54,000 --> 00:02:58,760
+perguntas que podem ajudar a determinar
+
+67
+00:02:56,120 --> 00:03:00,159
+a qualidade do software agora vamos
+
+68
+00:02:58,760 --> 00:03:02,239
+falar sobre alguns fatores que
+
+69
+00:03:00,159 --> 00:03:04,920
+influenciam a qualidade de software Na
+
+70
+00:03:02,239 --> 00:03:06,879
+minha opinião fatores importantes
+
+71
+00:03:04,920 --> 00:03:10,760
+obviamente
+
+72
+00:03:06,879 --> 00:03:13,080
+outros autores
+
+73
+00:03:10,760 --> 00:03:16,400
+outras
+
+74
+00:03:13,080 --> 00:03:19,519
+professores iriam considerar talvez
+
+75
+00:03:16,400 --> 00:03:22,280
+outros fatores também Existem algumas
+
+76
+00:03:19,519 --> 00:03:25,040
+normas ISO que podem considerar alguns
+
+77
+00:03:22,280 --> 00:03:26,840
+valores além desses mas esses para mim
+
+78
+00:03:25,040 --> 00:03:29,000
+são alguns fatores importantes que
+
+79
+00:03:26,840 --> 00:03:31,159
+influenciam a qualidade do software e eu
+
+80
+00:03:29,000 --> 00:03:33,959
+vou falar sobre eles nessa aula em
+
+81
+00:03:31,159 --> 00:03:37,120
+outras aulas nós podemos abordar outros
+
+82
+00:03:33,959 --> 00:03:40,080
+fatores que são eh considerados por
+
+83
+00:03:37,120 --> 00:03:43,200
+algumas normas ISO por exemplo mas eu
+
+84
+00:03:40,080 --> 00:03:46,120
+considero que requisitos de software
+
+85
+00:03:43,200 --> 00:03:47,680
+prazos e custos usabilidade
+
+86
+00:03:46,120 --> 00:03:51,480
+manutenibilidade
+
+87
+00:03:47,680 --> 00:03:54,319
+reusabilidade documentação como um todo
+
+88
+00:03:51,480 --> 00:03:56,920
+inspeções e testes processos de
+
+89
+00:03:54,319 --> 00:03:59,439
+desenvolvimento e padrões de
+
+90
+00:03:56,920 --> 00:04:01,439
+processo são fatores que influenciam
+
+91
+00:03:59,439 --> 00:04:04,200
+muito a qualidade de um software nós
+
+92
+00:04:01,439 --> 00:04:08,000
+vamos falar um pouco sobre cada um
+
+93
+00:04:04,200 --> 00:04:09,519
+deles então começando com
+
+94
+00:04:08,000 --> 00:04:11,879
+H
+
+95
+00:04:09,519 --> 00:04:14,120
+requisitos considerando a questão da
+
+96
+00:04:11,879 --> 00:04:17,759
+qualidade do software com relação a
+
+97
+00:04:14,120 --> 00:04:20,799
+requisitos então ã os requisitos eles
+
+98
+00:04:17,759 --> 00:04:22,840
+são a base a partir da qual se determina
+
+99
+00:04:20,799 --> 00:04:26,759
+a qualidade de um
+
+100
+00:04:22,840 --> 00:04:29,199
+software em Essência se o software não
+
+101
+00:04:26,759 --> 00:04:31,720
+atende aos requisitos isso significa
+
+102
+00:04:29,199 --> 00:04:34,320
+falta de de qualidade
+
+103
+00:04:31,720 --> 00:04:37,320
+eh e Isso inclui também os requisitos
+
+104
+00:04:34,320 --> 00:04:39,160
+não funcionais porque não adianta um
+
+105
+00:04:37,320 --> 00:04:42,039
+software satisfazer os requisitos
+
+106
+00:04:39,160 --> 00:04:45,000
+funcionais se o desempenho do software
+
+107
+00:04:42,039 --> 00:04:49,440
+lento se ele não é se o nível de
+
+108
+00:04:45,000 --> 00:04:54,280
+confiabilidade não é suficiente se o ser
+
+109
+00:04:49,440 --> 00:04:57,160
+é sucetível a falhas de proteção se ele
+
+110
+00:04:54,280 --> 00:05:01,479
+não é capaz de permitir escalabilidade
+
+111
+00:04:57,160 --> 00:05:04,800
+de maneira eh adequada is tipo de coisa
+
+112
+00:05:01,479 --> 00:05:08,560
+então na minha opinião
+
+113
+00:05:04,800 --> 00:05:10,520
+ah os requisitos eles formam a base para
+
+114
+00:05:08,560 --> 00:05:13,080
+determinar se um software tem qualidade
+
+115
+00:05:10,520 --> 00:05:15,840
+ou não mas como já foi falado qualidade
+
+116
+00:05:13,080 --> 00:05:18,199
+é um tanto subjetiva então Em algumas
+
+117
+00:05:15,840 --> 00:05:19,039
+situações outros fatores podem ter um
+
+118
+00:05:18,199 --> 00:05:21,919
+peso
+
+119
+00:05:19,039 --> 00:05:25,000
+maior Mas na minha opinião
+
+120
+00:05:21,919 --> 00:05:27,680
+essencialmente os requisitos determinam
+
+121
+00:05:25,000 --> 00:05:29,960
+a base a partir da qual a qualidade de
+
+122
+00:05:27,680 --> 00:05:31,800
+um software é medida simplesmente se o
+
+123
+00:05:29,960 --> 00:05:36,080
+software não atende o que Foi
+
+124
+00:05:31,800 --> 00:05:39,319
+estabelecido ele não tem qualidade
+
+125
+00:05:36,080 --> 00:05:41,280
+eh Um Outro fator que influencia a
+
+126
+00:05:39,319 --> 00:05:43,520
+qualidade de software são os prazos e
+
+127
+00:05:41,280 --> 00:05:43,520
+custos
+
+128
+00:05:43,600 --> 00:05:51,639
+eh basicamente se o software não cumpre
+
+129
+00:05:47,680 --> 00:05:54,280
+os prazos e ele extrapola o que fo o
+
+130
+00:05:51,639 --> 00:05:57,120
+custo que foi estimado a qualidade do
+
+131
+00:05:54,280 --> 00:05:59,639
+software Nesse quesito eh pode ser
+
+132
+00:05:57,120 --> 00:06:01,880
+prejudicada o software pode atender os
+
+133
+00:05:59,639 --> 00:06:04,360
+requisitos mas pode ter demorado muito
+
+134
+00:06:01,880 --> 00:06:06,880
+para ser desenvolvido e um produto às
+
+135
+00:06:04,360 --> 00:06:11,479
+vezes até de menor qualidade ganhou o
+
+136
+00:06:06,880 --> 00:06:14,680
+mercado ou o software ele é um software
+
+137
+00:06:11,479 --> 00:06:17,400
+bom mas o custo de desenvolvimento foi
+
+138
+00:06:14,680 --> 00:06:22,039
+muito além do esperado então isso
+
+139
+00:06:17,400 --> 00:06:23,360
+invalida H muito da qualidade obtida em
+
+140
+00:06:22,039 --> 00:06:27,160
+outros
+
+141
+00:06:23,360 --> 00:06:28,720
+quesitos agora eh com relação a prazo e
+
+142
+00:06:27,160 --> 00:06:31,479
+custos Existem algumas perguntas que
+
+143
+00:06:28,720 --> 00:06:34,039
+precisam ser respondidas e elas nem
+
+144
+00:06:31,479 --> 00:06:36,520
+sempre são fáceis de responder por
+
+145
+00:06:34,039 --> 00:06:38,759
+exemplo Como determinar o prazo real de
+
+146
+00:06:36,520 --> 00:06:40,880
+entrega de um software essa é uma
+
+147
+00:06:38,759 --> 00:06:42,479
+pergunta muito difícil quantos
+
+148
+00:06:40,880 --> 00:06:45,560
+profissionais deverão trabalhar no
+
+149
+00:06:42,479 --> 00:06:47,199
+projeto Qual será o custo total de
+
+150
+00:06:45,560 --> 00:06:50,479
+desenvolvimento essa é uma outra
+
+151
+00:06:47,199 --> 00:06:52,960
+pergunta bastante complexa qual deverá
+
+152
+00:06:50,479 --> 00:06:55,199
+ser o valor estipulado para produzir o
+
+153
+00:06:52,960 --> 00:06:57,520
+sistema Como determinar a real
+
+154
+00:06:55,199 --> 00:07:00,080
+complexidade de desenvolvimento do do
+
+155
+00:06:57,520 --> 00:07:03,360
+sistema essa é uma pergunta muito
+
+156
+00:07:00,080 --> 00:07:07,319
+difícil de responder
+
+157
+00:07:03,360 --> 00:07:09,720
+eh Na verdade estimar o tempo de
+
+158
+00:07:07,319 --> 00:07:10,879
+desenvolvimento sempre foi um tópico
+
+159
+00:07:09,720 --> 00:07:13,440
+bastante
+
+160
+00:07:10,879 --> 00:07:16,960
+espinhoso bastante difícil bastante
+
+161
+00:07:13,440 --> 00:07:19,759
+Complexo da engenharia de software eh
+
+162
+00:07:16,960 --> 00:07:22,360
+bom para começo de conversa é a para
+
+163
+00:07:19,759 --> 00:07:23,759
+estimar os prazos e custos é necessário
+
+164
+00:07:22,360 --> 00:07:25,639
+que haja uma boa engenharia de
+
+165
+00:07:23,759 --> 00:07:27,800
+requisitos nós precisamos compreender
+
+166
+00:07:25,639 --> 00:07:29,919
+bem o problema precisamos compreender
+
+167
+00:07:27,800 --> 00:07:32,800
+bem as necessidades das partes
+
+168
+00:07:29,919 --> 00:07:37,240
+interessadas existem técnicas que
+
+169
+00:07:32,800 --> 00:07:40,199
+permitem estimar o A complexidade de
+
+170
+00:07:37,240 --> 00:07:42,120
+desenvolver o software e Por conseguinte
+
+171
+00:07:40,199 --> 00:07:44,280
+o tempo que vai se demorar para
+
+172
+00:07:42,120 --> 00:07:47,280
+desenvolvê-lo e o custo decorrente disso
+
+173
+00:07:44,280 --> 00:07:48,080
+mas são técnicas de estimativa elas não
+
+174
+00:07:47,280 --> 00:07:52,039
+são
+
+175
+00:07:48,080 --> 00:07:54,639
+eh totalmente exatas são estimativas e
+
+176
+00:07:52,039 --> 00:07:56,440
+eventualmente sujeit a falhas Então
+
+177
+00:07:54,639 --> 00:07:59,120
+existe por exemplo análise de pontos de
+
+178
+00:07:56,440 --> 00:08:02,120
+função ex existe análise de pontos de
+
+179
+00:07:59,120 --> 00:08:05,879
+cas de uso existe planing poker que é
+
+180
+00:08:02,120 --> 00:08:08,840
+uma forma de estimativa muito popular eh
+
+181
+00:08:05,879 --> 00:08:12,120
+nos métodos ágeis mas que na minha
+
+182
+00:08:08,840 --> 00:08:14,479
+opinião Depende muito da experiência H
+
+183
+00:08:12,120 --> 00:08:18,080
+do desenvolvedor para dar
+
+184
+00:08:14,479 --> 00:08:19,800
+certo h e existem outras técnicas de
+
+185
+00:08:18,080 --> 00:08:21,960
+estimativa e existem inclusive
+
+186
+00:08:19,800 --> 00:08:23,840
+ferramentas para que implementam Pontos
+
+187
+00:08:21,960 --> 00:08:26,280
+de função experimentam Estimativa de
+
+188
+00:08:23,840 --> 00:08:28,599
+pontos de caso de uso existem outras
+
+189
+00:08:26,280 --> 00:08:32,919
+ferramentas que implementam por exemplo
+
+190
+00:08:28,599 --> 00:08:35,120
+cocomo e e assim vai bom mas elas ajudam
+
+191
+00:08:32,919 --> 00:08:38,399
+a estimar os prazos e custos
+
+192
+00:08:35,120 --> 00:08:44,320
+ã existe uma outra técnica bem mais
+
+193
+00:08:38,399 --> 00:08:45,760
+antiga que basicamente ela documenta ã
+
+194
+00:08:44,320 --> 00:08:47,279
+Os projetos que já foram desenvolvidos
+
+195
+00:08:45,760 --> 00:08:49,839
+com uma empresa e com base nessa
+
+196
+00:08:47,279 --> 00:08:53,000
+documentação ela consegue na medida em
+
+197
+00:08:49,839 --> 00:08:55,880
+que o novo software tem características
+
+198
+00:08:53,000 --> 00:08:58,560
+ou se destina a uma área semelhante a
+
+199
+00:08:55,880 --> 00:09:03,160
+outros projetos a desenvolvidos elas ela
+
+200
+00:08:58,560 --> 00:09:05,760
+auxilia na Estimativa de prazos e
+
+201
+00:09:03,160 --> 00:09:09,440
+custos mas isso funciona no momento em
+
+202
+00:09:05,760 --> 00:09:13,360
+que eh o software é um software com
+
+203
+00:09:09,440 --> 00:09:16,279
+semelhanças a a outros já desenvolvidos
+
+204
+00:09:13,360 --> 00:09:18,800
+E além disso eu preciso ter uma certa
+
+205
+00:09:16,279 --> 00:09:22,279
+quantidade de softwares já desenvolvidos
+
+206
+00:09:18,800 --> 00:09:23,800
+e e bem documentados anteriormente como
+
+207
+00:09:22,279 --> 00:09:26,120
+falei com níveis de dificuldade
+
+208
+00:09:23,800 --> 00:09:28,360
+características semelhantes ao software
+
+209
+00:09:26,120 --> 00:09:30,640
+que irá ser desenvolvido
+
+210
+00:09:28,360 --> 00:09:34,200
+e para auxiliar
+
+211
+00:09:30,640 --> 00:09:36,880
+a a estimar com maior exatidão os prazos
+
+212
+00:09:34,200 --> 00:09:38,880
+de entrega mas novamente existem outras
+
+213
+00:09:36,880 --> 00:09:43,279
+técnicas de estimativa que devem ser
+
+214
+00:09:38,880 --> 00:09:46,279
+utilizadas em conjunto com essa
+
+215
+00:09:43,279 --> 00:09:50,079
+a essa documentação de
+
+216
+00:09:46,279 --> 00:09:52,040
+projetos essa documentação de histórico
+
+217
+00:09:50,079 --> 00:09:54,600
+de desenvolvimento de projetos
+
+218
+00:09:52,040 --> 00:09:57,000
+Ah então a documentação ela precisa
+
+219
+00:09:54,600 --> 00:09:58,399
+possuir registro das datas de início e
+
+220
+00:09:57,000 --> 00:10:00,120
+término dos projetos que foram
+
+221
+00:09:58,399 --> 00:10:01,640
+concluídos anteriormente
+
+222
+00:10:00,120 --> 00:10:02,839
+do custo real para desenvolvimento
+
+223
+00:10:01,640 --> 00:10:06,440
+desses
+
+224
+00:10:02,839 --> 00:10:08,760
+projetos obviamente o tempo de
+
+225
+00:10:06,440 --> 00:10:11,920
+desenvolvimento ele vai influenciar
+
+226
+00:10:08,760 --> 00:10:13,800
+diretamente o custo do software e Por
+
+227
+00:10:11,920 --> 00:10:16,240
+conseguinte o valor que deverá ser
+
+228
+00:10:13,800 --> 00:10:16,240
+pedido por
+
+229
+00:10:16,320 --> 00:10:22,640
+ele
+
+230
+00:10:18,959 --> 00:10:24,760
+agora a qualidade dos do software com
+
+231
+00:10:22,640 --> 00:10:27,040
+relação aos prazos e custos leva em
+
+232
+00:10:24,760 --> 00:10:30,240
+consideração a falha da estimativa
+
+233
+00:10:27,040 --> 00:10:33,399
+desses prazos porque que se a estimativa
+
+234
+00:10:30,240 --> 00:10:36,279
+de prazo ela estiver errado cada dia
+
+235
+00:10:33,399 --> 00:10:38,480
+mais que for gasto desenvolvendo um
+
+236
+00:10:36,279 --> 00:10:41,240
+projeto que já deveria ter sido
+
+237
+00:10:38,480 --> 00:10:42,880
+concluído vai acarretar prejuízos
+
+238
+00:10:41,240 --> 00:10:45,680
+diretos e
+
+239
+00:10:42,880 --> 00:10:47,639
+indiretos por exemplo relativos ao
+
+240
+00:10:45,680 --> 00:10:49,480
+pagamento de Salários extras aos
+
+241
+00:10:47,639 --> 00:10:50,600
+desenvolvedores a equipe de
+
+242
+00:10:49,480 --> 00:10:54,120
+desenvolvimento
+
+243
+00:10:50,600 --> 00:10:56,959
+ã num projeto que eles já deveriam ter
+
+244
+00:10:54,120 --> 00:10:59,760
+concluído e que não haviam sido
+
+245
+00:10:56,959 --> 00:11:01,399
+previstos e ainda muitos desses
+
+246
+00:10:59,760 --> 00:11:03,360
+profissionais poderiam estar trabalhando
+
+247
+00:11:01,399 --> 00:11:06,000
+em um outro projeto e estão na verdade
+
+248
+00:11:03,360 --> 00:11:08,360
+trabalhando em algo que já deveria ter
+
+249
+00:11:06,000 --> 00:11:10,160
+sido dado por eh
+
+250
+00:11:08,360 --> 00:11:14,360
+eh
+
+251
+00:11:10,160 --> 00:11:16,600
+finalizado então Além de eu pagar mais
+
+252
+00:11:14,360 --> 00:11:19,000
+salários para um projeto que já deveria
+
+253
+00:11:16,600 --> 00:11:21,240
+estar acabado eu estou deixando de
+
+254
+00:11:19,000 --> 00:11:25,959
+aproveitar a capacidade de uma equipe em
+
+255
+00:11:21,240 --> 00:11:28,800
+projetos novos e há ainda um
+
+256
+00:11:25,959 --> 00:11:30,720
+custo difícil de medir mas que pode ser
+
+257
+00:11:28,800 --> 00:11:33,480
+muito grave para a empresa que é
+
+258
+00:11:30,720 --> 00:11:36,360
+insatisfação do cliente Porque não
+
+259
+00:11:33,480 --> 00:11:39,040
+recebeu o produto no prazo então isso
+
+260
+00:11:36,360 --> 00:11:42,320
+pode causar o impacto significativo em
+
+261
+00:11:39,040 --> 00:11:45,000
+termos de propaganda negativa há também
+
+262
+00:11:42,320 --> 00:11:47,360
+o desgaste dos equipamentos utilizados
+
+263
+00:11:45,000 --> 00:11:49,880
+gastos com energia elétrica materiais de
+
+264
+00:11:47,360 --> 00:11:54,399
+consumo pessoal de apoio esse tipo de
+
+265
+00:11:49,880 --> 00:11:58,320
+coisa então prazos e custos Aliás
+
+266
+00:11:54,399 --> 00:12:00,120
+a estimativa de prazos eh errada pode
+
+267
+00:11:58,320 --> 00:12:01,279
+causar prj juízos graves para uma
+
+268
+00:12:00,120 --> 00:12:04,200
+empresa
+
+269
+00:12:01,279 --> 00:12:09,000
+Ah agora vou falar um pouquinho sobre
+
+270
+00:12:04,200 --> 00:12:11,720
+usabilidade usabilidade é quão fácil em
+
+271
+00:12:09,000 --> 00:12:16,160
+Essência determina quão fácil um
+
+272
+00:12:11,720 --> 00:12:17,800
+software é de usar e a usabilidade ela
+
+273
+00:12:16,160 --> 00:12:20,839
+tem uma grande influência sobre a
+
+274
+00:12:17,800 --> 00:12:25,519
+qualidade do software por quê Porque se
+
+275
+00:12:20,839 --> 00:12:28,839
+o os usuários eles não acham fácil
+
+276
+00:12:25,519 --> 00:12:32,480
+utilizar o software consideram o nível
+
+277
+00:12:28,839 --> 00:12:34,720
+de aprendizado muito difícil a forma de
+
+278
+00:12:32,480 --> 00:12:37,760
+interagir com software muito difícil
+
+279
+00:12:34,720 --> 00:12:41,079
+pouco pouco intuitiva
+
+280
+00:12:37,760 --> 00:12:42,800
+H isso faz com que eles se fiquem
+
+281
+00:12:41,079 --> 00:12:44,560
+satisfeitos com o
+
+282
+00:12:42,800 --> 00:12:47,600
+produto
+
+283
+00:12:44,560 --> 00:12:50,680
+então eles vão considerar o software
+
+284
+00:12:47,600 --> 00:12:53,040
+ruim ou seja de baixa qualidade então
+
+285
+00:12:50,680 --> 00:12:55,360
+basicamente usabilidade Então ela
+
+286
+00:12:53,040 --> 00:12:58,519
+abrange a facilidade com que os usuários
+
+287
+00:12:55,360 --> 00:13:03,240
+podem aprender interagir realizar
+
+288
+00:12:58,519 --> 00:13:07,199
+tarefas evitar que erros ocorram e
+
+289
+00:13:03,240 --> 00:13:10,600
+também implica na satisfação que os
+
+290
+00:13:07,199 --> 00:13:14,160
+usuários terão utilizando o software
+
+291
+00:13:10,600 --> 00:13:16,560
+então para o usuário final a
+
+292
+00:13:14,160 --> 00:13:17,760
+usabilidade impacta muito na qualidade
+
+293
+00:13:16,560 --> 00:13:21,560
+do
+
+294
+00:13:17,760 --> 00:13:23,760
+software e nós temos também a um Outro
+
+295
+00:13:21,560 --> 00:13:26,600
+fator que é a manutenibilidade
+
+296
+00:13:23,760 --> 00:13:29,760
+manutri é um fator muito importante no
+
+297
+00:13:26,600 --> 00:13:33,760
+desenvolvimento de software e
+
+298
+00:13:29,760 --> 00:13:35,959
+muitas vezes o o custo de manutenção
+
+299
+00:13:33,760 --> 00:13:37,839
+pode ser superior ao desenvolvimento do
+
+300
+00:13:35,959 --> 00:13:40,800
+próprio software
+
+301
+00:13:37,839 --> 00:13:44,079
+eh existe um mito de
+
+302
+00:13:40,800 --> 00:13:48,560
+que depois de concluído o trabalho
+
+303
+00:13:44,079 --> 00:13:50,920
+Acabou e o serviço tá concluído Ã Não
+
+304
+00:13:48,560 --> 00:13:53,160
+vai ser necessário mais se preocupar com
+
+305
+00:13:50,920 --> 00:13:55,839
+aquele software isso para pessoas Talvez
+
+306
+00:13:53,160 --> 00:13:59,680
+um pouco inexperientes mas na verdade
+
+307
+00:13:55,839 --> 00:14:03,199
+muitas vezes na maioria das vezes o Ele
+
+308
+00:13:59,680 --> 00:14:05,279
+precisará ser mantido e evoluído certo
+
+309
+00:14:03,199 --> 00:14:07,240
+se um software não sofre manutenção
+
+310
+00:14:05,279 --> 00:14:08,680
+software não sofre evolução é porque
+
+311
+00:14:07,240 --> 00:14:11,000
+provavelmente ele não está sendo muito
+
+312
+00:14:08,680 --> 00:14:14,399
+utilizado então
+
+313
+00:14:11,000 --> 00:14:16,240
+ah é muito provável que um software
+
+314
+00:14:14,399 --> 00:14:20,000
+precisa precise sofrer modificações
+
+315
+00:14:16,240 --> 00:14:21,600
+precise receber evoluções na forma de
+
+316
+00:14:20,000 --> 00:14:24,199
+produção de novas
+
+317
+00:14:21,600 --> 00:14:27,639
+versões então a
+
+318
+00:14:24,199 --> 00:14:29,959
+manutenção embora alguns considerem Poxa
+
+319
+00:14:27,639 --> 00:14:31,160
+eu já desenvolvi o software
+
+320
+00:14:29,959 --> 00:14:35,040
+acabou meu
+
+321
+00:14:31,160 --> 00:14:37,480
+trabalho na verdade não a manutenção é
+
+322
+00:14:35,040 --> 00:14:39,560
+um dos fatores que mais influenciam a
+
+323
+00:14:37,480 --> 00:14:41,519
+qualidade do software porque ela
+
+324
+00:14:39,560 --> 00:14:44,079
+determina a facilidade com que o sistema
+
+325
+00:14:41,519 --> 00:14:46,839
+ele pode ser alterado corrigido ou
+
+326
+00:14:44,079 --> 00:14:49,560
+evoluído ao longo do tempo e impacta
+
+327
+00:14:46,839 --> 00:14:51,480
+fortemente na longevidade e
+
+328
+00:14:49,560 --> 00:14:53,759
+adaptabilidade do software se um
+
+329
+00:14:51,480 --> 00:14:57,560
+software for difícil de manter ou que
+
+330
+00:14:53,759 --> 00:14:59,279
+ele ou se ele for sendo mantido de forma
+
+331
+00:14:57,560 --> 00:15:00,839
+errada
+
+332
+00:14:59,279 --> 00:15:02,720
+sem refaturamento
+
+333
+00:15:00,839 --> 00:15:06,680
+eh sem
+
+334
+00:15:02,720 --> 00:15:09,160
+eh Estimativa de de de custo e impacto
+
+335
+00:15:06,680 --> 00:15:12,279
+da manutenção porque na verdade a
+
+336
+00:15:09,160 --> 00:15:14,040
+manutenção de um software na verdade ela
+
+337
+00:15:12,279 --> 00:15:17,079
+é um projeto
+
+338
+00:15:14,040 --> 00:15:20,880
+novo então se o software ele form mal
+
+339
+00:15:17,079 --> 00:15:23,800
+mantido ou for difícil de manter eh o
+
+340
+00:15:20,880 --> 00:15:26,160
+código começa a ficar muito remendado
+
+341
+00:15:23,800 --> 00:15:29,319
+devido às várias alterações que ele vá
+
+342
+00:15:26,160 --> 00:15:31,800
+sofrendo e chega um ponto em que não
+
+343
+00:15:29,319 --> 00:15:35,160
+vale mais a pena manter o software é
+
+344
+00:15:31,800 --> 00:15:38,199
+melhor desenvolver um software novo é
+
+345
+00:15:35,160 --> 00:15:41,720
+como como software sofrem
+
+346
+00:15:38,199 --> 00:15:44,000
+desgaste então a manutenção a
+
+347
+00:15:41,720 --> 00:15:46,800
+manutenibilidade ela impacta muito a
+
+348
+00:15:44,000 --> 00:15:49,519
+qualidade de um software principalmente
+
+349
+00:15:46,800 --> 00:15:51,319
+com relação a projetos de longo prazo
+
+350
+00:15:49,519 --> 00:15:55,120
+mas na verdade para praticamente
+
+351
+00:15:51,319 --> 00:15:57,399
+qualquer software Ah então uma boa
+
+352
+00:15:55,120 --> 00:16:00,639
+manutenibilidade ela permite que o
+
+353
+00:15:57,399 --> 00:16:04,680
+software possa ser mantido rapidamente
+
+354
+00:16:00,639 --> 00:16:07,360
+que responda rapidamente às solicitações
+
+355
+00:16:04,680 --> 00:16:10,000
+de mudança nos seus requisitos e Isso
+
+356
+00:16:07,360 --> 00:16:12,920
+facilita a evolução e a adaptação do
+
+357
+00:16:10,000 --> 00:16:15,279
+software a novas situações Já se o
+
+358
+00:16:12,920 --> 00:16:19,120
+sistema possuir baixa manutenabilidade
+
+359
+00:16:15,279 --> 00:16:22,120
+Toda a manutenção toda a alteração vai
+
+360
+00:16:19,120 --> 00:16:25,360
+ser um desafio vai ser complexo vai ser
+
+361
+00:16:22,120 --> 00:16:28,160
+arriscado vai ser difícil vai ser
+
+362
+00:16:25,360 --> 00:16:31,560
+Custoso vai comprometer a qualidade do
+
+363
+00:16:28,160 --> 00:16:35,399
+software e os custos vão aumentar muito
+
+364
+00:16:31,560 --> 00:16:38,079
+então o custo de manutenção do software
+
+365
+00:16:35,399 --> 00:16:41,000
+será muito maior do que o custo de
+
+366
+00:16:38,079 --> 00:16:44,000
+desenvolvimento então se a manutenção é
+
+367
+00:16:41,000 --> 00:16:46,480
+difícil o tempo de resposta falhas pode
+
+368
+00:16:44,000 --> 00:16:49,160
+aumentar e isso compromete a
+
+369
+00:16:46,480 --> 00:16:52,519
+confiabilidade que o usuário tem com
+
+370
+00:16:49,160 --> 00:16:54,160
+relação ao sistema e a própria
+
+371
+00:16:52,519 --> 00:16:55,959
+experiência do usuário que ele fiica
+
+372
+00:16:54,160 --> 00:16:59,440
+insatisfeito
+
+373
+00:16:55,959 --> 00:17:01,240
+ah como falei muitas vezes a manutenção
+
+374
+00:16:59,440 --> 00:17:03,560
+pode ser maior do que o custo total de
+
+375
+00:17:01,240 --> 00:17:05,160
+desenvolvimento do do software alguns
+
+376
+00:17:03,560 --> 00:17:08,760
+autores afirmam que ela pode representar
+
+377
+00:17:05,160 --> 00:17:12,199
+de 40 a 60% do custo total de um projeto
+
+378
+00:17:08,760 --> 00:17:14,480
+E por que isso ocorre manutenção ocorre
+
+379
+00:17:12,199 --> 00:17:18,000
+devido a erros de implementação que
+
+380
+00:17:14,480 --> 00:17:19,919
+precisam ser corrigidos estão dentro da
+
+381
+00:17:18,000 --> 00:17:22,600
+garantia de qualidade do software então
+
+382
+00:17:19,919 --> 00:17:25,039
+eles precisam ser corrigidos eh ela
+
+383
+00:17:22,600 --> 00:17:28,240
+ocorre também por desejos de melhorias
+
+384
+00:17:25,039 --> 00:17:30,200
+dos usuários mudanças estratégicas da
+
+385
+00:17:28,240 --> 00:17:33,039
+empresa a empresa muitas vezes tem que
+
+386
+00:17:30,200 --> 00:17:35,840
+precisa investir em novos nichos
+
+387
+00:17:33,039 --> 00:17:37,720
+mudanças relacionadas com relativas ao
+
+388
+00:17:35,840 --> 00:17:39,840
+governo que ele muda leis alíquotas
+
+389
+00:17:37,720 --> 00:17:44,760
+impostos
+
+390
+00:17:39,840 --> 00:17:47,400
+eh qu porque por por por necessidades
+
+391
+00:17:44,760 --> 00:17:51,200
+políticas necessidades econômicas e os
+
+392
+00:17:47,400 --> 00:17:54,520
+softwares precisam se adaptar a essas
+
+393
+00:17:51,200 --> 00:17:56,840
+mudanças bom então
+
+394
+00:17:54,520 --> 00:18:00,559
+H como eu falei já
+
+395
+00:17:56,840 --> 00:18:03,919
+a manutenção muitas vezes ela ela é
+
+396
+00:18:00,559 --> 00:18:07,280
+inevitável por mais bem projetado
+
+397
+00:18:03,919 --> 00:18:10,640
+modelado que o software tenha sido a
+
+398
+00:18:07,280 --> 00:18:14,039
+manutenção é muitas vezes inevitável por
+
+399
+00:18:10,640 --> 00:18:15,880
+quê Porque as empresas elas precisam ser
+
+400
+00:18:14,039 --> 00:18:18,679
+dinâmicas para
+
+401
+00:18:15,880 --> 00:18:21,440
+eh permanecerem competitivas no mercado
+
+402
+00:18:18,679 --> 00:18:22,760
+para elas sobreviverem ao mercado que
+
+403
+00:18:21,440 --> 00:18:25,679
+também é muito
+
+404
+00:18:22,760 --> 00:18:28,039
+dinâmico e portanto Como as empresas
+
+405
+00:18:25,679 --> 00:18:31,159
+dependem totalmente software o software
+
+406
+00:18:28,039 --> 00:18:35,280
+precisa acompanhar essa dinamicidade
+
+407
+00:18:31,159 --> 00:18:38,280
+então essa constante mudança do mercado
+
+408
+00:18:35,280 --> 00:18:40,799
+essa constante Adapt adaptação da
+
+409
+00:18:38,280 --> 00:18:42,760
+empresa a novas situações do mercado a
+
+410
+00:18:40,799 --> 00:18:43,799
+novas situações do a novas leis do
+
+411
+00:18:42,760 --> 00:18:47,120
+governo
+
+412
+00:18:43,799 --> 00:18:49,720
+eh faz com que surjam novas necessidades
+
+413
+00:18:47,120 --> 00:18:51,799
+de maneira constante então o software
+
+414
+00:18:49,720 --> 00:18:54,799
+pode ter sido projetado e desenvolvido
+
+415
+00:18:51,799 --> 00:18:57,000
+de maneira excelente mas os requisitos
+
+416
+00:18:54,799 --> 00:18:59,640
+podem mudar novas necessidades podem
+
+417
+00:18:57,000 --> 00:19:01,559
+surgir e essa necessidades elas não
+
+418
+00:18:59,640 --> 00:19:03,919
+existiam na época que o software foi
+
+419
+00:19:01,559 --> 00:19:07,400
+projetado mas prec mas o software
+
+420
+00:19:03,919 --> 00:19:10,799
+precisa ser adaptado para cobri-las para
+
+421
+00:19:07,400 --> 00:19:14,080
+suportá-las então
+
+422
+00:19:10,799 --> 00:19:18,080
+Eh ainda falando sobre manutenção
+
+423
+00:19:14,080 --> 00:19:21,320
+ah a manutenção muitas vezes é
+
+424
+00:19:18,080 --> 00:19:23,280
+uma atividade
+
+425
+00:19:21,320 --> 00:19:25,600
+malquistar ingrata
+
+426
+00:19:23,280 --> 00:19:28,120
+ah muitos dos desenvolvedores de
+
+427
+00:19:25,600 --> 00:19:32,880
+software não gostam de manter software
+
+428
+00:19:28,120 --> 00:19:35,080
+por quê porque eh essa atividade exige
+
+429
+00:19:32,880 --> 00:19:36,960
+um grande esforço da parte dos
+
+430
+00:19:35,080 --> 00:19:39,280
+desenvolvedores para que eles
+
+431
+00:19:36,960 --> 00:19:40,960
+compreendam códigos antigos que
+
+432
+00:19:39,280 --> 00:19:44,080
+provavelmente foram inscritos por outros
+
+433
+00:19:40,960 --> 00:19:46,080
+profissionais E que provavelmente também
+
+434
+00:19:44,080 --> 00:19:47,799
+não se encontram mais na empresa
+
+435
+00:19:46,080 --> 00:19:49,640
+utilizar estilos e padrões de
+
+436
+00:19:47,799 --> 00:19:51,520
+codificação diferentes Muito
+
+437
+00:19:49,640 --> 00:19:53,960
+provavelmente o código não possui
+
+438
+00:19:51,520 --> 00:19:55,840
+nenhuma documentação de apoio não possui
+
+439
+00:19:53,960 --> 00:19:57,760
+comentários não possui projeto não
+
+440
+00:19:55,840 --> 00:19:59,480
+possui especificação de requisitos O que
+
+441
+00:19:57,760 --> 00:20:03,320
+é uma característica bastante comum de
+
+442
+00:19:59,480 --> 00:20:03,320
+sistemas antigos os sistemas legados
+
+443
+00:20:03,600 --> 00:20:10,120
+ah Além
+
+444
+00:20:05,679 --> 00:20:14,640
+disso eh na verdade existe o mau costume
+
+445
+00:20:10,120 --> 00:20:17,679
+de que a manutenção seja atribuída
+
+446
+00:20:14,640 --> 00:20:19,520
+a profissionais pouco experientes O que
+
+447
+00:20:17,679 --> 00:20:22,000
+é um erro
+
+448
+00:20:19,520 --> 00:20:23,880
+eh porque a manutenção tem que ser feita
+
+449
+00:20:22,000 --> 00:20:25,799
+com muita seriedade Quem deve fazer
+
+450
+00:20:23,880 --> 00:20:28,960
+manutenção são justamente os
+
+451
+00:20:25,799 --> 00:20:29,720
+desenvolvedores mais experientes
+
+452
+00:20:28,960 --> 00:20:32,080
+porque
+
+453
+00:20:29,720 --> 00:20:35,559
+eh muitas vezes
+
+454
+00:20:32,080 --> 00:20:37,760
+ah acontece de ocorrer efeitos
+
+455
+00:20:35,559 --> 00:20:40,080
+colaterais ou contraindicações da
+
+456
+00:20:37,760 --> 00:20:42,919
+manutenção porque a manutenção Não foi
+
+457
+00:20:40,080 --> 00:20:44,000
+bem feita Então o que são esses efeitos
+
+458
+00:20:42,919 --> 00:20:46,559
+colaterais o que são essas
+
+459
+00:20:44,000 --> 00:20:49,840
+contraindicações acontece que após uma
+
+460
+00:20:46,559 --> 00:20:52,840
+manutenção outros módulos componentes
+
+461
+00:20:49,840 --> 00:20:55,400
+classes funções métodos que antes
+
+462
+00:20:52,840 --> 00:20:57,640
+funcionavam de forma correta eles passam
+
+463
+00:20:55,400 --> 00:20:59,440
+a apresentar erros ou não funcionam mais
+
+464
+00:20:57,640 --> 00:21:02,480
+após a manutenção
+
+465
+00:20:59,440 --> 00:21:04,760
+Ah bom isso é uma característica de
+
+466
+00:21:02,480 --> 00:21:08,600
+manutenção de baixa
+
+467
+00:21:04,760 --> 00:21:11,320
+qualidade muitas vezes por causa de
+
+468
+00:21:08,600 --> 00:21:12,880
+falta de documentação de apoio falta de
+
+469
+00:21:11,320 --> 00:21:15,919
+especificação de requisitos falta de
+
+470
+00:21:12,880 --> 00:21:19,960
+projeto falta de modelos que ajudem a
+
+471
+00:21:15,919 --> 00:21:21,880
+compreender a o software ajudem a
+
+472
+00:21:19,960 --> 00:21:24,760
+estabelecer rastreabilidade paraa frente
+
+473
+00:21:21,880 --> 00:21:27,039
+para determinar Qual o impacto da
+
+474
+00:21:24,760 --> 00:21:30,520
+mudança em determinado requisito nos
+
+475
+00:21:27,039 --> 00:21:33,440
+diversos artefatos eh do
+
+476
+00:21:30,520 --> 00:21:36,200
+software não somente código mas também
+
+477
+00:21:33,440 --> 00:21:38,320
+eh especificação de requisitos eh
+
+478
+00:21:36,200 --> 00:21:40,159
+projeto arquitetural projeto detalhado
+
+479
+00:21:38,320 --> 00:21:43,080
+esse tipo de coisa
+
+480
+00:21:40,159 --> 00:21:47,360
+eh Então essa falta de documentação Além
+
+481
+00:21:43,080 --> 00:21:50,320
+disso ela ela também eh impede estimar o
+
+482
+00:21:47,360 --> 00:21:52,200
+custo e o tempo de realizar essas
+
+483
+00:21:50,320 --> 00:21:54,640
+mudanças
+
+484
+00:21:52,200 --> 00:21:57,080
+eh Na verdade o ideal é que haja uma
+
+485
+00:21:54,640 --> 00:22:01,279
+matriz de rastreabilidade Ou seja que
+
+486
+00:21:57,080 --> 00:22:04,039
+determine qual quais artefatos serão
+
+487
+00:22:01,279 --> 00:22:07,120
+impactados pela mudança em determinado
+
+488
+00:22:04,039 --> 00:22:11,600
+requisito a mudança nesse requisito irá
+
+489
+00:22:07,120 --> 00:22:13,960
+alterar eh Tais modelos de projeto eh
+
+490
+00:22:11,600 --> 00:22:16,200
+irá alterar Tais classes irá alterar
+
+491
+00:22:13,960 --> 00:22:18,679
+Tais métodos irá alterar Tais
+
+492
+00:22:16,200 --> 00:22:21,000
+componentes com base nisso eu consigo
+
+493
+00:22:18,679 --> 00:22:23,159
+fazer uma Estimativa de custo mais
+
+494
+00:22:21,000 --> 00:22:26,200
+próxima da realidade como eu falei
+
+495
+00:22:23,159 --> 00:22:29,799
+anteriormente eh manter um software na
+
+496
+00:22:26,200 --> 00:22:33,559
+verdade é muitas vezes eh implica em
+
+497
+00:22:29,799 --> 00:22:36,000
+desenvolver um um exige um processo de
+
+498
+00:22:33,559 --> 00:22:37,640
+desenvolvimento totalmente novo e a
+
+499
+00:22:36,000 --> 00:22:40,480
+manutenção ela tem que ser feita com
+
+500
+00:22:37,640 --> 00:22:44,120
+seriedade porque o projeto tem que ser
+
+501
+00:22:40,480 --> 00:22:47,440
+atualizado não somente o código se houve
+
+502
+00:22:44,120 --> 00:22:49,880
+modificações no software isso tem que
+
+503
+00:22:47,440 --> 00:22:51,559
+refletir no projeto tem que refletir na
+
+504
+00:22:49,880 --> 00:22:52,919
+especificação de requisitos porque senão
+
+505
+00:22:51,559 --> 00:22:56,240
+a especificação de requisitos e o
+
+506
+00:22:52,919 --> 00:22:58,840
+projeto eles deixam de ser úteis é
+
+507
+00:22:56,240 --> 00:23:01,279
+aquela é aquele exemplo
+
+508
+00:22:58,840 --> 00:23:02,520
+um mapa errado é pior do que não ter
+
+509
+00:23:01,279 --> 00:23:05,960
+mapa
+
+510
+00:23:02,520 --> 00:23:09,679
+nenhum certo
+
+511
+00:23:05,960 --> 00:23:13,000
+bom bom então a qualidade da manutenção
+
+512
+00:23:09,679 --> 00:23:14,760
+ela é muito fortemente influenciada por
+
+513
+00:23:13,000 --> 00:23:18,360
+uma boa especificação de
+
+514
+00:23:14,760 --> 00:23:20,159
+requisitos um projeto adequado e os
+
+515
+00:23:18,360 --> 00:23:25,440
+diversos modelos de software que
+
+516
+00:23:20,159 --> 00:23:26,799
+ilustrem o os trechos do projeto que
+
+517
+00:23:25,440 --> 00:23:30,279
+precisarão
+
+518
+00:23:26,799 --> 00:23:32,120
+ser modific precisarão ser alterados
+
+519
+00:23:30,279 --> 00:23:35,559
+então no momento que eu tenho essa uma
+
+520
+00:23:32,120 --> 00:23:37,720
+boa uma boa documentação de apoio então
+
+521
+00:23:35,559 --> 00:23:41,640
+isso torna o processo de manutenção mais
+
+522
+00:23:37,720 --> 00:23:43,480
+rápido e impede que ocorra os efeitos
+
+523
+00:23:41,640 --> 00:23:45,840
+colaterais as contraindicações da
+
+524
+00:23:43,480 --> 00:23:49,600
+manutenção
+
+525
+00:23:45,840 --> 00:23:53,880
+eh como já foi falado que é quando eh
+
+526
+00:23:49,600 --> 00:23:56,640
+outros módulos passam a não funcionar
+
+527
+00:23:53,880 --> 00:23:58,559
+Ahã ainda existem outros fatores que
+
+528
+00:23:56,640 --> 00:24:00,440
+influenciam a qualidade da manutenção
+
+529
+00:23:58,559 --> 00:24:04,919
+além da documentação
+
+530
+00:24:00,440 --> 00:24:07,360
+eh que a organização do código e
+
+531
+00:24:04,919 --> 00:24:09,919
+modularidade documentação e comentários
+
+532
+00:24:07,360 --> 00:24:12,880
+Claros consistência e padrões de
+
+533
+00:24:09,919 --> 00:24:15,000
+codificação testes automatizados e de
+
+534
+00:24:12,880 --> 00:24:16,640
+regressão e refatoração constante nós
+
+535
+00:24:15,000 --> 00:24:19,480
+vamos falar um pouquinho sobre cada um
+
+536
+00:24:16,640 --> 00:24:22,400
+deles então com relação à organização do
+
+537
+00:24:19,480 --> 00:24:24,919
+código e modularidade então no momento
+
+538
+00:24:22,400 --> 00:24:27,600
+que eu tenho um código bem organizado e
+
+539
+00:24:24,919 --> 00:24:30,840
+modular Isso facilita que problemas
+
+540
+00:24:27,600 --> 00:24:32,919
+sejam localiz ados que se entenda mais
+
+541
+00:24:30,840 --> 00:24:36,799
+rapidamente e melhor o funcionamento do
+
+542
+00:24:32,919 --> 00:24:38,600
+código e que permita alterar partes
+
+543
+00:24:36,799 --> 00:24:42,480
+específicas do código sem que seja
+
+544
+00:24:38,600 --> 00:24:44,480
+necessário eh alterar outras o que evita
+
+545
+00:24:42,480 --> 00:24:47,399
+Muitas vezes os efeitos colaterais as
+
+546
+00:24:44,480 --> 00:24:50,279
+contraindicações da manutenção ainda
+
+547
+00:24:47,399 --> 00:24:52,760
+boas práticas como separação de
+
+548
+00:24:50,279 --> 00:24:55,679
+responsabilidades ajudam a diminuir a
+
+549
+00:24:52,760 --> 00:25:00,039
+complexidade do software e portanto
+
+550
+00:24:55,679 --> 00:25:00,039
+aumentam a eficiência na manutenção
+
+551
+00:25:01,039 --> 00:25:05,080
+ainda com relação à documentação e
+
+552
+00:25:02,600 --> 00:25:08,080
+comentários Claros então a documentação
+
+553
+00:25:05,080 --> 00:25:09,520
+adequada do código e das funcionalidades
+
+554
+00:25:08,080 --> 00:25:13,480
+que ele suporta
+
+555
+00:25:09,520 --> 00:25:16,240
+eh ajuda a garantir que membros novos de
+
+556
+00:25:13,480 --> 00:25:18,200
+uma equipe membros que que ingressam
+
+557
+00:25:16,240 --> 00:25:20,000
+numa equipe quando o projeto está
+
+558
+00:25:18,200 --> 00:25:22,279
+emendamento ou mesmo quando
+
+559
+00:25:20,000 --> 00:25:25,840
+desenvolvedores
+
+560
+00:25:22,279 --> 00:25:29,039
+futuros vão mexer num software já
+
+561
+00:25:25,840 --> 00:25:31,480
+concluído que eles Consigam entender
+
+562
+00:25:29,039 --> 00:25:33,840
+manter e evoluir o software mais rápido
+
+563
+00:25:31,480 --> 00:25:36,840
+e de forma mais correta então
+
+564
+00:25:33,840 --> 00:25:38,559
+comentários Claros no código podem eh
+
+565
+00:25:36,840 --> 00:25:42,919
+prevenir a ocorrência de erros prevenir
+
+566
+00:25:38,559 --> 00:25:44,799
+os efeitos colaterais e reduzir o tempo
+
+567
+00:25:42,919 --> 00:25:47,919
+necessário para
+
+568
+00:25:44,799 --> 00:25:51,320
+localizar e resolver os problemas que
+
+569
+00:25:47,919 --> 00:25:53,159
+precisam ser eh corrigidos ou
+
+570
+00:25:51,320 --> 00:25:56,880
+alterados
+
+571
+00:25:53,159 --> 00:25:59,399
+ah com relação à consistência e padrões
+
+572
+00:25:56,880 --> 00:26:02,200
+de codificação então muitas empresas
+
+573
+00:25:59,399 --> 00:26:03,760
+adotam padrões de codificação então no
+
+574
+00:26:02,200 --> 00:26:07,039
+momento que eles são seguidos de forma
+
+575
+00:26:03,760 --> 00:26:09,880
+consistente de com por exemplo como é
+
+576
+00:26:07,039 --> 00:26:12,000
+estabelecido em convenções de linguagem
+
+577
+00:26:09,880 --> 00:26:13,720
+isso torna a leitura e a manutenção do
+
+578
+00:26:12,000 --> 00:26:16,240
+código mais rápido é importante que
+
+579
+00:26:13,720 --> 00:26:18,240
+todos desenvolvedores utilizem o mesmo
+
+580
+00:26:16,240 --> 00:26:20,240
+padrão de codificação porque isso fica
+
+581
+00:26:18,240 --> 00:26:22,399
+parecendo que o código não pertence a
+
+582
+00:26:20,240 --> 00:26:24,640
+uma pessoa específica Ah no momento que
+
+583
+00:26:22,399 --> 00:26:27,520
+todos seguem a mesmo padrão a leitura
+
+584
+00:26:24,640 --> 00:26:29,039
+fica muito mais fácil isso reduz a
+
+585
+00:26:27,520 --> 00:26:31,760
+chance de que novos erros sejam
+
+586
+00:26:29,039 --> 00:26:34,159
+introduzidos e facilita a adaptação do
+
+587
+00:26:31,760 --> 00:26:36,440
+software quando novos requisitos ou
+
+588
+00:26:34,159 --> 00:26:38,360
+novas tecnologias precisam ser adequados
+
+589
+00:26:36,440 --> 00:26:41,200
+a ele
+
+590
+00:26:38,360 --> 00:26:44,279
+ah com relação a testes automatizados de
+
+591
+00:26:41,200 --> 00:26:47,440
+regressão Bom na verdade testes em
+
+592
+00:26:44,279 --> 00:26:49,279
+particular é um um por si só um fator
+
+593
+00:26:47,440 --> 00:26:51,919
+que influencia a qualidade mas com
+
+594
+00:26:49,279 --> 00:26:54,960
+relação à manutenção ah a presença de
+
+595
+00:26:51,919 --> 00:26:57,120
+testes automatizados ela permite que
+
+596
+00:26:54,960 --> 00:27:00,679
+alterações do código não introduzam
+
+597
+00:26:57,120 --> 00:27:02,440
+novos erros eh porque eu posso eh
+
+598
+00:27:00,679 --> 00:27:04,399
+executar novamente todos os testes
+
+599
+00:27:02,440 --> 00:27:06,919
+automatizados que já haviam sido eh
+
+600
+00:27:04,399 --> 00:27:10,520
+criados anteriormente então eu sei que
+
+601
+00:27:06,919 --> 00:27:14,039
+se algum erro surgir é com relação
+
+602
+00:27:10,520 --> 00:27:19,000
+a ao código que está sendo
+
+603
+00:27:14,039 --> 00:27:20,159
+modificado então eu sei onde mexer então
+
+604
+00:27:19,000 --> 00:27:21,520
+isso também permite que as
+
+605
+00:27:20,159 --> 00:27:22,720
+funcionalidades originais sejam
+
+606
+00:27:21,520 --> 00:27:25,480
+preservadas
+
+607
+00:27:22,720 --> 00:27:29,520
+Ah isso é muito importante
+
+608
+00:27:25,480 --> 00:27:31,760
+principalmente em ambientes ágeis porque
+
+609
+00:27:29,520 --> 00:27:34,360
+costumam eles costumam trabalhar com
+
+610
+00:27:31,760 --> 00:27:37,000
+muitas mudanças
+
+611
+00:27:34,360 --> 00:27:40,519
+frequentemente ainda com a refur
+
+612
+00:27:37,000 --> 00:27:43,600
+constante é um Outro fator que ajuda na
+
+613
+00:27:40,519 --> 00:27:45,360
+manutenção que é a prática de sempre
+
+614
+00:27:43,600 --> 00:27:48,960
+estar melhorando o
+
+615
+00:27:45,360 --> 00:27:51,919
+código sempre que for possível então
+
+616
+00:27:48,960 --> 00:27:54,919
+isso faz com que o sistema ele permaneça
+
+617
+00:27:51,919 --> 00:27:58,640
+flexível atualizado e eficiente isso
+
+618
+00:27:54,919 --> 00:28:00,720
+impede que o software sofra desgast
+
+619
+00:27:58,640 --> 00:28:03,360
+mas como assim o software sofra desgaste
+
+620
+00:28:00,720 --> 00:28:06,200
+software não sofre desgaste ele sofre na
+
+621
+00:28:03,360 --> 00:28:10,320
+medida em que ele for sendo mantido de
+
+622
+00:28:06,200 --> 00:28:12,720
+maneira incorreta Então se o código ele
+
+623
+00:28:10,320 --> 00:28:16,320
+não for refatorado sempre em busca de
+
+624
+00:28:12,720 --> 00:28:19,000
+tornar ele mais elegante e evitar que ma
+
+625
+00:28:16,320 --> 00:28:21,320
+cheiros de código sej
+
+626
+00:28:19,000 --> 00:28:24,440
+introduzidos chega um ponto que o código
+
+627
+00:28:21,320 --> 00:28:28,120
+ele fica muito difícil de manter
+
+628
+00:28:24,440 --> 00:28:29,120
+e simplesmente não vale mais a pena
+
+629
+00:28:28,120 --> 00:28:31,919
+utilizar aquele código é melhor
+
+630
+00:28:29,120 --> 00:28:34,640
+desenvolver um projeto novo então a
+
+631
+00:28:31,919 --> 00:28:37,240
+prática de refatoração Evita que o
+
+632
+00:28:34,640 --> 00:28:38,720
+software ele se torne suscetível a maus
+
+633
+00:28:37,240 --> 00:28:40,120
+cheiros de código que são
+
+634
+00:28:38,720 --> 00:28:41,559
+características que podem levar a
+
+635
+00:28:40,120 --> 00:28:44,399
+ocorrência de erro
+
+636
+00:28:41,559 --> 00:28:47,279
+Ahã e evita que ele sofra desgaste
+
+637
+00:28:44,399 --> 00:28:49,919
+permanecendo fácil de ser
+
+638
+00:28:47,279 --> 00:28:52,399
+mantido como eu falei o processo de
+
+639
+00:28:49,919 --> 00:28:55,000
+manutenção na verdade ele é um novo
+
+640
+00:28:52,399 --> 00:28:57,559
+processo de desenvolvimento ele implica
+
+641
+00:28:55,000 --> 00:29:00,960
+em analisar e estimar o impacto das
+
+642
+00:28:57,559 --> 00:29:03,360
+mudanças solicitados daí importância de
+
+643
+00:29:00,960 --> 00:29:06,120
+documentação importância de eu criar
+
+644
+00:29:03,360 --> 00:29:08,120
+Matriz de rastreabilidade para me
+
+645
+00:29:06,120 --> 00:29:09,080
+permitir a rastreabilidade para frente
+
+646
+00:29:08,120 --> 00:29:12,600
+que é
+
+647
+00:29:09,080 --> 00:29:15,600
+a uma forma de eu determinar Qual o
+
+648
+00:29:12,600 --> 00:29:19,000
+impacto da mudança no requisito nos
+
+649
+00:29:15,600 --> 00:29:22,080
+artefatos do meu projeto seja na própria
+
+650
+00:29:19,000 --> 00:29:24,159
+especificação de requisitos seja no
+
+651
+00:29:22,080 --> 00:29:27,519
+projeto detalhado seja nos casos de
+
+652
+00:29:24,159 --> 00:29:29,760
+testes e no código propriamente dito as
+
+653
+00:29:27,519 --> 00:29:32,880
+classes nos componentes nos módulos nos
+
+654
+00:29:29,760 --> 00:29:36,559
+métodos etc
+
+655
+00:29:32,880 --> 00:29:38,840
+ã então Eh sempre que eu for fazer
+
+656
+00:29:36,559 --> 00:29:41,360
+manutenção eu tenho que fazer essa
+
+657
+00:29:38,840 --> 00:29:43,080
+rastreabilidade para frente determinar o
+
+658
+00:29:41,360 --> 00:29:45,760
+impacto da
+
+659
+00:29:43,080 --> 00:29:48,320
+mudança o que vai ser modificado E com
+
+660
+00:29:45,760 --> 00:29:50,000
+isso determinar o custo e o tempo de de
+
+661
+00:29:48,320 --> 00:29:53,200
+de realizar essa
+
+662
+00:29:50,000 --> 00:29:55,159
+manutenção e após isso eu preciso
+
+663
+00:29:53,200 --> 00:29:58,240
+atualizar a especificação de requisitos
+
+664
+00:29:55,159 --> 00:30:00,279
+o projeto de software os casos de testes
+
+665
+00:29:58,240 --> 00:30:03,120
+o que for necessário o que for
+
+666
+00:30:00,279 --> 00:30:04,960
+modificado por quê Porque a documentação
+
+667
+00:30:03,120 --> 00:30:08,039
+ela não pode ficar desatualizada porque
+
+668
+00:30:04,960 --> 00:30:10,039
+senão eu caio na no problema do mapa
+
+669
+00:30:08,039 --> 00:30:12,159
+errado e como eu falei o mapa errado é
+
+670
+00:30:10,039 --> 00:30:14,799
+pior do que não ter mapa nenhum a partir
+
+671
+00:30:12,159 --> 00:30:17,399
+da se a manutenção não refletir na
+
+672
+00:30:14,799 --> 00:30:19,720
+documentação ela deixa de ser útil para
+
+673
+00:30:17,399 --> 00:30:22,279
+para me ajudar em manutenções
+
+674
+00:30:19,720 --> 00:30:24,799
+futuras bom vou falar um pouquinho sobre
+
+675
+00:30:22,279 --> 00:30:26,600
+reusabilidade reusabilidade é a
+
+676
+00:30:24,799 --> 00:30:28,640
+capacidade que eu tenho de reaproveitar
+
+677
+00:30:26,600 --> 00:30:30,919
+código em projetos novos
+
+678
+00:30:28,640 --> 00:30:33,480
+então este é um também um fator de
+
+679
+00:30:30,919 --> 00:30:35,960
+qualidade do software então o software
+
+680
+00:30:33,480 --> 00:30:39,159
+ele precisa ser projetado modelado
+
+681
+00:30:35,960 --> 00:30:42,840
+documentado e desenvolvido de tal forma
+
+682
+00:30:39,159 --> 00:30:46,760
+que eu possa reaproveitar o código os
+
+683
+00:30:42,840 --> 00:30:50,679
+métodos as classes os componentes mesmo
+
+684
+00:30:46,760 --> 00:30:53,360
+módulos em projetos futuros então isso
+
+685
+00:30:50,679 --> 00:30:55,120
+eh Tem se tornado bastante Popular
+
+686
+00:30:53,360 --> 00:30:58,279
+existe uma ênfase muito grande em
+
+687
+00:30:55,120 --> 00:30:59,960
+reusabilidade existe inclusive técnicas
+
+688
+00:30:58,279 --> 00:31:01,600
+de desenvolvimento como SPR que
+
+689
+00:30:59,960 --> 00:31:03,559
+trabalham com linhas de produto de
+
+690
+00:31:01,600 --> 00:31:07,480
+software que trabalham muito na questão
+
+691
+00:31:03,559 --> 00:31:09,799
+de H reaproveitar ativos de
+
+692
+00:31:07,480 --> 00:31:12,919
+software bom
+
+693
+00:31:09,799 --> 00:31:15,639
+então a reusabilidade ela é muito
+
+694
+00:31:12,919 --> 00:31:17,679
+influenciada pela documentação em termos
+
+695
+00:31:15,639 --> 00:31:20,840
+de especificação de requisitos projeto
+
+696
+00:31:17,679 --> 00:31:23,159
+de software modelagem elas auxiliam a
+
+697
+00:31:20,840 --> 00:31:25,600
+encontrar módelos componentes
+
+698
+00:31:23,159 --> 00:31:28,720
+funcionalidades algoritmos rotinas
+
+699
+00:31:25,600 --> 00:31:31,120
+funções classes métodos que podem ser
+
+700
+00:31:28,720 --> 00:31:35,080
+reaproveitadas
+
+701
+00:31:31,120 --> 00:31:37,200
+eh em novos desenvolvimentos além de
+
+702
+00:31:35,080 --> 00:31:40,679
+ajudar na compreensão do código
+
+703
+00:31:37,200 --> 00:31:42,840
+propriamente dito e determinar se vale a
+
+704
+00:31:40,679 --> 00:31:44,600
+pena se é possível reaproveitar aquele
+
+705
+00:31:42,840 --> 00:31:47,240
+código ou não
+
+706
+00:31:44,600 --> 00:31:48,360
+Ah então algumas perguntas que precisam
+
+707
+00:31:47,240 --> 00:31:51,120
+ser respondidas com relação à
+
+708
+00:31:48,360 --> 00:31:53,720
+reusabilidade Onde estão os modos
+
+709
+00:31:51,120 --> 00:31:56,120
+componentes rotinas algoritmos e métodos
+
+710
+00:31:53,720 --> 00:31:59,880
+para que foram utilizadas em que
+
+711
+00:31:56,120 --> 00:32:01,840
+projetos eles são documentados eles são
+
+712
+00:31:59,880 --> 00:32:04,320
+adequados ao software atualmente em
+
+713
+00:32:01,840 --> 00:32:06,600
+desenvolvimento Qual o nível necessário
+
+714
+00:32:04,320 --> 00:32:08,960
+de adaptação do código para que este
+
+715
+00:32:06,600 --> 00:32:11,080
+possa ser utilizado no sistema atual
+
+716
+00:32:08,960 --> 00:32:12,919
+porque se for necessário adaptar muito
+
+717
+00:32:11,080 --> 00:32:14,960
+código não vale a pena
+
+718
+00:32:12,919 --> 00:32:16,360
+reutilizá-lo é mais fácil desenvolver
+
+719
+00:32:14,960 --> 00:32:18,720
+código novo
+
+720
+00:32:16,360 --> 00:32:20,240
+Ah e agora vou falar um pouquinho sobre
+
+721
+00:32:18,720 --> 00:32:23,320
+qualidade de software com relação à
+
+722
+00:32:20,240 --> 00:32:26,960
+documentação mas não a documentação de
+
+723
+00:32:23,320 --> 00:32:29,760
+projeto e sim a documentação relativa às
+
+724
+00:32:26,960 --> 00:32:33,159
+práticas de desenvolvimento da empresa
+
+725
+00:32:29,760 --> 00:32:35,360
+práticas padrões eh processos de
+
+726
+00:32:33,159 --> 00:32:38,080
+desenvolvimento diretrizes que são que
+
+727
+00:32:35,360 --> 00:32:41,799
+são sendo adotadas então
+
+728
+00:32:38,080 --> 00:32:44,200
+H aqui no caso é a qualidade da do
+
+729
+00:32:41,799 --> 00:32:46,799
+desenvolvimento do software pela
+
+730
+00:32:44,200 --> 00:32:49,080
+empresa como a empresa pode afirmar se
+
+731
+00:32:46,799 --> 00:32:51,639
+ela está evoluindo ou não como ela Pode
+
+732
+00:32:49,080 --> 00:32:54,080
+garantir que os softwares que ela está
+
+733
+00:32:51,639 --> 00:32:56,080
+desenvolvendo que a qualidade desses
+
+734
+00:32:54,080 --> 00:32:58,960
+softwares está
+
+735
+00:32:56,080 --> 00:33:01,240
+melhorando como el ela pode afirmar que
+
+736
+00:32:58,960 --> 00:33:05,080
+o processo de desenvolvimento atualmente
+
+737
+00:33:01,240 --> 00:33:07,279
+adotado é superior aos processos
+
+738
+00:33:05,080 --> 00:33:09,519
+anteriores as práticas e padrões
+
+739
+00:33:07,279 --> 00:33:10,799
+adotados atualmente são superiores à
+
+740
+00:33:09,519 --> 00:33:13,000
+práticas e padrões aplicados
+
+741
+00:33:10,799 --> 00:33:16,399
+anteriormente Como eu posso responder
+
+742
+00:33:13,000 --> 00:33:18,039
+isso essa é uma essa é uma diferença
+
+743
+00:33:16,399 --> 00:33:20,440
+entre empresa profissional e empresa
+
+744
+00:33:18,039 --> 00:33:22,600
+amadora uma empresa profissional tem que
+
+745
+00:33:20,440 --> 00:33:25,360
+saber se ela está evoluindo se o seu
+
+746
+00:33:22,600 --> 00:33:27,279
+produto está Ah apresentando uma
+
+747
+00:33:25,360 --> 00:33:29,120
+qualidade superior ao que apresentava
+
+748
+00:33:27,279 --> 00:33:32,320
+anterior
+
+749
+00:33:29,120 --> 00:33:35,200
+mente então para isso a empresa
+
+750
+00:33:32,320 --> 00:33:35,960
+necessita de registros detalhados dos
+
+751
+00:33:35,200 --> 00:33:39,559
+seus
+
+752
+00:33:35,960 --> 00:33:42,279
+projetos de tal forma que ela possa
+
+753
+00:33:39,559 --> 00:33:44,679
+eh responder algumas perguntas por
+
+754
+00:33:42,279 --> 00:33:47,120
+exemplo ela precisa possuir informações
+
+755
+00:33:44,679 --> 00:33:50,880
+sobre o custo que
+
+756
+00:33:47,120 --> 00:33:55,159
+eh foi necessário o custo
+
+757
+00:33:50,880 --> 00:33:58,159
+eh que foi gerado pelo durante
+
+758
+00:33:55,159 --> 00:34:00,639
+atividades como engenharia de requisitos
+
+759
+00:33:58,159 --> 00:34:03,159
+o projeto do software tanto projeto
+
+760
+00:34:00,639 --> 00:34:05,120
+arquitetural Como projeto detalhado os
+
+761
+00:34:03,159 --> 00:34:08,280
+diversos testes a codificação
+
+762
+00:34:05,120 --> 00:34:11,760
+provalmente Dita e também com relação à
+
+763
+00:34:08,280 --> 00:34:15,159
+manutenção de cada produto de
+
+764
+00:34:11,760 --> 00:34:17,839
+software Além disso eh ela precisa
+
+765
+00:34:15,159 --> 00:34:20,919
+responder ela precisa saber qual a média
+
+766
+00:34:17,839 --> 00:34:23,240
+de tempo eh despendido até a finalização
+
+767
+00:34:20,919 --> 00:34:24,560
+dos processos dos projetos Isso é uma
+
+768
+00:34:23,240 --> 00:34:26,480
+forma por exemplo de ajudar na
+
+769
+00:34:24,560 --> 00:34:28,879
+Estimativa de desenvolvimento dos
+
+770
+00:34:26,480 --> 00:34:31,359
+projetos futuros Claro apoiada por
+
+771
+00:34:28,879 --> 00:34:35,240
+outras estimativas como
+
+772
+00:34:31,359 --> 00:34:37,919
+eh cálculo por eh ponto de caso de uso
+
+773
+00:34:35,240 --> 00:34:39,960
+por exemplo Como já foi falado também
+
+774
+00:34:37,919 --> 00:34:42,040
+ela precisa responder qual a média de
+
+775
+00:34:39,960 --> 00:34:44,200
+profissionais envolvidos em projetos
+
+776
+00:34:42,040 --> 00:34:46,560
+qual a média de manutenções no primeiro
+
+777
+00:34:44,200 --> 00:34:49,879
+ano que um software
+
+778
+00:34:46,560 --> 00:34:52,320
+sofre em em um ano ou em determinado
+
+779
+00:34:49,879 --> 00:34:55,879
+período de tempo então essa informações
+
+780
+00:34:52,320 --> 00:34:59,200
+elas são utilizadas para produzir
+
+781
+00:34:55,879 --> 00:35:01,200
+orçamentos mais próximos da realidade
+
+782
+00:34:59,200 --> 00:35:03,560
+e Por conseguinte elas auxiliam a
+
+783
+00:35:01,200 --> 00:35:09,280
+determinar prazos e custos
+
+784
+00:35:03,560 --> 00:35:12,040
+ã mais acurados claro que é preciso uma
+
+785
+00:35:09,280 --> 00:35:15,960
+ressalva isso funciona
+
+786
+00:35:12,040 --> 00:35:19,000
+ã no momento que há projetos com certo
+
+787
+00:35:15,960 --> 00:35:23,599
+grau de semelhança quando há projetos
+
+788
+00:35:19,000 --> 00:35:26,040
+novos e que h não são em uma área que a
+
+789
+00:35:23,599 --> 00:35:29,119
+empresa está acostumada a desenvolver
+
+790
+00:35:26,040 --> 00:35:30,760
+esse tipo de documentação ela não sexia
+
+791
+00:35:29,119 --> 00:35:32,800
+tanto a determinar prazo de custos então
+
+792
+00:35:30,760 --> 00:35:35,079
+outras técnicas estimativas são mais
+
+793
+00:35:32,800 --> 00:35:36,640
+adequadas e que na verdade devem
+
+794
+00:35:35,079 --> 00:35:40,680
+utilizar devem ser utilizados em
+
+795
+00:35:36,640 --> 00:35:43,040
+conjunto com essa documentação Mas o
+
+796
+00:35:40,680 --> 00:35:45,359
+importante é que essa documentação ajuda
+
+797
+00:35:43,040 --> 00:35:47,880
+a determinar se a empresa está evoluindo
+
+798
+00:35:45,359 --> 00:35:49,839
+ou não se os seus processos estão sendo
+
+799
+00:35:47,880 --> 00:35:51,680
+mais úteis se as suas práticas estão
+
+800
+00:35:49,839 --> 00:35:55,800
+sendo eh
+
+801
+00:35:51,680 --> 00:35:57,640
+melhores do que a as anteriores então
+
+802
+00:35:55,800 --> 00:36:00,800
+isso determina se a empresa está evol
+
+803
+00:35:57,640 --> 00:36:04,720
+uindo ou não com relação a inspeções e
+
+804
+00:36:00,800 --> 00:36:08,079
+testes então inspeções e testes auxiliam
+
+805
+00:36:04,720 --> 00:36:09,240
+muito na qualidade do software auxiliam
+
+806
+00:36:08,079 --> 00:36:13,160
+muito
+
+807
+00:36:09,240 --> 00:36:15,280
+no no da qualidade do do desenvolvimento
+
+808
+00:36:13,160 --> 00:36:17,240
+do software na verdade elas são
+
+809
+00:36:15,280 --> 00:36:19,520
+essenciais são críticas para garantir a
+
+810
+00:36:17,240 --> 00:36:21,160
+qualidade do software porque elas
+
+811
+00:36:19,520 --> 00:36:22,720
+permitem identificar e corrigir
+
+812
+00:36:21,160 --> 00:36:26,040
+problemas ainda durante o
+
+813
+00:36:22,720 --> 00:36:28,160
+desenvolvimento do produto eh impede que
+
+814
+00:36:26,040 --> 00:36:30,520
+esses problemas anomalias e erros sejam
+
+815
+00:36:28,160 --> 00:36:33,440
+descobertos pelos clientes
+
+816
+00:36:30,520 --> 00:36:37,480
+e ajudam a garantir que o sistema
+
+817
+00:36:33,440 --> 00:36:39,800
+funcione conforme esperado e também que
+
+818
+00:36:37,480 --> 00:36:42,720
+realmente atenda aos requisitos do
+
+819
+00:36:39,800 --> 00:36:45,079
+cliente no caso garantir que o o sistema
+
+820
+00:36:42,720 --> 00:36:47,520
+funcione conforme foi solicitado é uma
+
+821
+00:36:45,079 --> 00:36:49,640
+verificação garantir que realmente o
+
+822
+00:36:47,520 --> 00:36:52,240
+sistema atende aos requisitos do cliente
+
+823
+00:36:49,640 --> 00:36:54,560
+às necessidades do cliente é ser uma
+
+824
+00:36:52,240 --> 00:36:56,920
+validação
+
+825
+00:36:54,560 --> 00:36:57,880
+ã então falar um pouquinho sobre
+
+826
+00:36:56,920 --> 00:37:00,960
+inspeções
+
+827
+00:36:57,880 --> 00:37:02,760
+elas são técnicas que ajudam a garantir
+
+828
+00:37:00,960 --> 00:37:05,920
+a qualidade do software então
+
+829
+00:37:02,760 --> 00:37:08,880
+basicamente elas envolvem a analisar
+
+830
+00:37:05,920 --> 00:37:11,599
+detalhadamente os artefatos produzidos
+
+831
+00:37:08,880 --> 00:37:13,680
+durante o desenvolvimento software
+
+832
+00:37:11,599 --> 00:37:15,760
+artefatos pode ser são basicamente
+
+833
+00:37:13,680 --> 00:37:17,400
+qualquer produto desenvolvendo produzido
+
+834
+00:37:15,760 --> 00:37:19,319
+durante o desenvolvimento do software
+
+835
+00:37:17,400 --> 00:37:21,040
+não somente código artefato pode ser
+
+836
+00:37:19,319 --> 00:37:23,359
+especificação de requisitos pode ser
+
+837
+00:37:21,040 --> 00:37:26,319
+projeto arquitetural pode ser projeto
+
+838
+00:37:23,359 --> 00:37:29,839
+detalhado pode ser caso de testes e
+
+839
+00:37:26,319 --> 00:37:32,280
+outras ã produtos desenvolvidos ao longo
+
+840
+00:37:29,839 --> 00:37:34,640
+do desenvolvimento software Então essas
+
+841
+00:37:32,280 --> 00:37:36,480
+inspeções elas buscam por erros buscam
+
+842
+00:37:34,640 --> 00:37:38,319
+por inconsistências anomalias e
+
+843
+00:37:36,480 --> 00:37:40,920
+quaisquer outros tipos de erros que
+
+844
+00:37:38,319 --> 00:37:43,640
+afetem a qualidade do só
+
+845
+00:37:40,920 --> 00:37:46,359
+Ah então as principais vantagens das
+
+846
+00:37:43,640 --> 00:37:48,480
+inspeções são prevenção de problemas
+
+847
+00:37:46,359 --> 00:37:50,440
+aperfeiçoamento de qualidade interna e
+
+848
+00:37:48,480 --> 00:37:52,440
+redução do retrabalho e custo nós vamos
+
+849
+00:37:50,440 --> 00:37:54,640
+falar um pouquinho sobre cada uma
+
+850
+00:37:52,440 --> 00:37:58,200
+delas com relação à prevenção de
+
+851
+00:37:54,640 --> 00:38:00,760
+problemas então as inspeções elas ajuda
+
+852
+00:37:58,200 --> 00:38:03,480
+a identificar problemas
+
+853
+00:38:00,760 --> 00:38:06,680
+ã antes que eles venham a se tornar
+
+854
+00:38:03,480 --> 00:38:09,720
+defeitos no software final eles as
+
+855
+00:38:06,680 --> 00:38:12,520
+expressões costumam eh encontrar
+
+856
+00:38:09,720 --> 00:38:16,359
+defeitos costuma encontrar erros
+
+857
+00:38:12,520 --> 00:38:20,520
+eh de uma forma
+
+858
+00:38:16,359 --> 00:38:22,359
+eh de maneira cedo de
+
+859
+00:38:20,520 --> 00:38:25,640
+maneira Logo no início do
+
+860
+00:38:22,359 --> 00:38:29,319
+desenvolvimento software
+
+861
+00:38:25,640 --> 00:38:32,560
+então o custo para corrigir os erros é é
+
+862
+00:38:29,319 --> 00:38:34,160
+bem menor então se eu conseguir corrigir
+
+863
+00:38:32,560 --> 00:38:36,800
+erros ainda na fase de engenharia de
+
+864
+00:38:34,160 --> 00:38:39,920
+requisitos ou mesmo na fase de projeto
+
+865
+00:38:36,800 --> 00:38:42,400
+eu consigo evitar que falhas sejam
+
+866
+00:38:39,920 --> 00:38:45,560
+descobertas em fases posteriores que
+
+867
+00:38:42,400 --> 00:38:48,079
+seriam muito mais caras corrigir
+
+868
+00:38:45,560 --> 00:38:50,200
+ah com relação ao apressamento de
+
+869
+00:38:48,079 --> 00:38:52,000
+qualidade interna Então as as inspeções
+
+870
+00:38:50,200 --> 00:38:54,440
+elas melhoram a legibilidade dos
+
+871
+00:38:52,000 --> 00:38:56,760
+artefatos como falei artefato não
+
+872
+00:38:54,440 --> 00:39:00,079
+necessariamente é código mas com relação
+
+873
+00:38:56,760 --> 00:39:02,480
+a código Fontes elas garantem que foram
+
+874
+00:39:00,079 --> 00:39:04,200
+aplicadas boas práticas de codificação
+
+875
+00:39:02,480 --> 00:39:07,160
+impedem a ocorrência de maus cheiros de
+
+876
+00:39:04,200 --> 00:39:09,400
+código como falei são más práticas de de
+
+877
+00:39:07,160 --> 00:39:10,880
+programação e verificam se padrões de
+
+878
+00:39:09,400 --> 00:39:13,720
+codificação estão sendo adotados de
+
+879
+00:39:10,880 --> 00:39:17,319
+maneira correta então a longo prazo isso
+
+880
+00:39:13,720 --> 00:39:21,200
+influencia a manutenção e evolução do
+
+881
+00:39:17,319 --> 00:39:23,720
+software e com relação à redução do de
+
+882
+00:39:21,200 --> 00:39:26,359
+rabalho e custo como eu falei como as
+
+883
+00:39:23,720 --> 00:39:30,160
+falhas são descobertas de maneira
+
+884
+00:39:26,359 --> 00:39:33,839
+prematura então a as inspeções elas
+
+885
+00:39:30,160 --> 00:39:39,160
+reduzem o retrabalho e o custo de
+
+886
+00:39:33,839 --> 00:39:41,680
+corrigir erros então o o custo e o e o
+
+887
+00:39:39,160 --> 00:39:45,480
+prazo de de desenvolvimento do projeto
+
+888
+00:39:41,680 --> 00:39:49,560
+costuma diminuir na verdade existe eh
+
+889
+00:39:45,480 --> 00:39:51,560
+uma um mito de que inspeções aumentam o
+
+890
+00:39:49,560 --> 00:39:54,720
+custo de desenvolvimento do software mas
+
+891
+00:39:51,560 --> 00:39:58,000
+na verdade é o contrário elas diminuem o
+
+892
+00:39:54,720 --> 00:40:00,160
+custo porque elas encontram erros de
+
+893
+00:39:58,000 --> 00:40:01,800
+maneira prematura ou seja Logo no início
+
+894
+00:40:00,160 --> 00:40:04,839
+do desenvolvimento do
+
+895
+00:40:01,800 --> 00:40:07,240
+softw e nós temos os testes que
+
+896
+00:40:04,839 --> 00:40:08,680
+obviamente eles influenciam muito a
+
+897
+00:40:07,240 --> 00:40:12,119
+qualidade do software um software
+
+898
+00:40:08,680 --> 00:40:15,079
+precisa ser bem testado tá eh quanto
+
+899
+00:40:12,119 --> 00:40:17,680
+mais testado o software melhor o nível
+
+900
+00:40:15,079 --> 00:40:19,800
+de teste vai depender um pouco do Risco
+
+901
+00:40:17,680 --> 00:40:23,599
+associado ao software Então se o
+
+902
+00:40:19,800 --> 00:40:27,520
+software eh vai influenciar pode causar
+
+903
+00:40:23,599 --> 00:40:30,440
+impacto com relação à saúde ou mesmo com
+
+904
+00:40:27,520 --> 00:40:33,079
+relação a vidas humanas então o nível de
+
+905
+00:40:30,440 --> 00:40:34,960
+teste tem que ser muito alto então
+
+906
+00:40:33,079 --> 00:40:38,800
+basicamente os testes eles executam
+
+907
+00:40:34,960 --> 00:40:40,880
+software ou trechos desse do software ã
+
+908
+00:40:38,800 --> 00:40:42,880
+em condições controladas para determinar
+
+909
+00:40:40,880 --> 00:40:45,280
+se as funcionalidades operam como Foi
+
+910
+00:40:42,880 --> 00:40:48,640
+estabelecido com relação aos requisitos
+
+911
+00:40:45,280 --> 00:40:50,280
+existem n tipos de testes os mais comuns
+
+912
+00:40:48,640 --> 00:40:53,520
+são testes unitários testes de
+
+913
+00:40:50,280 --> 00:40:55,760
+integração testes de sistema e testes de
+
+914
+00:40:53,520 --> 00:40:57,880
+aceitação que são testes realizados no
+
+915
+00:40:55,760 --> 00:40:59,319
+ambiente da empresa
+
+916
+00:40:57,880 --> 00:41:01,560
+com a participação das partes
+
+917
+00:40:59,319 --> 00:41:04,640
+interessadas para garantir que realmente
+
+918
+00:41:01,560 --> 00:41:06,520
+o software atende às aos requisitos que
+
+919
+00:41:04,640 --> 00:41:08,640
+foram solicitados
+
+920
+00:41:06,520 --> 00:41:11,040
+ã
+
+921
+00:41:08,640 --> 00:41:13,560
+e com relação ao gerenciamento de
+
+922
+00:41:11,040 --> 00:41:16,560
+qualidade de software existe a suposição
+
+923
+00:41:13,560 --> 00:41:19,599
+de que os testes de sistema Eles serão
+
+924
+00:41:16,560 --> 00:41:23,480
+fortemente baseado nos
+
+925
+00:41:19,599 --> 00:41:25,240
+requisitos então como eu falei eh se o
+
+926
+00:41:23,480 --> 00:41:28,560
+software não atende aos requisitos ele
+
+927
+00:41:25,240 --> 00:41:30,400
+não tem qualidade então a decisão sobre
+
+928
+00:41:28,560 --> 00:41:33,119
+se o software Ele oferece ou não a
+
+929
+00:41:30,400 --> 00:41:36,160
+funcionalidade necessária ela precisa se
+
+930
+00:41:33,119 --> 00:41:38,359
+basear nos resultados destes testes
+
+931
+00:41:36,160 --> 00:41:40,359
+então por isso a equipe de gerenciamento
+
+932
+00:41:38,359 --> 00:41:42,560
+e qualidade ela precisa revisar os
+
+933
+00:41:40,359 --> 00:41:45,359
+testes que foram desenvolvidos e
+
+934
+00:41:42,560 --> 00:41:48,359
+determinar se os registros de testes
+
+935
+00:41:45,359 --> 00:41:50,599
+para verificar se os testes for e
+
+936
+00:41:48,359 --> 00:41:53,640
+analisar os registros dos testes para
+
+937
+00:41:50,599 --> 00:41:56,359
+determinar se se eles foram devidamente
+
+938
+00:41:53,640 --> 00:41:59,319
+realizados Além disso os testes eles
+
+939
+00:41:56,359 --> 00:42:01,000
+também permitem detectar falhas em
+
+940
+00:41:59,319 --> 00:42:03,520
+funcionalidades específicas na
+
+941
+00:42:01,000 --> 00:42:06,400
+integração entre módulos e na no
+
+942
+00:42:03,520 --> 00:42:08,960
+software como um todo e esse processo
+
+943
+00:42:06,400 --> 00:42:11,400
+ele garante que o software final que for
+
+944
+00:42:08,960 --> 00:42:14,640
+ser entregue ele seja funcional e
+
+945
+00:42:11,400 --> 00:42:17,359
+confiável e que temha a
+
+946
+00:42:14,640 --> 00:42:19,400
+qualidade também ele permite um
+
+947
+00:42:17,359 --> 00:42:21,359
+aprimoramento da experiência do usuário
+
+948
+00:42:19,400 --> 00:42:24,119
+Então os testes de usabilidade e
+
+949
+00:42:21,359 --> 00:42:27,240
+desempenho Eles procuram garantir que o
+
+950
+00:42:24,119 --> 00:42:30,760
+software não só funcione mas também seja
+
+951
+00:42:27,240 --> 00:42:34,240
+agradável para o usuário então ele tenta
+
+952
+00:42:30,760 --> 00:42:37,599
+determinar se há problemas como lentidão
+
+953
+00:42:34,240 --> 00:42:42,200
+ã interfaces confusas
+
+954
+00:42:37,599 --> 00:42:45,240
+eh falta de eh confiabilidade falta de
+
+955
+00:42:42,200 --> 00:42:49,400
+proteção Então esse o objetivo desse
+
+956
+00:42:45,240 --> 00:42:52,599
+desse tipo de teste então o objetivo é
+
+957
+00:42:49,400 --> 00:42:54,440
+ã que o software seja bem aceito pelos
+
+958
+00:42:52,599 --> 00:42:57,200
+usuários
+
+959
+00:42:54,440 --> 00:42:58,720
+finais vamos falar um pouquinho sobre
+
+960
+00:42:57,200 --> 00:43:00,760
+qualidade de software com relação ao
+
+961
+00:42:58,720 --> 00:43:02,440
+processo de desenvolvimento então
+
+962
+00:43:00,760 --> 00:43:04,119
+obviamente o processo de desenvolvimento
+
+963
+00:43:02,440 --> 00:43:07,000
+adotado pela empresa vai influenciar
+
+964
+00:43:04,119 --> 00:43:11,200
+fortemente a qualidade de sof um bom
+
+965
+00:43:07,000 --> 00:43:14,319
+processo um bom processo e que seja bem
+
+966
+00:43:11,200 --> 00:43:16,720
+executado ele pode conduzir a software
+
+967
+00:43:14,319 --> 00:43:16,720
+de qualidade
+
+968
+00:43:17,160 --> 00:43:22,880
+ã também e o gerenciamento e a melhoria
+
+969
+00:43:20,400 --> 00:43:27,640
+da qualidade do processo pode gerar
+
+970
+00:43:22,880 --> 00:43:27,640
+software com menos defeitos Ahã
+
+971
+00:43:28,040 --> 00:43:33,520
+agora nem sempre é fácil avaliar com
+
+972
+00:43:31,559 --> 00:43:36,119
+certa profundidade atributos e qualidade
+
+973
+00:43:33,520 --> 00:43:40,040
+do software como por exemplo proteção ou
+
+974
+00:43:36,119 --> 00:43:42,640
+manutenibilidade sem eh realmente
+
+975
+00:43:40,040 --> 00:43:45,960
+utilizá-lo num ambiente real por um
+
+976
+00:43:42,640 --> 00:43:47,920
+certo período então às vezes é difícil
+
+977
+00:43:45,960 --> 00:43:49,640
+afirmar como essas características do
+
+978
+00:43:47,920 --> 00:43:50,680
+processo realmente influenciaram alguns
+
+979
+00:43:49,640 --> 00:43:52,319
+desses
+
+980
+00:43:50,680 --> 00:43:54,440
+atributos
+
+981
+00:43:52,319 --> 00:43:57,319
+Ah vamos falar um pouquinho sobre
+
+982
+00:43:54,440 --> 00:44:00,000
+padrões de software então uma par
+
+983
+00:43:57,319 --> 00:44:01,720
+importante da gestão de qualidade que é
+
+984
+00:44:00,000 --> 00:44:04,040
+a gestão para garantir que o software
+
+985
+00:44:01,720 --> 00:44:06,000
+tenha qualidade obviamente é definir
+
+986
+00:44:04,040 --> 00:44:07,640
+padrões que precisam ser aplicados no
+
+987
+00:44:06,000 --> 00:44:11,359
+processo de desenvolvimento
+
+988
+00:44:07,640 --> 00:44:14,280
+eh então a gestão de qualidade ela deve
+
+989
+00:44:11,359 --> 00:44:17,520
+escolher métodos e ferramentas que
+
+990
+00:44:14,280 --> 00:44:20,480
+suportem o uso desses padrões e uma vez
+
+991
+00:44:17,520 --> 00:44:23,000
+que os padrões foram estabelecidos Então
+
+992
+00:44:20,480 --> 00:44:24,880
+os processos de projeto eles precisam
+
+993
+00:44:23,000 --> 00:44:26,040
+ser definidos para monitorar o uso
+
+994
+00:44:24,880 --> 00:44:29,680
+desses
+
+995
+00:44:26,040 --> 00:44:31,520
+padrões Ah então os padrões eles são
+
+996
+00:44:29,680 --> 00:44:34,079
+importantes por três razões principais
+
+997
+00:44:31,520 --> 00:44:36,640
+eles capturam sabedoria valiosa para a
+
+998
+00:44:34,079 --> 00:44:39,480
+organização fornece uma um arcabo ou
+
+999
+00:44:36,640 --> 00:44:42,319
+seja um Framework para definição do que
+
+1000
+00:44:39,480 --> 00:44:44,880
+é qualidade na organização eles
+
+1001
+00:44:42,319 --> 00:44:49,119
+estabelecem uma base para definir o que
+
+1002
+00:44:44,880 --> 00:44:50,760
+o se o software tem qualidade ou se o e
+
+1003
+00:44:49,119 --> 00:44:54,319
+o se o processo de desenvolvimento tem
+
+1004
+00:44:50,760 --> 00:44:57,160
+qualidade ah inclusive isso ajuda muito
+
+1005
+00:44:54,319 --> 00:45:00,760
+em programas para ah
+
+1006
+00:44:57,160 --> 00:45:02,800
+medição de qualidade como cmmi e eles
+
+1007
+00:45:00,760 --> 00:45:05,599
+ajudam a dar continuidade ao trabalho
+
+1008
+00:45:02,800 --> 00:45:08,880
+que foi realizado por pessoas
+
+1009
+00:45:05,599 --> 00:45:11,440
+eh e que precisam ser substituídos por
+
+1010
+00:45:08,880 --> 00:45:15,119
+outras por algum
+
+1011
+00:45:11,440 --> 00:45:17,520
+motivo então com relação aos padrões de
+
+1012
+00:45:15,119 --> 00:45:20,280
+software capturarem sabedoria valiosa
+
+1013
+00:45:17,520 --> 00:45:23,599
+para a organização eh o
+
+1014
+00:45:20,280 --> 00:45:26,240
+conhecimento que é produzido por uma
+
+1015
+00:45:23,599 --> 00:45:27,599
+organização e obviamente pelas pessoas
+
+1016
+00:45:26,240 --> 00:45:30,359
+que trabalham nela
+
+1017
+00:45:27,599 --> 00:45:38,040
+não pode ser perdido ele é extremamente
+
+1018
+00:45:30,359 --> 00:45:41,240
+valioso porque ele Guarda ele contém a
+
+1019
+00:45:38,040 --> 00:45:44,680
+sabedoria adquirida ao longo da
+
+1020
+00:45:41,240 --> 00:45:46,119
+experiência dos seus profissionais onde
+
+1021
+00:45:44,680 --> 00:45:50,440
+eles
+
+1022
+00:45:46,119 --> 00:45:55,200
+eh vivenciaram situações de sucesso e de
+
+1023
+00:45:50,440 --> 00:45:58,319
+falhas então Eh esse o o a empresa ela
+
+1024
+00:45:55,200 --> 00:46:00,240
+deseja que as situações de sucesso
+
+1025
+00:45:58,319 --> 00:46:02,760
+possam ser repetidas E para isso é
+
+1026
+00:46:00,240 --> 00:46:05,319
+preciso armazenar esse conhecimento de
+
+1027
+00:46:02,760 --> 00:46:06,839
+alguma maneira e e de forma que ela que
+
+1028
+00:46:05,319 --> 00:46:09,160
+ele possa ser transmitido para novos
+
+1029
+00:46:06,839 --> 00:46:11,960
+profissionais
+
+1030
+00:46:09,160 --> 00:46:13,760
+ã então inserir esse conhecimento e um
+
+1031
+00:46:11,960 --> 00:46:15,880
+padrão ajuda a reutilizar essa
+
+1032
+00:46:13,760 --> 00:46:19,960
+experiência e evitar que os que foram
+
+1033
+00:46:15,880 --> 00:46:22,800
+cometidos anteriormente sejam repetidos
+
+1034
+00:46:19,960 --> 00:46:24,920
+eh eles também fornecem um Arc bolso
+
+1035
+00:46:22,800 --> 00:46:27,640
+para definição do que é qualidade na
+
+1036
+00:46:24,920 --> 00:46:30,119
+organização então ao adotar ar padrões
+
+1037
+00:46:27,640 --> 00:46:32,040
+se estabelece uma base para decidir se o
+
+1038
+00:46:30,119 --> 00:46:33,960
+nível de qualidade exigido realmente foi
+
+1039
+00:46:32,040 --> 00:46:37,000
+atingido
+
+1040
+00:46:33,960 --> 00:46:39,440
+e ele deve esses padrões eles precisam
+
+1041
+00:46:37,000 --> 00:46:42,559
+refletir eh as expectativas do usuário
+
+1042
+00:46:39,440 --> 00:46:45,440
+com relação à confiabilidade usabilidade
+
+1043
+00:46:42,559 --> 00:46:48,440
+desempenho entre
+
+1044
+00:46:45,440 --> 00:46:50,440
+outros então os padrões eles asseguram
+
+1045
+00:46:48,440 --> 00:46:52,880
+que todos os engenheiros em uma
+
+1046
+00:46:50,440 --> 00:46:56,119
+organização adote as mesmas práticas
+
+1047
+00:46:52,880 --> 00:46:59,079
+isso também airia na na manutenção então
+
+1048
+00:46:56,119 --> 00:47:01,040
+o esforço de aprendizagem eh ao se
+
+1049
+00:46:59,079 --> 00:47:03,200
+iniciar um novo trabalho ou substituir
+
+1050
+00:47:01,040 --> 00:47:06,319
+um outro profissional uma equipe costuma
+
+1051
+00:47:03,200 --> 00:47:09,160
+ser reduzido graças à adoção desses
+
+1052
+00:47:06,319 --> 00:47:11,160
+padrões existem dois tipos de padrões
+
+1053
+00:47:09,160 --> 00:47:13,160
+que podem ser utilizados pelo
+
+1054
+00:47:11,160 --> 00:47:15,960
+gerenciamento de qualidade padrões de
+
+1055
+00:47:13,160 --> 00:47:19,000
+produto e padrões de processo padrões de
+
+1056
+00:47:15,960 --> 00:47:21,440
+produto como o nome já diz se aplica ao
+
+1057
+00:47:19,000 --> 00:47:23,079
+produto que está sendo desenvolvido e
+
+1058
+00:47:21,440 --> 00:47:25,480
+quanto que padrões de
+
+1059
+00:47:23,079 --> 00:47:28,640
+projeto define os processos que devem
+
+1060
+00:47:25,480 --> 00:47:32,040
+ser seguidos durante o desenvol mento do
+
+1061
+00:47:28,640 --> 00:47:34,359
+software aliás padrões de processo
+
+1062
+00:47:32,040 --> 00:47:39,000
+Ah então falando sobre padrões de
+
+1063
+00:47:34,359 --> 00:47:40,559
+produto eh Existem várias eh possíveis
+
+1064
+00:47:39,000 --> 00:47:43,079
+padrões de produto como por exemplo
+
+1065
+00:47:40,559 --> 00:47:44,599
+padrões de documentos que estabelece por
+
+1066
+00:47:43,079 --> 00:47:46,960
+exemplo como a estrutura do documento de
+
+1067
+00:47:44,599 --> 00:47:50,480
+especificação de requisitos deve ser
+
+1068
+00:47:46,960 --> 00:47:53,599
+eh seguida deve ser
+
+1069
+00:47:50,480 --> 00:47:56,240
+eh utilizada deve ser
+
+1070
+00:47:53,599 --> 00:47:59,040
+produzida padrões de documentação que
+
+1071
+00:47:56,240 --> 00:48:00,920
+estabelece por exemplo como cabeçalho de
+
+1072
+00:47:59,040 --> 00:48:04,079
+comentário padrão para definição de
+
+1073
+00:48:00,920 --> 00:48:06,160
+classes deve ser adotado padrões de
+
+1074
+00:48:04,079 --> 00:48:09,839
+codificação que determinam como o código
+
+1075
+00:48:06,160 --> 00:48:12,440
+deve ser desenvolvido como ele deve ser
+
+1076
+00:48:09,839 --> 00:48:14,240
+estruturado e com relação aos padrões de
+
+1077
+00:48:12,440 --> 00:48:17,040
+processo os padrões de processo eles
+
+1078
+00:48:14,240 --> 00:48:19,160
+estabelecem quais processos devem ser
+
+1079
+00:48:17,040 --> 00:48:22,640
+utilizados durante o desenvolvimento de
+
+1080
+00:48:19,160 --> 00:48:24,480
+um software então eles devem encapsular
+
+1081
+00:48:22,640 --> 00:48:27,440
+boas práticas de desenvolvimento que
+
+1082
+00:48:24,480 --> 00:48:29,920
+foram adquiridos ao do tempo pela
+
+1083
+00:48:27,440 --> 00:48:32,119
+empresa ou mesmo que foram aproveitados
+
+1084
+00:48:29,920 --> 00:48:36,119
+de
+
+1085
+00:48:32,119 --> 00:48:38,280
+eh outras empresas e que estão eh
+
+1086
+00:48:36,119 --> 00:48:40,559
+representados dentro da de um
+
+1087
+00:48:38,280 --> 00:48:42,839
+determinado processo de desenvolvimento
+
+1088
+00:48:40,559 --> 00:48:45,240
+e esses processos eles podem incluir
+
+1089
+00:48:42,839 --> 00:48:47,200
+definições de como criar especificações
+
+1090
+00:48:45,240 --> 00:48:50,839
+e requisitos como realizar o projeto e
+
+1091
+00:48:47,200 --> 00:48:53,440
+modelagem como verificar e validar o
+
+1092
+00:48:50,839 --> 00:48:56,920
+software também ele pode incluir
+
+1093
+00:48:53,440 --> 00:48:59,880
+ferramentas de suporte ao processo hã
+
+1094
+00:48:56,920 --> 00:49:02,160
+e que documentos e artefatos devem ser
+
+1095
+00:48:59,880 --> 00:49:05,400
+produzidos que Marcos devem ser
+
+1096
+00:49:02,160 --> 00:49:07,319
+atingidos entre outras
+
+1097
+00:49:05,400 --> 00:49:10,200
+possibilidades existe diversos
+
+1098
+00:49:07,319 --> 00:49:15,520
+organismos tais como o dod o departament
+
+1099
+00:49:10,200 --> 00:49:20,079
+of Defense o ans e o bsi a otan a isu e
+
+1100
+00:49:15,520 --> 00:49:22,960
+a i3e que trabalham na criação de
+
+1101
+00:49:20,079 --> 00:49:25,880
+padrões e normas
+
+1102
+00:49:22,960 --> 00:49:28,079
+então esses padrões e normas eles são
+
+1103
+00:49:25,880 --> 00:49:30,760
+Gerais e podem ser aplicadas a uma
+
+1104
+00:49:28,079 --> 00:49:33,640
+grande quantidade de projetos Além disso
+
+1105
+00:49:30,760 --> 00:49:36,000
+organismos com instituições militares
+
+1106
+00:49:33,640 --> 00:49:37,799
+instituições governamentais eles podem
+
+1107
+00:49:36,000 --> 00:49:40,880
+exigir que os seus próprios padrões
+
+1108
+00:49:37,799 --> 00:49:43,880
+sejam utilizados h quando é feito um
+
+1109
+00:49:40,880 --> 00:49:46,319
+contrato de desenvolvimento com
+
+1110
+00:49:43,880 --> 00:49:49,040
+empresa Então as equipes de
+
+1111
+00:49:46,319 --> 00:49:51,839
+gerenciamento de qualidade geralmente
+
+1112
+00:49:49,040 --> 00:49:54,520
+elas baseiam os seus padrões em padrões
+
+1113
+00:49:51,839 --> 00:49:57,960
+e normas nacionais e
+
+1114
+00:49:54,520 --> 00:50:04,240
+internacionais como por exemplo
+
+1115
+00:49:57,960 --> 00:50:04,240
+o msbr ou as diversas isos que existem
+
+1116
+00:50:04,280 --> 00:50:12,720
+ã então eles podem por exemplo adotar a
+
+1117
+00:50:07,760 --> 00:50:14,280
+ISO 2510 de 2023 então ao usar padrões
+
+1118
+00:50:12,720 --> 00:50:17,559
+de normas internacionais com ponto de
+
+1119
+00:50:14,280 --> 00:50:19,680
+partida a equipe de garantia de guidade
+
+1120
+00:50:17,559 --> 00:50:21,839
+ela precisa elaborar um manual de
+
+1121
+00:50:19,680 --> 00:50:23,960
+padrões que vai estabelecer Quais são os
+
+1122
+00:50:21,839 --> 00:50:27,200
+padrões necessários para a
+
+1123
+00:50:23,960 --> 00:50:29,319
+organização agora a problema na adoção
+
+1124
+00:50:27,200 --> 00:50:31,079
+desses padrões de software por quê
+
+1125
+00:50:29,319 --> 00:50:32,640
+Porque os engenheiros de software muitas
+
+1126
+00:50:31,079 --> 00:50:35,119
+vezes eles podem considerar os padrões
+
+1127
+00:50:32,640 --> 00:50:37,760
+como perda de tempo que eles são
+
+1128
+00:50:35,119 --> 00:50:40,280
+demasiadamente prescritivos que na
+
+1129
+00:50:37,760 --> 00:50:41,799
+verdade eles não causam Impacto real
+
+1130
+00:50:40,280 --> 00:50:43,839
+eles são pura
+
+1131
+00:50:41,799 --> 00:50:46,119
+burocracia isso ocorre Principalmente
+
+1132
+00:50:43,839 --> 00:50:49,000
+quando esses padrões exigem muita
+
+1133
+00:50:46,119 --> 00:50:51,720
+documentação considerada tediosa e
+
+1134
+00:50:49,000 --> 00:50:55,640
+registro de trabalho
+
+1135
+00:50:51,720 --> 00:50:59,839
+Ah então para diminuir
+
+1136
+00:50:55,640 --> 00:51:02,079
+essa existência a adoção de padrões e
+
+1137
+00:50:59,839 --> 00:51:06,200
+encorajar que eles sejam utilizados
+
+1138
+00:51:02,079 --> 00:51:07,760
+H podem ser utilizar pode ser seguidas
+
+1139
+00:51:06,200 --> 00:51:10,040
+pode ser adotadas as seguintes
+
+1140
+00:51:07,760 --> 00:51:11,920
+abordagens envolver os engenheiros de
+
+1141
+00:51:10,040 --> 00:51:14,040
+software na seleção dos padrões então
+
+1142
+00:51:11,920 --> 00:51:16,040
+eles se sentem mais participativos na
+
+1143
+00:51:14,040 --> 00:51:17,680
+escolha desses padrões e eles vão
+
+1144
+00:51:16,040 --> 00:51:19,799
+entender o porqu deles terem sido
+
+1145
+00:51:17,680 --> 00:51:22,200
+adotados revisar e modificar
+
+1146
+00:51:19,799 --> 00:51:24,720
+regularmente os padrões para refletir as
+
+1147
+00:51:22,200 --> 00:51:27,640
+atualizações tecnológicas e fornecer
+
+1148
+00:51:24,720 --> 00:51:31,400
+ferramentas de software para auxiliar a
+
+1149
+00:51:27,640 --> 00:51:33,720
+utilizar esses padrões isso é bastante
+
+1150
+00:51:31,400 --> 00:51:35,559
+importante então com relação ao
+
+1151
+00:51:33,720 --> 00:51:37,680
+envolvimento dos Engenheiros de software
+
+1152
+00:51:35,559 --> 00:51:39,760
+na seleção de padrões no momento que os
+
+1153
+00:51:37,680 --> 00:51:42,960
+engenheiros eles entendem porque os
+
+1154
+00:51:39,760 --> 00:51:45,160
+padrões foram foram selecionados então e
+
+1155
+00:51:42,960 --> 00:51:47,640
+existe uma maior probabilidade que eles
+
+1156
+00:51:45,160 --> 00:51:51,040
+se comprometam a utilizar esses padrões
+
+1157
+00:51:47,640 --> 00:51:53,799
+ah Além disso
+
+1158
+00:51:51,040 --> 00:51:56,160
+eh além de definir qual padrão deve ser
+
+1159
+00:51:53,799 --> 00:51:58,640
+seguido o documento de padrões ele
+
+1160
+00:51:56,160 --> 00:52:00,920
+precisa incluir também comentários que
+
+1161
+00:51:58,640 --> 00:52:03,559
+expliquem porque essas decisões de
+
+1162
+00:52:00,920 --> 00:52:06,040
+padronização foram tomadas foram
+
+1163
+00:52:03,559 --> 00:52:08,440
+adotadas com relação a revisar e
+
+1164
+00:52:06,040 --> 00:52:10,599
+modificar os padrões regularmente para
+
+1165
+00:52:08,440 --> 00:52:14,160
+que eles estejam sempre
+
+1166
+00:52:10,599 --> 00:52:16,119
+atualizados então o problema é que
+
+1167
+00:52:14,160 --> 00:52:19,319
+desenvolver desenvolver padrões é um
+
+1168
+00:52:16,119 --> 00:52:21,960
+processo bastante caro e então esses
+
+1169
+00:52:19,319 --> 00:52:23,920
+padrões no momento que tiver esse custo
+
+1170
+00:52:21,960 --> 00:52:26,920
+tão alto eles costumam ser consagrados
+
+1171
+00:52:23,920 --> 00:52:30,319
+em manual de padrões vira quase uma
+
+1172
+00:52:26,920 --> 00:52:32,920
+Bíblia e como eles custaram muito caro e
+
+1173
+00:52:30,319 --> 00:52:36,040
+demoraram muito tempo existe muita
+
+1174
+00:52:32,920 --> 00:52:38,359
+relutância em alterar esses padrões
+
+1175
+00:52:36,040 --> 00:52:40,319
+acontece que isso não funciona no
+
+1176
+00:52:38,359 --> 00:52:42,160
+desenvolvimento de software por quê
+
+1177
+00:52:40,319 --> 00:52:46,079
+Porque o desenvolvimento de software
+
+1178
+00:52:42,160 --> 00:52:48,599
+implica em uma evolução muito rápida Ah
+
+1179
+00:52:46,079 --> 00:52:51,640
+uma evolução de técnicas uma evolução de
+
+1180
+00:52:48,599 --> 00:52:54,799
+modelos uma uma evolução de linguagens
+
+1181
+00:52:51,640 --> 00:52:56,520
+uma evolução de padrões constante então
+
+1182
+00:52:54,799 --> 00:52:58,760
+não pode haver um manual de padrões
+
+1183
+00:52:56,520 --> 00:53:01,119
+rígidos ele precisa ser constantemente
+
+1184
+00:52:58,760 --> 00:53:03,040
+evoluído para que ele reflita as
+
+1185
+00:53:01,119 --> 00:53:05,559
+mudanças nas circunstâncias tecnologias
+
+1186
+00:53:03,040 --> 00:53:07,440
+senão ele se torna defasado e inútil se
+
+1187
+00:53:05,559 --> 00:53:09,280
+torna pura burocracia que no final
+
+1188
+00:53:07,440 --> 00:53:11,559
+termina não só no ajudando como
+
+1189
+00:53:09,280 --> 00:53:14,079
+atrapalhando o desenvolvimento do
+
+1190
+00:53:11,559 --> 00:53:16,359
+software e finalmente é necessário
+
+1191
+00:53:14,079 --> 00:53:17,960
+fornecer ferramentas para auxiliar no
+
+1192
+00:53:16,359 --> 00:53:19,839
+suporte aos padrões então no momento que
+
+1193
+00:53:17,960 --> 00:53:24,359
+houverem ferramentas de software que
+
+1194
+00:53:19,839 --> 00:53:26,799
+ajudem a utilizar os padrões
+
+1195
+00:53:24,359 --> 00:53:28,760
+então é mais provável que os
+
+1196
+00:53:26,799 --> 00:53:30,440
+desenvolvedores aceitem utilizar esses
+
+1197
+00:53:28,760 --> 00:53:33,280
+padrões
+
+1198
+00:53:30,440 --> 00:53:35,240
+Ahã Então por quê Porque os padrões
+
+1199
+00:53:33,280 --> 00:53:37,799
+utilizar esses padrões muitas vezes
+
+1200
+00:53:35,240 --> 00:53:38,799
+eh não é bem visto pelos desenvolvedores
+
+1201
+00:53:37,799 --> 00:53:40,760
+os desenvolvedores não gostam de
+
+1202
+00:53:38,799 --> 00:53:43,839
+utilizar padrões acham que dá trabalho
+
+1203
+00:53:40,760 --> 00:53:46,559
+demais é chato então se houver a
+
+1204
+00:53:43,839 --> 00:53:49,119
+ferramenta que auxilie a utilizar esses
+
+1205
+00:53:46,559 --> 00:53:51,079
+padrões no momento que elas diminuírem o
+
+1206
+00:53:49,119 --> 00:53:52,559
+esforço então a aceitação e obediência
+
+1207
+00:53:51,079 --> 00:53:55,559
+esses padrões se torna mais palatável
+
+1208
+00:53:52,559 --> 00:53:55,559
+Ahã
+
+1209
+00:53:57,079 --> 00:54:00,440
+Além disso diferentes tipos de software
+
+1210
+00:53:59,240 --> 00:54:02,680
+eles precisam de processo de
+
+1211
+00:54:00,440 --> 00:54:05,079
+desenvolvimento diferentes Então os
+
+1212
+00:54:02,680 --> 00:54:08,480
+padrões eles precisam ser adaptáveis a
+
+1213
+00:54:05,079 --> 00:54:12,839
+cada situação então por exemplo não faz
+
+1214
+00:54:08,480 --> 00:54:15,280
+sentido determinar um tipo específico de
+
+1215
+00:54:12,839 --> 00:54:17,640
+trabalho se esse se esse modo de
+
+1216
+00:54:15,280 --> 00:54:20,160
+trabalho é inadequado a um determinado
+
+1217
+00:54:17,640 --> 00:54:21,559
+projeto a uma determinada equipe ou uma
+
+1218
+00:54:20,160 --> 00:54:24,040
+uma Filosofia de desenvolvimento
+
+1219
+00:54:21,559 --> 00:54:26,400
+específico então cada agente projeto
+
+1220
+00:54:24,040 --> 00:54:28,480
+precisa ter autoridade suficiente para
+
+1221
+00:54:26,400 --> 00:54:33,359
+para poder modificar e adaptar os
+
+1222
+00:54:28,480 --> 00:54:36,480
+padrões a determinadas circunstâncias
+
+1223
+00:54:33,359 --> 00:54:39,480
+ah ah então quando são feitas alterações
+
+1224
+00:54:36,480 --> 00:54:42,640
+do padrões é muito importante garantir
+
+1225
+00:54:39,480 --> 00:54:45,119
+que essas alterações elas não impactem
+
+1226
+00:54:42,640 --> 00:54:46,839
+na perda de qualidade do produto então o
+
+1227
+00:54:45,119 --> 00:54:49,880
+gerente de projeto e o gerente de
+
+1228
+00:54:46,839 --> 00:54:52,359
+qualidade eles podem de alguma maneira
+
+1229
+00:54:49,880 --> 00:54:54,920
+evitar os problemas com padrões não
+
+1230
+00:54:52,359 --> 00:54:57,760
+apropriados se eles fizerem um
+
+1231
+00:54:54,920 --> 00:54:59,599
+planejamento de qualidade cuid dosa eh
+
+1232
+00:54:57,760 --> 00:55:02,480
+Logo no início do
+
+1233
+00:54:59,599 --> 00:55:04,920
+projeto então eles precisam decidir
+
+1234
+00:55:02,480 --> 00:55:08,240
+quais padrões organizacionais precisam
+
+1235
+00:55:04,920 --> 00:55:10,359
+ser utilizados sem alterações quais
+
+1236
+00:55:08,240 --> 00:55:13,599
+precisam ser modificados e quais não
+
+1237
+00:55:10,359 --> 00:55:16,480
+devem ser adotados numa determinada
+
+1238
+00:55:13,599 --> 00:55:19,720
+situação então nós terminamos essa aula
+
+1239
+00:55:16,480 --> 00:55:22,160
+sobre introdução à qualidade de software
+
+1240
+00:55:19,720 --> 00:55:24,440
+eu espero que vocês tenham considerado
+
+1241
+00:55:22,160 --> 00:55:26,680
+essa aula válida espero que vocês tenham
+
+1242
+00:55:24,440 --> 00:55:29,240
+gostado dessa aula Se vocês gostaram
+
+1243
+00:55:26,680 --> 00:55:31,599
+dessa aula eu peço que vocês curtam esse
+
+1244
+00:55:29,240 --> 00:55:33,400
+vídeo compartilhem com quem possa se
+
+1245
+00:55:31,599 --> 00:55:35,640
+interessar e se ainda não estão
+
+1246
+00:55:33,400 --> 00:55:37,760
+inscritos eu peço que se inscreva
+
+1247
+00:55:35,640 --> 00:55:41,160
+obrigado pela atenção nós os vemos nas
+
+1248
+00:55:37,760 --> 00:55:41,160
+próximas aulas
+

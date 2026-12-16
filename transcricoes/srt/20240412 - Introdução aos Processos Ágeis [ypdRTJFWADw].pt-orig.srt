@@ -1,0 +1,2088 @@
+1
+00:00:01,040 --> 00:00:03,640
+Olá, sejam bem vindos ao canal
+
+2
+00:00:02,320 --> 00:00:04,680
+Engenharia de Software com ênfase em
+
+3
+00:00:03,640 --> 00:00:06,120
+UML.
+
+4
+00:00:04,680 --> 00:00:07,640
+Eu sou o professor Juliano Guedes e eu
+
+5
+00:00:06,120 --> 00:00:09,480
+já atuo na área de modelagem de software
+
+6
+00:00:07,640 --> 00:00:11,640
+há vários anos. Eu tenho quatro livros
+
+7
+00:00:09,480 --> 00:00:13,320
+publicados sobre o assunto e eu já
+
+8
+00:00:11,640 --> 00:00:15,800
+administrei diversas palestras e cursos
+
+9
+00:00:13,320 --> 00:00:17,480
+técnicos utilizando a linguagem UML para
+
+10
+00:00:15,800 --> 00:00:20,600
+modelagem de software.
+
+11
+00:00:17,480 --> 00:00:22,440
+Na aula de hoje, eu vou dar continuidade
+
+12
+00:00:20,600 --> 00:00:24,920
+ao tema sobre processos de
+
+13
+00:00:22,440 --> 00:00:28,240
+desenvolvimento de software, dessa vez
+
+14
+00:00:24,920 --> 00:00:31,600
+introduzindo os processos ágeis.
+
+15
+00:00:28,240 --> 00:00:31,600
+Então, vamos iniciar a nossa aula.
+
+16
+00:00:38,280 --> 00:00:40,480
+Bom,
+
+17
+00:00:39,120 --> 00:00:42,520
+ah,
+
+18
+00:00:40,480 --> 00:00:43,680
+no final dos anos 90 e início dos anos
+
+19
+00:00:42,520 --> 00:00:46,800
+2000,
+
+20
+00:00:43,680 --> 00:00:48,640
+um conjunto de profissionais da área de
+
+21
+00:00:46,800 --> 00:00:49,560
+engenharia de software e desenvolvimento
+
+22
+00:00:48,640 --> 00:00:51,960
+de
+
+23
+00:00:49,560 --> 00:00:54,800
+de software se reuniram e trocaram as
+
+24
+00:00:51,960 --> 00:00:56,800
+suas impressões, as suas experiências
+
+25
+00:00:54,800 --> 00:00:58,200
+com relação ao desenvolvimento de
+
+26
+00:00:56,800 --> 00:01:01,160
+software e aos processos de
+
+27
+00:00:58,200 --> 00:01:03,840
+desenvolvimento envolvidos na época.
+
+28
+00:01:01,160 --> 00:01:05,840
+E eles chegaram a algumas conclusões.
+
+29
+00:01:03,840 --> 00:01:07,720
+Então, eles fizeram um manifesto. Nesse
+
+30
+00:01:05,840 --> 00:01:09,960
+manifesto, eles diziam que estavam
+
+31
+00:01:07,720 --> 00:01:11,640
+descobrindo melhores formas de
+
+32
+00:01:09,960 --> 00:01:13,880
+desenvolver software,
+
+33
+00:01:11,640 --> 00:01:15,320
+produzindo software e ajudando outras a
+
+34
+00:01:13,880 --> 00:01:16,520
+pessoas, outras pessoas a fazer
+
+35
+00:01:15,320 --> 00:01:18,840
+software.
+
+36
+00:01:16,520 --> 00:01:19,960
+Então, eles chegaram aos seguintes
+
+37
+00:01:18,840 --> 00:01:22,720
+valores:
+
+38
+00:01:19,960 --> 00:01:24,560
+indivíduos e interações estão acima de
+
+39
+00:01:22,720 --> 00:01:26,760
+processo e ferramentas.
+
+40
+00:01:24,560 --> 00:01:28,880
+Software funcionando está acima de
+
+41
+00:01:26,760 --> 00:01:30,600
+documentação compreensível.
+
+42
+00:01:28,880 --> 00:01:33,280
+Colaboração do cliente está acima de
+
+43
+00:01:30,600 --> 00:01:36,000
+negociação de contrato. Responder às
+
+44
+00:01:33,280 --> 00:01:39,200
+mudanças está acima de seguir um plano.
+
+45
+00:01:36,000 --> 00:01:42,880
+É importante destacar, todavia,
+
+46
+00:01:39,200 --> 00:01:44,960
+que, embora os valores da esquerda sejam
+
+47
+00:01:42,880 --> 00:01:48,440
+mais considerados,
+
+48
+00:01:44,960 --> 00:01:51,480
+os valores da direita não são
+
+49
+00:01:48,440 --> 00:01:53,800
+desprezados, não são descartados. Eles
+
+50
+00:01:51,480 --> 00:01:56,440
+continuam tendo valor.
+
+51
+00:01:53,800 --> 00:01:59,360
+Apenas a prioridade maior é a dos
+
+52
+00:01:56,440 --> 00:02:00,320
+valores da esquerda.
+
+53
+00:01:59,360 --> 00:02:03,120
+Bom,
+
+54
+00:02:00,320 --> 00:02:06,600
+juntamente com o manifesto ágil, se
+
+55
+00:02:03,120 --> 00:02:09,080
+produziu os 12 princípios ágeis.
+
+56
+00:02:06,600 --> 00:02:12,000
+Que na verdade nem sempre são fáceis de
+
+57
+00:02:09,080 --> 00:02:13,959
+seguir, mas eu vou falar sobre eles.
+
+58
+00:02:12,000 --> 00:02:15,760
+Então, o primeiro princípio: satisfazer
+
+59
+00:02:13,959 --> 00:02:18,320
+o cliente através da entrega rápida e
+
+60
+00:02:15,760 --> 00:02:20,240
+contínua de software com valor agregado
+
+61
+00:02:18,320 --> 00:02:22,880
+é prioritário.
+
+62
+00:02:20,240 --> 00:02:24,280
+Então, se destaca que os métodos ágeis,
+
+63
+00:02:22,880 --> 00:02:27,760
+eles são
+
+64
+00:02:24,280 --> 00:02:30,120
+iterativos e incrementais.
+
+65
+00:02:27,760 --> 00:02:32,760
+Mudanças nos requisitos são bem-vindas,
+
+66
+00:02:30,120 --> 00:02:34,959
+mesmo nas etapas finais do projeto.
+
+67
+00:02:32,760 --> 00:02:37,360
+Processos ágeis usam a mudança como um
+
+68
+00:02:34,959 --> 00:02:39,520
+diferencial competitivo para o cliente.
+
+69
+00:02:37,360 --> 00:02:41,760
+Na verdade,
+
+70
+00:02:39,520 --> 00:02:44,720
+esse segundo princípio,
+
+71
+00:02:41,760 --> 00:02:46,840
+ele nem sempre é fácil de seguir.
+
+72
+00:02:44,720 --> 00:02:48,760
+Mudanças nos requisitos, na minha
+
+73
+00:02:46,840 --> 00:02:51,080
+opinião, não são bem-vindas.
+
+74
+00:02:48,760 --> 00:02:53,880
+Os processos ágeis, eles são muito mais
+
+75
+00:02:51,080 --> 00:02:58,080
+flexíveis a mudanças que os processos
+
+76
+00:02:53,880 --> 00:03:01,720
+clássicos. Isso é verdade, mas às vezes,
+
+77
+00:02:58,080 --> 00:03:04,320
+ah, mudanças nos requisitos podem ser
+
+78
+00:03:01,720 --> 00:03:08,519
+bastante difícil de adaptar, elas podem
+
+79
+00:03:04,320 --> 00:03:11,480
+ser custosas em tempos de em termos de
+
+80
+00:03:08,519 --> 00:03:13,320
+custo de desenvolvimento, cronograma,
+
+81
+00:03:11,480 --> 00:03:16,320
+esse tipo de coisa.
+
+82
+00:03:13,320 --> 00:03:19,000
+Então, não é um princípio muito fácil de
+
+83
+00:03:16,320 --> 00:03:21,040
+seguir em alguns momentos.
+
+84
+00:03:19,000 --> 00:03:23,600
+Em algumas situações, é preciso uma
+
+85
+00:03:21,040 --> 00:03:26,320
+certa negociação com o cliente e,
+
+86
+00:03:23,600 --> 00:03:27,880
+principalmente, é necessário priorização
+
+87
+00:03:26,320 --> 00:03:30,120
+de requisitos para determinar quais são
+
+88
+00:03:27,880 --> 00:03:32,680
+os requisitos essenciais do software
+
+89
+00:03:30,120 --> 00:03:34,120
+para ter um mínimo produto viável a ser
+
+90
+00:03:32,680 --> 00:03:35,720
+entregue ao cliente em algumas
+
+91
+00:03:34,120 --> 00:03:37,480
+situações.
+
+92
+00:03:35,720 --> 00:03:39,400
+Terceiro princípio: entregar software
+
+93
+00:03:37,480 --> 00:03:41,400
+funcionando frequentemente, com
+
+94
+00:03:39,400 --> 00:03:42,280
+intervalos entre duas semanas a dois
+
+95
+00:03:41,400 --> 00:03:46,440
+meses.
+
+96
+00:03:42,280 --> 00:03:48,800
+Sempre preferindo o prazo mais curto.
+
+97
+00:03:46,440 --> 00:03:50,640
+Quarto princípio: pessoas envolvidas com
+
+98
+00:03:48,800 --> 00:03:52,440
+negócio e os desenvolvedores devem
+
+99
+00:03:50,640 --> 00:03:54,440
+trabalhar juntos diariamente durante o
+
+100
+00:03:52,440 --> 00:03:56,320
+desenvolvimento do projeto.
+
+101
+00:03:54,440 --> 00:03:57,840
+Esse princípio também não é muito fácil
+
+102
+00:03:56,320 --> 00:04:01,200
+de ser seguido.
+
+103
+00:03:57,840 --> 00:04:03,000
+Ah, para algumas empresas, ah, destacar
+
+104
+00:04:01,200 --> 00:04:04,840
+usuários chaves,
+
+105
+00:04:03,000 --> 00:04:06,760
+partes interessadas importantes que tem
+
+106
+00:04:04,840 --> 00:04:09,400
+conhecimento sobre determinado
+
+107
+00:04:06,760 --> 00:04:12,560
+departamento, determinado processo, às
+
+108
+00:04:09,400 --> 00:04:14,800
+vezes é bastante inviável, às vezes
+
+109
+00:04:12,560 --> 00:04:16,840
+impossível, porque tem um custo
+
+110
+00:04:14,800 --> 00:04:18,200
+proibitivo, uma vez que a empresa
+
+111
+00:04:16,840 --> 00:04:19,400
+depende muito desse tipo de
+
+112
+00:04:18,200 --> 00:04:21,160
+profissional.
+
+113
+00:04:19,400 --> 00:04:23,200
+Então, às vezes tem um envolvimento
+
+114
+00:04:21,160 --> 00:04:25,320
+integral de partes interessadas no
+
+115
+00:04:23,200 --> 00:04:27,600
+processo de desenvolvimento
+
+116
+00:04:25,320 --> 00:04:29,520
+é bastante difícil.
+
+117
+00:04:27,600 --> 00:04:31,520
+Quinto princípio: construa projetos em
+
+118
+00:04:29,520 --> 00:04:33,080
+torno de indivíduos motivados.
+
+119
+00:04:31,520 --> 00:04:34,919
+Dê a eles o ambiente, o suporte
+
+120
+00:04:33,080 --> 00:04:36,880
+necessário e confie neles para fazer o
+
+121
+00:04:34,919 --> 00:04:39,480
+trabalho.
+
+122
+00:04:36,880 --> 00:04:41,360
+Sexto: a conversa face a face é o método
+
+123
+00:04:39,480 --> 00:04:43,760
+mais eficiente e eficaz de transmitir
+
+124
+00:04:41,360 --> 00:04:46,160
+informações para e entre uma equipe de
+
+125
+00:04:43,760 --> 00:04:48,760
+desenvolvimento.
+
+126
+00:04:46,160 --> 00:04:51,240
+Sétimo princípio: software funcionando é
+
+127
+00:04:48,760 --> 00:04:54,240
+a medida primária de progresso.
+
+128
+00:04:51,240 --> 00:04:56,320
+Oito, oitavo: processos ágeis promovem
+
+129
+00:04:54,240 --> 00:04:58,960
+desenvolvimento sustentável.
+
+130
+00:04:56,320 --> 00:05:00,840
+Então, os financiadores, os usuários, os
+
+131
+00:04:58,960 --> 00:05:03,320
+desenvolvedores, eles precisam ser
+
+132
+00:05:00,840 --> 00:05:05,240
+capazes de manter um ritmo constante
+
+133
+00:05:03,320 --> 00:05:07,800
+indefinidamente.
+
+134
+00:05:05,240 --> 00:05:10,200
+Nono princípio: atenção contínua à
+
+135
+00:05:07,800 --> 00:05:12,000
+excelência técnica e bom projeto melhora
+
+136
+00:05:10,200 --> 00:05:14,800
+a agilidade.
+
+137
+00:05:12,000 --> 00:05:17,760
+Isso é um Isso é um princípio excelente,
+
+138
+00:05:14,800 --> 00:05:20,000
+mas é preciso muito profissionalismo
+
+139
+00:05:17,760 --> 00:05:23,560
+para conseguir mantê-lo.
+
+140
+00:05:20,000 --> 00:05:25,520
+Às vezes é preciso,
+
+141
+00:05:23,560 --> 00:05:29,919
+ah,
+
+142
+00:05:25,520 --> 00:05:31,840
+não ser capaz de não não não sacrificar
+
+143
+00:05:29,919 --> 00:05:33,120
+esse princípio em razão de cumprir o
+
+144
+00:05:31,840 --> 00:05:34,960
+cronograma.
+
+145
+00:05:33,120 --> 00:05:37,919
+Nem sempre isso é fácil por causa da
+
+146
+00:05:34,960 --> 00:05:39,960
+pressão do cliente.
+
+147
+00:05:37,919 --> 00:05:41,840
+Simplicidade é essencial.
+
+148
+00:05:39,960 --> 00:05:44,200
+Então, sempre tentar manter o código
+
+149
+00:05:41,840 --> 00:05:45,880
+simples, utilizando boas práticas de
+
+150
+00:05:44,200 --> 00:05:46,880
+desenvolvimento,
+
+151
+00:05:45,880 --> 00:05:49,560
+e
+
+152
+00:05:46,880 --> 00:05:51,880
+também não desenvolver o que não é
+
+153
+00:05:49,560 --> 00:05:53,600
+necessário. Então, eles pregam a arte de
+
+154
+00:05:51,880 --> 00:05:54,920
+maximizar a quantidade de trabalho não
+
+155
+00:05:53,600 --> 00:05:57,600
+feito.
+
+156
+00:05:54,920 --> 00:06:00,000
+Ah, a simplicidade
+
+157
+00:05:57,600 --> 00:06:02,520
+também é um princípio muito bom, mas não
+
+158
+00:06:00,000 --> 00:06:05,400
+tão fácil de seguir quando os prazos são
+
+159
+00:06:02,520 --> 00:06:07,320
+curtos. Às vezes, no afã de seguir o
+
+160
+00:06:05,400 --> 00:06:09,840
+cronograma, no afã de atender o cliente
+
+161
+00:06:07,320 --> 00:06:12,480
+rapidamente, essa simplicidade pode ser
+
+162
+00:06:09,840 --> 00:06:15,160
+sacrificada e isso vai ter um custo no
+
+163
+00:06:12,480 --> 00:06:17,560
+futuro quando for necessário manter ou
+
+164
+00:06:15,160 --> 00:06:19,880
+evoluir o software.
+
+165
+00:06:17,560 --> 00:06:21,880
+11º princípio: os melhores requisitos,
+
+166
+00:06:19,880 --> 00:06:24,000
+arquiteturas e projetos emergem de
+
+167
+00:06:21,880 --> 00:06:26,880
+equipes auto-organizadas.
+
+168
+00:06:24,000 --> 00:06:29,560
+12º: a intervalos regulares, a equipe
+
+169
+00:06:26,880 --> 00:06:30,880
+reflete como sobre se tornar mais
+
+170
+00:06:29,560 --> 00:06:33,360
+efetiva
+
+171
+00:06:30,880 --> 00:06:36,440
+e refinar e ajustar o seu comportamento
+
+172
+00:06:33,360 --> 00:06:37,880
+de acordo. Então, a equipe tenta sempre
+
+173
+00:06:36,440 --> 00:06:40,520
+melhorar
+
+174
+00:06:37,880 --> 00:06:42,680
+profissionalmente e o próprio processo
+
+175
+00:06:40,520 --> 00:06:43,960
+de software pode ser melhorado. Isso é
+
+176
+00:06:42,680 --> 00:06:46,880
+bom.
+
+177
+00:06:43,960 --> 00:06:47,880
+É um bom princípio esse 12º.
+
+178
+00:06:46,880 --> 00:06:49,640
+Bom.
+
+179
+00:06:47,880 --> 00:06:51,280
+Ah, continuando.
+
+180
+00:06:49,640 --> 00:06:52,600
+Algumas características dos processos
+
+181
+00:06:51,280 --> 00:06:53,919
+ágeis.
+
+182
+00:06:52,600 --> 00:06:56,640
+Então,
+
+183
+00:06:53,919 --> 00:06:58,040
+ele deve produzir software funcionando
+
+184
+00:06:56,640 --> 00:06:59,680
+rapidamente.
+
+185
+00:06:58,040 --> 00:07:02,320
+Como falei, eles são iterativos e
+
+186
+00:06:59,680 --> 00:07:03,360
+incrementais. Isso significa que,
+
+187
+00:07:02,320 --> 00:07:04,919
+ah,
+
+188
+00:07:03,360 --> 00:07:07,160
+os requisitos vão ser divididos em
+
+189
+00:07:04,919 --> 00:07:08,680
+várias interações e a cada interação
+
+190
+00:07:07,160 --> 00:07:11,000
+novas funcionalidades serão
+
+191
+00:07:08,680 --> 00:07:12,520
+desenvolvidas ou funcionalidades
+
+192
+00:07:11,000 --> 00:07:15,840
+desenvolvidas anteriormente serão
+
+193
+00:07:12,520 --> 00:07:17,919
+melhoradas, refinadas, refatoradas,
+
+194
+00:07:15,840 --> 00:07:18,800
+evoluídas.
+
+195
+00:07:17,919 --> 00:07:20,880
+Ah,
+
+196
+00:07:18,800 --> 00:07:23,080
+outra característica: os processos ágeis
+
+197
+00:07:20,880 --> 00:07:25,240
+preconizam uma forte participação das
+
+198
+00:07:23,080 --> 00:07:28,080
+partes interessadas. Como eu falei, isso
+
+199
+00:07:25,240 --> 00:07:29,080
+nem sempre é possível de conseguir.
+
+200
+00:07:28,080 --> 00:07:32,320
+E
+
+201
+00:07:29,080 --> 00:07:34,200
+uma outra característica é que, embora
+
+202
+00:07:32,320 --> 00:07:35,840
+tenham muito valor,
+
+203
+00:07:34,200 --> 00:07:37,720
+o gerenciamento, planejamento e
+
+204
+00:07:35,840 --> 00:07:40,400
+documentação
+
+205
+00:07:37,720 --> 00:07:43,240
+possuem uma prioridade uma
+
+206
+00:07:40,400 --> 00:07:45,560
+que a do código funcionando.
+
+207
+00:07:43,240 --> 00:07:47,360
+Mas é importante destacar, não significa
+
+208
+00:07:45,560 --> 00:07:49,960
+que gerenciamento, planejamento,
+
+209
+00:07:47,360 --> 00:07:52,160
+documentação sejam desprezados. Apenas a
+
+210
+00:07:49,960 --> 00:07:54,720
+prioridade maior é com relação ao código
+
+211
+00:07:52,160 --> 00:07:54,720
+funcionando.
+
+212
+00:07:55,080 --> 00:07:57,400
+Ah,
+
+213
+00:07:56,200 --> 00:07:58,800
+falar um pouco sobre os requisitos dos
+
+214
+00:07:57,400 --> 00:08:00,240
+processos ágeis.
+
+215
+00:07:58,800 --> 00:08:02,800
+Então,
+
+216
+00:08:00,240 --> 00:08:04,760
+os defensores dos processos ágeis
+
+217
+00:08:02,800 --> 00:08:07,360
+defendem que os requisitos, muitas
+
+218
+00:08:04,760 --> 00:08:09,400
+vezes, em geral, eles são instáveis. Ou
+
+219
+00:08:07,360 --> 00:08:12,040
+seja, eles mudam muito
+
+220
+00:08:09,400 --> 00:08:13,840
+devido ao dinamismo das empresas às
+
+221
+00:08:12,040 --> 00:08:16,800
+quais eles se destinam.
+
+222
+00:08:13,840 --> 00:08:19,120
+Então, muitas vezes pode acontecer de um
+
+223
+00:08:16,800 --> 00:08:20,800
+requisito ser
+
+224
+00:08:19,120 --> 00:08:22,800
+simplesmente descartado ao longo do
+
+225
+00:08:20,800 --> 00:08:25,640
+desenvolvimento software. Ele passa a
+
+226
+00:08:22,800 --> 00:08:28,040
+não ser mais útil, não ser não ter mais
+
+227
+00:08:25,640 --> 00:08:29,800
+validade. Em outros casos, o requisito
+
+228
+00:08:28,040 --> 00:08:31,720
+pode mudar muito
+
+229
+00:08:29,800 --> 00:08:33,760
+e ainda outros requisitos podem surgir
+
+230
+00:08:31,720 --> 00:08:36,159
+ao longo do desenvolvimento.
+
+231
+00:08:33,760 --> 00:08:38,159
+Então, os os defensores dos processos
+
+232
+00:08:36,159 --> 00:08:41,680
+ágeis defendem que adotar um processo
+
+233
+00:08:38,159 --> 00:08:44,920
+prescritivo ou orientado a planos
+
+234
+00:08:41,680 --> 00:08:46,680
+acaba, em algumas situações, levando à
+
+235
+00:08:44,920 --> 00:08:48,520
+entrega de um software que na verdade já
+
+236
+00:08:46,680 --> 00:08:51,920
+se encontra desatualizado, com
+
+237
+00:08:48,520 --> 00:08:53,839
+requisitos já não não valendo mais
+
+238
+00:08:51,920 --> 00:08:57,839
+ou que tenham sofrido muitas mudanças e
+
+239
+00:08:53,839 --> 00:08:59,640
+é necessário fazer muitas adaptações.
+
+240
+00:08:57,839 --> 00:09:01,839
+Ah, agora,
+
+241
+00:08:59,640 --> 00:09:03,560
+eu costumo falar que processos de
+
+242
+00:09:01,839 --> 00:09:04,880
+desenvolvimento não é a mesma coisa que
+
+243
+00:09:03,560 --> 00:09:07,600
+time de futebol.
+
+244
+00:09:04,880 --> 00:09:09,800
+Não existe o processo favorito, processo
+
+245
+00:09:07,600 --> 00:09:11,720
+do coração.
+
+246
+00:09:09,800 --> 00:09:14,360
+Não existe o processo melhor que o
+
+247
+00:09:11,720 --> 00:09:16,640
+outro. Existem processos mais adequados
+
+248
+00:09:14,360 --> 00:09:17,720
+a determinadas situações.
+
+249
+00:09:16,640 --> 00:09:19,640
+Então,
+
+250
+00:09:17,720 --> 00:09:21,960
+em situações que
+
+251
+00:09:19,640 --> 00:09:24,080
+dependem vidas humanas,
+
+252
+00:09:21,960 --> 00:09:26,680
+o software ele pode causar grandes
+
+253
+00:09:24,080 --> 00:09:28,080
+prejuízos em termos de segurança, em
+
+254
+00:09:26,680 --> 00:09:29,839
+termos de ambiente, em termos
+
+255
+00:09:28,080 --> 00:09:31,920
+econômicos,
+
+256
+00:09:29,839 --> 00:09:34,160
+um software que é muito complexo e que
+
+257
+00:09:31,920 --> 00:09:35,160
+exige muito planejamento e documentação
+
+258
+00:09:34,160 --> 00:09:37,520
+e que você vai levar muito tempo
+
+259
+00:09:35,160 --> 00:09:39,960
+desenvolvendo desenvolvendo,
+
+260
+00:09:37,520 --> 00:09:42,600
+às vezes é mais adequado adotar um
+
+261
+00:09:39,960 --> 00:09:45,680
+processo prescritivo
+
+262
+00:09:42,600 --> 00:09:47,440
+para esse tipo de situação.
+
+263
+00:09:45,680 --> 00:09:50,520
+Já quando
+
+264
+00:09:47,440 --> 00:09:53,480
+os requisitos apresentam características
+
+265
+00:09:50,520 --> 00:09:55,520
+de que são muito instáveis,
+
+266
+00:09:53,480 --> 00:09:57,680
+que eles podem mudar
+
+267
+00:09:55,520 --> 00:09:58,760
+ao longo do desenvolvimento,
+
+268
+00:09:57,680 --> 00:10:01,640
+então
+
+269
+00:09:58,760 --> 00:10:03,600
+processos iterativos e incrementais ou
+
+270
+00:10:01,640 --> 00:10:06,200
+processos ágeis podem ser mais
+
+271
+00:10:03,600 --> 00:10:06,200
+adequados.
+
+272
+00:10:06,400 --> 00:10:10,040
+Ah, vou falar um pouquinho sobre os
+
+273
+00:10:07,760 --> 00:10:12,360
+problemas na adoção de processos ágeis,
+
+274
+00:10:10,040 --> 00:10:13,960
+isso foi baseado principalmente no
+
+275
+00:10:12,360 --> 00:10:16,880
+Sommerville, no livro de engenharia de
+
+276
+00:10:13,960 --> 00:10:20,000
+software do do Sommerville.
+
+277
+00:10:16,880 --> 00:10:22,200
+Ah, mas não totalmente.
+
+278
+00:10:20,000 --> 00:10:23,760
+Bom, então primeiro problema,
+
+279
+00:10:22,200 --> 00:10:25,600
+envolvimento constante do cliente e das
+
+280
+00:10:23,760 --> 00:10:29,560
+partes interessadas. Como eu falei
+
+281
+00:10:25,600 --> 00:10:33,200
+anteriormente, isso não é fácil.
+
+282
+00:10:29,560 --> 00:10:34,960
+Em algumas empresas isso é proibitivo, é
+
+283
+00:10:33,200 --> 00:10:38,000
+quase que impossível,
+
+284
+00:10:34,960 --> 00:10:40,480
+porque o custo é muito alto e as
+
+285
+00:10:38,000 --> 00:10:42,560
+empresas dependem muito de certos
+
+286
+00:10:40,480 --> 00:10:45,400
+profissionais. Existem profissionais que
+
+287
+00:10:42,560 --> 00:10:47,240
+dominam muito o processo, dominam muito
+
+288
+00:10:45,400 --> 00:10:48,640
+um determinado,
+
+289
+00:10:47,240 --> 00:10:51,000
+tem muita experiência com determinado
+
+290
+00:10:48,640 --> 00:10:53,520
+departamento, como fazer as coisas
+
+291
+00:10:51,000 --> 00:10:56,440
+acontecerem e a empresa simplesmente não
+
+292
+00:10:53,520 --> 00:10:58,720
+pode prescindir desse tipo de pessoa por
+
+293
+00:10:56,440 --> 00:11:00,480
+tempo integral. Integral. Elas precisam
+
+294
+00:10:58,720 --> 00:11:02,040
+desses profissionais, elas têm um custo
+
+295
+00:11:00,480 --> 00:11:04,360
+muito alto para a empresa e são muito
+
+296
+00:11:02,040 --> 00:11:05,960
+importantes para ela. Então muitas vezes
+
+297
+00:11:04,360 --> 00:11:09,000
+profissionais eles são quase que
+
+298
+00:11:05,960 --> 00:11:11,160
+insubstituíveis, a empresa precisa deles
+
+299
+00:11:09,000 --> 00:11:14,160
+e não pode dispensar eles para trabalhar
+
+300
+00:11:11,160 --> 00:11:16,000
+24 horas, tempo integral com a equipe de
+
+301
+00:11:14,160 --> 00:11:18,320
+desenvolvimento, simplesmente é
+
+302
+00:11:16,000 --> 00:11:21,120
+inviável. Então esse princípio às vezes
+
+303
+00:11:18,320 --> 00:11:23,320
+não pode realmente ser cumprido.
+
+304
+00:11:21,120 --> 00:11:25,240
+Um outro princípio, um outro problema,
+
+305
+00:11:23,320 --> 00:11:27,440
+membros da equipe podem não possuir o
+
+306
+00:11:25,240 --> 00:11:30,360
+perfil adequado
+
+307
+00:11:27,440 --> 00:11:33,360
+para o tipo de envolvimento que
+
+308
+00:11:30,360 --> 00:11:36,040
+processos ágeis exigem. Processos ágeis
+
+309
+00:11:33,360 --> 00:11:37,680
+prescrevem uma integração em equipe
+
+310
+00:11:36,040 --> 00:11:40,000
+muito alta.
+
+311
+00:11:37,680 --> 00:11:42,320
+E alguns perfis, alguns profissionais
+
+312
+00:11:40,000 --> 00:11:43,960
+não tem perfil para isso. Então,
+
+313
+00:11:42,320 --> 00:11:46,800
+simplesmente alguns profissionais podem
+
+314
+00:11:43,960 --> 00:11:49,960
+não conseguir se adaptar a esse tipo de
+
+315
+00:11:46,800 --> 00:11:51,320
+integração em equipe.
+
+316
+00:11:49,960 --> 00:11:53,200
+Mudanças
+
+317
+00:11:51,320 --> 00:11:56,160
+podem não ser bem-vindas. Esse é o
+
+318
+00:11:53,200 --> 00:11:58,600
+terceiro problema. Os métodos ágeis,
+
+319
+00:11:56,160 --> 00:12:00,400
+eles preconizam que mudanças são
+
+320
+00:11:58,600 --> 00:12:02,080
+bem-vindas.
+
+321
+00:12:00,400 --> 00:12:03,840
+Acontece que,
+
+322
+00:12:02,080 --> 00:12:05,720
+na minha experiência, mudanças não são
+
+323
+00:12:03,840 --> 00:12:08,320
+bem-vindas, na maioria das vezes.
+
+324
+00:12:05,720 --> 00:12:11,560
+Mudanças sempre causam impacto, mudanças
+
+325
+00:12:08,320 --> 00:12:14,720
+sempre causam problemas. Elas são, elas
+
+326
+00:12:11,560 --> 00:12:16,760
+são bem-vindas no sentido que elas vão
+
+327
+00:12:14,720 --> 00:12:18,280
+ajudar a desenvolver um software que
+
+328
+00:12:16,760 --> 00:12:20,440
+realmente atenda as necessidades do
+
+329
+00:12:18,280 --> 00:12:25,240
+cliente. E nesse ponto é correto, elas
+
+330
+00:12:20,440 --> 00:12:27,960
+devem ser, ah, aceitas, mas é,
+
+331
+00:12:25,240 --> 00:12:31,360
+bem-vindas muitas vezes elas não são,
+
+332
+00:12:27,960 --> 00:12:33,400
+porque dependendo da mudança que essas,
+
+333
+00:12:31,360 --> 00:12:36,280
+esse, ah, esse requisito sofre, o
+
+334
+00:12:33,400 --> 00:12:38,920
+impacto no, no custo do projeto pode ser
+
+335
+00:12:36,280 --> 00:12:41,440
+muito alto.
+
+336
+00:12:38,920 --> 00:12:43,040
+Então, principalmente se essas mudanças
+
+337
+00:12:41,440 --> 00:12:45,440
+afetam a arquitetura.
+
+338
+00:12:43,040 --> 00:12:46,720
+Se a arquitetura for afetada, às vezes o
+
+339
+00:12:45,440 --> 00:12:49,120
+projeto tem que
+
+340
+00:12:46,720 --> 00:12:51,120
+ser quase que começado de novo.
+
+341
+00:12:49,120 --> 00:12:52,680
+Então o custo pode ser muito grande.
+
+342
+00:12:51,120 --> 00:12:55,520
+Qual é a alternativa para esse tipo de
+
+343
+00:12:52,680 --> 00:12:57,760
+situação? É priorização de requisitos,
+
+344
+00:12:55,520 --> 00:13:00,040
+como já falei, é bom utilizar técnicas
+
+345
+00:12:57,760 --> 00:13:01,360
+de priorização como a Moscow para
+
+346
+00:13:00,040 --> 00:13:04,480
+identificar quais são os requisitos
+
+347
+00:13:01,360 --> 00:13:06,040
+essenciais, que sem eles o software não
+
+348
+00:13:04,480 --> 00:13:07,560
+é válido para o cliente, os requisitos
+
+349
+00:13:06,040 --> 00:13:10,440
+desejáveis, que seria muito bom que o
+
+350
+00:13:07,560 --> 00:13:12,040
+software suportasse, mas que em uma, em
+
+351
+00:13:10,440 --> 00:13:13,680
+último caso, pode ser deixado para uma
+
+352
+00:13:12,040 --> 00:13:15,400
+segunda versão, e os requisitos
+
+353
+00:13:13,680 --> 00:13:18,000
+opcionais que
+
+354
+00:13:15,400 --> 00:13:19,640
+são opcionais, que acrescentam, mas
+
+355
+00:13:18,000 --> 00:13:21,440
+acrescentam pouco e se, são, serão
+
+356
+00:13:19,640 --> 00:13:23,560
+desenvolvidos só se sobrar tempo. E mais
+
+357
+00:13:21,440 --> 00:13:25,720
+importante, os requisitos que não serão
+
+358
+00:13:23,560 --> 00:13:28,240
+desenvolvidos. É importante identificar
+
+359
+00:13:25,720 --> 00:13:30,240
+os requisitos que estão fora do escopo e
+
+360
+00:13:28,240 --> 00:13:32,960
+já avisar o cliente que eles não serão
+
+361
+00:13:30,240 --> 00:13:34,760
+desenvolvidos e então não não deixando
+
+362
+00:13:32,960 --> 00:13:36,280
+ele ter falsas expectativas.
+
+363
+00:13:34,760 --> 00:13:37,800
+Simplesmente dizer para ele: "Esse
+
+364
+00:13:36,280 --> 00:13:39,960
+requisito está fora do escopo desse
+
+365
+00:13:37,800 --> 00:13:42,800
+projeto, faz parte de um outro software,
+
+366
+00:13:39,960 --> 00:13:44,000
+não será desenvolvido nesse momento".
+
+367
+00:13:42,800 --> 00:13:45,920
+Então,
+
+368
+00:13:44,000 --> 00:13:48,360
+em situações em que há mudanças muito
+
+369
+00:13:45,920 --> 00:13:49,640
+radicais, é necessário negociar com o
+
+370
+00:13:48,360 --> 00:13:51,560
+cliente
+
+371
+00:13:49,640 --> 00:13:53,800
+e explicar: "Olha,
+
+372
+00:13:51,560 --> 00:13:55,640
+essas mudanças serão adaptadas, mas isso
+
+373
+00:13:53,800 --> 00:13:58,160
+vai causar um impacto muito forte no
+
+374
+00:13:55,640 --> 00:14:00,040
+nosso projeto. Então, requisitos outros
+
+375
+00:13:58,160 --> 00:14:01,640
+requisitos terão que ser sacrificados.
+
+376
+00:14:00,040 --> 00:14:03,440
+Aqui nós temos a lista dos requisitos
+
+377
+00:14:01,640 --> 00:14:05,360
+que podem ser sacrificados, deixados
+
+378
+00:14:03,440 --> 00:14:07,320
+para uma segunda versão e nós podemos
+
+379
+00:14:05,360 --> 00:14:09,880
+manter os requisitos essenciais, por
+
+380
+00:14:07,320 --> 00:14:12,400
+exemplo. Os requisitos que ao serem
+
+381
+00:14:09,880 --> 00:14:14,520
+desenvolvidos entregam o mínimo produto
+
+382
+00:14:12,400 --> 00:14:16,560
+viável para o cliente".
+
+383
+00:14:14,520 --> 00:14:19,200
+É importante saber negociar nessas
+
+384
+00:14:16,560 --> 00:14:19,200
+situações.
+
+385
+00:14:19,480 --> 00:14:23,800
+Priorizar mudanças muitas vezes não é
+
+386
+00:14:21,520 --> 00:14:26,120
+uma tarefa fácil, é um outro problema.
+
+387
+00:14:23,800 --> 00:14:27,640
+Bom, as mudanças ocorrerão, isso é uma
+
+388
+00:14:26,120 --> 00:14:30,920
+realidade,
+
+389
+00:14:27,640 --> 00:14:33,360
+mas acontece que em sistemas
+
+390
+00:14:30,920 --> 00:14:35,120
+grandes, eu posso ter muitas partes
+
+391
+00:14:33,360 --> 00:14:38,160
+interessadas e essas partes interessadas
+
+392
+00:14:35,120 --> 00:14:40,680
+podem ter interesses diferentes.
+
+393
+00:14:38,160 --> 00:14:43,240
+Então, elas podem querer ser atendidas
+
+394
+00:14:40,680 --> 00:14:45,800
+primeiro e isso pode gerar conflitos que
+
+395
+00:14:43,240 --> 00:14:47,760
+não são bem fáceis de resolver.
+
+396
+00:14:45,800 --> 00:14:50,960
+Existem pessoas que não são
+
+397
+00:14:47,760 --> 00:14:53,960
+suficientemente maduras para ceder ou
+
+398
+00:14:50,960 --> 00:14:56,240
+para negociar. Isso não é tão fácil.
+
+399
+00:14:53,960 --> 00:14:57,880
+Então, priorizar as mudanças pode ser
+
+400
+00:14:56,240 --> 00:15:00,880
+problemático.
+
+401
+00:14:57,880 --> 00:15:04,520
+Ah, algumas partes interessadas podem
+
+402
+00:15:00,880 --> 00:15:06,120
+não gostar de serem ah deixadas para um
+
+403
+00:15:04,520 --> 00:15:08,440
+segundo plano
+
+404
+00:15:06,120 --> 00:15:10,160
+em relação a outras, por exemplo. Então,
+
+405
+00:15:08,440 --> 00:15:12,800
+aqui tem um fator humano bastante
+
+406
+00:15:10,160 --> 00:15:14,400
+difícil de resolver. Existem técnicas de
+
+407
+00:15:12,800 --> 00:15:17,080
+negociação
+
+408
+00:15:14,400 --> 00:15:19,160
+que podem ser aplicadas, mas negociação
+
+409
+00:15:17,080 --> 00:15:22,000
+com partes interessadas às vezes não são
+
+410
+00:15:19,160 --> 00:15:24,480
+difíceis, principalmente quando ah as
+
+411
+00:15:22,000 --> 00:15:27,240
+pessoas têm egos bem alimentados, o que
+
+412
+00:15:24,480 --> 00:15:27,240
+às vezes é comum.
+
+413
+00:15:27,560 --> 00:15:32,120
+Quinto problema: manter a simplicidade
+
+414
+00:15:29,640 --> 00:15:33,520
+do código não é fácil. Para manter a
+
+415
+00:15:32,120 --> 00:15:35,200
+simplicidade do código, eu tenho que
+
+416
+00:15:33,520 --> 00:15:36,320
+aplicar boas práticas de engenharia de
+
+417
+00:15:35,200 --> 00:15:38,080
+software, boas práticas de
+
+418
+00:15:36,320 --> 00:15:41,000
+desenvolvimento, seguir padrões de
+
+419
+00:15:38,080 --> 00:15:43,720
+codificação, tentar evitar maus cheiros,
+
+420
+00:15:41,000 --> 00:15:46,640
+trabalhar com inspeções e estar
+
+421
+00:15:43,720 --> 00:15:51,040
+constantemente refatorando o código.
+
+422
+00:15:46,640 --> 00:15:52,880
+E isso é é vantajoso a longo prazo,
+
+423
+00:15:51,040 --> 00:15:54,280
+principalmente com relação à manutenção,
+
+424
+00:15:52,880 --> 00:15:55,480
+quando os requisitos precisarem ser
+
+425
+00:15:54,280 --> 00:15:57,200
+alterados.
+
+426
+00:15:55,480 --> 00:15:58,960
+Agora, o problema é o cronograma e a
+
+427
+00:15:57,200 --> 00:16:00,960
+pressão do cliente. Às vezes, quando o
+
+428
+00:15:58,960 --> 00:16:03,280
+cronograma está curto e o cliente
+
+429
+00:16:00,960 --> 00:16:05,360
+pressiona muito, essa simplicidade pode
+
+430
+00:16:03,280 --> 00:16:08,320
+ser sacrificada em razão da entrega
+
+431
+00:16:05,360 --> 00:16:10,200
+rápida de código.
+
+432
+00:16:08,320 --> 00:16:13,080
+Organizações com processos rígidos e bem
+
+433
+00:16:10,200 --> 00:16:15,520
+definidos. É um mais um problema.
+
+434
+00:16:13,080 --> 00:16:18,600
+Ah, algumas organizações existem há
+
+435
+00:16:15,520 --> 00:16:20,880
+vários anos e passaram muito tempo ah se
+
+436
+00:16:18,600 --> 00:16:23,600
+dedicando a definir processos
+
+437
+00:16:20,880 --> 00:16:25,520
+prescritivos com passos bem definidos e
+
+438
+00:16:23,600 --> 00:16:28,440
+treinando seus funcionários para isso.
+
+439
+00:16:25,520 --> 00:16:30,560
+Então, adotar um processo ágil nesse
+
+440
+00:16:28,440 --> 00:16:32,560
+ambiente pode encontrar uma forte
+
+441
+00:16:30,560 --> 00:16:34,839
+resistência dos funcionários mais
+
+442
+00:16:32,560 --> 00:16:36,960
+antigos.
+
+443
+00:16:34,839 --> 00:16:38,640
+Contratos de desenvolvimento. Esse é o
+
+444
+00:16:36,960 --> 00:16:40,200
+sétimo problema. Às vezes, eles podem
+
+445
+00:16:38,640 --> 00:16:42,880
+ser problemáticos.
+
+446
+00:16:40,200 --> 00:16:44,920
+Antigamente ou com relação a outros
+
+447
+00:16:42,880 --> 00:16:47,160
+tipos de processo, o documento de
+
+448
+00:16:44,920 --> 00:16:50,560
+especificação de requisitos estabelecia
+
+449
+00:16:47,160 --> 00:16:52,400
+a base para o a criação de um contrato
+
+450
+00:16:50,560 --> 00:16:55,400
+de desenvolvimento.
+
+451
+00:16:52,400 --> 00:16:57,720
+Ah, agora, num processo que é interativo
+
+452
+00:16:55,400 --> 00:16:59,760
+e incremental, em que os requisitos vão
+
+453
+00:16:57,720 --> 00:17:02,440
+sendo entregues entregues em ciclos e
+
+454
+00:16:59,760 --> 00:17:04,199
+podem sofrer muitas mudanças ao longo do
+
+455
+00:17:02,440 --> 00:17:06,160
+processo de desenvolvimento e outros
+
+456
+00:17:04,199 --> 00:17:08,000
+requisitos podem surgir,
+
+457
+00:17:06,160 --> 00:17:11,240
+esses contratos, eles ficam um pouco
+
+458
+00:17:08,000 --> 00:17:13,959
+mais difíceis de serem eh escritos.
+
+459
+00:17:11,240 --> 00:17:15,920
+Então, alguns contratos passam a
+
+460
+00:17:13,959 --> 00:17:17,720
+estabelecer o tempo necessário para
+
+461
+00:17:15,920 --> 00:17:19,439
+desenvolver o software, só que nem
+
+462
+00:17:17,720 --> 00:17:22,040
+sempre isso é fácil.
+
+463
+00:17:19,439 --> 00:17:24,040
+Ah, estimar o tempo de desenvolvimento é
+
+464
+00:17:22,040 --> 00:17:26,319
+bastante complexo. Existem técnicas para
+
+465
+00:17:24,040 --> 00:17:28,680
+isso, mas é sempre uma estimação. Às
+
+466
+00:17:26,319 --> 00:17:30,680
+vezes existe uma uma uma, aliás, uma
+
+467
+00:17:28,680 --> 00:17:33,240
+estimativa, desculpe. Às vezes existe
+
+468
+00:17:30,680 --> 00:17:35,000
+uma complexidade maior nos requisitos
+
+469
+00:17:33,240 --> 00:17:37,160
+que não foi prevista e às vezes
+
+470
+00:17:35,000 --> 00:17:39,480
+requisitos sofrem muitas mudanças. Então
+
+471
+00:17:37,160 --> 00:17:42,080
+o tempo de desenvolvimento é
+
+472
+00:17:39,480 --> 00:17:43,520
+extrapolado, o cronograma é extrapolado.
+
+473
+00:17:42,080 --> 00:17:45,600
+Então
+
+474
+00:17:43,520 --> 00:17:47,720
+aí é necessário uma negociação com o
+
+475
+00:17:45,600 --> 00:17:49,320
+cliente que nem sempre é fácil. Às vezes
+
+476
+00:17:47,720 --> 00:17:51,360
+o cliente não está disposto a pagar a
+
+477
+00:17:49,320 --> 00:17:54,200
+mais do que estava estabelecido porque
+
+478
+00:17:51,360 --> 00:17:56,600
+houve atraso no cronograma. Então de
+
+479
+00:17:54,200 --> 00:17:58,920
+novo é importante a priorização dos
+
+480
+00:17:56,600 --> 00:18:02,400
+requisitos e negociar quais requisitos
+
+481
+00:17:58,920 --> 00:18:02,400
+deixarão de ser desenvolvidos.
+
+482
+00:18:02,440 --> 00:18:05,880
+Continuidade da equipe e documentação.
+
+483
+00:18:04,320 --> 00:18:08,320
+Bom, os processos ágeis não é que eles
+
+484
+00:18:05,880 --> 00:18:10,080
+sejam contra a documentação. Eles apenas
+
+485
+00:18:08,320 --> 00:18:12,160
+não gostam de documentação burocrática,
+
+486
+00:18:10,080 --> 00:18:13,880
+documentação que eles consideram inútil.
+
+487
+00:18:12,160 --> 00:18:16,120
+Eles, ah, acham documentar que a
+
+488
+00:18:13,880 --> 00:18:17,960
+documentação ela só é importante se ela
+
+489
+00:18:16,120 --> 00:18:19,880
+ajudar a compreender o problema ou
+
+490
+00:18:17,960 --> 00:18:22,000
+ajudar a solucionar o problema.
+
+491
+00:18:19,880 --> 00:18:24,320
+E muitos processos ágeis afirmam que a
+
+492
+00:18:22,000 --> 00:18:26,600
+equipe deve ser capaz de compreender
+
+493
+00:18:24,320 --> 00:18:28,480
+alguns aspectos do software sem precisar
+
+494
+00:18:26,600 --> 00:18:29,400
+consultar documentação.
+
+495
+00:18:28,480 --> 00:18:32,080
+Porém,
+
+496
+00:18:29,400 --> 00:18:33,960
+se acontece da equipe sofrer mudanças,
+
+497
+00:18:32,080 --> 00:18:36,600
+que parte dos membros da equipe saírem
+
+498
+00:18:33,960 --> 00:18:38,520
+da, saírem, serem transferidos para
+
+499
+00:18:36,600 --> 00:18:40,640
+outros, para outros projetos ou
+
+500
+00:18:38,520 --> 00:18:43,320
+simplesmente pedirem demissão,
+
+501
+00:18:40,640 --> 00:18:46,040
+então muito do conhecimento inerente,
+
+502
+00:18:43,320 --> 00:18:49,000
+conhecimento implícito que já havia sido
+
+503
+00:18:46,040 --> 00:18:50,720
+produzido entre a equipe, ele é perdido.
+
+504
+00:18:49,000 --> 00:18:53,400
+E quando novas pessoas forem
+
+505
+00:18:50,720 --> 00:18:55,680
+contratadas, forem inseridas na equipe,
+
+506
+00:18:53,400 --> 00:18:57,720
+elas precisam de documentação para que
+
+507
+00:18:55,680 --> 00:18:59,280
+possam se inteirar do que já foi feito,
+
+508
+00:18:57,720 --> 00:19:01,920
+dos objetivos do software, esse tipo de
+
+509
+00:18:59,280 --> 00:19:04,920
+coisa. Então às vezes é necessário
+
+510
+00:19:01,920 --> 00:19:07,000
+produzir documentação.
+
+511
+00:19:04,920 --> 00:19:08,080
+E então nós terminamos essa breve
+
+512
+00:19:07,000 --> 00:19:09,840
+introdução aos processos de
+
+513
+00:19:08,080 --> 00:19:12,680
+desenvolvimento ágil,
+
+514
+00:19:09,840 --> 00:19:14,920
+ágeis, aliás. Eu agradeço a atenção de
+
+515
+00:19:12,680 --> 00:19:16,920
+vocês. Eu espero que esse conteúdo tenha
+
+516
+00:19:14,920 --> 00:19:18,880
+sido tenha sido útil.
+
+517
+00:19:16,920 --> 00:19:21,200
+Ah, se vocês gostaram desse conteúdo, eu
+
+518
+00:19:18,880 --> 00:19:22,800
+peço que vocês curtam esse vídeo,
+
+519
+00:19:21,200 --> 00:19:24,400
+que compartilhem com quem possa ter
+
+520
+00:19:22,800 --> 00:19:25,840
+interesse nele.
+
+521
+00:19:24,400 --> 00:19:30,280
+E se não se inscreveram ainda, eu peço
+
+522
+00:19:25,840 --> 00:19:30,280
+que se inscrevam. Obrigado pela atenção.
+

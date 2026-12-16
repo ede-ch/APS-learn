@@ -1,0 +1,1276 @@
+1
+00:00:01,000 --> 00:00:05,279
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,919 --> 00:00:07,040
+de software com ênfase uml eu sou o
+
+3
+00:00:05,279 --> 00:00:08,679
+professor Janes Guedes e eu já atuo na
+
+4
+00:00:07,040 --> 00:00:10,639
+área de modelagem de software há vários
+
+5
+00:00:08,679 --> 00:00:12,040
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,639 --> 00:00:13,719
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,040 --> 00:00:15,080
+diversas palestras e cursos técnicos so
+
+8
+00:00:13,719 --> 00:00:19,119
+modelagem de software utilizando a
+
+9
+00:00:15,080 --> 00:00:21,439
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:19,119 --> 00:00:24,400
+continuidade ao tema sobre elicitação de
+
+11
+00:00:21,439 --> 00:00:27,400
+requisitos dessa vez enfocando a técnica
+
+12
+00:00:24,400 --> 00:00:30,679
+de questionários Então vamos iniciar o
+
+13
+00:00:27,400 --> 00:00:30,679
+nosso conteúdo
+
+14
+00:00:32,920 --> 00:00:38,360
+bom fazendo uma breve revisão elicitação
+
+15
+00:00:36,200 --> 00:00:40,719
+de requisitos é a primeira etapa da
+
+16
+00:00:38,360 --> 00:00:42,760
+engenharia de requisitos a engenharia de
+
+17
+00:00:40,719 --> 00:00:44,320
+requisitos é na minha opinião a fase
+
+18
+00:00:42,760 --> 00:00:48,120
+mais importante da engenharia de
+
+19
+00:00:44,320 --> 00:00:50,399
+software ã porque ela identifica o
+
+20
+00:00:48,120 --> 00:00:53,640
+problema ela identifica o que precisa
+
+21
+00:00:50,399 --> 00:00:56,680
+ser feito não adianta eh nós fazemos um
+
+22
+00:00:53,640 --> 00:00:59,160
+projeto e uma codificação muito boa de
+
+23
+00:00:56,680 --> 00:01:00,680
+um software se as necessidades do
+
+24
+00:00:59,160 --> 00:01:02,719
+software não foram identificados
+
+25
+00:01:00,680 --> 00:01:05,239
+corretamente bom a engenharia de
+
+26
+00:01:02,719 --> 00:01:07,280
+requisitos ela se divide em quatro fases
+
+27
+00:01:05,239 --> 00:01:09,240
+principais que é a elicitação de
+
+28
+00:01:07,280 --> 00:01:10,840
+requisitos A análise de requisitos
+
+29
+00:01:09,240 --> 00:01:13,240
+especificação de requisitos e validação
+
+30
+00:01:10,840 --> 00:01:15,720
+de requisitos a licitação de requisitos
+
+31
+00:01:13,240 --> 00:01:18,560
+basicamente ela tenta descobrir os
+
+32
+00:01:15,720 --> 00:01:21,520
+requisitos E para isso existem diversas
+
+33
+00:01:18,560 --> 00:01:24,320
+técnicas de licitação hoje como eu falei
+
+34
+00:01:21,520 --> 00:01:27,119
+nós vamos trabalhar nós vamos enfocar
+
+35
+00:01:24,320 --> 00:01:30,600
+nós vamos estudar a técnica de
+
+36
+00:01:27,119 --> 00:01:33,240
+questionários Então vamos iniciar
+
+37
+00:01:30,600 --> 00:01:35,159
+bom a técnica questionários na aula
+
+38
+00:01:33,240 --> 00:01:37,200
+passada nós falamos sobre a técnica de
+
+39
+00:01:35,159 --> 00:01:39,079
+entrevistas na verdade a técnica de
+
+40
+00:01:37,200 --> 00:01:43,000
+entrevistas e a técnica questionários
+
+41
+00:01:39,079 --> 00:01:47,560
+podem ser utilizadas em conjunto a
+
+42
+00:01:43,000 --> 00:01:49,799
+técnica de questionários é quase ou tão
+
+43
+00:01:47,560 --> 00:01:51,439
+antiga quanto a técnica
+
+44
+00:01:49,799 --> 00:01:54,240
+de
+
+45
+00:01:51,439 --> 00:01:57,840
+entrevistas e é uma técnica
+
+46
+00:01:54,240 --> 00:02:00,560
+relativamente simples de aplicar
+
+47
+00:01:57,840 --> 00:02:02,880
+basicamente a técnica de questionários
+
+48
+00:02:00,560 --> 00:02:04,439
+obviamente se inicia pela pelo
+
+49
+00:02:02,880 --> 00:02:07,960
+desenvolvimento pela criação de
+
+50
+00:02:04,439 --> 00:02:08,920
+questionários criar um questionário em
+
+51
+00:02:07,960 --> 00:02:12,360
+Essência
+
+52
+00:02:08,920 --> 00:02:15,760
+eh produzir um conjunto de questões
+
+53
+00:02:12,360 --> 00:02:20,680
+essas questões elas podem ser abertas ou
+
+54
+00:02:15,760 --> 00:02:23,560
+fechadas abertas Ah o respondente ele
+
+55
+00:02:20,680 --> 00:02:25,640
+tem uma maior flexibilidade mai uma
+
+56
+00:02:23,560 --> 00:02:30,200
+maior liberdade
+
+57
+00:02:25,640 --> 00:02:32,720
+de responder de desenvolver uma ideia
+
+58
+00:02:30,200 --> 00:02:35,640
+as fechadas elas são como nome já diz
+
+59
+00:02:32,720 --> 00:02:38,560
+elas são mais fechadas ela tem um
+
+60
+00:02:35,640 --> 00:02:41,800
+conjunto de respostas
+
+61
+00:02:38,560 --> 00:02:43,680
+limitadas bom esse conjunto de questões
+
+62
+00:02:41,800 --> 00:02:45,879
+precisam ser respondidas pelas partes
+
+63
+00:02:43,680 --> 00:02:49,200
+interessadas Relembrando que parte
+
+64
+00:02:45,879 --> 00:02:51,159
+interessada é qualquer pessoa que tem
+
+65
+00:02:49,200 --> 00:02:55,560
+interesse no desenvolvimento do software
+
+66
+00:02:51,159 --> 00:02:59,040
+ou que vá ser afetado por ele bom o a
+
+67
+00:02:55,560 --> 00:03:00,959
+técnica de questionário é uma técnica
+
+68
+00:02:59,040 --> 00:03:05,280
+simples de citação
+
+69
+00:03:00,959 --> 00:03:07,799
+eh em geral ela não costuma de despender
+
+70
+00:03:05,280 --> 00:03:10,920
+muito tempo para ser respondida e o
+
+71
+00:03:07,799 --> 00:03:14,159
+custo de aplicação é razoavelmente
+
+72
+00:03:10,920 --> 00:03:16,360
+barato ela é uma forma eficiente e
+
+73
+00:03:14,159 --> 00:03:19,440
+rápida de reunir informações das
+
+74
+00:03:16,360 --> 00:03:19,440
+diversas partes
+
+75
+00:03:19,920 --> 00:03:24,840
+interessadas bom os questionários eles
+
+76
+00:03:22,920 --> 00:03:27,920
+podem ser físicos ou eletrônicos
+
+77
+00:03:24,840 --> 00:03:30,480
+questionários físicos em geral São H
+
+78
+00:03:27,920 --> 00:03:32,959
+respondidos em papel em for de papel
+
+79
+00:03:30,480 --> 00:03:37,080
+físicas já os questionários eletrônicos
+
+80
+00:03:32,959 --> 00:03:38,840
+São ã eles podem ser preenchidos via web
+
+81
+00:03:37,080 --> 00:03:40,360
+são preenchidos via computador e pode
+
+82
+00:03:38,840 --> 00:03:42,920
+ser preenchidos via web
+
+83
+00:03:40,360 --> 00:03:45,959
+Ah no momento que eles são preenchidos
+
+84
+00:03:42,920 --> 00:03:47,560
+via web em geral eles podem atingir de
+
+85
+00:03:45,959 --> 00:03:49,040
+uma maneira um pouco mais fácil um
+
+86
+00:03:47,560 --> 00:03:50,560
+público que esteja disperso
+
+87
+00:03:49,040 --> 00:03:53,480
+geograficamente
+
+88
+00:03:50,560 --> 00:03:55,920
+ah os questionários eles costumam
+
+89
+00:03:53,480 --> 00:03:57,799
+permitir manter o Anonimato de Quem
+
+90
+00:03:55,920 --> 00:04:00,280
+elaborou os questionários de quem está
+
+91
+00:03:57,799 --> 00:04:02,200
+interessado nos seus resultados
+
+92
+00:04:00,280 --> 00:04:04,799
+Principalmente quando se trata de
+
+93
+00:04:02,200 --> 00:04:04,799
+questionários
+
+94
+00:04:05,879 --> 00:04:11,720
+eletrônicos vantagens dos questionários
+
+95
+00:04:08,400 --> 00:04:15,799
+ou vantagens da técnica de questionários
+
+96
+00:04:11,720 --> 00:04:16,919
+ã em geral não costumam gerar confrontos
+
+97
+00:04:15,799 --> 00:04:20,280
+com membros da
+
+98
+00:04:16,919 --> 00:04:23,840
+equipe podem ser preenchidos de acordo
+
+99
+00:04:20,280 --> 00:04:25,800
+com o tempo que o respondente tiver
+
+100
+00:04:23,840 --> 00:04:28,320
+disponível
+
+101
+00:04:25,800 --> 00:04:31,080
+ah evitam erros de registro
+
+102
+00:04:28,320 --> 00:04:34,400
+Principalmente quando se trata de eh
+
+103
+00:04:31,080 --> 00:04:37,800
+questões fechadas e costumam reduzir o
+
+104
+00:04:34,400 --> 00:04:41,680
+viés que é um problema das entrevistas
+
+105
+00:04:37,800 --> 00:04:43,479
+se o entrevistador eh tiver pouca
+
+106
+00:04:41,680 --> 00:04:45,759
+experiência então questionários Já
+
+107
+00:04:43,479 --> 00:04:48,039
+ajudam a reduzir os viés como eu já
+
+108
+00:04:45,759 --> 00:04:50,680
+falei questionários podem ser utilizado
+
+109
+00:04:48,039 --> 00:04:53,000
+juntamente com a técnica de
+
+110
+00:04:50,680 --> 00:04:54,720
+entrevistas B vamos falar um pouquinho
+
+111
+00:04:53,000 --> 00:04:57,400
+sobre os tipos de perguntas que pode ter
+
+112
+00:04:54,720 --> 00:05:00,720
+um questionário as perguntas
+
+113
+00:04:57,400 --> 00:05:03,080
+eh quando fechadas elas podem ser de
+
+114
+00:05:00,720 --> 00:05:05,600
+escolha única ou de múltipla escolha nós
+
+115
+00:05:03,080 --> 00:05:07,800
+iremos ver exemplos disso um
+
+116
+00:05:05,600 --> 00:05:09,800
+questionário ele também pode possuir
+
+117
+00:05:07,800 --> 00:05:13,160
+perguntas abertas
+
+118
+00:05:09,800 --> 00:05:15,440
+eh no entanto em geral se recomenda que
+
+119
+00:05:13,160 --> 00:05:17,960
+se evite utilizar muitas perguntas
+
+120
+00:05:15,440 --> 00:05:20,160
+abertas porque primeiro elas são
+
+121
+00:05:17,960 --> 00:05:23,800
+difíceis de tabular São difíceis de
+
+122
+00:05:20,160 --> 00:05:26,639
+produzir dados quantitativos e elas
+
+123
+00:05:23,800 --> 00:05:28,720
+demandam mais tempo para
+
+124
+00:05:26,639 --> 00:05:30,360
+análise enquanto que as questões
+
+125
+00:05:28,720 --> 00:05:35,039
+fechadas elas são mais rápidas de
+
+126
+00:05:30,360 --> 00:05:37,919
+analisar e quantificar bom ah também
+
+127
+00:05:35,039 --> 00:05:40,039
+deve-se deve-se evitar usar questões
+
+128
+00:05:37,919 --> 00:05:44,400
+aplicar questões que sejam vagas ou
+
+129
+00:05:40,039 --> 00:05:46,520
+ambíguas ambíguo significa que a questão
+
+130
+00:05:44,400 --> 00:05:49,639
+ela pode ser interpretada de mais uma
+
+131
+00:05:46,520 --> 00:05:50,600
+maneira e vaga significa que a questão
+
+132
+00:05:49,639 --> 00:05:53,800
+não está
+
+133
+00:05:50,600 --> 00:05:56,840
+Ã Não está sendo muito direta ela tá
+
+134
+00:05:53,800 --> 00:05:58,759
+difícil de entender também se recomenda
+
+135
+00:05:56,840 --> 00:06:00,240
+evitar questões subdivididas em
+
+136
+00:05:58,759 --> 00:06:03,880
+múltiplas perguntas
+
+137
+00:06:00,240 --> 00:06:07,319
+porque isso cansa o entrevistado
+
+138
+00:06:03,880 --> 00:06:10,599
+e pode fazer com que ele
+
+139
+00:06:07,319 --> 00:06:12,639
+caia no primeiro na primeiro na primeira
+
+140
+00:06:10,599 --> 00:06:15,919
+situação ele cai em ambiguidade ou não
+
+141
+00:06:12,639 --> 00:06:18,160
+saiba como responder e também deve-se
+
+142
+00:06:15,919 --> 00:06:20,280
+evitar utilizar questões escritas de
+
+143
+00:06:18,160 --> 00:06:23,400
+forma negativa porque isso causa uma má
+
+144
+00:06:20,280 --> 00:06:25,560
+impressão no no
+
+145
+00:06:23,400 --> 00:06:28,680
+entrevistado
+
+146
+00:06:25,560 --> 00:06:30,800
+bom já com relação às perguntas abertas
+
+147
+00:06:28,680 --> 00:06:34,160
+que são basicamente de perguntas em que
+
+148
+00:06:30,800 --> 00:06:37,440
+o entrevistado escreve sobre elas
+
+149
+00:06:34,160 --> 00:06:41,400
+responde de forma livre eh em um espaço
+
+150
+00:06:37,440 --> 00:06:43,479
+de texto ilimitado elas são úteis quando
+
+151
+00:06:41,400 --> 00:06:46,599
+não se tem Claro a quantidade de
+
+152
+00:06:43,479 --> 00:06:49,759
+respostas possíveis para uma determinada
+
+153
+00:06:46,599 --> 00:06:52,440
+questão e ele tem a vantagem que esse
+
+154
+00:06:49,759 --> 00:06:54,639
+tipo de questão elas fornecem as
+
+155
+00:06:52,440 --> 00:06:56,639
+respostas delas fornecem mais
+
+156
+00:06:54,639 --> 00:06:58,560
+detalhes porém como eu falei
+
+157
+00:06:56,639 --> 00:07:00,800
+anteriormente elas são mais difíceis de
+
+158
+00:06:58,560 --> 00:07:04,800
+quantificar mas difíceis de de tabular
+
+159
+00:07:00,800 --> 00:07:06,680
+mais difíceis de resumir e em algumas
+
+160
+00:07:04,800 --> 00:07:09,280
+situações é necessário aplicar técnicas
+
+161
+00:07:06,680 --> 00:07:09,280
+de análise de
+
+162
+00:07:10,160 --> 00:07:14,919
+conteúdo bom falando ainda de
+
+163
+00:07:13,039 --> 00:07:18,479
+questionários um bom questionário ele
+
+164
+00:07:14,919 --> 00:07:20,720
+precisa ser claro conciso e estruturado
+
+165
+00:07:18,479 --> 00:07:22,960
+de tal maneira que ele possa obter
+
+166
+00:07:20,720 --> 00:07:25,560
+requisitos corretos das partes
+
+167
+00:07:22,960 --> 00:07:28,599
+interessadas as questões elas precisam
+
+168
+00:07:25,560 --> 00:07:30,479
+focar no problema e elas não devem ser
+
+169
+00:07:28,599 --> 00:07:32,440
+redundantes
+
+170
+00:07:30,479 --> 00:07:35,759
+se elas começarem a se repetir isso vai
+
+171
+00:07:32,440 --> 00:07:42,360
+cansar o entrevistado e no final não vai
+
+172
+00:07:35,759 --> 00:07:42,360
+trazer um resultado eh válido para os
+
+173
+00:07:42,520 --> 00:07:47,680
+entrevistadores pontos negativos dos
+
+174
+00:07:44,599 --> 00:07:50,159
+questionários ah essa técnica possui
+
+175
+00:07:47,680 --> 00:07:53,080
+algumas deficiências ela em geral não
+
+176
+00:07:50,159 --> 00:07:56,720
+consegue investigar os tópicos
+
+177
+00:07:53,080 --> 00:07:58,960
+analisados de maneira muito profunda ela
+
+178
+00:07:56,720 --> 00:08:01,240
+está limitada às respostas do
+
+179
+00:07:58,960 --> 00:08:03,199
+questionários Principalmente quando se
+
+180
+00:08:01,240 --> 00:08:06,879
+utiliza perguntas fechadas
+
+181
+00:08:03,199 --> 00:08:10,639
+eh ela não consegue expandir esses
+
+182
+00:08:06,879 --> 00:08:12,479
+tópicos além das perguntas e também ela
+
+183
+00:08:10,639 --> 00:08:16,800
+não costuma gerar novas
+
+184
+00:08:12,479 --> 00:08:19,479
+ideias ela também não permite que os
+
+185
+00:08:16,800 --> 00:08:21,280
+entrevistados eles possam solicitar
+
+186
+00:08:19,479 --> 00:08:22,639
+explicações sobre as perguntas
+
+187
+00:08:21,280 --> 00:08:26,680
+Principalmente quando se trata de
+
+188
+00:08:22,639 --> 00:08:28,720
+questionários web e também ela pode
+
+189
+00:08:26,680 --> 00:08:32,360
+causar maus entendidos e esses maus
+
+190
+00:08:28,720 --> 00:08:32,360
+entendidos Ger não podem ser
+
+191
+00:08:32,599 --> 00:08:36,399
+esclarecidos Aqui nós temos um exemplo
+
+192
+00:08:34,800 --> 00:08:38,599
+bem simples de um questionário com
+
+193
+00:08:36,399 --> 00:08:40,719
+perguntas abertas para o sistema de
+
+194
+00:08:38,599 --> 00:08:43,880
+entregas mundiais então pequeno sistema
+
+195
+00:08:40,719 --> 00:08:47,200
+de exemplo sistema para uma empresa que
+
+196
+00:08:43,880 --> 00:08:49,920
+entrega encomendas pelo mundo então Aqui
+
+197
+00:08:47,200 --> 00:08:51,560
+nós temos duas perguntas qual é o
+
+198
+00:08:49,920 --> 00:08:55,200
+processo para que um cliente envie uma
+
+199
+00:08:51,560 --> 00:08:57,640
+encomenda então o o respondente vai
+
+200
+00:08:55,200 --> 00:08:59,800
+descrever esse processo nessas linhas
+
+201
+00:08:57,640 --> 00:09:01,200
+que estão disponíveis e as a segunda
+
+202
+00:08:59,800 --> 00:09:03,079
+pergunta é Qual o procedimento para
+
+203
+00:09:01,200 --> 00:09:05,600
+encaminhar uma encomenda Ao Seu Destino
+
+204
+00:09:03,079 --> 00:09:05,600
+Final
+
+205
+00:09:05,839 --> 00:09:11,240
+Ahã falando um pouquinho sobre perguntas
+
+206
+00:09:08,720 --> 00:09:14,720
+fechadas então com relação a perguntas
+
+207
+00:09:11,240 --> 00:09:16,839
+fechadas para cada pergunta eh haverá um
+
+208
+00:09:14,720 --> 00:09:20,240
+conjunto de respostas possíveis e o
+
+209
+00:09:16,839 --> 00:09:23,480
+respondente deverá escolher uma delas e
+
+210
+00:09:20,240 --> 00:09:27,760
+não são aceitas normalmente eh respostas
+
+211
+00:09:23,480 --> 00:09:30,839
+fora desse desse conjunto elas são mais
+
+212
+00:09:27,760 --> 00:09:34,040
+adequadas quando se sabe o conjunto de
+
+213
+00:09:30,839 --> 00:09:37,399
+respostas válidas ou possíveis mas é
+
+214
+00:09:34,040 --> 00:09:40,560
+necessário que o entrevistador saiba o
+
+215
+00:09:37,399 --> 00:09:42,959
+ou o avaliador saiba dar um peso para
+
+216
+00:09:40,560 --> 00:09:46,360
+cada resposta
+
+217
+00:09:42,959 --> 00:09:48,120
+ah a vantagem das perguntas fechadas é
+
+218
+00:09:46,360 --> 00:09:50,959
+que elas podem ser transformadas em
+
+219
+00:09:48,120 --> 00:09:53,040
+dados numéricos ou seja dados
+
+220
+00:09:50,959 --> 00:09:54,800
+quantitativos de maneira bem mais fácil
+
+221
+00:09:53,040 --> 00:09:57,399
+que as perguntas
+
+222
+00:09:54,800 --> 00:10:00,320
+abertas no entanto elas limitam um pouco
+
+223
+00:09:57,399 --> 00:10:02,040
+mais o entrevistado
+
+224
+00:10:00,320 --> 00:10:03,720
+Aqui nós temos exemplo simples de
+
+225
+00:10:02,040 --> 00:10:07,440
+questionário de perguntas fechadas
+
+226
+00:10:03,720 --> 00:10:09,920
+utilizando uma escala nominal Ou seja a
+
+227
+00:10:07,440 --> 00:10:13,600
+as respostas estão eh apresentadas de
+
+228
+00:10:09,920 --> 00:10:16,360
+forma eh mais descritiva Então a
+
+229
+00:10:13,600 --> 00:10:18,399
+primeira pergunta na sua opinião quais
+
+230
+00:10:16,360 --> 00:10:20,240
+tipos de itens não deveriam ser aceitos
+
+231
+00:10:18,399 --> 00:10:22,640
+para envio então Aqui nós temos alguma
+
+232
+00:10:20,240 --> 00:10:25,800
+opção algumas opções itens contendo
+
+233
+00:10:22,640 --> 00:10:28,560
+líquidos itens perecíveis itens frágeis
+
+234
+00:10:25,800 --> 00:10:30,279
+itens contendo elementos vivos itens
+
+235
+00:10:28,560 --> 00:10:31,959
+contendo sementes
+
+236
+00:10:30,279 --> 00:10:35,279
+enviar sementes pode ser bastante
+
+237
+00:10:31,959 --> 00:10:38,760
+perigoso Às vezes isso afeta o meio
+
+238
+00:10:35,279 --> 00:10:42,399
+ambiente é pode mandar sementes de uma
+
+239
+00:10:38,760 --> 00:10:43,800
+região que vão causar prejuízos em outra
+
+240
+00:10:42,399 --> 00:10:46,839
+e aqui nós deixamos uma pergunta
+
+241
+00:10:43,800 --> 00:10:49,079
+semiaberta né é possível marcar a opção
+
+242
+00:10:46,839 --> 00:10:51,519
+outros aí se pede para descrever
+
+243
+00:10:49,079 --> 00:10:54,040
+quais E Agora Nós temos uma segunda
+
+244
+00:10:51,519 --> 00:10:55,839
+questão que pergunta deve exigir a
+
+245
+00:10:54,040 --> 00:10:58,360
+identificação do remetente para aceitar
+
+246
+00:10:55,839 --> 00:11:01,600
+encomenda aí nós temos duas opções sim
+
+247
+00:10:58,360 --> 00:11:04,519
+ou não então aqui exemplos de eh
+
+248
+00:11:01,600 --> 00:11:07,399
+perguntas fechadas utilizando uma escala
+
+249
+00:11:04,519 --> 00:11:09,680
+nominal e Aqui nós temos um exemplo de
+
+250
+00:11:07,399 --> 00:11:14,200
+perguntas fechadas utilizando escalas
+
+251
+00:11:09,680 --> 00:11:16,839
+ordinais eh que vão seguir uma ordem
+
+252
+00:11:14,200 --> 00:11:18,440
+Então a primeira questão o remetente
+
+253
+00:11:16,839 --> 00:11:20,480
+deve ser filmado enquanto estiver
+
+254
+00:11:18,440 --> 00:11:23,600
+enviando uma encomenda aqui nós estamos
+
+255
+00:11:20,480 --> 00:11:25,279
+utilizando uma escala l então o usuário
+
+256
+00:11:23,600 --> 00:11:27,880
+ele pode responder se ele concorda
+
+257
+00:11:25,279 --> 00:11:30,240
+completamente se ele concorda se ele é
+
+258
+00:11:27,880 --> 00:11:32,560
+indiferente se ele discorda ou se ele
+
+259
+00:11:30,240 --> 00:11:34,720
+discorda completamente e nós temos uma
+
+260
+00:11:32,560 --> 00:11:38,680
+outra questão
+
+261
+00:11:34,720 --> 00:11:41,519
+ã Que pergunta quantos itens Inválidos
+
+262
+00:11:38,680 --> 00:11:44,639
+ou seja itens que são proibidos ou que a
+
+263
+00:11:41,519 --> 00:11:47,000
+empresa se recusa a entregar a sua
+
+264
+00:11:44,639 --> 00:11:49,800
+filial costuma detectar por mês então
+
+265
+00:11:47,000 --> 00:11:52,760
+nós temos a opção as opções menos de 10
+
+266
+00:11:49,800 --> 00:11:54,920
+de 10 a 20 e de 20 a 30 então aqui é um
+
+267
+00:11:52,760 --> 00:11:58,880
+exemplo de questionário com escalas
+
+268
+00:11:54,920 --> 00:11:58,880
+ordinais ã
+
+269
+00:11:59,600 --> 00:12:04,320
+Quando se elaboram questionários é
+
+270
+00:12:02,040 --> 00:12:07,399
+necessário realizar uma aplicação
+
+271
+00:12:04,320 --> 00:12:11,040
+exploratória basicamente
+
+272
+00:12:07,399 --> 00:12:13,880
+eh determinar se o questionário
+
+273
+00:12:11,040 --> 00:12:17,519
+ele está correto se ele está válido se
+
+274
+00:12:13,880 --> 00:12:21,040
+ele atende as necessidades relacionadas
+
+275
+00:12:17,519 --> 00:12:24,360
+a ele então se seleciona uma amostra do
+
+276
+00:12:21,040 --> 00:12:27,560
+público alvo um conjunto de pessoas que
+
+277
+00:12:24,360 --> 00:12:29,399
+iriam responder o questionário e se
+
+278
+00:12:27,560 --> 00:12:31,600
+envia o questionário para que essa as
+
+279
+00:12:29,399 --> 00:12:33,680
+pessoas o validem respondendo o
+
+280
+00:12:31,600 --> 00:12:36,480
+questionário ou dando opinião sobre ele
+
+281
+00:12:33,680 --> 00:12:38,720
+ou as duas coisas obviamente Ah se
+
+282
+00:12:36,480 --> 00:12:40,519
+verifica os problemas que foram
+
+283
+00:12:38,720 --> 00:12:42,040
+apresentados naquele questionário de
+
+284
+00:12:40,519 --> 00:12:44,680
+acordo com os resultados que foram
+
+285
+00:12:42,040 --> 00:12:47,959
+obtidos pela validação do público alvo
+
+286
+00:12:44,680 --> 00:12:52,240
+da amostra do público Alf se corrige os
+
+287
+00:12:47,959 --> 00:12:56,839
+problemas e se enviam para o público
+
+288
+00:12:52,240 --> 00:13:02,079
+final bom com relação à distribuição
+
+289
+00:12:56,839 --> 00:13:06,800
+ã isso depende do público alvo se for
+
+290
+00:13:02,079 --> 00:13:09,279
+eh um questionário geral às vezes menos
+
+291
+00:13:06,800 --> 00:13:13,399
+de 5% do público alvo pode ser
+
+292
+00:13:09,279 --> 00:13:16,720
+suficiente agora eh quando se trata por
+
+293
+00:13:13,399 --> 00:13:19,839
+exemplo de um censo então é necessário
+
+294
+00:13:16,720 --> 00:13:22,279
+no mínimo 95% do público alvo para que o
+
+295
+00:13:19,839 --> 00:13:24,560
+questionário seja
+
+296
+00:13:22,279 --> 00:13:27,240
+H que o resultado do questionário seja
+
+297
+00:13:24,560 --> 00:13:31,079
+considerado válido
+
+298
+00:13:27,240 --> 00:13:33,519
+eh ainda os meios de distribuição eles
+
+299
+00:13:31,079 --> 00:13:35,839
+costumam ser escolhidos com base em
+
+300
+00:13:33,519 --> 00:13:36,880
+diversos tópicos como por exemplo
+
+301
+00:13:35,839 --> 00:13:39,120
+políticas
+
+302
+00:13:36,880 --> 00:13:42,240
+organizacionais urgência para obter
+
+303
+00:13:39,120 --> 00:13:45,199
+resultados o nível de segurança ou nível
+
+304
+00:13:42,240 --> 00:13:47,720
+de confidencialidade necessários a
+
+305
+00:13:45,199 --> 00:13:49,600
+distribuição geográfica dos respondentes
+
+306
+00:13:47,720 --> 00:13:52,079
+e o domínio tecnológico que esses
+
+307
+00:13:49,600 --> 00:13:56,120
+respondentes possuem entre
+
+308
+00:13:52,079 --> 00:13:56,120
+outras outros tópicos outras
+
+309
+00:13:56,480 --> 00:14:00,800
+possibilidades bom e nós concluímos
+
+310
+00:13:59,440 --> 00:14:03,959
+a técnica de
+
+311
+00:14:00,800 --> 00:14:07,199
+questionários eu espero que esse vídeo
+
+312
+00:14:03,959 --> 00:14:09,480
+tenha sido útil agradeço a atenção de
+
+313
+00:14:07,199 --> 00:14:12,519
+todos se vocês ainda não estiverem
+
+314
+00:14:09,480 --> 00:14:15,320
+inscritos eu gostaria de solicitar que
+
+315
+00:14:12,519 --> 00:14:17,199
+você se inscrevesse no canal e que
+
+316
+00:14:15,320 --> 00:14:19,800
+compartilhar esse conteúdo com quem
+
+317
+00:14:17,199 --> 00:14:22,160
+possa se interessar por ele novamente
+
+318
+00:14:19,800 --> 00:14:27,279
+agradeço a atenção de todos nós nos
+
+319
+00:14:22,160 --> 00:14:27,279
+vemos nas próximas aulas obrigado
+

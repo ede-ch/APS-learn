@@ -1,0 +1,1744 @@
+1
+00:00:01,160 --> 00:00:05,000
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,960 --> 00:00:06,600
+de software com ênfase o ML eu sou o
+
+3
+00:00:05,000 --> 00:00:07,879
+professor julianes Guedes e eu já atuo
+
+4
+00:00:06,600 --> 00:00:09,760
+na área de modelagem de software H
+
+5
+00:00:07,879 --> 00:00:11,679
+vários anos eu tenho quatro livros
+
+6
+00:00:09,760 --> 00:00:13,160
+publicados sobre o assunto e eu já
+
+7
+00:00:11,679 --> 00:00:14,639
+ministrei diversas palestras de cursos
+
+8
+00:00:13,160 --> 00:00:16,800
+técnicos sobre modelagem de software
+
+9
+00:00:14,639 --> 00:00:19,000
+utilizando a linguagem uml na aula de
+
+10
+00:00:16,800 --> 00:00:21,439
+hoje eu vou dar continuidade ao tema de
+
+11
+00:00:19,000 --> 00:00:23,599
+engenharia de requisitos dessa vez
+
+12
+00:00:21,439 --> 00:00:26,039
+falando sobre profundidade de requisitos
+
+13
+00:00:23,599 --> 00:00:30,480
+e requisitos funcionais e não funcionais
+
+14
+00:00:26,039 --> 00:00:30,480
+Então vamos iniciar a nossa aula
+
+15
+00:00:35,920 --> 00:00:40,000
+então vou falar sobre profundidade dos
+
+16
+00:00:37,960 --> 00:00:42,960
+requisitos os requisitos eles podem ser
+
+17
+00:00:40,000 --> 00:00:43,879
+descritos em diversos níveis de detalhe
+
+18
+00:00:42,960 --> 00:00:46,280
+e
+
+19
+00:00:43,879 --> 00:00:48,600
+profundidade então uma forma de
+
+20
+00:00:46,280 --> 00:00:50,480
+classificar os requisitos é em
+
+21
+00:00:48,600 --> 00:00:52,680
+requisitos de negócio requisitos de
+
+22
+00:00:50,480 --> 00:00:55,399
+usuários e requisitos de sistema ou
+
+23
+00:00:52,680 --> 00:00:56,600
+requisitos de solução cada um desses
+
+24
+00:00:55,399 --> 00:00:58,480
+requisitos possui um nível de
+
+25
+00:00:56,600 --> 00:01:01,480
+detalhamento um nível de profundidade
+
+26
+00:00:58,480 --> 00:01:01,480
+maior
+
+27
+00:01:01,640 --> 00:01:05,680
+Então vamos iniciar falando sobre os
+
+28
+00:01:03,079 --> 00:01:07,240
+requisitos de negócio Ah os requisitos
+
+29
+00:01:05,680 --> 00:01:09,439
+de negócio eles consideram o ponto de
+
+30
+00:01:07,240 --> 00:01:13,000
+vista do cliente eles são os requisitos
+
+31
+00:01:09,439 --> 00:01:15,680
+de nível mais alto e menos detalhado e
+
+32
+00:01:13,000 --> 00:01:18,439
+basicamente eles servem de justificativa
+
+33
+00:01:15,680 --> 00:01:22,840
+para o desenvolvimento de um software
+
+34
+00:01:18,439 --> 00:01:26,000
+Ah eles determinam Qual será o lucro
+
+35
+00:01:22,840 --> 00:01:28,040
+qual será a vantagem qual quais serão os
+
+36
+00:01:26,000 --> 00:01:30,799
+benefícios para a empresa do
+
+37
+00:01:28,040 --> 00:01:33,360
+desenvolvimento do software ou Qual será
+
+38
+00:01:30,799 --> 00:01:34,720
+o prejuízo evitado se o software não se
+
+39
+00:01:33,360 --> 00:01:37,119
+o software for
+
+40
+00:01:34,720 --> 00:01:39,320
+desenvolvido Então esse tipo de
+
+41
+00:01:37,119 --> 00:01:42,479
+requisito está ligado diretamente ao
+
+42
+00:01:39,320 --> 00:01:42,479
+âmbito do domínio do
+
+43
+00:01:42,759 --> 00:01:47,799
+problema então os requisitos de negócio
+
+44
+00:01:45,360 --> 00:01:50,159
+eles definem de maneira geral o problema
+
+45
+00:01:47,799 --> 00:01:51,680
+que se pretende solucionar a
+
+46
+00:01:50,159 --> 00:01:55,439
+justificativa para desenvolver o
+
+47
+00:01:51,680 --> 00:01:57,960
+software os objetivos que se pretende
+
+48
+00:01:55,439 --> 00:01:59,600
+atingir que serão posteriormente
+
+49
+00:01:57,960 --> 00:02:02,920
+utilizados para medir a qualidade do
+
+50
+00:01:59,600 --> 00:02:05,799
+produto final quais serão os benefícios
+
+51
+00:02:02,920 --> 00:02:05,799
+proporcionados pelo
+
+52
+00:02:05,960 --> 00:02:10,640
+software assim os requisitos de negócio
+
+53
+00:02:08,640 --> 00:02:13,760
+eles descrevem as necessidades as
+
+54
+00:02:10,640 --> 00:02:15,879
+necessidades da empresa como um todo ou
+
+55
+00:02:13,760 --> 00:02:19,760
+dos clientes quando se trata de um
+
+56
+00:02:15,879 --> 00:02:22,879
+software voltado para um grande público
+
+57
+00:02:19,760 --> 00:02:24,840
+ã eles não se atém às necessidades de um
+
+58
+00:02:22,879 --> 00:02:28,239
+grupo de partes interessado específico
+
+59
+00:02:24,840 --> 00:02:31,800
+mas sim da empresa ou do grande público
+
+60
+00:02:28,239 --> 00:02:33,519
+alvo como um todo
+
+61
+00:02:31,800 --> 00:02:34,640
+Vamos falar agora sobre requisitos de
+
+62
+00:02:33,519 --> 00:02:37,200
+usuário
+
+63
+00:02:34,640 --> 00:02:39,080
+ah obviamente esse tipo de requisito
+
+64
+00:02:37,200 --> 00:02:41,519
+considera o ponto de vista dos usuários
+
+65
+00:02:39,080 --> 00:02:43,560
+que irão utilizar o software são uma
+
+66
+00:02:41,519 --> 00:02:44,879
+ligação entre os requisitos de negócio e
+
+67
+00:02:43,560 --> 00:02:48,959
+os requisitos de
+
+68
+00:02:44,879 --> 00:02:52,000
+sistema eh eles ainda apresentam uma
+
+69
+00:02:48,959 --> 00:02:54,319
+descrição em Alto Nível das necessidades
+
+70
+00:02:52,000 --> 00:02:56,080
+de cada ator que irá utilizar o software
+
+71
+00:02:54,319 --> 00:03:00,159
+mas já com seu nível de detalhe um
+
+72
+00:02:56,080 --> 00:03:02,400
+pouquinho maior bom mas o que são atores
+
+73
+00:03:00,159 --> 00:03:05,360
+Como já foi falado em outros vídeos um
+
+74
+00:03:02,400 --> 00:03:08,120
+ator ele representa um grupo de usuários
+
+75
+00:03:05,360 --> 00:03:11,760
+que interpreta um papel quando utilizam
+
+76
+00:03:08,120 --> 00:03:13,440
+o software como por exemplo eh o papel
+
+77
+00:03:11,760 --> 00:03:16,120
+de gerente o papel de programador ou
+
+78
+00:03:13,440 --> 00:03:19,319
+papel de digitador cada um desses papéis
+
+79
+00:03:16,120 --> 00:03:21,400
+possui um nível de permissão maior ou
+
+80
+00:03:19,319 --> 00:03:24,360
+menor e utilizam determinadas
+
+81
+00:03:21,400 --> 00:03:27,720
+funcionalidades tem acesso ao maior ou
+
+82
+00:03:24,360 --> 00:03:30,560
+menor número de funcionalidades
+
+83
+00:03:27,720 --> 00:03:32,120
+Ah quando se tratar de um papel que é
+
+84
+00:03:30,560 --> 00:03:36,000
+assumido por um grande número de
+
+85
+00:03:32,120 --> 00:03:38,519
+usuários é muito importante consultar as
+
+86
+00:03:36,000 --> 00:03:41,280
+necessidades de alguns elementos desse
+
+87
+00:03:38,519 --> 00:03:42,920
+grupo Na verdade deve se fazer isso para
+
+88
+00:03:41,280 --> 00:03:44,360
+todos os papéis mas principalmente
+
+89
+00:03:42,920 --> 00:03:47,760
+quando é um papel que tem um grupo de
+
+90
+00:03:44,360 --> 00:03:47,760
+usuários muito grandes
+
+91
+00:03:48,280 --> 00:03:52,640
+Ah então os usuários eles costumam ser
+
+92
+00:03:51,159 --> 00:03:55,519
+bastante críticos para o sucesso do
+
+93
+00:03:52,640 --> 00:03:57,280
+produto muitos usuários não vem o
+
+94
+00:03:55,519 --> 00:03:59,239
+desenvolvimento de um software novo com
+
+95
+00:03:57,280 --> 00:04:01,680
+bons olhos Eles não gostam da ideia de
+
+96
+00:03:59,239 --> 00:04:03,400
+ter que um software novo eles estão
+
+97
+00:04:01,680 --> 00:04:05,239
+acostumados com Talvez um software
+
+98
+00:04:03,400 --> 00:04:08,120
+antigo que possa ter pode ter problemas
+
+99
+00:04:05,239 --> 00:04:12,120
+mas eles conhecem
+
+100
+00:04:08,120 --> 00:04:14,239
+então é necessário uma dedicação maior
+
+101
+00:04:12,120 --> 00:04:16,359
+para a identificação dos requisitos de
+
+102
+00:04:14,239 --> 00:04:18,040
+usuário e é importante trazer os
+
+103
+00:04:16,359 --> 00:04:20,680
+requisitos de usuário para o lado da
+
+104
+00:04:18,040 --> 00:04:23,120
+equipe de desenvolvimento convencendo os
+
+105
+00:04:20,680 --> 00:04:25,120
+usuários que o software irá auxiliar
+
+106
+00:04:23,120 --> 00:04:27,520
+melhorar o trabalho deles irá melhorar a
+
+107
+00:04:25,120 --> 00:04:29,960
+vida deles trazer os usuários para o
+
+108
+00:04:27,520 --> 00:04:31,880
+lado da equipe é importante
+
+109
+00:04:29,960 --> 00:04:33,960
+porque em algumas situações os usuários
+
+110
+00:04:31,880 --> 00:04:36,320
+podem até sabotar tentar sabotar o
+
+111
+00:04:33,960 --> 00:04:38,080
+desenvolvimento do software eh por não
+
+112
+00:04:36,320 --> 00:04:39,880
+gostarem de ter que aprender um software
+
+113
+00:04:38,080 --> 00:04:42,720
+novo de ter que dispender horas de
+
+114
+00:04:39,880 --> 00:04:44,400
+Treinamento esse tipo de coisa então os
+
+115
+00:04:42,720 --> 00:04:46,759
+requisitos de usuário eles definem como
+
+116
+00:04:44,400 --> 00:04:48,639
+o usuário irá interagir com o sistema e
+
+117
+00:04:46,759 --> 00:04:51,320
+o que o sistema deverá fazer para o
+
+118
+00:04:48,639 --> 00:04:51,320
+usuário
+
+119
+00:04:51,800 --> 00:04:56,320
+Ah esse tipo de requisito ele pode ser
+
+120
+00:04:54,360 --> 00:04:59,720
+expressado por meio de casos de uso
+
+121
+00:04:56,320 --> 00:05:02,720
+casos de uso eles são bastante bons para
+
+122
+00:04:59,720 --> 00:05:05,400
+demonstrar as interações entre usuário e
+
+123
+00:05:02,720 --> 00:05:07,960
+o sistema e também para detalhar os
+
+124
+00:05:05,400 --> 00:05:10,080
+diversos cenários que os usuários
+
+125
+00:05:07,960 --> 00:05:12,600
+H por meio dos quais usuários
+
+126
+00:05:10,080 --> 00:05:15,160
+interagiram com o software
+
+127
+00:05:12,600 --> 00:05:16,880
+e alternativamente os requisitos de
+
+128
+00:05:15,160 --> 00:05:19,120
+usuários também podem ser expressados
+
+129
+00:05:16,880 --> 00:05:20,840
+por meio de histórias de
+
+130
+00:05:19,120 --> 00:05:25,240
+usuário
+
+131
+00:05:20,840 --> 00:05:28,400
+então Eh existe um outro problema que é
+
+132
+00:05:25,240 --> 00:05:31,280
+o de conseguir levantar descobrir os
+
+133
+00:05:28,400 --> 00:05:33,960
+requisitos dos usuários porque isso não
+
+134
+00:05:31,280 --> 00:05:35,560
+é uma tarefa muito fácil porque os
+
+135
+00:05:33,960 --> 00:05:38,759
+usuários às vezes eles não sabem o que
+
+136
+00:05:35,560 --> 00:05:41,360
+eles querem as necessidades Eles não
+
+137
+00:05:38,759 --> 00:05:43,639
+sabem expressar suas necessidades h de
+
+138
+00:05:41,360 --> 00:05:45,880
+maneira concreta as ideias que eles têm
+
+139
+00:05:43,639 --> 00:05:48,319
+sobre as necessidades deles são vagas e
+
+140
+00:05:45,880 --> 00:05:50,039
+Nebulosas então a função do engenheiro
+
+141
+00:05:48,319 --> 00:05:53,720
+de requisitos traduzir essas
+
+142
+00:05:50,039 --> 00:05:56,479
+necessidades em conceitos concretos
+
+143
+00:05:53,720 --> 00:05:58,440
+tangíveis compreensíveis isso não é uma
+
+144
+00:05:56,479 --> 00:06:00,639
+tarefa fácil muitas vezes o engenheiro
+
+145
+00:05:58,440 --> 00:06:03,360
+de requisitos Tem que ajudar dar os
+
+146
+00:06:00,639 --> 00:06:05,560
+usuários a se expressarem a formalizarem
+
+147
+00:06:03,360 --> 00:06:08,319
+as suas necessidades e até sugerir
+
+148
+00:06:05,560 --> 00:06:10,880
+funcionalidades que seriam úteis para os
+
+149
+00:06:08,319 --> 00:06:12,720
+usuários Então os requisitos do usuário
+
+150
+00:06:10,880 --> 00:06:15,520
+eles devem ser enfocados no início
+
+151
+00:06:12,720 --> 00:06:16,800
+porque isso permite estabelecer Logo no
+
+152
+00:06:15,520 --> 00:06:20,080
+início do desenvolvimento as
+
+153
+00:06:16,800 --> 00:06:20,080
+necessidades desses
+
+154
+00:06:20,120 --> 00:06:24,280
+usuários e quando se for levantar os
+
+155
+00:06:22,599 --> 00:06:25,919
+requisitos como eu já falei os
+
+156
+00:06:24,280 --> 00:06:27,680
+requisitos de usuário obviamente como eu
+
+157
+00:06:25,919 --> 00:06:29,639
+já falei é importante convencer os
+
+158
+00:06:27,680 --> 00:06:32,160
+usuários da importância do sistema para
+
+159
+00:06:29,639 --> 00:06:34,199
+eles é importante trazer os usuários pro
+
+160
+00:06:32,160 --> 00:06:36,319
+lado da equipe de desenvolvimento
+
+161
+00:06:34,199 --> 00:06:38,960
+convencer eles que isso vai ser bom para
+
+162
+00:06:36,319 --> 00:06:41,639
+eles que vai auxiliar que vai melhorar o
+
+163
+00:06:38,960 --> 00:06:41,639
+trabalho deles
+
+164
+00:06:42,680 --> 00:06:49,000
+hã Então os usuários às vezes eles são
+
+165
+00:06:46,520 --> 00:06:50,560
+reticentes quanto ao desenvolvimento de
+
+166
+00:06:49,000 --> 00:06:53,000
+novo software eles podem não gostar da
+
+167
+00:06:50,560 --> 00:06:54,800
+ideia porque talvez eles já usem o
+
+168
+00:06:53,000 --> 00:06:57,639
+sistema anterior que pode não funcionar
+
+169
+00:06:54,800 --> 00:06:58,919
+tão bem mas eles conhecem e porque
+
+170
+00:06:57,639 --> 00:07:00,800
+simplesmente eles não querem aprender
+
+171
+00:06:58,919 --> 00:07:02,800
+algo novo Muitas pessoas não gostam de
+
+172
+00:07:00,800 --> 00:07:05,240
+aprender algo novo exceto se isso
+
+173
+00:07:02,800 --> 00:07:08,240
+Estiver dentro da sua área de interesse
+
+174
+00:07:05,240 --> 00:07:10,919
+então eles não gostam de ter que gastar
+
+175
+00:07:08,240 --> 00:07:12,400
+muitas horas às vezes Dias sendo
+
+176
+00:07:10,919 --> 00:07:14,919
+treinados para aprender a desenvolver um
+
+177
+00:07:12,400 --> 00:07:17,479
+software novo
+
+178
+00:07:14,919 --> 00:07:19,960
+então é importante fazer com que os
+
+179
+00:07:17,479 --> 00:07:22,000
+usuários ã falem sobre os problemas que
+
+180
+00:07:19,960 --> 00:07:25,120
+eles enfrentam nos trabalho como um novo
+
+181
+00:07:22,000 --> 00:07:28,879
+software poderia melhorar facilitar
+
+182
+00:07:25,120 --> 00:07:31,520
+a a sua vida isso ajuda a produzir
+
+183
+00:07:28,879 --> 00:07:31,520
+requisitos
+
+184
+00:07:32,199 --> 00:07:35,400
+agora nós vamos falar sobre os
+
+185
+00:07:33,479 --> 00:07:37,879
+requisitos de sistema eles são os
+
+186
+00:07:35,400 --> 00:07:40,240
+requisitos mais profundos e eles
+
+187
+00:07:37,879 --> 00:07:41,919
+consideram o ponto de vista do sistema
+
+188
+00:07:40,240 --> 00:07:43,840
+eles como eu falei possuem um
+
+189
+00:07:41,919 --> 00:07:46,440
+detalhamento bem mais profundo e formal
+
+190
+00:07:43,840 --> 00:07:49,720
+das funcionalidades do software e eles
+
+191
+00:07:46,440 --> 00:07:52,680
+são produzidos Somente durante a fase de
+
+192
+00:07:49,720 --> 00:07:54,560
+análise de requisitos como eu falei a
+
+193
+00:07:52,680 --> 00:07:56,960
+engenharia de requisitos ela tem quatro
+
+194
+00:07:54,560 --> 00:07:59,919
+fases principais elicitação de
+
+195
+00:07:56,960 --> 00:08:01,479
+requisitos análise de requisitos eh
+
+196
+00:07:59,919 --> 00:08:03,240
+especificação de requisitos e validação
+
+197
+00:08:01,479 --> 00:08:05,199
+de requisitos durante análise de
+
+198
+00:08:03,240 --> 00:08:09,960
+requisitos os requisitos de usuário eles
+
+199
+00:08:05,199 --> 00:08:12,680
+são melhor avaliados e detalhados mais
+
+200
+00:08:09,960 --> 00:08:12,680
+mais
+
+201
+00:08:14,479 --> 00:08:18,280
+profundamente
+
+202
+00:08:16,039 --> 00:08:19,879
+ah os requisitos de negócio e os
+
+203
+00:08:18,280 --> 00:08:21,879
+requisitos de usuário eles também são
+
+204
+00:08:19,879 --> 00:08:25,759
+analisados melhorados e até corrigidos
+
+205
+00:08:21,879 --> 00:08:28,039
+durante a análise requisitos mas os eh
+
+206
+00:08:25,759 --> 00:08:30,800
+porém esses requisitos de usuário de
+
+207
+00:08:28,039 --> 00:08:33,399
+negócio Eles já começam a ser eh
+
+208
+00:08:30,800 --> 00:08:35,719
+concebidos e licitados identificados
+
+209
+00:08:33,399 --> 00:08:38,000
+durante a licitação de requisitos já os
+
+210
+00:08:35,719 --> 00:08:41,880
+requisitos de sistema só passam a ser
+
+211
+00:08:38,000 --> 00:08:41,880
+produzidos durante a fase de análise de
+
+212
+00:08:42,399 --> 00:08:46,519
+requisitos certo agora eu vou falar
+
+213
+00:08:44,760 --> 00:08:49,600
+sobre requisitos funcionais
+
+214
+00:08:46,519 --> 00:08:53,040
+ah os requisitos funcionais como o nome
+
+215
+00:08:49,600 --> 00:08:56,000
+diz eles expressam funcionalidades
+
+216
+00:08:53,040 --> 00:08:57,279
+explícitamente declaradas são requisitos
+
+217
+00:08:56,000 --> 00:09:00,079
+de sistemas
+
+218
+00:08:57,279 --> 00:09:02,320
+ã E essas funcionárias idades elas
+
+219
+00:09:00,079 --> 00:09:04,040
+precisam ser suportadas pelo software
+
+220
+00:09:02,320 --> 00:09:05,839
+basicamente funcionalidades são as
+
+221
+00:09:04,040 --> 00:09:09,399
+funções do serviços que o software
+
+222
+00:09:05,839 --> 00:09:09,399
+oferece a seus usuários
+
+223
+00:09:09,640 --> 00:09:15,920
+Ah então esse serviço ou função ele deve
+
+224
+00:09:13,880 --> 00:09:17,839
+ser disponibilizado pelo sistema a um
+
+225
+00:09:15,920 --> 00:09:19,760
+grupo de usuários
+
+226
+00:09:17,839 --> 00:09:22,640
+específico
+
+227
+00:09:19,760 --> 00:09:25,000
+Ah então os requisitos funcionais eles
+
+228
+00:09:22,640 --> 00:09:27,680
+incluem a reação do sistema a
+
+229
+00:09:25,000 --> 00:09:29,959
+determinados estímulos e o comportamento
+
+230
+00:09:27,680 --> 00:09:31,640
+em cada possível cenário Então os
+
+231
+00:09:29,959 --> 00:09:33,839
+requisitos funcionais eles descrevem
+
+232
+00:09:31,640 --> 00:09:36,279
+aquilo que o software precisa fazer
+
+233
+00:09:33,839 --> 00:09:38,279
+aquilo que o software precisa oferecer a
+
+234
+00:09:36,279 --> 00:09:41,120
+seus
+
+235
+00:09:38,279 --> 00:09:43,959
+usuários e nós temos os requisitos não
+
+236
+00:09:41,120 --> 00:09:46,560
+funcionais os requisitos não funcionais
+
+237
+00:09:43,959 --> 00:09:48,399
+eles estabelecem restrições ao
+
+238
+00:09:46,560 --> 00:09:51,640
+funcionamento de um software
+
+239
+00:09:48,399 --> 00:09:53,959
+eh que podem ser as condições à quais o
+
+240
+00:09:51,640 --> 00:09:55,800
+software deverá se adequar e obedecer na
+
+241
+00:09:53,959 --> 00:09:57,519
+verdade existe três tipos de requisitos
+
+242
+00:09:55,800 --> 00:10:00,040
+não funcionais os requisitos não
+
+243
+00:09:57,519 --> 00:10:02,079
+funcionais mais comuns são os requisitos
+
+244
+00:10:00,040 --> 00:10:04,279
+de produto que identificam
+
+245
+00:10:02,079 --> 00:10:06,240
+características mais Gerais que devem
+
+246
+00:10:04,279 --> 00:10:09,200
+ser atendidas pelo software como um todo
+
+247
+00:10:06,240 --> 00:10:12,040
+por grande parte dele como usabilidade
+
+248
+00:10:09,200 --> 00:10:14,920
+desempenho escalabilidade confiabilidade
+
+249
+00:10:12,040 --> 00:10:17,640
+portabilidade manutenibilidade segurança
+
+250
+00:10:14,920 --> 00:10:21,000
+proteção entre
+
+251
+00:10:17,640 --> 00:10:22,880
+outros então esse tipo de requisito ele
+
+252
+00:10:21,000 --> 00:10:25,519
+também pode definir condições para que o
+
+253
+00:10:22,880 --> 00:10:27,720
+software seja desenvolvido por exemplo
+
+254
+00:10:25,519 --> 00:10:29,079
+ferramentas processos e o ambiente de
+
+255
+00:10:27,720 --> 00:10:30,680
+desenvolvimento nós vamos falar um pouco
+
+256
+00:10:29,079 --> 00:10:32,839
+sobre sobre cada tipo de requisito não
+
+257
+00:10:30,680 --> 00:10:35,279
+funcional
+
+258
+00:10:32,839 --> 00:10:37,760
+Ah então os requisitos não funcionais
+
+259
+00:10:35,279 --> 00:10:39,440
+eles definem condições atributos e
+
+260
+00:10:37,760 --> 00:10:41,560
+características que o software precisa
+
+261
+00:10:39,440 --> 00:10:43,639
+suportar de tal maneira que as
+
+262
+00:10:41,560 --> 00:10:46,000
+funcionalidades atendam à necessidades e
+
+263
+00:10:43,639 --> 00:10:48,240
+expectativas das partes interessadas
+
+264
+00:10:46,000 --> 00:10:50,600
+então requisitos não funcionais eles
+
+265
+00:10:48,240 --> 00:10:52,959
+descrevem como o software deve ser de
+
+266
+00:10:50,600 --> 00:10:52,959
+maneira
+
+267
+00:10:53,519 --> 00:10:57,760
+geral Então os requisitos não funcionais
+
+268
+00:10:56,079 --> 00:10:59,800
+eles podem ser classificados em três
+
+269
+00:10:57,760 --> 00:11:02,040
+grupos requisitos não funcionais de
+
+270
+00:10:59,800 --> 00:11:03,760
+produto requisitos não funcionais
+
+271
+00:11:02,040 --> 00:11:06,320
+organizacionais e requisitos não
+
+272
+00:11:03,760 --> 00:11:08,839
+funcionais externos vamos falar um
+
+273
+00:11:06,320 --> 00:11:10,560
+pouquinho sobre cada um deles os
+
+274
+00:11:08,839 --> 00:11:13,120
+requisitos não funcionais de produto são
+
+275
+00:11:10,560 --> 00:11:15,680
+os requisitos mais conhecidos ou mais
+
+276
+00:11:13,120 --> 00:11:18,440
+comuns eles são complementares os
+
+277
+00:11:15,680 --> 00:11:20,920
+requisitos funcionais e enfocam eh
+
+278
+00:11:18,440 --> 00:11:23,519
+determinam fatores de qualidade para o
+
+279
+00:11:20,920 --> 00:11:25,480
+produto então eles muitas vezes eles são
+
+280
+00:11:23,519 --> 00:11:28,160
+são também chamados requisitos de
+
+281
+00:11:25,480 --> 00:11:29,680
+qualidade então não adianta o software
+
+282
+00:11:28,160 --> 00:11:31,040
+atender somente aos requisitos
+
+283
+00:11:29,680 --> 00:11:33,079
+funcionais se os requisitos não
+
+284
+00:11:31,040 --> 00:11:34,920
+funcionais não são atendidos então não
+
+285
+00:11:33,079 --> 00:11:37,040
+adianta se atender a todos os requisitos
+
+286
+00:11:34,920 --> 00:11:40,120
+funcionais se o desempenho se o tempo de
+
+287
+00:11:37,040 --> 00:11:42,120
+resposta ou se a confiabilidade são
+
+288
+00:11:40,120 --> 00:11:44,560
+fracos e não atende as necessidades do
+
+289
+00:11:42,120 --> 00:11:47,000
+software o software é lento demais ele
+
+290
+00:11:44,560 --> 00:11:48,959
+não é suficientemente confiável ele não
+
+291
+00:11:47,000 --> 00:11:50,959
+tem uma capacidade escalável suficiente
+
+292
+00:11:48,959 --> 00:11:52,760
+para as necessidades do software esse
+
+293
+00:11:50,959 --> 00:11:55,399
+tipo de coisa
+
+294
+00:11:52,760 --> 00:11:57,639
+Ah aqui nós vamos falar nós temos
+
+295
+00:11:55,399 --> 00:11:59,760
+algumas listas alguma lista de alguns de
+
+296
+00:11:57,639 --> 00:12:01,440
+alguns elementos ao que podem ser
+
+297
+00:11:59,760 --> 00:12:04,360
+classificado como requisitos não
+
+298
+00:12:01,440 --> 00:12:06,680
+funcionais como por exemplo desempenho
+
+299
+00:12:04,360 --> 00:12:08,760
+confiabilidade escalabilidade segurança
+
+300
+00:12:06,680 --> 00:12:11,720
+proteção usabilidade manutenibilidade
+
+301
+00:12:08,760 --> 00:12:13,760
+portabilidade acurácia e eficiência e
+
+302
+00:12:11,720 --> 00:12:15,000
+essa lista é não exaustiva existem
+
+303
+00:12:13,760 --> 00:12:17,079
+outros tipos de requisitos não
+
+304
+00:12:15,000 --> 00:12:21,079
+funcionais
+
+305
+00:12:17,079 --> 00:12:23,320
+Ah e nós temos requisitos não funcionais
+
+306
+00:12:21,079 --> 00:12:26,000
+organizacionais eles estabelecem
+
+307
+00:12:23,320 --> 00:12:28,720
+condições sobre como o sistema deverá
+
+308
+00:12:26,000 --> 00:12:30,399
+ser utilizado então eles também são
+
+309
+00:12:28,720 --> 00:12:32,839
+chamados requisitos de processo
+
+310
+00:12:30,399 --> 00:12:32,839
+operacional
+
+311
+00:12:33,320 --> 00:12:39,079
+ã também eles estabelece condições que
+
+312
+00:12:37,320 --> 00:12:41,279
+determinam o ambiente operacional em que
+
+313
+00:12:39,079 --> 00:12:44,160
+o software irá ser executado nesse caso
+
+314
+00:12:41,279 --> 00:12:47,480
+eles são chamados de requisitos
+
+315
+00:12:44,160 --> 00:12:50,160
+ambientais e eles também eh pode definir
+
+316
+00:12:47,480 --> 00:12:53,199
+o tipo de processo de desenvolvimento
+
+317
+00:12:50,160 --> 00:12:54,720
+que deverá ser adotado Isso inclui as
+
+318
+00:12:53,199 --> 00:12:57,440
+ferramentas de desenvolvimento que devem
+
+319
+00:12:54,720 --> 00:13:00,399
+ser utilizadas e as normas que devem ser
+
+320
+00:12:57,440 --> 00:13:02,839
+seguidas durante o o processo de
+
+321
+00:13:00,399 --> 00:13:04,600
+desenvolvimento nesse caso os requisitos
+
+322
+00:13:02,839 --> 00:13:08,399
+não funcionais organizacionais são
+
+323
+00:13:04,600 --> 00:13:08,399
+chamados de requisitos de processo de
+
+324
+00:13:08,600 --> 00:13:13,720
+desenvolvimento e nós temos os
+
+325
+00:13:10,519 --> 00:13:15,440
+requisitos não funcionais externos que
+
+326
+00:13:13,720 --> 00:13:17,639
+eles são normalmente
+
+327
+00:13:15,440 --> 00:13:20,160
+estabelecidos ou influenciados por
+
+328
+00:13:17,639 --> 00:13:23,560
+entidades reguladoras externas que
+
+329
+00:13:20,160 --> 00:13:25,800
+costumam definir requisitos legais leis
+
+330
+00:13:23,560 --> 00:13:29,600
+que devem ser obedecidas requisitos
+
+331
+00:13:25,800 --> 00:13:32,000
+éticos que embora às vezes não sejam h
+
+332
+00:13:29,600 --> 00:13:34,240
+não tenho força de lei Eles são muito
+
+333
+00:13:32,000 --> 00:13:37,320
+importantes que sejam atendidos e normas
+
+334
+00:13:34,240 --> 00:13:41,320
+para aprovação de uso do software entre
+
+335
+00:13:37,320 --> 00:13:44,320
+outros essas essas regras elas precisam
+
+336
+00:13:41,320 --> 00:13:44,320
+ser obedecidas pelos
+
+337
+00:13:44,839 --> 00:13:49,600
+desenvolvedores vou falar um pouquinho
+
+338
+00:13:46,959 --> 00:13:52,360
+sobre regras de negócio que às vezes
+
+339
+00:13:49,600 --> 00:13:53,639
+podem ser consideradas como a terceira
+
+340
+00:13:52,360 --> 00:13:56,399
+categoria
+
+341
+00:13:53,639 --> 00:13:59,160
+Ah então as empresas Elas costumam
+
+342
+00:13:56,399 --> 00:14:02,240
+possuir políticas regras normas e
+
+343
+00:13:59,160 --> 00:14:03,839
+procedimentos e que ess e essas normas
+
+344
+00:14:02,240 --> 00:14:06,360
+essas regras elas precisam ser
+
+345
+00:14:03,839 --> 00:14:09,079
+obedecidas pelos seus processos pelas
+
+346
+00:14:06,360 --> 00:14:10,600
+funcionalidades que o software
+
+347
+00:14:09,079 --> 00:14:13,839
+suporta
+
+348
+00:14:10,600 --> 00:14:16,320
+então Além disso as empresas muitas
+
+349
+00:14:13,839 --> 00:14:19,880
+vezes elas precisam obedecer e se
+
+350
+00:14:16,320 --> 00:14:22,560
+adequar a leis e normas municipais
+
+351
+00:14:19,880 --> 00:14:24,279
+estaduais Federais e até mesmo
+
+352
+00:14:22,560 --> 00:14:27,600
+internacionais quando o software se
+
+353
+00:14:24,279 --> 00:14:30,440
+destina a um público externo além do
+
+354
+00:14:27,600 --> 00:14:32,720
+Nacional
+
+355
+00:14:30,440 --> 00:14:36,360
+então
+
+356
+00:14:32,720 --> 00:14:40,320
+ah e também existem situações em que a
+
+357
+00:14:36,360 --> 00:14:42,560
+empresa ela precisa satisfazer obedecer
+
+358
+00:14:40,320 --> 00:14:45,920
+e se adequar a regras normas
+
+359
+00:14:42,560 --> 00:14:48,880
+comportamentos e condições que embora
+
+360
+00:14:45,920 --> 00:14:51,480
+possam não ter força de lei elas são
+
+361
+00:14:48,880 --> 00:14:54,040
+estabelecidas por órgãos de controle por
+
+362
+00:14:51,480 --> 00:14:56,199
+sindicatos por organizações e outras
+
+363
+00:14:54,040 --> 00:14:58,040
+instituições e precisam ser igualmente
+
+364
+00:14:56,199 --> 00:15:01,480
+atendidas
+
+365
+00:14:58,040 --> 00:15:04,279
+ah Ah porque se não forem atendidas isso
+
+366
+00:15:01,480 --> 00:15:06,920
+pode causar problemas protestos
+
+367
+00:15:04,279 --> 00:15:10,040
+prejuízos processos
+
+368
+00:15:06,920 --> 00:15:13,399
+multas descredenciamento e sanções
+
+369
+00:15:10,040 --> 00:15:13,399
+diversas por quê
+
+370
+00:15:13,480 --> 00:15:18,519
+eh porque às vezes eh aliás vamos
+
+371
+00:15:16,839 --> 00:15:20,000
+primeiramente falar isso isso é válido
+
+372
+00:15:18,519 --> 00:15:23,000
+também para softwares que se destinam a
+
+373
+00:15:20,000 --> 00:15:25,600
+grandes públicos Porque eles devem a
+
+374
+00:15:23,000 --> 00:15:27,920
+obedecer a normas leis e comportamentos
+
+375
+00:15:25,600 --> 00:15:30,360
+que são exigidas por órgãos instituições
+
+376
+00:15:27,920 --> 00:15:33,720
+públicos e privados
+
+377
+00:15:30,360 --> 00:15:37,160
+eh e em outras situações existem regras
+
+378
+00:15:33,720 --> 00:15:40,120
+que não não estão escritas ou não são
+
+379
+00:15:37,160 --> 00:15:41,880
+oficiais mas que elas precisam ser
+
+380
+00:15:40,120 --> 00:15:44,959
+obedecidas precisam precisam ser
+
+381
+00:15:41,880 --> 00:15:46,639
+atendidas porque se não forem isso pode
+
+382
+00:15:44,959 --> 00:15:50,160
+ser considerado inaceitável para o
+
+383
+00:15:46,639 --> 00:15:52,800
+público alvo ou por pessoas ou entidades
+
+384
+00:15:50,160 --> 00:15:56,240
+que estejam relacionadas a esse público
+
+385
+00:15:52,800 --> 00:15:58,319
+alvo como por exemplo pais familiares
+
+386
+00:15:56,240 --> 00:16:00,560
+grupos sócios culturais escolas
+
+387
+00:15:58,319 --> 00:16:03,160
+congregações religiosas esse tipo de
+
+388
+00:16:00,560 --> 00:16:06,079
+coisa então às vezes por exemplo e se
+
+389
+00:16:03,160 --> 00:16:07,720
+tratando de um jogo ã pais ou familiares
+
+390
+00:16:06,079 --> 00:16:10,440
+podem não ficar
+
+391
+00:16:07,720 --> 00:16:12,800
+ã confortáveis que os seus filhos
+
+392
+00:16:10,440 --> 00:16:16,360
+utilizam o jogo porque ele não
+
+393
+00:16:12,800 --> 00:16:18,199
+ã obedece a certas regras Não aceita não
+
+394
+00:16:16,360 --> 00:16:20,600
+não atende a
+
+395
+00:16:18,199 --> 00:16:23,120
+certas Convenções
+
+396
+00:16:20,600 --> 00:16:25,720
+sociais isso pode forçar com que o
+
+397
+00:16:23,120 --> 00:16:28,319
+software seja retirado do mercado e até
+
+398
+00:16:25,720 --> 00:16:30,920
+mesmo causar a falência da empresa que o
+
+399
+00:16:28,319 --> 00:16:30,920
+desenvolveu
+
+400
+00:16:31,399 --> 00:16:36,959
+Ah então as regras de negócio elas
+
+401
+00:16:34,800 --> 00:16:39,040
+estabelecem como os requisitos devem ser
+
+402
+00:16:36,959 --> 00:16:40,639
+implementados estabelecendo normas
+
+403
+00:16:39,040 --> 00:16:43,440
+práticas condições restrições e
+
+404
+00:16:40,639 --> 00:16:45,680
+validações E essas normas precisam ser
+
+405
+00:16:43,440 --> 00:16:48,319
+respeitadas por funcionalidades
+
+406
+00:16:45,680 --> 00:16:51,959
+específicas e eventualmente pelo
+
+407
+00:16:48,319 --> 00:16:54,880
+software como um todo e nesse sentido as
+
+408
+00:16:51,959 --> 00:16:57,360
+partes interessadas do tipo reguladoras
+
+409
+00:16:54,880 --> 00:16:59,800
+Elas têm normalmente uma influência
+
+410
+00:16:57,360 --> 00:17:01,920
+muito forte na definição dessas regras
+
+411
+00:16:59,800 --> 00:17:01,920
+de
+
+412
+00:17:02,240 --> 00:17:06,120
+negócio agora vamos falar sobre alguns
+
+413
+00:17:04,600 --> 00:17:07,720
+exemplos de regras de negócio por
+
+414
+00:17:06,120 --> 00:17:10,319
+exemplo em o Sistema de Controle
+
+415
+00:17:07,720 --> 00:17:12,319
+bancário pode pode haver uma regra de
+
+416
+00:17:10,319 --> 00:17:14,199
+negócio em que se estabelece que é
+
+417
+00:17:12,319 --> 00:17:16,559
+preciso ser maior de 18 anos para abrir
+
+418
+00:17:14,199 --> 00:17:18,720
+uma conta corrente e o sistema de
+
+419
+00:17:16,559 --> 00:17:20,720
+biblioteca só se permite fazer um
+
+420
+00:17:18,720 --> 00:17:22,919
+empréstimo de livro se o sócio não tiver
+
+421
+00:17:20,720 --> 00:17:24,640
+atingido o limite máximo de empréstimos
+
+422
+00:17:22,919 --> 00:17:26,760
+e não ter nenhum livro emprestado em
+
+423
+00:17:24,640 --> 00:17:28,199
+atraso então is são regras de negócio
+
+424
+00:17:26,760 --> 00:17:31,120
+que precisam ser atendidas por
+
+425
+00:17:28,199 --> 00:17:34,120
+determinado as
+
+426
+00:17:31,120 --> 00:17:35,880
+funcionalidades E então nós terminamos a
+
+427
+00:17:34,120 --> 00:17:38,120
+segunda parte sobre engenharia de
+
+428
+00:17:35,880 --> 00:17:41,120
+requisitos eu espero que esse vídeo
+
+429
+00:17:38,120 --> 00:17:42,960
+tenha sido útil para vocês se vocês
+
+430
+00:17:41,120 --> 00:17:45,200
+gostaram do vídeo peço que compartilhem
+
+431
+00:17:42,960 --> 00:17:47,120
+com quem possa ter interesse e se ainda
+
+432
+00:17:45,200 --> 00:17:49,600
+não estão inscritos eu gostaria que
+
+433
+00:17:47,120 --> 00:17:51,960
+vocês se inscrevesse no canal e também
+
+434
+00:17:49,600 --> 00:17:54,799
+se fosse possível que vocês curtisse
+
+435
+00:17:51,960 --> 00:17:58,559
+esse vídeo Ah obrigado pela atenção nós
+
+436
+00:17:54,799 --> 00:17:58,559
+nos vemos nas próximas aulas
+

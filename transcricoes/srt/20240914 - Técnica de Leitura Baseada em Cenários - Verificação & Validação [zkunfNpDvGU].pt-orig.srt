@@ -1,0 +1,3808 @@
+1
+00:00:01,400 --> 00:00:05,480
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,280 --> 00:00:07,600
+de software com ênfase um ml Eu sou
+
+3
+00:00:05,480 --> 00:00:09,559
+professor jis GS e eu já atua na área de
+
+4
+00:00:07,600 --> 00:00:11,120
+modelagem de software há vários anos eu
+
+5
+00:00:09,559 --> 00:00:12,599
+tenho quatro livos publicados sobre o
+
+6
+00:00:11,120 --> 00:00:14,519
+assunto e eu já ministrei diversas
+
+7
+00:00:12,599 --> 00:00:16,920
+palestras e cursos técnicos so modelagem
+
+8
+00:00:14,519 --> 00:00:19,960
+de software utilizando a linguagem na
+
+9
+00:00:16,920 --> 00:00:22,240
+aula de hoje eu dar sego ao tema de
+
+10
+00:00:19,960 --> 00:00:25,960
+verificação e validação de software
+
+11
+00:00:22,240 --> 00:00:28,920
+dessa vez abordando a técnica de leitura
+
+12
+00:00:25,960 --> 00:00:31,960
+baseada em cenários Então vamos iniciar
+
+13
+00:00:28,920 --> 00:00:31,960
+a nossa aula
+
+14
+00:00:37,239 --> 00:00:42,200
+então a técnica de leitura baseada em
+
+15
+00:00:39,760 --> 00:00:45,320
+cenários ela costuma ser aplicada
+
+16
+00:00:42,200 --> 00:00:46,760
+principalmente mas não somente em
+
+17
+00:00:45,320 --> 00:00:48,360
+documentos de especificação de
+
+18
+00:00:46,760 --> 00:00:50,120
+requisitos ela é aplicada para
+
+19
+00:00:48,360 --> 00:00:52,359
+inspecionar documento de especificação
+
+20
+00:00:50,120 --> 00:00:55,239
+de requisitos todavia ela pode ser
+
+21
+00:00:52,359 --> 00:00:57,920
+utilizada para verificar outros tipos de
+
+22
+00:00:55,239 --> 00:01:00,519
+artefatos como o nome já diz ela se
+
+23
+00:00:57,920 --> 00:01:02,559
+baseia em cenários de de tal forma que
+
+24
+00:01:00,519 --> 00:01:05,320
+esses cenários sirvam de guia para os
+
+25
+00:01:02,559 --> 00:01:07,479
+revisores durante as inspeções e que
+
+26
+00:01:05,320 --> 00:01:10,920
+permitam simular como o sistema se
+
+27
+00:01:07,479 --> 00:01:14,360
+comportaria em determinadas
+
+28
+00:01:10,920 --> 00:01:17,520
+situações em diversas situações Então
+
+29
+00:01:14,360 --> 00:01:19,439
+como toda a técnica de exeção eh a
+
+30
+00:01:17,520 --> 00:01:21,079
+técnica de leitura baseada em cenários
+
+31
+00:01:19,439 --> 00:01:24,439
+ela tem por objetivo identificar
+
+32
+00:01:21,079 --> 00:01:27,320
+problemas como por exemplo ambiguidades
+
+33
+00:01:24,439 --> 00:01:29,400
+Ou seja quando algo É passivo de mais
+
+34
+00:01:27,320 --> 00:01:31,960
+uma interpretação omissões quando estão
+
+35
+00:01:29,400 --> 00:01:35,640
+faltando informações inconsistências
+
+36
+00:01:31,960 --> 00:01:38,360
+quando há conflitos ou informações se
+
+37
+00:01:35,640 --> 00:01:41,240
+contradizem entre outros tipos de erros
+
+38
+00:01:38,360 --> 00:01:44,159
+falhas ou
+
+39
+00:01:41,240 --> 00:01:48,280
+anomalias então
+
+40
+00:01:44,159 --> 00:01:52,920
+Eh quando se utilizam cenários como guia
+
+41
+00:01:48,280 --> 00:01:55,719
+para inspeção isso força os avaliadores
+
+42
+00:01:52,920 --> 00:01:58,799
+a assumirem um papel ativo de
+
+43
+00:01:55,719 --> 00:02:01,640
+leitura porque muitas vezes é necessário
+
+44
+00:01:58,799 --> 00:02:05,119
+e às vezes até recomendado que os
+
+45
+00:02:01,640 --> 00:02:08,239
+inspetores eles escrevam cenários para
+
+46
+00:02:05,119 --> 00:02:11,039
+inspeção E no momento que Eles seguem um
+
+47
+00:02:08,239 --> 00:02:13,160
+ou mais cenários eh eles passam a
+
+48
+00:02:11,039 --> 00:02:14,800
+adquirir uma percepção real do software
+
+49
+00:02:13,160 --> 00:02:16,920
+descrito no documento de especificação
+
+50
+00:02:14,800 --> 00:02:16,920
+de
+
+51
+00:02:18,400 --> 00:02:24,040
+requisitos então já que os inspetores
+
+52
+00:02:21,200 --> 00:02:27,640
+eles são forçados a exercer um papel
+
+53
+00:02:24,040 --> 00:02:29,319
+mais ativo então eles são obrigados a
+
+54
+00:02:27,640 --> 00:02:30,360
+pensar mais profundamente sobre o
+
+55
+00:02:29,319 --> 00:02:32,400
+software
+
+56
+00:02:30,360 --> 00:02:35,440
+a analisar melhor a especificação de
+
+57
+00:02:32,400 --> 00:02:38,080
+requisitos então uma vez que eles obtêm
+
+58
+00:02:35,440 --> 00:02:40,080
+um entendimento mais profundo então
+
+59
+00:02:38,080 --> 00:02:42,000
+Normalmente eles conseguem achar
+
+60
+00:02:40,080 --> 00:02:45,879
+defeitos mais sutis defeitos mais
+
+61
+00:02:42,000 --> 00:02:45,879
+implícitos defeitos mais escondidos
+
+62
+00:02:46,879 --> 00:02:54,280
+ah então essa técnica ela pode fazer uso
+
+63
+00:02:51,599 --> 00:02:57,000
+de perguntas e listas de verificação
+
+64
+00:02:54,280 --> 00:02:59,239
+específicas para cada cenário ou
+
+65
+00:02:57,000 --> 00:03:01,680
+conjunto de cenários que ajudam a
+
+66
+00:02:59,239 --> 00:03:03,920
+descobrir os efeitos diferente da
+
+67
+00:03:01,680 --> 00:03:06,799
+técnica de leitura baseada em listas de
+
+68
+00:03:03,920 --> 00:03:09,840
+verificação que foi explicada na aula
+
+69
+00:03:06,799 --> 00:03:12,640
+anterior Ah aqui cada lista de
+
+70
+00:03:09,840 --> 00:03:15,440
+verificação costuma ser adaptada para
+
+71
+00:03:12,640 --> 00:03:17,360
+cada cenário ou conjunto de cenários que
+
+72
+00:03:15,440 --> 00:03:19,200
+está sendo examinado enquanto que na
+
+73
+00:03:17,360 --> 00:03:21,840
+técnica de leitura baseada em lista de
+
+74
+00:03:19,200 --> 00:03:25,799
+verificação a lista de verificação em si
+
+75
+00:03:21,840 --> 00:03:31,439
+era voltada para o artefato comum
+
+76
+00:03:25,799 --> 00:03:34,680
+todo bom então dentro dessa técnica cada
+
+77
+00:03:31,439 --> 00:03:37,920
+inspetor pode e é até mesmo recomendado
+
+78
+00:03:34,680 --> 00:03:41,239
+que ele utilize um cenário diferente com
+
+79
+00:03:37,920 --> 00:03:43,439
+responsabilidades diferentes então é
+
+80
+00:03:41,239 --> 00:03:46,000
+preciso selecionar uma combinação de
+
+81
+00:03:43,439 --> 00:03:47,840
+cenários que cubram todas as
+
+82
+00:03:46,000 --> 00:03:51,239
+características todos os aspectos do
+
+83
+00:03:47,840 --> 00:03:53,400
+documento sobre inspeção e e que ess
+
+84
+00:03:51,239 --> 00:03:55,959
+cenários eles sejam o menos redundante
+
+85
+00:03:53,400 --> 00:03:59,120
+possíveis entre si
+
+86
+00:03:55,959 --> 00:04:01,640
+Ah então os cenários eles precisam ser
+
+87
+00:03:59,120 --> 00:04:04,360
+definidos a partir da de descrições
+
+88
+00:04:01,640 --> 00:04:07,079
+parciais do sistema ou do e do
+
+89
+00:04:04,360 --> 00:04:09,439
+comportamento Geral do
+
+90
+00:04:07,079 --> 00:04:11,319
+software com relação à orientação de
+
+91
+00:04:09,439 --> 00:04:15,280
+leitura a orientação de leitura foi
+
+92
+00:04:11,319 --> 00:04:19,320
+ensinada em algumas aulas anteriores
+
+93
+00:04:15,280 --> 00:04:22,520
+ela pode ser intuitiva não sistemática
+
+94
+00:04:19,320 --> 00:04:24,560
+sistemática e altamente sistemática a a
+
+95
+00:04:22,520 --> 00:04:26,800
+orientação de leitura da técnica de
+
+96
+00:04:24,560 --> 00:04:29,240
+leitura baseada em cenários ela é
+
+97
+00:04:26,800 --> 00:04:31,680
+sistemática por quê Porque ela segue um
+
+98
+00:04:29,240 --> 00:04:34,479
+processo estruturado para revisar os
+
+99
+00:04:31,680 --> 00:04:36,880
+requisitos os cenários eles podem ser
+
+100
+00:04:34,479 --> 00:04:40,240
+descritos de maneira mais livre pode ser
+
+101
+00:04:36,880 --> 00:04:44,479
+descritos de forma textual livre
+
+102
+00:04:40,240 --> 00:04:47,440
+mas a análise desses cenários ela é
+
+103
+00:04:44,479 --> 00:04:50,160
+guiada por etapas muito bem definidas e
+
+104
+00:04:47,440 --> 00:04:52,639
+que precisam ser executadas em uma
+
+105
+00:04:50,160 --> 00:04:52,639
+sequência
+
+106
+00:04:53,199 --> 00:04:56,880
+lógica Então quais são as
+
+107
+00:04:55,080 --> 00:04:59,160
+características que tornam essa técnica
+
+108
+00:04:56,880 --> 00:05:00,639
+de leitura sistemática bom existe um
+
+109
+00:04:59,160 --> 00:05:04,000
+plane
+
+110
+00:05:00,639 --> 00:05:06,560
+existe a execução desse do dos Passos
+
+111
+00:05:04,000 --> 00:05:09,560
+definidos no planejamento existe uma
+
+112
+00:05:06,560 --> 00:05:11,479
+orientação específica de como eh
+
+113
+00:05:09,560 --> 00:05:13,919
+procurar por erros e é feita uma
+
+114
+00:05:11,479 --> 00:05:15,199
+documentação dos erros encontrados e os
+
+115
+00:05:13,919 --> 00:05:17,199
+erros são
+
+116
+00:05:15,199 --> 00:05:20,120
+categorizados então isso são
+
+117
+00:05:17,199 --> 00:05:22,800
+características de uma técnica
+
+118
+00:05:20,120 --> 00:05:27,560
+sistemática então durante o planejamento
+
+119
+00:05:22,800 --> 00:05:30,560
+o cenários eles são planejados e ou
+
+120
+00:05:27,560 --> 00:05:32,680
+selecionados dependendo se
+
+121
+00:05:30,560 --> 00:05:35,000
+os cenários já existem como por exemplo
+
+122
+00:05:32,680 --> 00:05:38,720
+caso de uso ou se é preciso
+
+123
+00:05:35,000 --> 00:05:41,800
+criar cenários para analisar a o
+
+124
+00:05:38,720 --> 00:05:43,759
+documento de espação de requisitos Então
+
+125
+00:05:41,800 --> 00:05:46,479
+os cenários eles são planejados e
+
+126
+00:05:43,759 --> 00:05:49,639
+selecionados tomando como base situações
+
+127
+00:05:46,479 --> 00:05:52,919
+reais de uso do software durante a
+
+128
+00:05:49,639 --> 00:05:55,240
+execução cada cenário é examinado de
+
+129
+00:05:52,919 --> 00:05:55,240
+maneira
+
+130
+00:05:55,600 --> 00:06:00,080
+consistente se tenta garantir que todos
+
+131
+00:05:58,039 --> 00:06:05,880
+os requisitos relevantes para contexto
+
+132
+00:06:00,080 --> 00:06:09,520
+do cenário em questão sejam revisados e
+
+133
+00:06:05,880 --> 00:06:11,560
+ah com relação a orientação específica
+
+134
+00:06:09,520 --> 00:06:14,720
+Como já foi falado os cenários eles
+
+135
+00:06:11,560 --> 00:06:17,440
+podem ser mais textuais mais narrativos
+
+136
+00:06:14,720 --> 00:06:19,680
+ou podem ser estruturados mas mesmo que
+
+137
+00:06:17,440 --> 00:06:22,280
+eles se que eles possam ser narrativos
+
+138
+00:06:19,680 --> 00:06:24,520
+então eles ainda assim eles serão
+
+139
+00:06:22,280 --> 00:06:27,840
+acompanhados por um conjunto de
+
+140
+00:06:24,520 --> 00:06:30,319
+perguntas direcionadas e ou listas de
+
+141
+00:06:27,840 --> 00:06:32,440
+verificação então isso garante que o
+
+142
+00:06:30,319 --> 00:06:35,720
+processo de inspeção seja orientado para
+
+143
+00:06:32,440 --> 00:06:38,880
+a detecção de um conjunto de erros bem
+
+144
+00:06:35,720 --> 00:06:41,680
+identificados um conjunto de erros
+
+145
+00:06:38,880 --> 00:06:44,319
+específicos com relação à documentação
+
+146
+00:06:41,680 --> 00:06:46,759
+ah essa técnica de essa técnica de
+
+147
+00:06:44,319 --> 00:06:50,000
+leitura determina o registro das
+
+148
+00:06:46,759 --> 00:06:52,520
+observações e resultados incluindo os
+
+149
+00:06:50,000 --> 00:06:55,800
+erros que foram encontrados de maneira
+
+150
+00:06:52,520 --> 00:06:59,639
+formal os erros devem ser categorizados
+
+151
+00:06:55,800 --> 00:07:01,759
+de acordo com o seu tipo então ã
+
+152
+00:06:59,639 --> 00:07:04,639
+mesmo que haja uma certa flexibilidade
+
+153
+00:07:01,759 --> 00:07:07,479
+na construção dos cenários a técnica em
+
+154
+00:07:04,639 --> 00:07:10,400
+si é uma abordagem controlada
+
+155
+00:07:07,479 --> 00:07:12,800
+estruturada e isso caracteriza uma
+
+156
+00:07:10,400 --> 00:07:16,080
+técnica
+
+157
+00:07:12,800 --> 00:07:17,960
+sistemática vamos falar a um pouco sobre
+
+158
+00:07:16,080 --> 00:07:21,160
+a responsabilidade do Inspetor aqui eu
+
+159
+00:07:17,960 --> 00:07:25,120
+coloquei uma figurinha do homem-aranha
+
+160
+00:07:21,160 --> 00:07:26,599
+com o Dogma a máxima mais comum que ele
+
+161
+00:07:25,120 --> 00:07:29,039
+costuma utilizar que é com grandes
+
+162
+00:07:26,599 --> 00:07:30,759
+poderes vem grandes responsabilidades
+
+163
+00:07:29,039 --> 00:07:34,120
+bom com relação à responsabilidade do
+
+164
+00:07:30,759 --> 00:07:36,759
+Inspetor ela é específica por quê Porque
+
+165
+00:07:34,120 --> 00:07:39,319
+é muito comum que cada inspetor examine
+
+166
+00:07:36,759 --> 00:07:41,240
+um artefato considerando um cenário o
+
+167
+00:07:39,319 --> 00:07:43,319
+conjunto de cenários
+
+168
+00:07:41,240 --> 00:07:44,720
+diferentes porém com relação à
+
+169
+00:07:43,319 --> 00:07:46,759
+responsabilidade da equipe ela é
+
+170
+00:07:44,720 --> 00:07:49,599
+Idêntica porque todos os inspetores usam
+
+171
+00:07:46,759 --> 00:07:49,599
+a mesma técnica de
+
+172
+00:07:50,159 --> 00:07:54,800
+leitura falando um pouco sobre os
+
+173
+00:07:52,360 --> 00:07:58,199
+cenários os cenários eles podem ser de
+
+174
+00:07:54,800 --> 00:08:00,800
+texto livre ou seja descrições textuais
+
+175
+00:07:58,199 --> 00:08:02,560
+em formato específico Ou eles podem ser
+
+176
+00:08:00,800 --> 00:08:06,000
+estruturados ou
+
+177
+00:08:02,560 --> 00:08:07,120
+seja como por exemplo cenários de caso
+
+178
+00:08:06,000 --> 00:08:09,639
+de uso
+
+179
+00:08:07,120 --> 00:08:13,800
+Ah eu vou explicar as vantagens de
+
+180
+00:08:09,639 --> 00:08:16,960
+utilizar cenários de texto e cenários
+
+181
+00:08:13,800 --> 00:08:20,759
+estruturados Então as vantagens de usar
+
+182
+00:08:16,960 --> 00:08:23,800
+cenários de texto não estruturados as
+
+183
+00:08:20,759 --> 00:08:26,599
+vantagens são flexibilidade
+
+184
+00:08:23,800 --> 00:08:28,879
+adaptabilidade facilidade de criação
+
+185
+00:08:26,599 --> 00:08:31,800
+foco nos problemas envolvimento das
+
+186
+00:08:28,879 --> 00:08:33,399
+partes interessadas comunicação Clara e
+
+187
+00:08:31,800 --> 00:08:35,120
+melhor cobertura de requisitos não
+
+188
+00:08:33,399 --> 00:08:36,680
+funcionais vamos falar um pouquinho
+
+189
+00:08:35,120 --> 00:08:39,680
+sobre cada uma dessas
+
+190
+00:08:36,680 --> 00:08:42,680
+vantagens com relação à flexibilidade
+
+191
+00:08:39,680 --> 00:08:45,880
+então h quando se trabalha com cenários
+
+192
+00:08:42,680 --> 00:08:49,680
+de texto mais livre ou menos estruturado
+
+193
+00:08:45,880 --> 00:08:52,959
+Então os revisores eles podem focar em
+
+194
+00:08:49,680 --> 00:08:55,440
+aspectos específicos dos requisitos sem
+
+195
+00:08:52,959 --> 00:08:57,640
+se restringir eh por um formato mais
+
+196
+00:08:55,440 --> 00:08:59,720
+rígido porque casos de uso costumam ser
+
+197
+00:08:57,640 --> 00:09:03,079
+mais estruturados seguem um formato ato
+
+198
+00:08:59,720 --> 00:09:06,320
+que deve ser obedecido e isso é bastante
+
+199
+00:09:03,079 --> 00:09:09,000
+útil quando se deseja explorar áreas do
+
+200
+00:09:06,320 --> 00:09:11,760
+software que não estão claramente
+
+201
+00:09:09,000 --> 00:09:15,600
+definidas ou que simplesmente não foram
+
+202
+00:09:11,760 --> 00:09:18,680
+cobertas pelos casos de uso com relação
+
+203
+00:09:15,600 --> 00:09:21,720
+à adaptabilidade cenários de texto mais
+
+204
+00:09:18,680 --> 00:09:25,240
+simples eles podem ser ajustados com
+
+205
+00:09:21,720 --> 00:09:28,399
+mais facilidade do que caso de uso ah
+
+206
+00:09:25,240 --> 00:09:31,040
+então essa adaptabilidade permite que
+
+207
+00:09:28,399 --> 00:09:33,920
+eles sejam ajustados para focar em
+
+208
+00:09:31,040 --> 00:09:37,680
+situações específicas ou a novas
+
+209
+00:09:33,920 --> 00:09:40,160
+percepções que são descobertas durante o
+
+210
+00:09:37,680 --> 00:09:40,160
+processo de
+
+211
+00:09:40,720 --> 00:09:44,680
+revisão com relação à facilidade de
+
+212
+00:09:43,320 --> 00:09:47,480
+criação
+
+213
+00:09:44,680 --> 00:09:49,279
+ah escrever cenários utilizando um
+
+214
+00:09:47,480 --> 00:09:52,200
+formato mais livre costuma ser mais
+
+215
+00:09:49,279 --> 00:09:55,240
+rápido e exigir menos esforço e isso
+
+216
+00:09:52,200 --> 00:09:58,360
+pode ser vantajoso em situações que o
+
+217
+00:09:55,240 --> 00:10:02,279
+tempo é limitado quando se deseja
+
+218
+00:09:58,360 --> 00:10:04,120
+envolver partes interessadas que H estão
+
+219
+00:10:02,279 --> 00:10:06,399
+pouco familiarizados ou não estão
+
+220
+00:10:04,120 --> 00:10:09,040
+familiarizados com técnicas formais de
+
+221
+00:10:06,399 --> 00:10:11,959
+modelagem então escrever um texto mais
+
+222
+00:10:09,040 --> 00:10:14,720
+livre eh permite que elas
+
+223
+00:10:11,959 --> 00:10:18,200
+eh se envolvam melhor no processo
+
+224
+00:10:14,720 --> 00:10:19,560
+entendam melhor o processo ou em em
+
+225
+00:10:18,200 --> 00:10:20,839
+situações que os casos de usos
+
+226
+00:10:19,560 --> 00:10:23,760
+relacionados à aquela situação
+
+227
+00:10:20,839 --> 00:10:26,519
+específica não existem não foram
+
+228
+00:10:23,760 --> 00:10:26,519
+produzidos
+
+229
+00:10:27,040 --> 00:10:31,920
+ah Uma Outra vantagem é F os problemas
+
+230
+00:10:30,160 --> 00:10:35,839
+os cenários informais eles podem ser
+
+231
+00:10:31,920 --> 00:10:40,399
+direcionados para áreas onde se suspeita
+
+232
+00:10:35,839 --> 00:10:43,639
+que haja problemas Ah então Eh se
+
+233
+00:10:40,399 --> 00:10:46,800
+permite uma inspeção mais
+
+234
+00:10:43,639 --> 00:10:48,360
+focada Ainda há o melhor envolvimento
+
+235
+00:10:46,800 --> 00:10:51,399
+das partes interessadas e uma
+
+236
+00:10:48,360 --> 00:10:53,519
+comunicação mais clara com relação ao
+
+237
+00:10:51,399 --> 00:10:56,720
+envolvimento das partes interessadas eh
+
+238
+00:10:53,519 --> 00:10:59,880
+trabalhar com cenários de texto livre
+
+239
+00:10:56,720 --> 00:11:01,959
+eh facilita mais a participação das
+
+240
+00:10:59,880 --> 00:11:04,560
+partes interessadas Porque como já foi
+
+241
+00:11:01,959 --> 00:11:07,440
+falado antes ã pessoas não
+
+242
+00:11:04,560 --> 00:11:09,279
+familiarizadas com formatos formais como
+
+243
+00:11:07,440 --> 00:11:11,760
+usuários finais ou representantes de
+
+244
+00:11:09,279 --> 00:11:14,320
+negócio podem ter uma certa dificuldade
+
+245
+00:11:11,760 --> 00:11:16,320
+em entender em caso de uso então elas
+
+246
+00:11:14,320 --> 00:11:20,000
+têm mais facilidade em cenários de texto
+
+247
+00:11:16,320 --> 00:11:22,079
+livre e a comunicação Clara é que as
+
+248
+00:11:20,000 --> 00:11:25,120
+descrições narrativas elas podem ser
+
+249
+00:11:22,079 --> 00:11:29,279
+mais fácil entender e discutir por esse
+
+250
+00:11:25,120 --> 00:11:29,279
+tipo de usuário ah
+
+251
+00:11:30,040 --> 00:11:36,079
+ainda com relação à melhor cobertura de
+
+252
+00:11:32,880 --> 00:11:38,880
+requisitos não funcionais ah caso de uso
+
+253
+00:11:36,079 --> 00:11:41,720
+normalmente se concentram principalmente
+
+254
+00:11:38,880 --> 00:11:43,720
+em requisitos funcionais requisitos não
+
+255
+00:11:41,720 --> 00:11:46,040
+funcionais podem ser citados também
+
+256
+00:11:43,720 --> 00:11:48,279
+podem ser comentados mas maior enfoque
+
+257
+00:11:46,040 --> 00:11:51,800
+está no requisito funcional um caso de
+
+258
+00:11:48,279 --> 00:11:53,279
+uso sempre descreve cenários sempre não
+
+259
+00:11:51,800 --> 00:11:56,720
+mas na maioria das vezes descreve
+
+260
+00:11:53,279 --> 00:12:00,399
+cenários relativos a uma funcionalidade
+
+261
+00:11:56,720 --> 00:12:03,240
+a um a um requisito funcional específico
+
+262
+00:12:00,399 --> 00:12:05,200
+então uma abordagem textual mais simples
+
+263
+00:12:03,240 --> 00:12:07,959
+pode permitir a cobertura com mais
+
+264
+00:12:05,200 --> 00:12:10,680
+profundidade de alguns requisitos não
+
+265
+00:12:07,959 --> 00:12:13,320
+funcionais necessários a um cenário
+
+266
+00:12:10,680 --> 00:12:15,399
+específico ou ao sistema como um todo o
+
+267
+00:12:13,320 --> 00:12:18,160
+que é aliás mais
+
+268
+00:12:15,399 --> 00:12:21,320
+comum agora vou falar sobre as vantagens
+
+269
+00:12:18,160 --> 00:12:24,680
+de utilizar cenários de caso de uso caso
+
+270
+00:12:21,320 --> 00:12:28,160
+de uso eles permitem
+
+271
+00:12:24,680 --> 00:12:30,240
+criar vários cenários como cenário
+
+272
+00:12:28,160 --> 00:12:32,199
+principal cenários alternativos e
+
+273
+00:12:30,240 --> 00:12:35,800
+cenários de sessão para um determinado
+
+274
+00:12:32,199 --> 00:12:38,079
+requisito funcional Então as principais
+
+275
+00:12:35,800 --> 00:12:41,120
+vantagens são foco no comportamento real
+
+276
+00:12:38,079 --> 00:12:43,959
+do sistema clareza e objetividade
+
+277
+00:12:41,120 --> 00:12:46,360
+cobertura abrangente de funcionalidades
+
+278
+00:12:43,959 --> 00:12:49,120
+maior facilidade para detectar omissões
+
+279
+00:12:46,360 --> 00:12:51,240
+e inconsistências maior alinhamento com
+
+280
+00:12:49,120 --> 00:12:53,160
+as necessidades das partes interessadas
+
+281
+00:12:51,240 --> 00:12:57,240
+melhor identificação de falhas de
+
+282
+00:12:53,160 --> 00:13:00,000
+usabilidade e maior testabilidade dos
+
+283
+00:12:57,240 --> 00:13:01,800
+requisitos vamos falar pouquinho sobre o
+
+284
+00:13:00,000 --> 00:13:05,399
+foco no comportamento real do sistema
+
+285
+00:13:01,800 --> 00:13:07,399
+essa é a primeira parte então como já
+
+286
+00:13:05,399 --> 00:13:10,399
+foi falado caso de uso descreve o
+
+287
+00:13:07,399 --> 00:13:12,800
+comportamento funcional do software em
+
+288
+00:13:10,399 --> 00:13:14,560
+interações reais ou seja o comportamento
+
+289
+00:13:12,800 --> 00:13:18,079
+de requisitos funcionais
+
+290
+00:13:14,560 --> 00:13:20,920
+Ah ele permite a que a revisão seja
+
+291
+00:13:18,079 --> 00:13:24,800
+feita com base no uso prático do sistema
+
+292
+00:13:20,920 --> 00:13:27,639
+que já foi analisado e descrito por meio
+
+293
+00:13:24,800 --> 00:13:29,680
+de caso de uso e garante que os
+
+294
+00:13:27,639 --> 00:13:31,920
+requisitos eles capturam cor as
+
+295
+00:13:29,680 --> 00:13:33,600
+funcionalidades
+
+296
+00:13:31,920 --> 00:13:36,040
+necessárias
+
+297
+00:13:33,600 --> 00:13:38,360
+ainda ao se verificar cenários de caso
+
+298
+00:13:36,040 --> 00:13:40,120
+de uso o inspetor avalia como o sistema
+
+299
+00:13:38,360 --> 00:13:42,800
+realmente se comporta diante de
+
+300
+00:13:40,120 --> 00:13:45,360
+interações específicas com o usuário
+
+301
+00:13:42,800 --> 00:13:49,440
+isso torna a validação mais realista
+
+302
+00:13:45,360 --> 00:13:52,079
+mais próxima de uma de situações reais e
+
+303
+00:13:49,440 --> 00:13:54,600
+contextualizada com relação à clareza e
+
+304
+00:13:52,079 --> 00:13:57,079
+objetividade essa é a primeira parte
+
+305
+00:13:54,600 --> 00:14:00,720
+então os cenários de casos de uso eles
+
+306
+00:13:57,079 --> 00:14:03,839
+são em geral estruturados e melhor
+
+307
+00:14:00,720 --> 00:14:07,360
+detalhados do que cenários de caso de
+
+308
+00:14:03,839 --> 00:14:09,959
+uso cenários de texto Livre e eles
+
+309
+00:14:07,360 --> 00:14:12,800
+contêm diversas informações como por
+
+310
+00:14:09,959 --> 00:14:15,440
+exemplo pré-condições pós condições
+
+311
+00:14:12,800 --> 00:14:19,399
+ações de ator ações de sistema regras de
+
+312
+00:14:15,440 --> 00:14:21,519
+negócio entre outras e isso permite ah a
+
+313
+00:14:19,399 --> 00:14:25,079
+identificação de erros inconsistências
+
+314
+00:14:21,519 --> 00:14:29,399
+ou lacunas com maior facilidade do que
+
+315
+00:14:25,079 --> 00:14:32,040
+eh cenários de texto Livre
+
+316
+00:14:29,399 --> 00:14:34,160
+ainda falando sobre clareza e
+
+317
+00:14:32,040 --> 00:14:36,560
+objetividade cada caso de uso tem um
+
+318
+00:14:34,160 --> 00:14:40,279
+fluxo definido
+
+319
+00:14:36,560 --> 00:14:42,120
+ah por vezes tem mais de um fluxo isso
+
+320
+00:14:40,279 --> 00:14:45,320
+torna o processo de leitura mais
+
+321
+00:14:42,120 --> 00:14:47,519
+objetivo e organizado e também fornece
+
+322
+00:14:45,320 --> 00:14:49,160
+um contexto Claro paraos revisores sobre
+
+323
+00:14:47,519 --> 00:14:52,079
+como o sistema deverá
+
+324
+00:14:49,160 --> 00:14:56,680
+funcionar
+
+325
+00:14:52,079 --> 00:14:56,680
+ah relação a cobertura abrangente de
+
+326
+00:14:56,800 --> 00:15:01,360
+funcionalidades através de cenários de
+
+327
+00:14:59,079 --> 00:15:04,920
+caso de uso eu posso cobrir diversos
+
+328
+00:15:01,360 --> 00:15:08,000
+fluxos possíveis relativos ao software
+
+329
+00:15:04,920 --> 00:15:10,399
+ou ao requisito funcional específico Eh
+
+330
+00:15:08,000 --> 00:15:14,000
+esses fluxos eles são representados por
+
+331
+00:15:10,399 --> 00:15:15,680
+cenários principais alternativos e Deão
+
+332
+00:15:14,000 --> 00:15:18,160
+obviamente os cenários alternativos de
+
+333
+00:15:15,680 --> 00:15:20,120
+excepção não são obrigatórios em todo
+
+334
+00:15:18,160 --> 00:15:21,759
+caso de uso mas costumam existir e
+
+335
+00:15:20,120 --> 00:15:25,639
+costumam ser úteis mas pelo menos o
+
+336
+00:15:21,759 --> 00:15:29,120
+cenário principal Deve existir então
+
+337
+00:15:25,639 --> 00:15:31,399
+ã isso permite uma verificação mais
+
+338
+00:15:29,120 --> 00:15:34,600
+completa e garante que todos os
+
+339
+00:15:31,399 --> 00:15:36,720
+requisitos críticos foram adequadamente
+
+340
+00:15:34,600 --> 00:15:38,120
+representados ainda falando sobre a
+
+341
+00:15:36,720 --> 00:15:42,560
+cobertura
+
+342
+00:15:38,120 --> 00:15:45,880
+ah cenários alternativos de exceção eles
+
+343
+00:15:42,560 --> 00:15:47,759
+auxiliam que seja verificado se o
+
+344
+00:15:45,880 --> 00:15:50,839
+software realmente lida de forma
+
+345
+00:15:47,759 --> 00:15:53,720
+adequada com situações imprevistas ou
+
+346
+00:15:50,839 --> 00:15:53,720
+fora do fluxo
+
+347
+00:15:53,800 --> 00:16:00,920
+normal com relação à maior facilidade
+
+348
+00:15:56,480 --> 00:16:00,920
+para detectar omissões e
+
+349
+00:16:01,600 --> 00:16:06,079
+distâncias trabalhando com cenários de
+
+350
+00:16:04,040 --> 00:16:08,959
+caso de uso
+
+351
+00:16:06,079 --> 00:16:11,600
+é é mais fácil identificar requisitos
+
+352
+00:16:08,959 --> 00:16:13,399
+faltantes ou incompletos porque a
+
+353
+00:16:11,600 --> 00:16:15,120
+técnica ela força uma análise do
+
+354
+00:16:13,399 --> 00:16:17,519
+comportamento completo do software em
+
+355
+00:16:15,120 --> 00:16:20,240
+situações reais
+
+356
+00:16:17,519 --> 00:16:22,600
+Ah também permite o maior alento com as
+
+357
+00:16:20,240 --> 00:16:24,160
+necessidades das partes interessadas os
+
+358
+00:16:22,600 --> 00:16:26,000
+casos uso eles são criados para
+
+359
+00:16:24,160 --> 00:16:28,920
+representar as interações do usuários
+
+360
+00:16:26,000 --> 00:16:30,399
+finais com software e isso permite
+
+361
+00:16:28,920 --> 00:16:32,720
+determinar se os requisitos estão
+
+362
+00:16:30,399 --> 00:16:35,120
+alinhados com as expectativas e
+
+363
+00:16:32,720 --> 00:16:37,480
+necessidades das partes
+
+364
+00:16:35,120 --> 00:16:41,199
+interessadas e isso garante que o
+
+365
+00:16:37,480 --> 00:16:44,560
+software seja funcional e útil então a
+
+366
+00:16:41,199 --> 00:16:47,319
+perspectiva do do usuário é um aspecto
+
+367
+00:16:44,560 --> 00:16:50,199
+essencial que precisa ser verificado
+
+368
+00:16:47,319 --> 00:16:52,279
+durante a inspeção e isso é feito por
+
+369
+00:16:50,199 --> 00:16:57,360
+meio da validação de como o software
+
+370
+00:16:52,279 --> 00:17:01,720
+suportará as ações e decisões dos
+
+371
+00:16:57,360 --> 00:17:04,400
+usuários e quais as suas respostas
+
+372
+00:17:01,720 --> 00:17:06,039
+Ah também trabalhar com cenários de caso
+
+373
+00:17:04,400 --> 00:17:07,919
+de uso permite uma melhor identificação
+
+374
+00:17:06,039 --> 00:17:10,799
+de falhas de usabilidade uma vez que
+
+375
+00:17:07,919 --> 00:17:13,039
+caso de uso eles prescrevem Como será a
+
+376
+00:17:10,799 --> 00:17:16,079
+interação entre os usuários e o
+
+377
+00:17:13,039 --> 00:17:18,559
+software então é mais fácil detectar
+
+378
+00:17:16,079 --> 00:17:22,079
+problemas de usabilidade e de fluxos
+
+379
+00:17:18,559 --> 00:17:25,400
+confusos ou mal definidos e isso permite
+
+380
+00:17:22,079 --> 00:17:29,600
+que os requisitos sejam ajustados para
+
+381
+00:17:25,400 --> 00:17:31,760
+eh cobrir essas lacunas
+
+382
+00:17:29,600 --> 00:17:34,960
+maior testabilidade dos requisitos os
+
+383
+00:17:31,760 --> 00:17:37,559
+casos de uso como eles descrevem
+
+384
+00:17:34,960 --> 00:17:40,320
+cenários tanto principais como
+
+385
+00:17:37,559 --> 00:17:43,120
+alternativos como deceção os cenários
+
+386
+00:17:40,320 --> 00:17:44,480
+são descritos passo a passo Isso
+
+387
+00:17:43,120 --> 00:17:46,760
+facilita
+
+388
+00:17:44,480 --> 00:17:50,960
+a
+
+389
+00:17:46,760 --> 00:17:53,799
+a a concepção de testes para verificar
+
+390
+00:17:50,960 --> 00:17:56,559
+esses cenários
+
+391
+00:17:53,799 --> 00:17:58,320
+então facilita mais que os requisitos
+
+392
+00:17:56,559 --> 00:17:59,400
+eles sejam validados Ou seja que se
+
+393
+00:17:58,320 --> 00:18:02,240
+determ
+
+394
+00:17:59,400 --> 00:18:03,919
+se eles foram realmente desenvolvidos de
+
+395
+00:18:02,240 --> 00:18:06,280
+acordo com o que foi
+
+396
+00:18:03,919 --> 00:18:08,200
+especificado e uma vez que eu tenho
+
+397
+00:18:06,280 --> 00:18:10,120
+requisitos testáveis eles são mais
+
+398
+00:18:08,200 --> 00:18:11,360
+fáceis de implementar e verificar
+
+399
+00:18:10,120 --> 00:18:14,799
+durante o
+
+400
+00:18:11,360 --> 00:18:16,960
+desenvolvimento bom ah falar um
+
+401
+00:18:14,799 --> 00:18:19,919
+pouquinho sobre as etapas da técnica de
+
+402
+00:18:16,960 --> 00:18:21,600
+leitura baseada em cenário as etapas
+
+403
+00:18:19,919 --> 00:18:23,760
+principais são identificação dos
+
+404
+00:18:21,600 --> 00:18:26,120
+cenários principais definição de
+
+405
+00:18:23,760 --> 00:18:29,000
+objetivos claros para cada cenário
+
+406
+00:18:26,120 --> 00:18:30,799
+simulação do uso do software e documenta
+
+407
+00:18:29,000 --> 00:18:32,200
+dos problemas encontrados vamos falar
+
+408
+00:18:30,799 --> 00:18:35,000
+sobre cada uma
+
+409
+00:18:32,200 --> 00:18:38,280
+delas com relação à identificação dos
+
+410
+00:18:35,000 --> 00:18:41,320
+cenários principais então nessa etapa os
+
+411
+00:18:38,280 --> 00:18:43,200
+cenários que cobrem os principais fluxos
+
+412
+00:18:41,320 --> 00:18:46,200
+de uso do software eles
+
+413
+00:18:43,200 --> 00:18:46,200
+são
+
+414
+00:18:46,520 --> 00:18:51,200
+selecionados deve-se incluir também os
+
+415
+00:18:49,039 --> 00:18:53,799
+cenários alternativos de deceção além
+
+416
+00:18:51,200 --> 00:18:53,799
+dos cenários
+
+417
+00:18:54,000 --> 00:18:59,320
+principais durante a etapa da da
+
+418
+00:18:56,600 --> 00:19:02,039
+definição de objetivos claros para cada
+
+419
+00:18:59,320 --> 00:19:04,760
+o nome já diz se determina Qual é o
+
+420
+00:19:02,039 --> 00:19:08,840
+objetivo da do que vai ser inspecionado
+
+421
+00:19:04,760 --> 00:19:11,120
+em cada cenário então H exemplos são se
+
+422
+00:19:08,840 --> 00:19:13,000
+as informações a serem fornecidas estão
+
+423
+00:19:11,120 --> 00:19:15,200
+corretas se as saídas estão de acordo
+
+424
+00:19:13,000 --> 00:19:17,080
+com o esperado se as regras de negócio
+
+425
+00:19:15,200 --> 00:19:20,120
+consistências e validações estão
+
+426
+00:19:17,080 --> 00:19:23,200
+corretas e completas então para isso
+
+427
+00:19:20,120 --> 00:19:26,159
+pode-se e é até recomendado que se criem
+
+428
+00:19:23,200 --> 00:19:30,720
+listas de verificação específicas para
+
+429
+00:19:26,159 --> 00:19:30,720
+cada cenário ou para o software como
+
+430
+00:19:30,919 --> 00:19:35,559
+todo com relação à etapa de simulação de
+
+431
+00:19:33,679 --> 00:19:37,840
+uso do software os revisores eles
+
+432
+00:19:35,559 --> 00:19:39,400
+percorrem os cenários tentando
+
+433
+00:19:37,840 --> 00:19:41,600
+determinar se os requisitos e a
+
+434
+00:19:39,400 --> 00:19:43,799
+documentação realmente suportam
+
+435
+00:19:41,600 --> 00:19:51,120
+adequadamente o comportamento esperado
+
+436
+00:19:43,799 --> 00:19:52,240
+Ah para aquele caso de uso e Ah para
+
+437
+00:19:51,120 --> 00:19:55,480
+aquele caso de uso ou para aquele
+
+438
+00:19:52,240 --> 00:19:56,960
+cenário obviamente h e depois durante a
+
+439
+00:19:55,480 --> 00:19:58,799
+etapa de documentação dos problemas
+
+440
+00:19:56,960 --> 00:20:01,120
+encontrados
+
+441
+00:19:58,799 --> 00:20:03,080
+Como já diz né todos os problemas que
+
+442
+00:20:01,120 --> 00:20:05,280
+foram encontrados como por exemplo
+
+443
+00:20:03,080 --> 00:20:07,039
+inconsistências ambiguidades omissões
+
+444
+00:20:05,280 --> 00:20:10,520
+erros de
+
+445
+00:20:07,039 --> 00:20:13,480
+usabilidade e outras possíveis anomalias
+
+446
+00:20:10,520 --> 00:20:16,080
+são registradas Para que sejam
+
+447
+00:20:13,480 --> 00:20:16,080
+corrigidas
+
+448
+00:20:16,640 --> 00:20:21,520
+posteriormente agora nós nós vamos fazer
+
+449
+00:20:19,320 --> 00:20:23,799
+um exemplo de aplicação dessa técnica
+
+450
+00:20:21,520 --> 00:20:25,120
+Aqui nós temos um trecho do documento de
+
+451
+00:20:23,799 --> 00:20:26,960
+especificação de requisitos para o
+
+452
+00:20:25,120 --> 00:20:29,280
+sistema de controle de encomendas
+
+453
+00:20:26,960 --> 00:20:31,760
+enfocando o requisito de estar encomenda
+
+454
+00:20:29,280 --> 00:20:33,760
+onde um cliente ele solicita que uma
+
+455
+00:20:31,760 --> 00:20:35,720
+encomenda seja enviada para um
+
+456
+00:20:33,760 --> 00:20:38,120
+destinatário então Aqui nós temos a
+
+457
+00:20:35,720 --> 00:20:40,200
+descrição do requisito o sistema deve
+
+458
+00:20:38,120 --> 00:20:42,559
+permitir que clientes postem encomendas
+
+459
+00:20:40,200 --> 00:20:44,000
+nas diversas filiais da empresa de forma
+
+460
+00:20:42,559 --> 00:20:46,159
+que elas possam ser enviadas para
+
+461
+00:20:44,000 --> 00:20:47,960
+qualquer parte do mundo para isso é
+
+462
+00:20:46,159 --> 00:20:50,400
+preciso informar os dados tanto do
+
+463
+00:20:47,960 --> 00:20:52,760
+cliente como do destinatário bem como o
+
+464
+00:20:50,400 --> 00:20:55,679
+conteúdo da encomenda suas dimensões ou
+
+465
+00:20:52,760 --> 00:20:58,000
+seja altura e largura e peso o software
+
+466
+00:20:55,679 --> 00:20:59,960
+deve calcular o preço do envio e se o
+
+467
+00:20:58,000 --> 00:21:01,760
+cliente estiver de acordo com o valor a
+
+468
+00:20:59,960 --> 00:21:04,640
+encomenda deve ser colocada no estia
+
+469
+00:21:01,760 --> 00:21:07,559
+para análise empacotamento etiquetação e
+
+470
+00:21:04,640 --> 00:21:09,480
+Despacho o pagamento deve ser registrado
+
+471
+00:21:07,559 --> 00:21:11,880
+e o sistema deve emitir o recibo e o
+
+472
+00:21:09,480 --> 00:21:13,880
+código de rastreamento da encomenda não
+
+473
+00:21:11,880 --> 00:21:16,240
+podem ser aceit os itens proibidos pela
+
+474
+00:21:13,880 --> 00:21:19,480
+empresa como líquidos produtos
+
+475
+00:21:16,240 --> 00:21:23,200
+perecíveis produtos frágeis
+
+476
+00:21:19,480 --> 00:21:26,840
+produtos que contém animais ou vegetais
+
+477
+00:21:23,200 --> 00:21:29,320
+vivos ou sementes ou ainda não são
+
+478
+00:21:26,840 --> 00:21:32,120
+aceitos itens ilegais como drogas ou
+
+479
+00:21:29,320 --> 00:21:35,760
+armas nesse último caso a encomenda deve
+
+480
+00:21:32,120 --> 00:21:37,880
+ficar retida e a polícia deve ser
+
+481
+00:21:35,760 --> 00:21:41,640
+convocada bom
+
+482
+00:21:37,880 --> 00:21:44,000
+ah agora nós vamos examinar uma lista de
+
+483
+00:21:41,640 --> 00:21:47,440
+verificação complementar que foi
+
+484
+00:21:44,000 --> 00:21:49,720
+produzida para esse caso de uso então
+
+485
+00:21:47,440 --> 00:21:52,000
+primeiro nós temos a etapa de
+
+486
+00:21:49,720 --> 00:21:55,520
+verificação da estrutur do caso de uso
+
+487
+00:21:52,000 --> 00:21:57,600
+as perguntas a serem feitas o título e a
+
+488
+00:21:55,520 --> 00:21:59,200
+identificação do caso de uso estão
+
+489
+00:21:57,600 --> 00:22:01,600
+claros e corretos
+
+490
+00:21:59,200 --> 00:22:04,840
+o possível erro que pode ser encontrado
+
+491
+00:22:01,600 --> 00:22:06,960
+caso essa pergunta não seja a resposta a
+
+492
+00:22:04,840 --> 00:22:08,760
+essa pergunta não seja verdadeira são
+
+493
+00:22:06,960 --> 00:22:11,240
+omissão ou ou
+
+494
+00:22:08,760 --> 00:22:12,960
+ambiguidade outra pergunta os atores
+
+495
+00:22:11,240 --> 00:22:14,720
+principais e secundários estão
+
+496
+00:22:12,960 --> 00:22:17,960
+claramente especificados e TM seus
+
+497
+00:22:14,720 --> 00:22:20,679
+papéis descritos possíveis erros omissão
+
+498
+00:22:17,960 --> 00:22:23,400
+ambiguidade ou informação
+
+499
+00:22:20,679 --> 00:22:25,240
+incorreta as pré-condições e pós
+
+500
+00:22:23,400 --> 00:22:27,840
+condições quando necessárias estão
+
+501
+00:22:25,240 --> 00:22:30,440
+claramente definidas possíveis erros
+
+502
+00:22:27,840 --> 00:22:32,960
+omissão ou
+
+503
+00:22:30,440 --> 00:22:34,080
+ambiguidade com relação à verificação do
+
+504
+00:22:32,960 --> 00:22:37,640
+cenário
+
+505
+00:22:34,080 --> 00:22:40,360
+principal perguntas o fluxo principal
+
+506
+00:22:37,640 --> 00:22:43,279
+está completo e descreve todas as ações
+
+507
+00:22:40,360 --> 00:22:46,559
+esperadas do ator do sistema possíveis
+
+508
+00:22:43,279 --> 00:22:49,120
+erros omissão ou informação incorreta as
+
+509
+00:22:46,559 --> 00:22:51,880
+ações do ator e do sistema estão Claras
+
+510
+00:22:49,120 --> 00:22:53,840
+e sem ambiguidade possíveis erros
+
+511
+00:22:51,880 --> 00:22:56,720
+ambiguidade ou
+
+512
+00:22:53,840 --> 00:22:59,799
+imprecisão todos os dados essenciais são
+
+513
+00:22:56,720 --> 00:23:01,919
+solicitados alguma necessária ao correto
+
+514
+00:22:59,799 --> 00:23:05,480
+funcionamento do processo está faltando
+
+515
+00:23:01,919 --> 00:23:07,520
+possível erro omissão o processo valida
+
+516
+00:23:05,480 --> 00:23:10,679
+corretamente os dados de entrada
+
+517
+00:23:07,520 --> 00:23:10,679
+possível erro
+
+518
+00:23:11,360 --> 00:23:16,880
+validação com relação às regras de
+
+519
+00:23:13,600 --> 00:23:18,360
+negócio e outras possíveis validações e
+
+520
+00:23:16,880 --> 00:23:20,600
+consistências que precisam ser
+
+521
+00:23:18,360 --> 00:23:22,640
+realizadas as regras de negócio
+
+522
+00:23:20,600 --> 00:23:25,440
+relevantes estão descritas no cenário
+
+523
+00:23:22,640 --> 00:23:28,520
+principal possíveis erros omissão ou
+
+524
+00:23:25,440 --> 00:23:30,919
+informação incorreta as validações como
+
+525
+00:23:28,520 --> 00:23:33,720
+o peso da encomenda ou itens proibidos
+
+526
+00:23:30,919 --> 00:23:35,840
+estão descritas claramente são coerentes
+
+527
+00:23:33,720 --> 00:23:38,039
+possíveis erros omissão informação
+
+528
+00:23:35,840 --> 00:23:40,480
+incorreta informação incompleta ou
+
+529
+00:23:38,039 --> 00:23:43,080
+ambiguidade eu chamo atenção que essa
+
+530
+00:23:40,480 --> 00:23:45,480
+pergunta é bem específica para o cenário
+
+531
+00:23:43,080 --> 00:23:47,520
+em questão ela não poderia ser
+
+532
+00:23:45,480 --> 00:23:50,760
+aproveitada na maioria dos outros
+
+533
+00:23:47,520 --> 00:23:52,919
+cenários então destacando a diferença
+
+534
+00:23:50,760 --> 00:23:54,640
+entre a técnica de leitura baseada em
+
+535
+00:23:52,919 --> 00:23:56,880
+cenário e a técnica de leitura baseada
+
+536
+00:23:54,640 --> 00:23:59,000
+em lista de verificação a técnica de
+
+537
+00:23:56,880 --> 00:24:00,640
+leitura baseada em cenário também usa
+
+538
+00:23:59,000 --> 00:24:03,320
+listas de verificação mas são listas de
+
+539
+00:24:00,640 --> 00:24:05,960
+verificação específicas para cada
+
+540
+00:24:03,320 --> 00:24:08,480
+cenário outra pergunta o sistema trata
+
+541
+00:24:05,960 --> 00:24:11,159
+as entradas e dados corretamente
+
+542
+00:24:08,480 --> 00:24:13,559
+validando os conforme necessário
+
+543
+00:24:11,159 --> 00:24:17,480
+possíveis erros comissão informação
+
+544
+00:24:13,559 --> 00:24:20,039
+incorreta ou inconsistência
+
+545
+00:24:17,480 --> 00:24:21,520
+ah com relação à verificação dos
+
+546
+00:24:20,039 --> 00:24:23,679
+cenários
+
+547
+00:24:21,520 --> 00:24:25,559
+alternativos os cenários alternativos
+
+548
+00:24:23,679 --> 00:24:27,520
+estão claramente descritos e cobrem as
+
+549
+00:24:25,559 --> 00:24:28,919
+situações específicas que desviam do
+
+550
+00:24:27,520 --> 00:24:31,840
+fluxo principal
+
+551
+00:24:28,919 --> 00:24:34,000
+possíveis erros omissão ou informação
+
+552
+00:24:31,840 --> 00:24:36,399
+incorreta as condições que levam o
+
+553
+00:24:34,000 --> 00:24:39,720
+cenário alternativa estão claramente
+
+554
+00:24:36,399 --> 00:24:42,279
+identificadas possível erro omissão ou
+
+555
+00:24:39,720 --> 00:24:44,320
+ambiguidade o cenário alternativo
+
+556
+00:24:42,279 --> 00:24:47,360
+descreve corretamente as ações do ator e
+
+557
+00:24:44,320 --> 00:24:48,840
+do sistema de forma Clara possível erro
+
+558
+00:24:47,360 --> 00:24:51,840
+omissão ou
+
+559
+00:24:48,840 --> 00:24:51,840
+ambiguidade
+
+560
+00:24:52,120 --> 00:24:56,880
+ah com relação às regras de negócio e
+
+561
+00:24:54,919 --> 00:24:59,240
+validações no cenário
+
+562
+00:24:56,880 --> 00:25:01,120
+alternativo as as regras de negócio
+
+563
+00:24:59,240 --> 00:25:04,399
+aplicáveis ao cenário alternativo estão
+
+564
+00:25:01,120 --> 00:25:06,760
+descritas e são consistentes com fluxo
+
+565
+00:25:04,399 --> 00:25:09,159
+possíveis erros omissão ou
+
+566
+00:25:06,760 --> 00:25:10,880
+inconsistência as validações necessárias
+
+567
+00:25:09,159 --> 00:25:13,679
+para o cenário alternativo estão
+
+568
+00:25:10,880 --> 00:25:16,960
+adequadas possíveis erros omissão ou
+
+569
+00:25:13,679 --> 00:25:16,960
+informação incorreta
+
+570
+00:25:17,120 --> 00:25:22,200
+ah com relação ao fluxo e coerência com
+
+571
+00:25:20,200 --> 00:25:24,399
+o cenário principal o cenário
+
+572
+00:25:22,200 --> 00:25:26,720
+alternativa mantém consistência com
+
+573
+00:25:24,399 --> 00:25:29,200
+fluxo principal possível erro
+
+574
+00:25:26,720 --> 00:25:31,200
+inconsistência as as transições entre o
+
+575
+00:25:29,200 --> 00:25:35,279
+fluxo principal e o alternativo estão
+
+576
+00:25:31,200 --> 00:25:37,679
+bem definidas possíveis erros omissão ou
+
+577
+00:25:35,279 --> 00:25:40,880
+inconsistência
+
+578
+00:25:37,679 --> 00:25:43,520
+ah com relação à verificação do cenário
+
+579
+00:25:40,880 --> 00:25:45,559
+de sessão essa é a primeira parte todos
+
+580
+00:25:43,520 --> 00:25:49,000
+os cenários de sessão foram contemplados
+
+581
+00:25:45,559 --> 00:25:51,120
+possível erro omissão os cenários de
+
+582
+00:25:49,000 --> 00:25:52,919
+exceção estão bem identificados e
+
+583
+00:25:51,120 --> 00:25:55,520
+descrevem claramente as condições que
+
+584
+00:25:52,919 --> 00:25:58,840
+levam uma exceção possíveis erros
+
+585
+00:25:55,520 --> 00:26:00,760
+omissão ou ambiguidade o sistema trata
+
+586
+00:25:58,840 --> 00:26:03,600
+corretamente as condições de erro como
+
+587
+00:26:00,760 --> 00:26:06,480
+itens roubados ou Ilegais possíveis
+
+588
+00:26:03,600 --> 00:26:09,559
+erros omissão ou informação
+
+589
+00:26:06,480 --> 00:26:11,799
+incorreta ainda com relação à
+
+590
+00:26:09,559 --> 00:26:14,080
+verificação do cenário de sessão erros
+
+591
+00:26:11,799 --> 00:26:16,240
+de processamento falhas de sistema ou
+
+592
+00:26:14,080 --> 00:26:20,080
+entrada de dados incorretos estão
+
+593
+00:26:16,240 --> 00:26:22,320
+cobertas possível erro omissão o sistema
+
+594
+00:26:20,080 --> 00:26:24,840
+oferece informação Clara para o usuário
+
+595
+00:26:22,320 --> 00:26:28,279
+quando ocorre um erro possíveis erros
+
+596
+00:26:24,840 --> 00:26:30,559
+omissão ou ambiguidade as mensagens de
+
+597
+00:26:28,279 --> 00:26:32,399
+er estão descritas elas são Claras e
+
+598
+00:26:30,559 --> 00:26:35,039
+fornecem instruções suficientes para que
+
+599
+00:26:32,399 --> 00:26:39,200
+o usuário possa corrigir o problema
+
+600
+00:26:35,039 --> 00:26:39,200
+possíveis erros omissão ou
+
+601
+00:26:39,279 --> 00:26:43,799
+ambiguidade com relação aos ao
+
+602
+00:26:41,840 --> 00:26:46,360
+tratamento de exceções o tratamento de
+
+603
+00:26:43,799 --> 00:26:48,919
+erros e exceções está bem descrito
+
+604
+00:26:46,360 --> 00:26:51,279
+incluindo a ação do ator e do sistema
+
+605
+00:26:48,919 --> 00:26:53,559
+possíveis erros omissão ou
+
+606
+00:26:51,279 --> 00:26:55,640
+ambiguidade as exceções são tratadas de
+
+607
+00:26:53,559 --> 00:26:57,360
+forma Clara e sem ambiguidade incluindo
+
+608
+00:26:55,640 --> 00:26:58,840
+ações corretivas notificações e
+
+609
+00:26:57,360 --> 00:27:03,039
+mensagens de erro
+
+610
+00:26:58,840 --> 00:27:03,039
+possíveis erros omissão ou informação
+
+611
+00:27:03,600 --> 00:27:09,080
+incorreta com relação à consistência e
+
+612
+00:27:06,480 --> 00:27:10,880
+integração o cenário de excessão está
+
+613
+00:27:09,080 --> 00:27:13,320
+consistente com as regras de negócio e o
+
+614
+00:27:10,880 --> 00:27:16,000
+fluxo principal possíveis erros
+
+615
+00:27:13,320 --> 00:27:17,840
+inconsistência ou omissão o fluxo de
+
+616
+00:27:16,000 --> 00:27:22,399
+excessão leva a um resultado coerente
+
+617
+00:27:17,840 --> 00:27:22,399
+com o restante do processo possível erro
+
+618
+00:27:22,880 --> 00:27:28,399
+inconsistência com relação à verificação
+
+619
+00:27:25,080 --> 00:27:30,240
+de aderência aos requisitos perguntas o
+
+620
+00:27:28,399 --> 00:27:32,440
+caso de uso está em conformidade com a
+
+621
+00:27:30,240 --> 00:27:33,960
+descrição do requisito funcional
+
+622
+00:27:32,440 --> 00:27:36,159
+possível erro
+
+623
+00:27:33,960 --> 00:27:38,120
+inconsistência todas as demandas dos
+
+624
+00:27:36,159 --> 00:27:39,679
+requisit do requisito foram cobertas no
+
+625
+00:27:38,120 --> 00:27:42,919
+fluxo principal ou nos cenários
+
+626
+00:27:39,679 --> 00:27:44,919
+alternativos possível erro omissão
+
+627
+00:27:42,919 --> 00:27:47,159
+possíveis requisitos não funcionais como
+
+628
+00:27:44,919 --> 00:27:49,080
+desempenho proteção escalabilidade ou
+
+629
+00:27:47,159 --> 00:27:53,519
+usabilidade são mencionados e cobertos
+
+630
+00:27:49,080 --> 00:27:53,519
+pelo caso de uso possível erro
+
+631
+00:27:53,559 --> 00:27:59,600
+omissão e Aqui nós temos eh os cenários
+
+632
+00:27:57,240 --> 00:28:03,120
+representados por caso de uso para o
+
+633
+00:27:59,600 --> 00:28:06,240
+processo de postagem de encomenda então
+
+634
+00:28:03,120 --> 00:28:08,440
+Aqui nós temos a primeira parte que é a
+
+635
+00:28:06,240 --> 00:28:11,159
+estrutura principal do caso de uso a
+
+636
+00:28:08,440 --> 00:28:14,559
+identificação do caso de uso é o c01 O
+
+637
+00:28:11,159 --> 00:28:18,399
+código dele e a descrição postar
+
+638
+00:28:14,559 --> 00:28:20,919
+encomenda o resumo ele descreve que este
+
+639
+00:28:18,399 --> 00:28:22,480
+caso de uso estabelece as etapas
+
+640
+00:28:20,919 --> 00:28:24,320
+percorridas por um atendente para
+
+641
+00:28:22,480 --> 00:28:26,480
+receber um pedido de encomenda e
+
+642
+00:28:24,320 --> 00:28:28,120
+encaminhá-la para entrega o ator
+
+643
+00:28:26,480 --> 00:28:29,559
+principal atendente os atores
+
+644
+00:28:28,120 --> 00:28:32,120
+secundários são
+
+645
+00:28:29,559 --> 00:28:34,399
+cliente pré-condições o atendente
+
+646
+00:28:32,120 --> 00:28:37,480
+precisa estar logado pós condições
+
+647
+00:28:34,399 --> 00:28:41,120
+deve-se entregar um recibo ao
+
+648
+00:28:37,480 --> 00:28:43,559
+cliente com relação ao cenário principal
+
+649
+00:28:41,120 --> 00:28:45,720
+ações do ator e esse cenário é dividido
+
+650
+00:28:43,559 --> 00:28:48,799
+em ações do ator e ações do sistema
+
+651
+00:28:45,720 --> 00:28:50,720
+ã iniciando com uma ação do ator
+
+652
+00:28:48,799 --> 00:28:53,120
+primeiramente o atendente irá selecionar
+
+653
+00:28:50,720 --> 00:28:55,120
+a opção enviar encomenda sempre as ações
+
+654
+00:28:53,120 --> 00:28:58,080
+do ator costumam trabalhar com o ator
+
+655
+00:28:55,120 --> 00:28:59,799
+principal e a resposta do sistema é a
+
+656
+00:28:58,080 --> 00:29:01,600
+apresentar o formulário solicitando os
+
+657
+00:28:59,799 --> 00:29:05,039
+dados do cliente do
+
+658
+00:29:01,600 --> 00:29:07,720
+destinatário sobre o conteúdo e medidas
+
+659
+00:29:05,039 --> 00:29:10,279
+e peso da
+
+660
+00:29:07,720 --> 00:29:13,000
+encomenda o ator então ele informa os
+
+661
+00:29:10,279 --> 00:29:15,279
+dados do remetente do destinatário e ele
+
+662
+00:29:13,000 --> 00:29:19,200
+informa as medidas e o peso da encomenda
+
+663
+00:29:15,279 --> 00:29:20,960
+e confirma a as informações o sistema em
+
+664
+00:29:19,200 --> 00:29:21,840
+resposta irá calcular o valor de envio
+
+665
+00:29:20,960 --> 00:29:24,320
+da
+
+666
+00:29:21,840 --> 00:29:27,519
+encomenda
+
+667
+00:29:24,320 --> 00:29:29,519
+continuando o atendente irá colocar
+
+668
+00:29:27,519 --> 00:29:31,720
+encomenda na esteira de análise e
+
+669
+00:29:29,519 --> 00:29:33,640
+empacotamento e o sistema em resposta
+
+670
+00:29:31,720 --> 00:29:36,640
+irá escanear a encomenda em busca de
+
+671
+00:29:33,640 --> 00:29:38,720
+itens Ilegais proibidos procurados ou
+
+672
+00:29:36,640 --> 00:29:41,679
+não aceitos pelos países de origem e
+
+673
+00:29:38,720 --> 00:29:44,480
+destino o sistema irá embalar e
+
+674
+00:29:41,679 --> 00:29:47,120
+etiquetar a encomenda irá despachar a
+
+675
+00:29:44,480 --> 00:29:49,159
+encomenda o atendente irá registrar o
+
+676
+00:29:47,120 --> 00:29:50,279
+pagamento da encomenda e vai confirmar
+
+677
+00:29:49,159 --> 00:29:52,799
+esse
+
+678
+00:29:50,279 --> 00:29:56,480
+pagamento o sistema em resposta
+
+679
+00:29:52,799 --> 00:29:58,360
+registrará o pagamento e emitirá e
+
+680
+00:29:56,480 --> 00:29:59,960
+emitir um comprovante e um có cóigo de
+
+681
+00:29:58,360 --> 00:30:02,640
+rastreamento a ser entregue para o
+
+682
+00:29:59,960 --> 00:30:06,159
+cliente regras de negócio restrições e
+
+683
+00:30:02,640 --> 00:30:08,480
+validações que precisam ser verificadas
+
+684
+00:30:06,159 --> 00:30:11,960
+primeiro não são aceitos itens líquidos
+
+685
+00:30:08,480 --> 00:30:14,640
+perecíveis frágeis vivos ou sementes
+
+686
+00:30:11,960 --> 00:30:17,640
+segundo não podem ser aceitos itens
+
+687
+00:30:14,640 --> 00:30:21,840
+proibidos do país de destino terceiro
+
+688
+00:30:17,640 --> 00:30:21,840
+deve-se procurar por itens roubados ou
+
+689
+00:30:22,919 --> 00:30:27,240
+Ilegais Aqui nós temos um cenário
+
+690
+00:30:25,080 --> 00:30:29,279
+alternativo que leva em consideração que
+
+691
+00:30:27,240 --> 00:30:32,480
+se recebeu a existência de Um item
+
+692
+00:30:29,279 --> 00:30:34,320
+roubado ou ilegal na encomenda o cenário
+
+693
+00:30:32,480 --> 00:30:37,279
+também é dividido em ações de ator e
+
+694
+00:30:34,320 --> 00:30:40,399
+ações do sistema Então por ações do
+
+695
+00:30:37,279 --> 00:30:41,960
+sistema o o software ele contacta a
+
+696
+00:30:40,399 --> 00:30:44,200
+polícia mais próxima informando a
+
+697
+00:30:41,960 --> 00:30:45,679
+descoberta de itens roubados ou Ilegais
+
+698
+00:30:44,200 --> 00:30:48,360
+dentro da encomenda
+
+699
+00:30:45,679 --> 00:30:51,080
+eh fotografa o cliente sem que ele
+
+700
+00:30:48,360 --> 00:30:53,360
+perceba e informa o atendente do
+
+701
+00:30:51,080 --> 00:30:55,440
+ocorrido já o cenário de sessão se
+
+702
+00:30:53,360 --> 00:30:57,240
+refere a item proibido ou não aceito
+
+703
+00:30:55,440 --> 00:30:59,919
+pela empresa também é dividido em ações
+
+704
+00:30:57,240 --> 00:31:01,519
+do ator e a do sistema então o sistema
+
+705
+00:30:59,919 --> 00:31:03,919
+informa que a encomenda não pode ser
+
+706
+00:31:01,519 --> 00:31:08,279
+aceita devido ao item ser proibido ou
+
+707
+00:31:03,919 --> 00:31:11,159
+não ser aceito pela empresa e recusa
+
+708
+00:31:08,279 --> 00:31:13,679
+encomenda bom agora nós vamos analisar
+
+709
+00:31:11,159 --> 00:31:15,600
+os resultados da inspeção com relação à
+
+710
+00:31:13,679 --> 00:31:18,080
+verificação da estrutura do caso de uso
+
+711
+00:31:15,600 --> 00:31:20,120
+com relação aos atores secundários o
+
+712
+00:31:18,080 --> 00:31:23,279
+ator secundário cliente ele está
+
+713
+00:31:20,120 --> 00:31:25,799
+mencionado porém não há uma descrição
+
+714
+00:31:23,279 --> 00:31:29,360
+detalhada do papel que ele exerce
+
+715
+00:31:25,799 --> 00:31:31,080
+durante o processo ã em geral se presume
+
+716
+00:31:29,360 --> 00:31:33,360
+que o ator secundário ele somente
+
+717
+00:31:31,080 --> 00:31:36,760
+fornece informações Mas isso é uma
+
+718
+00:31:33,360 --> 00:31:39,960
+presunção Então não fica claro de que
+
+719
+00:31:36,760 --> 00:31:42,639
+maneira ele interage com o processo ou
+
+720
+00:31:39,960 --> 00:31:45,360
+interage com o ator atendente então
+
+721
+00:31:42,639 --> 00:31:47,799
+talvez fosse útil esclarecer melhor o o
+
+722
+00:31:45,360 --> 00:31:50,360
+envolvimento do ator cliente nas etapas
+
+723
+00:31:47,799 --> 00:31:52,440
+específicas em que ele fornece dados ou
+
+724
+00:31:50,360 --> 00:31:56,120
+realiza o pagamento então o erro
+
+725
+00:31:52,440 --> 00:31:59,799
+encontrado aqui foi o de omissão
+
+726
+00:31:56,120 --> 00:32:02,519
+ã a ainda com relação à verificação da
+
+727
+00:31:59,799 --> 00:32:05,200
+estrutura do caso de uso com relação às
+
+728
+00:32:02,519 --> 00:32:07,399
+pré-condições a precondição o atendente
+
+729
+00:32:05,200 --> 00:32:10,440
+precisa estar logado está
+
+730
+00:32:07,399 --> 00:32:12,799
+presente todavia poderia ser adicionado
+
+731
+00:32:10,440 --> 00:32:14,799
+o hardware de rastreamento deve estar
+
+732
+00:32:12,799 --> 00:32:16,840
+operacional é uma pré-condição para que
+
+733
+00:32:14,799 --> 00:32:19,519
+seja postado uma uma encomenda que não
+
+734
+00:32:16,840 --> 00:32:21,639
+foi prevista então o erro encontrado é o
+
+735
+00:32:19,519 --> 00:32:24,799
+de
+
+736
+00:32:21,639 --> 00:32:27,080
+omissão ainda com relação à estrutura do
+
+737
+00:32:24,799 --> 00:32:29,279
+caso de uso com relação a pós condições
+
+738
+00:32:27,080 --> 00:32:32,720
+a pós condição entregar receba ao
+
+739
+00:32:29,279 --> 00:32:34,880
+cliente ela é Clara e específica porém
+
+740
+00:32:32,720 --> 00:32:39,240
+não foi coberta
+
+741
+00:32:34,880 --> 00:32:41,720
+a a pós condição de que seja emitido o
+
+742
+00:32:39,240 --> 00:32:45,760
+código de rastreamento que é o que tá
+
+743
+00:32:41,720 --> 00:32:47,320
+descrito no no requisito é necessário
+
+744
+00:32:45,760 --> 00:32:50,360
+que o cliente Receba um código de
+
+745
+00:32:47,320 --> 00:32:52,960
+adestramento após o ao final desse
+
+746
+00:32:50,360 --> 00:32:56,440
+processo E isso não foi coberto portanto
+
+747
+00:32:52,960 --> 00:32:56,440
+esse o erro encontrado é de
+
+748
+00:32:56,840 --> 00:33:01,399
+omissão com relação à verificação do
+
+749
+00:32:59,120 --> 00:33:03,600
+cenário principal o cenário principal
+
+750
+00:33:01,399 --> 00:33:05,200
+ele cobre todas as etapas principais
+
+751
+00:33:03,600 --> 00:33:06,760
+desde a entrada dos dados até o
+
+752
+00:33:05,200 --> 00:33:10,519
+pagamento e emissão do
+
+753
+00:33:06,760 --> 00:33:12,399
+recibo porém não existem detalhes sobre
+
+754
+00:33:10,519 --> 00:33:16,000
+como o sistema cobre algumas validações
+
+755
+00:33:12,399 --> 00:33:18,600
+de dados por exemplo quando há medidas
+
+756
+00:33:16,000 --> 00:33:22,159
+incorretas da encomenda o peso
+
+757
+00:33:18,600 --> 00:33:24,559
+a altura o comprimento foram informados
+
+758
+00:33:22,159 --> 00:33:28,240
+de maneira errada então o erro
+
+759
+00:33:24,559 --> 00:33:30,240
+encontrado aqui é o de incompletude
+
+760
+00:33:28,240 --> 00:33:32,320
+ainda com relação ao cenário principal
+
+761
+00:33:30,240 --> 00:33:34,760
+as ações do ator do sistema estão
+
+762
+00:33:32,320 --> 00:33:37,240
+descritas de forma Clara porém o
+
+763
+00:33:34,760 --> 00:33:40,039
+subprocesso de escaneamento e busca de
+
+764
+00:33:37,240 --> 00:33:42,120
+itens Ilegais ele possui pouco
+
+765
+00:33:40,039 --> 00:33:45,440
+detalhamento apenas se diz que o sistema
+
+766
+00:33:42,120 --> 00:33:47,880
+deve escanear mas não há informações de
+
+767
+00:33:45,440 --> 00:33:50,760
+como isso será feito ou por exemplo qual
+
+768
+00:33:47,880 --> 00:33:53,960
+tecnologia eh será utilizada nesse
+
+769
+00:33:50,760 --> 00:33:56,720
+subprocesso então o er contrado é de
+
+770
+00:33:53,960 --> 00:33:59,120
+incompletude e
+
+771
+00:33:56,720 --> 00:34:01,440
+omissão ainda com relação ao cenário
+
+772
+00:33:59,120 --> 00:34:04,200
+principal os dados a sero informados
+
+773
+00:34:01,440 --> 00:34:06,200
+eles estão claramente listados como por
+
+774
+00:34:04,200 --> 00:34:08,720
+exemplo que é necessário informar os
+
+775
+00:34:06,200 --> 00:34:11,599
+dados remetente do destinatário informar
+
+776
+00:34:08,720 --> 00:34:15,040
+os dados relativos à medidas e pesos da
+
+777
+00:34:11,599 --> 00:34:17,599
+encomenda porém não se especificou
+
+778
+00:34:15,040 --> 00:34:20,159
+limites de peso e dimensões máximas das
+
+779
+00:34:17,599 --> 00:34:22,679
+encomendas não está claro qual é o peso
+
+780
+00:34:20,159 --> 00:34:25,280
+máximo que é aceito Qual o tamanho
+
+781
+00:34:22,679 --> 00:34:29,200
+máximo para uma encomenda então o erro
+
+782
+00:34:25,280 --> 00:34:30,839
+encontrado é o de omissão
+
+783
+00:34:29,200 --> 00:34:33,320
+com relação à verificação do cenário
+
+784
+00:34:30,839 --> 00:34:37,079
+alternativo o cenário alternativo item
+
+785
+00:34:33,320 --> 00:34:39,320
+roubado ou ilegal está bem descrito mas
+
+786
+00:34:37,079 --> 00:34:42,240
+não estão detalhados os passos de como a
+
+787
+00:34:39,320 --> 00:34:44,560
+encomenda ficaria retida então o erro
+
+788
+00:34:42,240 --> 00:34:46,839
+encontrado é de
+
+789
+00:34:44,560 --> 00:34:49,240
+omissão com relação à verificação do
+
+790
+00:34:46,839 --> 00:34:51,960
+cenário de sessão o cenário de sessão
+
+791
+00:34:49,240 --> 00:34:54,800
+item proibido ou não aceito pela empresa
+
+792
+00:34:51,960 --> 00:34:58,599
+ele está bem descrito com etapas bem
+
+793
+00:34:54,800 --> 00:35:03,119
+Claras todavia não está descrito O que
+
+794
+00:34:58,599 --> 00:35:05,280
+acontece após a recusa do pedido então a
+
+795
+00:35:03,119 --> 00:35:07,560
+fica uma dúvida o sistema ele deve
+
+796
+00:35:05,280 --> 00:35:10,680
+registrar a tentativa de envio de item
+
+797
+00:35:07,560 --> 00:35:13,400
+proibido isso pode ser útil Por uma
+
+798
+00:35:10,680 --> 00:35:17,000
+questão de dados analíticos futuros para
+
+799
+00:35:13,400 --> 00:35:19,599
+emissão de relatórios de tentativas de
+
+800
+00:35:17,000 --> 00:35:21,920
+envio de item proibido ã talvez por
+
+801
+00:35:19,599 --> 00:35:25,560
+desinformação dos clientes por exemplo
+
+802
+00:35:21,920 --> 00:35:28,119
+então o erro encontrado é o de
+
+803
+00:35:25,560 --> 00:35:30,520
+omissão ainda com relação cenário de
+
+804
+00:35:28,119 --> 00:35:32,760
+sessão o caso de uso el cobre cenários
+
+805
+00:35:30,520 --> 00:35:35,800
+de erro relacionados a itens proibidos
+
+806
+00:35:32,760 --> 00:35:39,240
+mas não há detalhes sobre erros eh
+
+807
+00:35:35,800 --> 00:35:43,720
+relativos a outras etapas ou situações
+
+808
+00:35:39,240 --> 00:35:45,839
+como H falhas na esteira ou hard ou
+
+809
+00:35:43,720 --> 00:35:47,280
+falhas do hardware de rastreamento ou
+
+810
+00:35:45,839 --> 00:35:51,680
+escaneamento
+
+811
+00:35:47,280 --> 00:35:54,400
+ã problemas relativos ao pagamento ou
+
+812
+00:35:51,680 --> 00:35:57,200
+dados ou situações em que o o cliente
+
+813
+00:35:54,400 --> 00:35:59,160
+forneça dados incorretos então aqui o er
+
+814
+00:35:57,200 --> 00:36:01,599
+encontrá foi o de
+
+815
+00:35:59,160 --> 00:36:03,839
+omissão com relação à verificação das
+
+816
+00:36:01,599 --> 00:36:06,880
+regras de negócio as regras de negócio
+
+817
+00:36:03,839 --> 00:36:09,200
+elas estão mencionadas contudo há poucos
+
+818
+00:36:06,880 --> 00:36:09,880
+detalhes sobre como essas regras devem
+
+819
+00:36:09,200 --> 00:36:12,240
+ser
+
+820
+00:36:09,880 --> 00:36:14,839
+implementadas como o sistema verifica se
+
+821
+00:36:12,240 --> 00:36:16,960
+o item é proibido isso não foi descrito
+
+822
+00:36:14,839 --> 00:36:19,640
+então poderia haver mais detalhes sobre
+
+823
+00:36:16,960 --> 00:36:21,280
+as validações automáticas que devem ser
+
+824
+00:36:19,640 --> 00:36:23,440
+realizadas durante o processo de entrada
+
+825
+00:36:21,280 --> 00:36:26,240
+de dados então por
+
+826
+00:36:23,440 --> 00:36:28,359
+exemplo como se poderia ter informações
+
+827
+00:36:26,240 --> 00:36:30,920
+como como
+
+828
+00:36:28,359 --> 00:36:33,200
+que permitissem determinar se o peso ou
+
+829
+00:36:30,920 --> 00:36:37,000
+as dimensões da encomenda são válidas
+
+830
+00:36:33,200 --> 00:36:39,599
+então o erro encontrado aqui é o de
+
+831
+00:36:37,000 --> 00:36:43,079
+omissão com relação à verificação da
+
+832
+00:36:39,599 --> 00:36:44,960
+Integração com outros processos bom não
+
+833
+00:36:43,079 --> 00:36:46,599
+existe menção explícita de como o
+
+834
+00:36:44,960 --> 00:36:48,880
+sistema irá interagir com outros
+
+835
+00:36:46,599 --> 00:36:51,480
+softwares Como por exemplo o sistema de
+
+836
+00:36:48,880 --> 00:36:53,800
+rastreamento de encomendas ou o sistema
+
+837
+00:36:51,480 --> 00:36:57,560
+de pagamento então o reencontrado foi o
+
+838
+00:36:53,800 --> 00:36:57,560
+de omissão ah
+
+839
+00:36:57,680 --> 00:37:01,640
+relação à verificação de dependências
+
+840
+00:36:59,560 --> 00:37:04,920
+existem dependências
+
+841
+00:37:01,640 --> 00:37:07,000
+a as existe dependência de conexão com o
+
+842
+00:37:04,920 --> 00:37:10,800
+sistema de rastreamento e com a base de
+
+843
+00:37:07,000 --> 00:37:12,520
+dados de itens Ilegais ou procurados mas
+
+844
+00:37:10,800 --> 00:37:14,599
+as dependências elas não estão
+
+845
+00:37:12,520 --> 00:37:17,480
+claramente descritas então o er
+
+846
+00:37:14,599 --> 00:37:17,480
+encontrado foi o de
+
+847
+00:37:17,599 --> 00:37:23,599
+omissão com relação à à verificação de
+
+848
+00:37:20,839 --> 00:37:24,640
+requisitos não funcionais eles não são
+
+849
+00:37:23,599 --> 00:37:28,280
+mencionados
+
+850
+00:37:24,640 --> 00:37:30,960
+Ah não se sabe por exemplo questões como
+
+851
+00:37:28,280 --> 00:37:33,599
+desempenho usabilidade proteção não se
+
+852
+00:37:30,960 --> 00:37:35,720
+sabe como elas devem ser atendidas Então
+
+853
+00:37:33,599 --> 00:37:37,920
+não é descrito por exemplo quanto tempo
+
+854
+00:37:35,720 --> 00:37:41,839
+processo deve durar Qual é o tempo de
+
+855
+00:37:37,920 --> 00:37:44,839
+resposta para cada ação do do atendente
+
+856
+00:37:41,839 --> 00:37:47,599
+por exemplo Ah não é definido qu
+
+857
+00:37:44,839 --> 00:37:50,880
+amigável a interface deve ser
+
+858
+00:37:47,599 --> 00:37:52,280
+eh e também não se não não é descrito
+
+859
+00:37:50,880 --> 00:37:55,160
+como os dados do cliente e do
+
+860
+00:37:52,280 --> 00:37:56,880
+destinatário deverão ser protegidos
+
+861
+00:37:55,160 --> 00:37:59,480
+porque eles são particulares eles não
+
+862
+00:37:56,880 --> 00:38:02,079
+podem se se tornar disponíveis para
+
+863
+00:37:59,480 --> 00:38:03,880
+qualquer pessoa então o erro encontrado
+
+864
+00:38:02,079 --> 00:38:06,480
+é o de
+
+865
+00:38:03,880 --> 00:38:09,520
+omissão agora vamos falar um pouquinho
+
+866
+00:38:06,480 --> 00:38:11,040
+sobre as vantagens das da da técnica de
+
+867
+00:38:09,520 --> 00:38:14,000
+leitura baseada em
+
+868
+00:38:11,040 --> 00:38:15,800
+cenários o contexto é mais realista
+
+869
+00:38:14,000 --> 00:38:18,359
+existe uma maior facilidade de detecção
+
+870
+00:38:15,800 --> 00:38:20,640
+de opções maior facilidade de detecção
+
+871
+00:38:18,359 --> 00:38:22,680
+de inconsistências e facilidade de
+
+872
+00:38:20,640 --> 00:38:24,200
+comunicação com as partes interessadas
+
+873
+00:38:22,680 --> 00:38:26,440
+vamos falar um pouquinho sobre cada uma
+
+874
+00:38:24,200 --> 00:38:28,839
+dessas
+
+875
+00:38:26,440 --> 00:38:31,160
+vantagens Ah o contexto é mais realista
+
+876
+00:38:28,839 --> 00:38:33,440
+então cenários realistas eles ajudam a
+
+877
+00:38:31,160 --> 00:38:37,480
+validar se o software realmente atende
+
+878
+00:38:33,440 --> 00:38:40,200
+aos requisitos E se ele cobre as
+
+879
+00:38:37,480 --> 00:38:44,000
+diversas situações possíveis como fluxo
+
+880
+00:38:40,200 --> 00:38:46,440
+principal fluxos alternativos fluxos de
+
+881
+00:38:44,000 --> 00:38:48,319
+exceção existe uma maior facilidade de
+
+882
+00:38:46,440 --> 00:38:51,880
+detecção de omissões
+
+883
+00:38:48,319 --> 00:38:54,440
+ah A análise dos dos cenários pode
+
+884
+00:38:51,880 --> 00:38:56,960
+permitir que sejam revelados requisitos
+
+885
+00:38:54,440 --> 00:38:59,359
+que não foram mencionados estão ausentes
+
+886
+00:38:56,960 --> 00:39:01,720
+ou que estão mal
+
+887
+00:38:59,359 --> 00:39:03,480
+descritos já uma vez que os requisitos
+
+888
+00:39:01,720 --> 00:39:07,880
+eles simulam a utilização do
+
+889
+00:39:03,480 --> 00:39:10,319
+software por meio desse cenários
+
+890
+00:39:07,880 --> 00:39:13,119
+e existe uma maior facilidade de
+
+891
+00:39:10,319 --> 00:39:15,319
+detecção de inconsistências então uma
+
+892
+00:39:13,119 --> 00:39:18,760
+vez que são examinados cenários
+
+893
+00:39:15,319 --> 00:39:20,640
+completos passo a passo então fica mais
+
+894
+00:39:18,760 --> 00:39:22,599
+fácil identificar inconsistências entre
+
+895
+00:39:20,640 --> 00:39:25,000
+os requisitos ou problemas de interação
+
+896
+00:39:22,599 --> 00:39:27,720
+entre as
+
+897
+00:39:25,000 --> 00:39:29,560
+funcionalidades há também uma fa de
+
+898
+00:39:27,720 --> 00:39:31,640
+comunicação com as partes interessadas
+
+899
+00:39:29,560 --> 00:39:34,119
+mesmo se tratando de cenários de caso de
+
+900
+00:39:31,640 --> 00:39:37,079
+uso porque cenários são mais fáceis de
+
+901
+00:39:34,119 --> 00:39:40,119
+entender e discutir então a comunicação
+
+902
+00:39:37,079 --> 00:39:42,480
+é mais clara entre as partes
+
+903
+00:39:40,119 --> 00:39:46,200
+interessadas agora nós temos as
+
+904
+00:39:42,480 --> 00:39:49,440
+desvantagens Então essa técnica pode
+
+905
+00:39:46,200 --> 00:39:50,920
+demandar um tempo bastante longo ela é
+
+906
+00:39:49,440 --> 00:39:53,520
+muito dependente da qualidade dos
+
+907
+00:39:50,920 --> 00:39:54,960
+cenários e pode ocorrer um foco limitado
+
+908
+00:39:53,520 --> 00:39:58,160
+a casos
+
+909
+00:39:54,960 --> 00:40:00,400
+específicos com relação a a demanda de
+
+910
+00:39:58,160 --> 00:40:03,400
+tempo longa
+
+911
+00:40:00,400 --> 00:40:05,280
+ah analisar os cenários pode ser
+
+912
+00:40:03,400 --> 00:40:07,560
+bastante demorado
+
+913
+00:40:05,280 --> 00:40:09,440
+principalmente se for necessário criar
+
+914
+00:40:07,560 --> 00:40:11,599
+muitos dos cenários antes se não é
+
+915
+00:40:09,440 --> 00:40:12,920
+possível aproveitar casos de uso que já
+
+916
+00:40:11,599 --> 00:40:15,079
+estão definidos na especificação de
+
+917
+00:40:12,920 --> 00:40:18,720
+requisitos ou esses casos de uso estão
+
+918
+00:40:15,079 --> 00:40:20,839
+mal feitos por exemplo e também eh pode
+
+919
+00:40:18,720 --> 00:40:23,520
+ocorrer situações em que o número de
+
+920
+00:40:20,839 --> 00:40:27,359
+cenários que é necessário para cumprir
+
+921
+00:40:23,520 --> 00:40:29,560
+todas as facetas possíveis por muito
+
+922
+00:40:27,359 --> 00:40:31,520
+grande então isso vai deixar o processo
+
+923
+00:40:29,560 --> 00:40:34,119
+bastante
+
+924
+00:40:31,520 --> 00:40:36,359
+longo também há o problema da
+
+925
+00:40:34,119 --> 00:40:40,480
+dependência de qualidade cenários essa
+
+926
+00:40:36,359 --> 00:40:43,520
+técnica ela precisa que os cenários
+
+927
+00:40:40,480 --> 00:40:44,839
+estejam bem construídos bem definidos
+
+928
+00:40:43,520 --> 00:40:49,359
+senão
+
+929
+00:40:44,839 --> 00:40:51,800
+a a eficácia da técnica vai ser muito
+
+930
+00:40:49,359 --> 00:40:53,760
+prejudicada Então os resultados de uma
+
+931
+00:40:51,800 --> 00:40:56,040
+inspeção que se baseia em cenários mal
+
+932
+00:40:53,760 --> 00:40:59,000
+definidos ou cenários reais vai ser
+
+933
+00:40:56,040 --> 00:41:02,000
+fraca e com relação ao foco limitado a
+
+934
+00:40:59,000 --> 00:41:04,480
+casos específicos a equipe ela pode
+
+935
+00:41:02,000 --> 00:41:06,440
+eventualmente se concentrar em alguns
+
+936
+00:41:04,480 --> 00:41:08,400
+cenários específicos e deixar de
+
+937
+00:41:06,440 --> 00:41:11,319
+identificar problemas maiores mais
+
+938
+00:41:08,400 --> 00:41:13,680
+amplos ou sistêmicos ou seja relativos
+
+939
+00:41:11,319 --> 00:41:15,400
+ao sistema como um todo no documento de
+
+940
+00:41:13,680 --> 00:41:17,160
+especificação de requisitos ou no
+
+941
+00:41:15,400 --> 00:41:19,040
+artefato ou em outro artefato que este
+
+942
+00:41:17,160 --> 00:41:22,240
+sendo
+
+943
+00:41:19,040 --> 00:41:24,680
+examinado e nós concluímos mais essa
+
+944
+00:41:22,240 --> 00:41:26,440
+aula eu espero que vocês tenham
+
+945
+00:41:24,680 --> 00:41:28,160
+considerado essa aula válida espero que
+
+946
+00:41:26,440 --> 00:41:29,960
+vocês tenham gostado
+
+947
+00:41:28,160 --> 00:41:32,359
+se vocês gostaram dessa aula eu peço que
+
+948
+00:41:29,960 --> 00:41:34,800
+vocês curtam esse vídeo compartilh com
+
+949
+00:41:32,359 --> 00:41:36,359
+quem possa ter interesse e se ainda não
+
+950
+00:41:34,800 --> 00:41:38,839
+estão inscritos eu peço que se inscrevam
+
+951
+00:41:36,359 --> 00:41:43,119
+no canal obrigado pela atenção nós nos
+
+952
+00:41:38,839 --> 00:41:43,119
+veremos em outros vídeos futuros
+

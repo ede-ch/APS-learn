@@ -1,0 +1,1024 @@
+1
+00:00:01,120 --> 00:00:05,080
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,000 --> 00:00:06,799
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,080 --> 00:00:08,280
+professor de tenis Gets e eu já T na
+
+4
+00:00:06,799 --> 00:00:10,120
+área de modelagem de software a vários
+
+5
+00:00:08,280 --> 00:00:11,440
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,120 --> 00:00:13,280
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,440 --> 00:00:14,879
+diversas palestras e cursos técnicos
+
+8
+00:00:13,280 --> 00:00:17,520
+sobre mod de software utilizando a
+
+9
+00:00:14,879 --> 00:00:19,240
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,520 --> 00:00:21,119
+continuidade ao tema sobre verificação e
+
+11
+00:00:19,240 --> 00:00:24,880
+validação de software dessa vez
+
+12
+00:00:21,119 --> 00:00:28,439
+enfocando a classificação das técnicas
+
+13
+00:00:24,880 --> 00:00:31,240
+de leitura que são utilizadas pelas
+
+14
+00:00:28,439 --> 00:00:32,640
+técnicas de verificação dos artefatos
+
+15
+00:00:31,240 --> 00:00:35,200
+produzidos pelos processos de
+
+16
+00:00:32,640 --> 00:00:37,719
+desenvolvimento sóter Então vamos
+
+17
+00:00:35,200 --> 00:00:37,719
+iniciar a
+
+18
+00:00:41,640 --> 00:00:47,760
+aula então um passo importante utilizado
+
+19
+00:00:46,160 --> 00:00:50,600
+para que as inspeções possam ser
+
+20
+00:00:47,760 --> 00:00:52,840
+bem-sucedidas é a fase de revisão
+
+21
+00:00:50,600 --> 00:00:56,239
+individual Então para que uma revisão
+
+22
+00:00:52,840 --> 00:00:58,480
+individual seja bem-sucedida é preciso
+
+23
+00:00:56,239 --> 00:01:00,440
+utilizar uma técnica de leitura
+
+24
+00:00:58,480 --> 00:01:03,559
+eficiente
+
+25
+00:01:00,440 --> 00:01:05,720
+nós vamos estudar hoje as diversas
+
+26
+00:01:03,559 --> 00:01:10,400
+técnicas de leitura
+
+27
+00:01:05,720 --> 00:01:13,200
+existentes então a as formas de leitura
+
+28
+00:01:10,400 --> 00:01:16,799
+de um artefato podem ser classificadas
+
+29
+00:01:13,200 --> 00:01:18,600
+eh sobre três aspectos sobre o aspecto
+
+30
+00:01:16,799 --> 00:01:20,799
+linguístico sobre o aspecto da
+
+31
+00:01:18,600 --> 00:01:22,920
+responsabilidade do Inspetor e sobre
+
+32
+00:01:20,799 --> 00:01:26,400
+aspecto da responsabilidade da equipe
+
+33
+00:01:22,920 --> 00:01:28,920
+essa classificação já é um tanto antiga
+
+34
+00:01:26,400 --> 00:01:31,159
+ela foi proposto primeiramente por
+
+35
+00:01:28,920 --> 00:01:34,960
+Porter ainda em
+
+36
+00:01:31,159 --> 00:01:38,880
+1995 mas é continua sendo válida e é
+
+37
+00:01:34,960 --> 00:01:42,759
+utilizada para classificar a forma como
+
+38
+00:01:38,880 --> 00:01:45,280
+os artefatos são lidos pelas diversas
+
+39
+00:01:42,759 --> 00:01:48,000
+técnicas de
+
+40
+00:01:45,280 --> 00:01:50,439
+inspeção
+
+41
+00:01:48,000 --> 00:01:52,360
+Então vamos falar sobre a classificação
+
+42
+00:01:50,439 --> 00:01:54,200
+linguística então a classificação
+
+43
+00:01:52,360 --> 00:01:56,000
+linguística como o nome já diz ela
+
+44
+00:01:54,200 --> 00:02:00,320
+classifica as técnicas de inspeção
+
+45
+00:01:56,000 --> 00:02:03,759
+levando em consideração a forma como os
+
+46
+00:02:00,320 --> 00:02:06,159
+inspetores eles são orientados a ler os
+
+47
+00:02:03,759 --> 00:02:09,479
+documentos e também com as instruções
+
+48
+00:02:06,159 --> 00:02:11,400
+que eles recebem eh para executar essa
+
+49
+00:02:09,479 --> 00:02:15,280
+leitura
+
+50
+00:02:11,400 --> 00:02:17,640
+hã a a orientação da da Leitura ela pode
+
+51
+00:02:15,280 --> 00:02:20,239
+ser intuitiva ou seja não há orientação
+
+52
+00:02:17,640 --> 00:02:22,879
+nenhuma não sistemática em que existe
+
+53
+00:02:20,239 --> 00:02:25,560
+alguma orientação pouco formal mas
+
+54
+00:02:22,879 --> 00:02:28,680
+existe sistemática em que existe uma
+
+55
+00:02:25,560 --> 00:02:31,120
+orientação bem detalhada e formal e
+
+56
+00:02:28,680 --> 00:02:33,440
+altamente sistemática onde onde que são
+
+57
+00:02:31,120 --> 00:02:35,360
+as orientações com o grau mais alto de
+
+58
+00:02:33,440 --> 00:02:37,840
+formalismo nós vamos falar um pouquinho
+
+59
+00:02:35,360 --> 00:02:42,400
+sobre cada uma
+
+60
+00:02:37,840 --> 00:02:45,959
+delas com relação à orientação
+
+61
+00:02:42,400 --> 00:02:49,879
+intuitiva Essa é a forma de
+
+62
+00:02:45,959 --> 00:02:51,120
+leitura mais antiga mais livre informal
+
+63
+00:02:49,879 --> 00:02:53,720
+de todas as
+
+64
+00:02:51,120 --> 00:02:55,400
+abordagens basicamente não existe
+
+65
+00:02:53,720 --> 00:02:57,879
+orientação nenhuma não existe um
+
+66
+00:02:55,400 --> 00:03:00,360
+processo não existe regra a ser seguida
+
+67
+00:02:57,879 --> 00:03:01,800
+então O inspetor e de examin os
+
+68
+00:03:00,360 --> 00:03:05,159
+artefatos
+
+69
+00:03:01,800 --> 00:03:08,040
+como melhor lhe parecer correto
+
+70
+00:03:05,159 --> 00:03:10,959
+ah de acordo com a experiência o
+
+71
+00:03:08,040 --> 00:03:13,879
+conhecimento e a percepção que ele
+
+72
+00:03:10,959 --> 00:03:16,360
+possui para identificar erros ou
+
+73
+00:03:13,879 --> 00:03:19,440
+inconsistências dos artefatos esse tipo
+
+74
+00:03:16,360 --> 00:03:23,640
+de orientação é utilizada pelo pela
+
+75
+00:03:19,440 --> 00:03:23,640
+abordagem pelas técnicas de leitura
+
+76
+00:03:23,840 --> 00:03:29,799
+adoc bom
+
+77
+00:03:26,680 --> 00:03:33,120
+vantagens esse tipo de orientação
+
+78
+00:03:29,799 --> 00:03:36,879
+costuma ser rápido e bastante flexível
+
+79
+00:03:33,120 --> 00:03:39,319
+de acordo com os artefatos que vão ser
+
+80
+00:03:36,879 --> 00:03:41,920
+inspecionados revisores com certo grau
+
+81
+00:03:39,319 --> 00:03:44,760
+de experiência costumam detectar muitos
+
+82
+00:03:41,920 --> 00:03:48,560
+erros de acordo com a experiência e
+
+83
+00:03:44,760 --> 00:03:51,519
+conhecimento que eles já possuem porém
+
+84
+00:03:48,560 --> 00:03:55,439
+ela essa técnica essa
+
+85
+00:03:51,519 --> 00:03:57,400
+orientação Ela depende muito da
+
+86
+00:03:55,439 --> 00:04:01,000
+experiência do revisor
+
+87
+00:03:57,400 --> 00:04:03,480
+Ah então revisores um pouco experiência
+
+88
+00:04:01,000 --> 00:04:08,560
+podem produzir inconsistência nos
+
+89
+00:04:03,480 --> 00:04:11,599
+resultados e existe um erro maior que
+
+90
+00:04:08,560 --> 00:04:14,760
+problemas erros anomalias mais sutis
+
+91
+00:04:11,599 --> 00:04:16,919
+mais escondidos não sejam
+
+92
+00:04:14,760 --> 00:04:20,160
+identificados com relação à orientação
+
+93
+00:04:16,919 --> 00:04:24,080
+não sistemática é uma abordagem ainda
+
+94
+00:04:20,160 --> 00:04:28,639
+livre e bastante informal mas já existe
+
+95
+00:04:24,080 --> 00:04:32,479
+alguma orientação Então os eh inspetores
+
+96
+00:04:28,639 --> 00:04:36,199
+eles são orientados sobre onde procurar
+
+97
+00:04:32,479 --> 00:04:40,240
+os defeitos por exemplo mas não em como
+
+98
+00:04:36,199 --> 00:04:43,160
+examinar o documento so
+
+99
+00:04:40,240 --> 00:04:45,360
+inspeção vantagens já existe uma
+
+100
+00:04:43,160 --> 00:04:48,199
+orientação existe um conjunto de
+
+101
+00:04:45,360 --> 00:04:50,680
+diretrizes básicas de como os inspetores
+
+102
+00:04:48,199 --> 00:04:53,520
+devem proceder na inspeção dos
+
+103
+00:04:50,680 --> 00:04:57,360
+documentos e os inspetores eles não não
+
+104
+00:04:53,520 --> 00:05:01,120
+iniciam a leitura do zero sem qualquer
+
+105
+00:04:57,360 --> 00:05:04,479
+instrução então alguma ação existe
+
+106
+00:05:01,120 --> 00:05:07,720
+desvantagens é ainda muito informal
+
+107
+00:05:04,479 --> 00:05:12,160
+Então os resultados podem variar muito
+
+108
+00:05:07,720 --> 00:05:13,680
+entre os diversos revisores e também eh
+
+109
+00:05:12,160 --> 00:05:15,199
+Exige uma certa experiência dos
+
+110
+00:05:13,680 --> 00:05:18,199
+revisores Se eles forem muito
+
+111
+00:05:15,199 --> 00:05:20,600
+inexperientes ah alguns erros podem não
+
+112
+00:05:18,199 --> 00:05:20,600
+ser
+
+113
+00:05:21,160 --> 00:05:26,680
+encontrados com relação à orientação
+
+114
+00:05:23,319 --> 00:05:29,919
+sistemática ela é uma abordagem formal
+
+115
+00:05:26,680 --> 00:05:33,160
+os inspetores eles recebem orientações e
+
+116
+00:05:29,919 --> 00:05:36,680
+explícitas que determinam Como e onde
+
+117
+00:05:33,160 --> 00:05:38,720
+eles devem procurar por defeitos e
+
+118
+00:05:36,680 --> 00:05:41,280
+também os tipos e defeitos que devem ser
+
+119
+00:05:38,720 --> 00:05:42,560
+procurados os defeitos são recebem
+
+120
+00:05:41,280 --> 00:05:46,199
+classificações
+
+121
+00:05:42,560 --> 00:05:48,840
+e se instrui de que maneira eles devem
+
+122
+00:05:46,199 --> 00:05:50,720
+ser eh de que maneira os artefatos devem
+
+123
+00:05:48,840 --> 00:05:52,479
+ser inspecionados para que esses para
+
+124
+00:05:50,720 --> 00:05:54,919
+que determinados tipos de efeitos possam
+
+125
+00:05:52,479 --> 00:05:57,680
+ser encontrados Então existe um
+
+126
+00:05:54,919 --> 00:06:01,199
+procedimento diretrizes Claras para que
+
+127
+00:05:57,680 --> 00:06:04,000
+a leitura seja realizada e os defeitos
+
+128
+00:06:01,199 --> 00:06:06,039
+encontrados como eu falei Eles recebem H
+
+129
+00:06:04,000 --> 00:06:08,560
+classificações específicas então eles
+
+130
+00:06:06,039 --> 00:06:12,720
+podem ser classificados como omissões
+
+131
+00:06:08,560 --> 00:06:12,720
+ambiguidades inconsistências
+
+132
+00:06:12,759 --> 00:06:19,880
+etc vantagens
+
+133
+00:06:14,800 --> 00:06:23,199
+ah a inspeção é mais consistente e
+
+134
+00:06:19,880 --> 00:06:28,120
+a a cobertura da inspeção
+
+135
+00:06:23,199 --> 00:06:29,880
+é maior e mais profunda a probabilidade
+
+136
+00:06:28,120 --> 00:06:33,400
+de certos tipos de erros não serem
+
+137
+00:06:29,880 --> 00:06:35,840
+descobertos é menor porém ah as
+
+138
+00:06:33,400 --> 00:06:39,479
+inspeções costumam ser mais demoradas
+
+139
+00:06:35,840 --> 00:06:42,440
+eh se exige um maior planejamento uma
+
+140
+00:06:39,479 --> 00:06:45,639
+maior preparação maior treinamento da
+
+141
+00:06:42,440 --> 00:06:49,360
+equipe que irá eh inspecionar os
+
+142
+00:06:45,639 --> 00:06:52,720
+documentos e se algum tipo de erro ou
+
+143
+00:06:49,360 --> 00:06:56,120
+anomalia não foi previsto não foi
+
+144
+00:06:52,720 --> 00:06:58,360
+categorizado não há instruções de como
+
+145
+00:06:56,120 --> 00:07:02,520
+descobrir esses erros específicos eles
+
+146
+00:06:58,360 --> 00:07:05,560
+podem não ser det ados eventualmente
+
+147
+00:07:02,520 --> 00:07:07,240
+e nós temos a orientação alta altamente
+
+148
+00:07:05,560 --> 00:07:09,520
+sistemática que é a abordagem mais
+
+149
+00:07:07,240 --> 00:07:12,759
+formal de todas
+
+150
+00:07:09,520 --> 00:07:15,720
+ah são são aplicadas técnicas
+
+151
+00:07:12,759 --> 00:07:17,960
+completamente formais muitas vezes
+
+152
+00:07:15,720 --> 00:07:19,759
+matemáticas como provas formais de
+
+153
+00:07:17,960 --> 00:07:22,280
+correismo por exemplo
+
+154
+00:07:19,759 --> 00:07:24,560
+ah envolve aplicação de técnicas
+
+155
+00:07:22,280 --> 00:07:26,840
+padronizadas com orientações muito
+
+156
+00:07:24,560 --> 00:07:28,520
+detalhadas e listas de verificação
+
+157
+00:07:26,840 --> 00:07:31,039
+bastante
+
+158
+00:07:28,520 --> 00:07:34,919
+específicas vantagens
+
+159
+00:07:31,039 --> 00:07:37,840
+eh e uma grande quantidade de erros é
+
+160
+00:07:34,919 --> 00:07:40,160
+descoberta uma existe uma precisão muito
+
+161
+00:07:37,840 --> 00:07:42,000
+alta e uma consistência muito alta nos
+
+162
+00:07:40,160 --> 00:07:46,039
+resultados
+
+163
+00:07:42,000 --> 00:07:48,440
+ã erros mais complexos mais críticos e
+
+164
+00:07:46,039 --> 00:07:50,680
+mais escondidos mais sutis costumam ser
+
+165
+00:07:48,440 --> 00:07:54,159
+encontrados porém
+
+166
+00:07:50,680 --> 00:07:55,759
+eh é difícil achar pessoas capacitadas
+
+167
+00:07:54,159 --> 00:07:58,319
+para receber esse tipo de
+
+168
+00:07:55,759 --> 00:08:01,000
+orientação então exige pessoal mais
+
+169
+00:07:58,319 --> 00:08:04,319
+qualificado exige mais tempo e exige
+
+170
+00:08:01,000 --> 00:08:06,440
+muito mais treinamento e quando se trata
+
+171
+00:08:04,319 --> 00:08:09,159
+de artefatos mais simples ela pode ser
+
+172
+00:08:06,440 --> 00:08:09,159
+detalhada em
+
+173
+00:08:09,560 --> 00:08:14,520
+excesso com relação à classificação por
+
+174
+00:08:12,039 --> 00:08:17,400
+responsabilidade do Inspetor ela pode
+
+175
+00:08:14,520 --> 00:08:20,000
+ser geral ou específica quando é geral
+
+176
+00:08:17,400 --> 00:08:23,080
+se deve conferir toda a documentação
+
+177
+00:08:20,000 --> 00:08:26,039
+completamente e buscar por todo tipo de
+
+178
+00:08:23,080 --> 00:08:28,440
+defeito quando ela específica então só
+
+179
+00:08:26,039 --> 00:08:30,960
+se deve conferir
+
+180
+00:08:28,440 --> 00:08:33,760
+características específicas do artefato
+
+181
+00:08:30,960 --> 00:08:36,240
+ah O inspetor ele pode se concentrar em
+
+182
+00:08:33,760 --> 00:08:39,000
+um subconjunto de aspectos que ele vai
+
+183
+00:08:36,240 --> 00:08:41,800
+inspecionar no artefato e trabalhar
+
+184
+00:08:39,000 --> 00:08:44,720
+efetivamente nesse
+
+185
+00:08:41,800 --> 00:08:47,200
+subconjunto e nós temos a classificação
+
+186
+00:08:44,720 --> 00:08:49,560
+por responsabilidade da equipe pode ser
+
+187
+00:08:47,200 --> 00:08:51,640
+Idêntica ou distinta quando é Idêntica
+
+188
+00:08:49,560 --> 00:08:54,320
+todos os inspetores usam a mesma técnica
+
+189
+00:08:51,640 --> 00:08:56,600
+de leitura e quando a distinta os
+
+190
+00:08:54,320 --> 00:09:00,200
+membros aplicam técnicas de leitura
+
+191
+00:08:56,600 --> 00:09:03,800
+diferentes ou um pouco diferentes como
+
+192
+00:09:00,200 --> 00:09:06,399
+por exemplo a inspeção baseada em
+
+193
+00:09:03,800 --> 00:09:10,200
+perspectiva que nós iremos estudar mais
+
+194
+00:09:06,399 --> 00:09:12,160
+adiante ah falando um pouquinho sobre os
+
+195
+00:09:10,200 --> 00:09:13,240
+aspectos das técnicas de leitura com
+
+196
+00:09:12,160 --> 00:09:15,600
+relação a
+
+197
+00:09:13,240 --> 00:09:17,720
+orientação sempre que a técnica for
+
+198
+00:09:15,600 --> 00:09:20,680
+minimamente sistemática então é
+
+199
+00:09:17,720 --> 00:09:23,519
+necessário dar orientações ao inspetor
+
+200
+00:09:20,680 --> 00:09:25,480
+Ah esse nível de orientação ele varia
+
+201
+00:09:23,519 --> 00:09:28,160
+bastante dependendo do que se busca
+
+202
+00:09:25,480 --> 00:09:30,760
+atingir durante a inspeção e se há um
+
+203
+00:09:28,160 --> 00:09:32,680
+procedimento específico passo a passo
+
+204
+00:09:30,760 --> 00:09:35,839
+para que se aplique um conjunto de
+
+205
+00:09:32,680 --> 00:09:38,000
+perguntas focalizadas então Depende do
+
+206
+00:09:35,839 --> 00:09:41,839
+nível da orientação
+
+207
+00:09:38,000 --> 00:09:44,399
+eh do nível dos objetivos que se busca
+
+208
+00:09:41,839 --> 00:09:47,640
+atingir do nível de profundidade que se
+
+209
+00:09:44,399 --> 00:09:50,519
+que que se deseja aplicar na
+
+210
+00:09:47,640 --> 00:09:53,079
+inspeção com relação à análise
+
+211
+00:09:50,519 --> 00:09:57,519
+individual as técnicas de leitura em
+
+212
+00:09:53,079 --> 00:10:00,800
+geral São um processo de análise
+
+213
+00:09:57,519 --> 00:10:02,720
+individual porém eh muitas vezes é
+
+214
+00:10:00,800 --> 00:10:05,079
+necessário que os inspetores em um
+
+215
+00:10:02,720 --> 00:10:07,399
+segundo momento trabalhem em conjunto
+
+216
+00:10:05,079 --> 00:10:09,160
+para discutir os defeitos que foram
+
+217
+00:10:07,399 --> 00:10:11,480
+encontrados no artefato se eles são
+
+218
+00:10:09,160 --> 00:10:14,480
+realmente defeitos esse tipo de coisa
+
+219
+00:10:11,480 --> 00:10:17,800
+para ha uma troca de impressões
+
+220
+00:10:14,480 --> 00:10:20,519
+e com relação à compreensão precisa de
+
+221
+00:10:17,800 --> 00:10:22,959
+uma meta é o último aspecto Então as
+
+222
+00:10:20,519 --> 00:10:25,519
+técnicas de leitura elas precisam sempre
+
+223
+00:10:22,959 --> 00:10:27,800
+atingir um certo nível de entendimento
+
+224
+00:10:25,519 --> 00:10:29,800
+sobre alguns ou sobre todos os aspectos
+
+225
+00:10:27,800 --> 00:10:32,440
+do documento
+
+226
+00:10:29,800 --> 00:10:36,399
+Ah agora vou falar sobre a técnica de
+
+227
+00:10:32,440 --> 00:10:39,200
+leitura dooc que basicamente é o exemplo
+
+228
+00:10:36,399 --> 00:10:45,920
+de orientação não intuitiva
+
+229
+00:10:39,200 --> 00:10:49,399
+é a é a manifestação
+
+230
+00:10:45,920 --> 00:10:51,519
+da da orientação
+
+231
+00:10:49,399 --> 00:10:53,480
+ã
+
+232
+00:10:51,519 --> 00:10:56,760
+intuitiva
+
+233
+00:10:53,480 --> 00:10:58,880
+Então ela é não sistemática os
+
+234
+00:10:56,760 --> 00:11:01,680
+inspetores eles não recebem qualquer
+
+235
+00:10:58,880 --> 00:11:03,320
+tipo de orientação eles DM de acordo com
+
+236
+00:11:01,680 --> 00:11:04,560
+a sua experiência de acordo com o seu
+
+237
+00:11:03,320 --> 00:11:08,040
+conhecimento
+
+238
+00:11:04,560 --> 00:11:10,160
+Ahã ela é geral todos os inspetores eles
+
+239
+00:11:08,040 --> 00:11:11,320
+devem conferir todos os aspectos do
+
+240
+00:11:10,160 --> 00:11:14,000
+documento o documento tem que ser
+
+241
+00:11:11,320 --> 00:11:18,800
+examinado como um todo e ela é Idêntica
+
+242
+00:11:14,000 --> 00:11:18,800
+todos os inspetores usam a mesma técnica
+
+243
+00:11:19,639 --> 00:11:26,480
+ã e a descoberta dos defeitos uma vez
+
+244
+00:11:23,360 --> 00:11:28,680
+que a orientação de leitura é intuitiva
+
+245
+00:11:26,480 --> 00:11:29,880
+ela irá depender da experiência do
+
+246
+00:11:28,680 --> 00:11:35,079
+conhecimento
+
+247
+00:11:29,880 --> 00:11:38,360
+do esforço da Dedicação e da sorte do
+
+248
+00:11:35,079 --> 00:11:42,399
+Inspetor então nós terminamos mais essa
+
+249
+00:11:38,360 --> 00:11:44,920
+aula sobre a classificação das técnicas
+
+250
+00:11:42,399 --> 00:11:47,120
+de leitura eu espero que vocês tenham
+
+251
+00:11:44,920 --> 00:11:48,800
+gostado esse vídeo Se vocês gostaram eu
+
+252
+00:11:47,120 --> 00:11:51,760
+peço que compartilhem com quem possa se
+
+253
+00:11:48,800 --> 00:11:54,519
+interessar pelo assunto se inscrevam se
+
+254
+00:11:51,760 --> 00:11:56,920
+já não estão inscritos e se puderem
+
+255
+00:11:54,519 --> 00:11:59,920
+curtam esse vídeo agradeço a atenção de
+
+256
+00:11:56,920 --> 00:11:59,920
+todos
+

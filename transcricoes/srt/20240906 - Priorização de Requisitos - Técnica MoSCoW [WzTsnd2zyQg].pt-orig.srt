@@ -1,0 +1,2964 @@
+1
+00:00:01,560 --> 00:00:05,560
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,439 --> 00:00:07,359
+de software com ênfase uml Eu sou
+
+3
+00:00:05,560 --> 00:00:08,960
+professor Janes Gets e eu já atuo na
+
+4
+00:00:07,359 --> 00:00:10,759
+área de modelagem de software há vários
+
+5
+00:00:08,960 --> 00:00:12,120
+anos eu tenho quatro líos publicados
+
+6
+00:00:10,759 --> 00:00:13,559
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,120 --> 00:00:15,080
+diversas palestras e cursos técnicos
+
+8
+00:00:13,559 --> 00:00:17,800
+sobre modelagem de software utilizando a
+
+9
+00:00:15,080 --> 00:00:19,800
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:17,800 --> 00:00:21,760
+falar sobre priorização de requisitos
+
+11
+00:00:19,800 --> 00:00:23,800
+que é uma atividade normalmente
+
+12
+00:00:21,760 --> 00:00:26,599
+executada durante a fase de análise de
+
+13
+00:00:23,800 --> 00:00:28,760
+requisitos então eu vou apresentar
+
+14
+00:00:26,599 --> 00:00:31,599
+algumas técnicas de priorização
+
+15
+00:00:28,760 --> 00:00:34,640
+principalmente a técnica Moscou Então
+
+16
+00:00:31,599 --> 00:00:34,640
+vamos iniciar nossa
+
+17
+00:00:37,520 --> 00:00:43,840
+aula então priorizar requisitos é
+
+18
+00:00:40,440 --> 00:00:46,800
+essencial por diversos motivos entre os
+
+19
+00:00:43,840 --> 00:00:49,199
+quais determinar o núcleo dos requisitos
+
+20
+00:00:46,800 --> 00:00:52,960
+do produto ou seja os requisitos
+
+21
+00:00:49,199 --> 00:00:54,960
+cruciais os requisitos essenciais para
+
+22
+00:00:52,960 --> 00:00:57,520
+que o produto seja considerado
+
+23
+00:00:54,960 --> 00:00:57,520
+minimamente
+
+24
+00:00:57,920 --> 00:01:03,519
+aceitável então é importante que eu
+
+25
+00:01:00,960 --> 00:01:04,920
+consiga priorizar os requisitos além de
+
+26
+00:01:03,519 --> 00:01:07,080
+descobrir quais são os requisitos
+
+27
+00:01:04,920 --> 00:01:09,320
+essenciais que precisam Obrigatoriamente
+
+28
+00:01:07,080 --> 00:01:12,880
+desenvolvidos eu consigo identificar
+
+29
+00:01:09,320 --> 00:01:16,320
+quais requisitos que podem ser úteis mas
+
+30
+00:01:12,880 --> 00:01:19,840
+ainda assim possam ser Deixados para
+
+31
+00:01:16,320 --> 00:01:23,200
+versões futuras em situações em que o
+
+32
+00:01:19,840 --> 00:01:25,920
+cronograma não seja suficiente para
+
+33
+00:01:23,200 --> 00:01:29,439
+desenvolver o software que o orçamento
+
+34
+00:01:25,920 --> 00:01:31,240
+não seja adequado que ocorra algum
+
+35
+00:01:29,439 --> 00:01:34,840
+problema com a equipe de desenvolvimento
+
+36
+00:01:31,240 --> 00:01:38,720
+alguns dos seus membros saiam do projeto
+
+37
+00:01:34,840 --> 00:01:43,040
+em situações em que a real complexidade
+
+38
+00:01:38,720 --> 00:01:45,360
+das funcionalidades não foi avaliada
+
+39
+00:01:43,040 --> 00:01:46,479
+corretamente em situações que novos
+
+40
+00:01:45,360 --> 00:01:49,439
+requisitos
+
+41
+00:01:46,479 --> 00:01:51,840
+surjam ao longo do projeto então
+
+42
+00:01:49,439 --> 00:01:53,880
+priorizar requisitos é útil para saber
+
+43
+00:01:51,840 --> 00:01:56,320
+que que requisitos precisam
+
+44
+00:01:53,880 --> 00:01:58,640
+Obrigatoriamente ser desenvolvidos e
+
+45
+00:01:56,320 --> 00:02:00,799
+quais requisitos podem eventualmente ser
+
+46
+00:01:58,640 --> 00:02:02,360
+negociados
+
+47
+00:02:00,799 --> 00:02:05,799
+em situações
+
+48
+00:02:02,360 --> 00:02:08,119
+Ã Não previstas em situações em que não
+
+49
+00:02:05,799 --> 00:02:10,319
+é possível atender completamente todas
+
+50
+00:02:08,119 --> 00:02:12,280
+as solicitações do cliente então sabendo
+
+51
+00:02:10,319 --> 00:02:13,800
+Quais são os requisitos essenciais eu
+
+52
+00:02:12,280 --> 00:02:16,640
+sei o mínimo que eu tenho que
+
+53
+00:02:13,800 --> 00:02:19,280
+desenvolver para deixar o cliente
+
+54
+00:02:16,640 --> 00:02:19,280
+minimamente
+
+55
+00:02:19,319 --> 00:02:23,680
+satisfeito então uma maneira de
+
+56
+00:02:21,480 --> 00:02:25,800
+priorizar requisitos levando em
+
+57
+00:02:23,680 --> 00:02:27,959
+consideração a sua importância é
+
+58
+00:02:25,800 --> 00:02:31,560
+determinar se os requisitos eles são
+
+59
+00:02:27,959 --> 00:02:33,920
+essenciais desejáveis ou
+
+60
+00:02:31,560 --> 00:02:37,920
+opcionais então o requisito ele
+
+61
+00:02:33,920 --> 00:02:40,560
+essencial se caso ele não seja atendido
+
+62
+00:02:37,920 --> 00:02:43,360
+o software não será considerado
+
+63
+00:02:40,560 --> 00:02:45,200
+aceitável pelas partes interessadas
+
+64
+00:02:43,360 --> 00:02:47,599
+então requisitos essenciais são aqueles
+
+65
+00:02:45,200 --> 00:02:50,640
+requisitos que precisam Obrigatoriamente
+
+66
+00:02:47,599 --> 00:02:52,760
+ser implementados então eles enfocam as
+
+67
+00:02:50,640 --> 00:02:54,680
+características mais cruciais para o
+
+68
+00:02:52,760 --> 00:02:58,879
+software mais importantes para o
+
+69
+00:02:54,680 --> 00:03:03,159
+software e eles constituem o mínimo que
+
+70
+00:02:58,879 --> 00:03:05,680
+pode ser considerado aceitável para ah a
+
+71
+00:03:03,159 --> 00:03:07,640
+entrega do produto então requisitos
+
+72
+00:03:05,680 --> 00:03:09,840
+essenciais eles recebem sempre o nível
+
+73
+00:03:07,640 --> 00:03:12,920
+de prioridade mais
+
+74
+00:03:09,840 --> 00:03:15,799
+alta e nós temos os requisitos que são
+
+75
+00:03:12,920 --> 00:03:19,440
+considerados desejáveis são requisitos
+
+76
+00:03:15,799 --> 00:03:23,440
+que são bastante importantes também eles
+
+77
+00:03:19,440 --> 00:03:26,840
+agregam muito valor ao software porém o
+
+78
+00:03:23,440 --> 00:03:30,040
+produto ele continuaria sendo aceitável
+
+79
+00:03:26,840 --> 00:03:33,239
+caso esse tipo de requisito ele não
+
+80
+00:03:30,040 --> 00:03:35,799
+fosse H
+
+81
+00:03:33,239 --> 00:03:39,239
+atendido então em situações como eu
+
+82
+00:03:35,799 --> 00:03:41,680
+falei em que houver atraso no cronograma
+
+83
+00:03:39,239 --> 00:03:44,040
+cortes no orçamento
+
+84
+00:03:41,680 --> 00:03:45,480
+ah alguma diminuição da equipe de
+
+85
+00:03:44,040 --> 00:03:49,280
+desenvolvimento
+
+86
+00:03:45,480 --> 00:03:51,280
+ah situações em que a complexidade é
+
+87
+00:03:49,280 --> 00:03:54,040
+maior do que a
+
+88
+00:03:51,280 --> 00:03:56,239
+prevista situações em que surgem novos
+
+89
+00:03:54,040 --> 00:03:59,760
+requisitos Então os requisitos
+
+90
+00:03:56,239 --> 00:04:02,480
+desejáveis poderiam em uma uma situação
+
+91
+00:03:59,760 --> 00:04:05,840
+extrema ser deixados por uma versão
+
+92
+00:04:02,480 --> 00:04:08,439
+futuro então requisitos desejáveis eles
+
+93
+00:04:05,840 --> 00:04:11,640
+recebem o nível de prioridade
+
+94
+00:04:08,439 --> 00:04:13,480
+intermediário mas seria muito bom
+
+95
+00:04:11,640 --> 00:04:16,320
+requisitos sempre requisitos desejáveis
+
+96
+00:04:13,480 --> 00:04:19,359
+sempre devem ser implementados na medida
+
+97
+00:04:16,320 --> 00:04:22,199
+do possível mas diferente dos essenciais
+
+98
+00:04:19,359 --> 00:04:24,919
+eles podem ser deixados por uma nova
+
+99
+00:04:22,199 --> 00:04:27,919
+versão em último
+
+100
+00:04:24,919 --> 00:04:31,280
+caso e nós temos requisitos opcionais
+
+101
+00:04:27,919 --> 00:04:34,000
+então o requisito ele é opcional quando
+
+102
+00:04:31,280 --> 00:04:40,440
+o valor que ele agrega ao software
+
+103
+00:04:34,000 --> 00:04:42,960
+é pequeno é pífio é é de pouca monta
+
+104
+00:04:40,440 --> 00:04:44,960
+Então são requisitos que se não fosse
+
+105
+00:04:42,960 --> 00:04:49,280
+implementados o produto ainda assim
+
+106
+00:04:44,960 --> 00:04:54,120
+seria plenamente ou bastante
+
+107
+00:04:49,280 --> 00:04:55,960
+satisfatório sem ele então esse tipo de
+
+108
+00:04:54,120 --> 00:05:00,280
+requisito ele recebe o nível de
+
+109
+00:04:55,960 --> 00:05:03,400
+prioridade mais baixo e vai ser atendido
+
+110
+00:05:00,280 --> 00:05:06,120
+por último e somente Se isso for
+
+111
+00:05:03,400 --> 00:05:08,120
+realmente possível se houver tempo e se
+
+112
+00:05:06,120 --> 00:05:10,520
+o orçamento
+
+113
+00:05:08,120 --> 00:05:12,680
+permitir e obviamente os requisitos
+
+114
+00:05:10,520 --> 00:05:14,680
+opcionais vão ser sempre os primeiros
+
+115
+00:05:12,680 --> 00:05:17,440
+serem descartados em situações em que é
+
+116
+00:05:14,680 --> 00:05:19,600
+necessário negociar
+
+117
+00:05:17,440 --> 00:05:23,360
+requisitos agora vou falar sobre a
+
+118
+00:05:19,600 --> 00:05:25,160
+técnica Moscou que é uma técnica que é
+
+119
+00:05:23,360 --> 00:05:27,360
+utilizada obviamente para priorizar
+
+120
+00:05:25,160 --> 00:05:30,880
+requisitos e ela classifica os
+
+121
+00:05:27,360 --> 00:05:33,639
+requisitos em eh quatro categorias que
+
+122
+00:05:30,880 --> 00:05:36,720
+são os must have oos Should have os
+
+123
+00:05:33,639 --> 00:05:39,000
+could have e o Will not have os
+
+124
+00:05:36,720 --> 00:05:40,319
+requisitos must have são os que
+
+125
+00:05:39,000 --> 00:05:42,800
+Obrigatoriamente precisam ser
+
+126
+00:05:40,319 --> 00:05:44,919
+implementados ou seja os essenciais os
+
+127
+00:05:42,800 --> 00:05:46,680
+Should have são os que deveriam ser
+
+128
+00:05:44,919 --> 00:05:50,000
+implementados ou seja os requisitos
+
+129
+00:05:46,680 --> 00:05:52,800
+desejáveis e os could have seriam os
+
+130
+00:05:50,000 --> 00:05:56,360
+requisitos opcionais os requisitos com
+
+131
+00:05:52,800 --> 00:05:58,280
+menos importantes que seria seria bom se
+
+132
+00:05:56,360 --> 00:06:00,400
+fosse possível implementar Mas também se
+
+133
+00:05:58,280 --> 00:06:03,400
+não fosse implementados
+
+134
+00:06:00,400 --> 00:06:06,319
+o impacto seria pequeno para o produto
+
+135
+00:06:03,400 --> 00:06:11,280
+final já os requisitos Will not have ou
+
+136
+00:06:06,319 --> 00:06:13,639
+w have eles são requisitos que não serão
+
+137
+00:06:11,280 --> 00:06:19,360
+implementados pelo menos não na versão
+
+138
+00:06:13,639 --> 00:06:22,560
+atual por não terem prioridade para esse
+
+139
+00:06:19,360 --> 00:06:25,120
+projeto e muitas vezes eles estarem fora
+
+140
+00:06:22,560 --> 00:06:28,120
+do escopo do produto vamos falar sobre
+
+141
+00:06:25,120 --> 00:06:30,919
+isso ao longo dessa aula então essa
+
+142
+00:06:28,120 --> 00:06:34,199
+técnica é chamada de porque ela pega as
+
+143
+00:06:30,919 --> 00:06:37,000
+as iniciais m de must have S de Should
+
+144
+00:06:34,199 --> 00:06:40,000
+have C de could have e w de Will not
+
+145
+00:06:37,000 --> 00:06:41,199
+have então fica msw que lembra a palavra
+
+146
+00:06:40,000 --> 00:06:44,680
+Moscou
+
+147
+00:06:41,199 --> 00:06:46,479
+ã em inglês ou seja a capital da Rússia
+
+148
+00:06:44,680 --> 00:06:48,880
+então daí que veio o nome da
+
+149
+00:06:46,479 --> 00:06:50,639
+técnica
+
+150
+00:06:48,880 --> 00:06:53,599
+bom
+
+151
+00:06:50,639 --> 00:06:55,479
+então obviamente os requisitos que forem
+
+152
+00:06:53,599 --> 00:06:58,199
+classificados como must have eles são
+
+153
+00:06:55,479 --> 00:07:00,400
+requisitos essenciais Então esse tipo de
+
+154
+00:06:58,199 --> 00:07:04,160
+requisito ele precisa Obrigatoriamente
+
+155
+00:07:00,400 --> 00:07:07,039
+ser desenvolvido E se eles não forem H
+
+156
+00:07:04,160 --> 00:07:09,879
+desenvolvidos o software não vai ser
+
+157
+00:07:07,039 --> 00:07:13,879
+útil para o cliente não vai ser útil
+
+158
+00:07:09,879 --> 00:07:17,160
+para as partes interessadas então
+
+159
+00:07:13,879 --> 00:07:19,800
+Eh os requisitos que recebem esse
+
+160
+00:07:17,160 --> 00:07:22,360
+nível considerado prioritário
+
+161
+00:07:19,800 --> 00:07:25,639
+considerado essencial eles são
+
+162
+00:07:22,360 --> 00:07:28,000
+inegociáveis não é possível negociar
+
+163
+00:07:25,639 --> 00:07:31,080
+esses requisitos eles precisam ser
+
+164
+00:07:28,000 --> 00:07:34,160
+atendidos eles constituem o mínimo
+
+165
+00:07:31,080 --> 00:07:36,440
+necessário para que o software seja
+
+166
+00:07:34,160 --> 00:07:39,039
+razoavelmente considerado aceitável
+
+167
+00:07:36,440 --> 00:07:41,160
+pelas partes interessadas sem a
+
+168
+00:07:39,039 --> 00:07:44,800
+implementação de requisitos essenciais o
+
+169
+00:07:41,160 --> 00:07:48,199
+software não é útil para o
+
+170
+00:07:44,800 --> 00:07:50,639
+cliente já os requisitos shh são
+
+171
+00:07:48,199 --> 00:07:53,639
+requisitos que são identificados como
+
+172
+00:07:50,639 --> 00:07:57,759
+sendo muito importantes eles
+
+173
+00:07:53,639 --> 00:08:01,039
+agregam um valor alto ao produto e eles
+
+174
+00:07:57,759 --> 00:08:03,520
+deveriam ser desenvolvidos porém em
+
+175
+00:08:01,039 --> 00:08:05,080
+situações extremas Como já falei falhas
+
+176
+00:08:03,520 --> 00:08:08,479
+no cronograma
+
+177
+00:08:05,080 --> 00:08:09,879
+ã problemas no orçamento problemas na
+
+178
+00:08:08,479 --> 00:08:13,479
+equipe de
+
+179
+00:08:09,879 --> 00:08:15,000
+desenvolvimento n problemas complexidade
+
+180
+00:08:13,479 --> 00:08:17,039
+não estimada
+
+181
+00:08:15,000 --> 00:08:21,319
+corretamente solicitação de novos
+
+182
+00:08:17,039 --> 00:08:24,360
+requisitos etc então em situações
+
+183
+00:08:21,319 --> 00:08:26,560
+extremas o seu desenvolvimento poderia
+
+184
+00:08:24,360 --> 00:08:28,800
+ser negociado e postergado para uma
+
+185
+00:08:26,560 --> 00:08:30,479
+segunda versão em situações extremas o
+
+186
+00:08:28,800 --> 00:08:33,839
+ideal é que eles sejam desenvolvidos
+
+187
+00:08:30,479 --> 00:08:35,640
+também mas em último caso se eles não
+
+188
+00:08:33,839 --> 00:08:39,919
+fossem desenvolvidos o software ainda
+
+189
+00:08:35,640 --> 00:08:42,279
+seria útil mesmo sem a sua
+
+190
+00:08:39,919 --> 00:08:45,040
+implementação e nós temos requisitos do
+
+191
+00:08:42,279 --> 00:08:47,240
+tipo could have Então esse tipo de
+
+192
+00:08:45,040 --> 00:08:50,000
+requisitos são requisitos que poderiam
+
+193
+00:08:47,240 --> 00:08:54,240
+ser desenvolvidos mas que o valor
+
+194
+00:08:50,000 --> 00:08:56,839
+agregado por eles ao software é
+
+195
+00:08:54,240 --> 00:08:59,200
+pequeno Não é não é
+
+196
+00:08:56,839 --> 00:09:02,000
+grande não é então não são requisitos
+
+197
+00:08:59,200 --> 00:09:05,839
+muito muito importantes e caso não fosse
+
+198
+00:09:02,000 --> 00:09:09,160
+desenvolvidos o impacto no projeto seria
+
+199
+00:09:05,839 --> 00:09:11,600
+pequeno então esse tipo de requisito ele
+
+200
+00:09:09,160 --> 00:09:14,519
+só realmente é implementado se as
+
+201
+00:09:11,600 --> 00:09:18,000
+condições forem favoráveis para isso
+
+202
+00:09:14,519 --> 00:09:21,079
+então são equivalente a requisitos
+
+203
+00:09:18,000 --> 00:09:24,360
+opcionais e nós temos os requisitos Will
+
+204
+00:09:21,079 --> 00:09:26,800
+not have ou want que são requisitos que
+
+205
+00:09:24,360 --> 00:09:29,800
+não vão ser implementados pelo menos não
+
+206
+00:09:26,800 --> 00:09:33,519
+na versão atual em desenvolvimento
+
+207
+00:09:29,800 --> 00:09:35,640
+em geral requisitos un not have eles são
+
+208
+00:09:33,519 --> 00:09:38,320
+requisitos que estão fora da fronteira
+
+209
+00:09:35,640 --> 00:09:40,279
+do software não pertencem realmente ao
+
+210
+00:09:38,320 --> 00:09:42,120
+software estão fora do seu escopo e
+
+211
+00:09:40,279 --> 00:09:43,160
+portanto não devem ser implementados
+
+212
+00:09:42,120 --> 00:09:47,800
+mesmo
+
+213
+00:09:43,160 --> 00:09:49,200
+eh na verdade eles eh acarretariam um
+
+214
+00:09:47,800 --> 00:09:51,160
+esforço desnecessário para o
+
+215
+00:09:49,200 --> 00:09:53,320
+desenvolvimento do software tornariam A
+
+216
+00:09:51,160 --> 00:09:57,279
+Sua Entrega mais
+
+217
+00:09:53,320 --> 00:10:00,200
+demorada e na verdade eles muitas vezes
+
+218
+00:09:57,279 --> 00:10:04,279
+fariam parte do escopo de outro projeto
+
+219
+00:10:00,200 --> 00:10:06,560
+então eles não devem ser
+
+220
+00:10:04,279 --> 00:10:08,560
+implementados bom vamos falar um pouco
+
+221
+00:10:06,560 --> 00:10:11,360
+sobre como aplicar a técnica Moscou
+
+222
+00:10:08,560 --> 00:10:14,200
+Então antes de iniciar a aplicação
+
+223
+00:10:11,360 --> 00:10:16,160
+propriamente dita da Moscou as partes
+
+224
+00:10:14,200 --> 00:10:20,079
+interessadas que estão envolvidas com o
+
+225
+00:10:16,160 --> 00:10:21,920
+projeto elas devem eh concordar com os
+
+226
+00:10:20,079 --> 00:10:24,519
+objetivos do software com o escopo do
+
+227
+00:10:21,920 --> 00:10:26,839
+software com as fronteiras do sistema e
+
+228
+00:10:24,519 --> 00:10:29,360
+com os critérios de priorização elas
+
+229
+00:10:26,839 --> 00:10:30,680
+devem devem ser informadas a respeito a
+
+230
+00:10:29,360 --> 00:10:33,880
+técnica de priorização que será
+
+231
+00:10:30,680 --> 00:10:36,959
+utilizada como ela é aplicada
+
+232
+00:10:33,880 --> 00:10:39,839
+E no momento que eles estão de acordo
+
+233
+00:10:36,959 --> 00:10:43,720
+com essa técnica Então os requisitos
+
+234
+00:10:39,839 --> 00:10:43,720
+passarão a ser priorizados
+
+235
+00:10:43,880 --> 00:10:50,040
+Ah ainda antes de aplicar a técnica
+
+236
+00:10:46,959 --> 00:10:53,440
+priamente Dita é preciso eh estabelecer
+
+237
+00:10:50,040 --> 00:10:56,079
+o prazo final para entrega do produto
+
+238
+00:10:53,440 --> 00:11:00,360
+normalmente quanto menor for o
+
+239
+00:10:56,079 --> 00:11:02,519
+cronograma menor deve ser os com
+
+240
+00:11:00,360 --> 00:11:04,720
+prioridade
+
+241
+00:11:02,519 --> 00:11:06,880
+existem Existem duas situações na
+
+242
+00:11:04,720 --> 00:11:11,240
+verdade a priorização de requisitos
+
+243
+00:11:06,880 --> 00:11:15,079
+ajuda na na negociação com cliente
+
+244
+00:11:11,240 --> 00:11:18,720
+então se for identificados requisitos
+
+245
+00:11:15,079 --> 00:11:21,320
+mas que vão exceder o cronograma então
+
+246
+00:11:18,720 --> 00:11:23,480
+ou o cronograma tem que ser estendido ou
+
+247
+00:11:21,320 --> 00:11:26,560
+então o projeto tem que ser abandonado
+
+248
+00:11:23,480 --> 00:11:29,560
+porque a o engenheiro de requisitos tem
+
+249
+00:11:26,560 --> 00:11:32,680
+que dizer com esse prazo que foi dado
+
+250
+00:11:29,560 --> 00:11:34,480
+nós não temos condições de entregar
+
+251
+00:11:32,680 --> 00:11:36,760
+todos os requisitos must todos os
+
+252
+00:11:34,480 --> 00:11:39,200
+requisitos essenciais então o produto
+
+253
+00:11:36,760 --> 00:11:41,760
+que vai ser entregue Não vai satisfazer
+
+254
+00:11:39,200 --> 00:11:44,440
+a as partes interessadas não será
+
+255
+00:11:41,760 --> 00:11:46,800
+suficiente paraa empresa então ou se
+
+256
+00:11:44,440 --> 00:11:49,639
+estende o cronograma ou o projeto deve
+
+257
+00:11:46,800 --> 00:11:49,639
+ser abandonado
+
+258
+00:11:50,000 --> 00:11:55,440
+Ah também deve-se elaborar planos para
+
+259
+00:11:53,279 --> 00:11:58,079
+solucionar possíveis conflitos que que
+
+260
+00:11:55,440 --> 00:11:59,480
+possam surgir entre os requisitos e
+
+261
+00:11:58,079 --> 00:12:01,240
+possivelmente entre as partes
+
+262
+00:11:59,480 --> 00:12:02,920
+interessadas existem técnicas
+
+263
+00:12:01,240 --> 00:12:06,079
+específicas de negociação que serão
+
+264
+00:12:02,920 --> 00:12:06,079
+ensinadas em outros vídeos
+
+265
+00:12:06,320 --> 00:12:11,639
+ã e somente após isso a equipe Então ela
+
+266
+00:12:09,920 --> 00:12:14,160
+estabelece Qual é a percentagem de
+
+267
+00:12:11,639 --> 00:12:17,880
+recursos que serão que serão atribuídos
+
+268
+00:12:14,160 --> 00:12:20,680
+a cada categoria eh em termos de
+
+269
+00:12:17,880 --> 00:12:20,680
+basicamente
+
+270
+00:12:21,279 --> 00:12:25,920
+tempo bom Aqui nós temos algumas
+
+271
+00:12:24,079 --> 00:12:28,160
+perguntas para que auxiliam a
+
+272
+00:12:25,920 --> 00:12:31,199
+identificar requisitos com prioridade
+
+273
+00:12:28,160 --> 00:12:34,279
+must então As perguntas são o software
+
+274
+00:12:31,199 --> 00:12:37,160
+será realmente útil sem esse requisito
+
+275
+00:12:34,279 --> 00:12:40,360
+Ah o produto final satisfará o cliente
+
+276
+00:12:37,160 --> 00:12:43,079
+sem sem este requisito o software terá
+
+277
+00:12:40,360 --> 00:12:46,680
+legalidade sem este requisito o software
+
+278
+00:12:43,079 --> 00:12:46,680
+funcionará se esse requisito não for
+
+279
+00:12:46,959 --> 00:12:51,760
+implementado a não implementação desse
+
+280
+00:12:49,519 --> 00:12:53,760
+requisito acarretará prejuízo para a
+
+281
+00:12:51,760 --> 00:12:55,199
+empresa ou a organização não será
+
+282
+00:12:53,760 --> 00:12:57,519
+autorizada a utilizá-lo ou
+
+283
+00:12:55,199 --> 00:12:59,839
+disponibilizá-lo ou
+
+284
+00:12:57,519 --> 00:13:02,839
+comercializá-lo o produt prodo não será
+
+285
+00:12:59,839 --> 00:13:05,040
+seguro sem esse requisito em termos que
+
+286
+00:13:02,839 --> 00:13:07,240
+permitirá invasões não autorizadas ou
+
+287
+00:13:05,040 --> 00:13:09,560
+poderá causar grandes prejuízos ou
+
+288
+00:13:07,240 --> 00:13:12,560
+perdas de vida ou impactos negativos
+
+289
+00:13:09,560 --> 00:13:12,560
+ambientais
+
+290
+00:13:13,399 --> 00:13:21,120
+Ah então após essas perguntas se se
+
+291
+00:13:17,760 --> 00:13:23,600
+concluir que o software ele seria viável
+
+292
+00:13:21,120 --> 00:13:26,199
+mesmo que o requisito em questão não
+
+293
+00:13:23,600 --> 00:13:27,680
+fosse implementado na atual versão Então
+
+294
+00:13:26,199 --> 00:13:32,320
+esse requisito precisaria ser
+
+295
+00:13:27,680 --> 00:13:34,720
+classificado como shh ou could have caso
+
+296
+00:13:32,320 --> 00:13:37,600
+eh não não se tenha chegado a essa
+
+297
+00:13:34,720 --> 00:13:39,480
+conclusão pelo contrário que o software
+
+298
+00:13:37,600 --> 00:13:41,040
+ele não seria viável se o requisito não
+
+299
+00:13:39,480 --> 00:13:44,079
+fosse implementado então ele deve
+
+300
+00:13:41,040 --> 00:13:45,720
+receber a classificação must
+
+301
+00:13:44,079 --> 00:13:49,600
+have
+
+302
+00:13:45,720 --> 00:13:52,440
+ah falando a sobre os requisitos de com
+
+303
+00:13:49,600 --> 00:13:55,079
+prioridade Should have Então esse tipo
+
+304
+00:13:52,440 --> 00:13:57,480
+de requisito eles são como já foi falado
+
+305
+00:13:55,079 --> 00:14:00,759
+muito importantes para o projeto eles
+
+306
+00:13:57,480 --> 00:14:03,639
+agregam grande valor ao software são
+
+307
+00:14:00,759 --> 00:14:04,399
+portanto altamente desejáveis e deveriam
+
+308
+00:14:03,639 --> 00:14:06,680
+ser
+
+309
+00:14:04,399 --> 00:14:10,120
+implementados porém
+
+310
+00:14:06,680 --> 00:14:14,480
+ã eles não são absolutamente necessários
+
+311
+00:14:10,120 --> 00:14:18,199
+tá em último caso eles podem não ser
+
+312
+00:14:14,480 --> 00:14:21,320
+implementados na versão atual porque ã o
+
+313
+00:14:18,199 --> 00:14:22,600
+software produzido sem eles ainda seria
+
+314
+00:14:21,320 --> 00:14:24,759
+útil para a
+
+315
+00:14:22,600 --> 00:14:26,959
+organização então eles podem ser
+
+316
+00:14:24,759 --> 00:14:29,720
+negociados em casos extremos de
+
+317
+00:14:26,959 --> 00:14:32,839
+problemas orçamentários de cronograma
+
+318
+00:14:29,720 --> 00:14:36,639
+problemas da equipe etc e ser então
+
+319
+00:14:32,839 --> 00:14:38,800
+implementados em uma nova
+
+320
+00:14:36,639 --> 00:14:40,720
+versão algumas perguntas para
+
+321
+00:14:38,800 --> 00:14:43,720
+identificar requisitos com prioridade
+
+322
+00:14:40,720 --> 00:14:45,720
+Should have quanto valor esse recurso
+
+323
+00:14:43,720 --> 00:14:48,399
+agrega ao projeto Essa não é uma
+
+324
+00:14:45,720 --> 00:14:50,279
+pergunta muito fácil de responder o
+
+325
+00:14:48,399 --> 00:14:52,320
+software continuaria sendo útil para
+
+326
+00:14:50,279 --> 00:14:54,600
+organização se esse requisito não fosse
+
+327
+00:14:52,320 --> 00:14:56,199
+implementado esse requisito Pode ser
+
+328
+00:14:54,600 --> 00:14:59,160
+implementado na próxima versão do
+
+329
+00:14:56,199 --> 00:15:01,399
+produto ah com relação à primeira
+
+330
+00:14:59,160 --> 00:15:03,920
+pergunta é necessário uma certa
+
+331
+00:15:01,399 --> 00:15:07,120
+experiência do engenheiro de requisitos
+
+332
+00:15:03,920 --> 00:15:11,199
+e ter bastante auxílio de usuário chave
+
+333
+00:15:07,120 --> 00:15:12,839
+usuários com experiência eh na empresa
+
+334
+00:15:11,199 --> 00:15:15,000
+com conhecimento sobre o domínio do
+
+335
+00:15:12,839 --> 00:15:17,240
+problema com conhecimento sobre o setor
+
+336
+00:15:15,000 --> 00:15:19,800
+ou processo onde o software será
+
+337
+00:15:17,240 --> 00:15:19,800
+implementado
+
+338
+00:15:20,079 --> 00:15:26,480
+ã então é sempre importante trazer esse
+
+339
+00:15:23,279 --> 00:15:30,279
+tipo de eh parte interessada para ajudar
+
+340
+00:15:26,480 --> 00:15:30,279
+na priorização dos requisitos
+
+341
+00:15:30,639 --> 00:15:36,480
+com relação a requisito Should have e
+
+342
+00:15:33,160 --> 00:15:39,720
+could have o problema isso é um isso é
+
+343
+00:15:36,480 --> 00:15:42,600
+uma das desvantagens
+
+344
+00:15:39,720 --> 00:15:47,560
+ou defeitos
+
+345
+00:15:42,600 --> 00:15:49,360
+ou um fator de fraqueza do m mosc é que
+
+346
+00:15:47,560 --> 00:15:53,600
+às vezes pode ser
+
+347
+00:15:49,360 --> 00:15:57,040
+difícil diferenciar um requisito Should
+
+348
+00:15:53,600 --> 00:15:59,720
+have de um requisito could have porque a
+
+349
+00:15:57,040 --> 00:16:02,560
+diferença está no valor que el o produto
+
+350
+00:15:59,720 --> 00:16:04,720
+e como eu falei medir esse valor às
+
+351
+00:16:02,560 --> 00:16:06,639
+vezes é bastante subjetivo às vezes é
+
+352
+00:16:04,720 --> 00:16:09,519
+muito complexo por isso como eu falei é
+
+353
+00:16:06,639 --> 00:16:11,079
+necessário a participação de partes
+
+354
+00:16:09,519 --> 00:16:13,759
+interessadas com experiência com
+
+355
+00:16:11,079 --> 00:16:16,040
+bastante conhecimento sobre o problema
+
+356
+00:16:13,759 --> 00:16:18,279
+sobre o processo que vai ser substituído
+
+357
+00:16:16,040 --> 00:16:20,519
+pelo software O que irá ao ser auxiliado
+
+358
+00:16:18,279 --> 00:16:25,079
+pelo software sobre o departamento onde
+
+359
+00:16:20,519 --> 00:16:28,399
+ele vai estar sendo eh implantado
+
+360
+00:16:25,079 --> 00:16:30,120
+Ah ainda também eh impacta na
+
+361
+00:16:28,399 --> 00:16:31,560
+classificação de Should have could have
+
+362
+00:16:30,120 --> 00:16:33,240
+eventualmente o número de partes
+
+363
+00:16:31,560 --> 00:16:35,560
+interessadas que serão afetados pelo
+
+364
+00:16:33,240 --> 00:16:37,800
+requisito Então embora Talvez seja um
+
+365
+00:16:35,560 --> 00:16:41,120
+requisito considerado de pouco que
+
+366
+00:16:37,800 --> 00:16:44,360
+agregue pouco valor ser ele impacta
+
+367
+00:16:41,120 --> 00:16:46,839
+eh num número expressivo de partes
+
+368
+00:16:44,360 --> 00:16:49,839
+interessadas Então ele pode ser
+
+369
+00:16:46,839 --> 00:16:49,839
+considerado um Should
+
+370
+00:16:50,839 --> 00:16:56,399
+have os requisitos R eles agregam valor
+
+371
+00:16:54,680 --> 00:16:59,680
+também porém
+
+372
+00:16:56,399 --> 00:17:02,199
+eh é um valor menor de novo isso pode
+
+373
+00:16:59,680 --> 00:17:05,199
+ser um pouco subjetivo às vezes para uma
+
+374
+00:17:02,199 --> 00:17:07,319
+parte interessada pode ser um valor de
+
+375
+00:17:05,199 --> 00:17:09,839
+pouca monta de Pouca importância e para
+
+376
+00:17:07,319 --> 00:17:12,280
+outro pode ser de um pode ser um valor
+
+377
+00:17:09,839 --> 00:17:15,079
+expressivo é por isso que é necessário
+
+378
+00:17:12,280 --> 00:17:16,959
+às vezes negociação Mas normalmente um
+
+379
+00:17:15,079 --> 00:17:19,600
+requisito crave ele agrega um valor
+
+380
+00:17:16,959 --> 00:17:22,319
+pequeno ao projeto e a sua não
+
+381
+00:17:19,600 --> 00:17:25,039
+implementação causa pouco impacto no
+
+382
+00:17:22,319 --> 00:17:27,520
+projeto então requisitos desse tipo
+
+383
+00:17:25,039 --> 00:17:30,760
+embora também seja desejável que eles
+
+384
+00:17:27,520 --> 00:17:33,880
+possam ser implementados eles são pouco
+
+385
+00:17:30,760 --> 00:17:36,039
+importantes e podem ser postergados e
+
+386
+00:17:33,880 --> 00:17:38,240
+negociados com uma facilidade maior do
+
+387
+00:17:36,039 --> 00:17:41,880
+que os requisitos Should have não
+
+388
+00:17:38,240 --> 00:17:46,520
+implementar requisitos Should have é uma
+
+389
+00:17:41,880 --> 00:17:48,480
+alternativa de em último caso sh rev
+
+390
+00:17:46,520 --> 00:17:51,400
+devem ser implementados mas em último
+
+391
+00:17:48,480 --> 00:17:54,440
+caso eles podem ser negociados já os
+
+392
+00:17:51,400 --> 00:17:57,840
+skud rev eles nem tanto eles não são tão
+
+393
+00:17:54,440 --> 00:18:01,520
+importantes então eles são os negociados
+
+394
+00:17:57,840 --> 00:18:05,480
+primeiro ah algumas perguntas para
+
+395
+00:18:01,520 --> 00:18:07,280
+identificar requisitos could have é esse
+
+396
+00:18:05,480 --> 00:18:10,320
+requisito é necessário ao escopo
+
+397
+00:18:07,280 --> 00:18:12,440
+principal do projeto Qual o impacto da
+
+398
+00:18:10,320 --> 00:18:14,799
+não implementação desse requisitos
+
+399
+00:18:12,440 --> 00:18:18,760
+Lembrando que escopo Como já foi falado
+
+400
+00:18:14,799 --> 00:18:20,720
+em outras áreas define Ah o que o
+
+401
+00:18:18,760 --> 00:18:23,960
+software deve fazer de uma maneira
+
+402
+00:18:20,720 --> 00:18:25,919
+pragmática ou seja o que é realmente
+
+403
+00:18:23,960 --> 00:18:28,200
+possível implementar considerando as
+
+404
+00:18:25,919 --> 00:18:30,200
+restrições aplicadas ao projeto
+
+405
+00:18:28,200 --> 00:18:33,440
+restrições no caso são cronograma
+
+406
+00:18:30,200 --> 00:18:35,960
+orçamento ferramentas de apoio hardware
+
+407
+00:18:33,440 --> 00:18:38,039
+disponível expertiz da equipe esse tipo
+
+408
+00:18:35,960 --> 00:18:40,760
+de coisa
+
+409
+00:18:38,039 --> 00:18:44,120
+Ah e Finalmente nós temos requisitos do
+
+410
+00:18:40,760 --> 00:18:45,880
+tipo Will not have ou w have que são
+
+411
+00:18:44,120 --> 00:18:49,640
+requisitos que não possuem prioridade
+
+412
+00:18:45,880 --> 00:18:53,320
+para o projeto e que muitas vezes nem
+
+413
+00:18:49,640 --> 00:18:56,880
+mesmo estão dentro do escopo do projeto
+
+414
+00:18:53,320 --> 00:18:59,480
+eh Então não é não é não não eles não
+
+415
+00:18:56,880 --> 00:19:01,480
+eles não somente eh
+
+416
+00:18:59,480 --> 00:19:03,520
+não serão implementados como não devem
+
+417
+00:19:01,480 --> 00:19:05,840
+ser implementados eles faz muitas vezes
+
+418
+00:19:03,520 --> 00:19:08,960
+fazem parte de outro software de outro
+
+419
+00:19:05,840 --> 00:19:13,200
+sistema então identificar requisitos
+
+420
+00:19:08,960 --> 00:19:15,360
+Will not R ele é útil para auxiliar a
+
+421
+00:19:13,200 --> 00:19:17,760
+estabelecer as fronteiras do
+
+422
+00:19:15,360 --> 00:19:20,080
+sistema auxiliar identificar quais
+
+423
+00:19:17,760 --> 00:19:25,320
+requisitos estão fora do escopo do
+
+424
+00:19:20,080 --> 00:19:27,360
+sistema isso ajuda a diminuir as a não
+
+425
+00:19:25,320 --> 00:19:29,919
+ajuda a não criar grandes expectativas
+
+426
+00:19:27,360 --> 00:19:32,480
+por parte das interessadas e não causar
+
+427
+00:19:29,919 --> 00:19:35,480
+decepções futuras já Deixa claro o que
+
+428
+00:19:32,480 --> 00:19:37,240
+não vai ser implementado E além disso
+
+429
+00:19:35,480 --> 00:19:38,960
+isso também permite evitar um aumento
+
+430
+00:19:37,240 --> 00:19:41,520
+exponencial de requisitos que podem ser
+
+431
+00:19:38,960 --> 00:19:44,080
+adicionados ao projeto e que na verdade
+
+432
+00:19:41,520 --> 00:19:46,240
+eles não são úteis ao projeto realmente
+
+433
+00:19:44,080 --> 00:19:49,720
+eles podem futuramente ser implementados
+
+434
+00:19:46,240 --> 00:19:49,720
+num software integrado por
+
+435
+00:19:49,919 --> 00:19:55,280
+exemplo Então os requisitos do tipo un
+
+436
+00:19:53,039 --> 00:19:57,000
+eles dificilmente vão ser implementados
+
+437
+00:19:55,280 --> 00:19:59,080
+pelo menos não na versão
+
+438
+00:19:57,000 --> 00:20:02,440
+atual eventualmente
+
+439
+00:19:59,080 --> 00:20:03,720
+alguns deles poderão no futuro ser
+
+440
+00:20:02,440 --> 00:20:07,039
+repriorização
+
+441
+00:20:03,720 --> 00:20:09,000
+futura de serem implementados mas em
+
+442
+00:20:07,039 --> 00:20:10,640
+geral a maioria deles não vai ser
+
+443
+00:20:09,000 --> 00:20:12,679
+implementados nunca porque não fazem
+
+444
+00:20:10,640 --> 00:20:14,720
+parte do escopo do software pelo menos
+
+445
+00:20:12,679 --> 00:20:15,960
+não serão implementados no projeto desse
+
+446
+00:20:14,720 --> 00:20:17,880
+software de repente eles podem ser
+
+447
+00:20:15,960 --> 00:20:20,559
+implementados num projeto de um software
+
+448
+00:20:17,880 --> 00:20:23,559
+que estará integrado ao software em
+
+449
+00:20:20,559 --> 00:20:25,400
+questão conversará com software extensão
+
+450
+00:20:23,559 --> 00:20:27,280
+mas que não faz parte realmente do
+
+451
+00:20:25,400 --> 00:20:28,799
+escopo do nosso software do software que
+
+452
+00:20:27,280 --> 00:20:30,720
+nós estamos implementando agora que nós
+
+453
+00:20:28,799 --> 00:20:33,080
+estamos desenvolvendo
+
+454
+00:20:30,720 --> 00:20:35,159
+agora algumas perguntas para identificar
+
+455
+00:20:33,080 --> 00:20:37,480
+requisitos com prioridade un rev são
+
+456
+00:20:35,159 --> 00:20:40,559
+esse requisito Tem qualquer importância
+
+457
+00:20:37,480 --> 00:20:43,080
+para o projeto esse requisito Tem
+
+458
+00:20:40,559 --> 00:20:45,039
+qualquer prioridade para o projeto esse
+
+459
+00:20:43,080 --> 00:20:47,360
+requisito está realmente dentro do
+
+460
+00:20:45,039 --> 00:20:49,679
+escopo do projeto são algumas perguntas
+
+461
+00:20:47,360 --> 00:20:51,080
+que devem ser feitas na verdade essas
+
+462
+00:20:49,679 --> 00:20:52,320
+perguntas todas que foram faladas elas
+
+463
+00:20:51,080 --> 00:20:54,520
+devem ser feitas para todos os
+
+464
+00:20:52,320 --> 00:20:56,720
+requisitos algumas delas servem para
+
+465
+00:20:54,520 --> 00:20:59,559
+identificar se os requisitos são must
+
+466
+00:20:56,720 --> 00:21:01,360
+should could ou que não estão fora estão
+
+467
+00:20:59,559 --> 00:21:04,880
+totalmente fora do escopo do software
+
+468
+00:21:01,360 --> 00:21:08,559
+Então são eh requisitos do tipo
+
+469
+00:21:04,880 --> 00:21:10,760
+un Aqui nós temos um pequeno exemplo de
+
+470
+00:21:08,559 --> 00:21:15,520
+classificação de requisitos utilizando a
+
+471
+00:21:10,760 --> 00:21:15,520
+técnica Moscou ele tá bem resumido
+
+472
+00:21:15,559 --> 00:21:20,919
+H se refere aos requisitos do sistema
+
+473
+00:21:18,880 --> 00:21:22,600
+para controle de encomendas não vai ser
+
+474
+00:21:20,919 --> 00:21:25,320
+possível apresentar todos os requisitos
+
+475
+00:21:22,600 --> 00:21:27,039
+então selecionei dois de cada tipo Então
+
+476
+00:21:25,320 --> 00:21:29,120
+os primeiros requisitos em vermelho são
+
+477
+00:21:27,039 --> 00:21:32,159
+do tipo must have os em a são Should
+
+478
+00:21:29,120 --> 00:21:35,159
+have os en could have e os em roxo são
+
+479
+00:21:32,159 --> 00:21:37,039
+not have então enviar encomenda e
+
+480
+00:21:35,159 --> 00:21:39,000
+Rastrear encomenda foram considerados
+
+481
+00:21:37,039 --> 00:21:41,400
+must então eles Obrigatoriamente
+
+482
+00:21:39,000 --> 00:21:43,200
+precisam ser desenvolvidos gerir
+
+483
+00:21:41,400 --> 00:21:45,120
+distribuidoras parceiras e encaminhar
+
+484
+00:21:43,200 --> 00:21:47,520
+encomendas para distribuidoras parceiras
+
+485
+00:21:45,120 --> 00:21:50,760
+embora requisitos bastante importantes
+
+486
+00:21:47,520 --> 00:21:52,200
+em último caso poderiam ser deixados
+
+487
+00:21:50,760 --> 00:21:54,559
+como uma segunda versão de repente a
+
+488
+00:21:52,200 --> 00:21:56,440
+empresa pode não trabalhar com com
+
+489
+00:21:54,559 --> 00:21:59,279
+distribuidoras parceiras na primeira
+
+490
+00:21:56,440 --> 00:22:02,000
+versão tá isso pode ser num segunda
+
+491
+00:21:59,279 --> 00:22:04,200
+versão em uma situação extrema em que
+
+492
+00:22:02,000 --> 00:22:07,880
+não é possível implementar todos os
+
+493
+00:22:04,200 --> 00:22:09,400
+requisitos então should haves em último
+
+494
+00:22:07,880 --> 00:22:11,440
+caso não serão
+
+495
+00:22:09,400 --> 00:22:13,200
+implementados Nós temos dois requisitos
+
+496
+00:22:11,440 --> 00:22:14,760
+good have que são emitir relatório de
+
+497
+00:22:13,200 --> 00:22:16,080
+mesos com mais demanda por filial e
+
+498
+00:22:14,760 --> 00:22:17,840
+emitir relatório de destinos de
+
+499
+00:22:16,080 --> 00:22:21,039
+encomenda mais solicitados por filal
+
+500
+00:22:17,840 --> 00:22:24,720
+Então são se tiver esse relatório ele
+
+501
+00:22:21,039 --> 00:22:26,480
+até ajuda mas não é muito útil não é tão
+
+502
+00:22:24,720 --> 00:22:28,520
+importante assim então eles são
+
+503
+00:22:26,480 --> 00:22:31,320
+classificados como k eles poderão SEME
+
+504
+00:22:28,520 --> 00:22:32,720
+implementado se houver tempo já
+
+505
+00:22:31,320 --> 00:22:34,559
+controlar o estoque de material de
+
+506
+00:22:32,720 --> 00:22:36,240
+consumo e calcular hora extras dos
+
+507
+00:22:34,559 --> 00:22:38,320
+funcionários eles receberam a
+
+508
+00:22:36,240 --> 00:22:40,080
+classificação Wood notra porque na
+
+509
+00:22:38,320 --> 00:22:42,120
+verdade eles estão fora da fronteira do
+
+510
+00:22:40,080 --> 00:22:44,720
+sistema eles não fazem parte do escopo
+
+511
+00:22:42,120 --> 00:22:45,559
+desse software o escopo desse software é
+
+512
+00:22:44,720 --> 00:22:47,320
+controlar
+
+513
+00:22:45,559 --> 00:22:49,200
+encomendas controlar o estoque de
+
+514
+00:22:47,320 --> 00:22:50,960
+material de consumo está dentro do
+
+515
+00:22:49,200 --> 00:22:52,520
+escopo de outro software isso aí seria
+
+516
+00:22:50,960 --> 00:22:54,840
+um sistema de controle de estoque
+
+517
+00:22:52,520 --> 00:22:56,919
+calcular extras dos funcionários estaria
+
+518
+00:22:54,840 --> 00:22:59,240
+dentro de um outro software seria por
+
+519
+00:22:56,919 --> 00:23:01,200
+exemplo um sistema de folha pagamento ou
+
+520
+00:22:59,240 --> 00:23:03,279
+coisa parecida mas não do Sistema de
+
+521
+00:23:01,200 --> 00:23:05,480
+Controle de encomendas Então são
+
+522
+00:23:03,279 --> 00:23:07,679
+requisitos que não serão
+
+523
+00:23:05,480 --> 00:23:09,720
+atendidos
+
+524
+00:23:07,679 --> 00:23:11,520
+Ahã falar um pouquinho sobre as
+
+525
+00:23:09,720 --> 00:23:14,000
+vantagens da técnica Moscou ela tem
+
+526
+00:23:11,520 --> 00:23:17,880
+várias ela permite uma clareza na
+
+527
+00:23:14,000 --> 00:23:20,880
+prioridade Então ela permite identificar
+
+528
+00:23:17,880 --> 00:23:24,120
+claramente O que é essencial e o que
+
+529
+00:23:20,880 --> 00:23:26,480
+pode ser eventualmente negociado numa
+
+530
+00:23:24,120 --> 00:23:28,600
+versão futura ou mesmo descartado se não
+
+531
+00:23:26,480 --> 00:23:31,600
+fizer parte do
+
+532
+00:23:28,600 --> 00:23:35,279
+escopo do software então a técnica mosc
+
+533
+00:23:31,600 --> 00:23:38,120
+ela permite identificar um produto
+
+534
+00:23:35,279 --> 00:23:41,279
+mínimo viável ou seja o minimum viable
+
+535
+00:23:38,120 --> 00:23:43,320
+product o MVP que é o essencial que o
+
+536
+00:23:41,279 --> 00:23:47,159
+software deve entregar o mínimo para o
+
+537
+00:23:43,320 --> 00:23:49,720
+cliente considerar o software aceitável
+
+538
+00:23:47,159 --> 00:23:51,960
+Ahã Uma Outra vantagem é facilidade de
+
+539
+00:23:49,720 --> 00:23:55,600
+entendimento priorizar requisitos
+
+540
+00:23:51,960 --> 00:23:58,880
+facilita comunicação ajuda na negociação
+
+541
+00:23:55,600 --> 00:24:01,240
+com os clientes ajuda na na Solução de
+
+542
+00:23:58,880 --> 00:24:03,400
+Conflitos e nas disputas entre as partes
+
+543
+00:24:01,240 --> 00:24:05,559
+interessadas Numa vez que H os
+
+544
+00:24:03,400 --> 00:24:07,559
+requisitos Eles foram priorizados
+
+545
+00:24:05,559 --> 00:24:10,799
+ã se
+
+546
+00:24:07,559 --> 00:24:13,000
+pode utilizar esse argumento durante as
+
+547
+00:24:10,799 --> 00:24:15,440
+negociações de conflitos que podem
+
+548
+00:24:13,000 --> 00:24:18,720
+eventualmente surgir entre as partes
+
+549
+00:24:15,440 --> 00:24:20,679
+interessados então como eu falei ele
+
+550
+00:24:18,720 --> 00:24:23,360
+facilita a comunicação é uma técnica
+
+551
+00:24:20,679 --> 00:24:25,760
+intuitiva e fácil de compreender tanto
+
+552
+00:24:23,360 --> 00:24:28,399
+pelo pela equipe de desenvolvimento como
+
+553
+00:24:25,760 --> 00:24:32,080
+pelas partes interessadas que embora
+
+554
+00:24:28,399 --> 00:24:33,880
+leigas no tecnologicamente elas
+
+555
+00:24:32,080 --> 00:24:36,279
+conseguem entender a técnica de
+
+556
+00:24:33,880 --> 00:24:39,320
+priorização com mais facilidade e como
+
+557
+00:24:36,279 --> 00:24:42,520
+falei isso ajuda na negociação na
+
+558
+00:24:39,320 --> 00:24:46,240
+solução de conflitos
+
+559
+00:24:42,520 --> 00:24:48,200
+ah Uma Outra vantagem é o alto foco no
+
+560
+00:24:46,240 --> 00:24:51,559
+valor de negócio
+
+561
+00:24:48,200 --> 00:24:54,960
+ele ajuda também ainda relacionado à
+
+562
+00:24:51,559 --> 00:24:57,200
+facilidade comunicação ele ajuda e
+
+563
+00:24:54,960 --> 00:24:59,760
+incentiva que a equipe as partes
+
+564
+00:24:57,200 --> 00:25:03,399
+interessadas Disc sobre o valor que cada
+
+565
+00:24:59,760 --> 00:25:06,360
+requisito agregará o projeto então ah
+
+566
+00:25:03,399 --> 00:25:07,919
+vai permitir com que a equipe entenda
+
+567
+00:25:06,360 --> 00:25:10,279
+Quais são os requisitos mais importantes
+
+568
+00:25:07,919 --> 00:25:13,559
+e vai focar naquilo que realmente agrega
+
+569
+00:25:10,279 --> 00:25:16,399
+valor ao negócio
+
+570
+00:25:13,559 --> 00:25:19,159
+Ah também permite uma gestão eficaz de
+
+571
+00:25:16,399 --> 00:25:21,520
+expectativas porque já Deixa claro o que
+
+572
+00:25:19,159 --> 00:25:23,320
+será e o que não será desenvolvido e
+
+573
+00:25:21,520 --> 00:25:26,000
+qual nível de prioridade do que será
+
+574
+00:25:23,320 --> 00:25:28,640
+desenvolvido então não gera falsas
+
+575
+00:25:26,000 --> 00:25:30,399
+expectativas já deixa clo para para
+
+576
+00:25:28,640 --> 00:25:32,000
+algumas partes interessadas este
+
+577
+00:25:30,399 --> 00:25:33,360
+requisito não será desenvolvido porque
+
+578
+00:25:32,000 --> 00:25:35,679
+está fora do
+
+579
+00:25:33,360 --> 00:25:37,159
+escopo também permite já deixar claro
+
+580
+00:25:35,679 --> 00:25:39,240
+para as partes interessadas quais
+
+581
+00:25:37,159 --> 00:25:42,000
+requisitos poderão não ser desenvolvidos
+
+582
+00:25:39,240 --> 00:25:45,360
+se houver problemas ao longo do projeto
+
+583
+00:25:42,000 --> 00:25:48,360
+Uma Outra vantagem é flexibilidade a as
+
+584
+00:25:45,360 --> 00:25:51,640
+prioridades elas podem ser ajustadas ao
+
+585
+00:25:48,360 --> 00:25:54,720
+longo da evolução do do projeto isso
+
+586
+00:25:51,640 --> 00:25:56,760
+permite a uma maior agilidade e
+
+587
+00:25:54,720 --> 00:25:59,399
+capacidade de adaptação do
+
+588
+00:25:56,760 --> 00:26:02,039
+projeto o está dentro da ideia dos
+
+589
+00:25:59,399 --> 00:26:04,440
+métodos ágeis então uma outra vantagem
+
+590
+00:26:02,039 --> 00:26:06,080
+da técnica Moscou é que ela suporta o
+
+591
+00:26:04,440 --> 00:26:10,559
+desenvolvimento ágil
+
+592
+00:26:06,080 --> 00:26:13,919
+ã uma vez que H essas metodologias ágeis
+
+593
+00:26:10,559 --> 00:26:17,000
+elas prezam a entrega contínua de valor
+
+594
+00:26:13,919 --> 00:26:19,200
+então o suporte de desenvolvimento ágil
+
+595
+00:26:17,000 --> 00:26:22,159
+ele
+
+596
+00:26:19,200 --> 00:26:25,360
+ã permite enfocar nos requisitos
+
+597
+00:26:22,159 --> 00:26:27,720
+essenciais que serão os primeiros a a
+
+598
+00:26:25,360 --> 00:26:28,880
+serem implementados nos primeiros nas
+
+599
+00:26:27,720 --> 00:26:31,919
+primeiras
+
+600
+00:26:28,880 --> 00:26:33,880
+interações também permite a a adaptação
+
+601
+00:26:31,919 --> 00:26:36,159
+às mudanças quando surgirem novos
+
+602
+00:26:33,880 --> 00:26:40,399
+requisitos ou eh os requisitos sejam
+
+603
+00:26:36,159 --> 00:26:43,279
+modificados e a sua priorização mude
+
+604
+00:26:40,399 --> 00:26:46,000
+e dessa forma auxilia na entrega de
+
+605
+00:26:43,279 --> 00:26:49,520
+versões incrementais do produto
+
+606
+00:26:46,000 --> 00:26:52,000
+eh agora falar sobre as desvantagens
+
+607
+00:26:49,520 --> 00:26:54,039
+existe uma pressão pode ocorrer uma
+
+608
+00:26:52,000 --> 00:26:56,200
+pressão para definir muitos requisitos
+
+609
+00:26:54,039 --> 00:26:59,799
+como sendo
+
+610
+00:26:56,200 --> 00:27:01,840
+ã e isso pode diluir a prioridade se eu
+
+611
+00:26:59,799 --> 00:27:05,200
+tiver muitos requisitos must rev eu
+
+612
+00:27:01,840 --> 00:27:08,080
+tenho uma dificuldade de negociação eu
+
+613
+00:27:05,200 --> 00:27:10,760
+tenho que estender muito cronograma isso
+
+614
+00:27:08,080 --> 00:27:13,200
+encarece o orçamento também
+
+615
+00:27:10,760 --> 00:27:14,799
+ã e muitas vezes alguns desses
+
+616
+00:27:13,200 --> 00:27:17,080
+requisitos considerados most RAV na
+
+617
+00:27:14,799 --> 00:27:18,399
+verdade não são tão essenciais assim
+
+618
+00:27:17,080 --> 00:27:20,120
+talvez eles possam ser classificados
+
+619
+00:27:18,399 --> 00:27:23,480
+como Shut RAV
+
+620
+00:27:20,120 --> 00:27:26,480
+Ah então se eu tiver muitos eh
+
+621
+00:27:23,480 --> 00:27:27,880
+requisitos must have Ah pode ser que eu
+
+622
+00:27:26,480 --> 00:27:30,039
+não consiga entregar o projeto dentro
+
+623
+00:27:27,880 --> 00:27:31,640
+prazo ou que o cronograma e e
+
+624
+00:27:30,039 --> 00:27:33,039
+eventualmente o orçamento precisam ser
+
+625
+00:27:31,640 --> 00:27:35,480
+eh
+
+626
+00:27:33,039 --> 00:27:37,480
+renegociados é mais comum isso acontecer
+
+627
+00:27:35,480 --> 00:27:42,000
+com equipes inexperientes que ainda não
+
+628
+00:27:37,480 --> 00:27:42,000
+estão acostumadas com a técnica Moscou
+
+629
+00:27:42,039 --> 00:27:47,080
+ah como eu falei às vezes ocorre uma
+
+630
+00:27:45,120 --> 00:27:48,600
+certa dificuldade em diferenciar
+
+631
+00:27:47,080 --> 00:27:50,960
+requisitos Should have de requisitos
+
+632
+00:27:48,600 --> 00:27:53,080
+could have uma vez que essa
+
+633
+00:27:50,960 --> 00:27:55,760
+classificação é um pouco subjetiva
+
+634
+00:27:53,080 --> 00:27:58,720
+depende da forma como o valor agregado é
+
+635
+00:27:55,760 --> 00:28:01,080
+estimado E isso também depende de da
+
+636
+00:27:58,720 --> 00:28:03,000
+Visão da perspectiva de cada parte
+
+637
+00:28:01,080 --> 00:28:04,440
+interessada como eu falei uma parte
+
+638
+00:28:03,000 --> 00:28:06,000
+interessada pode considerar um requisito
+
+639
+00:28:04,440 --> 00:28:09,840
+como Should have e outra pode considerar
+
+640
+00:28:06,000 --> 00:28:12,080
+como could have também pode haver H
+
+641
+00:28:09,840 --> 00:28:14,840
+dificuldade de estabelecer requisitos do
+
+642
+00:28:12,080 --> 00:28:16,799
+tipo w not have por quê porque algumas
+
+643
+00:28:14,840 --> 00:28:18,240
+partes interessadas podem não aceitar
+
+644
+00:28:16,799 --> 00:28:20,240
+que certos requisitos não serão
+
+645
+00:28:18,240 --> 00:28:22,960
+implementados às vezes é preciso ter uma
+
+646
+00:28:20,240 --> 00:28:25,320
+certa uma certa calma um certo Tato para
+
+647
+00:28:22,960 --> 00:28:27,880
+explicar que determinados requisitos não
+
+648
+00:28:25,320 --> 00:28:29,080
+fazem parte do scopo do software eo é
+
+649
+00:28:27,880 --> 00:28:31,360
+parte particularmente difícil quando
+
+650
+00:28:29,080 --> 00:28:34,159
+existem muitas partes interessadas
+
+651
+00:28:31,360 --> 00:28:38,080
+ã de diversos setores diferentes e com
+
+652
+00:28:34,159 --> 00:28:38,080
+perspectivas diferentes
+
+653
+00:28:38,279 --> 00:28:44,679
+Ah ainda essa a técnica Moscou ela
+
+654
+00:28:42,440 --> 00:28:46,919
+precisa de muita comunicação muita
+
+655
+00:28:44,679 --> 00:28:48,760
+colaboração muito alinhamento é
+
+656
+00:28:46,919 --> 00:28:50,360
+necessário que as partes interessadas
+
+657
+00:28:48,760 --> 00:28:53,760
+trabalhem junto com a equipe na
+
+658
+00:28:50,360 --> 00:28:56,679
+priorização então se não houver muita
+
+659
+00:28:53,760 --> 00:28:59,799
+colaboração se não houver eh comunicação
+
+660
+00:28:56,679 --> 00:29:01,960
+e alinhamento então isso pode requisitar
+
+661
+00:28:59,799 --> 00:29:05,159
+pode pode pode causar
+
+662
+00:29:01,960 --> 00:29:06,840
+mal-entendidos ou gerar expectativas não
+
+663
+00:29:05,159 --> 00:29:10,640
+realistas para as partes interessadas
+
+664
+00:29:06,840 --> 00:29:10,640
+então a priorização pode ser mal feita
+
+665
+00:29:11,240 --> 00:29:20,919
+Ah ainda Moscou ela é embora não seja
+
+666
+00:29:17,399 --> 00:29:23,720
+exclusiva de métodos ágeis ela tem um
+
+667
+00:29:20,919 --> 00:29:26,159
+viés ágil um pouco forte Então ela
+
+668
+00:29:23,720 --> 00:29:30,320
+costuma às vezes ter um foco no curto
+
+669
+00:29:26,159 --> 00:29:33,039
+prazo então a a essa técnica ela tende a
+
+670
+00:29:30,320 --> 00:29:36,640
+a favorecer que sejam feitas várias
+
+671
+00:29:33,039 --> 00:29:39,600
+entregas em um prazo curto isso pode
+
+672
+00:29:36,640 --> 00:29:42,080
+causar uma visão limitada em que não se
+
+673
+00:29:39,600 --> 00:29:45,000
+identificam ou não se priorizam
+
+674
+00:29:42,080 --> 00:29:47,679
+requisitos de longo prazo ou requisitos
+
+675
+00:29:45,000 --> 00:29:49,519
+que permitam eh uma evolução do produto
+
+676
+00:29:47,679 --> 00:29:52,159
+mais
+
+677
+00:29:49,519 --> 00:29:54,480
+fácil bom então essas foram as vantages
+
+678
+00:29:52,159 --> 00:29:58,039
+e desvantagens da técnica Moscou eu vou
+
+679
+00:29:54,480 --> 00:30:00,080
+falar rapidinho de Ah mais uma forma de
+
+680
+00:29:58,039 --> 00:30:02,240
+priorizar requisitos onde eles podem ser
+
+681
+00:30:00,080 --> 00:30:06,000
+priorizados por estabilidade
+
+682
+00:30:02,240 --> 00:30:08,919
+ah basicamente estabilidade diz respeito
+
+683
+00:30:06,000 --> 00:30:12,799
+ao nível de volatilidade ao nível de
+
+684
+00:30:08,919 --> 00:30:15,840
+mudança ao nível de alteração que um
+
+685
+00:30:12,799 --> 00:30:17,279
+requisito pode sofrer então nessa
+
+686
+00:30:15,840 --> 00:30:20,039
+técnica os requisitos eles são
+
+687
+00:30:17,279 --> 00:30:23,840
+classificados em instveis ou permanentes
+
+688
+00:30:20,039 --> 00:30:27,039
+voláteis ou transitórios
+
+689
+00:30:23,840 --> 00:30:28,720
+Ah então requisitos estáveis ou
+
+690
+00:30:27,039 --> 00:30:33,080
+permanentes como nome já diz são
+
+691
+00:30:28,720 --> 00:30:36,600
+requisitos que possuem não não não
+
+692
+00:30:33,080 --> 00:30:38,760
+existe uma expectativa que eles mudem ah
+
+693
+00:30:36,600 --> 00:30:41,279
+ao longo do projeto Ou pelo menos que as
+
+694
+00:30:38,760 --> 00:30:42,960
+mudanças sejam pouco pouco frequentes e
+
+695
+00:30:41,279 --> 00:30:46,200
+pouco
+
+696
+00:30:42,960 --> 00:30:48,279
+impactantes Ah já requisitos voláteis
+
+697
+00:30:46,200 --> 00:30:51,559
+são requisitos que T uma probabilidade
+
+698
+00:30:48,279 --> 00:30:53,440
+de sofrer grandes mudanças ou uma grande
+
+699
+00:30:51,559 --> 00:30:54,960
+quantidade de mudanças durante o
+
+700
+00:30:53,440 --> 00:30:58,000
+desenvolvimento do
+
+701
+00:30:54,960 --> 00:31:00,360
+software e esse tipo de requisito ele
+
+702
+00:30:58,000 --> 00:31:03,320
+costuma ser considerado de maior risco e
+
+703
+00:31:00,360 --> 00:31:05,960
+recebe então uma maior prioridade eles
+
+704
+00:31:03,320 --> 00:31:08,480
+provavelmente serão desenvolvidos
+
+705
+00:31:05,960 --> 00:31:12,320
+primeiro e nós temos requisitos de
+
+706
+00:31:08,480 --> 00:31:15,200
+transição que são sempre requisitos
+
+707
+00:31:12,320 --> 00:31:17,720
+temporários basicamente eles servem para
+
+708
+00:31:15,200 --> 00:31:20,360
+identificar a necessidade de mudança de
+
+709
+00:31:17,720 --> 00:31:22,440
+um estado atual que pode ser por exemplo
+
+710
+00:31:20,360 --> 00:31:25,000
+quando um setor já tem tem um sistema
+
+711
+00:31:22,440 --> 00:31:27,240
+legado já defasado já difícil de manter
+
+712
+00:31:25,000 --> 00:31:30,960
+difícil de evoluir ou ainda quando
+
+713
+00:31:27,240 --> 00:31:34,880
+existe um processo manual que precisa h
+
+714
+00:31:30,960 --> 00:31:37,159
+de um software para eh auxiliá-lo então
+
+715
+00:31:34,880 --> 00:31:39,720
+Eh esse tipo de requisito então
+
+716
+00:31:37,159 --> 00:31:42,960
+identifica essa necessidade de mudança
+
+717
+00:31:39,720 --> 00:31:45,760
+para um novo estado que na maioria das
+
+718
+00:31:42,960 --> 00:31:48,200
+vezes quase sempre vai se caracterizar
+
+719
+00:31:45,760 --> 00:31:51,559
+por pelo desenvolvimento de um software
+
+720
+00:31:48,200 --> 00:31:56,600
+novo ou ou a automação de um processo
+
+721
+00:31:51,559 --> 00:31:56,600
+que H estava manual
+
+722
+00:31:56,840 --> 00:32:02,320
+Ahã mas mesmo assim apesar de existir
+
+723
+00:31:59,639 --> 00:32:04,440
+esse tipo de de priorização eles muitas
+
+724
+00:32:02,320 --> 00:32:06,919
+vezes eles precisam ser reclassificados
+
+725
+00:32:04,440 --> 00:32:06,919
+repriorização
+
+726
+00:32:13,159 --> 00:32:17,919
+e eventualmente os requisitos ainda
+
+727
+00:32:15,519 --> 00:32:19,919
+podem sofrer uma nova classificação
+
+728
+00:32:17,919 --> 00:32:22,320
+levando em consideração os seus custos
+
+729
+00:32:19,919 --> 00:32:24,120
+de implementação por exemplo Às vezes o
+
+730
+00:32:22,320 --> 00:32:25,600
+custo de implementação pode pesar na
+
+731
+00:32:24,120 --> 00:32:28,440
+priorização do
+
+732
+00:32:25,600 --> 00:32:32,559
+requisito e nós concluímos mais essa
+
+733
+00:32:28,440 --> 00:32:35,080
+aula eu espero que essa aula tenha sido
+
+734
+00:32:32,559 --> 00:32:37,440
+considerada útil espero que vocês tenham
+
+735
+00:32:35,080 --> 00:32:39,519
+gostado dessa aula Se vocês gostaram
+
+736
+00:32:37,440 --> 00:32:41,720
+desse vídeo eu peço que vocês curtam
+
+737
+00:32:39,519 --> 00:32:43,360
+esse vídeo compartilhem com quem possa
+
+738
+00:32:41,720 --> 00:32:45,120
+ter interesse e se ainda não estão
+
+739
+00:32:43,360 --> 00:32:47,679
+inscritos eu peço que se inscrevam no
+
+740
+00:32:45,120 --> 00:32:51,480
+canal obrigado pela atenção nós nos
+
+741
+00:32:47,679 --> 00:32:51,480
+vemos nas próximas aulas
+

@@ -1,0 +1,2884 @@
+1
+00:00:01,000 --> 00:00:04,920
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,800 --> 00:00:06,720
+de software com ênfase uml Eu sou
+
+3
+00:00:04,920 --> 00:00:08,280
+professor ganes gedes e eu já atuo na
+
+4
+00:00:06,720 --> 00:00:10,200
+área de modelagem de software a vários
+
+5
+00:00:08,280 --> 00:00:11,679
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,200 --> 00:00:13,080
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,679 --> 00:00:14,639
+diversas palestras de cursos técnicos
+
+8
+00:00:13,080 --> 00:00:17,480
+sobre modelagem de software utilizando a
+
+9
+00:00:14,639 --> 00:00:19,920
+linguagem uml na aula de hoje eu
+
+10
+00:00:17,480 --> 00:00:22,080
+pretendo dar continuidade ao tema de
+
+11
+00:00:19,920 --> 00:00:25,039
+técnicas de elicitação de requisitos
+
+12
+00:00:22,080 --> 00:00:28,039
+dessa vez abordando a técnica Jade Então
+
+13
+00:00:25,039 --> 00:00:28,039
+vamos iniciar a nossa
+
+14
+00:00:28,199 --> 00:00:35,160
+aula então Essa é a nona aula sobre
+
+15
+00:00:31,759 --> 00:00:38,239
+técnicas de licitação E como eu falei eu
+
+16
+00:00:35,160 --> 00:00:41,559
+vou explicar a Joint application
+
+17
+00:00:38,239 --> 00:00:45,120
+development ou Jade que significa
+
+18
+00:00:41,559 --> 00:00:45,120
+desenvolvimento conjunto de
+
+19
+00:00:46,320 --> 00:00:52,719
+aplicações essa é uma técnica usada
+
+20
+00:00:50,079 --> 00:00:55,879
+principalmente no desenvolvimento ágil
+
+21
+00:00:52,719 --> 00:00:58,519
+pelos métodos desenvolvimento ágil mas
+
+22
+00:00:55,879 --> 00:01:01,399
+ela não é uma técnica exclusivamente
+
+23
+00:00:58,519 --> 00:01:03,920
+ágil ou exclusiv ente utilizada pelos
+
+24
+00:01:01,399 --> 00:01:06,159
+métodos ágeis ela pode ser utilizada por
+
+25
+00:01:03,920 --> 00:01:09,840
+qualquer processo de desenvolvimento Mas
+
+26
+00:01:06,159 --> 00:01:14,000
+ela é particularmente bem Vista pelos
+
+27
+00:01:09,840 --> 00:01:15,759
+métodos ágeis então a Jade ela é uma
+
+28
+00:01:14,000 --> 00:01:19,400
+abordagem de análise de negócio
+
+29
+00:01:15,759 --> 00:01:22,079
+combinado por quê Porque ela une muitas
+
+30
+00:01:19,400 --> 00:01:25,640
+quantidades de partes interessadas de
+
+31
+00:01:22,079 --> 00:01:28,759
+diferentes tipos para enfocar o
+
+32
+00:01:25,640 --> 00:01:31,159
+problema Lembrando que parte interessada
+
+33
+00:01:28,759 --> 00:01:33,840
+é qualquer pessoa que tem interesse no
+
+34
+00:01:31,159 --> 00:01:37,479
+desenvolvimento do software ou será
+
+35
+00:01:33,840 --> 00:01:41,560
+afetada ou afeta o desenvolvimento desse
+
+36
+00:01:37,479 --> 00:01:44,960
+software então durante essa abordagem de
+
+37
+00:01:41,560 --> 00:01:48,600
+análise de negócio combinado a Jade ela
+
+38
+00:01:44,960 --> 00:01:51,200
+promove a colaboração entre vários tipos
+
+39
+00:01:48,600 --> 00:01:53,520
+de de partes interessadas como analist
+
+40
+00:01:51,200 --> 00:01:55,840
+de negócio usuários Chaves que são
+
+41
+00:01:53,520 --> 00:02:00,200
+usuários que TM muito conhecimento sobre
+
+42
+00:01:55,840 --> 00:02:01,759
+determinado setor ou processo da empresa
+
+43
+00:02:00,200 --> 00:02:05,960
+tem muito conhecimento sobre o domínio
+
+44
+00:02:01,759 --> 00:02:09,560
+do problema usuários finais que irão
+
+45
+00:02:05,960 --> 00:02:12,360
+utilizar o software realmente e os
+
+46
+00:02:09,560 --> 00:02:15,440
+desenvolvedores que são a equipe que tem
+
+47
+00:02:12,360 --> 00:02:18,239
+interesse na produção do software entre
+
+48
+00:02:15,440 --> 00:02:22,319
+outras possíveis partes
+
+49
+00:02:18,239 --> 00:02:25,239
+interessadas Jade El ele tem a vantagem
+
+50
+00:02:22,319 --> 00:02:28,239
+de ser bastante
+
+51
+00:02:25,239 --> 00:02:30,440
+útil adequado para a solução de
+
+52
+00:02:28,239 --> 00:02:32,959
+problemas e conflitos que pode surgir
+
+53
+00:02:30,440 --> 00:02:35,319
+durante a licitação de requisitos isso é
+
+54
+00:02:32,959 --> 00:02:39,400
+possível porque existe um facilitador
+
+55
+00:02:35,319 --> 00:02:42,640
+que tenta mediar as discussões e tentar
+
+56
+00:02:39,400 --> 00:02:46,400
+que os participantes cheguem a um
+
+57
+00:02:42,640 --> 00:02:48,480
+consenso então Jade permite que decisões
+
+58
+00:02:46,400 --> 00:02:50,400
+sobre um determinado problema possam ser
+
+59
+00:02:48,480 --> 00:02:53,800
+tomadas de maneira bem rápida
+
+60
+00:02:50,400 --> 00:02:53,800
+determinado problema ou conflito
+
+61
+00:02:54,319 --> 00:03:02,319
+Ah um dos objetivos principais da Jade é
+
+62
+00:02:57,840 --> 00:03:05,319
+que haja um consenso ah do grupo sobre
+
+63
+00:03:02,319 --> 00:03:07,400
+as questões que possam serem levantadas
+
+64
+00:03:05,319 --> 00:03:09,000
+ao longo das diversas sessões e
+
+65
+00:03:07,400 --> 00:03:11,440
+principalmente sobre os requisitos que
+
+66
+00:03:09,000 --> 00:03:15,239
+serão descobertos por ela aliás que
+
+67
+00:03:11,440 --> 00:03:15,239
+serão descobertos durante as sessões
+
+68
+00:03:15,400 --> 00:03:23,360
+ã os participantes que vão compor o
+
+69
+00:03:19,799 --> 00:03:26,280
+grupo de partes interessadas Jade eles
+
+70
+00:03:23,360 --> 00:03:28,799
+precisam ser instruídas sobre Quais são
+
+71
+00:03:26,280 --> 00:03:31,480
+os resultados esperados Por Cada sessão
+
+72
+00:03:28,799 --> 00:03:34,519
+uma
+
+73
+00:03:31,480 --> 00:03:36,120
+a técnica deid normalmente gera várias
+
+74
+00:03:34,519 --> 00:03:39,040
+sessões que serão explicadas ao longo
+
+75
+00:03:36,120 --> 00:03:41,200
+desse vídeo e sobre o papel de que de
+
+76
+00:03:39,040 --> 00:03:42,400
+cada de que cada participante deverá
+
+77
+00:03:41,200 --> 00:03:44,760
+assumir
+
+78
+00:03:42,400 --> 00:03:46,799
+ah ao longo dessa
+
+79
+00:03:44,760 --> 00:03:50,599
+técnica
+
+80
+00:03:46,799 --> 00:03:53,840
+ah Jade tem uma série de papéis os
+
+81
+00:03:50,599 --> 00:03:55,799
+papéis mais importantes são de
+
+82
+00:03:53,840 --> 00:03:58,680
+facilitador também chamado de condutor
+
+83
+00:03:55,799 --> 00:04:01,360
+ou líder de sessão patrocinador
+
+84
+00:03:58,680 --> 00:04:03,879
+engenheiro de softw membro da equipe ou
+
+85
+00:04:01,360 --> 00:04:07,640
+especialista do domínio documentador
+
+86
+00:04:03,879 --> 00:04:07,640
+também conhecido como especialista em
+
+87
+00:04:08,599 --> 00:04:12,319
+documentação vamos falar sobre o
+
+88
+00:04:10,560 --> 00:04:14,640
+facilitador primeiro vamos abordar as
+
+89
+00:04:12,319 --> 00:04:18,120
+funções que ele possui o facilitador tem
+
+90
+00:04:14,640 --> 00:04:21,199
+muitas funções ele deve organizar E
+
+91
+00:04:18,120 --> 00:04:23,759
+agendar as atividades de ele deve
+
+92
+00:04:21,199 --> 00:04:27,160
+coordenar as sessões garantir o
+
+93
+00:04:23,759 --> 00:04:30,400
+cumprimento da agenda estimular o debate
+
+94
+00:04:27,160 --> 00:04:34,919
+sobre o tema que está sendo
+
+95
+00:04:30,400 --> 00:04:36,680
+trabalhado que tratado e incentivar com
+
+96
+00:04:34,919 --> 00:04:41,120
+que todos os participantes
+
+97
+00:04:36,680 --> 00:04:44,759
+eh colabore e ele deve manter o foco das
+
+98
+00:04:41,120 --> 00:04:49,360
+discussões tentar evitar que
+
+99
+00:04:44,759 --> 00:04:52,360
+ah as discussões saiam do foco comece a
+
+100
+00:04:49,360 --> 00:04:54,000
+tratar de um tema diferente que não é o
+
+101
+00:04:52,360 --> 00:04:58,520
+objetivo da
+
+102
+00:04:54,000 --> 00:05:00,639
+sessão Além disso O facilitador ele deve
+
+103
+00:04:58,520 --> 00:05:03,520
+evitar conflito e problemas de
+
+104
+00:05:00,639 --> 00:05:06,120
+comunicação e se ocorrerem é função
+
+105
+00:05:03,520 --> 00:05:06,840
+desse do facilitador mediar os conflitos
+
+106
+00:05:06,120 --> 00:05:09,000
+e
+
+107
+00:05:06,840 --> 00:05:11,080
+resolvê-los ele deve fazer com que os
+
+108
+00:05:09,000 --> 00:05:12,720
+participantes chegu A um consenso Esse é
+
+109
+00:05:11,080 --> 00:05:17,400
+um dos principais objetivos da técnica
+
+110
+00:05:12,720 --> 00:05:20,319
+de Jade eh isso é feito por meio da
+
+111
+00:05:17,400 --> 00:05:22,120
+sumarização das discussões o facilitador
+
+112
+00:05:20,319 --> 00:05:24,440
+deve ser capaz de sintetizar as
+
+113
+00:05:22,120 --> 00:05:26,000
+discussões resumir as discussões e
+
+114
+00:05:24,440 --> 00:05:27,800
+confirmar com os participantes se é isso
+
+115
+00:05:26,000 --> 00:05:30,400
+que eles estão realmente que eles querem
+
+116
+00:05:27,800 --> 00:05:33,880
+que eles querem realmente dizer e ele
+
+117
+00:05:30,400 --> 00:05:36,720
+deve resumir as conclusões do grupo em
+
+118
+00:05:33,880 --> 00:05:38,759
+suma o facilitador ele deve auxiliar o
+
+119
+00:05:36,720 --> 00:05:42,319
+grupo a chegar Um consenso sobre os
+
+120
+00:05:38,759 --> 00:05:43,800
+requisitos e sobre os possíveis sobre as
+
+121
+00:05:42,319 --> 00:05:46,600
+possíveis questões que surjam os
+
+122
+00:05:43,800 --> 00:05:49,000
+possíveis problemas que surjam ele deve
+
+123
+00:05:46,600 --> 00:05:51,680
+encorajar a tomada de decisões e ele
+
+124
+00:05:49,000 --> 00:05:53,960
+deve avaliar e relar e relatar os
+
+125
+00:05:51,680 --> 00:05:54,759
+resultados que forem obtidos em cada
+
+126
+00:05:53,960 --> 00:05:58,039
+sessão
+
+127
+00:05:54,759 --> 00:06:01,039
+eh para os membros da equipe e e para os
+
+128
+00:05:58,039 --> 00:06:01,039
+patrocinadores
+
+129
+00:06:01,680 --> 00:06:08,319
+ainda o facilitador ele deve chamar a
+
+130
+00:06:05,520 --> 00:06:12,120
+atenção dos participantes quando eles
+
+131
+00:06:08,319 --> 00:06:14,240
+tiverem eh maus comportamentos como se
+
+132
+00:06:12,120 --> 00:06:15,360
+atrasar para as reuniões saírem mais
+
+133
+00:06:14,240 --> 00:06:18,759
+cedo
+
+134
+00:06:15,360 --> 00:06:20,280
+eh que façam interrupções constantes
+
+135
+00:06:18,759 --> 00:06:24,759
+como por exemplo receberem muuitas
+
+136
+00:06:20,280 --> 00:06:26,680
+chamadas no celular que tenham o mau
+
+137
+00:06:24,759 --> 00:06:28,319
+costume de tentar pressionar ou
+
+138
+00:06:26,680 --> 00:06:31,479
+influenciar os outros participantes
+
+139
+00:06:28,319 --> 00:06:35,360
+fazendo com que eles
+
+140
+00:06:31,479 --> 00:06:37,160
+eh atendam mais as suas expectativas
+
+141
+00:06:35,360 --> 00:06:42,919
+sejam
+
+142
+00:06:37,160 --> 00:06:45,880
+eh concordem com as suas opiniões mas
+
+143
+00:06:42,919 --> 00:06:48,960
+eh de maneira
+
+144
+00:06:45,880 --> 00:06:51,039
+coea e também ele deve chamar atenção
+
+145
+00:06:48,960 --> 00:06:52,560
+por os participantes que não t interesse
+
+146
+00:06:51,039 --> 00:06:54,120
+em participar da
+
+147
+00:06:52,560 --> 00:06:58,440
+discussão
+
+148
+00:06:54,120 --> 00:07:01,960
+Ah o sucesso de uma aplicação deid
+
+149
+00:06:58,440 --> 00:07:04,280
+depende muito é bastante influenciado
+
+150
+00:07:01,960 --> 00:07:06,520
+pela capacidade do facilitador em
+
+151
+00:07:04,280 --> 00:07:08,400
+coordenar as sessões por esse motivo o
+
+152
+00:07:06,520 --> 00:07:10,160
+coordenador ele deve ser uma pessoa
+
+153
+00:07:08,400 --> 00:07:12,960
+altamente capacitada E altamente
+
+154
+00:07:10,160 --> 00:07:15,000
+treinada ele deve ter uma boa capacidade
+
+155
+00:07:12,960 --> 00:07:17,680
+de comunicação e deve ser capaz de lidar
+
+156
+00:07:15,000 --> 00:07:19,160
+com os diversos tipos de personalidade
+
+157
+00:07:17,680 --> 00:07:22,800
+que podem
+
+158
+00:07:19,160 --> 00:07:22,800
+existir em uma
+
+159
+00:07:23,400 --> 00:07:28,400
+equipe então o facilitador ele também
+
+160
+00:07:26,080 --> 00:07:31,160
+deve ter a capacidade de sintetizar
+
+161
+00:07:28,400 --> 00:07:34,479
+resumir e esclarecer os conceitos e
+
+162
+00:07:31,160 --> 00:07:39,680
+ideias discutidos nas sessões isso ajuda
+
+163
+00:07:34,479 --> 00:07:44,280
+a que os participantes eles consigam
+
+164
+00:07:39,680 --> 00:07:47,479
+eh descrever melhor as suas ideias eh
+
+165
+00:07:44,280 --> 00:07:49,800
+ajuda a ao grupo a chegar a um consenso
+
+166
+00:07:47,479 --> 00:07:52,360
+e permite também auxiliar na resolução
+
+167
+00:07:49,800 --> 00:07:52,360
+de conflitos
+
+168
+00:07:52,520 --> 00:07:57,879
+Ah o facilitador ele também precisa
+
+169
+00:07:55,520 --> 00:08:00,720
+possuir muito conhecimento sobre as
+
+170
+00:07:57,879 --> 00:08:02,360
+ferramentas e técnicas de licitação que
+
+171
+00:08:00,720 --> 00:08:04,120
+vão ser utilizadas durante o
+
+172
+00:08:02,360 --> 00:08:07,120
+levantamento de requisitos Em Cada
+
+173
+00:08:04,120 --> 00:08:09,759
+sessão E além disso O facilitador ele
+
+174
+00:08:07,120 --> 00:08:12,360
+precisa ser Imparcial ou seja ele não
+
+175
+00:08:09,759 --> 00:08:14,479
+pode favorecer a opinião de nenhum
+
+176
+00:08:12,360 --> 00:08:16,680
+participante em
+
+177
+00:08:14,479 --> 00:08:19,240
+particular
+
+178
+00:08:16,680 --> 00:08:21,720
+Ah nós temos um outro papel que é o de
+
+179
+00:08:19,240 --> 00:08:24,280
+patrocinador o patrocinador normalmente
+
+180
+00:08:21,720 --> 00:08:28,560
+é um papel assumido por um executivo de
+
+181
+00:08:24,280 --> 00:08:31,520
+alto nível que tenha autoridade sobre o
+
+182
+00:08:28,560 --> 00:08:33,519
+negócio para o qual o produto se destina
+
+183
+00:08:31,520 --> 00:08:36,240
+além de autoridade para resolver
+
+184
+00:08:33,519 --> 00:08:39,640
+conflitos e para tomar decisões quando o
+
+185
+00:08:36,240 --> 00:08:41,959
+facilitador não conseguiu resolver um
+
+186
+00:08:39,640 --> 00:08:44,640
+conflito
+
+187
+00:08:41,959 --> 00:08:48,360
+específico então ele é o patrocinador
+
+188
+00:08:44,640 --> 00:08:52,040
+ele dá a palavra final e soluciona um
+
+189
+00:08:48,360 --> 00:08:55,560
+conflito mais complexo ele também é
+
+190
+00:08:52,040 --> 00:08:59,720
+responsável por garantir que a equipe de
+
+191
+00:08:55,560 --> 00:09:04,120
+desenvolvimento ela tem acesso a a
+
+192
+00:08:59,720 --> 00:09:06,640
+usuários Chaves certos que com relação
+
+193
+00:09:04,120 --> 00:09:09,519
+ao problema que o produto pretende
+
+194
+00:09:06,640 --> 00:09:12,720
+solucionar E além disso
+
+195
+00:09:09,519 --> 00:09:14,360
+eh o patrocinador ele garante que esses
+
+196
+00:09:12,720 --> 00:09:17,079
+especialistas realmente vão estar
+
+197
+00:09:14,360 --> 00:09:19,839
+comprometidos em auxiliar a
+
+198
+00:09:17,079 --> 00:09:21,640
+equipe isso não é uma tarefa tão fácil
+
+199
+00:09:19,839 --> 00:09:24,760
+assim porque usuários Chaves costumam
+
+200
+00:09:21,640 --> 00:09:26,800
+ser caros para a empresa são usuários
+
+201
+00:09:24,760 --> 00:09:30,680
+que T muito conhecimento sobre
+
+202
+00:09:26,800 --> 00:09:33,680
+determinado setor e por isso
+
+203
+00:09:30,680 --> 00:09:35,040
+eh dispensar esses usuários para
+
+204
+00:09:33,680 --> 00:09:36,360
+trabalhar com a equipe de
+
+205
+00:09:35,040 --> 00:09:41,640
+desenvolvimento
+
+206
+00:09:36,360 --> 00:09:45,640
+eh tem um custo alto para a empresa bom
+
+207
+00:09:41,640 --> 00:09:49,079
+ã o patrocinador ele não precisa
+
+208
+00:09:45,640 --> 00:09:51,959
+participar das sessões se não desejar ou
+
+209
+00:09:49,079 --> 00:09:55,760
+não puder porém ele precisa participar
+
+210
+00:09:51,959 --> 00:09:58,760
+da primeira sessão ele é o responsável
+
+211
+00:09:55,760 --> 00:09:59,920
+por abrir a primeira sessão deate a
+
+212
+00:09:58,760 --> 00:10:02,839
+sessão
+
+213
+00:09:59,920 --> 00:10:05,480
+preliminar E além disso o patrocinador
+
+214
+00:10:02,839 --> 00:10:08,760
+ele precisa se manifestar quando ocorrer
+
+215
+00:10:05,480 --> 00:10:10,440
+eh conflitos ou outros tipos de problema
+
+216
+00:10:08,760 --> 00:10:13,680
+que o facilitador não seja capaz de
+
+217
+00:10:10,440 --> 00:10:15,800
+resolver ou quando os membros da equipe
+
+218
+00:10:13,680 --> 00:10:19,240
+não estão apresentando um um
+
+219
+00:10:15,800 --> 00:10:19,240
+comprometimento adequado
+
+220
+00:10:20,079 --> 00:10:25,079
+Ahã falando agora sobre o papel de
+
+221
+00:10:22,600 --> 00:10:28,320
+genheiro de software então ele é o
+
+222
+00:10:25,079 --> 00:10:31,720
+principal contato do facilitador
+
+223
+00:10:28,320 --> 00:10:36,000
+ele é a pessoa com maior conhecimento
+
+224
+00:10:31,720 --> 00:10:38,160
+técnico com relação a ao processo de
+
+225
+00:10:36,000 --> 00:10:40,480
+desenvolvimento de software com relação
+
+226
+00:10:38,160 --> 00:10:44,720
+às técnicas de licitação de requisitos
+
+227
+00:10:40,480 --> 00:10:49,200
+com com relação às questões
+
+228
+00:10:44,720 --> 00:10:52,560
+tecnológicas então o engir de software
+
+229
+00:10:49,200 --> 00:10:56,360
+ele deve familiarizar o facilitador com
+
+230
+00:10:52,560 --> 00:10:59,480
+o projeto que vai ser enfocado e com os
+
+231
+00:10:56,360 --> 00:11:02,560
+membros da equipe ele é o principal
+
+232
+00:10:59,480 --> 00:11:04,639
+responsável pelo sucesso do projeto de
+
+233
+00:11:02,560 --> 00:11:07,000
+desenvolvimento mas ele participa do
+
+234
+00:11:04,639 --> 00:11:09,680
+Jade na condição de um membro normal da
+
+235
+00:11:07,000 --> 00:11:13,120
+equipe
+
+236
+00:11:09,680 --> 00:11:15,279
+Ah o engiro de software tem as seguintes
+
+237
+00:11:13,120 --> 00:11:17,839
+funções ele deve fornecer conselhos
+
+238
+00:11:15,279 --> 00:11:19,279
+técnicos quando for solicitado ele deve
+
+239
+00:11:17,839 --> 00:11:21,279
+auxiliar os membros da equipe a
+
+240
+00:11:19,279 --> 00:11:23,320
+transformar ideias e requisitos o que
+
+241
+00:11:21,279 --> 00:11:26,639
+não é uma tarefa fácil como já foi
+
+242
+00:11:23,320 --> 00:11:30,000
+discutido em outras aulas ele deve
+
+243
+00:11:26,639 --> 00:11:32,440
+auxiliar a desenvolver protótipos Jade
+
+244
+00:11:30,000 --> 00:11:35,399
+trabalha muito com a técnica de
+
+245
+00:11:32,440 --> 00:11:37,519
+prototipação ele deve garantir que as
+
+246
+00:11:35,399 --> 00:11:40,120
+restrições tecnológicas estejam
+
+247
+00:11:37,519 --> 00:11:43,639
+representadas então limitações de
+
+248
+00:11:40,120 --> 00:11:46,320
+ferramentas limitações de software ã
+
+249
+00:11:43,639 --> 00:11:49,959
+limitações de hardware limitações da da
+
+250
+00:11:46,320 --> 00:11:52,920
+equipe de desenvolvimento e ele deve
+
+251
+00:11:49,959 --> 00:11:55,279
+fazer com que a solução Aproveite os
+
+252
+00:11:52,920 --> 00:11:57,920
+recursos tecnológicos disponíveis da
+
+253
+00:11:55,279 --> 00:11:57,920
+melhor maneira
+
+254
+00:11:58,240 --> 00:12:02,720
+possível Ah ainda o engenheiro de
+
+255
+00:12:01,120 --> 00:12:06,000
+software ele deve compreender os
+
+256
+00:12:02,720 --> 00:12:09,240
+objetivos do negócio incluindo as suas
+
+257
+00:12:06,000 --> 00:12:11,680
+prioridades e estratégias e deve
+
+258
+00:12:09,240 --> 00:12:14,800
+garantir que a solução seja realista
+
+259
+00:12:11,680 --> 00:12:17,560
+considerando restrições como orçamento
+
+260
+00:12:14,800 --> 00:12:21,000
+cronograma restrições
+
+261
+00:12:17,560 --> 00:12:23,279
+tecnológicas os ditos limites de eh
+
+262
+00:12:21,000 --> 00:12:26,839
+ferramentas de apoio hardware e
+
+263
+00:12:23,279 --> 00:12:29,800
+expertise da da equipe
+
+264
+00:12:26,839 --> 00:12:33,680
+eh E além disso
+
+265
+00:12:29,800 --> 00:12:36,639
+ele deve ser capaz de dar dar opiniões
+
+266
+00:12:33,680 --> 00:12:39,240
+técnicas sobre os requisitos do produto
+
+267
+00:12:36,639 --> 00:12:41,320
+porém ele não deve forçar o seu ponto de
+
+268
+00:12:39,240 --> 00:12:44,720
+vista ele não deve tentar Forçar forçar
+
+269
+00:12:41,320 --> 00:12:47,160
+um viés mas ele deve auxiliar o grupo
+
+270
+00:12:44,720 --> 00:12:49,279
+como um todo a produzir os requisitos a
+
+271
+00:12:47,160 --> 00:12:51,440
+levantar os
+
+272
+00:12:49,279 --> 00:12:54,240
+requisitos vamos falar um pouquinho
+
+273
+00:12:51,440 --> 00:12:57,760
+sobre o membro da equipe ou especialista
+
+274
+00:12:54,240 --> 00:12:59,720
+domínio Esse é um papel que é exercido
+
+275
+00:12:57,760 --> 00:13:02,000
+por pessoas que têm
+
+276
+00:12:59,720 --> 00:13:06,160
+conhecimento sobre o domínio do problema
+
+277
+00:13:02,000 --> 00:13:09,519
+ou seja são usuários Chaves ou então que
+
+278
+00:13:06,160 --> 00:13:12,800
+estejam envolvidas no desenvolvimento do
+
+279
+00:13:09,519 --> 00:13:15,320
+produto não existe distinção hierárquica
+
+280
+00:13:12,800 --> 00:13:18,680
+entre os membros da equipe quando eles
+
+281
+00:13:15,320 --> 00:13:18,680
+participam da execução de uma
+
+282
+00:13:19,240 --> 00:13:24,360
+sessão nós temos também o papel de
+
+283
+00:13:22,160 --> 00:13:27,440
+documentador o papel de
+
+284
+00:13:24,360 --> 00:13:29,360
+documentador como o nome já diz ele deve
+
+285
+00:13:27,440 --> 00:13:31,760
+documentar as sessões
+
+286
+00:13:29,360 --> 00:13:34,839
+Esse é um papel muito importante porque
+
+287
+00:13:31,760 --> 00:13:37,560
+as informações que são documentadas elas
+
+288
+00:13:34,839 --> 00:13:40,680
+são cruciais para o desenvolvimento do
+
+289
+00:13:37,560 --> 00:13:43,160
+software e o documentador ele então ele
+
+290
+00:13:40,680 --> 00:13:45,839
+deve participar das discussões com o
+
+291
+00:13:43,160 --> 00:13:48,000
+objetivo de esclarecer os pontos que
+
+292
+00:13:45,839 --> 00:13:52,079
+estão sendo discutidos e de
+
+293
+00:13:48,000 --> 00:13:54,480
+documentá-los mas ele não participa das
+
+294
+00:13:52,079 --> 00:13:58,040
+discussões eh não participa das
+
+295
+00:13:54,480 --> 00:14:00,519
+discussões priamente ditas apenas ele a
+
+296
+00:13:58,040 --> 00:14:01,839
+escuta o que está sendo discutido e se
+
+297
+00:14:00,519 --> 00:14:05,120
+manifesta quando
+
+298
+00:14:01,839 --> 00:14:09,160
+H algo precisa ser melhor esclarecido
+
+299
+00:14:05,120 --> 00:14:09,160
+para que ele possa fazer a documentação
+
+300
+00:14:09,480 --> 00:14:15,480
+correta o documentador ele tem como
+
+301
+00:14:12,440 --> 00:14:17,480
+função registrar as decisões tomadas
+
+302
+00:14:15,480 --> 00:14:21,199
+pela equipe os requisitos que foram
+
+303
+00:14:17,480 --> 00:14:25,440
+elicitados por ela e qualquer outra
+
+304
+00:14:21,199 --> 00:14:29,680
+informação que o facilitador considera
+
+305
+00:14:25,440 --> 00:14:31,480
+importante Além disso ele deve também ah
+
+306
+00:14:29,680 --> 00:14:35,040
+garantir que os resultados das sessões
+
+307
+00:14:31,480 --> 00:14:38,360
+eles sejam documentados e entregues como
+
+308
+00:14:35,040 --> 00:14:41,680
+foi planejado e ele deve ser um parceiro
+
+309
+00:14:38,360 --> 00:14:44,120
+do facilitador antes durante e depois de
+
+310
+00:14:41,680 --> 00:14:47,759
+cada sessão ele deve auxiliar o
+
+311
+00:14:44,120 --> 00:14:50,560
+facilitador a verificar ã os resultados
+
+312
+00:14:47,759 --> 00:14:55,920
+de Cada sessão e tentar também auxiliar
+
+313
+00:14:50,560 --> 00:14:58,480
+a o facilitador a sempre deixar h o
+
+314
+00:14:55,920 --> 00:15:01,480
+processo Jade melhor sempre tá tentando
+
+315
+00:14:58,480 --> 00:15:04,639
+melhorar a aplicação do
+
+316
+00:15:01,480 --> 00:15:07,120
+Jade o Jade ele possui três fases
+
+317
+00:15:04,639 --> 00:15:10,560
+principais preparação sessão e revisão
+
+318
+00:15:07,120 --> 00:15:13,480
+mas eh essas fases elas podem ser
+
+319
+00:15:10,560 --> 00:15:16,360
+executadas diversas vezes de uma forma
+
+320
+00:15:13,480 --> 00:15:19,440
+iterativa Então pode haver muitos ciclos
+
+321
+00:15:16,360 --> 00:15:22,320
+em que essas sessões irão
+
+322
+00:15:19,440 --> 00:15:24,160
+ocorrer além dessas três sessões deve
+
+323
+00:15:22,320 --> 00:15:26,800
+haver uma sessão de preparação Inicial
+
+324
+00:15:24,160 --> 00:15:29,600
+ou uma fase de preparação Inicial que
+
+325
+00:15:26,800 --> 00:15:33,839
+ela é presidida pelo patrocinador é a
+
+326
+00:15:29,600 --> 00:15:37,440
+fase de abertura do dos
+
+327
+00:15:33,839 --> 00:15:39,199
+trabalhos relacionados ao Jade e é nessa
+
+328
+00:15:37,440 --> 00:15:42,199
+fase também que se tenta determinar se
+
+329
+00:15:39,199 --> 00:15:46,040
+Jade é realmente a técnica mais adequada
+
+330
+00:15:42,199 --> 00:15:49,079
+para o problema que está sendo enfocado
+
+331
+00:15:46,040 --> 00:15:53,440
+Ah no momento que se considera que Jade
+
+332
+00:15:49,079 --> 00:15:55,000
+é o a técnica adequada então e deve se
+
+333
+00:15:53,440 --> 00:15:56,959
+estabelecer Qual é a motivação para o
+
+334
+00:15:55,000 --> 00:15:59,680
+desenvolvimento do produto quais
+
+335
+00:15:56,959 --> 00:16:01,720
+objetivos se pretende alcançar
+
+336
+00:15:59,680 --> 00:16:07,880
+em termos
+
+337
+00:16:01,720 --> 00:16:10,480
+h de quais benefícios serão trazidos
+
+338
+00:16:07,880 --> 00:16:12,880
+pela empresa quais lucros ela tará onde
+
+339
+00:16:10,480 --> 00:16:15,839
+ela poderá se inserir através do produto
+
+340
+00:16:12,880 --> 00:16:18,480
+que está sendo desenvolvido ou ainda que
+
+341
+00:16:15,839 --> 00:16:21,199
+prejuízos ela evitará pela criação do
+
+342
+00:16:18,480 --> 00:16:23,880
+produto também se define o escopo do
+
+343
+00:16:21,199 --> 00:16:26,079
+produto definindo Claro as fronteiras do
+
+344
+00:16:23,880 --> 00:16:27,839
+sistema definindo claro o que está
+
+345
+00:16:26,079 --> 00:16:29,560
+dentro do software o que faz parte do
+
+346
+00:16:27,839 --> 00:16:32,399
+software o que está fora dos seus
+
+347
+00:16:29,560 --> 00:16:36,519
+objetivos e também suas restrições como
+
+348
+00:16:32,399 --> 00:16:36,519
+orçamento cronograma esse tipo de
+
+349
+00:16:36,639 --> 00:16:41,839
+coisa durante a fase de preparação
+
+350
+00:16:39,319 --> 00:16:44,120
+Inicial são realizadas algumas
+
+351
+00:16:41,839 --> 00:16:46,639
+entrevistas em número pequeno de
+
+352
+00:16:44,120 --> 00:16:48,839
+entrevistas preliminares e de curta
+
+353
+00:16:46,639 --> 00:16:50,880
+duração que tem o objetivo de
+
+354
+00:16:48,839 --> 00:16:52,959
+compreender o domínio do problema e
+
+355
+00:16:50,880 --> 00:16:55,480
+produzir um um glossário para evitar
+
+356
+00:16:52,959 --> 00:16:59,079
+ambiguidades um glossário é muito
+
+357
+00:16:55,480 --> 00:17:01,079
+importante para evitar que haja erros de
+
+358
+00:16:59,079 --> 00:17:03,880
+ação uma vez que Jade trabalha com
+
+359
+00:17:01,079 --> 00:17:07,799
+partes interessadas de diversas
+
+360
+00:17:03,880 --> 00:17:10,160
+áreas então determinar o que cada termo
+
+361
+00:17:07,799 --> 00:17:13,799
+significa e estabelecer que
+
+362
+00:17:10,160 --> 00:17:17,880
+ah esse significado é o único aceito
+
+363
+00:17:13,799 --> 00:17:21,400
+dentro do contexto do do projeto é muito
+
+364
+00:17:17,880 --> 00:17:23,360
+importante porque ambiguidade é um dos
+
+365
+00:17:21,400 --> 00:17:25,120
+problemas mais graves que pode ocorrer
+
+366
+00:17:23,360 --> 00:17:27,079
+sobre a engenharia de quesitos pode
+
+367
+00:17:25,120 --> 00:17:29,280
+levar ao fracasso do projeto como um
+
+368
+00:17:27,079 --> 00:17:32,480
+todo
+
+369
+00:17:29,280 --> 00:17:34,640
+então apenas uma Interpretação para cada
+
+370
+00:17:32,480 --> 00:17:35,880
+termo deve ser aceita e deve estar bem
+
+371
+00:17:34,640 --> 00:17:38,160
+definida do
+
+372
+00:17:35,880 --> 00:17:40,440
+glossário ah a fase de preparação
+
+373
+00:17:38,160 --> 00:17:42,480
+Inicial ela produz uma agenda que irá
+
+374
+00:17:40,440 --> 00:17:45,799
+determinar quantas sessões deverão
+
+375
+00:17:42,480 --> 00:17:48,520
+ocorrer quando essas sessões ocorrerão e
+
+376
+00:17:45,799 --> 00:17:52,039
+qual o objetivo de Cada sessão o que se
+
+377
+00:17:48,520 --> 00:17:52,039
+pretende que ela atinja
+
+378
+00:17:52,760 --> 00:17:58,840
+ã então no momento que se define o
+
+379
+00:17:56,480 --> 00:18:02,159
+conjunto de sessões para Cada sessão
+
+380
+00:17:58,840 --> 00:18:04,360
+específica deve-se deve haver uma fase
+
+381
+00:18:02,159 --> 00:18:06,880
+de preparação específica para aquela
+
+382
+00:18:04,360 --> 00:18:10,240
+sessão a fase de sessão provavelmente
+
+383
+00:18:06,880 --> 00:18:12,559
+Dita e uma fase de revisão
+
+384
+00:18:10,240 --> 00:18:14,840
+ãã nós vamos falar um pouquinho sobre
+
+385
+00:18:12,559 --> 00:18:17,200
+cada uma delas então a fase de
+
+386
+00:18:14,840 --> 00:18:19,360
+preparação ela é conduzida pelo
+
+387
+00:18:17,200 --> 00:18:21,200
+facilitador muitas vezes com apoio do
+
+388
+00:18:19,360 --> 00:18:24,840
+engenheiro de
+
+389
+00:18:21,200 --> 00:18:27,720
+software na fase na fase de preparação o
+
+390
+00:18:24,840 --> 00:18:30,120
+facilitador ele seleciona e convoca os
+
+391
+00:18:27,720 --> 00:18:33,360
+participantes que ele adequados ao
+
+392
+00:18:30,120 --> 00:18:34,039
+propósito daquela sessão e ele prepara
+
+393
+00:18:33,360 --> 00:18:37,039
+os
+
+394
+00:18:34,039 --> 00:18:40,200
+participantes no sentido que eles US
+
+395
+00:18:37,039 --> 00:18:42,520
+instrui sobre a técnica Jade e também
+
+396
+00:18:40,200 --> 00:18:45,840
+informe as fornece informações
+
+397
+00:18:42,520 --> 00:18:49,799
+necessárias a relacionadas ao problema
+
+398
+00:18:45,840 --> 00:18:52,760
+que se está tentando eh
+
+399
+00:18:49,799 --> 00:18:56,159
+compreender também na fase de preparação
+
+400
+00:18:52,760 --> 00:18:58,400
+o facilitador Ele prepara uma agenda
+
+401
+00:18:56,159 --> 00:19:00,640
+detalhada para a sessão com o auxílio do
+
+402
+00:18:58,400 --> 00:19:03,320
+document orent ador se estabelece a
+
+403
+00:19:00,640 --> 00:19:07,000
+duração prevista para cada item ou
+
+404
+00:19:03,320 --> 00:19:09,720
+tópico e podem ser anotados lembretes
+
+405
+00:19:07,000 --> 00:19:11,679
+dicas diretrizes recomendações de como
+
+406
+00:19:09,720 --> 00:19:15,600
+proceder com relação a determinados
+
+407
+00:19:11,679 --> 00:19:17,640
+tópicos determinados itens também eh o
+
+408
+00:19:15,600 --> 00:19:19,760
+facilitador seleciona as ferramentas e
+
+409
+00:19:17,640 --> 00:19:21,440
+materiais que vão ser utilizados na
+
+410
+00:19:19,760 --> 00:19:25,000
+documentação dos resultados que forem
+
+411
+00:19:21,440 --> 00:19:29,360
+obtidos por uma determinada sessão e
+
+412
+00:19:25,000 --> 00:19:32,120
+também ele agenda o local da sessão e
+
+413
+00:19:29,360 --> 00:19:32,120
+prepare esse
+
+414
+00:19:32,960 --> 00:19:40,520
+local em seguida na fase sessão que é a
+
+415
+00:19:36,039 --> 00:19:42,880
+fase mais importante e mais extensa
+
+416
+00:19:40,520 --> 00:19:46,159
+ah do Jade
+
+417
+00:19:42,880 --> 00:19:48,840
+ah essa fase também ela é conduzida pelo
+
+418
+00:19:46,159 --> 00:19:51,240
+facilitador e ela deve ser executada de
+
+419
+00:19:48,840 --> 00:19:52,240
+acordo com o que Foi estabelecido na
+
+420
+00:19:51,240 --> 00:19:54,720
+agenda
+
+421
+00:19:52,240 --> 00:19:56,799
+detalhada e isso pode incluir uma
+
+422
+00:19:54,720 --> 00:19:59,520
+leitura dos resultados que foram obtidos
+
+423
+00:19:56,799 --> 00:20:02,600
+nas sessões anteriores
+
+424
+00:19:59,520 --> 00:20:04,679
+o facilitador ele deve procurar eh
+
+425
+00:20:02,600 --> 00:20:06,520
+produzir sinergia entre os participantes
+
+426
+00:20:04,679 --> 00:20:08,960
+ou seja fazer com que eles cooperem que
+
+427
+00:20:06,520 --> 00:20:14,679
+eles trabalh em conjunto
+
+428
+00:20:08,960 --> 00:20:17,520
+eh com o objetivo de que os eh as metas
+
+429
+00:20:14,679 --> 00:20:22,120
+eh previstas na fase de preparação sejam
+
+430
+00:20:17,520 --> 00:20:23,559
+atingidas e obter o Consenso sobre os
+
+431
+00:20:22,120 --> 00:20:27,360
+resultados obtidos que é uma das
+
+432
+00:20:23,559 --> 00:20:31,360
+principais H objetivos da da Jade é que
+
+433
+00:20:27,360 --> 00:20:31,360
+se chegue a um consenso Em Cada
+
+434
+00:20:31,480 --> 00:20:38,520
+sessão na fase sessão eh os resultados
+
+435
+00:20:35,960 --> 00:20:40,480
+devem ser documentados e ao término da
+
+436
+00:20:38,520 --> 00:20:42,039
+sessão deve-se verificar se todos os
+
+437
+00:20:40,480 --> 00:20:44,080
+itens todos os tópicos que foram
+
+438
+00:20:42,039 --> 00:20:46,440
+agendados Eles foram realmente atendidos
+
+439
+00:20:44,080 --> 00:20:49,200
+foram realmente enfocados a sessão é
+
+440
+00:20:46,440 --> 00:20:50,559
+avaliada eh se tenta determinar se ela
+
+441
+00:20:49,200 --> 00:20:53,200
+pode melhorar
+
+442
+00:20:50,559 --> 00:20:55,799
+eh os resultados produzidos eles são
+
+443
+00:20:53,200 --> 00:20:58,679
+lidos eles são aprovados pela equipe e
+
+444
+00:20:55,799 --> 00:21:00,320
+eles são entregues ao patrocinador e a
+
+445
+00:20:58,679 --> 00:21:04,400
+própr e aos próprios membros da equipe
+
+446
+00:21:00,320 --> 00:21:08,120
+para que assinem os resultados para
+
+447
+00:21:04,400 --> 00:21:11,120
+eh fortalecer o um comprometimento dos
+
+448
+00:21:08,120 --> 00:21:11,120
+participantes
+
+449
+00:21:11,159 --> 00:21:16,720
+Ah uma fase de sessão ela costuma ter
+
+450
+00:21:14,039 --> 00:21:19,120
+quatro estgios orientação conflito
+
+451
+00:21:16,720 --> 00:21:21,760
+cooperação e sonolência conflito e
+
+452
+00:21:19,120 --> 00:21:25,039
+sonolência não são estágios que são
+
+453
+00:21:21,760 --> 00:21:27,960
+buscados mas que eles ocorrem com muita
+
+454
+00:21:25,039 --> 00:21:30,039
+frequência e Devem ser trabalhados pelo
+
+455
+00:21:27,960 --> 00:21:33,159
+facilitador
+
+456
+00:21:30,039 --> 00:21:34,279
+então na fase de orientação aliás no
+
+457
+00:21:33,159 --> 00:21:38,440
+estádio de
+
+458
+00:21:34,279 --> 00:21:40,520
+orientação o facilitador ele instrui os
+
+459
+00:21:38,440 --> 00:21:42,799
+participantes ou relembra os
+
+460
+00:21:40,520 --> 00:21:46,159
+participantes sobre a função que eles
+
+461
+00:21:42,799 --> 00:21:49,919
+devem exercer durante a sessão
+
+462
+00:21:46,159 --> 00:21:51,600
+eh o que se espera que seja obtido
+
+463
+00:21:49,919 --> 00:21:54,720
+durante a sessão
+
+464
+00:21:51,600 --> 00:21:57,520
+eh eventualmente o facilitador ele
+
+465
+00:21:54,720 --> 00:22:00,600
+fornece instruções ou relembra
+
+466
+00:21:57,520 --> 00:22:04,039
+ã como funciona a técnica Jade e ele
+
+467
+00:22:00,600 --> 00:22:07,159
+também eh fornece e explica os materiais
+
+468
+00:22:04,039 --> 00:22:07,159
+que serão utilizados
+
+469
+00:22:07,440 --> 00:22:14,600
+ah durante esse estágio os participantes
+
+470
+00:22:10,520 --> 00:22:16,120
+eles tentam se situar e principalmente
+
+471
+00:22:14,600 --> 00:22:19,039
+os participantes que têm pouca
+
+472
+00:22:16,120 --> 00:22:20,919
+experiência com Jade eles nessa nesse
+
+473
+00:22:19,039 --> 00:22:22,760
+estágio eles têm grande dependência do
+
+474
+00:22:20,919 --> 00:22:24,000
+facilitador eles apresentam muitas
+
+475
+00:22:22,760 --> 00:22:26,880
+dúvidas
+
+476
+00:22:24,000 --> 00:22:29,159
+e às vezes hesitam um pouco em
+
+477
+00:22:26,880 --> 00:22:32,919
+participar da sessão eles devem ser
+
+478
+00:22:29,159 --> 00:22:36,080
+incentivados pelo facilitador o estágio
+
+479
+00:22:32,919 --> 00:22:40,080
+de conflito pode como o nome já diz pode
+
+480
+00:22:36,080 --> 00:22:41,960
+acontecer de ocorrerem discussões
+
+481
+00:22:40,080 --> 00:22:43,760
+discordâncias de opinião entre os
+
+482
+00:22:41,960 --> 00:22:47,039
+participantes
+
+483
+00:22:43,760 --> 00:22:49,320
+conflitos e a função do facilitador
+
+484
+00:22:47,039 --> 00:22:51,880
+mediar esses conflitos e resolver esses
+
+485
+00:22:49,320 --> 00:22:53,559
+conflitos e se caso isso não seja
+
+486
+00:22:51,880 --> 00:22:56,840
+possível então ele deve
+
+487
+00:22:53,559 --> 00:22:59,400
+ah solicitar auxílio do patrocinador ele
+
+488
+00:22:56,840 --> 00:23:01,720
+deve pedir que o patrocinador eh dê o
+
+489
+00:22:59,400 --> 00:23:04,120
+voto de Minerva que ele Resolva o
+
+490
+00:23:01,720 --> 00:23:05,480
+conflito que ele tome as decisões a
+
+491
+00:23:04,120 --> 00:23:07,840
+respeito desses
+
+492
+00:23:05,480 --> 00:23:10,440
+conflitos
+
+493
+00:23:07,840 --> 00:23:13,760
+eh depois nós temos o estágio de
+
+494
+00:23:10,440 --> 00:23:16,679
+cooperação que é o objetivo principal do
+
+495
+00:23:13,760 --> 00:23:18,720
+facilitador é a fazer com que os
+
+496
+00:23:16,679 --> 00:23:22,960
+participantes atinjam esse estágio que é
+
+497
+00:23:18,720 --> 00:23:26,840
+um estágio onde os participantes
+
+498
+00:23:22,960 --> 00:23:29,200
+eles passam a se comunicar melhor e eles
+
+499
+00:23:26,840 --> 00:23:33,559
+passam a identificar e busar interesses
+
+500
+00:23:29,200 --> 00:23:37,720
+comuns e se produz se chega
+
+501
+00:23:33,559 --> 00:23:40,240
+a a consenso sobre os requisitos sobre
+
+502
+00:23:37,720 --> 00:23:42,960
+as questões levantadas durante
+
+503
+00:23:40,240 --> 00:23:46,400
+sessão e finalmente existe o estágio de
+
+504
+00:23:42,960 --> 00:23:47,720
+sonolência onde os participantes eles
+
+505
+00:23:46,400 --> 00:23:50,960
+ficam
+
+506
+00:23:47,720 --> 00:23:54,880
+cansados então nessa situação
+
+507
+00:23:50,960 --> 00:23:58,440
+eh deve se fazer um intervalo para que
+
+508
+00:23:54,880 --> 00:24:00,279
+os participantes possam tomar um café e
+
+509
+00:23:58,440 --> 00:24:02,360
+possam descansar um pouco ou então a
+
+510
+00:24:00,279 --> 00:24:05,400
+sessão deve ser encerrada
+
+511
+00:24:02,360 --> 00:24:09,200
+e retomada em uma sessão
+
+512
+00:24:05,400 --> 00:24:09,200
+ã em uma outra
+
+513
+00:24:09,520 --> 00:24:15,279
+data consenso do grupo Esse é o objetivo
+
+514
+00:24:13,120 --> 00:24:18,640
+um dos objetivos principais que o
+
+515
+00:24:15,279 --> 00:24:21,720
+facilitador busca atingir E para isso
+
+516
+00:24:18,640 --> 00:24:24,720
+ele pode seguir as seguintes etapas
+
+517
+00:24:21,720 --> 00:24:27,360
+primeiro ele deve definir o problema
+
+518
+00:24:24,720 --> 00:24:30,159
+apresentando esse problema em um quadro
+
+519
+00:24:27,360 --> 00:24:31,799
+para equipe ou por meio de alguma outra
+
+520
+00:24:30,159 --> 00:24:34,360
+ferramenta de software
+
+521
+00:24:31,799 --> 00:24:36,159
+eh pedir ao grupo de participantes que
+
+522
+00:24:34,360 --> 00:24:39,440
+produzam possíveis soluções para o
+
+523
+00:24:36,159 --> 00:24:41,200
+problema na verdade são soluções são
+
+524
+00:24:39,440 --> 00:24:44,200
+ideias de solução
+
+525
+00:24:41,200 --> 00:24:44,200
+eh
+
+526
+00:24:44,600 --> 00:24:49,799
+iniciais ele vai avaliar cada proposta
+
+527
+00:24:47,640 --> 00:24:52,120
+de solução por meio de critérios
+
+528
+00:24:49,799 --> 00:24:54,440
+previamente estabelecidos e ele vai
+
+529
+00:24:52,120 --> 00:24:56,919
+tratar cada solução como sendo do grupo
+
+530
+00:24:54,440 --> 00:24:59,640
+e não como pertencente ao
+
+531
+00:24:56,919 --> 00:25:01,159
+indivíduo único
+
+532
+00:24:59,640 --> 00:25:03,840
+ele
+
+533
+00:25:01,159 --> 00:25:06,960
+deve procurar incentivar que o grupo
+
+534
+00:25:03,840 --> 00:25:09,799
+decida Qual a solução considerada mais
+
+535
+00:25:06,960 --> 00:25:12,640
+adequada E se for necessário
+
+536
+00:25:09,799 --> 00:25:14,679
+eh ele pode também pedir que o grupo
+
+537
+00:25:12,640 --> 00:25:18,039
+determine de que maneira a solução será
+
+538
+00:25:14,679 --> 00:25:19,960
+implementada ainda de maneira geral de
+
+539
+00:25:18,039 --> 00:25:22,679
+maneira alto
+
+540
+00:25:19,960 --> 00:25:24,559
+nível Se não for possível encontrar uma
+
+541
+00:25:22,679 --> 00:25:27,480
+solução considerada razoável para o
+
+542
+00:25:24,559 --> 00:25:31,799
+problema então deve-se colocar essa
+
+543
+00:25:27,480 --> 00:25:31,799
+solução na lista dependências para
+
+544
+00:25:34,000 --> 00:25:40,360
+eh Aliás a solução não deve-se colocar o
+
+545
+00:25:37,279 --> 00:25:44,159
+problema na dependências para ser
+
+546
+00:25:40,360 --> 00:25:44,159
+enfocado numa sessão subsequente
+
+547
+00:25:45,960 --> 00:25:53,000
+Ah ainda com relação às sessões
+
+548
+00:25:50,039 --> 00:25:54,600
+Existem três tipos de sessões principais
+
+549
+00:25:53,000 --> 00:25:56,640
+ou mais comuns que são as sessões de
+
+550
+00:25:54,600 --> 00:25:58,399
+planejamento as sessões de dados e
+
+551
+00:25:56,640 --> 00:26:00,799
+processos e as sessões de interface
+
+552
+00:25:58,399 --> 00:26:02,520
+usuários eventualmente podem surgir
+
+553
+00:26:00,799 --> 00:26:05,520
+outros tipos de
+
+554
+00:26:02,520 --> 00:26:08,120
+sessão a sessão de planejamento é a
+
+555
+00:26:05,520 --> 00:26:10,799
+primeira sessão do projeto
+
+556
+00:26:08,120 --> 00:26:14,440
+ela conta como os participantes o
+
+557
+00:26:10,799 --> 00:26:17,919
+patrocinador o gerentes de nível mais
+
+558
+00:26:14,440 --> 00:26:20,480
+alto e o engenheiro de software além do
+
+559
+00:26:17,919 --> 00:26:20,480
+facilitador
+
+560
+00:26:20,760 --> 00:26:27,679
+ã ela estabelece o escopo do projeto os
+
+561
+00:26:25,360 --> 00:26:29,960
+objetivos que se que se deseja alcançar
+
+562
+00:26:27,679 --> 00:26:31,919
+quais recursos serão alocados para o
+
+563
+00:26:29,960 --> 00:26:34,559
+projeto e quais estratégias serão
+
+564
+00:26:31,919 --> 00:26:38,399
+adotadas também se determina se
+
+565
+00:26:34,559 --> 00:26:42,760
+realmente Jade é a técnica mais adequada
+
+566
+00:26:38,399 --> 00:26:46,320
+para esse projeto ou mesmo se o projeto
+
+567
+00:26:42,760 --> 00:26:46,320
+deverá ser continuado
+
+568
+00:26:47,799 --> 00:26:52,399
+eh na sessão de dados e processo
+
+569
+00:26:53,039 --> 00:26:58,919
+eh São definidos quais os processos que
+
+570
+00:26:56,520 --> 00:27:01,520
+compõe o negócio como eles Fun funcionam
+
+571
+00:26:58,919 --> 00:27:04,399
+eh como é o seu fluxo
+
+572
+00:27:01,520 --> 00:27:07,840
+operacional Qual é a lógica
+
+573
+00:27:04,399 --> 00:27:11,840
+eh desses processos de que maneira os
+
+574
+00:27:07,840 --> 00:27:13,600
+dados eh são obtidos por um processo são
+
+575
+00:27:11,840 --> 00:27:16,679
+manipulados pelo processo são
+
+576
+00:27:13,600 --> 00:27:19,279
+transformados e utilizados pela empresa
+
+577
+00:27:16,679 --> 00:27:21,960
+esse tipo de coisa
+
+578
+00:27:19,279 --> 00:27:25,679
+Ah os participantes dessa sessão são
+
+579
+00:27:21,960 --> 00:27:27,480
+gerentes e outros eh usuários Chaves que
+
+580
+00:27:25,679 --> 00:27:30,159
+tenham bastante conhecimento sobre o
+
+581
+00:27:27,480 --> 00:27:33,320
+funcionamento da negócio nas áreas em
+
+582
+00:27:30,159 --> 00:27:36,880
+que eles atuam Ah e de que maneira as
+
+583
+00:27:33,320 --> 00:27:39,279
+informações são obtidas eh são
+
+584
+00:27:36,880 --> 00:27:41,000
+produzidas como elas fluem e são
+
+585
+00:27:39,279 --> 00:27:43,159
+transformadas em seus setores e como
+
+586
+00:27:41,000 --> 00:27:47,080
+elas são
+
+587
+00:27:43,159 --> 00:27:49,679
+utilizadas Ah esses usuários chaves eles
+
+588
+00:27:47,080 --> 00:27:52,200
+devem possuir autoridade para decidir
+
+589
+00:27:49,679 --> 00:27:55,760
+sobre procedimentos
+
+590
+00:27:52,200 --> 00:27:59,200
+operacionais e Ness sessões eh cada
+
+591
+00:27:55,760 --> 00:28:00,679
+processo ele é debatido e Isso inclui
+
+592
+00:27:59,200 --> 00:28:02,399
+Quais são os dados que o processo
+
+593
+00:28:00,679 --> 00:28:05,000
+necessita e quais são as informações que
+
+594
+00:28:02,399 --> 00:28:05,000
+ele deverá
+
+595
+00:28:05,159 --> 00:28:10,519
+produzir H nós temos também a sessão de
+
+596
+00:28:08,399 --> 00:28:12,519
+interface de usuários que é onde se
+
+597
+00:28:10,519 --> 00:28:15,679
+basicamente se produzem
+
+598
+00:28:12,519 --> 00:28:17,960
+protótipos então vai se definir como
+
+599
+00:28:15,679 --> 00:28:21,039
+serão as telas e formulários como as
+
+600
+00:28:17,960 --> 00:28:23,279
+informações serão recebidas serão
+
+601
+00:28:21,039 --> 00:28:25,840
+inseridas no sistema e como elas serão
+
+602
+00:28:23,279 --> 00:28:28,440
+recuperadas como essas informações serão
+
+603
+00:28:25,840 --> 00:28:31,360
+utilizadas os relatórios que serão
+
+604
+00:28:28,440 --> 00:28:33,880
+produzidos mensagens validações e
+
+605
+00:28:31,360 --> 00:28:36,559
+consistências que deverão ser aplicados
+
+606
+00:28:33,880 --> 00:28:39,679
+e quaisquer outras formas de comunicação
+
+607
+00:28:36,559 --> 00:28:43,159
+que sejam consideradas válidas para o
+
+608
+00:28:39,679 --> 00:28:45,200
+produto aliás formas de comunicação com
+
+609
+00:28:43,159 --> 00:28:48,760
+os usuários e o produto
+
+610
+00:28:45,200 --> 00:28:51,200
+ah com relação a São de interface de
+
+611
+00:28:48,760 --> 00:28:53,159
+usuários os participantes eles são
+
+612
+00:28:51,200 --> 00:28:55,080
+usuários Chaves que tenham bastante
+
+613
+00:28:53,159 --> 00:28:57,440
+conhecimento sobre área de negócio e que
+
+614
+00:28:55,080 --> 00:28:59,080
+tenham autoridade para decidir sobre as
+
+615
+00:28:57,440 --> 00:29:01,080
+interfaces
+
+616
+00:28:59,080 --> 00:29:03,080
+e eventualmente
+
+617
+00:29:01,080 --> 00:29:05,080
+preferencialmente usuários que realmente
+
+618
+00:29:03,080 --> 00:29:07,720
+irão utilizar o
+
+619
+00:29:05,080 --> 00:29:09,880
+produto
+
+620
+00:29:07,720 --> 00:29:12,799
+ã depois que
+
+621
+00:29:09,880 --> 00:29:16,200
+são identificados e analisados os
+
+622
+00:29:12,799 --> 00:29:18,080
+processos e interface do software se
+
+623
+00:29:16,200 --> 00:29:20,240
+recomenda também verificar aspectos
+
+624
+00:29:18,080 --> 00:29:22,919
+relativos à segurança e proteção do
+
+625
+00:29:20,240 --> 00:29:25,279
+software e com o produto será auditado
+
+626
+00:29:22,919 --> 00:29:26,960
+como poderá ser garantido se o seu
+
+627
+00:29:25,279 --> 00:29:30,120
+funcionamento realmente é adequado se
+
+628
+00:29:26,960 --> 00:29:34,960
+ele realmente eh atendeu eh os
+
+629
+00:29:30,120 --> 00:29:34,960
+requisitos levantados e com qualidade
+
+630
+00:29:35,519 --> 00:29:42,399
+eh o facilit durante ainda desse
+
+631
+00:29:40,320 --> 00:29:45,760
+nessa
+
+632
+00:29:42,399 --> 00:29:48,200
+sessão nesse trecho da da fase de sessão
+
+633
+00:29:45,760 --> 00:29:50,960
+o facilitador E a equipe eles verificam
+
+634
+00:29:48,200 --> 00:29:53,679
+os fluxos de trabalhos propostos
+
+635
+00:29:50,960 --> 00:29:55,840
+tentando encontrar falhas
+
+636
+00:29:53,679 --> 00:29:58,799
+eh problemas
+
+637
+00:29:55,840 --> 00:30:01,240
+eh possíveis melhorias
+
+638
+00:29:58,799 --> 00:30:02,320
+que são necessárias ao produto possíveis
+
+639
+00:30:01,240 --> 00:30:04,200
+modificações
+
+640
+00:30:02,320 --> 00:30:08,159
+administrativas que a organização
+
+641
+00:30:04,200 --> 00:30:10,960
+precisá se adaptar quando o software for
+
+642
+00:30:08,159 --> 00:30:13,440
+implantado e quaisquer problemas que
+
+643
+00:30:10,960 --> 00:30:17,159
+tenham sido por ventura identificados
+
+644
+00:30:13,440 --> 00:30:17,159
+precisam ser analisados e
+
+645
+00:30:18,720 --> 00:30:23,279
+corrigidos E aí nós temos a fase de
+
+646
+00:30:20,960 --> 00:30:28,000
+revisão que ela é conduzida pelo
+
+647
+00:30:23,279 --> 00:30:28,000
+facilitador e pelo documentador
+
+648
+00:30:28,679 --> 00:30:34,399
+a documentação que foi produzida durante
+
+649
+00:30:31,200 --> 00:30:37,559
+a fase de sessão era é revista se
+
+650
+00:30:34,399 --> 00:30:40,640
+verifica se é possível melhorar de
+
+651
+00:30:37,559 --> 00:30:45,480
+alguma maneira a a forma como a técnica
+
+652
+00:30:40,640 --> 00:30:45,480
+foi aplicada a busca por melhoria é
+
+653
+00:30:45,559 --> 00:30:50,080
+constante também procura-se determinar
+
+654
+00:30:48,080 --> 00:30:52,159
+se há alguma informação incompleta ou se
+
+655
+00:30:50,080 --> 00:30:55,519
+houve alguma falha de
+
+656
+00:30:52,159 --> 00:30:58,480
+comunicação entre o facilitador e
+
+657
+00:30:55,519 --> 00:31:00,960
+equipe e
+
+658
+00:30:58,480 --> 00:31:03,840
+se depois que forem foram corrigidos os
+
+659
+00:31:00,960 --> 00:31:06,360
+problemas discrepâncias e anomalias os
+
+660
+00:31:03,840 --> 00:31:09,440
+resultados eles são sumarizados pelo
+
+661
+00:31:06,360 --> 00:31:11,360
+documentador e a versão final ela é
+
+662
+00:31:09,440 --> 00:31:12,440
+enviada para os participantes e para o
+
+663
+00:31:11,360 --> 00:31:15,960
+patrocinador
+
+664
+00:31:12,440 --> 00:31:20,000
+eh cada participante Então deve ler o
+
+665
+00:31:15,960 --> 00:31:20,960
+documento e deve assiná-lo isso garante
+
+666
+00:31:20,000 --> 00:31:22,639
+uma
+
+667
+00:31:20,960 --> 00:31:25,480
+corresponsabilidade pelos resultados
+
+668
+00:31:22,639 --> 00:31:28,159
+produzidos Então os participantes eles
+
+669
+00:31:25,480 --> 00:31:30,080
+assumem uma corresponsabilidade e passo
+
+670
+00:31:28,159 --> 00:31:33,200
+a ter passo a sentir um maior
+
+671
+00:31:30,080 --> 00:31:33,200
+comprometimento com as sessões
+
+672
+00:31:33,600 --> 00:31:40,080
+ah a fase de revisão ela busca também
+
+673
+00:31:37,559 --> 00:31:42,480
+avaliar como a sessão foi conduzida
+
+674
+00:31:40,080 --> 00:31:45,120
+verificar se houve problemas e
+
+675
+00:31:42,480 --> 00:31:48,000
+determinar se é possível melhorar a
+
+676
+00:31:45,120 --> 00:31:50,760
+forma como Jade é
+
+677
+00:31:48,000 --> 00:31:52,919
+aplicado também como foi falado o resumo
+
+678
+00:31:50,760 --> 00:31:56,840
+do que foi produzido Em Cada sessão
+
+679
+00:31:52,919 --> 00:31:59,639
+também enviado para os patrocinadores do
+
+680
+00:31:56,840 --> 00:32:01,720
+projeto vantagens da técnica Jade ela
+
+681
+00:31:59,639 --> 00:32:05,639
+lida bem com
+
+682
+00:32:01,720 --> 00:32:07,559
+a rápida volatilidade dos requisitos a
+
+683
+00:32:05,639 --> 00:32:10,720
+rápida mudança nos
+
+684
+00:32:07,559 --> 00:32:14,200
+requisitos por isso ela é
+
+685
+00:32:10,720 --> 00:32:17,799
+tão preferida tão apreciada pelos
+
+686
+00:32:14,200 --> 00:32:20,360
+métodos ágeis ela permite a comunicação
+
+687
+00:32:17,799 --> 00:32:23,399
+direta entre todas as partes que
+
+688
+00:32:20,360 --> 00:32:25,679
+interessadas participantes do projeto
+
+689
+00:32:23,399 --> 00:32:28,320
+encoraja bastante a participação
+
+690
+00:32:25,679 --> 00:32:30,279
+individual e melhora a confiança dos
+
+691
+00:32:28,320 --> 00:32:33,760
+participantes Além
+
+692
+00:32:30,279 --> 00:32:37,799
+disso ela permite a colaboração entre
+
+693
+00:32:33,760 --> 00:32:40,240
+profissionais de diversos tipos e isso
+
+694
+00:32:37,799 --> 00:32:42,559
+permite também a solução de
+
+695
+00:32:40,240 --> 00:32:44,840
+conflitos ela também fornece uma
+
+696
+00:32:42,559 --> 00:32:47,679
+abordagem estruturada e bem
+
+697
+00:32:44,840 --> 00:32:51,279
+formatada todavia ela também possui
+
+698
+00:32:47,679 --> 00:32:54,720
+algumas desvantagens ela exige muita
+
+699
+00:32:51,279 --> 00:32:56,360
+experiência e perícia do domínio no
+
+700
+00:32:54,720 --> 00:33:00,080
+domínio do problema
+
+701
+00:32:56,360 --> 00:33:02,960
+eh pelo os usuários Chaves pelas pelas
+
+702
+00:33:00,080 --> 00:33:07,799
+partes interessadas participantes ela
+
+703
+00:33:02,960 --> 00:33:09,880
+exige grande experiência ã
+
+704
+00:33:07,799 --> 00:33:12,279
+eato do
+
+705
+00:33:09,880 --> 00:33:14,559
+facilitador ela não permite uma
+
+706
+00:33:12,279 --> 00:33:16,360
+validação exaustiva dos requisitos não
+
+707
+00:33:14,559 --> 00:33:21,559
+na mesma velocidade em que eles são
+
+708
+00:33:16,360 --> 00:33:23,320
+produzidos e exige muito compromisso dos
+
+709
+00:33:21,559 --> 00:33:26,399
+participantes se não houver
+
+710
+00:33:23,320 --> 00:33:29,120
+comprometimento a técnica Pode falhar
+
+711
+00:33:26,399 --> 00:33:32,480
+pode não funcionar como é
+
+712
+00:33:29,120 --> 00:33:35,919
+esperado e nós terminamos mais essa aula
+
+713
+00:33:32,480 --> 00:33:39,000
+sobre as técnicas de licitação eu espero
+
+714
+00:33:35,919 --> 00:33:41,360
+que ela tenha sido considerada útil por
+
+715
+00:33:39,000 --> 00:33:43,080
+vocês se vocês gostaram desse vídeo eu
+
+716
+00:33:41,360 --> 00:33:47,279
+peço que vocês compartilhem com quem
+
+717
+00:33:43,080 --> 00:33:48,880
+tenha interesse e curtam esse vídeo e se
+
+718
+00:33:47,279 --> 00:33:51,399
+ainda não estão inscritos eu peço que se
+
+719
+00:33:48,880 --> 00:33:54,080
+inscrevam no canal obrigado pela atenção
+
+720
+00:33:51,399 --> 00:33:56,919
+nós nos vemos nas próximas aulas nos
+
+721
+00:33:54,080 --> 00:33:56,919
+próximos vídeos
+

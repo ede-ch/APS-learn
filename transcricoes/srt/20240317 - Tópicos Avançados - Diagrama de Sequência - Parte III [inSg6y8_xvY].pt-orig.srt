@@ -1,0 +1,1676 @@
+1
+00:00:04,880 --> 00:00:08,920
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:06,839 --> 00:00:10,800
+de software com ênfase um ml Eu sou
+
+3
+00:00:08,920 --> 00:00:12,440
+professor de Denis gedes e eu já atu na
+
+4
+00:00:10,800 --> 00:00:14,240
+área de modernagem de software há vários
+
+5
+00:00:12,440 --> 00:00:15,639
+anos eu tenho quatro livros publicados
+
+6
+00:00:14,240 --> 00:00:17,240
+sobre o assunto e eu já ministrei
+
+7
+00:00:15,639 --> 00:00:18,640
+diversos palestras e cursos técnicos
+
+8
+00:00:17,240 --> 00:00:21,320
+sobre a modelagem de software com a
+
+9
+00:00:18,640 --> 00:00:23,240
+linguagem UMF na aula de hoje eu
+
+10
+00:00:21,320 --> 00:00:25,039
+pretendo dar continuidade ao tema sobre
+
+11
+00:00:23,240 --> 00:00:28,840
+o diagrama de sequência
+
+12
+00:00:25,039 --> 00:00:31,960
+enfocando tópicos avançados Então vamos
+
+13
+00:00:28,840 --> 00:00:31,960
+dar início a nossa
+
+14
+00:00:34,680 --> 00:00:40,079
+então como eu falei essa terceira aula
+
+15
+00:00:37,160 --> 00:00:42,239
+sobre o diagrama de sequência na
+
+16
+00:00:40,079 --> 00:00:43,960
+primeira aula eu introduzi alguns
+
+17
+00:00:42,239 --> 00:00:47,440
+conceitos básicos na segunda aula eu
+
+18
+00:00:43,960 --> 00:00:50,199
+falei sobre fragmentos de interação e
+
+19
+00:00:47,440 --> 00:00:52,079
+fragmentos combinados nessa aula eu vou
+
+20
+00:00:50,199 --> 00:00:55,800
+abordar alguns tópicos mais avançados
+
+21
+00:00:52,079 --> 00:00:57,199
+sobre esse diagrama ah antes de mais
+
+22
+00:00:55,800 --> 00:00:59,239
+nada Eu sempre gosto de fazer uma
+
+23
+00:00:57,199 --> 00:01:02,399
+pequena propaganda como eu falei eu já
+
+24
+00:00:59,239 --> 00:01:03,960
+ministrei eu já publiquei eh quatro
+
+25
+00:01:02,399 --> 00:01:06,439
+livros sobre o assunto o meu primeiro
+
+26
+00:01:03,960 --> 00:01:09,479
+livro foi o m uma abordagem prática que
+
+27
+00:01:06,439 --> 00:01:12,720
+na época tratava da .5 mas já abordaram
+
+28
+00:01:09,479 --> 00:01:15,119
+o ml2 no final do livro O meu segundo
+
+29
+00:01:12,720 --> 00:01:18,439
+livro foi o ml2 guia de consulta rápida
+
+30
+00:01:15,119 --> 00:01:20,520
+que era exclusivo sobre a ml2 poucos
+
+31
+00:01:18,439 --> 00:01:23,479
+anos depois eu transformei esse guia no
+
+32
+00:01:20,520 --> 00:01:25,600
+livro ml2 Guia prática e finalmente eu
+
+33
+00:01:23,479 --> 00:01:27,720
+lancei o meu livro mais completo que foi
+
+34
+00:01:25,600 --> 00:01:30,040
+o ml2 uma abordagem prática que se
+
+35
+00:01:27,720 --> 00:01:32,439
+encontra na terceira Edição mas eu já Já
+
+36
+00:01:30,040 --> 00:01:35,040
+estou trabalhando na quarta Edição Mas
+
+37
+00:01:32,439 --> 00:01:37,399
+vamos ao conteúdo Então primeiramente
+
+38
+00:01:35,040 --> 00:01:40,079
+vou falar sobre mensagens assíncronas
+
+39
+00:01:37,399 --> 00:01:43,079
+nós já vimos mensagens síncronas nas
+
+40
+00:01:40,079 --> 00:01:45,280
+outras aulas uma mensagem síncrona ela
+
+41
+00:01:43,079 --> 00:01:47,880
+precisa esperar pelo retorno da
+
+42
+00:01:45,280 --> 00:01:51,560
+mensagem já as mensagens síncronas não
+
+43
+00:01:47,880 --> 00:01:54,840
+precisam aliás nas mensagens assíncronas
+
+44
+00:01:51,560 --> 00:01:58,920
+não é necessário a lifeline não precisa
+
+45
+00:01:54,840 --> 00:02:01,159
+eh esperar que a mensagem seja concluída
+
+46
+00:01:58,920 --> 00:02:04,880
+para executar dar outras
+
+47
+00:02:01,159 --> 00:02:10,080
+ações então Eh e
+
+48
+00:02:04,880 --> 00:02:14,360
+outra Além disso O a lifeline que recebe
+
+49
+00:02:10,080 --> 00:02:16,519
+a mensagem assíncrona ela não precisa
+
+50
+00:02:14,360 --> 00:02:18,840
+atender essa mensagem executar essa
+
+51
+00:02:16,519 --> 00:02:20,800
+mensagem
+
+52
+00:02:18,840 --> 00:02:23,599
+imediatamente bom Aqui nós temos o
+
+53
+00:02:20,800 --> 00:02:26,239
+exemplo de mensagem assíncrona que essa
+
+54
+00:02:23,599 --> 00:02:28,959
+seta hum com
+
+55
+00:02:26,239 --> 00:02:30,599
+a com a flecha com a ponta não
+
+56
+00:02:28,959 --> 00:02:33,680
+preenchida
+
+57
+00:02:30,599 --> 00:02:37,920
+as mensagens síncronas são representadas
+
+58
+00:02:33,680 --> 00:02:40,040
+por setas com a com a ponta preenchida
+
+59
+00:02:37,920 --> 00:02:42,120
+então Aqui nós temos um processo que
+
+60
+00:02:40,040 --> 00:02:45,400
+enfoca
+
+61
+00:02:42,120 --> 00:02:48,239
+uma venda de produtos onde eu tenho
+
+62
+00:02:45,400 --> 00:02:50,840
+quatro lifelines uma lifeline
+
+63
+00:02:48,239 --> 00:02:53,840
+representando uma Instância do autor
+
+64
+00:02:50,840 --> 00:02:56,959
+cliente uma lifeline representando uma
+
+65
+00:02:53,840 --> 00:02:59,440
+Instância da classe de Fronteira visão
+
+66
+00:02:56,959 --> 00:03:00,920
+vendas uma lifeline representando uma
+
+67
+00:02:59,440 --> 00:03:03,040
+instância da classe controle
+
+68
+00:03:00,920 --> 00:03:05,319
+controladora a vendas e uma lifeline
+
+69
+00:03:03,040 --> 00:03:09,440
+representando uma Instância da classe
+
+70
+00:03:05,319 --> 00:03:11,360
+operadora cartão Lembrando que lifelines
+
+71
+00:03:09,440 --> 00:03:15,040
+Como já foi visto em vídeos anteriores
+
+72
+00:03:11,360 --> 00:03:17,720
+eh representam uma Instância que existe
+
+73
+00:03:15,040 --> 00:03:19,440
+durante um processo ela pode ser criada
+
+74
+00:03:17,720 --> 00:03:23,440
+ao longo do processo ou pode ser
+
+75
+00:03:19,440 --> 00:03:25,840
+destruída durante esse processo bom mas
+
+76
+00:03:23,440 --> 00:03:27,680
+esse processo se inicia com cliente
+
+77
+00:03:25,840 --> 00:03:29,000
+confirmando a compra esse trecho do
+
+78
+00:03:27,680 --> 00:03:30,959
+processo se inicia com o cliente
+
+79
+00:03:29,000 --> 00:03:32,280
+confirmando a compra como representado
+
+80
+00:03:30,959 --> 00:03:35,000
+por essa
+
+81
+00:03:32,280 --> 00:03:39,040
+mensagem então essa mensagem recebida
+
+82
+00:03:35,000 --> 00:03:42,120
+pela lifeline divisão vendas ela Repassa
+
+83
+00:03:39,040 --> 00:03:44,040
+esse evento paraa controladora e a
+
+84
+00:03:42,120 --> 00:03:46,480
+controladora em resposta solicita que a
+
+85
+00:03:44,040 --> 00:03:49,400
+operadora do cartão Execute o método
+
+86
+00:03:46,480 --> 00:03:51,760
+autorizar autorizar pagamento porém essa
+
+87
+00:03:49,400 --> 00:03:54,560
+é uma mensagem assíncrona a controladora
+
+88
+00:03:51,760 --> 00:03:58,680
+pode fazer outras coisas enquanto essa
+
+89
+00:03:54,560 --> 00:04:01,439
+mensagem ela é processada ela é recebida
+
+90
+00:03:58,680 --> 00:04:04,599
+pela operadora do
+
+91
+00:04:01,439 --> 00:04:05,480
+então bom vou falar sobre restrição de
+
+92
+00:04:04,599 --> 00:04:09,200
+duração
+
+93
+00:04:05,480 --> 00:04:11,599
+ah eventualmente pode ser necessário
+
+94
+00:04:09,200 --> 00:04:14,640
+estabelecer detalhes de tempo para uma
+
+95
+00:04:11,599 --> 00:04:17,000
+determinada mensagem Ah esses detalhes
+
+96
+00:04:14,640 --> 00:04:20,440
+podem ser por exemplo o tempo máximo de
+
+97
+00:04:17,000 --> 00:04:22,960
+espera até que a mensagem seja
+
+98
+00:04:20,440 --> 00:04:25,360
+disparada então quando nós precisamos
+
+99
+00:04:22,960 --> 00:04:27,400
+fazer esse tipo de coisa nós utilizamos
+
+100
+00:04:25,360 --> 00:04:30,360
+restrições de
+
+101
+00:04:27,400 --> 00:04:33,080
+duração Aqui nós temos um exemplo
+
+102
+00:04:30,360 --> 00:04:36,880
+de restrição de
+
+103
+00:04:33,080 --> 00:04:38,680
+duração aqui eu estou utilizando uma
+
+104
+00:04:36,880 --> 00:04:41,240
+mensagem
+
+105
+00:04:38,680 --> 00:04:44,080
+que ela é uma mensagem que leva em
+
+106
+00:04:41,240 --> 00:04:46,840
+consideração o tempo por isso ela não
+
+107
+00:04:44,080 --> 00:04:50,240
+está representada na horizontal e sim na
+
+108
+00:04:46,840 --> 00:04:53,199
+diagonal e ela tem uma restrição de
+
+109
+00:04:50,240 --> 00:04:57,199
+duração se passarem mais de 60 segundos
+
+110
+00:04:53,199 --> 00:05:00,479
+de espera então ela vai ser disparada
+
+111
+00:04:57,199 --> 00:05:03,080
+Não antes quer dizer o tempo mínimo para
+
+112
+00:05:00,479 --> 00:05:04,680
+que a mensagem seja seja disparada é que
+
+113
+00:05:03,080 --> 00:05:07,960
+se passe em 60
+
+114
+00:05:04,680 --> 00:05:10,840
+segundos a partir daí vai ser disparado
+
+115
+00:05:07,960 --> 00:05:13,840
+essa mensagem no caso vai ser disparado
+
+116
+00:05:10,840 --> 00:05:15,680
+eh o método para cancelar o pedido
+
+117
+00:05:13,840 --> 00:05:18,280
+porque o tempo para autorização de
+
+118
+00:05:15,680 --> 00:05:20,520
+pagamento se esgotou então isso aqui é
+
+119
+00:05:18,280 --> 00:05:22,919
+um exemplo de restrição de duração e de
+
+120
+00:05:20,520 --> 00:05:25,280
+uma mensagem que levea em consideração o
+
+121
+00:05:22,919 --> 00:05:29,120
+tempo para ser disparado e a forma como
+
+122
+00:05:25,280 --> 00:05:30,240
+ela é representada Diferentemente das ã
+
+123
+00:05:29,120 --> 00:05:32,720
+mensag
+
+124
+00:05:30,240 --> 00:05:35,759
+normais Além disso pode notar que essa é
+
+125
+00:05:32,720 --> 00:05:39,039
+uma mensagem destrutora uma vez que ela
+
+126
+00:05:35,759 --> 00:05:41,600
+eliminou essa lifeline da classe pedido
+
+127
+00:05:39,039 --> 00:05:46,560
+como nós podemos perceber por esse X no
+
+128
+00:05:41,600 --> 00:05:48,199
+final da linha de vida dessa
+
+129
+00:05:46,560 --> 00:05:51,840
+lifeline
+
+130
+00:05:48,199 --> 00:05:54,520
+bom nós temos também a observação de
+
+131
+00:05:51,840 --> 00:05:58,319
+duração a observação de duração
+
+132
+00:05:54,520 --> 00:06:01,280
+estabelece o tempo válido para que uma
+
+133
+00:05:58,319 --> 00:06:04,000
+mensagem possa ser executada basicamente
+
+134
+00:06:01,280 --> 00:06:05,919
+ela estabelece uma janela de tempo
+
+135
+00:06:04,000 --> 00:06:08,960
+durante a qual a mensagem pode ser
+
+136
+00:06:05,919 --> 00:06:11,919
+executada depois de passado esse tempo
+
+137
+00:06:08,960 --> 00:06:14,080
+ela não pode mais ser executada então
+
+138
+00:06:11,919 --> 00:06:16,800
+aqui nós continuamos complementando o
+
+139
+00:06:14,080 --> 00:06:19,479
+exemplo de autorização de compra onde
+
+140
+00:06:16,800 --> 00:06:22,440
+nós temos uma observação de duração
+
+141
+00:06:19,479 --> 00:06:24,720
+sobre o foco de controle da operadora de
+
+142
+00:06:22,440 --> 00:06:27,599
+cartão então foi disparada uma mensagem
+
+143
+00:06:24,720 --> 00:06:30,440
+assíncrona autorizar pagamento e essa
+
+144
+00:06:27,599 --> 00:06:33,280
+mensagem assíncrona ela tem 60 segundos
+
+145
+00:06:30,440 --> 00:06:35,840
+para ser respondida Ou seja a operadora
+
+146
+00:06:33,280 --> 00:06:37,919
+do cartão tem 60 segundos para autorizar
+
+147
+00:06:35,840 --> 00:06:40,840
+o pagamento então a a observação de
+
+148
+00:06:37,919 --> 00:06:43,919
+duração é representado como
+
+149
+00:06:40,840 --> 00:06:46,360
+uma restrição uma restrição representada
+
+150
+00:06:43,919 --> 00:06:50,599
+entre colchetes aqui eu estou dizendo
+
+151
+00:06:46,360 --> 00:06:54,440
+que o tempo para execução desse desse
+
+152
+00:06:50,599 --> 00:06:57,039
+método é de menos de 60 segundos e tem
+
+153
+00:06:54,440 --> 00:06:58,520
+eh uma seta dupla sobre o foco de
+
+154
+00:06:57,039 --> 00:07:03,759
+controle
+
+155
+00:06:58,520 --> 00:07:05,639
+eh que surge após a solicitação do
+
+156
+00:07:03,759 --> 00:07:08,520
+método de autorizar pagamento então isso
+
+157
+00:07:05,639 --> 00:07:09,639
+aqui representa um tempo um tempo que
+
+158
+00:07:08,520 --> 00:07:12,360
+precisa ser
+
+159
+00:07:09,639 --> 00:07:15,960
+observado para que a mensagem possa ser
+
+160
+00:07:12,360 --> 00:07:18,759
+disparada se ela for executada Se houver
+
+161
+00:07:15,960 --> 00:07:21,120
+uma resposta em menos de 60 segundos
+
+162
+00:07:18,759 --> 00:07:23,720
+então o fluxo continua normal o
+
+163
+00:07:21,120 --> 00:07:26,360
+pagamento autorizado e a controladora
+
+164
+00:07:23,720 --> 00:07:29,639
+pede para visão avisar ao cliente que a
+
+165
+00:07:26,360 --> 00:07:31,599
+compra foi autorizada caso contrário vai
+
+166
+00:07:29,639 --> 00:07:34,360
+ser disparada uma mensagem para cancelar
+
+167
+00:07:31,599 --> 00:07:37,720
+o pedido uma vez que se passaram mais de
+
+168
+00:07:34,360 --> 00:07:37,720
+60 segundos de
+
+169
+00:07:38,400 --> 00:07:44,479
+espera bom ah existe também mensagens
+
+170
+00:07:41,960 --> 00:07:47,520
+perdidas e mensagens encontradas uma
+
+171
+00:07:44,479 --> 00:07:51,639
+mensagem perdida ela identifica uma
+
+172
+00:07:47,520 --> 00:07:54,360
+mensagem que foi enviada mas não houve
+
+173
+00:07:51,639 --> 00:07:57,720
+confirmação de recebimento então isso
+
+174
+00:07:54,360 --> 00:08:01,440
+pode significar que a mensagem ela não
+
+175
+00:07:57,720 --> 00:08:04,680
+chegou ao seu destino ou que o destino
+
+176
+00:08:01,440 --> 00:08:08,639
+não está representado no
+
+177
+00:08:04,680 --> 00:08:12,080
+diagrama e a mensagem encontrada ela
+
+178
+00:08:08,639 --> 00:08:15,199
+identifica o recebimento de uma mensagem
+
+179
+00:08:12,080 --> 00:08:18,159
+enviada por um elemento que não é
+
+180
+00:08:15,199 --> 00:08:19,879
+conhecido ou que não faz parte do
+
+181
+00:08:18,159 --> 00:08:22,800
+diagrama
+
+182
+00:08:19,879 --> 00:08:24,240
+ã também eventualmente ela pode
+
+183
+00:08:22,800 --> 00:08:28,440
+representar o recebimento de uma
+
+184
+00:08:24,240 --> 00:08:30,759
+mensagem que foi dada anteriormente como
+
+185
+00:08:28,440 --> 00:08:32,320
+perdido então Aqui nós temos o exemplo
+
+186
+00:08:30,759 --> 00:08:34,479
+de mensagens perdidas e mensagens
+
+187
+00:08:32,320 --> 00:08:36,039
+encontradas eu tenho uma lifeline da
+
+188
+00:08:34,479 --> 00:08:38,399
+classe transmissora e uma lifeline da
+
+189
+00:08:36,039 --> 00:08:40,959
+classe receptora Aqui nós temos um
+
+190
+00:08:38,399 --> 00:08:44,800
+exemplo de mensagem perdida eh o
+
+191
+00:08:40,959 --> 00:08:48,000
+transmissor ele envia uma mensagem e
+
+192
+00:08:44,800 --> 00:08:51,760
+essa mensagem atinge um círculo
+
+193
+00:08:48,000 --> 00:08:54,120
+ã Preto um círculo preenchido não atinge
+
+194
+00:08:51,760 --> 00:08:56,720
+o receptor Isso significa que a mensagem
+
+195
+00:08:54,120 --> 00:08:59,160
+foi perdida e Aqui nós temos uma
+
+196
+00:08:56,720 --> 00:09:01,560
+mensagem encontrada uma mensagem parte
+
+197
+00:08:59,160 --> 00:09:05,560
+de um no círculo preto e atinge a linha
+
+198
+00:09:01,560 --> 00:09:07,160
+de vida da lifeline transmissor is
+
+199
+00:09:05,560 --> 00:09:09,560
+significa que essa é uma mensagem
+
+200
+00:09:07,160 --> 00:09:11,360
+encontrada então uma mensagem que foi
+
+201
+00:09:09,560 --> 00:09:14,880
+julgada perdida que talvez não tivesse
+
+202
+00:09:11,360 --> 00:09:18,079
+sido recebido talvez tenha sido recebida
+
+203
+00:09:14,880 --> 00:09:20,519
+então H apesar de demorar um tempo maior
+
+204
+00:09:18,079 --> 00:09:23,440
+do que esperado há uma mensagem de
+
+205
+00:09:20,519 --> 00:09:26,120
+resposta então isso aqui são exemplos de
+
+206
+00:09:23,440 --> 00:09:28,519
+mensagens perdidas e mensagens
+
+207
+00:09:26,120 --> 00:09:30,000
+encontradas ainda vou falar sobre
+
+208
+00:09:28,519 --> 00:09:32,920
+corregi
+
+209
+00:09:30,000 --> 00:09:35,760
+a corre região é uma alternativa para a
+
+210
+00:09:32,920 --> 00:09:37,600
+representação de paralelismo nós
+
+211
+00:09:35,760 --> 00:09:40,959
+apresentamos exemplos de paralelismo no
+
+212
+00:09:37,600 --> 00:09:43,120
+V no vídeo anterior no no momento em que
+
+213
+00:09:40,959 --> 00:09:45,360
+nós explicamos fragmentos combinados do
+
+214
+00:09:43,120 --> 00:09:47,360
+tipo par mas nós também podemos
+
+215
+00:09:45,360 --> 00:09:50,880
+representar paralelismo por meio de cor
+
+216
+00:09:47,360 --> 00:09:53,399
+regiões embora na minha opinião
+
+217
+00:09:50,880 --> 00:09:54,800
+ah seja uma forma mais pobre de
+
+218
+00:09:53,399 --> 00:09:57,480
+representar
+
+219
+00:09:54,800 --> 00:09:59,680
+paralelismo basicamente uma corregi
+
+220
+00:09:57,480 --> 00:10:02,160
+especifica uma situação em que está
+
+221
+00:09:59,680 --> 00:10:04,760
+ocorrendo paralelismo e a ordem de
+
+222
+00:10:02,160 --> 00:10:08,600
+execução das mensagens não é determinada
+
+223
+00:10:04,760 --> 00:10:11,600
+ou não é importante então Aqui nós temos
+
+224
+00:10:08,600 --> 00:10:13,560
+o mesmo exemplo ou ainda um exemplo
+
+225
+00:10:11,600 --> 00:10:15,519
+semelhante ao que nós utilizamos no
+
+226
+00:10:13,560 --> 00:10:17,120
+vídeo anterior para representar
+
+227
+00:10:15,519 --> 00:10:19,040
+paralelismo só que antes nós
+
+228
+00:10:17,120 --> 00:10:21,120
+utilizávamos fragmentos combinados do
+
+229
+00:10:19,040 --> 00:10:23,560
+tipo par aqui nós estamos utilizando uma
+
+230
+00:10:21,120 --> 00:10:25,680
+corregi uma corregi é identificada por
+
+231
+00:10:23,560 --> 00:10:28,160
+esses colchetes
+
+232
+00:10:25,680 --> 00:10:30,519
+horizontais certo então aqui nós estamos
+
+233
+00:10:28,160 --> 00:10:32,720
+identificando a corregi que ocorre sobre
+
+234
+00:10:30,519 --> 00:10:34,760
+o controle de sobre a a lifeline
+
+235
+00:10:32,720 --> 00:10:38,000
+controle de pesquisa então aqui eu tenho
+
+236
+00:10:34,760 --> 00:10:40,399
+uma lifeline da da do ator usuário uma
+
+237
+00:10:38,000 --> 00:10:42,760
+lifeline de uma classe bounder chamada
+
+238
+00:10:40,399 --> 00:10:44,320
+visão pesquisa uma lifeline de uma
+
+239
+00:10:42,760 --> 00:10:46,639
+classe de controle chamada controle
+
+240
+00:10:44,320 --> 00:10:49,040
+pesquisa e duas lifelines de classe de
+
+241
+00:10:46,639 --> 00:10:51,440
+entidade chamada chamadas informação e
+
+242
+00:10:49,040 --> 00:10:54,000
+oferta então isso representa uma
+
+243
+00:10:51,440 --> 00:10:55,000
+situação de pesquisa por meio de
+
+244
+00:10:54,000 --> 00:10:58,800
+navegador
+
+245
+00:10:55,000 --> 00:11:02,160
+web onde o usuário solicita a uma
+
+246
+00:10:58,800 --> 00:11:05,480
+pesquisa sua informação e a controladora
+
+247
+00:11:02,160 --> 00:11:08,519
+em resposta ela ao mesmo tempo que
+
+248
+00:11:05,480 --> 00:11:11,279
+pesquisa as informações solicitadas ela
+
+249
+00:11:08,519 --> 00:11:14,399
+também pesquisa por ofertas associadas
+
+250
+00:11:11,279 --> 00:11:17,639
+ao tema e ela vai retornar tanto a às
+
+251
+00:11:14,399 --> 00:11:20,399
+informações retornadas como as ofertas
+
+252
+00:11:17,639 --> 00:11:22,839
+descobertas então como isso ocorre em
+
+253
+00:11:20,399 --> 00:11:25,399
+paralelo nós podemos representar isso
+
+254
+00:11:22,839 --> 00:11:26,959
+por meio de uma corre
+
+255
+00:11:25,399 --> 00:11:29,920
+região
+
+256
+00:11:26,959 --> 00:11:32,320
+lembrando Voltando a falar Eu considero
+
+257
+00:11:29,920 --> 00:11:34,320
+o uso de fragmentos cados do tipo par
+
+258
+00:11:32,320 --> 00:11:37,279
+mais úteis do que utilizar cor regiões
+
+259
+00:11:34,320 --> 00:11:39,839
+mas a corregi é uma alternativa talvez
+
+260
+00:11:37,279 --> 00:11:42,360
+em situações em que o espaço é
+
+261
+00:11:39,839 --> 00:11:44,959
+importante o fragmento combinado utiliza
+
+262
+00:11:42,360 --> 00:11:47,519
+ocupa mais espaço talvez em situações
+
+263
+00:11:44,959 --> 00:11:50,160
+mais simples possa utilizar cor regiões
+
+264
+00:11:47,519 --> 00:11:51,399
+ao invés de fragmentos combinados existe
+
+265
+00:11:50,160 --> 00:11:55,279
+essa
+
+266
+00:11:51,399 --> 00:11:58,279
+alternativa e nós temos as iterações as
+
+267
+00:11:55,279 --> 00:12:01,399
+iterações elas representam uma situação
+
+268
+00:11:58,279 --> 00:12:03,839
+em que uma menagem pode ser executada
+
+269
+00:12:01,399 --> 00:12:07,800
+pode ser enviada muitas vezes então elas
+
+270
+00:12:03,839 --> 00:12:09,279
+são semelhantes a laços ah laços também
+
+271
+00:12:07,800 --> 00:12:11,240
+podem ser representados por meio de
+
+272
+00:12:09,279 --> 00:12:13,680
+fragmentos combinados do tipo loop Como
+
+273
+00:12:11,240 --> 00:12:16,000
+já foi ensinado no vídeo anterior mas
+
+274
+00:12:13,680 --> 00:12:17,959
+existe a opção de iterações as
+
+275
+00:12:16,000 --> 00:12:20,519
+interações elas são representadas por um
+
+276
+00:12:17,959 --> 00:12:24,000
+asterisco que é colocado na frente da
+
+277
+00:12:20,519 --> 00:12:25,920
+mensagem e na maioria das vezes elas são
+
+278
+00:12:24,000 --> 00:12:27,880
+apoiadas por condições de guarda
+
+279
+00:12:25,920 --> 00:12:30,440
+condições de guarda como também já foi
+
+280
+00:12:27,880 --> 00:12:32,560
+ensinado anteriormente é um texto entre
+
+281
+00:12:30,440 --> 00:12:34,360
+colchetes que estabelece uma condição
+
+282
+00:12:32,560 --> 00:12:37,560
+Nessa situação a condição para que a
+
+283
+00:12:34,360 --> 00:12:40,920
+interação ocorra então aqui de
+
+284
+00:12:37,560 --> 00:12:43,839
+novo nós tomamos um exemplo semelhante a
+
+285
+00:12:40,920 --> 00:12:46,160
+já explicado ah na aula anterior para
+
+286
+00:12:43,839 --> 00:12:48,120
+representar laços por meio de fragmentos
+
+287
+00:12:46,160 --> 00:12:50,120
+combinados tipo loop dessa vez
+
+288
+00:12:48,120 --> 00:12:54,079
+utilizando iterações
+
+289
+00:12:50,120 --> 00:12:57,240
+então nós temos um processo em que pode
+
+290
+00:12:54,079 --> 00:12:59,760
+ser feita uma atualização de um
+
+291
+00:12:57,240 --> 00:13:01,880
+determinado conjunto de produtos então
+
+292
+00:12:59,760 --> 00:13:04,680
+nós temos uma lifeline da do ator
+
+293
+00:13:01,880 --> 00:13:06,560
+funcionário uma lifeline de uma classe
+
+294
+00:13:04,680 --> 00:13:09,320
+de Fronteira chamada visão autorização
+
+295
+00:13:06,560 --> 00:13:12,440
+produtos representa essencialmente a
+
+296
+00:13:09,320 --> 00:13:15,600
+interface entre o funcionário e o resto
+
+297
+00:13:12,440 --> 00:13:17,320
+do sistema uma lifeline de uma classe de
+
+298
+00:13:15,600 --> 00:13:19,199
+controle chamado controle autorização
+
+299
+00:13:17,320 --> 00:13:22,360
+produtos e uma live de uma classe de
+
+300
+00:13:19,199 --> 00:13:25,440
+entidade chamada produto eu sei que os
+
+301
+00:13:22,360 --> 00:13:28,000
+tipos de de de classe por meio dos
+
+302
+00:13:25,440 --> 00:13:30,320
+estereótipos aplicados a cada lifeline
+
+303
+00:13:28,000 --> 00:13:32,360
+Este é um estereótipo de Fronteira ou
+
+304
+00:13:30,320 --> 00:13:33,839
+boundary Este é o estereótipo de
+
+305
+00:13:32,360 --> 00:13:36,480
+controle ou control e este é o
+
+306
+00:13:33,839 --> 00:13:38,639
+estereótipo de entidade ou entity
+
+307
+00:13:36,480 --> 00:13:41,199
+Lembrando que um estereótipo de
+
+308
+00:13:38,639 --> 00:13:45,279
+Fronteira representa classes que
+
+309
+00:13:41,199 --> 00:13:46,600
+intermediam as interações dos atores com
+
+310
+00:13:45,279 --> 00:13:49,440
+o resto do sistema
+
+311
+00:13:46,600 --> 00:13:50,800
+ah classes do tipo control são classes
+
+312
+00:13:49,440 --> 00:13:53,199
+que interpretam os eventos que ocorrem
+
+313
+00:13:50,800 --> 00:13:56,399
+sobre a visão e se achar necessário
+
+314
+00:13:53,199 --> 00:13:57,240
+solicit a execução de métodos por classe
+
+315
+00:13:56,399 --> 00:14:00,639
+de
+
+316
+00:13:57,240 --> 00:14:04,279
+entidade entre outras funções e classe
+
+317
+00:14:00,639 --> 00:14:05,880
+entidade são classes que estão H ligadas
+
+318
+00:14:04,279 --> 00:14:08,120
+diretamente ao domínio do problema
+
+319
+00:14:05,880 --> 00:14:09,839
+contém a lógica do negócio vão ter
+
+320
+00:14:08,120 --> 00:14:13,040
+muitos objetos e eles provavelmente
+
+321
+00:14:09,839 --> 00:14:15,279
+serão persistentes Então nesse processo
+
+322
+00:14:13,040 --> 00:14:17,160
+o funcionário ele informa percentual de
+
+323
+00:14:15,279 --> 00:14:19,959
+aumento esse evento é representado por
+
+324
+00:14:17,160 --> 00:14:22,440
+uma mensagem que é recebida pela
+
+325
+00:14:19,959 --> 00:14:23,880
+lifeline divisão ela Repassa o
+
+326
+00:14:22,440 --> 00:14:26,639
+percentual de aumento para a
+
+327
+00:14:23,880 --> 00:14:30,120
+controladora a controladora então inicia
+
+328
+00:14:26,639 --> 00:14:34,600
+um laço ela vai disparar o m atualizar
+
+329
+00:14:30,120 --> 00:14:36,600
+valor do produto para cada produto e
+
+330
+00:14:34,600 --> 00:14:39,079
+Aqui nós temos um asterisco significa
+
+331
+00:14:36,600 --> 00:14:41,839
+então que essa situação vai se repetir
+
+332
+00:14:39,079 --> 00:14:44,199
+muitas vezes enquanto houverem produtos
+
+333
+00:14:41,839 --> 00:14:45,720
+a serem a terem seu valor atualizado
+
+334
+00:14:44,199 --> 00:14:48,040
+como demonstra a condição de guarda que
+
+335
+00:14:45,720 --> 00:14:51,320
+é esse texto entre
+
+336
+00:14:48,040 --> 00:14:54,839
+colches nós temos também o conceito de
+
+337
+00:14:51,320 --> 00:14:57,600
+portas Como já foi visto nos vídeos
+
+338
+00:14:54,839 --> 00:15:00,000
+sobre diagramas de classes uma porta ela
+
+339
+00:14:57,600 --> 00:15:02,160
+é um ponto de comunicação entre os
+
+340
+00:15:00,000 --> 00:15:04,519
+elementos internos de uma classe e o
+
+341
+00:15:02,160 --> 00:15:04,519
+ambiente
+
+342
+00:15:06,759 --> 00:15:16,040
+externo então Aqui nós temos um exemplo
+
+343
+00:15:10,959 --> 00:15:18,199
+de de portas utilizando classes eh a
+
+344
+00:15:16,040 --> 00:15:20,199
+classe teclado placa mãe e monitor Então
+
+345
+00:15:18,199 --> 00:15:23,120
+essas portas são esses quadradinhos que
+
+346
+00:15:20,199 --> 00:15:27,399
+representam os pontos de interface entre
+
+347
+00:15:23,120 --> 00:15:30,920
+a placa mãe e a e a classe teclado ou a
+
+348
+00:15:27,399 --> 00:15:32,759
+classe monitor bom então eu posso
+
+349
+00:15:30,920 --> 00:15:35,240
+representar portas também por meio de
+
+350
+00:15:32,759 --> 00:15:38,560
+lifelines dessa forma vai existir uma
+
+351
+00:15:35,240 --> 00:15:42,000
+linha de vida para cada porta Aqui nós
+
+352
+00:15:38,560 --> 00:15:44,959
+temos o exemplo de lifelines para as
+
+353
+00:15:42,000 --> 00:15:47,440
+portas de cada uma daquelas classes onde
+
+354
+00:15:44,959 --> 00:15:49,959
+eu tenho uma lifeline representando a
+
+355
+00:15:47,440 --> 00:15:51,560
+porta da classe teclado duas lifelines
+
+356
+00:15:49,959 --> 00:15:53,680
+Para representar as portas da placa mãe
+
+357
+00:15:51,560 --> 00:15:55,639
+e uma lifeline para representar a porta
+
+358
+00:15:53,680 --> 00:15:59,000
+da
+
+359
+00:15:55,639 --> 00:16:00,759
+da da classe monitor além de lifelines
+
+360
+00:15:59,000 --> 00:16:02,800
+para as próprias classes para as
+
+361
+00:16:00,759 --> 00:16:05,279
+instâncias das próprias ele disparam uma
+
+362
+00:16:02,800 --> 00:16:08,560
+mensagem contendo fluxo teclado em uma
+
+363
+00:16:05,279 --> 00:16:10,839
+porta a porta Repassa para a Instância
+
+364
+00:16:08,560 --> 00:16:13,519
+da classe placa mãe e a placa mãe
+
+365
+00:16:10,839 --> 00:16:16,319
+resposta solicita a para sua porta de
+
+366
+00:16:13,519 --> 00:16:18,759
+comunicação com a com a classe monitor
+
+367
+00:16:16,319 --> 00:16:24,480
+que dispara uma mensagem solicitando que
+
+368
+00:16:18,759 --> 00:16:27,600
+a placa ã que é o monitor Apresente o o
+
+369
+00:16:24,480 --> 00:16:29,639
+resultado do do processamento feito pela
+
+370
+00:16:27,600 --> 00:16:31,600
+placa mãe
+
+371
+00:16:29,639 --> 00:16:35,160
+e nós temos também a invariante de
+
+372
+00:16:31,600 --> 00:16:37,160
+estado que ela representa uma restrição
+
+373
+00:16:35,160 --> 00:16:40,319
+que é aplicada aos participantes da
+
+374
+00:16:37,160 --> 00:16:43,240
+interação ela estabelece uma condição
+
+375
+00:16:40,319 --> 00:16:46,040
+para que o comportamento seja ah
+
+376
+00:16:43,240 --> 00:16:48,920
+executado e essa condição ela precisa
+
+377
+00:16:46,040 --> 00:16:50,639
+ser avaliada em tempo de execução então
+
+378
+00:16:48,920 --> 00:16:53,399
+Aqui nós temos um exemplo de parentese
+
+379
+00:16:50,639 --> 00:16:56,360
+estado onde eu tenho um processo de
+
+380
+00:16:53,399 --> 00:16:58,319
+gerar pedito onde eu tenho uma lifeline
+
+381
+00:16:56,360 --> 00:16:59,920
+da classe de uma classe controladora e
+
+382
+00:16:58,319 --> 00:17:02,040
+uma lifeline de uma classe de entidade
+
+383
+00:16:59,920 --> 00:17:04,400
+chamada produto eu tenho fragmento
+
+384
+00:17:02,040 --> 00:17:06,120
+combinado tipo loop que estabelece que
+
+385
+00:17:04,400 --> 00:17:08,079
+de acordo com a condição de guarda para
+
+386
+00:17:06,120 --> 00:17:10,240
+cada produto deve-se consultar a sua
+
+387
+00:17:08,079 --> 00:17:12,039
+quantidade se dispara aqui o método
+
+388
+00:17:10,240 --> 00:17:13,919
+consultar a quantidade e aqui eu tenho
+
+389
+00:17:12,039 --> 00:17:16,679
+fragmento combinado tipo opt que
+
+390
+00:17:13,919 --> 00:17:18,640
+representa uma opção né onde através de
+
+391
+00:17:16,679 --> 00:17:21,000
+uma condição de guarda se estabelece que
+
+392
+00:17:18,640 --> 00:17:25,240
+se a quantidade estiver abaixo do mínimo
+
+393
+00:17:21,000 --> 00:17:28,039
+então deve-se gerar um novo pedido e se
+
+394
+00:17:25,240 --> 00:17:30,640
+é a quantidade abaixo do mínimo é
+
+395
+00:17:28,039 --> 00:17:33,320
+representado por uma invariante de
+
+396
+00:17:30,640 --> 00:17:37,080
+Estado então se a quantidade de produto
+
+397
+00:17:33,320 --> 00:17:39,960
+for menor que 10 Então esse Ah deve se
+
+398
+00:17:37,080 --> 00:17:42,679
+gerar um pedido para aquele produto aqui
+
+399
+00:17:39,960 --> 00:17:44,600
+eu tenho um fragmento combinado tipo opt
+
+400
+00:17:42,679 --> 00:17:46,919
+estabelece que se for o primeiro item do
+
+401
+00:17:44,600 --> 00:17:50,039
+pedido então vai se gerar um novo pedido
+
+402
+00:17:46,919 --> 00:17:53,559
+aqui uma mensagem Construtora Caso
+
+403
+00:17:50,039 --> 00:17:56,520
+contrário vai se vai se adicionar o item
+
+404
+00:17:53,559 --> 00:17:58,480
+ao pedido vai se registrar um item novo
+
+405
+00:17:56,520 --> 00:18:00,039
+para aquele para aquele pedido um pedido
+
+406
+00:17:58,480 --> 00:18:02,880
+pode tem muitos itens isso aqui também é
+
+407
+00:18:00,039 --> 00:18:06,120
+uma uma uma classe Construtora Então
+
+408
+00:18:02,880 --> 00:18:08,840
+sempre que um produto estiver abaixo do
+
+409
+00:18:06,120 --> 00:18:12,320
+do mínimo vai se gerar um item pedido se
+
+410
+00:18:08,840 --> 00:18:16,840
+for o primeiro item vai se gerar um uma
+
+411
+00:18:12,320 --> 00:18:19,640
+lifeline da classe pedido também e é
+
+412
+00:18:16,840 --> 00:18:22,039
+isso nós terminamos esse tópico eu
+
+413
+00:18:19,640 --> 00:18:26,200
+espero que vocês tenham gostado da aula
+
+414
+00:18:22,039 --> 00:18:30,039
+se a aula foi for útil eu eh peço que
+
+415
+00:18:26,200 --> 00:18:33,760
+vocês curtem compartilhem
+
+416
+00:18:30,039 --> 00:18:36,039
+eh esse conteúdo se inscreva no canal e
+
+417
+00:18:33,760 --> 00:18:38,320
+nós nos vemos na próxima aula obrigado
+
+418
+00:18:36,039 --> 00:18:38,320
+pela
+
+419
+00:18:40,960 --> 00:18:43,960
+atenção
+

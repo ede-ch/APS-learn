@@ -1,0 +1,1016 @@
+1
+00:00:05,760 --> 00:00:08,240
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:07,000 --> 00:00:09,120
+Engenharia de Software com ênfase em
+
+3
+00:00:08,240 --> 00:00:10,800
+UML.
+
+4
+00:00:09,120 --> 00:00:12,360
+Eu sou o professor Juliano Guedes e eu
+
+5
+00:00:10,800 --> 00:00:13,560
+já atuo na área de modelagem de software
+
+6
+00:00:12,360 --> 00:00:15,160
+há vários anos.
+
+7
+00:00:13,560 --> 00:00:16,680
+Eu tenho quatro livros publicados sobre
+
+8
+00:00:15,160 --> 00:00:18,360
+o assunto e eu já ministrei diversas
+
+9
+00:00:16,680 --> 00:00:19,760
+palestras e cursos técnicos sobre
+
+10
+00:00:18,360 --> 00:00:21,080
+modelagem de software utilizando a
+
+11
+00:00:19,760 --> 00:00:23,120
+linguagem UML.
+
+12
+00:00:21,080 --> 00:00:25,360
+Na aula de hoje, eu vou dar continuidade
+
+13
+00:00:23,120 --> 00:00:28,160
+ao tema sobre o diagrama de atividades,
+
+14
+00:00:25,360 --> 00:00:29,840
+dessa vez e vou enfocando
+
+15
+00:00:28,160 --> 00:00:32,439
+alguns tipos
+
+16
+00:00:29,840 --> 00:00:34,960
+avançados de nós de objetos e outros
+
+17
+00:00:32,439 --> 00:00:37,560
+recursos que o diagrama de atividades
+
+18
+00:00:34,960 --> 00:00:40,080
+ah, oferece. Então, vamos iniciar nosso
+
+19
+00:00:37,560 --> 00:00:40,080
+conteúdo.
+
+20
+00:00:41,360 --> 00:00:46,040
+Então, essa é a quarta aula sobre o
+
+21
+00:00:43,040 --> 00:00:46,040
+diagrama de atividades.
+
+22
+00:00:47,320 --> 00:00:50,920
+Eu gosto sempre de fazer uma pequena
+
+23
+00:00:48,440 --> 00:00:52,600
+propaganda. Eu já publiquei quatro
+
+24
+00:00:50,920 --> 00:00:55,240
+livros sobre o assunto. O meu primeiro
+
+25
+00:00:52,600 --> 00:00:57,360
+livro foi UML uma abordagem prática, que
+
+26
+00:00:55,240 --> 00:01:00,000
+na época tratava da UML 1.5, mas já
+
+27
+00:00:57,360 --> 00:01:01,760
+abordava a UML 2 no final do livro.
+
+28
+00:01:00,000 --> 00:01:03,040
+Depois eu lancei o UML 2 guia de
+
+29
+00:01:01,760 --> 00:01:05,360
+consulta rápida,
+
+30
+00:01:03,040 --> 00:01:07,640
+que era exclusivo sobre a UML 2.
+
+31
+00:01:05,360 --> 00:01:09,320
+Depois eu lancei o UML 2 guia prático,
+
+32
+00:01:07,640 --> 00:01:11,120
+poucos anos depois.
+
+33
+00:01:09,320 --> 00:01:13,240
+E finalmente,
+
+34
+00:01:11,120 --> 00:01:15,800
+eu lancei o meu livro mais completo, que
+
+35
+00:01:13,240 --> 00:01:16,800
+é o UML 2 uma abordagem prática,
+
+36
+00:01:15,800 --> 00:01:20,240
+que
+
+37
+00:01:16,800 --> 00:01:20,240
+se encontra a terceira edição.
+
+38
+00:01:20,880 --> 00:01:24,800
+Ah, eu vou falar um pouquinho sobre
+
+39
+00:01:22,600 --> 00:01:25,920
+alguns tipos especiais de nós de objeto,
+
+40
+00:01:24,800 --> 00:01:27,920
+como eu falei.
+
+41
+00:01:25,920 --> 00:01:29,160
+O primeiro deles é o nó de buffer
+
+42
+00:01:27,920 --> 00:01:31,320
+central.
+
+43
+00:01:29,160 --> 00:01:33,720
+O nó de buffer central, como o nome já
+
+44
+00:01:31,320 --> 00:01:36,200
+diz, representa um buffer em memória
+
+45
+00:01:33,720 --> 00:01:38,000
+que armazena informações.
+
+46
+00:01:36,200 --> 00:01:40,400
+Então,
+
+47
+00:01:38,000 --> 00:01:43,280
+ele gerencia fluxos de múltiplas fontes
+
+48
+00:01:40,400 --> 00:01:44,920
+e múltiplos destinos.
+
+49
+00:01:43,280 --> 00:01:46,240
+Como eu falei, ele age como um buffer de
+
+50
+00:01:44,920 --> 00:01:49,120
+memória,
+
+51
+00:01:46,240 --> 00:01:52,640
+então ele pode receber, ah, fluxos de
+
+52
+00:01:49,120 --> 00:01:53,760
+objetos de entrada e fluxos de objetos
+
+53
+00:01:52,640 --> 00:01:56,280
+de saída,
+
+54
+00:01:53,760 --> 00:01:59,080
+diversos desses fluxos.
+
+55
+00:01:56,280 --> 00:02:02,360
+Ele não se conecta a nós de ação,
+
+56
+00:01:59,080 --> 00:02:03,640
+somente a nós de objeto.
+
+57
+00:02:02,360 --> 00:02:06,520
+E
+
+58
+00:02:03,640 --> 00:02:09,800
+sempre que um objeto é transmitido a
+
+59
+00:02:06,520 --> 00:02:12,000
+partir do nó de do nó de buffer central,
+
+60
+00:02:09,800 --> 00:02:14,320
+ele
+
+61
+00:02:12,000 --> 00:02:17,240
+ele é retirado do nó de buffer central,
+
+62
+00:02:14,320 --> 00:02:18,640
+ele não permanece no nó.
+
+63
+00:02:17,240 --> 00:02:20,520
+Então, aqui nós temos o exemplo de nó de
+
+64
+00:02:18,640 --> 00:02:23,280
+buffer central.
+
+65
+00:02:20,520 --> 00:02:25,640
+Ele é representado por um retângulo
+
+66
+00:02:23,280 --> 00:02:27,280
+contendo o estereótipo central buffer.
+
+67
+00:02:25,640 --> 00:02:29,880
+Como já foi ensinado em outras aulas, um
+
+68
+00:02:27,280 --> 00:02:31,960
+estereótipo, ele serve para atribuir
+
+69
+00:02:29,880 --> 00:02:34,040
+características especiais a um
+
+70
+00:02:31,960 --> 00:02:37,080
+determinado componente.
+
+71
+00:02:34,040 --> 00:02:39,960
+Então, vocês podem notar que ele tem o
+
+72
+00:02:37,080 --> 00:02:41,280
+formato de um nó de objeto
+
+73
+00:02:39,960 --> 00:02:43,120
+tradicional,
+
+74
+00:02:41,280 --> 00:02:45,480
+mas ele tem esse estereótipo de texto,
+
+75
+00:02:43,120 --> 00:02:47,640
+significando que ele se comporta como um
+
+76
+00:02:45,480 --> 00:02:50,680
+nó de buffer central.
+
+77
+00:02:47,640 --> 00:02:52,800
+Então, aqui eu peguei o exemplo do
+
+78
+00:02:50,680 --> 00:02:54,360
+da aula passada, onde se construíam e
+
+79
+00:02:52,800 --> 00:02:56,000
+instalavam vários componentes e
+
+80
+00:02:54,360 --> 00:02:59,160
+acrescentei um
+
+81
+00:02:56,000 --> 00:03:00,960
+um nó de buffer central nesse fluxo.
+
+82
+00:02:59,160 --> 00:03:04,640
+Então, nós temos a ação construir
+
+83
+00:03:00,960 --> 00:03:06,920
+componente que gera como saída um
+
+84
+00:03:04,640 --> 00:03:08,440
+alfinete, ou seja, um nó de objeto da
+
+85
+00:03:06,920 --> 00:03:09,440
+classe componente.
+
+86
+00:03:08,440 --> 00:03:12,000
+Ele é
+
+87
+00:03:09,440 --> 00:03:13,560
+armazenado no
+
+88
+00:03:12,000 --> 00:03:15,240
+nó de buffer central componentes
+
+89
+00:03:13,560 --> 00:03:17,800
+disponíveis.
+
+90
+00:03:15,240 --> 00:03:19,360
+E eventualmente, esses componentes
+
+91
+00:03:17,800 --> 00:03:22,560
+disponíveis vão sendo vão sendo
+
+92
+00:03:19,360 --> 00:03:24,960
+retirados e transmitidos para a ação
+
+93
+00:03:22,560 --> 00:03:27,240
+instalar componente, que recebe cada
+
+94
+00:03:24,960 --> 00:03:28,520
+componente disponível em um alfinete de
+
+95
+00:03:27,240 --> 00:03:30,960
+entrada
+
+96
+00:03:28,520 --> 00:03:33,000
+da classe componente. O alfinete, como
+
+97
+00:03:30,960 --> 00:03:35,560
+já foi falado, é um nó de objeto que
+
+98
+00:03:33,000 --> 00:03:38,440
+representa a entrada para uma ação ou a
+
+99
+00:03:35,560 --> 00:03:38,440
+saída de uma ação.
+
+100
+00:03:39,320 --> 00:03:41,800
+E nós temos o nó de repositório de
+
+101
+00:03:40,880 --> 00:03:44,600
+dados,
+
+102
+00:03:41,800 --> 00:03:46,040
+que é uma variação do nó de buffer
+
+103
+00:03:44,600 --> 00:03:49,480
+central.
+
+104
+00:03:46,040 --> 00:03:52,040
+Ele possui o estereótipo data store,
+
+105
+00:03:49,480 --> 00:03:55,400
+quer dizer, armazenamento de dados.
+
+106
+00:03:52,040 --> 00:03:57,560
+E ele armazena dados ou objetos
+
+107
+00:03:55,400 --> 00:03:59,000
+permanentemente, diferente do nó de
+
+108
+00:03:57,560 --> 00:04:01,640
+buffer central,
+
+109
+00:03:59,000 --> 00:04:03,120
+que os as informações são mantidas
+
+110
+00:04:01,640 --> 00:04:06,000
+temporariamente.
+
+111
+00:04:03,120 --> 00:04:08,000
+E sempre que um objeto ou dado for
+
+112
+00:04:06,000 --> 00:04:09,680
+consultado, ele é retirado do nó de
+
+113
+00:04:08,000 --> 00:04:11,080
+buffer central.
+
+114
+00:04:09,680 --> 00:04:13,400
+Ah,
+
+115
+00:04:11,080 --> 00:04:14,560
+então, diferente do nó de buffer
+
+116
+00:04:13,400 --> 00:04:16,840
+central,
+
+117
+00:04:14,560 --> 00:04:19,680
+no nó de repositório de dados, os dados
+
+118
+00:04:16,840 --> 00:04:21,799
+ou objetos que entram nesse nó,
+
+119
+00:04:19,680 --> 00:04:24,080
+eles passam a ser armazenados
+
+120
+00:04:21,799 --> 00:04:25,280
+permanentemente em disco.
+
+121
+00:04:24,080 --> 00:04:28,280
+Eventualmente, eles podem ser
+
+122
+00:04:25,280 --> 00:04:28,280
+atualizados.
+
+123
+00:04:28,400 --> 00:04:33,440
+E quando um dado ele é retirado, um
+
+124
+00:04:31,320 --> 00:04:35,640
+dado, um objeto é retirado de um nó de
+
+125
+00:04:33,440 --> 00:04:38,640
+repositório de dados, o que é
+
+126
+00:04:35,640 --> 00:04:40,000
+transmitido é uma cópia da informação
+
+127
+00:04:38,640 --> 00:04:41,760
+original.
+
+128
+00:04:40,000 --> 00:04:44,880
+Os dados
+
+129
+00:04:41,760 --> 00:04:47,440
+ou os objetos permanecem no nó de
+
+130
+00:04:44,880 --> 00:04:49,040
+repositório de dados.
+
+131
+00:04:47,440 --> 00:04:50,600
+Então, aqui nós temos o exemplo de nó de
+
+132
+00:04:49,040 --> 00:04:52,800
+repositório de dados,
+
+133
+00:04:50,600 --> 00:04:55,480
+que é um objeto
+
+134
+00:04:52,800 --> 00:04:58,040
+com o estereótipo data store.
+
+135
+00:04:55,480 --> 00:05:00,280
+Então, significa que ele se se ele se
+
+136
+00:04:58,040 --> 00:05:01,320
+comporta como um repositório de dados em
+
+137
+00:05:00,280 --> 00:05:02,880
+disco.
+
+138
+00:05:01,320 --> 00:05:05,720
+Então, aqui nós temos um repositório de
+
+139
+00:05:02,880 --> 00:05:09,080
+dados em disco, onde são armazenados os
+
+140
+00:05:05,720 --> 00:05:12,120
+objetos da classe conta.
+
+141
+00:05:09,080 --> 00:05:14,040
+Aqui nós temos uma ação
+
+142
+00:05:12,120 --> 00:05:17,520
+chamada abrir conta,
+
+143
+00:05:14,040 --> 00:05:18,920
+que gera um alfinete de saída, ou seja,
+
+144
+00:05:17,520 --> 00:05:20,560
+um nó de objeto
+
+145
+00:05:18,920 --> 00:05:23,440
+da classe conta comum.
+
+146
+00:05:20,560 --> 00:05:25,680
+Vocês podem notar pelo efeito aplicado
+
+147
+00:05:23,440 --> 00:05:27,240
+ah,
+
+148
+00:05:25,680 --> 00:05:30,520
+ao fluxo,
+
+149
+00:05:27,240 --> 00:05:33,760
+ah, esse esse objeto, ele foi criado
+
+150
+00:05:30,520 --> 00:05:35,160
+pela ação abrir conta, como resultado da
+
+151
+00:05:33,760 --> 00:05:37,880
+ação abrir conta,
+
+152
+00:05:35,160 --> 00:05:39,520
+e ele é transmitido pro nó de
+
+153
+00:05:37,880 --> 00:05:41,360
+repositório de dados
+
+154
+00:05:39,520 --> 00:05:43,880
+para ser armazenado
+
+155
+00:05:41,360 --> 00:05:45,680
+permanentemente, ou seja, de forma
+
+156
+00:05:43,880 --> 00:05:48,800
+persistente,
+
+157
+00:05:45,680 --> 00:05:48,800
+de forma física.
+
+158
+00:05:49,880 --> 00:05:55,120
+Eu vou falar também sobre um fluxo
+
+159
+00:05:53,240 --> 00:05:58,160
+um pouco mais raro do diagrama de
+
+160
+00:05:55,120 --> 00:06:00,080
+atividades, que é o fluxo de exceção.
+
+161
+00:05:58,160 --> 00:06:04,080
+Então, o fluxo de exceção, ele
+
+162
+00:06:00,080 --> 00:06:05,080
+representa um um fluxo que atinge
+
+163
+00:06:04,080 --> 00:06:07,840
+um
+
+164
+00:06:05,080 --> 00:06:10,800
+um nó de manipulação de exceção,
+
+165
+00:06:07,840 --> 00:06:12,440
+que ele, ah,
+
+166
+00:06:10,800 --> 00:06:13,680
+é representado
+
+167
+00:06:12,440 --> 00:06:17,040
+por
+
+168
+00:06:13,680 --> 00:06:20,200
+que ele é a entrada de uma atividade
+
+169
+00:06:17,040 --> 00:06:21,480
+especial que manipula uma uma exceção
+
+170
+00:06:20,200 --> 00:06:23,760
+específica.
+
+171
+00:06:21,480 --> 00:06:26,000
+Então, o fluxo de exceção é representado
+
+172
+00:06:23,760 --> 00:06:28,000
+por uma seta em forma de raio. Aqui nós
+
+173
+00:06:26,000 --> 00:06:30,880
+temos a ação validar CPF, que por algum
+
+174
+00:06:28,000 --> 00:06:32,720
+motivo ocorreu um erro, então é gerado
+
+175
+00:06:30,880 --> 00:06:33,840
+uma exceção, porque os caracteres são
+
+176
+00:06:32,720 --> 00:06:36,520
+inválidos.
+
+177
+00:06:33,840 --> 00:06:40,480
+Ele ela atinge um nó de objeto,
+
+178
+00:06:36,520 --> 00:06:42,880
+que é o nó que vai receber a exceção,
+
+179
+00:06:40,480 --> 00:06:45,480
+que será manipulada por uma atividade
+
+180
+00:06:42,880 --> 00:06:46,880
+especial que manipula
+
+181
+00:06:45,480 --> 00:06:49,240
+responsável por manipular aquela
+
+182
+00:06:46,880 --> 00:06:51,480
+exceção.
+
+183
+00:06:49,240 --> 00:06:54,000
+E nós temos
+
+184
+00:06:51,480 --> 00:06:55,840
+as ações de envio de sinal e as ações de
+
+185
+00:06:54,000 --> 00:06:56,840
+evento de aceitação,
+
+186
+00:06:55,840 --> 00:06:59,920
+que são,
+
+187
+00:06:56,840 --> 00:07:02,520
+ah, dois tipos de ações especiais.
+
+188
+00:06:59,920 --> 00:07:04,400
+Então, uma ação de evento de sinal, ela,
+
+189
+00:07:02,520 --> 00:07:07,360
+como o nome já diz, representa o envio
+
+190
+00:07:04,400 --> 00:07:08,720
+de sinal para um objeto ou uma ação.
+
+191
+00:07:07,360 --> 00:07:11,520
+Enquanto que uma ação de evento de
+
+192
+00:07:08,720 --> 00:07:13,640
+aceitação, ela representa a espera da
+
+193
+00:07:11,520 --> 00:07:15,120
+ocorrência de um evento
+
+194
+00:07:13,640 --> 00:07:17,000
+que deve satisfazer determinadas
+
+195
+00:07:15,120 --> 00:07:18,520
+condições.
+
+196
+00:07:17,000 --> 00:07:19,960
+Aqui nós temos o exemplo de ação de
+
+197
+00:07:18,520 --> 00:07:21,480
+envio de sinal e ação de evento de
+
+198
+00:07:19,960 --> 00:07:23,240
+aceitação,
+
+199
+00:07:21,480 --> 00:07:24,960
+onde eu tenho
+
+200
+00:07:23,240 --> 00:07:26,400
+uma ação de preparar texto para
+
+201
+00:07:24,960 --> 00:07:29,520
+impressão.
+
+202
+00:07:26,400 --> 00:07:31,160
+E aí eu tenho um envio de sinal, uma
+
+203
+00:07:29,520 --> 00:07:32,400
+ação de envio de sinal, que vai
+
+204
+00:07:31,160 --> 00:07:33,800
+verificar se a impressora está
+
+205
+00:07:32,400 --> 00:07:35,680
+preparada.
+
+206
+00:07:33,800 --> 00:07:38,400
+Então, é enviado um fluxo de controle
+
+207
+00:07:35,680 --> 00:07:39,920
+para um objeto chamado impressora, que
+
+208
+00:07:38,400 --> 00:07:42,440
+representa o elemento externo
+
+209
+00:07:39,920 --> 00:07:44,240
+impressora.
+
+210
+00:07:42,440 --> 00:07:45,400
+Depois nós temos uma ação de evento de
+
+211
+00:07:44,240 --> 00:07:48,360
+aceitação.
+
+212
+00:07:45,400 --> 00:07:50,280
+O algoritmo, a atividade fica esperando
+
+213
+00:07:48,360 --> 00:07:51,840
+até receber um sinal de que a impressora
+
+214
+00:07:50,280 --> 00:07:54,000
+está preparada.
+
+215
+00:07:51,840 --> 00:07:57,080
+Então, a impressora envia um flu envia
+
+216
+00:07:54,000 --> 00:07:59,680
+um fluxo para esse essa ação de evento
+
+217
+00:07:57,080 --> 00:07:59,680
+de aceitação.
+
+218
+00:08:00,160 --> 00:08:05,240
+Ah, então, quando esse sinal for
+
+219
+00:08:02,480 --> 00:08:06,800
+recebido, então, é executada a ação para
+
+220
+00:08:05,240 --> 00:08:09,880
+enviar o texto para impressão e se
+
+221
+00:08:06,800 --> 00:08:09,880
+encerra a atividade.
+
+222
+00:08:10,360 --> 00:08:14,160
+E nós temos também a ação de evento de
+
+223
+00:08:12,280 --> 00:08:16,360
+tempo de aceitação,
+
+224
+00:08:14,160 --> 00:08:19,160
+que é uma variação
+
+225
+00:08:16,360 --> 00:08:22,520
+da ação de evento de aceitação.
+
+226
+00:08:19,160 --> 00:08:25,280
+Ela, diferente da da ação de evento de
+
+227
+00:08:22,520 --> 00:08:26,480
+aceitação, ela leva em consideração um
+
+228
+00:08:25,280 --> 00:08:29,680
+tempo,
+
+229
+00:08:26,480 --> 00:08:31,160
+um determinado tempo para que, ah, um
+
+230
+00:08:29,680 --> 00:08:34,440
+evento
+
+231
+00:08:31,160 --> 00:08:35,960
+ou uma ação possa ser disparada.
+
+232
+00:08:34,440 --> 00:08:39,039
+Então, ela pode ser comparada com um
+
+233
+00:08:35,960 --> 00:08:42,159
+gatilho, uma trigger.
+
+234
+00:08:39,039 --> 00:08:43,880
+Aqui nós temos o exemplo de
+
+235
+00:08:42,159 --> 00:08:46,200
+ação de evento de tempo de aceitação,
+
+236
+00:08:43,880 --> 00:08:48,000
+que é representado por uma ampulheta ou
+
+237
+00:08:46,200 --> 00:08:50,960
+uma clepsidra.
+
+238
+00:08:48,000 --> 00:08:54,000
+Ah, aqui nós estamos representando um o
+
+239
+00:08:50,960 --> 00:08:55,040
+horário em que, ah, o expediente se
+
+240
+00:08:54,000 --> 00:08:56,920
+encerrou.
+
+241
+00:08:55,040 --> 00:09:00,240
+Então, essa ação de evento de tempo de
+
+242
+00:08:56,920 --> 00:09:03,600
+aceitação, ela dispara a atividade para
+
+243
+00:09:00,240 --> 00:09:03,600
+realizar backup automático.
+
+244
+00:09:05,480 --> 00:09:09,720
+E nós encerramos mais essa aula sobre o
+
+245
+00:09:08,000 --> 00:09:12,080
+diagrama de atividades.
+
+246
+00:09:09,720 --> 00:09:13,200
+Eu espero que vocês tenham achado essa
+
+247
+00:09:12,080 --> 00:09:14,840
+aula útil.
+
+248
+00:09:13,200 --> 00:09:17,400
+Se vocês gostaram da aula, eu peço que
+
+249
+00:09:14,840 --> 00:09:19,280
+vocês curtam o vídeo, compartilhem com
+
+250
+00:09:17,400 --> 00:09:20,760
+quem possa ter interesse. Se vocês ainda
+
+251
+00:09:19,280 --> 00:09:21,960
+não se inscreveram, peço que vocês se
+
+252
+00:09:20,760 --> 00:09:24,200
+inscrevam.
+
+253
+00:09:21,960 --> 00:09:26,840
+Obrigado pela atenção. Nós nos vemos nas
+
+254
+00:09:24,200 --> 00:09:26,840
+próximas aulas.
+

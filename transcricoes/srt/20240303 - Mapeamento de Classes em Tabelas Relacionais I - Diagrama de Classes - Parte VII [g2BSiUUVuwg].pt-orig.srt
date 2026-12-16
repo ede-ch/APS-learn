@@ -1,0 +1,1692 @@
+1
+00:00:05,279 --> 00:00:10,040
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,319 --> 00:00:12,360
+de software com ênfase Eu sou professor
+
+3
+00:00:10,040 --> 00:00:15,160
+GES gues e eu já trabalho na área de mod
+
+4
+00:00:12,360 --> 00:00:17,760
+de software há vários anos eu já
+
+5
+00:00:15,160 --> 00:00:20,080
+publiquei vários livros sobre o assunto
+
+6
+00:00:17,760 --> 00:00:21,960
+e já ministrei diversas palestras e
+
+7
+00:00:20,080 --> 00:00:24,880
+cursos técnicos so modelagem de software
+
+8
+00:00:21,960 --> 00:00:27,880
+com a linguagem uml na aula de hoje eu
+
+9
+00:00:24,880 --> 00:00:30,480
+pretendo falar de como mapear classes em
+
+10
+00:00:27,880 --> 00:00:32,160
+tabelas relacionadas na verdade
+
+11
+00:00:30,480 --> 00:00:34,079
+esse tema vai ser dividido em dois
+
+12
+00:00:32,160 --> 00:00:36,559
+vídeos uma vez um pouco extenso um
+
+13
+00:00:34,079 --> 00:00:39,559
+pouquinho complexo Então vamos dar
+
+14
+00:00:36,559 --> 00:00:39,559
+início à nossa
+
+15
+00:00:42,079 --> 00:00:48,120
+aula Ok então eu gosto sempre de fazer
+
+16
+00:00:45,559 --> 00:00:51,840
+uma pequena propaganda eu como falei eu
+
+17
+00:00:48,120 --> 00:00:53,359
+já publiquei quatro livros sobre o ML o
+
+18
+00:00:51,840 --> 00:00:55,000
+meu primeiro livro foi o ML uma
+
+19
+00:00:53,359 --> 00:00:58,960
+abordagem prática que na época tratava
+
+20
+00:00:55,000 --> 00:01:01,359
+da uml 1.5 mas já incluí a uml2 no final
+
+21
+00:00:58,960 --> 00:01:04,119
+do livro depois eu lancei um livro
+
+22
+00:01:01,359 --> 00:01:06,119
+exclusivo sobre O2 que foi o guia de um
+
+23
+00:01:04,119 --> 00:01:08,680
+guia de consulta rápida
+
+24
+00:01:06,119 --> 00:01:12,640
+ah Poucos Anos depois eu transformei
+
+25
+00:01:08,680 --> 00:01:14,400
+esse guia num no livro m2 guia prática e
+
+26
+00:01:12,640 --> 00:01:16,600
+depois eu lancei o meu livro mais
+
+27
+00:01:14,400 --> 00:01:18,439
+importante que é o m2 uma abordagem
+
+28
+00:01:16,600 --> 00:01:21,479
+prática que se encontra na terceira
+
+29
+00:01:18,439 --> 00:01:22,880
+Edição bom nós vamos ao assunto nós
+
+30
+00:01:21,479 --> 00:01:26,520
+vamos falar sobre
+
+31
+00:01:22,880 --> 00:01:29,040
+persistência ã pode ser necessário
+
+32
+00:01:26,520 --> 00:01:30,400
+preservar os objetos de uma classe eles
+
+33
+00:01:29,040 --> 00:01:33,799
+precisam ser
+
+34
+00:01:30,400 --> 00:01:36,159
+gravados em disco uma classe cujos
+
+35
+00:01:33,799 --> 00:01:37,560
+objetos precisam ser gravados em disco é
+
+36
+00:01:36,159 --> 00:01:40,320
+chamada
+
+37
+00:01:37,560 --> 00:01:42,320
+persistente enquanto Que classes cujas
+
+38
+00:01:40,320 --> 00:01:44,880
+instâncias não precisam ser gravadas em
+
+39
+00:01:42,320 --> 00:01:47,880
+disco são chamadas de classes
+
+40
+00:01:44,880 --> 00:01:47,880
+transientes
+
+41
+00:01:47,920 --> 00:01:53,560
+ah classe de entidade em geral São
+
+42
+00:01:51,439 --> 00:01:57,000
+persistentes enquanto que classe de
+
+43
+00:01:53,560 --> 00:01:59,399
+fronteira e de controle em geral São
+
+44
+00:01:57,000 --> 00:02:01,520
+transientes classe de entidad já foram
+
+45
+00:01:59,399 --> 00:02:03,600
+ensinado em outros vídeos classe
+
+46
+00:02:01,520 --> 00:02:05,439
+entidade são classes que se referem
+
+47
+00:02:03,600 --> 00:02:08,440
+diretamente ao domínio do problema
+
+48
+00:02:05,439 --> 00:02:10,720
+muitas vezes terão muitos objetos e
+
+49
+00:02:08,440 --> 00:02:13,160
+muitas vezes elas serão persistentes
+
+50
+00:02:10,720 --> 00:02:16,760
+classe de Fronteira são classes cujas
+
+51
+00:02:13,160 --> 00:02:18,200
+instâncias interagem com os usuários
+
+52
+00:02:16,760 --> 00:02:20,640
+servem de intermediário entre os
+
+53
+00:02:18,200 --> 00:02:22,840
+usuários e o sistema e as classes de
+
+54
+00:02:20,640 --> 00:02:24,920
+controle são classes cuos objetos
+
+55
+00:02:22,840 --> 00:02:26,599
+interpretam os eventos ocorridos sobre
+
+56
+00:02:24,920 --> 00:02:30,000
+as classes sobre as instâncias de
+
+57
+00:02:26,599 --> 00:02:32,440
+fronteira e se a se acharem necessário
+
+58
+00:02:30,000 --> 00:02:34,599
+repassam para as classes de entidade
+
+59
+00:02:32,440 --> 00:02:39,360
+normalmente solicitando a execução de
+
+60
+00:02:34,599 --> 00:02:41,560
+métodos bom mas embora quase sempre uma
+
+61
+00:02:39,360 --> 00:02:45,599
+classe de entidade seja persistente isso
+
+62
+00:02:41,560 --> 00:02:47,920
+não é uma regra então é necessário às
+
+63
+00:02:45,599 --> 00:02:49,879
+vezes identificar quais classes serão
+
+64
+00:02:47,920 --> 00:02:52,120
+persistentes e também pode ser
+
+65
+00:02:49,879 --> 00:02:55,040
+necessário definir quais atributos da
+
+66
+00:02:52,120 --> 00:02:57,280
+classe precisarão ser gravados porque
+
+67
+00:02:55,040 --> 00:02:59,280
+podem haver atributos transientes que
+
+68
+00:02:57,280 --> 00:03:01,840
+são atributos que não precisam ser
+
+69
+00:02:59,280 --> 00:03:03,760
+gravados em disco puro serem calculados
+
+70
+00:03:01,840 --> 00:03:06,640
+por exemplo
+
+71
+00:03:03,760 --> 00:03:08,560
+Ah bom como eu falei muitas vezes uma
+
+72
+00:03:06,640 --> 00:03:11,200
+classe persistente vai ter o seu
+
+73
+00:03:08,560 --> 00:03:13,920
+equivalente em uma tabela relacional
+
+74
+00:03:11,200 --> 00:03:15,799
+eh nessas situações
+
+75
+00:03:13,920 --> 00:03:18,840
+ã cada
+
+76
+00:03:15,799 --> 00:03:21,599
+atributo da classe se torna uma coluna
+
+77
+00:03:18,840 --> 00:03:24,239
+na tabela e cada objeto na classe vai se
+
+78
+00:03:21,599 --> 00:03:26,239
+tornar uma linha Além disso muitas vezes
+
+79
+00:03:24,239 --> 00:03:28,680
+é necessário criar uma chave primária
+
+80
+00:03:26,239 --> 00:03:30,640
+para a tabela criada muitas vezes não
+
+81
+00:03:28,680 --> 00:03:34,360
+sempre
+
+82
+00:03:30,640 --> 00:03:36,080
+Ah vamos fazer uma pequena revisão nós
+
+83
+00:03:34,360 --> 00:03:37,959
+estamos trabalhando aqui com o
+
+84
+00:03:36,080 --> 00:03:41,680
+mapeamento de classe em tabelas
+
+85
+00:03:37,959 --> 00:03:44,840
+relacionais tabelas relacionais são um
+
+86
+00:03:41,680 --> 00:03:48,439
+tipo de estrutura suportada por bancos
+
+87
+00:03:44,840 --> 00:03:52,319
+de dados eh um banco de dados nada mais
+
+88
+00:03:48,439 --> 00:03:52,319
+é que o repositório lógico de informação
+
+89
+00:03:52,920 --> 00:04:00,439
+eh uma tabela é uma divisão lógica desse
+
+90
+00:03:57,599 --> 00:04:02,959
+repositório colunas são divisões lógicas
+
+91
+00:04:00,439 --> 00:04:05,879
+de uma tabela em geral corresponde a
+
+92
+00:04:02,959 --> 00:04:10,040
+Campos e linhas são registros nessas
+
+93
+00:04:05,879 --> 00:04:12,000
+tabelas uma chave primária é um uma
+
+94
+00:04:10,040 --> 00:04:14,200
+coluna ou conjunto de colunas que
+
+95
+00:04:12,000 --> 00:04:16,959
+identificam de forma única uma
+
+96
+00:04:14,200 --> 00:04:19,400
+determinada linha na tabela
+
+97
+00:04:16,959 --> 00:04:24,320
+bom
+
+98
+00:04:19,400 --> 00:04:27,280
+ã como eu falei muitas vezes uma classe
+
+99
+00:04:24,320 --> 00:04:30,520
+de assistente uma classe de entidade vai
+
+100
+00:04:27,280 --> 00:04:32,400
+ter se equivalente em uma tabela
+
+101
+00:04:30,520 --> 00:04:34,960
+relacional
+
+102
+00:04:32,400 --> 00:04:36,639
+ah obviamente quando nós estivermos
+
+103
+00:04:34,960 --> 00:04:38,360
+fazendo mapeamento para bos de dados
+
+104
+00:04:36,639 --> 00:04:41,880
+relacionais
+
+105
+00:04:38,360 --> 00:04:44,000
+ã Mas isso não é uma regra uma classe
+
+106
+00:04:41,880 --> 00:04:46,000
+pode eventualmente ser mapeada em mais
+
+107
+00:04:44,000 --> 00:04:47,960
+uma tabela ou uma tabela pode
+
+108
+00:04:46,000 --> 00:04:50,880
+representar muitas classes nós vamos ver
+
+109
+00:04:47,960 --> 00:04:54,240
+isso ao longo desse vídeo e do seguinte
+
+110
+00:04:50,880 --> 00:04:56,199
+Ah isso é particularmente comum quando
+
+111
+00:04:54,240 --> 00:04:58,560
+se trabalha com hierarquias de classes
+
+112
+00:04:56,199 --> 00:05:02,440
+que foram definidas por meio de herança
+
+113
+00:04:58,560 --> 00:05:05,120
+então eh não necessariamente cada classe
+
+114
+00:05:02,440 --> 00:05:08,120
+vai corresponder a uma tabela nós vamos
+
+115
+00:05:05,120 --> 00:05:10,520
+ver isso no segundo vídeo sobre o
+
+116
+00:05:08,120 --> 00:05:11,880
+assunto bom então vamos falar sobre
+
+117
+00:05:10,520 --> 00:05:14,840
+mapeamento de classes em tabelas
+
+118
+00:05:11,880 --> 00:05:16,720
+relacionadas Ah bom a maneira como as
+
+119
+00:05:14,840 --> 00:05:19,199
+instâncias de uma classe vão ser
+
+120
+00:05:16,720 --> 00:05:21,280
+preservadas vai depender da forma como o
+
+121
+00:05:19,199 --> 00:05:22,639
+sistema for ser implementado na verdade
+
+122
+00:05:21,280 --> 00:05:25,639
+eu posso
+
+123
+00:05:22,639 --> 00:05:28,360
+eh simplesmente preservar os objetos das
+
+124
+00:05:25,639 --> 00:05:30,319
+classes por meio de arquivos textos se
+
+125
+00:05:28,360 --> 00:05:32,080
+eu desejar fazer isso não é a forma mais
+
+126
+00:05:30,319 --> 00:05:36,080
+inteligente nem mais prática Mas é
+
+127
+00:05:32,080 --> 00:05:38,560
+possível Ah mas em geral os objetos de
+
+128
+00:05:36,080 --> 00:05:41,000
+classes eles são persistidos por meio de
+
+129
+00:05:38,560 --> 00:05:44,120
+um sgbd
+
+130
+00:05:41,000 --> 00:05:47,280
+sgbd significa sistema gerenciador de
+
+131
+00:05:44,120 --> 00:05:49,199
+banco de dados O que é diferente de um
+
+132
+00:05:47,280 --> 00:05:51,120
+banco de dados um banco de dados como eu
+
+133
+00:05:49,199 --> 00:05:52,560
+falei anteriormente é um repositório
+
+134
+00:05:51,120 --> 00:05:54,520
+lógico de
+
+135
+00:05:52,560 --> 00:05:56,199
+informação enquanto que o sistema
+
+136
+00:05:54,520 --> 00:06:00,000
+gerenciador de banco de dados é um
+
+137
+00:05:56,199 --> 00:06:04,120
+software que tem por por que tem por
+
+138
+00:06:00,000 --> 00:06:06,440
+função gerenciar bancos de dados ele
+
+139
+00:06:04,120 --> 00:06:10,160
+pode gerenciar diversos bancos de dados
+
+140
+00:06:06,440 --> 00:06:13,599
+quentes Ah então
+
+141
+00:06:10,160 --> 00:06:15,880
+continuando existem eh atualmente vários
+
+142
+00:06:13,599 --> 00:06:19,560
+frameworks de persistência que se
+
+143
+00:06:15,880 --> 00:06:22,039
+responsabilizam por eh pela persistência
+
+144
+00:06:19,560 --> 00:06:26,520
+dos objetos das classes Como por exemplo
+
+145
+00:06:22,039 --> 00:06:30,240
+o hibernate o entity Framework o JPA o
+
+146
+00:06:26,520 --> 00:06:33,240
+torque o Castor entre outros porém em
+
+147
+00:06:30,240 --> 00:06:35,599
+nível de projeto é preciso saber em
+
+148
+00:06:33,240 --> 00:06:38,280
+quais tabelas os objetos das minhas
+
+149
+00:06:35,599 --> 00:06:41,000
+classes estão sendo persistidos então
+
+150
+00:06:38,280 --> 00:06:44,639
+por isso que nós precisamos fazer esse
+
+151
+00:06:41,000 --> 00:06:46,919
+mapeamento bom ah eu vou falar sobre o
+
+152
+00:06:44,639 --> 00:06:49,639
+estereótipo table Como já foi ensinado
+
+153
+00:06:46,919 --> 00:06:52,160
+em outros vídeos no estereótipo ele
+
+154
+00:06:49,639 --> 00:06:54,960
+atribui novas características a um
+
+155
+00:06:52,160 --> 00:06:56,879
+elemento que já existia e ele passa a
+
+156
+00:06:54,960 --> 00:06:59,440
+ter um comportamento diferente dos seus
+
+157
+00:06:56,879 --> 00:07:01,879
+iguais Então existe um perfil de
+
+158
+00:06:59,440 --> 00:07:03,840
+persistência da umr onde foi criado o
+
+159
+00:07:01,879 --> 00:07:05,759
+estereótipo table esse estereótipo é
+
+160
+00:07:03,840 --> 00:07:07,479
+aplicado a classes e a partir desse
+
+161
+00:07:05,759 --> 00:07:10,080
+momento a partir do momento que uma
+
+162
+00:07:07,479 --> 00:07:12,639
+classe recebe o estereótipo table ela
+
+163
+00:07:10,080 --> 00:07:15,000
+passa a se comportar como uma tabela eu
+
+164
+00:07:12,639 --> 00:07:17,800
+vou apresentar exemplos disso
+
+165
+00:07:15,000 --> 00:07:19,240
+Ahã bom Como já foi falado nos casos
+
+166
+00:07:17,800 --> 00:07:22,199
+mais simples uma classe persistente é
+
+167
+00:07:19,240 --> 00:07:24,199
+mapeada é uma tabela então só é preciso
+
+168
+00:07:22,199 --> 00:07:26,800
+definir uma chave primária para a tabela
+
+169
+00:07:24,199 --> 00:07:30,000
+que for mapeada para isso pode-se
+
+170
+00:07:26,800 --> 00:07:33,319
+utilizar uma das colunas mapeadas para
+
+171
+00:07:30,000 --> 00:07:36,400
+isso Ou então pode-se criar uma coluna
+
+172
+00:07:33,319 --> 00:07:39,039
+nova para essa função
+
+173
+00:07:36,400 --> 00:07:43,280
+Ah aqui nós temos o exemplo de aplicação
+
+174
+00:07:39,039 --> 00:07:43,280
+do sterico table do
+
+175
+00:07:46,680 --> 00:07:51,039
+mapamental uma classe que recebeu o
+
+176
+00:07:48,759 --> 00:07:52,879
+estereótipo table Então eu tenho aqui a
+
+177
+00:07:51,039 --> 00:07:55,440
+classe conta comum que tem diversos
+
+178
+00:07:52,879 --> 00:07:58,120
+atributos e eu tenho aqui uma tabela que
+
+179
+00:07:55,440 --> 00:08:00,560
+recebeu o mesmo nome essa tabela é uma
+
+180
+00:07:58,120 --> 00:08:02,360
+classe que recebeu exterior óp table
+
+181
+00:08:00,560 --> 00:08:05,680
+Então esse é um estereótipo gráfico que
+
+182
+00:08:02,360 --> 00:08:09,199
+modifica o desenho padrão da classe bom
+
+183
+00:08:05,680 --> 00:08:11,039
+ah numa classe que recebeu estere table
+
+184
+00:08:09,199 --> 00:08:13,000
+a divisão dos atributos passa a ser a
+
+185
+00:08:11,039 --> 00:08:14,840
+divisão Para representar as colunas e a
+
+186
+00:08:13,000 --> 00:08:16,240
+divisão das operações passa a ser uma
+
+187
+00:08:14,840 --> 00:08:18,199
+divisão para identificar Chaves
+
+188
+00:08:16,240 --> 00:08:19,919
+primárias Chaves estrangeiras e outras
+
+189
+00:08:18,199 --> 00:08:22,840
+informações como nós vamos estudar daqui
+
+190
+00:08:19,919 --> 00:08:25,520
+a pouco então aqui nós mapeamos os
+
+191
+00:08:22,840 --> 00:08:28,599
+atributos da classe conta comum em
+
+192
+00:08:25,520 --> 00:08:32,959
+colunas na tabela conta comum como a
+
+193
+00:08:28,599 --> 00:08:35,640
+coluna ponta ela já servia para ah
+
+194
+00:08:32,959 --> 00:08:37,959
+servir de chave primária nós não achamos
+
+195
+00:08:35,640 --> 00:08:40,279
+necessários necessário criar uma coluna
+
+196
+00:08:37,959 --> 00:08:43,200
+para isso então ela passou a ser a
+
+197
+00:08:40,279 --> 00:08:47,839
+chaveada da tabela como demonstra esse
+
+198
+00:08:43,200 --> 00:08:50,320
+eh essa sigla PK à esquerda do nome da
+
+199
+00:08:47,839 --> 00:08:53,240
+coluna PK é abreviatura de Primar aqui
+
+200
+00:08:50,320 --> 00:08:56,200
+ou chave primário aqui nós utilizamos o
+
+201
+00:08:53,240 --> 00:08:59,200
+formato do post G por isso que o tipo
+
+202
+00:08:56,200 --> 00:09:01,680
+long foi mapeado no tipo bigint no tipo
+
+203
+00:08:59,200 --> 00:09:04,800
+tipo date foi mapeado no tipo time stamp
+
+204
+00:09:01,680 --> 00:09:06,440
+e o tipo Double foi mapeado no tipo
+
+205
+00:09:04,800 --> 00:09:09,399
+numéri
+
+206
+00:09:06,440 --> 00:09:12,120
+continuando bom a gente viu como como
+
+207
+00:09:09,399 --> 00:09:14,800
+mapear classes em tabelas relacionais
+
+208
+00:09:12,120 --> 00:09:19,040
+agora Como nós tratamos o mapeamento de
+
+209
+00:09:14,800 --> 00:09:20,760
+associações bom vamos ver isso ã existem
+
+210
+00:09:19,040 --> 00:09:23,560
+ass existem diversos tipos de
+
+211
+00:09:20,760 --> 00:09:27,079
+associações como como nós Já estudamos
+
+212
+00:09:23,560 --> 00:09:29,519
+anteriormente ah existe associações um
+
+213
+00:09:27,079 --> 00:09:32,720
+para um associações um para muitos e ões
+
+214
+00:09:29,519 --> 00:09:35,480
+muitos para muitos bom ah no caso de
+
+215
+00:09:32,720 --> 00:09:37,839
+associações um para um elas ocorrem
+
+216
+00:09:35,480 --> 00:09:40,399
+quando um objeto em uma das extremidades
+
+217
+00:09:37,839 --> 00:09:43,160
+da associação está relacionado a somente
+
+218
+00:09:40,399 --> 00:09:46,160
+um objeto na outra extremidade e
+
+219
+00:09:43,160 --> 00:09:48,160
+vice-versa bom vamos ver um exemplo
+
+220
+00:09:46,160 --> 00:09:50,200
+disso aqui nós temos uma classe chamada
+
+221
+00:09:48,160 --> 00:09:52,800
+pessoa que tem um atributo nome pessoa
+
+222
+00:09:50,200 --> 00:09:55,839
+do tipo string ela possui uma associação
+
+223
+00:09:52,800 --> 00:09:58,800
+unária ou ou reflexiva ou seja uma
+
+224
+00:09:55,839 --> 00:10:00,480
+associação ã dela com ela mesma quer
+
+225
+00:09:58,800 --> 00:10:02,480
+dizer um objeto da classe pessoa pode
+
+226
+00:10:00,480 --> 00:10:06,120
+estar relacionado com objetos de outra
+
+227
+00:10:02,480 --> 00:10:09,320
+classe pessoa desculpa com objetos da
+
+228
+00:10:06,120 --> 00:10:12,480
+mesma classe pessoa então aqui eu estou
+
+229
+00:10:09,320 --> 00:10:15,079
+dizendo que uma pessoa é cônjuge de
+
+230
+00:10:12,480 --> 00:10:15,079
+outra pessoa
+
+231
+00:10:15,279 --> 00:10:22,800
+Ahã vocês podem notar que existem aqui
+
+232
+00:10:18,399 --> 00:10:26,040
+os papéis de objeto marido e esposa e a
+
+233
+00:10:22,800 --> 00:10:28,760
+multiplicidade aqui indica que um objeto
+
+234
+00:10:26,040 --> 00:10:31,640
+está relacionado a somente um objeto da
+
+235
+00:10:28,760 --> 00:10:34,640
+classe as pessoas ah esse papel de
+
+236
+00:10:31,640 --> 00:10:36,399
+objeto esse texto marido identifica o
+
+237
+00:10:34,640 --> 00:10:39,200
+papel que o objeto nessa extremidade
+
+238
+00:10:36,399 --> 00:10:41,760
+desempenho e a esposa o papel que o
+
+239
+00:10:39,200 --> 00:10:44,639
+objeto na outra extremidade desempenha
+
+240
+00:10:41,760 --> 00:10:46,600
+aqui foi acentado uma restrição dizendo
+
+241
+00:10:44,639 --> 00:10:49,240
+que o objeto marido tem que ser
+
+242
+00:10:46,600 --> 00:10:51,839
+diferente do objeto esposa então
+
+243
+00:10:49,240 --> 00:10:55,000
+basicamente uma pessoa é cônjuge de
+
+244
+00:10:51,839 --> 00:10:57,959
+outra pessoa certo como nós mapeamos
+
+245
+00:10:55,000 --> 00:11:00,600
+isso bom aab a classe pessoa foi mapeada
+
+246
+00:10:57,959 --> 00:11:03,360
+numa tabela de mesmo o nome e o atributo
+
+247
+00:11:00,600 --> 00:11:05,440
+nome pessoa for apiado na coluna nome
+
+248
+00:11:03,360 --> 00:11:09,399
+pessoa
+
+249
+00:11:05,440 --> 00:11:11,519
+ã bom ã nome pessoa não serve como chave
+
+250
+00:11:09,399 --> 00:11:14,200
+primária Então se criou uma coluna para
+
+251
+00:11:11,519 --> 00:11:17,120
+isso que foi chamada código de pessoa
+
+252
+00:11:14,200 --> 00:11:19,240
+ah acontece que como uma pessoa pode
+
+253
+00:11:17,120 --> 00:11:20,920
+estar relacionada com outra pessoa eu
+
+254
+00:11:19,240 --> 00:11:23,079
+precisei definir uma chave estrangeira
+
+255
+00:11:20,920 --> 00:11:26,160
+que eu chamei de cônjuge de pessoa uma
+
+256
+00:11:23,079 --> 00:11:29,720
+chave estrangeira é um campo ou conjunto
+
+257
+00:11:26,160 --> 00:11:32,519
+de Campos que serve para identificar ah
+
+258
+00:11:29,720 --> 00:11:35,560
+outra linha que não a que está sendo
+
+259
+00:11:32,519 --> 00:11:37,519
+trabalhada consultada nesse momento
+
+260
+00:11:35,560 --> 00:11:38,800
+outra linha significa Outro registro no
+
+261
+00:11:37,519 --> 00:11:41,440
+caso outra
+
+262
+00:11:38,800 --> 00:11:44,240
+pessoa então você notar que na divisão
+
+263
+00:11:41,440 --> 00:11:46,440
+de baixo apareceu além da informação PK
+
+264
+00:11:44,240 --> 00:11:49,160
+que era a chave primária apareceu também
+
+265
+00:11:46,440 --> 00:11:50,639
+informação f o estereótipo FK dizendo
+
+266
+00:11:49,160 --> 00:11:54,240
+que eu tenho uma chave estrangeira
+
+267
+00:11:50,639 --> 00:11:56,600
+chamada cnjuge que ela serve quea dop
+
+268
+00:11:54,240 --> 00:11:59,279
+Além disso também tem uma informação de
+
+269
+00:11:56,600 --> 00:12:01,440
+que existe um atributo único ou seja um
+
+270
+00:11:59,279 --> 00:12:04,480
+atributo que não pode se repetir em
+
+271
+00:12:01,440 --> 00:12:06,120
+outra linha da tabela por quê Porque uma
+
+272
+00:12:04,480 --> 00:12:08,920
+pessoa não pode ser casada com mais de
+
+273
+00:12:06,120 --> 00:12:11,120
+uma pessoa meso tempo bom então por isso
+
+274
+00:12:08,920 --> 00:12:15,000
+o cônjuge de pessoa está
+
+275
+00:12:11,120 --> 00:12:17,680
+sublinhado bom agora a associação unária
+
+276
+00:12:15,000 --> 00:12:21,160
+da classe pessoa foi mapeada numa
+
+277
+00:12:17,680 --> 00:12:23,920
+Associação unária na tabela pessoa onde
+
+278
+00:12:21,160 --> 00:12:26,199
+eu digo que para descobrir de quem uma
+
+279
+00:12:23,920 --> 00:12:29,279
+pessoa é cônjuge eu tenho que pegar o
+
+280
+00:12:26,199 --> 00:12:32,720
+valor do da coluna cônjuge e compar com
+
+281
+00:12:29,279 --> 00:12:34,600
+o valor da do do campo código pessoa nas
+
+282
+00:12:32,720 --> 00:12:37,680
+outras linhas dessa tabela no momento
+
+283
+00:12:34,600 --> 00:12:39,639
+que eu encontrar ã um código de pessoa
+
+284
+00:12:37,680 --> 00:12:43,079
+igual ao código do cônjuge eu descobri
+
+285
+00:12:39,639 --> 00:12:44,639
+de quem a pessoa é cônjuge certo então
+
+286
+00:12:43,079 --> 00:12:47,040
+esse aqui é o mapeamento um exemplo de
+
+287
+00:12:44,639 --> 00:12:49,720
+mapeamento de associações um para
+
+288
+00:12:47,040 --> 00:12:51,800
+um com relação a associações um para
+
+289
+00:12:49,720 --> 00:12:54,279
+muitos quando existe uma associação um
+
+290
+00:12:51,800 --> 00:12:58,399
+para muitos no momento que for feito o
+
+291
+00:12:54,279 --> 00:13:00,560
+mapeamento para tabelas relacionais ã eu
+
+292
+00:12:58,399 --> 00:13:03,720
+preciso criar uma chave primária na
+
+293
+00:13:00,560 --> 00:13:07,040
+tabela da extremidade
+
+294
+00:13:03,720 --> 00:13:11,279
+muitos vamos ver aqui no exemplo aqui eu
+
+295
+00:13:07,040 --> 00:13:13,120
+tenho um trecho do modelo conceitual do
+
+296
+00:13:11,279 --> 00:13:16,279
+Sistema de Controle bancário onde eu
+
+297
+00:13:13,120 --> 00:13:18,120
+afirmo que uma conta comum registra no
+
+298
+00:13:16,279 --> 00:13:20,600
+mínimo no máximo muitos movimentos e no
+
+299
+00:13:18,120 --> 00:13:22,800
+movimento pode registrado por somente
+
+300
+00:13:20,600 --> 00:13:25,320
+uma conta comum então aqui uma
+
+301
+00:13:22,800 --> 00:13:28,839
+associação um para muitos entre duas
+
+302
+00:13:25,320 --> 00:13:30,760
+classes então eu mapeei
+
+303
+00:13:28,839 --> 00:13:33,160
+a classe conta comum na tabela conta
+
+304
+00:13:30,760 --> 00:13:35,720
+comum e mapei a classe movimento na
+
+305
+00:13:33,160 --> 00:13:37,720
+tabela movimento a classe A tabela conta
+
+306
+00:13:35,720 --> 00:13:40,399
+comum já foi explicada a tabela
+
+307
+00:13:37,720 --> 00:13:42,240
+movimento todos os atributos da classe
+
+308
+00:13:40,399 --> 00:13:44,240
+movimento foram mapeados em colunas
+
+309
+00:13:42,240 --> 00:13:47,240
+dessa tabela
+
+310
+00:13:44,240 --> 00:13:49,680
+ã mas eu precisei criar também uma chave
+
+311
+00:13:47,240 --> 00:13:54,000
+primária código código movimento porque
+
+312
+00:13:49,680 --> 00:13:56,600
+nenhuma das colunas ã era útil para essa
+
+313
+00:13:54,000 --> 00:13:58,000
+função e eu precisei criar uma chave
+
+314
+00:13:56,600 --> 00:14:01,079
+estrangeira que eu chamei de número
+
+315
+00:13:58,000 --> 00:14:03,839
+Conta Movimento para descobrir a que
+
+316
+00:14:01,079 --> 00:14:07,320
+conta esse movimento pertence a que
+
+317
+00:14:03,839 --> 00:14:09,880
+conta cada movimento pertence então aqui
+
+318
+00:14:07,320 --> 00:14:13,199
+a associação um para muitos entre a
+
+319
+00:14:09,880 --> 00:14:15,040
+tabela conta comum e a tabela movimento
+
+320
+00:14:13,199 --> 00:14:16,240
+eu tenho uma instrução aqui entre
+
+321
+00:14:15,040 --> 00:14:17,560
+parênteses que o número da conta
+
+322
+00:14:16,240 --> 00:14:20,519
+movimento tem que ser igual ao número da
+
+323
+00:14:17,560 --> 00:14:22,560
+conta quer dizer que para eu descobrir a
+
+324
+00:14:20,519 --> 00:14:24,720
+qual conta o movimento pertence eu tenho
+
+325
+00:14:22,560 --> 00:14:28,759
+que pegar o número da conta daquele
+
+326
+00:14:24,720 --> 00:14:32,279
+movimento e comparar com a coluna número
+
+327
+00:14:28,759 --> 00:14:34,040
+de número conta de da da tabela conta
+
+328
+00:14:32,279 --> 00:14:36,360
+comum no momento que elas forem iguais
+
+329
+00:14:34,040 --> 00:14:38,360
+eu descobri a qual conta aquele
+
+330
+00:14:36,360 --> 00:14:41,440
+movimento
+
+331
+00:14:38,360 --> 00:14:44,320
+pertence com relação à associações
+
+332
+00:14:41,440 --> 00:14:46,480
+muitos para muitos Ah uma associação
+
+333
+00:14:44,320 --> 00:14:49,320
+muitos para mos ela é perfeitamente
+
+334
+00:14:46,480 --> 00:14:52,759
+válida na orientação objetos desde que
+
+335
+00:14:49,320 --> 00:14:55,399
+eh a condição que não haja nenhum
+
+336
+00:14:52,759 --> 00:14:57,079
+atributo particular relativo a um objeto
+
+337
+00:14:55,399 --> 00:14:59,360
+específico associado a outro objeto
+
+338
+00:14:57,079 --> 00:15:02,040
+específico seja
+
+339
+00:14:59,360 --> 00:15:03,480
+satisfeita mas no modelo relacional uma
+
+340
+00:15:02,040 --> 00:15:05,839
+associação muitos para muitos não é
+
+341
+00:15:03,480 --> 00:15:08,199
+válido eu preciso criar uma tabela
+
+342
+00:15:05,839 --> 00:15:11,360
+intermediária entre essa
+
+343
+00:15:08,199 --> 00:15:15,639
+Associação vamos ver um exemplo disso
+
+344
+00:15:11,360 --> 00:15:17,519
+eh bom assim além disso eu preciso criar
+
+345
+00:15:15,639 --> 00:15:19,759
+Chaves estrangeiras na tabela
+
+346
+00:15:17,519 --> 00:15:22,880
+intermediária para Que ela possa se
+
+347
+00:15:19,759 --> 00:15:25,680
+relacionar com as tabelas que ela está
+
+348
+00:15:22,880 --> 00:15:29,880
+intermediando da sucção
+
+349
+00:15:25,680 --> 00:15:34,079
+eh então Aqui nós temos um exemplo
+
+350
+00:15:29,880 --> 00:15:36,120
+eh nós temos aqui um outro techo um
+
+351
+00:15:34,079 --> 00:15:37,759
+outro trecho do Sistema de Controle
+
+352
+00:15:36,120 --> 00:15:40,079
+bancário do modelo conceitual de Sistema
+
+353
+00:15:37,759 --> 00:15:42,680
+de Controle bancário onde uma classe
+
+354
+00:15:40,079 --> 00:15:44,639
+pessoa se relaciona com uma classe conta
+
+355
+00:15:42,680 --> 00:15:46,120
+comum eu estou dizendo que uma pessoa
+
+356
+00:15:44,639 --> 00:15:47,560
+possui no mínimo uma no máximo muitas
+
+357
+00:15:46,120 --> 00:15:49,240
+contas comum e uma conta comum é
+
+358
+00:15:47,560 --> 00:15:54,680
+possuída por no mínimo uma no máximo
+
+359
+00:15:49,240 --> 00:15:56,959
+muitas pessoas bom ah eu eu mapeei a
+
+360
+00:15:54,680 --> 00:16:00,360
+classe conta comum na tabela conta comum
+
+361
+00:15:56,959 --> 00:16:02,160
+e a classe pessoa na tabela pessoa a
+
+362
+00:16:00,360 --> 00:16:05,519
+classe A tabela ponto comum já havia
+
+363
+00:16:02,160 --> 00:16:07,240
+sido explicada e a tabela pessoa H todos
+
+364
+00:16:05,519 --> 00:16:08,160
+os atributos da classe pessoa foram
+
+365
+00:16:07,240 --> 00:16:12,759
+mapeadas
+
+366
+00:16:08,160 --> 00:16:15,759
+eh em colunas e foi criado uma coluna
+
+367
+00:16:12,759 --> 00:16:18,360
+extra para servir de chave primário bom
+
+368
+00:16:15,759 --> 00:16:20,319
+mas acontece como não pode acontecer de
+
+369
+00:16:18,360 --> 00:16:23,040
+haver uma situação muitos para muitos
+
+370
+00:16:20,319 --> 00:16:26,920
+entre pessoa e conta foi necessário
+
+371
+00:16:23,040 --> 00:16:28,959
+criar a tabela pessoa conta que ela está
+
+372
+00:16:26,920 --> 00:16:31,399
+servindo como tabela intermediária ela
+
+373
+00:16:28,959 --> 00:16:34,040
+relaciona ela se relaciona com pessoa e
+
+374
+00:16:31,399 --> 00:16:36,759
+se relaciona com conta comum e ela tem
+
+375
+00:16:34,040 --> 00:16:39,720
+dois Campos número conta pessoa e códo
+
+376
+00:16:36,759 --> 00:16:43,480
+pessoa conta que el que eles servem como
+
+377
+00:16:39,720 --> 00:16:45,240
+Chaves estrangeiras para relacionar a a
+
+378
+00:16:43,480 --> 00:16:47,759
+tabela pessoa conta com a tabela conta
+
+379
+00:16:45,240 --> 00:16:51,600
+comum e a tabela pessoa conta com a
+
+380
+00:16:47,759 --> 00:16:53,920
+tabela pessoa Ah o conjunto desses dois
+
+381
+00:16:51,600 --> 00:16:57,319
+Campos serve também de chave primária
+
+382
+00:16:53,920 --> 00:16:59,199
+para essa tabela bom mas então você vão
+
+383
+00:16:57,319 --> 00:17:03,120
+anotar para que os para que tu descubra
+
+384
+00:16:59,199 --> 00:17:05,319
+a a quem uma linha da tabela pessoa
+
+385
+00:17:03,120 --> 00:17:09,000
+fonte está relacionada com relação à
+
+386
+00:17:05,319 --> 00:17:11,679
+tabela pessoa eu tenho que comparar o o
+
+387
+00:17:09,000 --> 00:17:14,600
+o campo código pessoa conta com o campo
+
+388
+00:17:11,679 --> 00:17:17,640
+código pessoa da tabela pessoa e para
+
+389
+00:17:14,600 --> 00:17:19,760
+descobrir a quem uma linha da tabela
+
+390
+00:17:17,640 --> 00:17:22,640
+pessoa conta está relacionada se
+
+391
+00:17:19,760 --> 00:17:26,319
+relaciona com H uma linha da tabela
+
+392
+00:17:22,640 --> 00:17:29,320
+conta comum eu tenho que comparar o o
+
+393
+00:17:26,319 --> 00:17:32,720
+campo código a desculpa tem número conta
+
+394
+00:17:29,320 --> 00:17:35,880
+pessoa com o campo número conta da
+
+395
+00:17:32,720 --> 00:17:40,400
+tabela conta então se eu quiser saber
+
+396
+00:17:35,880 --> 00:17:43,240
+todas as contas que uma pessoa possui eu
+
+397
+00:17:40,400 --> 00:17:44,679
+tenho que pegar o código da pessoa da
+
+398
+00:17:43,240 --> 00:17:49,120
+tabela pessoa que eu estou quando
+
+399
+00:17:44,679 --> 00:17:52,880
+consultar eh e comparar com
+
+400
+00:17:49,120 --> 00:17:55,520
+a as linhas da tabela pessoa conta então
+
+401
+00:17:52,880 --> 00:17:59,760
+para cada linha da tabela pessoa conta
+
+402
+00:17:55,520 --> 00:18:02,880
+que cujo nome ah cujo valor seja igual
+
+403
+00:17:59,760 --> 00:18:05,679
+ao código de pessoa eu vou pegar o
+
+404
+00:18:02,880 --> 00:18:08,280
+número conta pessoa daquela linha e
+
+405
+00:18:05,679 --> 00:18:12,840
+comparar com as linhas da tabela conta
+
+406
+00:18:08,280 --> 00:18:14,880
+comum até encontrar uma conta cujo
+
+407
+00:18:12,840 --> 00:18:17,000
+número da conta seja igual ao valor
+
+408
+00:18:14,880 --> 00:18:19,880
+contido em número conta à pessoa então
+
+409
+00:18:17,000 --> 00:18:22,000
+eu vou retornar aquela conta porque ela
+
+410
+00:18:19,880 --> 00:18:24,640
+pertence à pessoa e vou fazer isso até
+
+411
+00:18:22,000 --> 00:18:27,600
+não encontrar mais contas comuns cujo
+
+412
+00:18:24,640 --> 00:18:30,760
+número da conta seja igual ao campo
+
+413
+00:18:27,600 --> 00:18:34,200
+número da conta out pessoa então esta
+
+414
+00:18:30,760 --> 00:18:36,799
+foi a nossa primeira aula sobre o
+
+415
+00:18:34,200 --> 00:18:38,280
+mapeamento de tabelas relacionais
+
+416
+00:18:36,799 --> 00:18:40,640
+mamento de classes em tabelas
+
+417
+00:18:38,280 --> 00:18:42,360
+relacionais eu espero que vocês tenham
+
+418
+00:18:40,640 --> 00:18:46,240
+achado essa aula
+
+419
+00:18:42,360 --> 00:18:47,799
+útil e agradeço a atenção de vocês peço
+
+420
+00:18:46,240 --> 00:18:51,360
+que se vocês gostaram
+
+421
+00:18:47,799 --> 00:18:54,760
+eh curtam e compartilh esse vídeo e nós
+
+422
+00:18:51,360 --> 00:18:54,760
+nos vemos na próxima
+
+423
+00:18:57,320 --> 00:19:00,320
+aula
+

@@ -1,0 +1,1404 @@
+1
+00:00:01,040 --> 00:00:04,799
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,800 --> 00:00:06,600
+de software com ênfase imel Eu sou
+
+3
+00:00:04,799 --> 00:00:08,080
+professor Janes Guedes e eu já atua na
+
+4
+00:00:06,600 --> 00:00:09,960
+área de modelagem de software H vários
+
+5
+00:00:08,080 --> 00:00:11,200
+anos eu tenho quatro Dios publicados
+
+6
+00:00:09,960 --> 00:00:12,599
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,200 --> 00:00:14,120
+diversas palestras e cursos técnicos
+
+8
+00:00:12,599 --> 00:00:16,800
+sobre modelagem de software utilizando a
+
+9
+00:00:14,120 --> 00:00:18,480
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:16,800 --> 00:00:20,840
+continuidade ao tema de verificação e
+
+11
+00:00:18,480 --> 00:00:23,640
+validação de software dessa vez
+
+12
+00:00:20,840 --> 00:00:25,760
+abordando a classificação das principais
+
+13
+00:00:23,640 --> 00:00:28,119
+técnicas de
+
+14
+00:00:25,760 --> 00:00:31,119
+verificação Então vamos iniciar nossa
+
+15
+00:00:28,119 --> 00:00:31,119
+aula
+
+16
+00:00:35,600 --> 00:00:40,200
+Então vamos
+
+17
+00:00:37,559 --> 00:00:43,079
+iniciar basicamente existem quatro
+
+18
+00:00:40,200 --> 00:00:45,000
+técnicas de verificação principais Essas
+
+19
+00:00:43,079 --> 00:00:47,960
+são as mais conhecidas as revisões
+
+20
+00:00:45,000 --> 00:00:49,840
+técnicas ou technical reviews as
+
+21
+00:00:47,960 --> 00:00:52,960
+revisões de apresentação ou
+
+22
+00:00:49,840 --> 00:00:56,399
+walks as inspeções e as
+
+23
+00:00:52,960 --> 00:01:00,559
+auditorias a as revisões técnicas Elas
+
+24
+00:00:56,399 --> 00:01:04,439
+têm um nível de formalismo e uma
+
+25
+00:01:00,559 --> 00:01:07,080
+profundidade de inspeção um pouco mais
+
+26
+00:01:04,439 --> 00:01:09,960
+baixo em relação às inspeções de
+
+27
+00:01:07,080 --> 00:01:12,200
+auditorias e as revisões de apresentação
+
+28
+00:01:09,960 --> 00:01:13,680
+são ainda mais leves em relação às
+
+29
+00:01:12,200 --> 00:01:15,200
+revisões técnicas as revisões de
+
+30
+00:01:13,680 --> 00:01:19,079
+apresentação são um tipo de revisão
+
+31
+00:01:15,200 --> 00:01:21,360
+técnica já as inspeções elas possuem uma
+
+32
+00:01:19,079 --> 00:01:25,479
+profundidade um nível de formalismo
+
+33
+00:01:21,360 --> 00:01:28,240
+maior e conseguem normalmente encontrar
+
+34
+00:01:25,479 --> 00:01:31,079
+mais defeitos que as revisões técnicas e
+
+35
+00:01:28,240 --> 00:01:33,399
+as auditorias embora embora elas sejam
+
+36
+00:01:31,079 --> 00:01:37,200
+mais voltadas para verificar
+
+37
+00:01:33,399 --> 00:01:39,759
+conformidade com padrões e processos que
+
+38
+00:01:37,200 --> 00:01:44,200
+são adotados por uma empresa por exemplo
+
+39
+00:01:39,759 --> 00:01:46,000
+para ser certificada elas são ainda mais
+
+40
+00:01:44,200 --> 00:01:47,360
+rígidas ainda mais formais que as
+
+41
+00:01:46,000 --> 00:01:50,280
+inspeções
+
+42
+00:01:47,360 --> 00:01:52,000
+bom nós vamos falar um pouquinho sobre
+
+43
+00:01:50,280 --> 00:01:54,960
+cada uma dessas
+
+44
+00:01:52,000 --> 00:01:59,960
+técnicas então começando pelas revisões
+
+45
+00:01:54,960 --> 00:02:03,200
+técnicas ou technical reviews então elas
+
+46
+00:01:59,960 --> 00:02:06,200
+buscam avaliar determinados artefatos
+
+47
+00:02:03,200 --> 00:02:08,360
+tentando verificar se eles satisfazem
+
+48
+00:02:06,200 --> 00:02:10,879
+determinados padrões determinadas
+
+49
+00:02:08,360 --> 00:02:13,319
+especificações embora possam ser
+
+50
+00:02:10,879 --> 00:02:16,400
+utilizadas para inspecionar em busca de
+
+51
+00:02:13,319 --> 00:02:19,200
+outros tipos de erros ah elas também
+
+52
+00:02:16,400 --> 00:02:22,200
+podem ser utilizadas para determinar se
+
+53
+00:02:19,200 --> 00:02:24,840
+modificações que foram pedidos para um
+
+54
+00:02:22,200 --> 00:02:27,680
+artefato se elas foram realmente
+
+55
+00:02:24,840 --> 00:02:30,319
+efetuadas e de maneira
+
+56
+00:02:27,680 --> 00:02:32,200
+correta as revisões elas cum vão ser
+
+57
+00:02:30,319 --> 00:02:34,560
+como eu já falei anteriormente menos
+
+58
+00:02:32,200 --> 00:02:37,400
+formais e profundas do que as inspeções
+
+59
+00:02:34,560 --> 00:02:40,200
+e elas são executadas por especialistas
+
+60
+00:02:37,400 --> 00:02:40,200
+técnicos em
+
+61
+00:02:40,959 --> 00:02:47,760
+geral as revisões técnicas Elas têm um
+
+62
+00:02:44,760 --> 00:02:50,280
+enfoque maior em verificar a qualidade
+
+63
+00:02:47,760 --> 00:02:52,720
+da documentação principalmente com
+
+64
+00:02:50,280 --> 00:02:55,440
+relação aos padrões adotados Mas elas
+
+65
+00:02:52,720 --> 00:02:58,080
+podem perfeitamente ser utilizadas para
+
+66
+00:02:55,440 --> 00:03:00,720
+verificar outros tipos de erros e
+
+67
+00:02:58,080 --> 00:03:02,920
+anomalias e elas costumam produzir um
+
+68
+00:03:00,720 --> 00:03:05,760
+relatório com sugestões de
+
+69
+00:03:02,920 --> 00:03:07,959
+melhorias na verdade em muitos casos
+
+70
+00:03:05,760 --> 00:03:10,400
+revisões técnicas às vezes se confunde
+
+71
+00:03:07,959 --> 00:03:13,920
+um pouco com inspeções mas
+
+72
+00:03:10,400 --> 00:03:16,519
+eh em teoria revisões técnicas elas são
+
+73
+00:03:13,920 --> 00:03:19,040
+menos formais que as inspeções buscam
+
+74
+00:03:16,519 --> 00:03:21,319
+por menos tipos de erros mas como eu
+
+75
+00:03:19,040 --> 00:03:25,879
+falei podem ser utilizadas para
+
+76
+00:03:21,319 --> 00:03:28,040
+eh inspecionar avaliar documentos atrás
+
+77
+00:03:25,879 --> 00:03:31,879
+de erros diversos
+
+78
+00:03:28,040 --> 00:03:35,159
+Ahã as revisões técnicas então elas são
+
+79
+00:03:31,879 --> 00:03:37,159
+mais comumente aplicadas em documentos
+
+80
+00:03:35,159 --> 00:03:38,920
+de especificação de requisitos ou em
+
+81
+00:03:37,159 --> 00:03:41,560
+documentos que contenham descrições de
+
+82
+00:03:38,920 --> 00:03:44,920
+testes porém podem ser aplicados em
+
+83
+00:03:41,560 --> 00:03:44,920
+outros tipos de artefatos
+
+84
+00:03:45,400 --> 00:03:51,360
+perfeitamente então o objetivo principal
+
+85
+00:03:48,159 --> 00:03:54,879
+das revisões técnicas é verificar a a
+
+86
+00:03:51,360 --> 00:03:56,720
+conformidade do artefato com padrões
+
+87
+00:03:54,879 --> 00:03:59,879
+adotados pela empresa padrões de
+
+88
+00:03:56,720 --> 00:04:03,040
+processo adotados pela empresa e também
+
+89
+00:03:59,879 --> 00:04:05,959
+se os atributos de qualidade do artefato
+
+90
+00:04:03,040 --> 00:04:08,120
+estão sendo atendidos de forma correta
+
+91
+00:04:05,959 --> 00:04:09,799
+de forma satisfatória esses atributos de
+
+92
+00:04:08,120 --> 00:04:13,079
+qualidade pode ser
+
+93
+00:04:09,799 --> 00:04:14,519
+completude verificabilidade ou seja seus
+
+94
+00:04:13,079 --> 00:04:17,359
+requisitos podem ser verificados por
+
+95
+00:04:14,519 --> 00:04:19,079
+exemplo correismo se eles estão corretos
+
+96
+00:04:17,359 --> 00:04:21,400
+rastreabilidad se eu posso determinar
+
+97
+00:04:19,079 --> 00:04:24,199
+sua origem consistência se eles não
+
+98
+00:04:21,400 --> 00:04:26,639
+estão em conflitos manutenibilidade se
+
+99
+00:04:24,199 --> 00:04:29,720
+eles são passíveis de manutenção e
+
+100
+00:04:26,639 --> 00:04:31,960
+evolução de maneira razoavelmente fácil
+
+101
+00:04:29,720 --> 00:04:34,320
+não ambiguidade se eles são passíveis de
+
+102
+00:04:31,960 --> 00:04:38,320
+somente uma interpretação reusabilidade
+
+103
+00:04:34,320 --> 00:04:40,120
+se é previsto que ah o código produzido
+
+104
+00:04:38,320 --> 00:04:42,039
+para especificação de requisitos poderá
+
+105
+00:04:40,120 --> 00:04:43,680
+ser reutilizado em outros em outros
+
+106
+00:04:42,039 --> 00:04:47,320
+projetos
+
+107
+00:04:43,680 --> 00:04:50,000
+Ah aqui aqui eu estou eu estou enfocando
+
+108
+00:04:47,320 --> 00:04:52,280
+especificamente H especificações de
+
+109
+00:04:50,000 --> 00:04:56,919
+requisitos porque é um dos artefatos que
+
+110
+00:04:52,280 --> 00:04:59,680
+são mais abordados por esse tipo de
+
+111
+00:04:56,919 --> 00:05:02,479
+revisão e existem também as revisões de
+
+112
+00:04:59,680 --> 00:05:04,120
+apresentação ou walkthroughs ou passeios
+
+113
+00:05:02,479 --> 00:05:07,680
+ou passo a passo
+
+114
+00:05:04,120 --> 00:05:11,000
+Ah também são revisões técnicas porém em
+
+115
+00:05:07,680 --> 00:05:14,800
+geral com cuio mais informal
+
+116
+00:05:11,000 --> 00:05:17,520
+H basicamente o nome já diz é o conteúdo
+
+117
+00:05:14,800 --> 00:05:20,080
+do documento do artefato é apresentado a
+
+118
+00:05:17,520 --> 00:05:22,960
+um determinado grupo
+
+119
+00:05:20,080 --> 00:05:25,360
+Ahã esse conteúdo é apresentado de forma
+
+120
+00:05:22,960 --> 00:05:27,880
+lógica em uma ordem lógica há um grupo
+
+121
+00:05:25,360 --> 00:05:29,960
+de revisores que vai verificar o
+
+122
+00:05:27,880 --> 00:05:32,160
+material à medida que ele vai ser
+
+123
+00:05:29,960 --> 00:05:35,400
+apresentado e
+
+124
+00:05:32,160 --> 00:05:38,400
+produzindo comentários produzindo
+
+125
+00:05:35,400 --> 00:05:40,919
+pareceres informais com possíveis
+
+126
+00:05:38,400 --> 00:05:44,440
+sugestões para melhorar o
+
+127
+00:05:40,919 --> 00:05:46,600
+artefato Então ela esse tipo de revisão
+
+128
+00:05:44,440 --> 00:05:50,000
+uma vez que os participantes ele assumem
+
+129
+00:05:46,600 --> 00:05:51,880
+um papel mais passivo mais de observação
+
+130
+00:05:50,000 --> 00:05:54,720
+ela pode envolver o número maior de
+
+131
+00:05:51,880 --> 00:05:58,199
+participantes possui uma eficácia média
+
+132
+00:05:54,720 --> 00:06:00,960
+para detecção de defeitos e em geral são
+
+133
+00:05:58,199 --> 00:06:03,919
+mais utilizadas ao ao final de Marcos de
+
+134
+00:06:00,960 --> 00:06:06,199
+projeto quando uma determinada atividade
+
+135
+00:06:03,919 --> 00:06:08,160
+uma determinada fase ela é concluída
+
+136
+00:06:06,199 --> 00:06:11,599
+Então são apresentados os artefatos que
+
+137
+00:06:08,160 --> 00:06:14,039
+foram produzidos naquela
+
+138
+00:06:11,599 --> 00:06:15,639
+fase Então essas são as revisões de
+
+139
+00:06:14,039 --> 00:06:17,240
+apresentação agora vamos falar sobre
+
+140
+00:06:15,639 --> 00:06:19,919
+inspeções ou
+
+141
+00:06:17,240 --> 00:06:23,680
+inspections inspeções elas são mais
+
+142
+00:06:19,919 --> 00:06:25,880
+formais em geral elas buscam por mais
+
+143
+00:06:23,680 --> 00:06:30,280
+defeitos que as revisões técnicas
+
+144
+00:06:25,880 --> 00:06:32,479
+possuem um grau de profundidade e de
+
+145
+00:06:30,280 --> 00:06:35,560
+acerto Maior Que As revisões
+
+146
+00:06:32,479 --> 00:06:37,319
+técnicas Mas como eu já falei ah muitas
+
+147
+00:06:35,560 --> 00:06:39,319
+vezes revisões técnicas inspeções se
+
+148
+00:06:37,319 --> 00:06:42,680
+confundiu um pouco em teoria revisões
+
+149
+00:06:39,319 --> 00:06:44,840
+técnicas são menos formais inspeções são
+
+150
+00:06:42,680 --> 00:06:46,280
+mais formais e buscam por mais erros mas
+
+151
+00:06:44,840 --> 00:06:48,720
+como eu falei anteriormente revisões
+
+152
+00:06:46,280 --> 00:06:52,840
+técnicas podem ser aplicadas em qualquer
+
+153
+00:06:48,720 --> 00:06:56,080
+artefato também então
+
+154
+00:06:52,840 --> 00:06:58,599
+ã as inspeções Elas têm como objetivo
+
+155
+00:06:56,080 --> 00:07:00,720
+principal identificar e remover defeitos
+
+156
+00:06:58,599 --> 00:07:02,680
+elas geram listas de defeitos com
+
+157
+00:07:00,720 --> 00:07:04,479
+classificações padronizadas Isso é uma
+
+158
+00:07:02,680 --> 00:07:07,560
+característica das expressões os
+
+159
+00:07:04,479 --> 00:07:09,800
+defeitos as anomalias os erros as falhas
+
+160
+00:07:07,560 --> 00:07:13,280
+elas são possuem classificações
+
+161
+00:07:09,800 --> 00:07:17,360
+diversas e exigem que os autores que
+
+162
+00:07:13,280 --> 00:07:20,479
+produziram os artefatos removam esses
+
+163
+00:07:17,360 --> 00:07:23,879
+defeitos Então as inspeções elas se
+
+164
+00:07:20,479 --> 00:07:28,680
+caracterizam por ser mais rigorosas e
+
+165
+00:07:23,879 --> 00:07:32,560
+mais formais que as as técnicas de
+
+166
+00:07:28,680 --> 00:07:35,599
+inspeção aliás as revisões técnicas
+
+167
+00:07:32,560 --> 00:07:38,280
+eh Elas têm papéis bem definidos como
+
+168
+00:07:35,599 --> 00:07:41,280
+moderador revisores e autores que as
+
+169
+00:07:38,280 --> 00:07:44,000
+revisões técnicas muitas vezes não têm
+
+170
+00:07:41,280 --> 00:07:47,039
+elas seguem etapas bem estabelecidas
+
+171
+00:07:44,000 --> 00:07:50,240
+como por exemplo preparação prévia da
+
+172
+00:07:47,039 --> 00:07:53,680
+documentação definição da equipe
+
+173
+00:07:50,240 --> 00:07:56,120
+estabelecimento do local e da data das
+
+174
+00:07:53,680 --> 00:07:58,440
+das reuniões a realização das reuniões
+
+175
+00:07:56,120 --> 00:08:00,759
+propriamente dito e o acompanhamento das
+
+176
+00:07:58,440 --> 00:08:03,039
+correções relativ aos defeitos
+
+177
+00:08:00,759 --> 00:08:06,319
+encontrados elas produzem também
+
+178
+00:08:03,039 --> 00:08:06,319
+relatórios de defeitos mais
+
+179
+00:08:06,479 --> 00:08:11,639
+detalhados ã Então as as expões
+
+180
+00:08:09,919 --> 00:08:13,560
+basicamente elas podem ser aplicadas em
+
+181
+00:08:11,639 --> 00:08:15,599
+qualquer tipo de artefato como
+
+182
+00:08:13,560 --> 00:08:18,039
+documentações contendo especificações
+
+183
+00:08:15,599 --> 00:08:19,400
+requisitos ou modelos arquiteturais ou
+
+184
+00:08:18,039 --> 00:08:23,479
+modelos de projeto
+
+185
+00:08:19,400 --> 00:08:25,560
+detalhado código Fontes eh testes como
+
+186
+00:08:23,479 --> 00:08:28,360
+caso de testes resultados dos Testes
+
+187
+00:08:25,560 --> 00:08:28,360
+esse tipo de
+
+188
+00:08:28,440 --> 00:08:34,560
+coisa as inspeções Elas costumam seguir
+
+189
+00:08:32,279 --> 00:08:37,320
+seis passos que são de planejamento
+
+190
+00:08:34,560 --> 00:08:40,399
+visão geral preparação realização da
+
+191
+00:08:37,320 --> 00:08:43,479
+inspeção retrabalho e revisão aqui do
+
+192
+00:08:40,399 --> 00:08:45,600
+lado nós temos uma figura um diagrama
+
+193
+00:08:43,479 --> 00:08:49,240
+feito no diagrama de atividades dol que
+
+194
+00:08:45,600 --> 00:08:51,720
+demonstra a os passos para executar as
+
+195
+00:08:49,240 --> 00:08:54,040
+inspeções então Aqui nós temos H três
+
+196
+00:08:51,720 --> 00:08:59,440
+ris de natação uma representando o
+
+197
+00:08:54,040 --> 00:09:01,959
+moderador que é o O organizador o Face
+
+198
+00:08:59,440 --> 00:09:04,920
+facilitador que permite que que as
+
+199
+00:09:01,959 --> 00:09:07,160
+inspeções sejam realizadas a equipe de
+
+200
+00:09:04,920 --> 00:09:09,920
+inspeção priamente Dita e os autores dos
+
+201
+00:09:07,160 --> 00:09:12,120
+artefatos então o moderador ele faz
+
+202
+00:09:09,920 --> 00:09:14,480
+grande parte do trabalho ele seleciona
+
+203
+00:09:12,120 --> 00:09:16,839
+os artefatos que devem ser inspecionados
+
+204
+00:09:14,480 --> 00:09:18,560
+seleciona a equipe com base no
+
+205
+00:09:16,839 --> 00:09:21,079
+conhecimento que elas têm sobre o tipo
+
+206
+00:09:18,560 --> 00:09:24,959
+de artefato que vai ser inspecionado
+
+207
+00:09:21,079 --> 00:09:27,480
+atribui funções aos membros da
+
+208
+00:09:24,959 --> 00:09:28,839
+equipe realiza uma visão geral a
+
+209
+00:09:27,480 --> 00:09:30,160
+respeito dos artefatos que vão ser
+
+210
+00:09:28,839 --> 00:09:32,480
+inspecionados
+
+211
+00:09:30,160 --> 00:09:34,279
+explica como funciona a técnica de
+
+212
+00:09:32,480 --> 00:09:36,320
+inspeção que vai ser utilizada e como
+
+213
+00:09:34,279 --> 00:09:39,839
+classificar os os defeitos de acordo com
+
+214
+00:09:36,320 --> 00:09:41,959
+a técnica em questão eh também apresenta
+
+215
+00:09:39,839 --> 00:09:44,880
+os formulários que vão ser utilizados
+
+216
+00:09:41,959 --> 00:09:48,519
+para a execução da técnica e estabelece
+
+217
+00:09:44,880 --> 00:09:52,360
+a data horário e local das inspeções
+
+218
+00:09:48,519 --> 00:09:55,320
+Quando essas datas são atingidas
+
+219
+00:09:52,360 --> 00:09:57,079
+a equipe de inspeção ela inspeciona os
+
+220
+00:09:55,320 --> 00:10:00,120
+artefatos de acordo com a técnica e
+
+221
+00:09:57,079 --> 00:10:02,720
+formulários que foi selecionado
+
+222
+00:10:00,120 --> 00:10:06,040
+e os defeitos encontrados são corrigidos
+
+223
+00:10:02,720 --> 00:10:09,079
+pelos autores depois o moderador muitas
+
+224
+00:10:06,040 --> 00:10:11,760
+vezes em conjunto com os autores revisa
+
+225
+00:10:09,079 --> 00:10:16,040
+as correções feitas para verificar se os
+
+226
+00:10:11,760 --> 00:10:19,480
+artefatos foram corrigidos eh a contento
+
+227
+00:10:16,040 --> 00:10:22,040
+e se outros erros não foram
+
+228
+00:10:19,480 --> 00:10:23,680
+inseridos bom falar um pouquinho sobre
+
+229
+00:10:22,040 --> 00:10:26,480
+cada uma das etapas das inspeções
+
+230
+00:10:23,680 --> 00:10:29,320
+durante o planejamento são selecionados
+
+231
+00:10:26,480 --> 00:10:31,959
+os documentos ou artefatos que vão ser
+
+232
+00:10:29,320 --> 00:10:33,800
+ionados e os membros da equipe que irão
+
+233
+00:10:31,959 --> 00:10:35,800
+inspecionar esses Artefatos de acordo
+
+234
+00:10:33,800 --> 00:10:38,320
+com o seu conhecimento a respeito do
+
+235
+00:10:35,800 --> 00:10:40,279
+tipo de artefato em questão também se
+
+236
+00:10:38,320 --> 00:10:42,519
+Reserva um local em que vão ser
+
+237
+00:10:40,279 --> 00:10:45,320
+realizadas as sessões de inspeção e se
+
+238
+00:10:42,519 --> 00:10:47,760
+marcam datas para as inspeções serem
+
+239
+00:10:45,320 --> 00:10:51,399
+realizadas
+
+240
+00:10:47,760 --> 00:10:55,160
+ah depois na etapa de visão geral ah são
+
+241
+00:10:51,399 --> 00:10:58,760
+atribuídas funções aos membros da equipe
+
+242
+00:10:55,160 --> 00:11:01,920
+e os artefatos são apresentados de
+
+243
+00:10:58,760 --> 00:11:05,399
+maneira geral para esses
+
+244
+00:11:01,920 --> 00:11:08,440
+membros depois na fase de preparação os
+
+245
+00:11:05,399 --> 00:11:09,959
+ã os membros da equipe são ensinados a
+
+246
+00:11:08,440 --> 00:11:11,680
+como classificar os defeitos de acordo
+
+247
+00:11:09,959 --> 00:11:14,160
+com a técnica exp porita
+
+248
+00:11:11,680 --> 00:11:17,279
+Ah e também se explica os formulários
+
+249
+00:11:14,160 --> 00:11:20,600
+que são necessários para a execução da
+
+250
+00:11:17,279 --> 00:11:23,680
+técnica depois é realizada a inspeção
+
+251
+00:11:20,600 --> 00:11:25,000
+priamente dita então isso pode ser feito
+
+252
+00:11:23,680 --> 00:11:26,360
+por meio de uma ou mais sessões de
+
+253
+00:11:25,000 --> 00:11:29,560
+trabalho
+
+254
+00:11:26,360 --> 00:11:32,040
+ah nessas sessões os participantes antes
+
+255
+00:11:29,560 --> 00:11:37,440
+eles analisam o artefato em questão em
+
+256
+00:11:32,040 --> 00:11:40,959
+busca de defeitos anomalias erros falhas
+
+257
+00:11:37,440 --> 00:11:42,320
+ã falhas em erros de padronização esse
+
+258
+00:11:40,959 --> 00:11:46,639
+tipo de
+
+259
+00:11:42,320 --> 00:11:49,839
+coisa fta de padronização no caso depois
+
+260
+00:11:46,639 --> 00:11:52,680
+eh se passa paraa etapa de retrabalho
+
+261
+00:11:49,839 --> 00:11:55,279
+Então os defeitos que foram detectados e
+
+262
+00:11:52,680 --> 00:11:57,720
+documentados eles são repassados para o
+
+263
+00:11:55,279 --> 00:11:59,839
+autor do artefato e é dado um prazo para
+
+264
+00:11:57,720 --> 00:12:02,200
+que ele corrija os artefatos de acordo
+
+265
+00:11:59,839 --> 00:12:05,920
+com os defeitos encontrados
+
+266
+00:12:02,200 --> 00:12:08,160
+Ah então o autor ele precisa alterar o
+
+267
+00:12:05,920 --> 00:12:10,600
+documento remover os
+
+268
+00:12:08,160 --> 00:12:13,079
+defeitos depois na fase revisão o
+
+269
+00:12:10,600 --> 00:12:15,920
+moderador muitas vezes em conjunto com o
+
+270
+00:12:13,079 --> 00:12:18,360
+autor ele Confere o produto revisado
+
+271
+00:12:15,920 --> 00:12:22,680
+para garantir que as correções foram
+
+272
+00:12:18,360 --> 00:12:24,880
+realmente feitas e que nenhum defeito
+
+273
+00:12:22,680 --> 00:12:29,000
+foi Deixado para trás ou que nenhum
+
+274
+00:12:24,880 --> 00:12:29,000
+defeito novo foi introduzido
+
+275
+00:12:29,399 --> 00:12:34,199
+e depois nós temos as auditorias de
+
+276
+00:12:31,360 --> 00:12:37,800
+qualidade que são as mais formais de
+
+277
+00:12:34,199 --> 00:12:40,760
+todas Então as auditorias Elas costumam
+
+278
+00:12:37,800 --> 00:12:42,880
+Verificar se os projetos e processos de
+
+279
+00:12:40,760 --> 00:12:45,240
+desenvolvimento da empresa estão de
+
+280
+00:12:42,880 --> 00:12:48,000
+acordo com normas regulamentações ou
+
+281
+00:12:45,240 --> 00:12:50,959
+padrões pré-definidos essas normas e
+
+282
+00:12:48,000 --> 00:12:53,240
+padrões elas podem ser internas da da
+
+283
+00:12:50,959 --> 00:12:55,120
+empresa mas muitas vezes elas são
+
+284
+00:12:53,240 --> 00:12:58,399
+externas
+
+285
+00:12:55,120 --> 00:13:01,519
+quando por exemplo uma empresa de
+
+286
+00:12:58,399 --> 00:13:04,680
+desenvolvimento software ela quer Eh Ser
+
+287
+00:13:01,519 --> 00:13:07,399
+aprovada num determinado programa de
+
+288
+00:13:04,680 --> 00:13:11,279
+certificação como por exemplo cmmi ou
+
+289
+00:13:07,399 --> 00:13:12,800
+MPS BR então como eu falei as auditorias
+
+290
+00:13:11,279 --> 00:13:15,240
+possuem um nível muito alto de
+
+291
+00:13:12,800 --> 00:13:18,639
+formalismo elas podem ser internas ou
+
+292
+00:13:15,240 --> 00:13:21,360
+externas quando são internas elas também
+
+293
+00:13:18,639 --> 00:13:24,600
+podem ser aplicadas para determinar se
+
+294
+00:13:21,360 --> 00:13:28,120
+erros encontrados h durante a aplicação
+
+295
+00:13:24,600 --> 00:13:29,120
+de outras técnicas foram realmente
+
+296
+00:13:28,120 --> 00:13:31,279
+corrigidos
+
+297
+00:13:29,120 --> 00:13:34,959
+[Música]
+
+298
+00:13:31,279 --> 00:13:37,199
+Ah e quando elas são realizadas por
+
+299
+00:13:34,959 --> 00:13:40,440
+auditores externos elas se concentram em
+
+300
+00:13:37,199 --> 00:13:42,040
+Verificar se os projetos e processos de
+
+301
+00:13:40,440 --> 00:13:44,320
+desenvolvimento da empresa estão em
+
+302
+00:13:42,040 --> 00:13:46,839
+conformidade com padrões normas ou
+
+303
+00:13:44,320 --> 00:13:48,839
+requisitos de modelos de maturidade
+
+304
+00:13:46,839 --> 00:13:52,040
+então elas podem ser utilizadas para
+
+305
+00:13:48,839 --> 00:13:54,560
+para determinar por exemplo o nível cmmi
+
+306
+00:13:52,040 --> 00:13:58,199
+o nível de maturidade de uma organização
+
+307
+00:13:54,560 --> 00:14:01,720
+ou nível MPS BR por exemplo e elas
+
+308
+00:13:58,199 --> 00:14:01,720
+produzem os de
+
+309
+00:14:02,399 --> 00:14:08,040
+conformidade as auditorias internas elas
+
+310
+00:14:05,440 --> 00:14:11,440
+podem ser aplicadas a qualquer artefato
+
+311
+00:14:08,040 --> 00:14:13,560
+quando se tenta verificar que problemas
+
+312
+00:14:11,440 --> 00:14:16,079
+encontrados por outras técnicas foram
+
+313
+00:14:13,560 --> 00:14:20,000
+efetivamente corrigidos e que outros
+
+314
+00:14:16,079 --> 00:14:21,519
+erros não foram inseridos e se não
+
+315
+00:14:20,000 --> 00:14:23,800
+restou nada para ser
+
+316
+00:14:21,519 --> 00:14:26,240
+corrigido Mas elas também podem ser
+
+317
+00:14:23,800 --> 00:14:27,720
+aplicadas em projetos de software para
+
+318
+00:14:26,240 --> 00:14:29,279
+garantir que os processos de
+
+319
+00:14:27,720 --> 00:14:32,279
+desenvolvimento da empresa estão
+
+320
+00:14:29,279 --> 00:14:34,160
+realmente sendo aplicados corretamente
+
+321
+00:14:32,279 --> 00:14:35,680
+ela pode ser aplicada nos próprios
+
+322
+00:14:34,160 --> 00:14:38,519
+processos de desenvolvimento de software
+
+323
+00:14:35,680 --> 00:14:40,880
+quando se tenta verificar a qualidade
+
+324
+00:14:38,519 --> 00:14:44,800
+desses processos para tentar garantir
+
+325
+00:14:40,880 --> 00:14:47,399
+que a empresa possa subir de nível num
+
+326
+00:14:44,800 --> 00:14:50,079
+programa de qualidade num programa de
+
+327
+00:14:47,399 --> 00:14:51,800
+maturidade e também Verificar se os
+
+328
+00:14:50,079 --> 00:14:53,560
+programas de qualidade estão sendo
+
+329
+00:14:51,800 --> 00:14:56,560
+seguidos se a empresa está evoluindo
+
+330
+00:14:53,560 --> 00:14:59,600
+nesses programas esse tipo de
+
+331
+00:14:56,560 --> 00:15:01,600
+coisa já as auditores externos elas se
+
+332
+00:14:59,600 --> 00:15:02,959
+concentram em projetos de software
+
+333
+00:15:01,600 --> 00:15:04,320
+quando elas querem garantir que o
+
+334
+00:15:02,959 --> 00:15:06,279
+processo de desenvolvimento que está
+
+335
+00:15:04,320 --> 00:15:09,120
+sendo adotado paraa empresa realmente
+
+336
+00:15:06,279 --> 00:15:14,000
+está sendo aplicado e de forma correta
+
+337
+00:15:09,120 --> 00:15:16,160
+eh em geral ela também é mais utilizada
+
+338
+00:15:14,000 --> 00:15:17,800
+para garantir que os processos de
+
+339
+00:15:16,160 --> 00:15:20,320
+desenvolvimento de software e os
+
+340
+00:15:17,800 --> 00:15:25,759
+programas de qualidade da empresa
+
+341
+00:15:20,320 --> 00:15:29,639
+merecem receber um novo grau de
+
+342
+00:15:25,759 --> 00:15:32,040
+maturidade e é isso nós terminamos essa
+
+343
+00:15:29,639 --> 00:15:35,160
+aula sobre classificação das técnicas de
+
+344
+00:15:32,040 --> 00:15:39,399
+verificação eu espero que vocês tenham
+
+345
+00:15:35,160 --> 00:15:41,040
+considerado essa aula adequada se vocês
+
+346
+00:15:39,399 --> 00:15:43,560
+gostaram dessa aula eu peço que vocês
+
+347
+00:15:41,040 --> 00:15:45,279
+curtam esse vídeo compartilhe com quem
+
+348
+00:15:43,560 --> 00:15:46,600
+possa se interessar e se ainda não
+
+349
+00:15:45,279 --> 00:15:49,519
+estiverem inscritos eu peço que se
+
+350
+00:15:46,600 --> 00:15:53,880
+inscrevam no canal obrigado pela atenção
+
+351
+00:15:49,519 --> 00:15:53,880
+nós nos vemos nos próximos vídeos
+

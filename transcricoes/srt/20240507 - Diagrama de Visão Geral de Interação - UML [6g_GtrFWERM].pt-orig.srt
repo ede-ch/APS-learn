@@ -1,0 +1,920 @@
+1
+00:00:01,680 --> 00:00:05,680
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,600 --> 00:00:07,560
+de software com ênfase ml Eu sou
+
+3
+00:00:05,680 --> 00:00:09,200
+professor Janes Guedes e eu já atuo na
+
+4
+00:00:07,560 --> 00:00:11,240
+área de modelagem de software há vários
+
+5
+00:00:09,200 --> 00:00:13,200
+anos eu tenho quatro livros publicados
+
+6
+00:00:11,240 --> 00:00:14,719
+sobre o assunto e eu já ministrei
+
+7
+00:00:13,200 --> 00:00:16,480
+diversas palestras e cursos técnicos
+
+8
+00:00:14,719 --> 00:00:19,279
+sobre modelagem de software utilizando a
+
+9
+00:00:16,480 --> 00:00:21,519
+linguagem uml na aula de hoje eu
+
+10
+00:00:19,279 --> 00:00:23,840
+pretendo apresentar o diagrama divisão
+
+11
+00:00:21,519 --> 00:00:26,920
+Geral de interação que como o nome já
+
+12
+00:00:23,840 --> 00:00:30,080
+diz ele é utilizado para representar um
+
+13
+00:00:26,920 --> 00:00:32,920
+processo abrangente contendo vários
+
+14
+00:00:30,080 --> 00:00:35,879
+pequenos processos então vamos dar
+
+15
+00:00:32,920 --> 00:00:35,879
+início à nossa
+
+16
+00:00:38,960 --> 00:00:43,840
+aula então eu gosto sempre de fazer uma
+
+17
+00:00:41,520 --> 00:00:45,960
+pequena propaganda eu já publiquei
+
+18
+00:00:43,840 --> 00:00:48,360
+quatro livros sobre o ML o meu primeiro
+
+19
+00:00:45,960 --> 00:00:50,760
+livro foi M uma abordagem prática que na
+
+20
+00:00:48,360 --> 00:00:54,000
+época tratava da omr 1.5 mas já abordava
+
+21
+00:00:50,760 --> 00:00:56,440
+o m2 no final do livro depois eu lancei
+
+22
+00:00:54,000 --> 00:00:59,079
+o livro MR2 guia de consulta rápida que
+
+23
+00:00:56,440 --> 00:01:01,680
+era exclusivo sobre o MR2 depois eu
+
+24
+00:00:59,079 --> 00:01:03,920
+lancei o MR2 guia prático e finalmente
+
+25
+00:01:01,680 --> 00:01:06,280
+eu lancei o livro MR2 uma abordagem
+
+26
+00:01:03,920 --> 00:01:08,159
+prática que é o meu livro mais completo
+
+27
+00:01:06,280 --> 00:01:09,400
+mais atualizado que já se encontra na
+
+28
+00:01:08,159 --> 00:01:12,200
+terceira
+
+29
+00:01:09,400 --> 00:01:13,799
+Edição bom então vamos começar a falar
+
+30
+00:01:12,200 --> 00:01:16,640
+sobre o diagrama divisão Geral de
+
+31
+00:01:13,799 --> 00:01:18,000
+interação ele é uma variação do diagrama
+
+32
+00:01:16,640 --> 00:01:21,439
+de atividade
+
+33
+00:01:18,000 --> 00:01:23,079
+o como o nome já diz ele apresenta uma
+
+34
+00:01:21,439 --> 00:01:27,479
+visão geral de uma
+
+35
+00:01:23,079 --> 00:01:30,680
+interação de um controle de fluxo que
+
+36
+00:01:27,479 --> 00:01:32,840
+muitas vezes contém vários processos que
+
+37
+00:01:30,680 --> 00:01:33,920
+são necessários para demonstrar um
+
+38
+00:01:32,840 --> 00:01:36,560
+processo
+
+39
+00:01:33,920 --> 00:01:38,680
+geral Então como o nome já diz ele é
+
+40
+00:01:36,560 --> 00:01:41,079
+útil para dar uma visão Geral de um
+
+41
+00:01:38,680 --> 00:01:44,680
+processo
+
+42
+00:01:41,079 --> 00:01:45,759
+e ele utiliza Quadros no lugar dos Nós
+
+43
+00:01:44,680 --> 00:01:48,159
+de
+
+44
+00:01:45,759 --> 00:01:49,680
+ação conforme já foi estudado no
+
+45
+00:01:48,159 --> 00:01:51,960
+diagrama de atividade nós de ação
+
+46
+00:01:49,680 --> 00:01:54,000
+representa um passo num diagrama de
+
+47
+00:01:51,960 --> 00:01:55,840
+atividades no diagrama de divisão geral
+
+48
+00:01:54,000 --> 00:01:58,799
+se utilizam quadros ao invés de nos de
+
+49
+00:01:55,840 --> 00:02:00,960
+ação mas alguns símbolos do diagrama de
+
+50
+00:01:58,799 --> 00:02:05,000
+atividade como por exemplo nós de
+
+51
+00:02:00,960 --> 00:02:08,280
+decisão nós iniciais também são
+
+52
+00:02:05,000 --> 00:02:10,759
+utilizados então existem basicamente
+
+53
+00:02:08,280 --> 00:02:12,879
+dois tipos de quadros os quadros de
+
+54
+00:02:10,759 --> 00:02:15,440
+interação e os quadros de ocorrência de
+
+55
+00:02:12,879 --> 00:02:18,239
+interação os quadros de interação eles
+
+56
+00:02:15,440 --> 00:02:21,040
+basicamente eles contêm qualquer tipo de
+
+57
+00:02:18,239 --> 00:02:23,120
+diagrama de interação da uml pode ser um
+
+58
+00:02:21,040 --> 00:02:27,120
+diagrama de sequência um diagrama de
+
+59
+00:02:23,120 --> 00:02:30,599
+comunicação um diagrama de tempo por
+
+60
+00:02:27,120 --> 00:02:32,400
+exemplo ã e os quadros de de ocorrência
+
+61
+00:02:30,599 --> 00:02:35,440
+de interação também representam
+
+62
+00:02:32,400 --> 00:02:38,000
+interações uml mas nesse caso são feitas
+
+63
+00:02:35,440 --> 00:02:40,440
+apenas referências a um diagrama de
+
+64
+00:02:38,000 --> 00:02:42,239
+interação que deve estar detalhado em um
+
+65
+00:02:40,440 --> 00:02:46,000
+outro diagrama
+
+66
+00:02:42,239 --> 00:02:48,120
+separado bom vamos apresentar então
+
+67
+00:02:46,000 --> 00:02:50,440
+exemplos do diagrama divisão Geral de
+
+68
+00:02:48,120 --> 00:02:52,280
+interação esse aqui é o diagrama divisão
+
+69
+00:02:50,440 --> 00:02:54,239
+geral ele representa o processo de
+
+70
+00:02:52,280 --> 00:02:55,720
+encerramento de conta especial então
+
+71
+00:02:54,239 --> 00:02:57,840
+aqui eu tenho vários quadros
+
+72
+00:02:55,720 --> 00:03:01,599
+referenciados e eu tenho um quadro de
+
+73
+00:02:57,840 --> 00:03:03,400
+interação mais completo aqui no final
+
+74
+00:03:01,599 --> 00:03:05,599
+Então primeiramente eu faço referência
+
+75
+00:03:03,400 --> 00:03:08,519
+ao processo de emissão de saldo Porque é
+
+76
+00:03:05,599 --> 00:03:12,360
+necessário saber se Qual é o saldo da
+
+77
+00:03:08,519 --> 00:03:14,640
+conta para determinar se eu posso
+
+78
+00:03:12,360 --> 00:03:17,680
+encerrar a conta ou eu preciso sacar o
+
+79
+00:03:14,640 --> 00:03:20,159
+valor ou depositar o valor depois o
+
+80
+00:03:17,680 --> 00:03:23,560
+fluxo atinge o no Decisão onde se
+
+81
+00:03:20,159 --> 00:03:28,519
+escolhe qual possível
+
+82
+00:03:23,560 --> 00:03:30,239
+ã processo referenciar então aqui sinal
+
+83
+00:03:28,519 --> 00:03:33,239
+de decisão é apoiado por condições de
+
+84
+00:03:30,239 --> 00:03:35,120
+guarda que estão sobre o fluxo Então se
+
+85
+00:03:33,239 --> 00:03:38,120
+o saldo for positivo
+
+86
+00:03:35,120 --> 00:03:40,720
+eh faça referência ao processo realizar
+
+87
+00:03:38,120 --> 00:03:42,000
+Saque se o saldo for negativo se faz
+
+88
+00:03:40,720 --> 00:03:44,959
+referência ao processo de realizar
+
+89
+00:03:42,000 --> 00:03:48,920
+depósito depois o fluxo ele é Unido Pelo
+
+90
+00:03:44,959 --> 00:03:50,959
+nó de união e aí se faz referência ao
+
+91
+00:03:48,920 --> 00:03:53,400
+processo de registrar
+
+92
+00:03:50,959 --> 00:03:55,239
+movimento seja se nós tivermos feito um
+
+93
+00:03:53,400 --> 00:03:59,840
+saque ou um depósito aquele movimento
+
+94
+00:03:55,239 --> 00:04:02,280
+precisa ser registrado e finalmente se
+
+95
+00:03:59,840 --> 00:04:04,079
+monstra a iteração de encerramento
+
+96
+00:04:02,280 --> 00:04:07,200
+propriamente dito por meio de um quadro
+
+97
+00:04:04,079 --> 00:04:09,280
+de interação completo onde um ator uma
+
+98
+00:04:07,200 --> 00:04:12,799
+Instância do ator funcionário
+
+99
+00:04:09,280 --> 00:04:14,280
+ele solita o encerramento de conta a uma
+
+100
+00:04:12,799 --> 00:04:17,160
+Instância
+
+101
+00:04:14,280 --> 00:04:18,919
+da de uma classe de
+
+102
+00:04:17,160 --> 00:04:22,240
+Fronteira
+
+103
+00:04:18,919 --> 00:04:24,120
+chamada visão encerrar visão
+
+104
+00:04:22,240 --> 00:04:29,960
+encerramento de
+
+105
+00:04:24,120 --> 00:04:33,720
+Conta essa classe ela envia uma mensagem
+
+106
+00:04:29,960 --> 00:04:36,720
+que foi feito a solicitação do
+
+107
+00:04:33,720 --> 00:04:40,759
+encerramento para uma Instância de uma
+
+108
+00:04:36,720 --> 00:04:45,000
+classe controladora da classe controle
+
+109
+00:04:40,759 --> 00:04:47,639
+encerramento conta e essa Instância da
+
+110
+00:04:45,000 --> 00:04:50,120
+classe controle era dispar o método
+
+111
+00:04:47,639 --> 00:04:53,360
+encerrar conta passando com parâmetro o
+
+112
+00:04:50,120 --> 00:04:57,120
+número da conta para um objeto de uma
+
+113
+00:04:53,360 --> 00:05:00,199
+classe entidade de uma classe da da
+
+114
+00:04:57,120 --> 00:05:02,759
+classe conta especial onde a conta
+
+115
+00:05:00,199 --> 00:05:04,560
+propriamente dita encerrada depois
+
+116
+00:05:02,759 --> 00:05:07,639
+retorna verdadeiro dizendo que foi
+
+117
+00:05:04,560 --> 00:05:10,600
+possível encerrar a conta e se e a
+
+118
+00:05:07,639 --> 00:05:11,840
+controladora pede para a Instância da
+
+119
+00:05:10,600 --> 00:05:16,160
+classe fronteira
+
+120
+00:05:11,840 --> 00:05:18,720
+a informar que a conta foi encerrada com
+
+121
+00:05:16,160 --> 00:05:21,280
+sucesso então isso aqui é um exemplo de
+
+122
+00:05:18,720 --> 00:05:24,720
+diagrama divisão Geral de interação
+
+123
+00:05:21,280 --> 00:05:27,000
+nesse caso é um processo geral referente
+
+124
+00:05:24,720 --> 00:05:30,600
+ao sistema de controle
+
+125
+00:05:27,000 --> 00:05:33,319
+bancário com quadros deer interação e
+
+126
+00:05:30,600 --> 00:05:35,800
+quadros de interação mais completos com
+
+127
+00:05:33,319 --> 00:05:37,840
+seu detalhe da interação na verdade
+
+128
+00:05:35,800 --> 00:05:39,400
+quadros de interação completa eles não
+
+129
+00:05:37,840 --> 00:05:40,880
+são muito utilizados esse diagrama
+
+130
+00:05:39,400 --> 00:05:43,280
+porque o diagrama costuma ficar muito
+
+131
+00:05:40,880 --> 00:05:45,319
+grande o problema do diagrama divisão
+
+132
+00:05:43,280 --> 00:05:47,560
+Geral de interação que como ele pode
+
+133
+00:05:45,319 --> 00:05:50,400
+englobar várias
+
+134
+00:05:47,560 --> 00:05:52,280
+ã vários subprocessos ele pode ficar
+
+135
+00:05:50,400 --> 00:05:54,400
+muito extenso muito grande então
+
+136
+00:05:52,280 --> 00:05:56,919
+utilizar quadros de interação completos
+
+137
+00:05:54,400 --> 00:05:59,080
+pode deixar o diagrama muito extenso
+
+138
+00:05:56,919 --> 00:06:01,520
+Então se costuma utilizar mais quadros
+
+139
+00:05:59,080 --> 00:06:04,080
+de referência de
+
+140
+00:06:01,520 --> 00:06:06,880
+interação Aqui nós temos nós vamos
+
+141
+00:06:04,080 --> 00:06:11,000
+apresentar um outro exemplo referente a
+
+142
+00:06:06,880 --> 00:06:15,120
+um sistema de livraria virtual onde
+
+143
+00:06:11,000 --> 00:06:18,280
+o o meu ator o meu cliente ele pode
+
+144
+00:06:15,120 --> 00:06:20,360
+realizar login ou pode-se e pode-se ou
+
+145
+00:06:18,280 --> 00:06:23,000
+pode se autorre registrar caso ele não
+
+146
+00:06:20,360 --> 00:06:24,800
+esteja cadastrado como demonstra essa
+
+147
+00:06:23,000 --> 00:06:26,880
+Associação de distensão que já foi
+
+148
+00:06:24,800 --> 00:06:30,080
+explicada nas aulas sobre o diagrama de
+
+149
+00:06:26,880 --> 00:06:33,880
+caso de uso ele pode pesquisar por Liv
+
+150
+00:06:30,080 --> 00:06:36,160
+Pode adicionar livros ao carrinho pode
+
+151
+00:06:33,880 --> 00:06:39,120
+visualizar o carrinho e pode concluir o
+
+152
+00:06:36,160 --> 00:06:41,199
+pedido a conclusão do pedido obriga mais
+
+153
+00:06:39,120 --> 00:06:44,759
+uma vez a visualização do carrinho como
+
+154
+00:06:41,199 --> 00:06:46,720
+demonstra essaa associação do tipo
+
+155
+00:06:44,759 --> 00:06:50,960
+include
+
+156
+00:06:46,720 --> 00:06:53,919
+bom agora nós vamos enfocar um diagrama
+
+157
+00:06:50,960 --> 00:06:55,560
+divisão Geral de interação que demonstra
+
+158
+00:06:53,919 --> 00:06:57,800
+o processo geral para a conclusão de
+
+159
+00:06:55,560 --> 00:07:00,680
+compra de livros Aqui nós só temos
+
+160
+00:06:57,800 --> 00:07:02,759
+quadros de interação não temos nenhum
+
+161
+00:07:00,680 --> 00:07:04,000
+quadro aliás quadro de referência de
+
+162
+00:07:02,759 --> 00:07:06,039
+interação não temos nenhum quadro de
+
+163
+00:07:04,000 --> 00:07:08,680
+interação completo por uma questão de
+
+164
+00:07:06,039 --> 00:07:10,759
+espaço Então primeiramente o cliente
+
+165
+00:07:08,680 --> 00:07:13,280
+pesquisa livros é feita uma referência
+
+166
+00:07:10,759 --> 00:07:14,680
+ao processo de pesquisar livros depois é
+
+167
+00:07:13,280 --> 00:07:17,599
+feita uma referência ao processo de
+
+168
+00:07:14,680 --> 00:07:20,840
+adicionar carrinho depois se atinge o
+
+169
+00:07:17,599 --> 00:07:24,199
+not decisão para verificar se
+
+170
+00:07:20,840 --> 00:07:26,120
+ã o cliente ainda não está logado então
+
+171
+00:07:24,199 --> 00:07:27,759
+caso eles não esteja logado se faz
+
+172
+00:07:26,120 --> 00:07:29,639
+referência ao processo de realizar login
+
+173
+00:07:27,759 --> 00:07:32,240
+ã
+
+174
+00:07:29,639 --> 00:07:34,759
+também é feito uma um novo teste por
+
+175
+00:07:32,240 --> 00:07:36,400
+meio de Noa decisão para determinar se o
+
+176
+00:07:34,759 --> 00:07:38,000
+cliente ainda não está registrado se ele
+
+177
+00:07:36,400 --> 00:07:40,840
+não estiver registrado então ele precisa
+
+178
+00:07:38,000 --> 00:07:43,360
+se autorre registrar depois se volta se
+
+179
+00:07:40,840 --> 00:07:46,039
+éo processo de realizar login
+
+180
+00:07:43,360 --> 00:07:48,400
+Ahã E no momento que o cliente estiver
+
+181
+00:07:46,039 --> 00:07:49,879
+logado então o fluxo é unido novamente
+
+182
+00:07:48,400 --> 00:07:52,599
+por um nó de União
+
+183
+00:07:49,879 --> 00:07:55,080
+eh onde é executado o processo de
+
+184
+00:07:52,599 --> 00:07:57,840
+visualizar carrinho porque é uma
+
+185
+00:07:55,080 --> 00:08:01,039
+exigência para apresentar o carrinho
+
+186
+00:07:57,840 --> 00:08:05,440
+mais uma vez antes de concluir a compra
+
+187
+00:08:01,039 --> 00:08:08,000
+ah e também onde é necessário uma
+
+188
+00:08:05,440 --> 00:08:10,639
+confirmação uma confirmação
+
+189
+00:08:08,000 --> 00:08:13,520
+final se o cliente não quiser concluir a
+
+190
+00:08:10,639 --> 00:08:16,120
+compra ele pode cancelar a conclusão do
+
+191
+00:08:13,520 --> 00:08:17,680
+pedido e o processo se encerra caso
+
+192
+00:08:16,120 --> 00:08:20,120
+contrário se ele quiser concluir o
+
+193
+00:08:17,680 --> 00:08:22,479
+pedido então executado processo
+
+194
+00:08:20,120 --> 00:08:24,479
+conclusão de conclusão de pedido
+
+195
+00:08:22,479 --> 00:08:26,560
+processo para concluir pedido e o
+
+196
+00:08:24,479 --> 00:08:28,599
+processo é encerrado então Aqui nós
+
+197
+00:08:26,560 --> 00:08:31,080
+temos mais um exemplo de diagrama de
+
+198
+00:08:28,599 --> 00:08:34,279
+visão de geral interação como se pode
+
+199
+00:08:31,080 --> 00:08:36,680
+notar os diagramas eles são grandes tá
+
+200
+00:08:34,279 --> 00:08:39,039
+por isso é melhor eh utilizar somente
+
+201
+00:08:36,680 --> 00:08:41,919
+quadros de referência de interação
+
+202
+00:08:39,039 --> 00:08:44,160
+ã claro que esse exemplo aqui está um
+
+203
+00:08:41,919 --> 00:08:46,880
+pouco simplificado tá
+
+204
+00:08:44,160 --> 00:08:50,399
+ã mas por exemplo o processo adicionar
+
+205
+00:08:46,880 --> 00:08:52,040
+livro carrinho pode eh ficar num loop
+
+206
+00:08:50,399 --> 00:08:54,560
+enquanto o cliente pode adicionar
+
+207
+00:08:52,040 --> 00:08:56,519
+quantos carrinhos quantos quantos livros
+
+208
+00:08:54,560 --> 00:08:59,800
+quiser
+
+209
+00:08:56,519 --> 00:09:02,440
+ã Mas de qualquer forma a função do
+
+210
+00:08:59,800 --> 00:09:05,760
+diagrama de visão Geral de interação É
+
+211
+00:09:02,440 --> 00:09:08,480
+apresentar como o nome já diz uma visão
+
+212
+00:09:05,760 --> 00:09:12,000
+Geral de um processo que normalmente
+
+213
+00:09:08,480 --> 00:09:14,440
+abranja vários subprocessos dependentes
+
+214
+00:09:12,000 --> 00:09:17,040
+para dar uma visão mais completa de um
+
+215
+00:09:14,440 --> 00:09:20,440
+processo mais amplo o problema desse
+
+216
+00:09:17,040 --> 00:09:21,959
+diagrama é que ele pode gerar diagramas
+
+217
+00:09:20,440 --> 00:09:25,720
+muito grandes então é melhor trabalhar
+
+218
+00:09:21,959 --> 00:09:29,680
+com quadros de referência de
+
+219
+00:09:25,720 --> 00:09:32,000
+interação mas ele é útil para demonstrar
+
+220
+00:09:29,680 --> 00:09:33,800
+todos os subprocessos necessários a um
+
+221
+00:09:32,000 --> 00:09:36,839
+processo
+
+222
+00:09:33,800 --> 00:09:38,720
+maior então nós concluímos essa pequena
+
+223
+00:09:36,839 --> 00:09:41,079
+aula sobre o diagrama de visão Geral de
+
+224
+00:09:38,720 --> 00:09:44,240
+interação eu espero que esse conteúdo
+
+225
+00:09:41,079 --> 00:09:47,120
+tenha sido tenha considerado tenha sido
+
+226
+00:09:44,240 --> 00:09:49,399
+considerado útil se vocês gostaram dessa
+
+227
+00:09:47,120 --> 00:09:52,640
+aula eu peço que vocês curtam esse vídeo
+
+228
+00:09:49,399 --> 00:09:54,560
+compartilh com quem tiver interesse e eu
+
+229
+00:09:52,640 --> 00:09:59,839
+agradeço a atenção de
+
+230
+00:09:54,560 --> 00:09:59,839
+todos nós nos vemos nas próximas aulas
+

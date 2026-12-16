@@ -1,0 +1,2432 @@
+1
+00:00:01,400 --> 00:00:05,720
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,439 --> 00:00:07,960
+de software com ênfase uml Eu sou
+
+3
+00:00:05,720 --> 00:00:09,519
+professor G Denis getes e eu já tu na
+
+4
+00:00:07,960 --> 00:00:11,240
+área de modelagem de software há vários
+
+5
+00:00:09,519 --> 00:00:12,559
+anos eu tenho quatro vos publicados
+
+6
+00:00:11,240 --> 00:00:14,000
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,559 --> 00:00:15,480
+diversas palestras e cursos técnicos
+
+8
+00:00:14,000 --> 00:00:18,199
+sobre modelagem de software utilizando a
+
+9
+00:00:15,480 --> 00:00:19,640
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:18,199 --> 00:00:22,560
+continuidade ao tema de qualidade de
+
+11
+00:00:19,640 --> 00:00:24,320
+software dessa vez abordando o modelo de
+
+12
+00:00:22,560 --> 00:00:26,160
+melhoria de processo de software
+
+13
+00:00:24,320 --> 00:00:31,880
+brasileiro o
+
+14
+00:00:26,160 --> 00:00:31,880
+msbr Então vamos começar a nossa aula
+
+15
+00:00:34,000 --> 00:00:41,280
+então como eu falei nós vamos começar a
+
+16
+00:00:37,120 --> 00:00:44,440
+tratar do modelo MPS BR ou melhoria de
+
+17
+00:00:41,280 --> 00:00:47,640
+processo de software
+
+18
+00:00:44,440 --> 00:00:50,360
+brasileiro Então esse é um modelo de
+
+19
+00:00:47,640 --> 00:00:55,520
+qualidade para processo de software
+
+20
+00:00:50,360 --> 00:00:57,320
+eh inspirado no modelo cmmi e criado em
+
+21
+00:00:55,520 --> 00:01:00,920
+2003
+
+22
+00:00:57,320 --> 00:01:03,920
+eh a última versão de esse modelo foi
+
+23
+00:01:00,920 --> 00:01:07,720
+lançada em Julho de
+
+24
+00:01:03,920 --> 00:01:10,520
+2024 esse modelo foi desenvolvido pela
+
+25
+00:01:07,720 --> 00:01:13,040
+softex com apoio do governo e de
+
+26
+00:01:10,520 --> 00:01:16,080
+universidades brasileiras ele possui um
+
+27
+00:01:13,040 --> 00:01:18,119
+foco em acessibilidade e custo benefício
+
+28
+00:01:16,080 --> 00:01:21,720
+Considerando que as empresas brasileiras
+
+29
+00:01:18,119 --> 00:01:22,720
+têm mais acesso a esse modelo ah além
+
+30
+00:01:21,720 --> 00:01:27,880
+dele
+
+31
+00:01:22,720 --> 00:01:31,280
+ser mais barato de obter
+
+32
+00:01:27,880 --> 00:01:32,920
+certificação bom
+
+33
+00:01:31,280 --> 00:01:35,119
+então como eu falei ele é mais adequado
+
+34
+00:01:32,920 --> 00:01:36,880
+para empresas brasileiras que tem por
+
+35
+00:01:35,119 --> 00:01:40,200
+objetivo melhorar seus processos e
+
+36
+00:01:36,880 --> 00:01:44,159
+obterem as certificações e ele possui
+
+37
+00:01:40,200 --> 00:01:49,439
+custos mais baixos e de forma escalável
+
+38
+00:01:44,159 --> 00:01:55,320
+eh em comparação com cmmi que é o modelo
+
+39
+00:01:49,439 --> 00:01:57,600
+de maturidade e capacidade integrado H
+
+40
+00:01:55,320 --> 00:02:01,079
+que é o modelo internacional de
+
+41
+00:01:57,600 --> 00:02:06,399
+certificação e de maturidade de
+
+42
+00:02:01,079 --> 00:02:09,239
+processos Ele é bem mais caro porém Ele
+
+43
+00:02:06,399 --> 00:02:12,440
+oferece um reconhecimento global e maior
+
+44
+00:02:09,239 --> 00:02:16,000
+detalhamento enquanto que o msbr é mais
+
+45
+00:02:12,440 --> 00:02:18,400
+a nível Nacional então o cmmi ele é
+
+46
+00:02:16,000 --> 00:02:20,840
+preferido por empresas que atuam no
+
+47
+00:02:18,400 --> 00:02:22,239
+mercado internacional ou em setores
+
+48
+00:02:20,840 --> 00:02:26,000
+altamente
+
+49
+00:02:22,239 --> 00:02:27,959
+regulados enquanto que o MPS é válido
+
+50
+00:02:26,000 --> 00:02:30,680
+para empresas que desejam melhor seus
+
+51
+00:02:27,959 --> 00:02:34,680
+melhorar seus processos a a um custo
+
+52
+00:02:30,680 --> 00:02:34,680
+mais baixo e de forma escalável
+
+53
+00:02:35,040 --> 00:02:40,280
+ah os objetivos da npsb Então são
+
+54
+00:02:38,400 --> 00:02:42,599
+melhorar a qualidade e produtividade no
+
+55
+00:02:40,280 --> 00:02:44,680
+desenvolvimento de software tornar o
+
+56
+00:02:42,599 --> 00:02:47,680
+mercado brasileiro mais competitivo
+
+57
+00:02:44,680 --> 00:02:50,360
+prover o modelo adaptado às necessidades
+
+58
+00:02:47,680 --> 00:02:52,239
+de pequenas e médias empresas e oferecer
+
+59
+00:02:50,360 --> 00:02:55,080
+certificações em níveis de maturidade e
+
+60
+00:02:52,239 --> 00:02:58,000
+capacidade Eh é bom fazer um comparação
+
+61
+00:02:55,080 --> 00:03:00,480
+uma comparação com o cmmi que o cmmi
+
+62
+00:02:58,000 --> 00:03:04,360
+normalmente ele é voltado para empresas
+
+63
+00:03:00,480 --> 00:03:05,720
+de porte maior enquanto que o msbr ele
+
+64
+00:03:04,360 --> 00:03:09,840
+pode ser
+
+65
+00:03:05,720 --> 00:03:12,200
+eh adaptado para empresas de pequeno e
+
+66
+00:03:09,840 --> 00:03:12,200
+médio
+
+67
+00:03:12,879 --> 00:03:18,519
+porte então o principal foco do msbr é
+
+68
+00:03:16,680 --> 00:03:21,640
+melhorar a capacidade de desenvolvimento
+
+69
+00:03:18,519 --> 00:03:24,120
+de software melhorar serviços e as
+
+70
+00:03:21,640 --> 00:03:26,480
+práticas de gestão de RG para a
+
+71
+00:03:24,120 --> 00:03:30,480
+indústria de tecnologia de informação e
+
+72
+00:03:26,480 --> 00:03:30,480
+comunicação brasileira
+
+73
+00:03:31,680 --> 00:03:36,080
+então com esse com tendo ess em mente
+
+74
+00:03:34,280 --> 00:03:40,040
+com esse objetivo foram elaborados três
+
+75
+00:03:36,080 --> 00:03:42,280
+modelos o Mr MPS SW que vai ser o foco
+
+76
+00:03:40,040 --> 00:03:43,840
+dessa apresentação que é o modelo de
+
+77
+00:03:42,280 --> 00:03:46,560
+referência associado à melhoria de
+
+78
+00:03:43,840 --> 00:03:49,360
+processo de software mas a também o Mr
+
+79
+00:03:46,560 --> 00:03:51,120
+MPS sv que é o modelo de referência
+
+80
+00:03:49,360 --> 00:03:55,760
+associado à melhoria de processo de
+
+81
+00:03:51,120 --> 00:03:58,720
+serviços e o Mr MPS RG que é associado à
+
+82
+00:03:55,760 --> 00:04:02,239
+melhoria de processo de gestão de
+
+83
+00:03:58,720 --> 00:04:03,760
+pessoas eh mas nós vamos nos concentrar
+
+84
+00:04:02,239 --> 00:04:06,959
+no Mr
+
+85
+00:04:03,760 --> 00:04:09,480
+mpss Então esse modelo ele estabelece
+
+86
+00:04:06,959 --> 00:04:11,799
+níveis de maturidade que são uma
+
+87
+00:04:09,480 --> 00:04:14,040
+combinação entre processos e as
+
+88
+00:04:11,799 --> 00:04:17,079
+capacidades desses processos
+
+89
+00:04:14,040 --> 00:04:19,120
+ah os processos eles estão divididos em
+
+90
+00:04:17,079 --> 00:04:22,880
+dois conjuntos que são os processos de
+
+91
+00:04:19,120 --> 00:04:22,880
+projeto e os processos
+
+92
+00:04:23,639 --> 00:04:30,160
+organizacionais os processos de projeto
+
+93
+00:04:26,040 --> 00:04:32,120
+eh cobrem aqueles proj aqueles processos
+
+94
+00:04:30,160 --> 00:04:35,080
+que são executados para projetos de
+
+95
+00:04:32,120 --> 00:04:37,680
+software com objetivo de desenvolver um
+
+96
+00:04:35,080 --> 00:04:41,759
+novo produto ou manter um produto já
+
+97
+00:04:37,680 --> 00:04:44,000
+existente ou evoluir um produto já
+
+98
+00:04:41,759 --> 00:04:47,360
+existente já os processos
+
+99
+00:04:44,000 --> 00:04:51,039
+organizacionais são processos que servem
+
+100
+00:04:47,360 --> 00:04:54,479
+de apoio para o projeto ou o serviço
+
+101
+00:04:51,039 --> 00:04:56,520
+eles fornecem recursos para esse tipo de
+
+102
+00:04:54,479 --> 00:04:58,680
+projeto de forma que ele possa atender
+
+103
+00:04:56,520 --> 00:05:01,560
+as expectativas e necessidades das
+
+104
+00:04:58,680 --> 00:05:05,080
+partes interessadas
+
+105
+00:05:01,560 --> 00:05:07,919
+o msbr ele cobre cinco processos de
+
+106
+00:05:05,080 --> 00:05:10,280
+projeto gerência de projetos engenharia
+
+107
+00:05:07,919 --> 00:05:12,800
+de requisitos projeto e construção de
+
+108
+00:05:10,280 --> 00:05:14,919
+produto integração de produto e
+
+109
+00:05:12,800 --> 00:05:17,560
+verificação e e validação nós vamos
+
+110
+00:05:14,919 --> 00:05:20,360
+falar um pouquinho sobre cada um
+
+111
+00:05:17,560 --> 00:05:23,360
+deles então o processo de gerência de
+
+112
+00:05:20,360 --> 00:05:26,560
+projetos ele tem por objetivo
+
+113
+00:05:23,360 --> 00:05:29,800
+estabelecer e manter atualizados planos
+
+114
+00:05:26,560 --> 00:05:32,600
+que definam as atividades recursos
+
+115
+00:05:29,800 --> 00:05:35,280
+riscos prazos e responsabilidades do
+
+116
+00:05:32,600 --> 00:05:39,080
+projeto Além disso
+
+117
+00:05:35,280 --> 00:05:40,960
+Eh ele também fornece informações a
+
+118
+00:05:39,080 --> 00:05:44,280
+respeito do andamento do projeto
+
+119
+00:05:40,960 --> 00:05:47,800
+Ah então isso permite verificar se o
+
+120
+00:05:44,280 --> 00:05:50,919
+projeto está seguindo H os seus planos
+
+121
+00:05:47,800 --> 00:05:54,520
+está dentro dos seus objetivos está
+
+122
+00:05:50,919 --> 00:05:57,120
+Ah seguindo o que foi solicitado pelos
+
+123
+00:05:54,520 --> 00:05:59,800
+requisitos está cumprindo prazos está
+
+124
+00:05:57,120 --> 00:06:02,800
+cumprindo orçamentos esse tipo de coisa
+
+125
+00:05:59,800 --> 00:06:06,639
+caso contrário Então esse processo ele
+
+126
+00:06:02,800 --> 00:06:09,639
+deve permitir a realização de correções
+
+127
+00:06:06,639 --> 00:06:12,759
+para corrigir
+
+128
+00:06:09,639 --> 00:06:15,520
+eh o desempenho do projeto
+
+129
+00:06:12,759 --> 00:06:17,759
+eh isso também inclui A análise das
+
+130
+00:06:15,520 --> 00:06:22,000
+causas dos desvios
+
+131
+00:06:17,759 --> 00:06:25,039
+já a o processo de engenharia de
+
+132
+00:06:22,000 --> 00:06:27,880
+requisitos ele tem com ele tem como
+
+133
+00:06:25,039 --> 00:06:30,080
+objetivo gerenciar e manter atualizados
+
+134
+00:06:27,880 --> 00:06:32,639
+os requisitos das partes interessadas e
+
+135
+00:06:30,080 --> 00:06:35,759
+do produto Lembrando que partes
+
+136
+00:06:32,639 --> 00:06:37,680
+interessadas compõem qualquer pessoa que
+
+137
+00:06:35,759 --> 00:06:41,599
+tem interesse no desenvolvimento do
+
+138
+00:06:37,680 --> 00:06:43,000
+software será afetado pelo software ou
+
+139
+00:06:41,599 --> 00:06:46,400
+afete o seu
+
+140
+00:06:43,000 --> 00:06:48,440
+desenvolvimento Então essa área ela deve
+
+141
+00:06:46,400 --> 00:06:50,759
+garantir que inconsistências entre os
+
+142
+00:06:48,440 --> 00:06:54,880
+requisitos os planos e os produtos de
+
+143
+00:06:50,759 --> 00:06:54,880
+trabalho sejam identificadas e
+
+144
+00:06:55,599 --> 00:07:03,720
+corrigidas já o processo de projeto de
+
+145
+00:06:59,879 --> 00:07:05,319
+produto o nome já diz ele
+
+146
+00:07:03,720 --> 00:07:08,199
+projeta
+
+147
+00:07:05,319 --> 00:07:10,879
+codifica e implementa soluções para
+
+148
+00:07:08,199 --> 00:07:10,879
+atender aos
+
+149
+00:07:11,360 --> 00:07:17,360
+requisitos já
+
+150
+00:07:13,680 --> 00:07:20,919
+o processo de integração de produto ele
+
+151
+00:07:17,360 --> 00:07:22,759
+tem como objetivo unir integrar os
+
+152
+00:07:20,919 --> 00:07:25,360
+diversos componentes do produto
+
+153
+00:07:22,759 --> 00:07:28,120
+eh de acordo com a estratégia
+
+154
+00:07:25,360 --> 00:07:29,520
+estabelecida que é traduzida
+
+155
+00:07:28,120 --> 00:07:31,160
+principalmente na arquitetura dos
+
+156
+00:07:29,520 --> 00:07:34,720
+software
+
+157
+00:07:31,160 --> 00:07:37,280
+e o resultado é a produção de um produto
+
+158
+00:07:34,720 --> 00:07:39,400
+integrado e consistente de acordo com o
+
+159
+00:07:37,280 --> 00:07:45,680
+projeto e de acordo com os requisitos
+
+160
+00:07:39,400 --> 00:07:47,840
+que foram eh estabelecidos então Eh esse
+
+161
+00:07:45,680 --> 00:07:50,479
+processo basicamente se preocupa em
+
+162
+00:07:47,840 --> 00:07:52,720
+integrar de forma correta os diversos
+
+163
+00:07:50,479 --> 00:07:55,280
+componentes do produto de acordo com a
+
+164
+00:07:52,720 --> 00:07:58,319
+arquitetura escolhida e eventualmente
+
+165
+00:07:55,280 --> 00:08:01,599
+integrar também eh outros softwares
+
+166
+00:07:58,319 --> 00:08:04,159
+relacionados ao produto que está sendo
+
+167
+00:08:01,599 --> 00:08:05,960
+desenvolvido quando se trata de
+
+168
+00:08:04,159 --> 00:08:08,240
+softwares integrados
+
+169
+00:08:05,960 --> 00:08:11,039
+eh outros componentes externos
+
+170
+00:08:08,240 --> 00:08:13,720
+bibliotecas externas esse tipo de
+
+171
+00:08:11,039 --> 00:08:16,560
+coisa já o processo de verificação e
+
+172
+00:08:13,720 --> 00:08:18,440
+validação ele tenta garantir que os
+
+173
+00:08:16,560 --> 00:08:20,720
+requisitos estão sendo resolvidos de
+
+174
+00:08:18,440 --> 00:08:24,400
+acordo com o que foi solicitado
+
+175
+00:08:20,720 --> 00:08:26,120
+e mais difícil garantir que os
+
+176
+00:08:24,400 --> 00:08:29,919
+requisitos realmente atendem as
+
+177
+00:08:26,120 --> 00:08:32,440
+necessidades das partes interessadas
+
+178
+00:08:29,919 --> 00:08:34,279
+então ele procura confirmar que os
+
+179
+00:08:32,440 --> 00:08:37,519
+produtos de trabalho selecionados os
+
+180
+00:08:34,279 --> 00:08:41,320
+produtos de trabalho são artefatos
+
+181
+00:08:37,519 --> 00:08:43,640
+eh e não necessariamente são código pode
+
+182
+00:08:41,320 --> 00:08:45,959
+ser especificação de requisitos pode ser
+
+183
+00:08:43,640 --> 00:08:49,440
+projeto arquitetural pode ser projeto
+
+184
+00:08:45,959 --> 00:08:51,160
+detalhado pode ser caso de testes etc
+
+185
+00:08:49,440 --> 00:08:52,920
+então ele tenta confirmar que os
+
+186
+00:08:51,160 --> 00:08:55,720
+produtos de trabalho que foram
+
+187
+00:08:52,920 --> 00:08:58,680
+selecionados eles realmente atendem aos
+
+188
+00:08:55,720 --> 00:09:00,240
+requisitos especificados ã e isso é
+
+189
+00:08:58,680 --> 00:09:03,600
+feito por meio meio de revisões
+
+190
+00:09:00,240 --> 00:09:05,839
+inspeções e testes e também tenta
+
+191
+00:09:03,600 --> 00:09:09,320
+garantir que um produto ou componente do
+
+192
+00:09:05,839 --> 00:09:11,800
+produto realmente atenderá o uso
+
+193
+00:09:09,320 --> 00:09:14,320
+pretendido para ele quando colocado no
+
+194
+00:09:11,800 --> 00:09:14,320
+ambiente de
+
+195
+00:09:14,399 --> 00:09:20,880
+funcionamento o MPS BR ele cobre ainda
+
+196
+00:09:18,399 --> 00:09:23,399
+sete processos organizacionais que são
+
+197
+00:09:20,880 --> 00:09:25,360
+os processos de capacitação gerência de
+
+198
+00:09:23,399 --> 00:09:28,480
+configuração gerência organizacional de
+
+199
+00:09:25,360 --> 00:09:32,480
+software gerência de processos medição
+
+200
+00:09:28,480 --> 00:09:32,480
+aquisição e gerência de
+
+201
+00:09:36,720 --> 00:09:42,720
+decisões o processo de
+
+202
+00:09:39,760 --> 00:09:45,279
+capacitação ele
+
+203
+00:09:42,720 --> 00:09:48,680
+tenta garantir que haja um recursos
+
+204
+00:09:45,279 --> 00:09:51,600
+humos adequados para as necessidades do
+
+205
+00:09:48,680 --> 00:09:54,320
+negócio já o processo de gerência de
+
+206
+00:09:51,600 --> 00:09:56,160
+configuração ele tenta estabelecer e
+
+207
+00:09:54,320 --> 00:09:58,440
+manter a integridade de produtos de
+
+208
+00:09:56,160 --> 00:10:02,399
+trabalho e disponibilizá-los a todos
+
+209
+00:09:58,440 --> 00:10:04,200
+envolvidos eh Isso inclui o controle do
+
+210
+00:10:02,399 --> 00:10:07,320
+versionamento desses produtos de
+
+211
+00:10:04,200 --> 00:10:07,320
+trabalho desses
+
+212
+00:10:07,480 --> 00:10:12,880
+artefatos a gerência organizacional de
+
+213
+00:10:10,000 --> 00:10:16,240
+software ela procura fornecer para a
+
+214
+00:10:12,880 --> 00:10:19,000
+gerência da organização instrumentos
+
+215
+00:10:16,240 --> 00:10:20,760
+métodos para apoiar os processos e
+
+216
+00:10:19,000 --> 00:10:22,959
+também prover um aliamento entre os
+
+217
+00:10:20,760 --> 00:10:25,880
+objetivos de negócio os processos os
+
+218
+00:10:22,959 --> 00:10:29,440
+recursos e os projetos ou serviços da
+
+219
+00:10:25,880 --> 00:10:29,440
+organização eh
+
+220
+00:10:29,600 --> 00:10:35,880
+já o processo de gerência de processos
+
+221
+00:10:32,480 --> 00:10:38,959
+ele tem como objetivo estabelecer manter
+
+222
+00:10:35,880 --> 00:10:41,079
+atualizado identificar e e realizar
+
+223
+00:10:38,959 --> 00:10:44,880
+melhorias
+
+224
+00:10:41,079 --> 00:10:47,800
+em grupos de ativos de processo que
+
+225
+00:10:44,880 --> 00:10:50,800
+podem ser artefatos documentos ou
+
+226
+00:10:47,800 --> 00:10:55,200
+ferramentas que auxiliam no processo
+
+227
+00:10:50,800 --> 00:10:57,320
+ah e também melhorar padrões ah do
+
+228
+00:10:55,200 --> 00:11:00,240
+ambiente de trabalho utilizáveis e
+
+229
+00:10:57,320 --> 00:11:01,680
+aplicáveis às necessidades
+
+230
+00:11:00,240 --> 00:11:04,839
+de negócio da
+
+231
+00:11:01,680 --> 00:11:07,440
+organização ainda ele também tem o
+
+232
+00:11:04,839 --> 00:11:10,920
+objetivo de definir as estratégias para
+
+233
+00:11:07,440 --> 00:11:11,839
+garantir a qualidade e gerenciar riscos
+
+234
+00:11:10,920 --> 00:11:15,880
+ou
+
+235
+00:11:11,839 --> 00:11:15,880
+oportunidades e também
+
+236
+00:11:16,480 --> 00:11:23,120
+de prover a infraestrutura para a
+
+237
+00:11:20,079 --> 00:11:23,120
+realização de medições
+
+238
+00:11:23,360 --> 00:11:30,519
+já o processo de medição ele busca
+
+239
+00:11:27,000 --> 00:11:33,399
+coletar armazenar analisar e relatar
+
+240
+00:11:30,519 --> 00:11:35,399
+dados objetivos que são relacionados aos
+
+241
+00:11:33,399 --> 00:11:36,360
+produtos e serviços desenvolvidos e aos
+
+242
+00:11:35,399 --> 00:11:39,839
+processos
+
+243
+00:11:36,360 --> 00:11:41,639
+implementados com objetivo de apoiar as
+
+244
+00:11:39,839 --> 00:11:43,800
+metas
+
+245
+00:11:41,639 --> 00:11:47,200
+organizacionais Então são aplicadas
+
+246
+00:11:43,800 --> 00:11:51,440
+várias técnicas de medição
+
+247
+00:11:47,200 --> 00:11:54,160
+ah entre outros objetivos para garantir
+
+248
+00:11:51,440 --> 00:11:56,519
+que o desenvolvimento está sendo
+
+249
+00:11:54,160 --> 00:12:01,839
+executado de forma correta dentro de
+
+250
+00:11:56,519 --> 00:12:05,320
+prazos dentro de custos ah e com
+
+251
+00:12:01,839 --> 00:12:06,360
+qualidade o processo de aquisição ele é
+
+252
+00:12:05,320 --> 00:12:10,880
+relacionado
+
+253
+00:12:06,360 --> 00:12:13,600
+a quando algumas funcionalidades do
+
+254
+00:12:10,880 --> 00:12:16,720
+produto elas são terceirizadas ou mesmo
+
+255
+00:12:13,600 --> 00:12:19,240
+quando é necessário compra de ã outras
+
+256
+00:12:16,720 --> 00:12:21,639
+ferramentas de software ou hardware
+
+257
+00:12:19,240 --> 00:12:24,240
+Então esse processo ele tem por objetivo
+
+258
+00:12:21,639 --> 00:12:28,240
+selecionar contratar e gerenciar
+
+259
+00:12:24,240 --> 00:12:31,000
+fornecedores e ainda garantir que os
+
+260
+00:12:28,240 --> 00:12:33,120
+serviços produtos oferecidos por esses
+
+261
+00:12:31,000 --> 00:12:36,920
+fornecedores satisfaçam as necessidades
+
+262
+00:12:33,120 --> 00:12:40,360
+H expressas pelo pela pessoa que os
+
+263
+00:12:36,920 --> 00:12:42,920
+adquiriu pela organização que os
+
+264
+00:12:40,360 --> 00:12:46,000
+adquiriu já o processo de gerência de
+
+265
+00:12:42,920 --> 00:12:48,120
+decisões ele tenta analisar possíveis
+
+266
+00:12:46,000 --> 00:12:51,000
+decisões críticas usando um processo
+
+267
+00:12:48,120 --> 00:12:53,639
+formal com critérios bem estabelecidos
+
+268
+00:12:51,000 --> 00:12:58,120
+com objetivo de avaliar as possíveis
+
+269
+00:12:53,639 --> 00:13:01,920
+alternativas identificadas para
+
+270
+00:12:58,120 --> 00:13:04,880
+a solucionar um determinado problema ah
+
+271
+00:13:01,920 --> 00:13:07,839
+ao longo de um processo por exemplo
+
+272
+00:13:04,880 --> 00:13:09,639
+Ah aqui nós temos uma figura que resume
+
+273
+00:13:07,839 --> 00:13:12,680
+os processos de projeto e os processos
+
+274
+00:13:09,639 --> 00:13:15,600
+organizacionais então como foi falado H
+
+275
+00:13:12,680 --> 00:13:17,120
+os processos de projeto são a gerência
+
+276
+00:13:15,600 --> 00:13:18,839
+de projetos engenharia de quisitos
+
+277
+00:13:17,120 --> 00:13:20,600
+projeto e construção de produto
+
+278
+00:13:18,839 --> 00:13:22,839
+integração de produto verificação e
+
+279
+00:13:20,600 --> 00:13:25,079
+validação e os processos organizacionais
+
+280
+00:13:22,839 --> 00:13:27,120
+são capacitação gerência de configuração
+
+281
+00:13:25,079 --> 00:13:29,959
+gerência organizacional de software
+
+282
+00:13:27,120 --> 00:13:33,560
+gerência de processos medição aquisição
+
+283
+00:13:29,959 --> 00:13:33,560
+e gerência de decisões
+
+284
+00:13:34,519 --> 00:13:40,079
+eh os resultados que são esperados pelos
+
+285
+00:13:37,760 --> 00:13:42,360
+processos eles estão adequados a cada
+
+286
+00:13:40,079 --> 00:13:44,839
+nível de maturidade pretendido para eles
+
+287
+00:13:42,360 --> 00:13:49,000
+então
+
+288
+00:13:44,839 --> 00:13:51,839
+Eh existem vários níveis de maturidade e
+
+289
+00:13:49,000 --> 00:13:54,839
+nem todos os resultados estarão
+
+290
+00:13:51,839 --> 00:13:57,160
+presentes nos primeiros níveis eles irão
+
+291
+00:13:54,839 --> 00:14:00,160
+surgindo à medida que a maturidade da
+
+292
+00:13:57,160 --> 00:14:01,480
+organização vai crescendo vai evoluindo
+
+293
+00:14:00,160 --> 00:14:03,560
+porém os resultados eles são
+
+294
+00:14:01,480 --> 00:14:05,800
+acumulativos Isso significa que os
+
+295
+00:14:03,560 --> 00:14:08,800
+resultados de um nível inferior eles
+
+296
+00:14:05,800 --> 00:14:11,360
+estarão nos níveis superiores com as
+
+297
+00:14:08,800 --> 00:14:14,360
+mesmas características ou com evoluções
+
+298
+00:14:11,360 --> 00:14:18,000
+vamos ver exemplos
+
+299
+00:14:14,360 --> 00:14:22,320
+disso então existem sete níveis de
+
+300
+00:14:18,000 --> 00:14:24,160
+maturidade o mais baixo é o nível G onde
+
+301
+00:14:22,320 --> 00:14:26,320
+os processos são parcialmente
+
+302
+00:14:24,160 --> 00:14:28,040
+gerenciados depois nós passamos pro
+
+303
+00:14:26,320 --> 00:14:31,800
+nível F onde os processos são
+
+304
+00:14:28,040 --> 00:14:34,199
+gerenciados hã depois pro nível e onde
+
+305
+00:14:31,800 --> 00:14:36,839
+os processos são parcialmente definidos
+
+306
+00:14:34,199 --> 00:14:39,240
+no nível D eles são definidos no nível C
+
+307
+00:14:36,839 --> 00:14:41,880
+eles são totalmente definidos no nível B
+
+308
+00:14:39,240 --> 00:14:44,240
+eles são gerenciados quantitativamente e
+
+309
+00:14:41,880 --> 00:14:46,759
+no nível A os processos estão no nível
+
+310
+00:14:44,240 --> 00:14:49,639
+mais alto em otimização vamos falar um
+
+311
+00:14:46,759 --> 00:14:55,360
+pouco sobre cada um deles
+
+312
+00:14:49,639 --> 00:14:57,279
+eh brevemente então h no nível G os
+
+313
+00:14:55,360 --> 00:14:59,199
+processos eles são parcialmente
+
+314
+00:14:57,279 --> 00:15:01,680
+gerenciados
+
+315
+00:14:59,199 --> 00:15:03,800
+e nesse nível são suportados os
+
+316
+00:15:01,680 --> 00:15:06,240
+processos de projeto gerência de
+
+317
+00:15:03,800 --> 00:15:08,800
+projetos e engenharia de requisitos E
+
+318
+00:15:06,240 --> 00:15:11,560
+também o processo organizacional de
+
+319
+00:15:08,800 --> 00:15:15,000
+capacitação nessa nova versão na versão
+
+320
+00:15:11,560 --> 00:15:16,920
+atual do MPS 2024 nas versões anteriores
+
+321
+00:15:15,000 --> 00:15:20,480
+só havia os processos de projeto
+
+322
+00:15:16,920 --> 00:15:23,079
+gerência de projetos engen de requisitos
+
+323
+00:15:20,480 --> 00:15:25,279
+mas nessa nova versão o nível G cobre
+
+324
+00:15:23,079 --> 00:15:29,160
+esses três
+
+325
+00:15:25,279 --> 00:15:33,880
+processos já o nível F os os processos
+
+326
+00:15:29,160 --> 00:15:35,360
+eles são gerenciados e todos o todos os
+
+327
+00:15:33,880 --> 00:15:37,360
+processos de projeto e todos os
+
+328
+00:15:35,360 --> 00:15:39,839
+processos organizacionais Eles já são
+
+329
+00:15:37,360 --> 00:15:42,920
+suportados nesse nível
+
+330
+00:15:39,839 --> 00:15:47,800
+Eh claro que
+
+331
+00:15:42,920 --> 00:15:47,800
+eh de uma forma ainda Inicial
+
+332
+00:15:48,030 --> 00:15:53,839
+[Música]
+
+333
+00:15:49,319 --> 00:15:57,120
+eh no nível eh e os processos eles são
+
+334
+00:15:53,839 --> 00:15:59,000
+parcialmente definidos então todos os
+
+335
+00:15:57,120 --> 00:16:01,120
+processos tanto de projeto como
+
+336
+00:15:59,000 --> 00:16:03,199
+organizacionais Eles continuam sendo
+
+337
+00:16:01,120 --> 00:16:06,279
+suportados porém os processos
+
+338
+00:16:03,199 --> 00:16:08,360
+organizacionais de capacitação gerência
+
+339
+00:16:06,279 --> 00:16:10,759
+organizacional de software e gerência de
+
+340
+00:16:08,360 --> 00:16:12,639
+processos eles são eles já estão no
+
+341
+00:16:10,759 --> 00:16:15,680
+nível mais alto já sofreram evoluções
+
+342
+00:16:12,639 --> 00:16:18,600
+Eles foram
+
+343
+00:16:15,680 --> 00:16:22,279
+melhorados depois nós temos o nível D
+
+344
+00:16:18,600 --> 00:16:23,920
+onde os processos são definidos e todos
+
+345
+00:16:22,279 --> 00:16:26,440
+os processos se
+
+346
+00:16:23,920 --> 00:16:28,920
+mantém esse nível ele com ele ele
+
+347
+00:16:26,440 --> 00:16:32,240
+fornece suporte para todos os processos
+
+348
+00:16:28,920 --> 00:16:35,560
+já ah suportados anteriormente
+
+349
+00:16:32,240 --> 00:16:37,440
+mas todos os processos de projeto eles
+
+350
+00:16:35,560 --> 00:16:41,160
+sofrem evolução todos os cinco processos
+
+351
+00:16:37,440 --> 00:16:45,120
+de projeto eles são evoluídos nesse
+
+352
+00:16:41,160 --> 00:16:47,079
+nível já no nível C novamente se mantém
+
+353
+00:16:45,120 --> 00:16:48,360
+todos os se mantém o suporte a todos os
+
+354
+00:16:47,079 --> 00:16:50,720
+processos
+
+355
+00:16:48,360 --> 00:16:53,120
+ã anteriormente
+
+356
+00:16:50,720 --> 00:16:54,360
+ah os processos eles são totalmente
+
+357
+00:16:53,120 --> 00:16:56,800
+definidos
+
+358
+00:16:54,360 --> 00:16:58,079
+Ah e nesse nível os processos
+
+359
+00:16:56,800 --> 00:17:00,800
+organizacionais de gerência
+
+360
+00:16:58,079 --> 00:17:04,360
+organizacional de software medição e
+
+361
+00:17:00,800 --> 00:17:08,160
+aquisição eles sofrem novas evoluções
+
+362
+00:17:04,360 --> 00:17:12,360
+já no nível B os processos eles são
+
+363
+00:17:08,160 --> 00:17:15,839
+gerenciados quantitativamente H medições
+
+364
+00:17:12,360 --> 00:17:17,959
+e nesse nível o processo de projeto de
+
+365
+00:17:15,839 --> 00:17:19,760
+gerência de projetos e os processos
+
+366
+00:17:17,959 --> 00:17:21,839
+organizacionais gerência organizacional
+
+367
+00:17:19,760 --> 00:17:24,439
+de software gerência de processos
+
+368
+00:17:21,839 --> 00:17:26,799
+medição e aquisição sofrem novas
+
+369
+00:17:24,439 --> 00:17:30,679
+evoluções
+
+370
+00:17:26,799 --> 00:17:34,039
+no nível B nai no nível a esse é o nível
+
+371
+00:17:30,679 --> 00:17:36,120
+em otimização o é o nível mais alto
+
+372
+00:17:34,039 --> 00:17:38,320
+todos os processos estão em constante
+
+373
+00:17:36,120 --> 00:17:40,200
+otimização eles atingiram o seu nível
+
+374
+00:17:38,320 --> 00:17:41,799
+mais alto mas estão Está se sempre
+
+375
+00:17:40,200 --> 00:17:44,280
+procurando melhorar
+
+376
+00:17:41,799 --> 00:17:46,679
+melhorá-los Então nesse nível o processo
+
+377
+00:17:44,280 --> 00:17:49,640
+de projeto de gerência de projetos e o
+
+378
+00:17:46,679 --> 00:17:52,480
+processo organizacional de medição são
+
+379
+00:17:49,640 --> 00:17:54,039
+Ah ainda mais
+
+380
+00:17:52,480 --> 00:17:56,679
+evoluídos
+
+381
+00:17:54,039 --> 00:18:00,200
+bom então Aqui nós temos uma figura
+
+382
+00:17:56,679 --> 00:18:03,360
+tirada do guia geral MPS de software de
+
+383
+00:18:00,200 --> 00:18:08,080
+2024 disponível no site da
+
+384
+00:18:03,360 --> 00:18:12,120
+softex ilustrando Os diversos níveis do
+
+385
+00:18:08,080 --> 00:18:15,200
+modelo MPS com todos os processos que
+
+386
+00:18:12,120 --> 00:18:17,400
+eles suportam então o nível G como foi
+
+387
+00:18:15,200 --> 00:18:18,840
+falado ele suporta somente os processos
+
+388
+00:18:17,400 --> 00:18:22,280
+de gerência de projetos engenharia de
+
+389
+00:18:18,840 --> 00:18:25,120
+requisitos e capacitação o nível F ele
+
+390
+00:18:22,280 --> 00:18:26,720
+suporta esses processos também e outr
+
+391
+00:18:25,120 --> 00:18:29,320
+vários outros processos como já foi
+
+392
+00:18:26,720 --> 00:18:31,360
+falado e isso
+
+393
+00:18:29,320 --> 00:18:34,360
+isso segue sendo suportado à medida que
+
+394
+00:18:31,360 --> 00:18:36,960
+os níveis vão evoluindo porém vários dos
+
+395
+00:18:34,360 --> 00:18:39,480
+processos vão sofrendo evoluções a cada
+
+396
+00:18:36,960 --> 00:18:42,960
+nível então por exemplo o nível e o
+
+397
+00:18:39,480 --> 00:18:44,960
+processo de capacitação evolui e o
+
+398
+00:18:42,960 --> 00:18:46,400
+processo de gerência de projetos evolui
+
+399
+00:18:44,960 --> 00:18:48,799
+juntamente com engenharia de quisitos e
+
+400
+00:18:46,400 --> 00:18:51,640
+outros no nível
+
+401
+00:18:48,799 --> 00:18:53,799
+C os os processos de gerência
+
+402
+00:18:51,640 --> 00:18:56,600
+organizacional de software medição e
+
+403
+00:18:53,799 --> 00:18:59,640
+aquisição sofre Evoluções no nível B
+
+404
+00:18:56,600 --> 00:19:02,480
+vários processos como gercia de projetos
+
+405
+00:18:59,640 --> 00:19:05,480
+gerência organizacional medição sofre
+
+406
+00:19:02,480 --> 00:19:07,520
+evoluções e no nível A os processos de
+
+407
+00:19:05,480 --> 00:19:10,200
+gerência de projetos e medição sofre
+
+408
+00:19:07,520 --> 00:19:13,280
+evoluções mas todos os processos são
+
+409
+00:19:10,200 --> 00:19:15,440
+suportados a partir do nível
+
+410
+00:19:13,280 --> 00:19:17,840
+F Bom
+
+411
+00:19:15,440 --> 00:19:21,159
+ã vamos falar um pouquinho sobre
+
+412
+00:19:17,840 --> 00:19:23,440
+capacidade do processo as capacidades a
+
+413
+00:19:21,159 --> 00:19:25,559
+capacidade ela caracteriza quanto o
+
+414
+00:19:23,440 --> 00:19:29,120
+processo ele é capaz de alcançar seus
+
+415
+00:19:25,559 --> 00:19:31,000
+objetivos de negócio atuais e Futuros
+
+416
+00:19:29,120 --> 00:19:33,120
+isso está relacionado à execução dos
+
+417
+00:19:31,000 --> 00:19:35,080
+processos e aos resultados esperados de
+
+418
+00:19:33,120 --> 00:19:37,400
+cada nível de
+
+419
+00:19:35,080 --> 00:19:39,679
+capacidade então cada processo
+
+420
+00:19:37,400 --> 00:19:41,720
+organizacional precisa ser executado com
+
+421
+00:19:39,679 --> 00:19:43,600
+os resultados esperados do nível de
+
+422
+00:19:41,720 --> 00:19:46,240
+capacidade de processos que é pertinente
+
+423
+00:19:43,600 --> 00:19:48,440
+ao nível de maturidade já os processos
+
+424
+00:19:46,240 --> 00:19:51,000
+de projeto eles são entendidos como um
+
+425
+00:19:48,440 --> 00:19:52,880
+único processo que será que pode ser
+
+426
+00:19:51,000 --> 00:19:56,840
+executado com os resultados esperados do
+
+427
+00:19:52,880 --> 00:19:59,520
+nível de capacidade e processos
+
+428
+00:19:56,840 --> 00:20:02,919
+Ah então aqui no nós temos uma figura
+
+429
+00:19:59,520 --> 00:20:05,919
+ilustrando as capacidades
+
+430
+00:20:02,919 --> 00:20:10,080
+ã do dos
+
+431
+00:20:05,919 --> 00:20:13,320
+processos do mpsp
+
+432
+00:20:10,080 --> 00:20:13,320
+ah então
+
+433
+00:20:13,840 --> 00:20:18,919
+ah nós podemos ver então que os
+
+434
+00:20:16,440 --> 00:20:20,400
+processos de projeto são considerados
+
+435
+00:20:18,919 --> 00:20:24,120
+como processo
+
+436
+00:20:20,400 --> 00:20:26,520
+único enquanto que H os processos
+
+437
+00:20:24,120 --> 00:20:28,880
+organizacionais cada um é considerado um
+
+438
+00:20:26,520 --> 00:20:31,679
+processo específico
+
+439
+00:20:28,880 --> 00:20:35,559
+bom H Então à medida que a organização
+
+440
+00:20:31,679 --> 00:20:38,039
+evolui nos níveis de maturidade os os
+
+441
+00:20:35,559 --> 00:20:40,840
+níveis de capacidade eles
+
+442
+00:20:38,039 --> 00:20:44,360
+H também evoluem
+
+443
+00:20:40,840 --> 00:20:46,799
+eh na de maneira considerando
+
+444
+00:20:44,360 --> 00:20:48,360
+a a capacidade com que eles devem
+
+445
+00:20:46,799 --> 00:20:51,120
+executar os
+
+446
+00:20:48,360 --> 00:20:53,159
+processos então a capacidade do processo
+
+447
+00:20:51,120 --> 00:20:56,320
+ela expressa o grau de
+
+448
+00:20:53,159 --> 00:20:58,720
+refinamento instituci Ai que palavra
+
+449
+00:20:56,320 --> 00:21:00,200
+difícil institucionalização
+
+450
+00:20:58,720 --> 00:21:04,159
+com que o processo executado na
+
+451
+00:21:00,200 --> 00:21:06,880
+organização unidade organizacional
+
+452
+00:21:04,159 --> 00:21:09,039
+eh então o atendimento aos níveis de
+
+453
+00:21:06,880 --> 00:21:11,440
+capacidade ele é requerido para todos os
+
+454
+00:21:09,039 --> 00:21:13,679
+processos E o alcance de cada nível de
+
+455
+00:21:11,440 --> 00:21:15,799
+capacidade do processo é avaliado
+
+456
+00:21:13,679 --> 00:21:18,080
+utilizando os respectivos resultados da
+
+457
+00:21:15,799 --> 00:21:20,840
+implementação completa do nível de
+
+458
+00:21:18,080 --> 00:21:20,840
+capacidade
+
+459
+00:21:21,679 --> 00:21:29,120
+Ah então vamos começar a falar sobre as
+
+460
+00:21:25,080 --> 00:21:31,520
+a capacidade do processo nível g ou CPG
+
+461
+00:21:29,120 --> 00:21:32,840
+então a execução do processo é
+
+462
+00:21:31,520 --> 00:21:36,679
+gerenciada
+
+463
+00:21:32,840 --> 00:21:39,480
+Eh ok o nível G ele é parcialmente
+
+464
+00:21:36,679 --> 00:21:40,760
+gerenciado mas a capacidade do processo
+
+465
+00:21:39,480 --> 00:21:45,840
+nível G
+
+466
+00:21:40,760 --> 00:21:49,080
+eh o processo é gerenciado mas não os
+
+467
+00:21:45,840 --> 00:21:52,679
+produtos então por isso que esse nível é
+
+468
+00:21:49,080 --> 00:21:54,760
+parcialmente gerenciado bom ã mas como
+
+469
+00:21:52,679 --> 00:21:58,559
+resultado da implementação completa
+
+470
+00:21:54,760 --> 00:21:58,559
+deste nível ã
+
+471
+00:21:58,880 --> 00:22:04,840
+o processo ele passa a
+
+472
+00:22:01,520 --> 00:22:07,559
+produzir resultados definidos a execução
+
+473
+00:22:04,840 --> 00:22:11,279
+do processo passa a ser planejada e
+
+474
+00:22:07,559 --> 00:22:14,000
+monitorada e as pessoas
+
+475
+00:22:11,279 --> 00:22:16,640
+que utiliz esse processo elas estão
+
+476
+00:22:14,000 --> 00:22:20,240
+Preparadas para executar os seus papéis
+
+477
+00:22:16,640 --> 00:22:20,240
+as suas responsabilidades nesse
+
+478
+00:22:21,880 --> 00:22:28,880
+processo já no nível de capacidade f a
+
+479
+00:22:26,440 --> 00:22:31,320
+execução do processo e os produtos
+
+480
+00:22:28,880 --> 00:22:33,200
+trabalhados são gerenciados no nível
+
+481
+00:22:31,320 --> 00:22:36,600
+anterior somente o processo Era
+
+482
+00:22:33,200 --> 00:22:38,640
+gerenciado por isso que o nível G é
+
+483
+00:22:36,600 --> 00:22:41,440
+considerado parcialmente gerenciado
+
+484
+00:22:38,640 --> 00:22:43,200
+enquanto que o nível F é considerado
+
+485
+00:22:41,440 --> 00:22:44,400
+gerenciado porque o processo e os
+
+486
+00:22:43,200 --> 00:22:46,600
+produtos são
+
+487
+00:22:44,400 --> 00:22:49,559
+gerenciados Então como resultado da
+
+488
+00:22:46,600 --> 00:22:52,520
+implementação deste nível de capacidade
+
+489
+00:22:49,559 --> 00:22:55,159
+os níveis 1 2 e 3 se
+
+490
+00:22:52,520 --> 00:22:57,240
+mantém Como já foi falado isso é
+
+491
+00:22:55,159 --> 00:22:59,080
+acumulativo então o processo produz
+
+492
+00:22:57,240 --> 00:23:01,520
+resultados definidos a execução do
+
+493
+00:22:59,080 --> 00:23:03,200
+processo é planejada e monitorada e as
+
+494
+00:23:01,520 --> 00:23:05,320
+pessoas estão Preparadas para executar
+
+495
+00:23:03,200 --> 00:23:09,440
+suas responsabilidades no processo mas
+
+496
+00:23:05,320 --> 00:23:13,559
+ainda há h mais duas
+
+497
+00:23:09,440 --> 00:23:16,320
+eh características que é a que a
+
+498
+00:23:13,559 --> 00:23:19,120
+verificação objetiva de que o processo é
+
+499
+00:23:16,320 --> 00:23:21,120
+seguido é realizado então Eh são feitas
+
+500
+00:23:19,120 --> 00:23:23,799
+verificações
+
+501
+00:23:21,120 --> 00:23:26,080
+e os produtos de trabalho selecionados
+
+502
+00:23:23,799 --> 00:23:28,480
+Eles são avaliados objetivamente ao
+
+503
+00:23:26,080 --> 00:23:31,720
+longo do projeto com relação ao processo
+
+504
+00:23:28,480 --> 00:23:35,400
+e padrões aplicados Então os resultados
+
+505
+00:23:31,720 --> 00:23:38,320
+eles são registrados e comunicados e
+
+506
+00:23:35,400 --> 00:23:41,080
+possíveis erros possíveis
+
+507
+00:23:38,320 --> 00:23:44,960
+inconformidades falhas inconsistências
+
+508
+00:23:41,080 --> 00:23:47,559
+anomalias H falta de padronização eles
+
+509
+00:23:44,960 --> 00:23:50,279
+são resolvidos é garantido que esses
+
+510
+00:23:47,559 --> 00:23:52,159
+possíveis Eos sejam resolvidos Então os
+
+511
+00:23:50,279 --> 00:23:53,600
+níveis quatro e cinco eles cobrem
+
+512
+00:23:52,159 --> 00:23:55,880
+características de verificação e
+
+513
+00:23:53,600 --> 00:24:01,120
+validação
+
+514
+00:23:55,880 --> 00:24:04,039
+Ahã já os níveis e e d e c de capacidade
+
+515
+00:24:01,120 --> 00:24:05,799
+e nesses níveis o processo que era
+
+516
+00:24:04,039 --> 00:24:08,159
+anteriormente gerenciado ele passa a ser
+
+517
+00:24:05,799 --> 00:24:09,840
+implementado com um processo padrão
+
+518
+00:24:08,159 --> 00:24:13,840
+definido e adaptável
+
+519
+00:24:09,840 --> 00:24:15,640
+então os níveis de capacidade e d e c
+
+520
+00:24:13,840 --> 00:24:19,080
+eles possuem as mesmas características
+
+521
+00:24:15,640 --> 00:24:20,919
+as diferenças são os processos eh que
+
+522
+00:24:19,080 --> 00:24:23,840
+eles cobrem de acordo com o nível de
+
+523
+00:24:20,919 --> 00:24:27,320
+maturidade e de ou C
+
+524
+00:24:23,840 --> 00:24:30,880
+ã que que alguns processos sofrerão
+
+525
+00:24:27,320 --> 00:24:30,880
+evoluções como já Foi explicado
+
+526
+00:24:31,080 --> 00:24:35,919
+ã Então esse nível de capacidade ele
+
+527
+00:24:33,840 --> 00:24:38,559
+inclui o nível de capacidade anterior e
+
+528
+00:24:35,919 --> 00:24:42,039
+o seus resultados esperados
+
+529
+00:24:38,559 --> 00:24:44,799
+H ou seja ele cobre tudo que os outros
+
+530
+00:24:42,039 --> 00:24:46,080
+níveis anteriores já cobriam e como
+
+531
+00:24:44,799 --> 00:24:47,840
+resultado da implementação completa
+
+532
+00:24:46,080 --> 00:24:50,320
+desse nível de
+
+533
+00:24:47,840 --> 00:24:53,159
+capacidade o processo ele produz
+
+534
+00:24:50,320 --> 00:24:55,360
+resultados definidos o processo padrão e
+
+535
+00:24:53,159 --> 00:24:57,760
+as diretrizes para adaptação são usados
+
+536
+00:24:55,360 --> 00:25:00,520
+com objetivo de planejar executar e
+
+537
+00:24:57,760 --> 00:25:02,320
+monitorar or do trabalho e o
+
+538
+00:25:00,520 --> 00:25:05,159
+planejamento inclui identificação de
+
+539
+00:25:02,320 --> 00:25:06,760
+papéis responsabilidades cronograma
+
+540
+00:25:05,159 --> 00:25:10,399
+recursos e
+
+541
+00:25:06,760 --> 00:25:13,159
+infraestrutura o nível três Ele é igual
+
+542
+00:25:10,399 --> 00:25:15,080
+aos níve aos níveis de capacidade
+
+543
+00:25:13,159 --> 00:25:16,600
+anteriores ou seja as pessoas estão
+
+544
+00:25:15,080 --> 00:25:18,919
+Preparadas para executar suas
+
+545
+00:25:16,600 --> 00:25:20,480
+responsabilidades do processo o mesmo
+
+546
+00:25:18,919 --> 00:25:23,960
+Vale paraos níveis quatro e paraos
+
+547
+00:25:20,480 --> 00:25:25,760
+níveis cinco que executam H funções de
+
+548
+00:25:23,960 --> 00:25:28,600
+verificação e validação conforme já foi
+
+549
+00:25:25,760 --> 00:25:31,200
+explicado
+
+550
+00:25:28,600 --> 00:25:35,320
+mas esse nível acrescenta o as
+
+551
+00:25:31,200 --> 00:25:37,000
+características seis e sete então a a
+
+552
+00:25:35,320 --> 00:25:39,240
+oportunidade de melhoria no processo
+
+553
+00:25:37,000 --> 00:25:43,360
+elas são identificadas durante as
+
+554
+00:25:39,240 --> 00:25:45,919
+atividades de garantia da qualidade e
+
+555
+00:25:43,360 --> 00:25:49,240
+informações relacionadas ao processo ou
+
+556
+00:25:45,919 --> 00:25:51,440
+ativos de processo que são artefatos
+
+557
+00:25:49,240 --> 00:25:53,799
+documentos ou ferramentas que permitem
+
+558
+00:25:51,440 --> 00:25:56,799
+apoiar a implementação dos processos da
+
+559
+00:25:53,799 --> 00:26:00,120
+organização eles são disponibilizados
+
+560
+00:25:56,799 --> 00:26:03,960
+para a organização como um todo
+
+561
+00:26:00,120 --> 00:26:07,080
+já o nível de capacidade B relacionado
+
+562
+00:26:03,960 --> 00:26:09,480
+ao nível de maturidade B
+
+563
+00:26:07,080 --> 00:26:11,960
+eh os processos
+
+564
+00:26:09,480 --> 00:26:14,279
+selecionados que eram executados como
+
+565
+00:26:11,960 --> 00:26:16,159
+processo definido e adaptável eles
+
+566
+00:26:14,279 --> 00:26:19,640
+passam a ser executados de maneira
+
+567
+00:26:16,159 --> 00:26:21,880
+previsível eh considerando limes limites
+
+568
+00:26:19,640 --> 00:26:23,960
+bem bem estabelecidos de maneira a
+
+569
+00:26:21,880 --> 00:26:26,279
+atingir os seus resultados e como
+
+570
+00:26:23,960 --> 00:26:27,240
+resultado da implementação deste nível
+
+571
+00:26:26,279 --> 00:26:31,200
+de
+
+572
+00:26:27,240 --> 00:26:33,120
+capacidade H os itens 1 a 7 continuam
+
+573
+00:26:31,200 --> 00:26:35,840
+sendo suportados
+
+574
+00:26:33,120 --> 00:26:39,279
+H como descrito no nível de capacidade
+
+575
+00:26:35,840 --> 00:26:42,039
+anterior e acrescenta-se o item de
+
+576
+00:26:39,279 --> 00:26:44,399
+técnicas estáticas estatísticas e outras
+
+577
+00:26:42,039 --> 00:26:47,880
+técnicas quantitativas são
+
+578
+00:26:44,399 --> 00:26:49,559
+utilizadas com objetivo de determinar ou
+
+579
+00:26:47,880 --> 00:26:54,039
+prever o alcance de objetivos de
+
+580
+00:26:49,559 --> 00:26:54,039
+qualidade e de desempenho dos
+
+581
+00:26:54,880 --> 00:27:00,720
+processos finalmente no nível de
+
+582
+00:26:57,320 --> 00:27:05,159
+capacidade a os processos selecionados e
+
+583
+00:27:00,720 --> 00:27:08,640
+previsíveis eles são estão sob contínua
+
+584
+00:27:05,159 --> 00:27:10,919
+melhoria e estão alinhados aos objetivos
+
+585
+00:27:08,640 --> 00:27:13,720
+organizacionais e como resultado da
+
+586
+00:27:10,919 --> 00:27:16,200
+implementação deste nível de
+
+587
+00:27:13,720 --> 00:27:20,720
+capacidade todos os níveis anteriores os
+
+588
+00:27:16,200 --> 00:27:23,279
+itens um a sete eles são mantidos
+
+589
+00:27:20,720 --> 00:27:26,320
+permanecem sendo suportados eh nesse
+
+590
+00:27:23,279 --> 00:27:29,559
+nível de capacidade e ainda há o item
+
+591
+00:27:26,320 --> 00:27:33,720
+nove que propõe
+
+592
+00:27:29,559 --> 00:27:37,320
+melhorias seleciona proposta e melhorias
+
+593
+00:27:33,720 --> 00:27:41,880
+eh E implementa essas propostas
+
+594
+00:27:37,320 --> 00:27:44,880
+e considerando análise estatística e
+
+595
+00:27:41,880 --> 00:27:47,080
+quantitativa que foi que é realizada
+
+596
+00:27:44,880 --> 00:27:48,840
+sobre os efeitos esperados dessas
+
+597
+00:27:47,080 --> 00:27:51,679
+propostas de melhorias para o alcance
+
+598
+00:27:48,840 --> 00:27:55,679
+dos objetivos do negócio objetivos de
+
+599
+00:27:51,679 --> 00:27:55,679
+qualidade e objetivos de desempenho do
+
+600
+00:27:55,720 --> 00:28:02,120
+processo então nós concluímos essa aula
+
+601
+00:27:59,279 --> 00:28:05,240
+introdutória sobre o
+
+602
+00:28:02,120 --> 00:28:08,559
+msbr eu espero que vocês tenham
+
+603
+00:28:05,240 --> 00:28:10,200
+considerado essa aula satisfatória Se
+
+604
+00:28:08,559 --> 00:28:13,120
+vocês gostaram desse vídeo eu peço que
+
+605
+00:28:10,200 --> 00:28:16,000
+vocês curtam compartilham com quem possa
+
+606
+00:28:13,120 --> 00:28:17,919
+se interessar pelo assunto e nós nos
+
+607
+00:28:16,000 --> 00:28:22,559
+vemos nas próximas
+
+608
+00:28:17,919 --> 00:28:22,559
+aulas obrigado pela atenção
+

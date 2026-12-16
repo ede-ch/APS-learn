@@ -1,0 +1,2448 @@
+1
+00:00:01,000 --> 00:00:04,960
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,919 --> 00:00:06,600
+de software com ênfase uml Eu sou
+
+3
+00:00:04,960 --> 00:00:08,080
+professor julianes GES e eu já atuo na
+
+4
+00:00:06,600 --> 00:00:09,880
+área de modelagem de software há vários
+
+5
+00:00:08,080 --> 00:00:11,120
+anos eu tenho quatro vos publicados
+
+6
+00:00:09,880 --> 00:00:12,519
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,120 --> 00:00:14,040
+diversas palestras e cursos técnicos
+
+8
+00:00:12,519 --> 00:00:16,520
+sobre modelagem de software utilizando a
+
+9
+00:00:14,040 --> 00:00:17,920
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:16,520 --> 00:00:20,800
+iniciar a falar sobre o tema de
+
+11
+00:00:17,920 --> 00:00:23,279
+negociação de requisitos uma atividade
+
+12
+00:00:20,800 --> 00:00:26,199
+muito importante para análise de
+
+13
+00:00:23,279 --> 00:00:29,199
+requisitos Então vamos iniciar a nossa
+
+14
+00:00:26,199 --> 00:00:29,199
+aula
+
+15
+00:00:32,680 --> 00:00:36,520
+Então esta vai ser a primeira aula sobre
+
+16
+00:00:35,040 --> 00:00:38,760
+negociação de requisitos Eu pretendo
+
+17
+00:00:36,520 --> 00:00:42,160
+introduzir alguns conceitos básicos
+
+18
+00:00:38,760 --> 00:00:43,640
+sobre negociação e vou abordar uma das
+
+19
+00:00:42,160 --> 00:00:47,280
+primeiras
+
+20
+00:00:43,640 --> 00:00:49,920
+eh técnicas de negociação de requisitos
+
+21
+00:00:47,280 --> 00:00:51,879
+eh que já foram desenvolvidas que é a
+
+22
+00:00:49,920 --> 00:00:54,600
+teoria
+
+23
+00:00:51,879 --> 00:00:56,000
+emw Então vamos iniciar nosso conteúdo
+
+24
+00:00:54,600 --> 00:01:00,680
+com uma pequena
+
+25
+00:00:56,000 --> 00:01:03,800
+historinha ilustrando o problema da
+
+26
+00:01:00,680 --> 00:01:05,960
+solução da resolução de de conflitos
+
+27
+00:01:03,800 --> 00:01:09,320
+então o engenheiro de requisitos ele
+
+28
+00:01:05,960 --> 00:01:12,560
+pensa esses requisitos estão em
+
+29
+00:01:09,320 --> 00:01:14,520
+conflito e ele continua então concluindo
+
+30
+00:01:12,560 --> 00:01:16,400
+vou marcar uma reunião com as partes
+
+31
+00:01:14,520 --> 00:01:18,840
+interessadas para
+
+32
+00:01:16,400 --> 00:01:21,520
+resolvê-los então ele tem uma
+
+33
+00:01:18,840 --> 00:01:23,479
+expectativa que é o caminho ideal onde
+
+34
+00:01:21,520 --> 00:01:27,280
+pessoas civilizadas e bem educadas
+
+35
+00:01:23,479 --> 00:01:30,560
+discutem e chegam a um consenso sobre o
+
+36
+00:01:27,280 --> 00:01:32,439
+conflito então Aqui nós temos a uma
+
+37
+00:01:30,560 --> 00:01:34,360
+ilustração do que ele espera que
+
+38
+00:01:32,439 --> 00:01:36,759
+aconteça então aparece uma parte
+
+39
+00:01:34,360 --> 00:01:39,600
+interessada sendo bastante educada e
+
+40
+00:01:36,759 --> 00:01:42,240
+afirmando meu caro colega após essa
+
+41
+00:01:39,600 --> 00:01:44,880
+agradável discussão concluo que o senhor
+
+42
+00:01:42,240 --> 00:01:48,159
+está correto vamos proceder da sua
+
+43
+00:01:44,880 --> 00:01:50,640
+maneira Essa é expectativa mas a
+
+44
+00:01:48,159 --> 00:01:52,439
+realidade pode ser diferente então aqui
+
+45
+00:01:50,640 --> 00:01:54,799
+aparece uma outra situação em que uma
+
+46
+00:01:52,439 --> 00:01:57,159
+parte interessada fala quem você pensa
+
+47
+00:01:54,799 --> 00:01:59,320
+que é eu é que se das coisas vamos fazer
+
+48
+00:01:57,159 --> 00:02:01,240
+do meu jeito pronto e a outra parte
+
+49
+00:01:59,320 --> 00:02:03,360
+interessada diz o especialista que sou
+
+50
+00:02:01,240 --> 00:02:06,640
+eu ou vai ser do meu jeito ou de jeito
+
+51
+00:02:03,360 --> 00:02:08,840
+nenhum e aqui no meio nós temos a reação
+
+52
+00:02:06,640 --> 00:02:10,599
+do engenheiro de requisitos por uma
+
+53
+00:02:08,840 --> 00:02:13,800
+situação de conflito e que nenhuma das
+
+54
+00:02:10,599 --> 00:02:16,040
+partes interessadas quer ceder isso às
+
+55
+00:02:13,800 --> 00:02:18,440
+vezes pode
+
+56
+00:02:16,040 --> 00:02:21,959
+acontecer principalmente situações em
+
+57
+00:02:18,440 --> 00:02:25,560
+que há falta de comunicação em que
+
+58
+00:02:21,959 --> 00:02:27,040
+existem pessoas com egos super
+
+59
+00:02:25,560 --> 00:02:30,440
+alimentados
+
+60
+00:02:27,040 --> 00:02:33,200
+H às vezes existem pessoas
+
+61
+00:02:30,440 --> 00:02:36,160
+pouco maduras que não sabem ceder Nunca
+
+62
+00:02:33,200 --> 00:02:40,560
+na verdade negociação implica ceder um
+
+63
+00:02:36,160 --> 00:02:43,560
+pouco é difícil chegar com terminar uma
+
+64
+00:02:40,560 --> 00:02:47,000
+negociação fazendo valer completamente
+
+65
+00:02:43,560 --> 00:02:49,159
+a a sua opinião muitas vezes é
+
+66
+00:02:47,000 --> 00:02:51,440
+necessário ceder um pouco para ganhar em
+
+67
+00:02:49,159 --> 00:02:54,920
+outro aspecto
+
+68
+00:02:51,440 --> 00:02:58,560
+Ah mas existem situações em que uma
+
+69
+00:02:54,920 --> 00:03:01,400
+pessoa madura pode ser convencida pela
+
+70
+00:02:58,560 --> 00:03:03,319
+pelas outras que elas estão certas ou
+
+71
+00:03:01,400 --> 00:03:05,959
+que a alternativa que elas propõem é
+
+72
+00:03:03,319 --> 00:03:07,920
+melhor isso é um sinal de maturidade não
+
+73
+00:03:05,959 --> 00:03:10,440
+é sinal de fraqueza com algumas pessoas
+
+74
+00:03:07,920 --> 00:03:13,720
+pensam pelo contrário existem pessoas
+
+75
+00:03:10,440 --> 00:03:17,560
+que acham que se admitem que a outra
+
+76
+00:03:13,720 --> 00:03:20,799
+está está certa ou a ideia dela é melhor
+
+77
+00:03:17,560 --> 00:03:22,519
+ela vai se ela vai demonstrar fraqueza O
+
+78
+00:03:20,799 --> 00:03:24,560
+que é errado isso é um sinal de
+
+79
+00:03:22,519 --> 00:03:25,920
+maturidade então existem as duas
+
+80
+00:03:24,560 --> 00:03:27,920
+situações existe a situação em que
+
+81
+00:03:25,920 --> 00:03:30,879
+existem pessoas maduras educadas
+
+82
+00:03:27,920 --> 00:03:32,799
+civilizadas que negociam
+
+83
+00:03:30,879 --> 00:03:35,000
+cedem o pouco ou até concordam
+
+84
+00:03:32,799 --> 00:03:37,400
+completamente com a opinião da da outra
+
+85
+00:03:35,000 --> 00:03:40,200
+parte interessada e se resolve conflito
+
+86
+00:03:37,400 --> 00:03:42,640
+e existem outras situações em que eh
+
+87
+00:03:40,200 --> 00:03:45,840
+nenhuma das da das partes envolvidas
+
+88
+00:03:42,640 --> 00:03:47,720
+quer ceder simplesmente querem impor a
+
+89
+00:03:45,840 --> 00:03:51,120
+sua opinião à
+
+90
+00:03:47,720 --> 00:03:53,920
+força então existem essas duas situações
+
+91
+00:03:51,120 --> 00:03:56,079
+para isso então para resolver esse tipo
+
+92
+00:03:53,920 --> 00:03:59,959
+de situação existe os processos de
+
+93
+00:03:56,079 --> 00:04:02,680
+negociação de requisitos vamos falar
+
+94
+00:03:59,959 --> 00:04:04,560
+primeiramente como eu falei nós vamos a
+
+95
+00:04:02,680 --> 00:04:06,079
+introduzir alguns conceitos básicos
+
+96
+00:04:04,560 --> 00:04:09,040
+sobre negociação de requisitos depois
+
+97
+00:04:06,079 --> 00:04:09,040
+nós vamos estudar a teoria
+
+98
+00:04:09,879 --> 00:04:15,159
+D então a negociação de requisitos como
+
+99
+00:04:12,879 --> 00:04:17,759
+o nome já diz ela procura resolver
+
+100
+00:04:15,159 --> 00:04:21,280
+conflitos e discordâncias que pode
+
+101
+00:04:17,759 --> 00:04:23,800
+ocorrer sobre requisitos e também eh
+
+102
+00:04:21,280 --> 00:04:26,240
+quando são evidenciadas inconsistências
+
+103
+00:04:23,800 --> 00:04:29,080
+entre esses requisitos Ou seja quando o
+
+104
+00:04:26,240 --> 00:04:30,960
+requisito diz que eh deve se proceder de
+
+105
+00:04:29,080 --> 00:04:34,639
+uma maneira e o outro requisito diz o
+
+106
+00:04:30,960 --> 00:04:36,360
+contrário contradiz o primeiro então a
+
+107
+00:04:34,639 --> 00:04:38,320
+negociação de requisitos ela tenta
+
+108
+00:04:36,360 --> 00:04:43,080
+auxiliar as partes interessadas a
+
+109
+00:04:38,320 --> 00:04:43,080
+chegarem a consensos para resolver esses
+
+110
+00:04:43,320 --> 00:04:47,880
+conflitos Além disso o processo de
+
+111
+00:04:45,720 --> 00:04:50,440
+negociação muitas vezes ele também
+
+112
+00:04:47,880 --> 00:04:52,680
+revela questões não resolvidas ou seja
+
+113
+00:04:50,440 --> 00:04:54,759
+questões que não foram abordadas ainda e
+
+114
+00:04:52,680 --> 00:04:56,639
+que precisam ser solucionados também
+
+115
+00:04:54,759 --> 00:04:59,680
+essas questões não podem ser deixadas
+
+116
+00:04:56,639 --> 00:05:01,720
+para trás porque se elas passarem
+
+117
+00:04:59,680 --> 00:05:05,960
+percebidas elas podem se tornar em
+
+118
+00:05:01,720 --> 00:05:05,960
+riscos graves para o projeto no futuro
+
+119
+00:05:06,080 --> 00:05:11,639
+ah então a ocorrência de de conflitos
+
+120
+00:05:09,840 --> 00:05:14,680
+entre requisitos
+
+121
+00:05:11,639 --> 00:05:18,720
+eh acontece com uma certa
+
+122
+00:05:14,680 --> 00:05:21,400
+frequência uma das principais causas
+
+123
+00:05:18,720 --> 00:05:24,120
+desse tipo de ocorrência
+
+124
+00:05:21,400 --> 00:05:26,120
+é é devido ao fato que as partes
+
+125
+00:05:24,120 --> 00:05:28,120
+interessadas muitas vezes elas possuem
+
+126
+00:05:26,120 --> 00:05:32,039
+necessidades e expectativas diferentes
+
+127
+00:05:28,120 --> 00:05:34,039
+sobre o produto e às vezes elas não
+
+128
+00:05:32,039 --> 00:05:36,880
+querem ceder ou
+
+129
+00:05:34,039 --> 00:05:39,600
+Ah isso faz com que elas tenham opiniões
+
+130
+00:05:36,880 --> 00:05:42,440
+e demonstrem necessidades diferentes
+
+131
+00:05:39,600 --> 00:05:44,680
+umas das outras que entram em conflito
+
+132
+00:05:42,440 --> 00:05:46,680
+às vezes e é necessário
+
+133
+00:05:44,680 --> 00:05:50,759
+resolvê-los
+
+134
+00:05:46,680 --> 00:05:52,360
+Ah isso é mais comum quando o número de
+
+135
+00:05:50,759 --> 00:05:55,280
+partes interessadas envolvidas no
+
+136
+00:05:52,360 --> 00:05:59,840
+projeto é bastante grande
+
+137
+00:05:55,280 --> 00:06:02,199
+então Principalmente quando elas possuem
+
+138
+00:05:59,840 --> 00:06:04,039
+ou vem de áreas diferentes possuem
+
+139
+00:06:02,199 --> 00:06:08,479
+papéis diferentes tem responsabilidades
+
+140
+00:06:04,039 --> 00:06:08,479
+diferentes tem interesses e prioridades
+
+141
+00:06:09,639 --> 00:06:14,280
+diferentes então nós percebemos que há
+
+142
+00:06:12,759 --> 00:06:17,000
+necessidade de um processo de negociação
+
+143
+00:06:14,280 --> 00:06:19,599
+de requisitos que permita solucionar
+
+144
+00:06:17,000 --> 00:06:21,840
+conflitos e estabelecer uma visão única
+
+145
+00:06:19,599 --> 00:06:24,360
+das partes interessadas sobre o que
+
+146
+00:06:21,840 --> 00:06:26,880
+deverá ser desenvolvido Então nós vamos
+
+147
+00:06:24,360 --> 00:06:30,440
+começar a estudar alguns processos de
+
+148
+00:06:26,880 --> 00:06:32,280
+negociação de requisitos
+
+149
+00:06:30,440 --> 00:06:34,520
+bom Aqui nós temos vamos falar sobre
+
+150
+00:06:32,280 --> 00:06:39,400
+algumas formas clássicas de Solução de
+
+151
+00:06:34,520 --> 00:06:42,840
+Conflitos nós Ah nós podemos utilizar a
+
+152
+00:06:39,400 --> 00:06:45,360
+a mediação a discussão a votação e a
+
+153
+00:06:42,840 --> 00:06:48,039
+decisão do mais forte na verdade as três
+
+154
+00:06:45,360 --> 00:06:53,039
+primeiras podem trabalhar em conjunto
+
+155
+00:06:48,039 --> 00:06:55,039
+ah a mediação é quando um mediador tenta
+
+156
+00:06:53,039 --> 00:06:58,759
+intermediar a
+
+157
+00:06:55,039 --> 00:07:01,240
+discussão auxiliar as partes em conflito
+
+158
+00:06:58,759 --> 00:07:04,360
+a chegar no senso a
+
+159
+00:07:01,240 --> 00:07:07,639
+discussão pode fazer parte do do
+
+160
+00:07:04,360 --> 00:07:09,479
+processo de mediação ou pode ser e
+
+161
+00:07:07,639 --> 00:07:13,000
+executada
+
+162
+00:07:09,479 --> 00:07:17,520
+independente basicamente ela é uma
+
+163
+00:07:13,000 --> 00:07:19,599
+discussão civilizada bem educada sobre
+
+164
+00:07:17,520 --> 00:07:24,199
+os pontos de vista de cada parte
+
+165
+00:07:19,599 --> 00:07:28,639
+interessada E se ela for eh realizada
+
+166
+00:07:24,199 --> 00:07:30,560
+com pessoas maduras pode muitas vezes ã
+
+167
+00:07:28,639 --> 00:07:32,319
+resolver o problema pode muitas vezes
+
+168
+00:07:30,560 --> 00:07:35,280
+chegar a um consenso muitas vezes
+
+169
+00:07:32,319 --> 00:07:36,560
+conflitos Na verdade são simplesmente
+
+170
+00:07:35,280 --> 00:07:39,879
+falta de
+
+171
+00:07:36,560 --> 00:07:43,479
+comunicação uma outra forma é por
+
+172
+00:07:39,879 --> 00:07:46,520
+votação A maioria escolhe qual a solução
+
+173
+00:07:43,479 --> 00:07:48,680
+mais adequada Então pelo menos a maior
+
+174
+00:07:46,520 --> 00:07:51,000
+parte das partes interessadas fica
+
+175
+00:07:48,680 --> 00:07:53,000
+satisfeita e a última é decisão do mais
+
+176
+00:07:51,000 --> 00:07:56,639
+forte quem tem mais poder de decisão
+
+177
+00:07:53,000 --> 00:07:59,919
+quem tem um cargo maior quem é amigo do
+
+178
+00:07:56,639 --> 00:08:04,080
+amigo sobrinho do chefe do do Che esse
+
+179
+00:07:59,919 --> 00:08:07,080
+tipo de coisa então Ele faz valer o seu
+
+180
+00:08:04,080 --> 00:08:08,280
+poder e impõe a sua vontade sobre as
+
+181
+00:08:07,080 --> 00:08:10,840
+outras partes
+
+182
+00:08:08,280 --> 00:08:13,720
+interessadas obviamente Essa não é a
+
+183
+00:08:10,840 --> 00:08:16,120
+melhor alternativa para uma solução de
+
+184
+00:08:13,720 --> 00:08:19,360
+conflito bom falar um pouquinho sobre
+
+185
+00:08:16,120 --> 00:08:21,599
+mediação então o mediador ele levanta
+
+186
+00:08:19,360 --> 00:08:24,599
+dados sobre as alternativas possíveis
+
+187
+00:08:21,599 --> 00:08:26,960
+para o conflito apresenta essas
+
+188
+00:08:24,599 --> 00:08:30,360
+alternativas à partes
+
+189
+00:08:26,960 --> 00:08:32,959
+interessadas destaca qual a sua técnica
+
+190
+00:08:30,360 --> 00:08:35,560
+Qual a sua opinião a qual seria a
+
+191
+00:08:32,959 --> 00:08:38,039
+solução mais adequada e isso pode fazer
+
+192
+00:08:35,560 --> 00:08:42,320
+com que as partes envolvidas H mudem de
+
+193
+00:08:38,039 --> 00:08:45,760
+ideia e escolham a a alternativa
+
+194
+00:08:42,320 --> 00:08:47,760
+proposta pela mediação essa é uma
+
+195
+00:08:45,760 --> 00:08:50,080
+alternativa uma outra outra forma de
+
+196
+00:08:47,760 --> 00:08:52,880
+mediação é simplesmente fazer com que as
+
+197
+00:08:50,080 --> 00:08:55,640
+partes interessadas apresentem as suas
+
+198
+00:08:52,880 --> 00:08:59,880
+perspectivas os seus pontos de vista
+
+199
+00:08:55,640 --> 00:09:02,760
+e ajudar as partes interessadas a chegar
+
+200
+00:08:59,880 --> 00:09:04,880
+num consenso muitas vezes iso é feito
+
+201
+00:09:02,760 --> 00:09:07,720
+por meio da segunda forma de solução que
+
+202
+00:09:04,880 --> 00:09:11,040
+é por meio de discussão Então as pessoas
+
+203
+00:09:07,720 --> 00:09:13,519
+conversam e chegam a um consenso as
+
+204
+00:09:11,040 --> 00:09:16,040
+pessoas conversam falam com calma
+
+205
+00:09:13,519 --> 00:09:19,720
+explicam a sua posição e educadamente
+
+206
+00:09:16,040 --> 00:09:21,640
+sem tentar eh se impor E aí chegam no
+
+207
+00:09:19,720 --> 00:09:23,160
+consenso chegam numa solução
+
+208
+00:09:21,640 --> 00:09:26,360
+ã
+
+209
+00:09:23,160 --> 00:09:29,959
+uma posição pode
+
+210
+00:09:26,360 --> 00:09:32,560
+ã ser aceita pelas outras após a sua
+
+211
+00:09:29,959 --> 00:09:34,399
+explicação ou as partes interessadas
+
+212
+00:09:32,560 --> 00:09:38,760
+podem ceder um pouco de um lado para
+
+213
+00:09:34,399 --> 00:09:40,480
+ganhar em outro isso é negociação Ah o
+
+214
+00:09:38,760 --> 00:09:42,680
+fato é que muitas vezes os conflitos
+
+215
+00:09:40,480 --> 00:09:45,360
+eles são resultados de simples falta de
+
+216
+00:09:42,680 --> 00:09:47,440
+comunicação então com uma conversa de
+
+217
+00:09:45,360 --> 00:09:50,240
+forma civilizada pode solucionar
+
+218
+00:09:47,440 --> 00:09:54,279
+conflitos de maneira relativamente
+
+219
+00:09:50,240 --> 00:09:57,920
+fácil votação ou a maioria vence existe
+
+220
+00:09:54,279 --> 00:10:00,560
+um conflito existem alternativas se vota
+
+221
+00:09:57,920 --> 00:10:04,640
+e a maior a maioria das partes
+
+222
+00:10:00,560 --> 00:10:07,160
+interessadas elege a solução que
+
+223
+00:10:04,640 --> 00:10:10,480
+aparenta ser a mais adequada então a
+
+224
+00:10:07,160 --> 00:10:12,160
+vantagem disso é que ao menos uma um
+
+225
+00:10:10,480 --> 00:10:15,440
+percentual importante das partes
+
+226
+00:10:12,160 --> 00:10:17,880
+interessadas saem satisfeitas mas não é
+
+227
+00:10:15,440 --> 00:10:19,880
+o ideal Porque vão vão ficar pessoas vão
+
+228
+00:10:17,880 --> 00:10:23,600
+ficar partes interessadas
+
+229
+00:10:19,880 --> 00:10:27,480
+insatisfeitas bom e nós temos a decisão
+
+230
+00:10:23,600 --> 00:10:29,519
+mais forte que como o nome já diz né o
+
+231
+00:10:27,480 --> 00:10:32,279
+conflito é resolvido com que porque tem
+
+232
+00:10:29,519 --> 00:10:34,920
+mais poder de decisão quem tem mais
+
+233
+00:10:32,279 --> 00:10:37,760
+força na organização quem está mais alto
+
+234
+00:10:34,920 --> 00:10:41,279
+na hierarquia organizacional quem é mais
+
+235
+00:10:37,760 --> 00:10:43,720
+amigo do amigo esse tipo de
+
+236
+00:10:41,279 --> 00:10:47,160
+coisa bom vamos falar um pouquinho sobre
+
+237
+00:10:43,720 --> 00:10:49,240
+a teoria w ela foi desenvolvida para
+
+238
+00:10:47,160 --> 00:10:51,720
+auxiliar na gestão de conflitos e no
+
+239
+00:10:49,240 --> 00:10:53,920
+aliamento de expectativas durante a
+
+240
+00:10:51,720 --> 00:10:56,600
+negociação de requisitos na verdade a
+
+241
+00:10:53,920 --> 00:10:59,360
+teoria w já é uma teoria bastante antiga
+
+242
+00:10:56,600 --> 00:11:02,320
+ela é uma das primeiras H um dos
+
+243
+00:10:59,360 --> 00:11:05,040
+primeiros processos para negociação de
+
+244
+00:11:02,320 --> 00:11:08,200
+requisitos e ela se baseia num princípio
+
+245
+00:11:05,040 --> 00:11:10,399
+fundamental em que se afirma que uma
+
+246
+00:11:08,200 --> 00:11:12,279
+condição para o sucesso de uma empresa é
+
+247
+00:11:10,399 --> 00:11:14,480
+que a empresa faça vencedores de todas
+
+248
+00:11:12,279 --> 00:11:18,120
+as partes interessadas críticas para o
+
+249
+00:11:14,480 --> 00:11:19,040
+sucesso e esse conceito Esse princípio
+
+250
+00:11:18,120 --> 00:11:23,639
+foi
+
+251
+00:11:19,040 --> 00:11:26,079
+adaptado para para essa teoria em que
+
+252
+00:11:23,639 --> 00:11:28,360
+Ela sustenta que gerentes de projeto de
+
+253
+00:11:26,079 --> 00:11:30,760
+software eles somente serão totalmente
+
+254
+00:11:28,360 --> 00:11:32,680
+bem-sucedidos se eles fizerem vencedores
+
+255
+00:11:30,760 --> 00:11:35,680
+de todos os outros participantes no no
+
+256
+00:11:32,680 --> 00:11:37,600
+processo de software ou seja os seus os
+
+257
+00:11:35,680 --> 00:11:42,320
+superiores os subordinados os clientes
+
+258
+00:11:37,600 --> 00:11:42,320
+os usuários finais entre outras partes
+
+259
+00:11:42,399 --> 00:11:49,480
+interessadas bom apesar de muitas vezes
+
+260
+00:11:46,160 --> 00:11:53,360
+ser difícil situações ganha ganha a
+
+261
+00:11:49,480 --> 00:11:56,079
+tradução para Win Win elas são possíveis
+
+262
+00:11:53,360 --> 00:11:58,760
+Principalmente quando existe um grau de
+
+263
+00:11:56,079 --> 00:12:00,440
+civilidade alto e um moderador
+
+264
+00:11:58,760 --> 00:12:04,040
+experiente
+
+265
+00:12:00,440 --> 00:12:07,560
+e elas podem ser criadas por meio de uma
+
+266
+00:12:04,040 --> 00:12:09,839
+atensão criteriosa sobre os interesses e
+
+267
+00:12:07,560 --> 00:12:12,440
+expectativas das de cada parte
+
+268
+00:12:09,839 --> 00:12:15,519
+interessada então a perspectiva de cada
+
+269
+00:12:12,440 --> 00:12:19,959
+parte interessada deve ser
+
+270
+00:12:15,519 --> 00:12:22,199
+analisada a teoria w ela foi lançada em
+
+271
+00:12:19,959 --> 00:12:25,600
+1989 Como eu disse é uma teoria já
+
+272
+00:12:22,199 --> 00:12:27,760
+antiga mas ainda bastante adequada ela
+
+273
+00:12:25,600 --> 00:12:30,639
+se baseia em um processo de quatro de
+
+274
+00:12:27,760 --> 00:12:31,440
+Quatro Passos propostos por fiser e URI
+
+275
+00:12:30,639 --> 00:12:34,040
+em
+
+276
+00:12:31,440 --> 00:12:37,480
+1981 num livro que eles escreveram
+
+277
+00:12:34,040 --> 00:12:40,760
+chamado getting Yes chegando ao sim em
+
+278
+00:12:37,480 --> 00:12:43,199
+tradução literal Então as quatro os
+
+279
+00:12:40,760 --> 00:12:46,519
+quatro Passos São Separe as pessoas do
+
+280
+00:12:43,199 --> 00:12:49,720
+problema foque nos interesses não nas
+
+281
+00:12:46,519 --> 00:12:52,399
+suas posições invente opções para ganho
+
+282
+00:12:49,720 --> 00:12:54,959
+mútuo Essa é a chave todos ganham um
+
+283
+00:12:52,399 --> 00:13:00,199
+pouco insista em usar critérios
+
+284
+00:12:54,959 --> 00:13:00,199
+objetivos para analisar as alternativas
+
+285
+00:13:00,320 --> 00:13:06,800
+bom então baseado nisso se criaram os
+
+286
+00:13:03,800 --> 00:13:10,240
+objetivos da teoria w que são buscar um
+
+287
+00:13:06,800 --> 00:13:13,040
+acordo ganha ganha resolver conflitos de
+
+288
+00:13:10,240 --> 00:13:15,560
+forma colaborativa as pessoas são
+
+289
+00:13:13,040 --> 00:13:18,320
+incentivadas a
+
+290
+00:13:15,560 --> 00:13:21,079
+discutir colaborar e e para colaborar
+
+291
+00:13:18,320 --> 00:13:23,920
+para chegar um consenso maximizar a
+
+292
+00:13:21,079 --> 00:13:26,199
+confiança e a cooperação é importante
+
+293
+00:13:23,920 --> 00:13:29,160
+que as pessoas envolvidas na negociação
+
+294
+00:13:26,199 --> 00:13:30,720
+confiem umas nas outras se não houver
+
+295
+00:13:29,160 --> 00:13:33,240
+confiança a negociação sempre é mais
+
+296
+00:13:30,720 --> 00:13:36,079
+difícil então elas precisam confiar umas
+
+297
+00:13:33,240 --> 00:13:39,240
+nas outras e estarem dispostas a
+
+298
+00:13:36,079 --> 00:13:41,680
+cooperarem e a e a e o segundo objetivo
+
+299
+00:13:39,240 --> 00:13:44,720
+é identificar concessões aceitáveis ou
+
+300
+00:13:41,680 --> 00:13:47,839
+seja alguém pode ceder um pouco a outra
+
+301
+00:13:44,720 --> 00:13:51,160
+parte interessada cede um um um pouco
+
+302
+00:13:47,839 --> 00:13:54,759
+também e então elas chegam no consenso
+
+303
+00:13:51,160 --> 00:13:54,759
+onde elas saem minimamente
+
+304
+00:13:54,839 --> 00:13:59,120
+satisfeitas vamos falar um pouquinho
+
+305
+00:13:56,800 --> 00:14:02,240
+então sobre cada um dos objetivos buscar
+
+306
+00:13:59,120 --> 00:14:04,000
+um acordo ganha ganha então ah esse
+
+307
+00:14:02,240 --> 00:14:06,480
+objetivo ele tenta fazer com que as
+
+308
+00:14:04,000 --> 00:14:08,440
+partes envolvidas sintam que as suas
+
+309
+00:14:06,480 --> 00:14:11,079
+necessidades expectativas foram
+
+310
+00:14:08,440 --> 00:14:15,079
+atendidas de alguma de alguma forma
+
+311
+00:14:11,079 --> 00:14:18,920
+então o foco a concentração está em
+
+312
+00:14:15,079 --> 00:14:20,639
+criar valor mútuo Isso significa que eu
+
+313
+00:14:18,920 --> 00:14:23,399
+estou sendo
+
+314
+00:14:20,639 --> 00:14:25,279
+satisfeito pelo menos parcialmente pelo
+
+315
+00:14:23,399 --> 00:14:27,639
+menos
+
+316
+00:14:25,279 --> 00:14:29,920
+minimamente então isso evita que uma
+
+317
+00:14:27,639 --> 00:14:34,279
+parte se sinta prejudicada
+
+318
+00:14:29,920 --> 00:14:34,279
+ou ignorada
+
+319
+00:14:34,680 --> 00:14:40,079
+desvalorizada um outro objetivo é
+
+320
+00:14:37,360 --> 00:14:42,240
+resolver conflitos de forma colaborativa
+
+321
+00:14:40,079 --> 00:14:45,600
+Então se busca uma negociação
+
+322
+00:14:42,240 --> 00:14:49,480
+colaborativa onde todos os participantes
+
+323
+00:14:45,600 --> 00:14:52,480
+trabalhem juntos para encontrar
+
+324
+00:14:49,480 --> 00:14:55,600
+alternativas que tentem satisfazer o
+
+325
+00:14:52,480 --> 00:14:55,600
+máximo de interesses
+
+326
+00:14:55,920 --> 00:15:01,920
+possível um outro objetivo é é maximizar
+
+327
+00:14:59,800 --> 00:15:05,120
+a confiança e a
+
+328
+00:15:01,920 --> 00:15:07,279
+cooperação então é enfatizado a
+
+329
+00:15:05,120 --> 00:15:09,800
+importância de construir confiança entre
+
+330
+00:15:07,279 --> 00:15:12,000
+as partes as pessoas precisam confiar
+
+331
+00:15:09,800 --> 00:15:14,320
+umas nas outras Isso facilita a
+
+332
+00:15:12,000 --> 00:15:16,959
+negociação se não há confiança a
+
+333
+00:15:14,320 --> 00:15:20,000
+negociação é muito mais difícil as
+
+334
+00:15:16,959 --> 00:15:23,240
+pessoas vem umas à outras como ã
+
+335
+00:15:20,000 --> 00:15:25,240
+inimigos concorrentes pessoas que não
+
+336
+00:15:23,240 --> 00:15:27,880
+são confiáveis então a negociação se
+
+337
+00:15:25,240 --> 00:15:30,040
+torna muito mais difícil então se no
+
+338
+00:15:27,880 --> 00:15:32,120
+momento que a confiança mútua Então as
+
+339
+00:15:30,040 --> 00:15:34,759
+tensões são reduzidas e a comunicação
+
+340
+00:15:32,120 --> 00:15:37,880
+aberta é facilitada isso permite a
+
+341
+00:15:34,759 --> 00:15:41,639
+exploração de opções criativas e a
+
+342
+00:15:37,880 --> 00:15:41,639
+resolução eficaz de
+
+343
+00:15:42,360 --> 00:15:47,519
+problemas um outro objetivo é
+
+344
+00:15:44,920 --> 00:15:50,759
+identificar concessões aceitáveis então
+
+345
+00:15:47,519 --> 00:15:53,440
+existem situações em que as partes não
+
+346
+00:15:50,759 --> 00:15:55,839
+podem ser satisfeitas totalmente então
+
+347
+00:15:53,440 --> 00:15:59,680
+nesses casos a teoria w ela sugere que
+
+348
+00:15:55,839 --> 00:16:02,319
+as partes envolvidas identifiquem
+
+349
+00:15:59,680 --> 00:16:04,759
+concessões aceitáveis onde elas podem
+
+350
+00:16:02,319 --> 00:16:08,440
+ceder sem ter grande
+
+351
+00:16:04,759 --> 00:16:11,639
+prejuízo isso
+
+352
+00:16:08,440 --> 00:16:14,800
+H Isso deve ser feito sem comprometer os
+
+353
+00:16:11,639 --> 00:16:14,800
+objetivos principais do
+
+354
+00:16:14,920 --> 00:16:20,440
+projeto Vamos falar agora sobre as
+
+355
+00:16:17,399 --> 00:16:22,319
+etapas da teoria w identificação das
+
+356
+00:16:20,440 --> 00:16:25,040
+partes interessadas definição de
+
+357
+00:16:22,319 --> 00:16:27,240
+objetivos e restrições negociação
+
+358
+00:16:25,040 --> 00:16:29,440
+colaborativa formulação de soluções
+
+359
+00:16:27,240 --> 00:16:31,120
+ganha ganha e document entação e
+
+360
+00:16:29,440 --> 00:16:33,560
+acompanhamento vamos falar um pouco
+
+361
+00:16:31,120 --> 00:16:35,399
+sobre cada uma delas Então a primeira
+
+362
+00:16:33,560 --> 00:16:37,839
+etapa é a identificação das partes
+
+363
+00:16:35,399 --> 00:16:39,600
+interessadas o nome já diz as partes
+
+364
+00:16:37,839 --> 00:16:42,040
+envolvidas no conflito devem ser
+
+365
+00:16:39,600 --> 00:16:44,360
+identificadas e os seus interesses
+
+366
+00:16:42,040 --> 00:16:46,920
+expectativas e necessidades devem ser
+
+367
+00:16:44,360 --> 00:16:49,639
+bem compreendidos e elas devem ser
+
+368
+00:16:46,920 --> 00:16:52,519
+tratadas com respeito
+
+369
+00:16:49,639 --> 00:16:54,680
+ah depois deve-se definir objetivos e
+
+370
+00:16:52,519 --> 00:16:58,120
+restrições então
+
+371
+00:16:54,680 --> 00:17:00,920
+a cada parte interessada ela deve
+
+372
+00:16:58,120 --> 00:17:02,639
+apresentar Quais são os seus objetivos
+
+373
+00:17:00,920 --> 00:17:05,919
+relacionados à aquele conflito e quais
+
+374
+00:17:02,639 --> 00:17:08,640
+são as restrições que ela precisa
+
+375
+00:17:05,919 --> 00:17:10,079
+obedecer que ela que precisam ser
+
+376
+00:17:08,640 --> 00:17:13,919
+satisfeitas
+
+377
+00:17:10,079 --> 00:17:16,959
+eh então isso permite eh criar uma visão
+
+378
+00:17:13,919 --> 00:17:21,520
+Clara do que cada parte precisa do que
+
+379
+00:17:16,959 --> 00:17:25,679
+cada parte deseja alcançar eh com o
+
+380
+00:17:21,520 --> 00:17:28,480
+projeto negociação colaborativa Então as
+
+381
+00:17:25,679 --> 00:17:29,760
+partes começam a conversar começam a
+
+382
+00:17:28,480 --> 00:17:31,600
+dialogar
+
+383
+00:17:29,760 --> 00:17:34,000
+para alinhar os seus interesses
+
+384
+00:17:31,600 --> 00:17:38,320
+compreender o ponto de vista de cada um
+
+385
+00:17:34,000 --> 00:17:41,320
+eh discutir negociações identificar Onde
+
+386
+00:17:38,320 --> 00:17:43,480
+está ocorrendo o conflito e tentar
+
+387
+00:17:41,320 --> 00:17:46,000
+encontrar soluções que atendam aos
+
+388
+00:17:43,480 --> 00:17:46,000
+objetivos
+
+389
+00:17:46,440 --> 00:17:51,679
+comuns depois nós temos etapa de
+
+390
+00:17:48,880 --> 00:17:54,440
+formulação de soluções ganha ganha Então
+
+391
+00:17:51,679 --> 00:17:58,000
+a partir das discussões as partes elas
+
+392
+00:17:54,440 --> 00:18:01,080
+tentam criar soluções que maximizem o
+
+393
+00:17:58,000 --> 00:18:03,720
+melhor possível os benefícios de todos
+
+394
+00:18:01,080 --> 00:18:05,840
+então A ideia é que ninguém perca na
+
+395
+00:18:03,720 --> 00:18:08,559
+negociação pode acontecer de algumas
+
+396
+00:18:05,840 --> 00:18:11,760
+pessoas terem que ceder um pouco mas
+
+397
+00:18:08,559 --> 00:18:14,320
+Elas serão minimamente
+
+398
+00:18:11,760 --> 00:18:16,559
+satisfeitas e finalmente existe a
+
+399
+00:18:14,320 --> 00:18:19,039
+documentação e acompanhamento após
+
+400
+00:18:16,559 --> 00:18:21,360
+chegar um acordo então é importante que
+
+401
+00:18:19,039 --> 00:18:24,559
+o acordo seja documentado os resultados
+
+402
+00:18:21,360 --> 00:18:26,600
+da negociação sejam documentados e é
+
+403
+00:18:24,559 --> 00:18:29,640
+necessário com base neles acompanhar o
+
+404
+00:18:26,600 --> 00:18:31,720
+progresso do projeto para garantir que
+
+405
+00:18:29,640 --> 00:18:34,360
+as decisões que foram tomadas realmente
+
+406
+00:18:31,720 --> 00:18:37,320
+sejam implementadas de forma
+
+407
+00:18:34,360 --> 00:18:40,640
+correta vamos ver um exemplo prático de
+
+408
+00:18:37,320 --> 00:18:42,440
+aplicação da teoria w então nós temos um
+
+409
+00:18:40,640 --> 00:18:44,080
+cenário onde se está desenvolvendo um
+
+410
+00:18:42,440 --> 00:18:46,280
+software de gestão de recursos humanos
+
+411
+00:18:44,080 --> 00:18:47,679
+para uma organização que possui
+
+412
+00:18:46,280 --> 00:18:49,640
+departamentos de Tecnologia de
+
+413
+00:18:47,679 --> 00:18:52,159
+Informação e de recursos
+
+414
+00:18:49,640 --> 00:18:54,480
+humanos o departamento de Tecnologia de
+
+415
+00:18:52,159 --> 00:18:57,640
+Informação ele quer um sistema altamente
+
+416
+00:18:54,480 --> 00:18:59,799
+seguro com autenticação multifatorial ou
+
+417
+00:18:57,640 --> 00:19:02,320
+seja vá
+
+418
+00:18:59,799 --> 00:19:04,720
+autenticações então o usuário pode por
+
+419
+00:19:02,320 --> 00:19:06,760
+exemplo informar a sua senha e aí
+
+420
+00:19:04,720 --> 00:19:10,080
+receber um código no celular informar o
+
+421
+00:19:06,760 --> 00:19:12,919
+celular e aí depois ainda fazer al algum
+
+422
+00:19:10,080 --> 00:19:16,320
+tipo de autenticação biométrica por
+
+423
+00:19:12,919 --> 00:19:18,480
+exemplo então o Ti quer essa
+
+424
+00:19:16,320 --> 00:19:20,679
+autenticação multifatorial e também
+
+425
+00:19:18,480 --> 00:19:24,159
+restrições de acesso baseadas em funções
+
+426
+00:19:20,679 --> 00:19:28,200
+para proteger os dados sensíveis a dos
+
+427
+00:19:24,159 --> 00:19:30,840
+funcionários já o o RH ele deseja um
+
+428
+00:19:28,200 --> 00:19:34,039
+sistema que seja Fácil de usar que tenha
+
+429
+00:19:30,840 --> 00:19:35,880
+um processo de login simples e rápido de
+
+430
+00:19:34,039 --> 00:19:38,720
+forma que os funcionários não tenham
+
+431
+00:19:35,880 --> 00:19:41,440
+dificuldades de acesso nem percam tempo
+
+432
+00:19:38,720 --> 00:19:43,360
+em processos de autenticação complexos
+
+433
+00:19:41,440 --> 00:19:46,520
+bom então aqui nós percebemos que existe
+
+434
+00:19:43,360 --> 00:19:49,400
+um conflito o Ti quer uma coisa o RH
+
+435
+00:19:46,520 --> 00:19:51,799
+deseja outra o Ti quer um processo de
+
+436
+00:19:49,400 --> 00:19:53,720
+autenticação rigoroso e o Ti quer um
+
+437
+00:19:51,799 --> 00:19:56,679
+process e o RH que é um processo de
+
+438
+00:19:53,720 --> 00:19:56,679
+autenticação
+
+439
+00:19:57,000 --> 00:20:02,159
+fácil bom Então nós vamos identificar as
+
+440
+00:19:59,840 --> 00:20:05,760
+partes interessadas obviamente são o ti
+
+441
+00:20:02,159 --> 00:20:07,720
+e o RH o Ti ele está priorizando
+
+442
+00:20:05,760 --> 00:20:09,520
+requisito não funcional de proteção O
+
+443
+00:20:07,720 --> 00:20:11,200
+que é chamado muitas vezes de segurança
+
+444
+00:20:09,520 --> 00:20:14,520
+mas isso na engenharia do software é
+
+445
+00:20:11,200 --> 00:20:19,200
+chamado de proteção então o Ti ele quer
+
+446
+00:20:14,520 --> 00:20:22,120
+enfocar proteção máxima ele quer muitos
+
+447
+00:20:19,200 --> 00:20:25,559
+controles de acesso
+
+448
+00:20:22,120 --> 00:20:30,480
+rígidos Possivelmente com várias camadas
+
+449
+00:20:25,559 --> 00:20:32,320
+de acesso Ah já H ele está priorizando o
+
+450
+00:20:30,480 --> 00:20:36,120
+requisito não funcional de
+
+451
+00:20:32,320 --> 00:20:40,280
+usabilidade ou seja ele quer facilidade
+
+452
+00:20:36,120 --> 00:20:44,480
+de uso quer uma forma intuitiva de
+
+453
+00:20:40,280 --> 00:20:46,919
+utilizar o software e que maximiza
+
+454
+00:20:44,480 --> 00:20:49,200
+produtividad funcionários essencialmente
+
+455
+00:20:46,919 --> 00:20:50,640
+ele quer um processo de login fácil que
+
+456
+00:20:49,200 --> 00:20:54,360
+não
+
+457
+00:20:50,640 --> 00:20:56,840
+ã cause problemas
+
+458
+00:20:54,360 --> 00:21:00,200
+a com os funcionários que eles não
+
+459
+00:20:56,840 --> 00:21:03,640
+percam muito tempo se autenticando
+
+460
+00:21:00,200 --> 00:21:05,919
+Ah então nós vamos para a etapa de
+
+461
+00:21:03,640 --> 00:21:08,559
+definição de objetivos e restrição
+
+462
+00:21:05,919 --> 00:21:10,480
+primeiramente eh enfocando os objetivos
+
+463
+00:21:08,559 --> 00:21:12,679
+restrição do departamento de Tecnologia
+
+464
+00:21:10,480 --> 00:21:15,000
+de Informação Quais são os objetivos do
+
+465
+00:21:12,679 --> 00:21:16,600
+ti garantir a proteção dos dados
+
+466
+00:21:15,000 --> 00:21:18,400
+sensíveis por meio de autenticação
+
+467
+00:21:16,600 --> 00:21:21,000
+multifatorial e controle de acesso
+
+468
+00:21:18,400 --> 00:21:23,840
+robusto Quais são as restrições
+
+469
+00:21:21,000 --> 00:21:25,279
+o Ti tem necessidade de proteger
+
+470
+00:21:23,840 --> 00:21:27,400
+informações críticas como dados
+
+471
+00:21:25,279 --> 00:21:30,120
+financeiros e documentos pessoais dos
+
+472
+00:21:27,400 --> 00:21:32,240
+Funcionários
+
+473
+00:21:30,120 --> 00:21:34,240
+já com relação à definição de objetivos
+
+474
+00:21:32,240 --> 00:21:37,320
+e restrições do departamento de Recursos
+
+475
+00:21:34,240 --> 00:21:39,880
+Humanos os objetivos do RH São criar uma
+
+476
+00:21:37,320 --> 00:21:43,080
+experiência de usuário rápida e
+
+477
+00:21:39,880 --> 00:21:46,279
+eficiente com um login simplificado para
+
+478
+00:21:43,080 --> 00:21:48,679
+tarefas rotineiras as restrições do RH
+
+479
+00:21:46,279 --> 00:21:51,360
+São evitar sistemas complexos que
+
+480
+00:21:48,679 --> 00:21:55,520
+reduzam a produtividade dos funcionários
+
+481
+00:21:51,360 --> 00:21:55,520
+especialmente para tarefas do dia a
+
+482
+00:21:55,799 --> 00:22:00,640
+dia agora nós vamos para a etapa de
+
+483
+00:21:58,600 --> 00:22:03,159
+negociação colaborativa bom o engenheiro
+
+484
+00:22:00,640 --> 00:22:05,360
+de requisitos ele isolou o conflito
+
+485
+00:22:03,159 --> 00:22:07,559
+então ele vai moderar uma discussão
+
+486
+00:22:05,360 --> 00:22:11,799
+entre o departamento ti e o departamento
+
+487
+00:22:07,559 --> 00:22:13,880
+de RH então o Ti irá expressar a sua
+
+488
+00:22:11,799 --> 00:22:16,880
+preocupação com a integridade dos dados
+
+489
+00:22:13,880 --> 00:22:19,919
+e a necessidade de autenticação rigorosa
+
+490
+00:22:16,880 --> 00:22:20,840
+em todas as áreas do sistema já o RH vai
+
+491
+00:22:19,919 --> 00:22:24,840
+falar
+
+492
+00:22:20,840 --> 00:22:27,320
+que ele não deseja processos longos e
+
+493
+00:22:24,840 --> 00:22:29,679
+complicados para autenticação Porque
+
+494
+00:22:27,320 --> 00:22:31,960
+isso pode gerar frustra ação pode
+
+495
+00:22:29,679 --> 00:22:37,120
+reduzir a eficiência pode
+
+496
+00:22:31,960 --> 00:22:41,679
+ã exigir muito tempo e esforço para os
+
+497
+00:22:37,120 --> 00:22:46,279
+funcionários isso reduz a produtividade
+
+498
+00:22:41,679 --> 00:22:48,279
+deles Então a partir daí chega-se a a
+
+499
+00:22:46,279 --> 00:22:50,880
+etapa de formulação de soluções ganha
+
+500
+00:22:48,279 --> 00:22:52,919
+ganha primeiramente o engiro de
+
+501
+00:22:50,880 --> 00:22:55,760
+requisitos então ele propõe uma solução
+
+502
+00:22:52,919 --> 00:22:58,520
+intermediária ele pode ter estudado pode
+
+503
+00:22:55,760 --> 00:22:59,919
+isso pode ter sido feito depois
+
+504
+00:22:58,520 --> 00:23:03,520
+determinado tempo ele pode ter feito um
+
+505
+00:22:59,919 --> 00:23:06,480
+estudo ã antes de vir com a proposta
+
+506
+00:23:03,520 --> 00:23:09,039
+então ele propõe que a autenticação
+
+507
+00:23:06,480 --> 00:23:11,120
+multifatorial seja aplicada apenas em
+
+508
+00:23:09,039 --> 00:23:14,080
+áreas de acesso a dados realmente
+
+509
+00:23:11,120 --> 00:23:16,120
+sensíveis como informações financeiras e
+
+510
+00:23:14,080 --> 00:23:19,760
+pessoais
+
+511
+00:23:16,120 --> 00:23:22,600
+ah ao mesmo tempo para áreas de uso mais
+
+512
+00:23:19,760 --> 00:23:26,960
+frequente e menos críticas menos
+
+513
+00:23:22,600 --> 00:23:29,320
+propensas a ataques ou que se forem ou
+
+514
+00:23:26,960 --> 00:23:32,039
+que se houver um ataque ou impacto é
+
+515
+00:23:29,320 --> 00:23:34,320
+relativamente menor como por exemplo
+
+516
+00:23:32,039 --> 00:23:36,919
+consulta de férias ou requisições de
+
+517
+00:23:34,320 --> 00:23:39,120
+folga então que seja implementado um
+
+518
+00:23:36,919 --> 00:23:41,640
+login mais
+
+519
+00:23:39,120 --> 00:23:44,760
+simplificado bom então a proposta é
+
+520
+00:23:41,640 --> 00:23:46,840
+razoável porque na verdade nenhum
+
+521
+00:23:44,760 --> 00:23:47,799
+nenhuma das do nenhum dos dois setores
+
+522
+00:23:46,840 --> 00:23:51,039
+vai ser
+
+523
+00:23:47,799 --> 00:23:53,799
+totalmente satisfeito Mas eles serão
+
+524
+00:23:51,039 --> 00:23:55,919
+satisfeitos em sua essência então ambas
+
+525
+00:23:53,799 --> 00:23:59,039
+as partes concordam que esta solução
+
+526
+00:23:55,919 --> 00:24:01,400
+mantém um equilíbrio entre segurança e
+
+527
+00:23:59,039 --> 00:24:04,120
+usabilidade e as suas preocupações
+
+528
+00:24:01,400 --> 00:24:06,240
+principais serão atendidas então ambos
+
+529
+00:24:04,120 --> 00:24:08,120
+os departamentos cederam um pouco e
+
+530
+00:24:06,240 --> 00:24:11,360
+ganharam
+
+531
+00:24:08,120 --> 00:24:15,919
+ã o que ele ganharam
+
+532
+00:24:11,360 --> 00:24:15,919
+ah satisfizeram as suas necessidades
+
+533
+00:24:16,480 --> 00:24:20,279
+essenciais depois nós temos etapa de
+
+534
+00:24:18,760 --> 00:24:21,600
+documentação e acompanhamento o
+
+535
+00:24:20,279 --> 00:24:24,080
+engenheiro de requisitos então ele
+
+536
+00:24:21,600 --> 00:24:26,200
+documenta a solução que foi acordada ele
+
+537
+00:24:24,080 --> 00:24:29,200
+destaca as áreas do sistemas que terão
+
+538
+00:24:26,200 --> 00:24:32,000
+níveis de segurança diferentes e quais
+
+539
+00:24:29,200 --> 00:24:34,159
+são as justificativas para isso se
+
+540
+00:24:32,000 --> 00:24:36,440
+define um plano de acompanhamento por
+
+541
+00:24:34,159 --> 00:24:39,840
+meio do qual será garantido que a
+
+542
+00:24:36,440 --> 00:24:43,720
+implementação da solução estará
+
+543
+00:24:39,840 --> 00:24:46,559
+eh de acordo com o que foi determinado O
+
+544
+00:24:43,720 --> 00:24:50,159
+que foi negociado e que eventualmente
+
+545
+00:24:46,559 --> 00:24:53,880
+ajustes sejam feitos se por porventura
+
+546
+00:24:50,159 --> 00:24:53,880
+surgirem novos requisitos ou
+
+547
+00:24:54,039 --> 00:24:59,080
+desafios vantagens da teoria w redução
+
+548
+00:24:57,679 --> 00:25:02,039
+de conflitos
+
+549
+00:24:59,080 --> 00:25:04,080
+a abordagem colaborativa ela muitas
+
+550
+00:25:02,039 --> 00:25:07,360
+vezes diminui a as tensões entre as
+
+551
+00:25:04,080 --> 00:25:09,399
+partes e então se evitam decisões
+
+552
+00:25:07,360 --> 00:25:11,120
+unilaterais que possam gerar
+
+553
+00:25:09,399 --> 00:25:13,880
+insatisfação de um determinado grupo de
+
+554
+00:25:11,120 --> 00:25:15,399
+partes interessadas há um aumento da
+
+555
+00:25:13,880 --> 00:25:17,720
+satisfação das partes interessadas
+
+556
+00:25:15,399 --> 00:25:20,000
+porque elas são minimamente satisfeitas
+
+557
+00:25:17,720 --> 00:25:22,679
+A Essência das suas necessidades é
+
+558
+00:25:20,000 --> 00:25:25,559
+satisfeita então uma vez que todas as
+
+559
+00:25:22,679 --> 00:25:27,520
+partes saiam ganhando essa teoria ela
+
+560
+00:25:25,559 --> 00:25:29,799
+aumenta a confiança e a satisfação das
+
+561
+00:25:27,520 --> 00:25:32,840
+partes interessadas
+
+562
+00:25:29,799 --> 00:25:34,760
+adas existe uma flexibilidade e
+
+563
+00:25:32,840 --> 00:25:36,279
+adaptabilidade essa negociação
+
+564
+00:25:34,760 --> 00:25:40,039
+colaborativa
+
+565
+00:25:36,279 --> 00:25:41,720
+ela auxilia no ajuste das expectativas e
+
+566
+00:25:40,039 --> 00:25:45,760
+soluções de cada
+
+567
+00:25:41,720 --> 00:25:48,720
+ã parte interessada
+
+568
+00:25:45,760 --> 00:25:51,520
+e na medida em que novas informações e
+
+569
+00:25:48,720 --> 00:25:53,520
+circunstâncias vão surgindo durante o
+
+570
+00:25:51,520 --> 00:25:55,919
+projeto mas nós temos também as
+
+571
+00:25:53,520 --> 00:25:58,840
+desvantagens que são complexidade tempo
+
+572
+00:25:55,919 --> 00:26:01,919
+tempo e esforço a complexidade de eh da
+
+573
+00:25:58,840 --> 00:26:04,919
+teoria w é um pouco maior do que as
+
+574
+00:26:01,919 --> 00:26:06,559
+formas de negociação eh mais clássicas
+
+575
+00:26:04,919 --> 00:26:10,399
+que foram apresentadas no início essa
+
+576
+00:26:06,559 --> 00:26:11,559
+aula então implementar essa teoria pode
+
+577
+00:26:10,399 --> 00:26:14,120
+ser
+
+578
+00:26:11,559 --> 00:26:15,799
+desafiador principalmente em projetos
+
+579
+00:26:14,120 --> 00:26:18,120
+que ten muitas partes
+
+580
+00:26:15,799 --> 00:26:21,360
+interessadas ou partes interessadas que
+
+581
+00:26:18,120 --> 00:26:23,960
+tê interesses muito divergentes
+
+582
+00:26:21,360 --> 00:26:26,480
+Ahã e também situações em que tem
+
+583
+00:26:23,960 --> 00:26:29,480
+pessoas que querem se impor e não sabem
+
+584
+00:26:26,480 --> 00:26:29,480
+ceder
+
+585
+00:26:30,360 --> 00:26:34,679
+eh e tem a questão de tempo e esforço
+
+586
+00:26:33,840 --> 00:26:38,399
+porque
+
+587
+00:26:34,679 --> 00:26:42,919
+a chegar a uma solução ganha ganha às
+
+588
+00:26:38,399 --> 00:26:45,960
+vezes exige muito esforço e muito tempo
+
+589
+00:26:42,919 --> 00:26:48,360
+de negociação muito esforço por parte do
+
+590
+00:26:45,960 --> 00:26:50,720
+mediador muito tempo de negociação entre
+
+591
+00:26:48,360 --> 00:26:54,799
+as partes interessadas
+
+592
+00:26:50,720 --> 00:26:57,399
+eh então em comparação com métodos mais
+
+593
+00:26:54,799 --> 00:26:58,880
+diretos Como já foram ensinados esse
+
+594
+00:26:57,399 --> 00:27:02,799
+essa abordagem
+
+595
+00:26:58,880 --> 00:27:05,200
+ela pode demandar um tempo e esforço
+
+596
+00:27:02,799 --> 00:27:08,039
+bastante grandes uma outra coisa a se
+
+597
+00:27:05,200 --> 00:27:11,840
+destacar é a importância da experiência
+
+598
+00:27:08,039 --> 00:27:15,520
+do mediador ele deve ter sutileza e deve
+
+599
+00:27:11,840 --> 00:27:15,520
+ter bastante capacidade de
+
+600
+00:27:17,080 --> 00:27:22,399
+negociação então nós terminamos essa
+
+601
+00:27:19,440 --> 00:27:25,559
+aula introdutória sobre negociação de
+
+602
+00:27:22,399 --> 00:27:28,720
+requisitos nas próximas aulas nós iremos
+
+603
+00:27:25,559 --> 00:27:30,600
+abordar outras técnicas de negociação
+
+604
+00:27:28,720 --> 00:27:34,320
+eu espero que vocês tenham gostado desse
+
+605
+00:27:30,600 --> 00:27:34,320
+vídeo Espero que ele tenha sido
+
+606
+00:27:34,399 --> 00:27:39,120
+considerado útil se vocês gostaram desse
+
+607
+00:27:37,640 --> 00:27:41,559
+vídeo eu peço que vocês curtam esse
+
+608
+00:27:39,120 --> 00:27:43,159
+vídeo E compartilhe com quem possa
+
+609
+00:27:41,559 --> 00:27:44,720
+interessar e se ainda não estão
+
+610
+00:27:43,159 --> 00:27:47,159
+inscritos eu peço que se inscrevam nesse
+
+611
+00:27:44,720 --> 00:27:50,679
+canal obrigado pela atenção nós noos
+
+612
+00:27:47,159 --> 00:27:50,679
+vemos nas próximas aulas
+

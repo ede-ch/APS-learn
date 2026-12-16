@@ -1,0 +1,2908 @@
+1
+00:00:01,240 --> 00:00:05,279
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,120 --> 00:00:07,080
+de software com ênfase o ML eu sou o
+
+3
+00:00:05,279 --> 00:00:08,679
+professor Janes getes e eu já atuo na
+
+4
+00:00:07,080 --> 00:00:10,519
+área de modelagem de software há vários
+
+5
+00:00:08,679 --> 00:00:11,920
+anos eu tenho quatro livos publicados
+
+6
+00:00:10,519 --> 00:00:13,400
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,920 --> 00:00:15,000
+diversas palestras e cursos técnicos
+
+8
+00:00:13,400 --> 00:00:18,199
+sobre modelagem de software utilizando a
+
+9
+00:00:15,000 --> 00:00:20,400
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:18,199 --> 00:00:23,400
+continuidade ao tema de elicitação de
+
+11
+00:00:20,400 --> 00:00:26,679
+requisitos dessa vez abordando a técnica
+
+12
+00:00:23,400 --> 00:00:30,000
+de design Thinking Então vamos iniciar
+
+13
+00:00:26,679 --> 00:00:30,000
+nossa aula
+
+14
+00:00:31,240 --> 00:00:36,920
+então design Thinking na verdade é mais
+
+15
+00:00:34,360 --> 00:00:41,840
+do que uma técnica de licitação como nós
+
+16
+00:00:36,920 --> 00:00:45,760
+vamos ver design Thinking ele já
+
+17
+00:00:41,840 --> 00:00:48,399
+propõe solução em termos de ideias de
+
+18
+00:00:45,760 --> 00:00:50,680
+solução por isso ele não chega a ser
+
+19
+00:00:48,399 --> 00:00:53,120
+simplesmente uma técnica de licitação
+
+20
+00:00:50,680 --> 00:00:55,199
+Mas ele é muito focado em elicitação de
+
+21
+00:00:53,120 --> 00:00:57,320
+requisitos por isso eu estou incluindo
+
+22
+00:00:55,199 --> 00:01:00,199
+ele como uma das técnicas de licitação
+
+23
+00:00:57,320 --> 00:01:02,800
+que estão sendo apresentadas neste canal
+
+24
+00:01:00,199 --> 00:01:05,960
+Mas vamos iniciar a nossa
+
+25
+00:01:02,800 --> 00:01:08,000
+aula então como eu falei não é apenas
+
+26
+00:01:05,960 --> 00:01:11,479
+uma técnica de licitação de requisitos
+
+27
+00:01:08,000 --> 00:01:15,080
+mas uma abordagem mais abrangente já que
+
+28
+00:01:11,479 --> 00:01:18,080
+ela já enfoca a solução na verdade
+
+29
+00:01:15,080 --> 00:01:20,240
+design Thinking é quase um processo de
+
+30
+00:01:18,080 --> 00:01:23,520
+engenharia de requisitos uma vez que ele
+
+31
+00:01:20,240 --> 00:01:26,920
+mescla ou utiliza diversas técnicas de
+
+32
+00:01:23,520 --> 00:01:29,320
+licitação que já foram eh estudadas
+
+33
+00:01:26,920 --> 00:01:30,439
+previamente Mas então como eu estava
+
+34
+00:01:29,320 --> 00:01:33,040
+falando
+
+35
+00:01:30,439 --> 00:01:35,680
+é mais do que uma técnica de licitação e
+
+36
+00:01:33,040 --> 00:01:37,479
+sim uma abordagem mais abrangente que
+
+37
+00:01:35,680 --> 00:01:39,200
+tenta enriquecer o processo de
+
+38
+00:01:37,479 --> 00:01:41,640
+desenvolvimento de
+
+39
+00:01:39,200 --> 00:01:43,840
+software tenta garantir que o produto
+
+40
+00:01:41,640 --> 00:01:46,320
+final esteja alinhado com as
+
+41
+00:01:43,840 --> 00:01:49,520
+expectativas e as necessidades dos
+
+42
+00:01:46,320 --> 00:01:51,240
+usuários embora não seja somente uma
+
+43
+00:01:49,520 --> 00:01:52,960
+técnica de licitação como eu falei
+
+44
+00:01:51,240 --> 00:01:56,200
+trabalha muito com a licitação de
+
+45
+00:01:52,960 --> 00:02:00,439
+requisitos essencialmente as fases eh de
+
+46
+00:01:56,200 --> 00:02:03,119
+design Thinking são voltadas na prod na
+
+47
+00:02:00,439 --> 00:02:07,280
+compreensão para compreensão do problema
+
+48
+00:02:03,119 --> 00:02:12,319
+e produção de requisitos e de
+
+49
+00:02:07,280 --> 00:02:15,080
+ideias nós vamos eh estudar e as etapas
+
+50
+00:02:12,319 --> 00:02:19,440
+do Design Thinking ao longo desta
+
+51
+00:02:15,080 --> 00:02:22,319
+aula então como eu falei embora ele já
+
+52
+00:02:19,440 --> 00:02:23,519
+proponha algumas ideias de solução para
+
+53
+00:02:22,319 --> 00:02:26,560
+o
+
+54
+00:02:23,519 --> 00:02:30,080
+problema a metodologia apresenta um
+
+55
+00:02:26,560 --> 00:02:32,519
+enfoque bastante forte relacionado a
+
+56
+00:02:30,080 --> 00:02:35,239
+elicitação de requisitos como eu falei
+
+57
+00:02:32,519 --> 00:02:38,640
+ela aplica diversas outras técnicas de
+
+58
+00:02:35,239 --> 00:02:41,879
+licitação e tem por objetivo principal
+
+59
+00:02:38,640 --> 00:02:43,640
+buscar compreender o problema em questão
+
+60
+00:02:41,879 --> 00:02:48,319
+envolver fortemente as partes
+
+61
+00:02:43,640 --> 00:02:48,319
+interessadas e gerar muitas ideias
+
+62
+00:02:48,720 --> 00:02:55,560
+inovadoras o termo design aqui não se
+
+63
+00:02:52,159 --> 00:02:58,440
+refere exatamente a projeto e sim H uma
+
+64
+00:02:55,560 --> 00:03:01,040
+abordagem criativa para compreender
+
+65
+00:02:58,440 --> 00:03:04,840
+problemas complexos
+
+66
+00:03:01,040 --> 00:03:07,959
+a design Thinking se foca principalmente
+
+67
+00:03:04,840 --> 00:03:10,720
+em compreender com muita profundidade as
+
+68
+00:03:07,959 --> 00:03:13,080
+necessidades das partes interessadas ela
+
+69
+00:03:10,720 --> 00:03:16,000
+trabalha muito com os conceitos de
+
+70
+00:03:13,080 --> 00:03:18,760
+empatia existe uma fase específica para
+
+71
+00:03:16,000 --> 00:03:21,760
+imersão em que ela tenta compreender as
+
+72
+00:03:18,760 --> 00:03:26,959
+necessidades das partes interessadas e
+
+73
+00:03:21,760 --> 00:03:26,959
+também ela se foca em produzir ideias
+
+74
+00:03:27,400 --> 00:03:32,720
+inovadoras a palavra design então no
+
+75
+00:03:30,120 --> 00:03:34,879
+contexto de design Thinking se relaciona
+
+76
+00:03:32,720 --> 00:03:38,879
+a um processo de criação que vai
+
+77
+00:03:34,879 --> 00:03:42,159
+envolver pensar sobre como algo deve
+
+78
+00:03:38,879 --> 00:03:45,760
+funcionar e como
+
+79
+00:03:42,159 --> 00:03:49,080
+esse a forma de de funcionamento deverá
+
+80
+00:03:45,760 --> 00:03:49,080
+ser experimentado pelos
+
+81
+00:03:49,519 --> 00:03:55,879
+usuários então design Thinking utiliza
+
+82
+00:03:53,159 --> 00:03:58,360
+práticas inspiradas em design ou seja
+
+83
+00:03:55,879 --> 00:04:00,840
+uma abordagem criativa para tentar
+
+84
+00:03:58,360 --> 00:04:04,000
+resolver e desenvolver
+
+85
+00:04:00,840 --> 00:04:06,799
+projetos nesse sentido não se trata de
+
+86
+00:04:04,000 --> 00:04:09,360
+projeto no contexto de projeto de
+
+87
+00:04:06,799 --> 00:04:14,640
+software ou na fase de
+
+88
+00:04:09,360 --> 00:04:18,000
+projeto melhor dizendo eh se eh ele
+
+89
+00:04:14,640 --> 00:04:23,120
+enfoca o projeto do software como um
+
+90
+00:04:18,000 --> 00:04:23,120
+todo não se refere aqui a fase de
+
+91
+00:04:23,280 --> 00:04:29,880
+projeto então design Thinking ela
+
+92
+00:04:26,960 --> 00:04:31,080
+incentiva muito o uso de empatia o ou
+
+93
+00:04:29,880 --> 00:04:33,759
+seja
+
+94
+00:04:31,080 --> 00:04:35,560
+compreender não somente as necessidades
+
+95
+00:04:33,759 --> 00:04:38,120
+dos usuários mas também os seus
+
+96
+00:04:35,560 --> 00:04:41,759
+problemas os desafios que eles enfrentam
+
+97
+00:04:38,120 --> 00:04:44,680
+é quase como tentar ser se se tornar
+
+98
+00:04:41,759 --> 00:04:48,560
+amigo do dos usuários
+
+99
+00:04:44,680 --> 00:04:51,600
+finais ah design F também encoraja muito
+
+100
+00:04:48,560 --> 00:04:53,320
+a criatividade e a racionalidade com o
+
+101
+00:04:51,600 --> 00:04:57,440
+objetivo de satisfazer as necessidades
+
+102
+00:04:53,320 --> 00:04:57,440
+do usuários e produzir soluções
+
+103
+00:04:57,759 --> 00:05:03,639
+inovadoras então Thinking poderia ser
+
+104
+00:05:00,800 --> 00:05:06,960
+traduzido como pensamento de design ou
+
+105
+00:05:03,639 --> 00:05:09,680
+seja como um designer pensaria Então os
+
+106
+00:05:06,960 --> 00:05:12,680
+designers eles costumam pensar de
+
+107
+00:05:09,680 --> 00:05:14,840
+maneira abdu o que significa isso
+
+108
+00:05:12,680 --> 00:05:16,639
+significa que eles formulam perguntas a
+
+109
+00:05:14,840 --> 00:05:19,880
+partir das informações que forem
+
+110
+00:05:16,639 --> 00:05:22,919
+coletadas com o objetivo de imaginar uma
+
+111
+00:05:19,880 --> 00:05:26,280
+solução adequada ao problema e não uma
+
+112
+00:05:22,919 --> 00:05:28,800
+solução derivada do problema segundo
+
+113
+00:05:26,280 --> 00:05:30,280
+Vial que escreveram um livro específico
+
+114
+00:05:28,800 --> 00:05:32,800
+sobre design
+
+115
+00:05:30,280 --> 00:05:34,759
+autores brasileiros não se pode
+
+116
+00:05:32,800 --> 00:05:36,680
+solucionar um problema com o mesmo tipo
+
+117
+00:05:34,759 --> 00:05:39,280
+de pensamento que o
+
+118
+00:05:36,680 --> 00:05:44,360
+criou
+
+119
+00:05:39,280 --> 00:05:46,280
+Ah então design think segundo a alguns
+
+120
+00:05:44,360 --> 00:05:47,400
+autores ela é mais adequada para
+
+121
+00:05:46,280 --> 00:05:49,960
+problemas
+
+122
+00:05:47,400 --> 00:05:52,600
+complexos já que ela possibilita uma
+
+123
+00:05:49,960 --> 00:05:54,600
+compreensão profunda das necessidades e
+
+124
+00:05:52,600 --> 00:05:56,800
+experiências dos usuários mas nada
+
+125
+00:05:54,600 --> 00:05:58,039
+impede Que ela possa ser aplicada em
+
+126
+00:05:56,800 --> 00:06:01,759
+situações mais
+
+127
+00:05:58,039 --> 00:06:05,759
+simples então então através de vários
+
+128
+00:06:01,759 --> 00:06:08,520
+processos interativos ela tenta
+
+129
+00:06:05,759 --> 00:06:12,840
+encorajar a exploração de múltiplas
+
+130
+00:06:08,520 --> 00:06:16,720
+perspectivas eh na medida em que
+
+131
+00:06:12,840 --> 00:06:21,039
+busca trazer partes interessadas
+
+132
+00:06:16,720 --> 00:06:24,880
+que atuem em setores diferentes tenham
+
+133
+00:06:21,039 --> 00:06:27,440
+funções diferentes e que possam a
+
+134
+00:06:24,880 --> 00:06:30,120
+enfocar o problema so perspectivas
+
+135
+00:06:27,440 --> 00:06:35,720
+diferentes então isso leva a soluções
+
+136
+00:06:30,120 --> 00:06:35,720
+criativas e ela é e centradas no
+
+137
+00:06:35,759 --> 00:06:41,080
+usuário então no momento que se
+
+138
+00:06:38,840 --> 00:06:43,880
+equilibra a criatividade com pensamento
+
+139
+00:06:41,080 --> 00:06:47,000
+analítico essa técnica ela tenta
+
+140
+00:06:43,880 --> 00:06:48,720
+auxiliar a identificar o que é desejável
+
+141
+00:06:47,000 --> 00:06:51,520
+levando em consideração as perspectivas
+
+142
+00:06:48,720 --> 00:06:53,639
+dos usuários e o que realmente é viável
+
+143
+00:06:51,520 --> 00:06:56,800
+e possível considerando restrições
+
+144
+00:06:53,639 --> 00:06:56,800
+tecnológicas e
+
+145
+00:06:57,080 --> 00:07:03,919
+econômicas então design Thinking possui
+
+146
+00:07:00,039 --> 00:07:08,120
+eh cinco princípios Chaves que são
+
+147
+00:07:03,919 --> 00:07:09,919
+empatia definição ideação protótipo e
+
+148
+00:07:08,120 --> 00:07:13,039
+teste vamos falar um pouquinho sobre
+
+149
+00:07:09,919 --> 00:07:13,039
+cada um deles
+
+150
+00:07:13,560 --> 00:07:20,240
+Ah então empatia como eu falei tenta
+
+151
+00:07:17,560 --> 00:07:24,360
+compreender as
+
+152
+00:07:20,240 --> 00:07:26,960
+necessidades as emoções os desafios as
+
+153
+00:07:24,360 --> 00:07:29,759
+frustrações as dificuldades as que os
+
+154
+00:07:26,960 --> 00:07:30,800
+usuários têm e as suas experiências
+
+155
+00:07:29,759 --> 00:07:33,800
+então
+
+156
+00:07:30,800 --> 00:07:33,800
+Eh
+
+157
+00:07:33,879 --> 00:07:40,599
+nessa nesse princípio se tenta observar
+
+158
+00:07:38,319 --> 00:07:42,720
+entrevistar e se colocar no lugar dos
+
+159
+00:07:40,599 --> 00:07:46,080
+usuários tentando identificar as suas
+
+160
+00:07:42,720 --> 00:07:48,520
+necessidades desejos problemas
+
+161
+00:07:46,080 --> 00:07:52,240
+desafios frustrações
+
+162
+00:07:48,520 --> 00:07:54,720
+esse tipo de coisa então assim eh
+
+163
+00:07:52,240 --> 00:07:57,560
+tentando fazer uma espécie de amizade
+
+164
+00:07:54,720 --> 00:08:00,720
+com as partes
+
+165
+00:07:57,560 --> 00:08:03,840
+interessadas se isso isso ajuda elicitar
+
+166
+00:08:00,720 --> 00:08:06,080
+os requisitos que realmente são
+
+167
+00:08:03,840 --> 00:08:09,440
+relevantes que realmente são importantes
+
+168
+00:08:06,080 --> 00:08:13,520
+para quem irá utilizar o
+
+169
+00:08:09,440 --> 00:08:16,199
+software então Eh o princípio de
+
+170
+00:08:13,520 --> 00:08:19,879
+definição ele tenta definir como o nome
+
+171
+00:08:16,199 --> 00:08:21,680
+já diz né o problema claramente com base
+
+172
+00:08:19,879 --> 00:08:24,120
+nas percepções
+
+173
+00:08:21,680 --> 00:08:27,080
+inclusive nas percepções diferentes de
+
+174
+00:08:24,120 --> 00:08:31,400
+diversos usuários e nas ideias iniciais
+
+175
+00:08:27,080 --> 00:08:35,479
+desses usuários isso permite ou auxilia
+
+176
+00:08:31,400 --> 00:08:35,479
+a refinar e esclarecer os
+
+177
+00:08:35,800 --> 00:08:42,719
+requisitos depois nós temos a fase de
+
+178
+00:08:38,640 --> 00:08:46,680
+ideação que busca produzir muitas ideias
+
+179
+00:08:42,719 --> 00:08:47,640
+o objetivo é gerar uma ampla Gama de
+
+180
+00:08:46,680 --> 00:08:49,760
+ideias
+
+181
+00:08:47,640 --> 00:08:54,519
+aqui vale
+
+182
+00:08:49,760 --> 00:08:55,720
+uma uma correção eu falei em fase deação
+
+183
+00:08:54,519 --> 00:08:58,120
+por enquanto nós estamos falando do
+
+184
+00:08:55,720 --> 00:08:59,640
+princípio de deação existe a fase de
+
+185
+00:08:58,120 --> 00:09:01,279
+mesmo nome que nós iremos falar falar
+
+186
+00:08:59,640 --> 00:09:03,880
+mais mais para frente mas então o
+
+187
+00:09:01,279 --> 00:09:07,000
+princípio de ideação tenta gerar uma
+
+188
+00:09:03,880 --> 00:09:09,880
+ampla Gama de ideias e soluções então
+
+189
+00:09:07,000 --> 00:09:12,800
+aqui se aplica técnicas colaborativas
+
+190
+00:09:09,880 --> 00:09:15,680
+como por exemplo tempestades cerebrais
+
+191
+00:09:12,800 --> 00:09:18,600
+que já foram estudadas em outros
+
+192
+00:09:15,680 --> 00:09:21,160
+vídeos então o objetivo é gerar muitas
+
+193
+00:09:18,600 --> 00:09:24,920
+ideias de maneira
+
+194
+00:09:21,160 --> 00:09:26,760
+colaborativa e nós temos a prototipação
+
+195
+00:09:24,920 --> 00:09:29,519
+que é também uma técnica que já foi
+
+196
+00:09:26,760 --> 00:09:32,279
+ensinada em outras aulas basicamente de
+
+197
+00:09:29,519 --> 00:09:34,720
+prototipação ela cria protótipos no caso
+
+198
+00:09:32,279 --> 00:09:36,560
+do Design f são protótipos simples ou
+
+199
+00:09:34,720 --> 00:09:39,959
+seja de baixa fidelidade simples e
+
+200
+00:09:36,560 --> 00:09:42,800
+econômicos que o objetivo é explorar e
+
+201
+00:09:39,959 --> 00:09:44,880
+validar os conceitos e os requisitos
+
+202
+00:09:42,800 --> 00:09:47,560
+identificados então basicamente
+
+203
+00:09:44,880 --> 00:09:50,839
+protótipos auxiliam na comunicação com
+
+204
+00:09:47,560 --> 00:09:52,200
+as partes interessadas e permitem
+
+205
+00:09:50,839 --> 00:09:54,480
+validar os requisitos que foram
+
+206
+00:09:52,200 --> 00:09:56,839
+identificados na medida que apresenta
+
+207
+00:09:54,480 --> 00:09:59,920
+visualmente O que foi compreendido pela
+
+208
+00:09:56,839 --> 00:10:01,600
+equipe isso ajuda a as partes
+
+209
+00:09:59,920 --> 00:10:04,800
+interessadas
+
+210
+00:10:01,600 --> 00:10:07,360
+eh confirmarem se a equipe está
+
+211
+00:10:04,800 --> 00:10:09,959
+entendendo que elas precisam ou não
+
+212
+00:10:07,360 --> 00:10:12,640
+também protótipos ajudam a revelar novos
+
+213
+00:10:09,959 --> 00:10:14,839
+requisitos ou ajudar requisitos que já
+
+214
+00:10:12,640 --> 00:10:17,200
+foram identificados anteriormente ou
+
+215
+00:10:14,839 --> 00:10:19,720
+ajudar não ou ajustar requisitos que já
+
+216
+00:10:17,200 --> 00:10:21,519
+foram identificados
+
+217
+00:10:19,720 --> 00:10:25,680
+anteriormente
+
+218
+00:10:21,519 --> 00:10:29,480
+Ahã o princípio de teste basicamente ele
+
+219
+00:10:25,680 --> 00:10:31,560
+vai ele recomenda que sejam ã obtidos os
+
+220
+00:10:29,480 --> 00:10:33,800
+pareceres das partes interessadas após a
+
+221
+00:10:31,560 --> 00:10:36,279
+apresentação dos protótipos e com base
+
+222
+00:10:33,800 --> 00:10:39,440
+nesses pareceres com base nessas nessas
+
+223
+00:10:36,279 --> 00:10:42,560
+opiniões com base
+
+224
+00:10:39,440 --> 00:10:44,920
+nas ideias positivas ou negativas a
+
+225
+00:10:42,560 --> 00:10:45,880
+partir dos protótipos os protótipos eles
+
+226
+00:10:44,920 --> 00:10:48,920
+são
+
+227
+00:10:45,880 --> 00:10:51,440
+refinados e esses pareceres podem
+
+228
+00:10:48,920 --> 00:10:53,920
+produzir novas ideias e ajudar
+
+229
+00:10:51,440 --> 00:10:56,760
+requisitos anteriores
+
+230
+00:10:53,920 --> 00:10:59,320
+e são uma garantia maior que o produto
+
+231
+00:10:56,760 --> 00:11:02,040
+final vá atender as expectativas e
+
+232
+00:10:59,320 --> 00:11:02,040
+necessidades dos
+
+233
+00:11:02,440 --> 00:11:06,920
+usuários
+
+234
+00:11:04,200 --> 00:11:09,600
+bom agora falando sobre as fases de
+
+235
+00:11:06,920 --> 00:11:12,600
+design Thinking então design fing possui
+
+236
+00:11:09,600 --> 00:11:14,440
+três fases imersão que se divide em
+
+237
+00:11:12,600 --> 00:11:18,920
+imersão preliminar e imersão em
+
+238
+00:11:14,440 --> 00:11:18,920
+profundidade ideação e
+
+239
+00:11:19,600 --> 00:11:24,200
+prototipação vamos falar um pouco sobre
+
+240
+00:11:21,600 --> 00:11:27,320
+cada uma delas iniciando pela fase de
+
+241
+00:11:24,200 --> 00:11:29,839
+imersão a fase de imersão
+
+242
+00:11:27,320 --> 00:11:33,160
+H basicamente
+
+243
+00:11:29,839 --> 00:11:36,519
+o nome já diz ela faz com que os
+
+244
+00:11:33,160 --> 00:11:36,519
+engenheiros requisitos
+
+245
+00:11:39,800 --> 00:11:45,200
+tentem tentem se aprofundar
+
+246
+00:11:46,240 --> 00:11:54,560
+tentem tentem entrar no no ambiente da
+
+247
+00:11:50,680 --> 00:11:58,160
+organização e também dentro
+
+248
+00:11:54,560 --> 00:11:59,880
+do do contexto das partes interessadas
+
+249
+00:11:58,160 --> 00:12:01,360
+Tent
+
+250
+00:11:59,880 --> 00:12:03,959
+com uma com
+
+251
+00:12:01,360 --> 00:12:07,760
+a com o objetivo de compreender o
+
+252
+00:12:03,959 --> 00:12:10,800
+problema que se deseja solucionar essa
+
+253
+00:12:07,760 --> 00:12:12,560
+etapa se divide em duas ã essa fase se
+
+254
+00:12:10,800 --> 00:12:17,360
+divide em duas etapas a admissão
+
+255
+00:12:12,560 --> 00:12:17,360
+preliminar e admissão em profundidade
+
+256
+00:12:18,000 --> 00:12:24,839
+eh então na ção preliminar se tenta
+
+257
+00:12:21,680 --> 00:12:27,839
+reenquadrar o problema e gerar uma
+
+258
+00:12:24,839 --> 00:12:29,440
+compreensão Inicial desse problema nós
+
+259
+00:12:27,839 --> 00:12:33,279
+vamos falar sobre reenquadramento daqui
+
+260
+00:12:29,440 --> 00:12:35,440
+a pouco então ah na imersão preliminar
+
+261
+00:12:33,279 --> 00:12:39,279
+se define o propósito do projeto e suas
+
+262
+00:12:35,440 --> 00:12:41,800
+limitações e se identifica as partes
+
+263
+00:12:39,279 --> 00:12:45,600
+interessadas também eventualmente é
+
+264
+00:12:41,800 --> 00:12:48,880
+possível elaborar perguntas e possíveis
+
+265
+00:12:45,600 --> 00:12:51,519
+hipóteses A respeito do problema e e do
+
+266
+00:12:48,880 --> 00:12:52,880
+suas possíveis soluções identificar
+
+267
+00:12:51,519 --> 00:12:56,680
+desafios
+
+268
+00:12:52,880 --> 00:12:59,440
+e essas questões hipóteses e desafios
+
+269
+00:12:56,680 --> 00:13:03,199
+serão exploradas na
+
+270
+00:12:59,440 --> 00:13:05,120
+na etapa seguinte de imersão e
+
+271
+00:13:03,199 --> 00:13:07,560
+profundidade com relação ao
+
+272
+00:13:05,120 --> 00:13:11,240
+reenquadramento O reenquadramento Tata
+
+273
+00:13:07,560 --> 00:13:12,440
+trata de Reconstruir o problema eh tenta
+
+274
+00:13:11,240 --> 00:13:18,199
+fazer com
+
+275
+00:13:12,440 --> 00:13:20,240
+que as partes interessadas eh pensem de
+
+276
+00:13:18,199 --> 00:13:23,360
+outra maneira ao respeito do problema
+
+277
+00:13:20,240 --> 00:13:24,839
+que elas já conheciam a o objetivo é
+
+278
+00:13:23,360 --> 00:13:27,040
+desconstruir
+
+279
+00:13:24,839 --> 00:13:28,880
+crenças suposições das partes
+
+280
+00:13:27,040 --> 00:13:31,399
+interessadas quebrar seus padrões de
+
+281
+00:13:28,880 --> 00:13:34,160
+pens pensamento fazer com que
+
+282
+00:13:31,399 --> 00:13:36,680
+elas se questionem a respeito do que
+
+283
+00:13:34,160 --> 00:13:38,360
+elas já acreditavam uma vez que o
+
+284
+00:13:36,680 --> 00:13:40,600
+problema examinado sobre diferentes
+
+285
+00:13:38,360 --> 00:13:42,519
+perspectivas então vários usuários com
+
+286
+00:13:40,600 --> 00:13:44,760
+funções diferentes apresentam o problema
+
+287
+00:13:42,519 --> 00:13:47,760
+sua sobre sua perspectiva e dessa
+
+288
+00:13:44,760 --> 00:13:50,160
+maneira o problema reconstruído pelo
+
+289
+00:13:47,760 --> 00:13:52,440
+conjunto de partes
+
+290
+00:13:50,160 --> 00:13:54,320
+interessadas então este é o primeiro
+
+291
+00:13:52,440 --> 00:13:57,240
+passo para se chegar a uma solução
+
+292
+00:13:54,320 --> 00:13:59,519
+inovadora e estabelecer aon a fronteira
+
+293
+00:13:57,240 --> 00:14:01,759
+do software ou seja o escopo do software
+
+294
+00:13:59,519 --> 00:14:03,600
+que determina o que faz e o que não faz
+
+295
+00:14:01,759 --> 00:14:06,480
+parte do software O que é muito
+
+296
+00:14:03,600 --> 00:14:09,440
+importante para já diminuir as
+
+297
+00:14:06,480 --> 00:14:11,399
+expectativas do cliente não deixar ele
+
+298
+00:14:09,440 --> 00:14:13,320
+com expectativas além do que vai ser
+
+299
+00:14:11,399 --> 00:14:14,920
+desenvolvido já deixar claro o que
+
+300
+00:14:13,320 --> 00:14:17,639
+realmente faz parte do software que
+
+301
+00:14:14,920 --> 00:14:17,639
+realmente será
+
+302
+00:14:18,000 --> 00:14:23,240
+desenvolvido bom dentro da etapa de
+
+303
+00:14:21,120 --> 00:14:25,079
+imersão preliminar nós temos a pesquisa
+
+304
+00:14:23,240 --> 00:14:28,040
+exploratória em campo além do
+
+305
+00:14:25,079 --> 00:14:29,800
+reenquadramento e depois nós temos a
+
+306
+00:14:28,040 --> 00:14:32,360
+pesquisa
+
+307
+00:14:29,800 --> 00:14:33,120
+eh bom então na pesquisa exploratória em
+
+308
+00:14:32,360 --> 00:14:35,639
+campo
+
+309
+00:14:33,120 --> 00:14:38,279
+eh é feita uma pesquisa exploratória
+
+310
+00:14:35,639 --> 00:14:40,079
+como Já diz o nome né em que a equipe
+
+311
+00:14:38,279 --> 00:14:42,120
+busca entender o contexto geral do
+
+312
+00:14:40,079 --> 00:14:44,560
+problema o ambiente em que ele está
+
+313
+00:14:42,120 --> 00:14:47,320
+inserido e as partes
+
+314
+00:14:44,560 --> 00:14:49,800
+eh as partes interessadas envolvidas
+
+315
+00:14:47,320 --> 00:14:53,320
+nesse problema ou que serão afetadas por
+
+316
+00:14:49,800 --> 00:14:55,639
+ele bem como quais papéis essas partes
+
+317
+00:14:53,320 --> 00:15:00,800
+interessadas exercem
+
+318
+00:14:55,639 --> 00:15:00,800
+eh dentro do contexto do problema
+
+319
+00:15:00,880 --> 00:15:06,199
+então a pesquisa exploratória em campo
+
+320
+00:15:03,040 --> 00:15:08,600
+ela é uma uma pesquisa aberta
+
+321
+00:15:06,199 --> 00:15:12,399
+investigativa com o objetivo de
+
+322
+00:15:08,600 --> 00:15:14,639
+descobrir de entender o problema
+
+323
+00:15:12,399 --> 00:15:16,240
+ã
+
+324
+00:15:14,639 --> 00:15:20,399
+nessa
+
+325
+00:15:16,240 --> 00:15:22,360
+etapa ela tenta se aplicar diversas
+
+326
+00:15:20,399 --> 00:15:23,839
+técnicas de licitação que já foram
+
+327
+00:15:22,360 --> 00:15:26,360
+ensinados entro os vídeos como
+
+328
+00:15:23,839 --> 00:15:30,600
+entrevistas observação análise de
+
+329
+00:15:26,360 --> 00:15:30,600
+documentos e tempestades cerebrais
+
+330
+00:15:31,079 --> 00:15:37,120
+e nós temos a pesquisa Desk ou pesquisa
+
+331
+00:15:34,160 --> 00:15:40,800
+documental que também já foi ensinada em
+
+332
+00:15:37,120 --> 00:15:43,959
+outros em outros vídeos e o objetivo
+
+333
+00:15:40,800 --> 00:15:46,920
+dessa pesquisa é coletar as informações
+
+334
+00:15:43,959 --> 00:15:49,519
+em documentos existentes fazer uma
+
+335
+00:15:46,920 --> 00:15:51,199
+contextualização rápida do da base
+
+336
+00:15:49,519 --> 00:15:54,720
+teórica
+
+337
+00:15:51,199 --> 00:15:58,160
+eh relativa ao problema identificar
+
+338
+00:15:54,720 --> 00:16:00,600
+lacunas falhas de informação que precisa
+
+339
+00:15:58,160 --> 00:16:02,920
+ser preenchido em um segundo momento e
+
+340
+00:16:00,600 --> 00:16:05,959
+produzir uma uma fundamentação teórica
+
+341
+00:16:02,920 --> 00:16:08,360
+conceitual para o
+
+342
+00:16:05,959 --> 00:16:11,199
+problema então
+
+343
+00:16:08,360 --> 00:16:13,360
+eh a pesquisa Desc ela coleta
+
+344
+00:16:11,199 --> 00:16:14,600
+informações existentes de diversas
+
+345
+00:16:13,360 --> 00:16:17,480
+fontes como
+
+346
+00:16:14,600 --> 00:16:19,399
+relatórios artigos estudos de caso
+
+347
+00:16:17,480 --> 00:16:21,160
+estatísticas pesquisas de mercado
+
+348
+00:16:19,399 --> 00:16:23,880
+produtos da concorrência publicações
+
+349
+00:16:21,160 --> 00:16:26,560
+acadêmicas White papers ou seja artigos
+
+350
+00:16:23,880 --> 00:16:29,199
+escritos por profissionais mas que eh
+
+351
+00:16:26,560 --> 00:16:30,680
+não foram eh
+
+352
+00:16:29,199 --> 00:16:33,920
+necessariamente
+
+353
+00:16:30,680 --> 00:16:35,839
+publicados websites e outros materiais
+
+354
+00:16:33,920 --> 00:16:38,920
+qualquer documento que possui
+
+355
+00:16:35,839 --> 00:16:41,800
+informações relacionadas ao domínio do
+
+356
+00:16:38,920 --> 00:16:44,959
+problema e a partir desses materiais se
+
+357
+00:16:41,800 --> 00:16:49,720
+tenta e recuperar informações relevantes
+
+358
+00:16:44,959 --> 00:16:52,560
+que auxiliem a produzir uma base teórica
+
+359
+00:16:49,720 --> 00:16:55,440
+para ajudar na compreensão e na solução
+
+360
+00:16:52,560 --> 00:16:59,319
+do problema
+
+361
+00:16:55,440 --> 00:17:00,920
+eh com relação à contextualização rápida
+
+362
+00:16:59,319 --> 00:17:06,160
+da pesquisa
+
+363
+00:17:00,920 --> 00:17:09,720
+Desc ela busca obter uma visão rápida e
+
+364
+00:17:06,160 --> 00:17:13,600
+abrangente do problema então o objetivo
+
+365
+00:17:09,720 --> 00:17:15,959
+é gerar um entendimento do cenário geral
+
+366
+00:17:13,600 --> 00:17:18,039
+as tendências relativas à aquele
+
+367
+00:17:15,959 --> 00:17:20,959
+problema os desafios inerentes a esse
+
+368
+00:17:18,039 --> 00:17:24,360
+problema e tentar identificar se já ou
+
+369
+00:17:20,959 --> 00:17:26,600
+já já existem soluções eh que foram
+
+370
+00:17:24,360 --> 00:17:30,480
+tentadas em contextos semelhantes ao
+
+371
+00:17:26,600 --> 00:17:30,480
+problema que está tentando eh
+
+372
+00:17:31,520 --> 00:17:35,360
+resolver com relação à identificação das
+
+373
+00:17:34,000 --> 00:17:38,919
+lacunas
+
+374
+00:17:35,360 --> 00:17:41,760
+eh Então tenta se identificar possíveis
+
+375
+00:17:38,919 --> 00:17:43,160
+eh falhas de conhecimento lacunas no
+
+376
+00:17:41,760 --> 00:17:47,840
+conhecimento
+
+377
+00:17:43,160 --> 00:17:50,880
+e E essas lacunas essa falta de
+
+378
+00:17:47,840 --> 00:17:53,600
+informação em alguns pontos deverá ser
+
+379
+00:17:50,880 --> 00:17:55,840
+investigada mais fundo em pesquisas
+
+380
+00:17:53,600 --> 00:17:58,840
+primárias ou durante a imersão em
+
+381
+00:17:55,840 --> 00:17:58,840
+profundidade
+
+382
+00:17:59,840 --> 00:18:04,480
+e fundamentação teórica e conceitual a
+
+383
+00:18:02,120 --> 00:18:06,360
+partir da análise documental se deve
+
+384
+00:18:04,480 --> 00:18:09,679
+obter uma base teórica e conceitual
+
+385
+00:18:06,360 --> 00:18:12,799
+sólida que irá auxiliar durante as
+
+386
+00:18:09,679 --> 00:18:15,880
+etapas seguintes do Design Thinking com
+
+387
+00:18:12,799 --> 00:18:18,200
+objetivo de garantir que a equipe não se
+
+388
+00:18:15,880 --> 00:18:20,720
+baseie somente nas ideias das partes
+
+389
+00:18:18,200 --> 00:18:21,799
+interessadas mas que também eh se baseie
+
+390
+00:18:20,720 --> 00:18:26,480
+em uma
+
+391
+00:18:21,799 --> 00:18:31,200
+documentação eh que forneça também eh
+
+392
+00:18:26,480 --> 00:18:33,919
+novos requisitos eh que possam ser
+
+393
+00:18:31,200 --> 00:18:38,720
+utilizados que também apoie com os
+
+394
+00:18:33,919 --> 00:18:42,200
+conhecimentos eh base apõem Aidar as
+
+395
+00:18:38,720 --> 00:18:42,200
+ideias produzidas
+
+396
+00:18:42,360 --> 00:18:47,440
+Ah já na imersão em
+
+397
+00:18:44,919 --> 00:18:51,440
+profundidade é feita uma pesquisa
+
+398
+00:18:47,440 --> 00:18:53,640
+qualitativa então Eh o problema ele é
+
+399
+00:18:51,440 --> 00:18:56,679
+analisado com mais detalhe com mais
+
+400
+00:18:53,640 --> 00:18:59,600
+profundidade Então se analisa o problema
+
+401
+00:18:56,679 --> 00:19:03,559
+o contexto em que ele está inserido e as
+
+402
+00:18:59,600 --> 00:19:03,559
+necessidades e comportamentos das partes
+
+403
+00:19:03,720 --> 00:19:08,559
+interessadas
+
+404
+00:19:05,799 --> 00:19:10,840
+Ah então na imersão em profundidade se
+
+405
+00:19:08,559 --> 00:19:13,919
+tenta produzir novos insights novas
+
+406
+00:19:10,840 --> 00:19:15,799
+ideias mais avançadas mais mais ideias
+
+407
+00:19:13,919 --> 00:19:18,760
+mais avançadas mais detalhadas mais
+
+408
+00:19:15,799 --> 00:19:20,440
+específicas eh o objetivo então é
+
+409
+00:19:18,760 --> 00:19:22,919
+proporcionar uma compreensão mais rica
+
+410
+00:19:20,440 --> 00:19:25,320
+das necessidades e desafios dos
+
+411
+00:19:22,919 --> 00:19:29,400
+usuários
+
+412
+00:19:25,320 --> 00:19:31,400
+Ah bom então nesse Ness essa etapa de
+
+413
+00:19:29,400 --> 00:19:33,360
+imersão em profundidade pode-se aplicar
+
+414
+00:19:31,400 --> 00:19:35,520
+técnicas como a técnica de observação
+
+415
+00:19:33,360 --> 00:19:38,480
+que também já foi ensinada anteriormente
+
+416
+00:19:35,520 --> 00:19:40,799
+onde se tenta observar o comportamento
+
+417
+00:19:38,480 --> 00:19:43,039
+usuário em seu ambiente de trabalho
+
+418
+00:19:40,799 --> 00:19:47,200
+então
+
+419
+00:19:43,039 --> 00:19:51,159
+ã o objetivo é compreender melhor os
+
+420
+00:19:47,200 --> 00:19:53,840
+pontos de vista da dos diversos usuários
+
+421
+00:19:51,159 --> 00:19:56,919
+as perspectivas dos diversos usuários e
+
+422
+00:19:53,840 --> 00:19:59,440
+garantir que os usuários fazem realmente
+
+423
+00:19:56,919 --> 00:20:01,000
+o que eles declararam que fazem
+
+424
+00:19:59,440 --> 00:20:03,919
+às vezes eles podem dizer que se
+
+425
+00:20:01,000 --> 00:20:05,919
+comporta de uma maneira para aparentar
+
+426
+00:20:03,919 --> 00:20:08,039
+estar obedecendo regras e normas mas na
+
+427
+00:20:05,919 --> 00:20:11,480
+prática se comportam de
+
+428
+00:20:08,039 --> 00:20:15,600
+outra e também para identificar com mais
+
+429
+00:20:11,480 --> 00:20:18,000
+profundidade Como é o o procedimento dos
+
+430
+00:20:15,600 --> 00:20:20,440
+usuários durante a sua jornada de
+
+431
+00:20:18,000 --> 00:20:22,520
+trabalho Quais são as atividades Quais
+
+432
+00:20:20,440 --> 00:20:25,559
+são as ações que eles realizam enquanto
+
+433
+00:20:22,520 --> 00:20:25,559
+estão trabalhando
+
+434
+00:20:26,360 --> 00:20:31,400
+Ah então durante imersão em profundidade
+
+435
+00:20:29,720 --> 00:20:33,880
+se trabalha muito com empatia com
+
+436
+00:20:31,400 --> 00:20:36,679
+princípio de empatia que já foi
+
+437
+00:20:33,880 --> 00:20:39,880
+falado onde se tenta fazer uma espécie
+
+438
+00:20:36,679 --> 00:20:42,520
+de amizade com os usuários tenta se
+
+439
+00:20:39,880 --> 00:20:45,840
+aprofundar o conhecimento a respeito das
+
+440
+00:20:42,520 --> 00:20:47,039
+suas perspectivas sobre problema ah
+
+441
+00:20:45,840 --> 00:20:50,640
+tenta se
+
+442
+00:20:47,039 --> 00:20:53,520
+identificar o que eles acreditam o que
+
+443
+00:20:50,640 --> 00:20:55,320
+eles desejam Quais são os seus desafios
+
+444
+00:20:53,520 --> 00:20:57,520
+Quais são os seus problemas Quais são as
+
+445
+00:20:55,320 --> 00:21:00,799
+suas as suas frustrações com relação ao
+
+446
+00:20:57,520 --> 00:21:02,600
+seu trabalho eh identificar suas
+
+447
+00:21:00,799 --> 00:21:05,120
+necessidades
+
+448
+00:21:02,600 --> 00:21:08,960
+tentar de alguma maneira identificar
+
+449
+00:21:05,120 --> 00:21:11,039
+requisitos que auxiliem ah a melhorar o
+
+450
+00:21:08,960 --> 00:21:13,600
+seu trabalho a melhorar a vida dos
+
+451
+00:21:11,039 --> 00:21:13,600
+usuários da
+
+452
+00:21:13,799 --> 00:21:20,240
+empresa então Eh os principais objetivos
+
+453
+00:21:17,880 --> 00:21:22,880
+da ensão em profundidade são obter uma
+
+454
+00:21:20,240 --> 00:21:26,480
+compreensão detalhada dos usuários
+
+455
+00:21:22,880 --> 00:21:29,880
+descobrir novos insights novas
+
+456
+00:21:26,480 --> 00:21:33,559
+ideias validar e hipóteses que foram
+
+457
+00:21:29,880 --> 00:21:37,000
+levantadas na imersão
+
+458
+00:21:33,559 --> 00:21:39,200
+preliminar e mapear a jornada do usuário
+
+459
+00:21:37,000 --> 00:21:41,640
+ou seja observar como é a jornada de
+
+460
+00:21:39,200 --> 00:21:41,640
+trabalho do
+
+461
+00:21:44,600 --> 00:21:48,840
+usuário Então vamos falar sobre objetivo
+
+462
+00:21:47,200 --> 00:21:51,880
+de obter uma compreensão detalhada dos
+
+463
+00:21:48,840 --> 00:21:53,559
+usuários então basicamente isso envolve
+
+464
+00:21:51,880 --> 00:21:56,440
+muito princípio de
+
+465
+00:21:53,559 --> 00:21:59,159
+empatia onde se tenta entender as
+
+466
+00:21:56,440 --> 00:22:02,960
+motivações desejos frustrações e os
+
+467
+00:21:59,159 --> 00:22:06,840
+contextos de vida dos usuários
+
+468
+00:22:02,960 --> 00:22:11,120
+Ah já na no objetivo de descoberta de
+
+469
+00:22:06,840 --> 00:22:13,919
+insights ou seja descobrir percepções e
+
+470
+00:22:11,120 --> 00:22:16,240
+ideias se tenta identificar insights
+
+471
+00:22:13,919 --> 00:22:18,720
+mais profundos que não haviam sido
+
+472
+00:22:16,240 --> 00:22:22,039
+descobertos anteriormente na imersão
+
+473
+00:22:18,720 --> 00:22:24,840
+preliminar por eles não serem explícitos
+
+474
+00:22:22,039 --> 00:22:28,840
+não estarem aparentes não estarem óbvios
+
+475
+00:22:24,840 --> 00:22:31,480
+em pesquisas superficiais então
+
+476
+00:22:28,840 --> 00:22:33,679
+esses insites eles podem revelar
+
+477
+00:22:31,480 --> 00:22:35,679
+necessidades que não haviam
+
+478
+00:22:33,679 --> 00:22:39,159
+sido
+
+479
+00:22:35,679 --> 00:22:40,880
+comentadas ou problemas que não estavam
+
+480
+00:22:39,159 --> 00:22:44,679
+explícitos problemas que são mais
+
+481
+00:22:40,880 --> 00:22:44,679
+profundos e que precisam ser
+
+482
+00:22:44,919 --> 00:22:51,000
+resolvidos já o objetivo de validação e
+
+483
+00:22:48,200 --> 00:22:54,799
+e refinamento de hipóteses
+
+484
+00:22:51,000 --> 00:22:57,360
+ã tenta testar se as hipóteses
+
+485
+00:22:54,799 --> 00:22:59,840
+levantadas da imersão preliminar são
+
+486
+00:22:57,360 --> 00:23:02,120
+válidas emto reais ou seja no ambiente
+
+487
+00:22:59,840 --> 00:23:03,520
+de trabalho essas hipóteses elas podem
+
+488
+00:23:02,120 --> 00:23:06,880
+então ser
+
+489
+00:23:03,520 --> 00:23:09,960
+descartadas se elas não se provarem eh
+
+490
+00:23:06,880 --> 00:23:12,360
+verdadeiras ou elas podem ser refinadas
+
+491
+00:23:09,960 --> 00:23:15,039
+no momento que novas informações forem
+
+492
+00:23:12,360 --> 00:23:17,640
+descobertas e o problema seja melhor
+
+493
+00:23:15,039 --> 00:23:21,559
+compreendido na medida em que eh se
+
+494
+00:23:17,640 --> 00:23:21,559
+aprofunda-se mais na compreensão desse
+
+495
+00:23:21,640 --> 00:23:27,400
+problema e então com relação ao objetivo
+
+496
+00:23:25,080 --> 00:23:29,559
+de mapeamento da jornada do usuário se
+
+497
+00:23:27,400 --> 00:23:32,360
+aplica a técnica de de observação
+
+498
+00:23:29,559 --> 00:23:35,640
+basicamente os usuários serão observados
+
+499
+00:23:32,360 --> 00:23:39,760
+durante no seu local de trabalho
+
+500
+00:23:35,640 --> 00:23:42,159
+e durante as suas interações com um
+
+501
+00:23:39,760 --> 00:23:44,480
+determinado produto ou processo ou
+
+502
+00:23:42,159 --> 00:23:47,279
+serviço ou software anterior software
+
+503
+00:23:44,480 --> 00:23:49,200
+antigo que eles estão utilizando então o
+
+504
+00:23:47,279 --> 00:23:52,600
+objetivo é comprovar que
+
+505
+00:23:49,200 --> 00:23:56,120
+eh o comportamento do usuários no
+
+506
+00:23:52,600 --> 00:23:57,480
+ambiente real corresponde às aos ao
+
+507
+00:23:56,120 --> 00:24:00,120
+comportamento que eles declararam que
+
+508
+00:23:57,480 --> 00:24:01,880
+eles têm as atividades ações que eles
+
+509
+00:24:00,120 --> 00:24:04,440
+realizam quando utilizam produto
+
+510
+00:24:01,880 --> 00:24:04,440
+processo ou
+
+511
+00:24:04,720 --> 00:24:09,600
+serviço então no mapeamento da jornada
+
+512
+00:24:07,840 --> 00:24:13,520
+de usuário se identifica como os
+
+513
+00:24:09,600 --> 00:24:16,760
+usuários realmente executam suas funções
+
+514
+00:24:13,520 --> 00:24:19,279
+ah e também se ajuda a determinar como o
+
+515
+00:24:16,760 --> 00:24:21,440
+ambiente de trabalho poderia ser
+
+516
+00:24:19,279 --> 00:24:23,840
+melhorado como o novo software poderia
+
+517
+00:24:21,440 --> 00:24:25,200
+melhorar a vida dos usuários então aqui
+
+518
+00:24:23,840 --> 00:24:27,520
+se produzem muitos requisitos
+
+519
+00:24:25,200 --> 00:24:29,760
+importantes e também se identificam
+
+520
+00:24:27,520 --> 00:24:33,440
+pontos críticos e desafios da rotina
+
+521
+00:24:29,760 --> 00:24:33,440
+desses usuários e tenta-se
+
+522
+00:24:34,080 --> 00:24:40,120
+melhorá-los vamos falar agora sobre a
+
+523
+00:24:36,240 --> 00:24:44,039
+fase de ideação a fase de ideação tem
+
+524
+00:24:40,120 --> 00:24:47,880
+como objetivo gerar desenvolver refinar
+
+525
+00:24:44,039 --> 00:24:49,520
+novos conceitos e produzir e da mesma
+
+526
+00:24:47,880 --> 00:24:52,760
+forma produzir desenvolver refinar
+
+527
+00:24:49,520 --> 00:24:52,760
+ideias inovadoras para o
+
+528
+00:24:53,159 --> 00:25:01,840
+produto então a fase ação
+
+529
+00:24:57,320 --> 00:25:05,840
+ela leve que as partes interessadas
+
+530
+00:25:01,840 --> 00:25:10,159
+envolvidas elas possuam diversos
+
+531
+00:25:05,840 --> 00:25:13,840
+perfis tenham diversas funções no
+
+532
+00:25:10,159 --> 00:25:17,559
+processo que deverá ser
+
+533
+00:25:13,840 --> 00:25:20,120
+eh solucionado o problema que deverá ser
+
+534
+00:25:17,559 --> 00:25:22,720
+solucionado então isso é útil para que
+
+535
+00:25:20,120 --> 00:25:24,520
+as pessoas para que a hajam
+
+536
+00:25:22,720 --> 00:25:28,080
+conhecimentos diferentes perspectivas
+
+537
+00:25:24,520 --> 00:25:30,840
+diferentes relacionadas ao ao problema
+
+538
+00:25:28,080 --> 00:25:34,559
+que que se está tentando solucionar
+
+539
+00:25:30,840 --> 00:25:36,480
+Ahã E para isso é necessário também que
+
+540
+00:25:34,559 --> 00:25:40,279
+se incluam partes interessadas que
+
+541
+00:25:36,480 --> 00:25:40,279
+realmente vão utilizar o software
+
+542
+00:25:40,960 --> 00:25:46,279
+ã então a fase de ideação tem o objetivo
+
+543
+00:25:45,360 --> 00:25:49,000
+de
+
+544
+00:25:46,279 --> 00:25:51,559
+divergir Para que sejam geradas muitas
+
+545
+00:25:49,000 --> 00:25:54,520
+ideias e depois tem o objetivo de
+
+546
+00:25:51,559 --> 00:25:57,360
+convergir para selecionar e refinar as
+
+547
+00:25:54,520 --> 00:25:58,760
+ideias mais promissoras as que parecem
+
+548
+00:25:57,360 --> 00:26:03,159
+mais propensas
+
+549
+00:25:58,760 --> 00:26:06,760
+a produzir requisitos válidos
+
+550
+00:26:03,159 --> 00:26:09,360
+Ah então a fase de ação ela trabalha
+
+551
+00:26:06,760 --> 00:26:11,080
+muito com sessões de tempestade cerebral
+
+552
+00:26:09,360 --> 00:26:12,840
+que Como já foi ensinado outros vídeos
+
+553
+00:26:11,080 --> 00:26:14,640
+tem o objetivo de tirar muitas ideias
+
+554
+00:26:12,840 --> 00:26:17,080
+sobre um determinado
+
+555
+00:26:14,640 --> 00:26:19,440
+assunto e também pode trabalhar com
+
+556
+00:26:17,080 --> 00:26:22,320
+sessões de cocriação com as partes
+
+557
+00:26:19,440 --> 00:26:24,520
+interessadas que são encontros em que
+
+558
+00:26:22,320 --> 00:26:28,320
+ocorrem diversas atividades em grupo
+
+559
+00:26:24,520 --> 00:26:29,840
+onde pode se aplicar várias técnicas
+
+560
+00:26:28,320 --> 00:26:32,520
+colaborativas de elicitação de
+
+561
+00:26:29,840 --> 00:26:34,240
+requisitos não somente ah tempestade
+
+562
+00:26:32,520 --> 00:26:36,720
+cerebral mas também
+
+563
+00:26:34,240 --> 00:26:39,840
+ah por exemplo grupos
+
+564
+00:26:36,720 --> 00:26:41,880
+focais e esses encontros eles tentam
+
+565
+00:26:39,840 --> 00:26:43,279
+estimular a criatividade e a colaboração
+
+566
+00:26:41,880 --> 00:26:46,279
+entre as partes
+
+567
+00:26:43,279 --> 00:26:49,000
+interessadas
+
+568
+00:26:46,279 --> 00:26:51,799
+Ah então as ideias que são produzidas
+
+569
+00:26:49,000 --> 00:26:56,200
+pelas pelas hum pelas tempestades
+
+570
+00:26:51,799 --> 00:26:59,840
+cerebrais e sessões de de cação elas são
+
+571
+00:26:56,200 --> 00:27:02,520
+posteriormente discutidas documentadas e
+
+572
+00:26:59,840 --> 00:27:05,520
+validadas durante a fase de
+
+573
+00:27:02,520 --> 00:27:05,520
+prototipação
+
+574
+00:27:05,679 --> 00:27:12,600
+Ah então os objetivos da fase de ação
+
+575
+00:27:09,279 --> 00:27:16,320
+são gerar uma grande quantidade de
+
+576
+00:27:12,600 --> 00:27:18,559
+ideias explorar diversas perspectivas
+
+577
+00:27:16,320 --> 00:27:20,880
+diferentes ter vários enfoques
+
+578
+00:27:18,559 --> 00:27:23,640
+diferentes relacionados ao problema
+
+579
+00:27:20,880 --> 00:27:25,559
+combinar E refinar essas ideias e
+
+580
+00:27:23,640 --> 00:27:28,520
+selecionar as ideias mais promissoras as
+
+581
+00:27:25,559 --> 00:27:30,799
+que parecem mais adequadas ah
+
+582
+00:27:28,520 --> 00:27:30,799
+ao
+
+583
+00:27:31,399 --> 00:27:36,840
+problema bom então Eh com relação ao
+
+584
+00:27:34,600 --> 00:27:40,399
+objetivo de gerar uma ampla variedade de
+
+585
+00:27:36,840 --> 00:27:43,440
+ideias então o objetivo já diz tenta-se
+
+586
+00:27:40,399 --> 00:27:45,120
+produzir um grande número de ideias
+
+587
+00:27:43,440 --> 00:27:47,919
+e
+
+588
+00:27:45,120 --> 00:27:51,679
+isso fica bem
+
+589
+00:27:47,919 --> 00:27:54,760
+eh alinhado com os objetivos da técnica
+
+590
+00:27:51,679 --> 00:27:58,840
+de tempestade cerebral onde não se
+
+591
+00:27:54,760 --> 00:28:01,600
+considera o mérito das ideias não se
+
+592
+00:27:58,840 --> 00:28:04,559
+considera a sua viabilidade o sua
+
+593
+00:28:01,600 --> 00:28:08,760
+praticidade todas as ideias são aceitas
+
+594
+00:28:04,559 --> 00:28:11,000
+elas não podem ser criticadas Ah isso se
+
+595
+00:28:08,760 --> 00:28:13,320
+baseia na filosofia de que a diversidade
+
+596
+00:28:11,000 --> 00:28:15,159
+de ideias pode ser crucial para
+
+597
+00:28:13,320 --> 00:28:17,559
+encontrar soluções inovadoras às vezes
+
+598
+00:28:15,159 --> 00:28:19,960
+uma ideia pode até ser absurda mas em
+
+599
+00:28:17,559 --> 00:28:22,799
+uma análise mais profunda pode pode se
+
+600
+00:28:19,960 --> 00:28:22,799
+revelar uma grande
+
+601
+00:28:23,120 --> 00:28:27,240
+sacada com relação ao objetivo de
+
+602
+00:28:25,360 --> 00:28:29,720
+explorar perspectivas diferentes Então
+
+603
+00:28:27,240 --> 00:28:31,679
+as partes interas elas são incentivadas
+
+604
+00:28:29,720 --> 00:28:34,159
+a abordar o problema sobre diversos
+
+605
+00:28:31,679 --> 00:28:36,519
+ângulos diversos perspectivas diversas
+
+606
+00:28:34,159 --> 00:28:40,480
+óticas diversas
+
+607
+00:28:36,519 --> 00:28:44,799
+facetas serem criativas e pensar de
+
+608
+00:28:40,480 --> 00:28:47,240
+forma inovadora desafiar suposições
+
+609
+00:28:44,799 --> 00:28:52,120
+pensar
+
+610
+00:28:47,240 --> 00:28:52,120
+em novas ideias para solucionar o
+
+611
+00:28:52,519 --> 00:28:58,279
+problema
+
+612
+00:28:55,320 --> 00:29:00,279
+depois as ideias elas são combinadas
+
+613
+00:28:58,279 --> 00:29:03,960
+refinadas então
+
+614
+00:29:00,279 --> 00:29:06,200
+Eh nesse objetivo tenta-se combinar e
+
+615
+00:29:03,960 --> 00:29:08,840
+melhorar as ideias produzidas e
+
+616
+00:29:06,200 --> 00:29:11,519
+finalmente ã as ideias são mais
+
+617
+00:29:08,840 --> 00:29:13,760
+promissoras são selecionadas
+
+618
+00:29:11,519 --> 00:29:15,799
+ah a equipe Então ela procura
+
+619
+00:29:13,760 --> 00:29:19,080
+identificar Quais são as ideias mais
+
+620
+00:29:15,799 --> 00:29:22,240
+viáveis mais desejáveis mais inovadoras
+
+621
+00:29:19,080 --> 00:29:24,840
+mais consideradas mais adequadas para o
+
+622
+00:29:22,240 --> 00:29:26,640
+problema e as ideias solucionadas vão
+
+623
+00:29:24,840 --> 00:29:29,240
+ser utilizadas na fase seguinte de
+
+624
+00:29:26,640 --> 00:29:30,519
+prototipação
+
+625
+00:29:29,240 --> 00:29:32,919
+bom vamos falar sobre a fase de
+
+626
+00:29:30,519 --> 00:29:35,840
+prototipação a fase de
+
+627
+00:29:32,919 --> 00:29:38,039
+prototipação utiliza a técnica de
+
+628
+00:29:35,840 --> 00:29:39,919
+prototipação como o nome já diz a
+
+629
+00:29:38,039 --> 00:29:42,159
+técnica de prototipação também já foi
+
+630
+00:29:39,919 --> 00:29:43,559
+ensinada em vídeos anteriores Como já
+
+631
+00:29:42,159 --> 00:29:47,519
+foi falado como vocês devem ter
+
+632
+00:29:43,559 --> 00:29:49,880
+percebido a design Thinking aplica uma
+
+633
+00:29:47,519 --> 00:29:52,960
+grande quantidade de técnicas de
+
+634
+00:29:49,880 --> 00:29:55,600
+licitação embora a fase prototipação
+
+635
+00:29:52,960 --> 00:29:57,519
+seja a última fase do Design Thinking
+
+636
+00:29:55,600 --> 00:29:59,559
+ela pode ocorrer em paralelo com as
+
+637
+00:29:57,519 --> 00:30:03,720
+fases de imersão E
+
+638
+00:29:59,559 --> 00:30:06,039
+ideação então a fase de prototipação ela
+
+639
+00:30:03,720 --> 00:30:07,600
+procura validar as ideias produzidas com
+
+640
+00:30:06,039 --> 00:30:10,279
+as partes interessadas uma vez que os
+
+641
+00:30:07,600 --> 00:30:12,360
+protótipos apresentam de forma gráfica
+
+642
+00:30:10,279 --> 00:30:16,640
+de forma visual O que foi compreendido
+
+643
+00:30:12,360 --> 00:30:19,600
+pela equipe e isso pode ser mais
+
+644
+00:30:16,640 --> 00:30:22,120
+facilmente confirmado pelas partes
+
+645
+00:30:19,600 --> 00:30:25,760
+interessadas então é feito uma
+
+646
+00:30:22,120 --> 00:30:28,760
+conversação ã melhor entre a equipe e as
+
+647
+00:30:25,760 --> 00:30:32,279
+partes interessadas elas passam a
+
+648
+00:30:28,760 --> 00:30:34,679
+a identificar mais claramente como as
+
+649
+00:30:32,279 --> 00:30:38,120
+como a equipe entendeu as necessidades
+
+650
+00:30:34,679 --> 00:30:42,600
+delas e assim elas confirmam ou corrigem
+
+651
+00:30:38,120 --> 00:30:42,600
+a equipe a respeito dessa compreensão
+
+652
+00:30:42,960 --> 00:30:49,840
+Ahã então a o uso de protótipos auxilia
+
+653
+00:30:47,840 --> 00:30:52,880
+a destacar os pontos fortes e fracos de
+
+654
+00:30:49,840 --> 00:30:56,159
+cada ideia e também ajuda a identificar
+
+655
+00:30:52,880 --> 00:30:58,240
+novas ideias novas possíveis direções
+
+656
+00:30:56,159 --> 00:31:00,559
+novos possíveis comportamentos para os
+
+657
+00:30:58,240 --> 00:31:02,240
+requisitos possíveis mudanças que devem
+
+658
+00:31:00,559 --> 00:31:04,519
+ser realizadas sobre sobre esses
+
+659
+00:31:02,240 --> 00:31:06,960
+requisitos e também identificar
+
+660
+00:31:04,519 --> 00:31:10,440
+inovações que podem ser aplicadas ao
+
+661
+00:31:06,960 --> 00:31:12,440
+protótipo que deverá ser modificado
+
+662
+00:31:10,440 --> 00:31:14,480
+refinado e reapresentado à partes
+
+663
+00:31:12,440 --> 00:31:16,760
+interessadas até que se chega a um
+
+664
+00:31:14,480 --> 00:31:19,760
+consenso em que a equipe e as partes
+
+665
+00:31:16,760 --> 00:31:22,279
+interessadas concordem com os requisitos
+
+666
+00:31:19,760 --> 00:31:24,399
+identificados e com comportamento
+
+667
+00:31:22,279 --> 00:31:28,519
+pretendido para eles bem como as
+
+668
+00:31:24,399 --> 00:31:31,399
+interfaces que deverão ser aplicadas eh
+
+669
+00:31:28,519 --> 00:31:34,120
+para esses requisitos para as para essas
+
+670
+00:31:31,399 --> 00:31:36,720
+funcionalidades
+
+671
+00:31:34,120 --> 00:31:39,080
+ah a prototipação ela também permite
+
+672
+00:31:36,720 --> 00:31:42,039
+identificar possíveis gargalos possíveis
+
+673
+00:31:39,080 --> 00:31:46,880
+problemas possíveis desafios possíveis
+
+674
+00:31:42,039 --> 00:31:49,240
+riscos que deverão ser tratados então
+
+675
+00:31:46,880 --> 00:31:52,559
+isso pode reduzir
+
+676
+00:31:49,240 --> 00:31:55,760
+a a real possibilidade desses riscos
+
+677
+00:31:52,559 --> 00:31:59,559
+ocorrerem e também os custos de sua
+
+678
+00:31:55,760 --> 00:32:01,480
+correção pode-se eh pensar em soluções
+
+679
+00:31:59,559 --> 00:32:03,840
+para evitar que esses problemas
+
+680
+00:32:01,480 --> 00:32:03,840
+realmente
+
+681
+00:32:04,159 --> 00:32:10,039
+ocorram com relação então aos benefícios
+
+682
+00:32:07,440 --> 00:32:13,000
+de usar design Thinking para elicitar
+
+683
+00:32:10,039 --> 00:32:16,080
+requisitos bom os benefícios são é que
+
+684
+00:32:13,000 --> 00:32:18,399
+há um grande foco no usuário Como já foi
+
+685
+00:32:16,080 --> 00:32:20,960
+falado se trabalha muito com o princípio
+
+686
+00:32:18,399 --> 00:32:22,519
+de empatia tenta-se garantir que os
+
+687
+00:32:20,960 --> 00:32:24,600
+requisitos realmente reflitam as
+
+688
+00:32:22,519 --> 00:32:27,919
+necessidades reais dos
+
+689
+00:32:24,600 --> 00:32:30,039
+usuários tenta-se trazer os usuários
+
+690
+00:32:27,919 --> 00:32:32,760
+finais para o lado dos Engenheiros
+
+691
+00:32:30,039 --> 00:32:35,120
+requisitos Como já falei muitas vezes os
+
+692
+00:32:32,760 --> 00:32:36,639
+usuários não gostam de um sistema novo
+
+693
+00:32:35,120 --> 00:32:40,159
+porque eles vão ter que aprender algo
+
+694
+00:32:36,639 --> 00:32:45,519
+novo então o foco no usuário e o
+
+695
+00:32:40,159 --> 00:32:47,639
+princípio de empatia faz com que os
+
+696
+00:32:45,519 --> 00:32:50,039
+usuários
+
+697
+00:32:47,639 --> 00:32:52,679
+eh sintam-se mais
+
+698
+00:32:50,039 --> 00:32:55,799
+eh inclinados
+
+699
+00:32:52,679 --> 00:32:58,360
+a realmente se abrirem realmente
+
+700
+00:32:55,799 --> 00:33:00,639
+apresentarem seus problemas suas
+
+701
+00:32:58,360 --> 00:33:03,279
+seus desafios as frustrações que eles
+
+702
+00:33:00,639 --> 00:33:06,000
+têm sobre seu trabalho e isso ajuda a
+
+703
+00:33:03,279 --> 00:33:08,600
+produzir requisitos reais que realmente
+
+704
+00:33:06,000 --> 00:33:08,600
+reflete o
+
+705
+00:33:08,720 --> 00:33:15,480
+problema também design Thinking reduz o
+
+706
+00:33:11,720 --> 00:33:18,480
+risco uma vez que eh identifica e
+
+707
+00:33:15,480 --> 00:33:20,200
+soluciona precocemente problemas e Mal
+
+708
+00:33:18,480 --> 00:33:23,519
+entendidos os
+
+709
+00:33:20,200 --> 00:33:26,720
+requisitos e também ele trabalha muito
+
+710
+00:33:23,519 --> 00:33:30,279
+focado em colaboração onde envolve
+
+711
+00:33:26,720 --> 00:33:33,120
+muitas partes interessadas com múltiplas
+
+712
+00:33:30,279 --> 00:33:34,760
+perspectivas diferentes Então se o
+
+713
+00:33:33,120 --> 00:33:38,519
+resultado é uma visão mais Geral do
+
+714
+00:33:34,760 --> 00:33:43,000
+problema e produção de requisitos
+
+715
+00:33:38,519 --> 00:33:45,480
+eh que atendam a maior Gama possível de
+
+716
+00:33:43,000 --> 00:33:45,480
+usuários
+
+717
+00:33:46,159 --> 00:33:51,399
+diferentes então nós concluímos esta
+
+718
+00:33:48,799 --> 00:33:55,720
+aula sobre design
+
+719
+00:33:51,399 --> 00:33:58,880
+Thinking eu espero que essa aula tenha
+
+720
+00:33:55,720 --> 00:34:01,320
+sido considerada satisfatória para vocês
+
+721
+00:33:58,880 --> 00:34:03,720
+Então se vocês consideraram essa aula
+
+722
+00:34:01,320 --> 00:34:06,279
+válida eu peço que compartilhem ela com
+
+723
+00:34:03,720 --> 00:34:08,159
+quem possa se interessar pelo assunto
+
+724
+00:34:06,279 --> 00:34:10,119
+curtam esse vídeo e se ainda não estão
+
+725
+00:34:08,159 --> 00:34:13,159
+inscritos se inscrevam no canal eu
+
+726
+00:34:10,119 --> 00:34:17,240
+agradeço a atenção de todos nós nos
+
+727
+00:34:13,159 --> 00:34:17,240
+vemos nas próximas aulas
+

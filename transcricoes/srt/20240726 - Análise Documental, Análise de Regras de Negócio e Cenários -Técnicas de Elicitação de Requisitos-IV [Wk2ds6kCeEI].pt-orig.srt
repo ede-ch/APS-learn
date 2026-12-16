@@ -1,0 +1,1776 @@
+1
+00:00:01,439 --> 00:00:05,640
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,280 --> 00:00:07,799
+de software com ênfase um ml eu sou o
+
+3
+00:00:05,640 --> 00:00:09,800
+professor Janes Gets e o já tuu na área
+
+4
+00:00:07,799 --> 00:00:12,000
+de engenheiro de software e modelagem de
+
+5
+00:00:09,800 --> 00:00:13,599
+software há vários anos eu tenho quatro
+
+6
+00:00:12,000 --> 00:00:15,240
+livos publicados sobre o assunto e eu já
+
+7
+00:00:13,599 --> 00:00:16,880
+ministrei diversas palestras e cursos
+
+8
+00:00:15,240 --> 00:00:20,240
+sobre modelagem de software utilizando a
+
+9
+00:00:16,880 --> 00:00:23,439
+linguagem umé na aula de hoje eu vou dar
+
+10
+00:00:20,240 --> 00:00:26,359
+continuidade ao tema sobre elicitação de
+
+11
+00:00:23,439 --> 00:00:28,760
+requisitos dessa vez abordando técnicas
+
+12
+00:00:26,359 --> 00:00:31,840
+de licitação como análise de documentos
+
+13
+00:00:28,760 --> 00:00:35,239
+análise de regras de negócio e cenários
+
+14
+00:00:31,840 --> 00:00:35,239
+Então vamos iniciar a nossa
+
+15
+00:00:40,200 --> 00:00:46,280
+aula Então essa é a quarta aula sobre
+
+16
+00:00:43,640 --> 00:00:50,640
+técnicas de licitação como eu falei eu
+
+17
+00:00:46,280 --> 00:00:52,520
+vou hoje explanar brevemente as técnicas
+
+18
+00:00:50,640 --> 00:00:55,199
+de análise de documentos de regras de
+
+19
+00:00:52,520 --> 00:00:55,199
+negócio e
+
+20
+00:00:56,079 --> 00:01:00,160
+cenários Então vamos falar um pouquinho
+
+21
+00:00:58,440 --> 00:01:03,000
+sobre análise documentos também
+
+22
+00:01:00,160 --> 00:01:05,239
+conhecida como coleta de dados então
+
+23
+00:01:03,000 --> 00:01:07,560
+nessa técnica se examinam documentos
+
+24
+00:01:05,239 --> 00:01:08,920
+internos e documentos externos os
+
+25
+00:01:07,560 --> 00:01:10,560
+documentos internos são aqueles
+
+26
+00:01:08,920 --> 00:01:12,520
+disponíveis da empresa e os documentos
+
+27
+00:01:10,560 --> 00:01:14,280
+externos são documentos relacionados ao
+
+28
+00:01:12,520 --> 00:01:19,040
+domínio do problema sobre análise mas
+
+29
+00:01:14,280 --> 00:01:23,200
+que não fazem parte do acervo da empresa
+
+30
+00:01:19,040 --> 00:01:25,720
+O objetivo dessa análise documental é
+
+31
+00:01:23,200 --> 00:01:27,560
+compreender o problema buscar por
+
+32
+00:01:25,720 --> 00:01:30,040
+informações que levem à descoberta de
+
+33
+00:01:27,560 --> 00:01:32,280
+requisitos e auxiliar na na identifica
+
+34
+00:01:30,040 --> 00:01:34,640
+ação de partes interessadas partes
+
+35
+00:01:32,280 --> 00:01:38,640
+interessadas Como já foi dito em outras
+
+36
+00:01:34,640 --> 00:01:40,920
+aulas são compostas por grupos de
+
+37
+00:01:38,640 --> 00:01:42,680
+pessoas que têm interesse no
+
+38
+00:01:40,920 --> 00:01:45,720
+desenvolvimento do software ou serão
+
+39
+00:01:42,680 --> 00:01:45,720
+afetados por
+
+40
+00:01:45,759 --> 00:01:52,960
+ele bom então os documentos que podem
+
+41
+00:01:50,520 --> 00:01:56,479
+ser analisados durante a análise
+
+42
+00:01:52,960 --> 00:02:00,000
+documental podem ser processos normas
+
+43
+00:01:56,479 --> 00:02:02,640
+leis regimentos diretrizes padrões
+
+44
+00:02:00,000 --> 00:02:04,719
+manuais memorandos gráficos relatórios
+
+45
+00:02:02,640 --> 00:02:06,719
+informações financeiras pesquisas
+
+46
+00:02:04,719 --> 00:02:09,560
+realizadas com clientes análise de dados
+
+47
+00:02:06,719 --> 00:02:11,959
+do mercado produtos da concorrência
+
+48
+00:02:09,560 --> 00:02:14,440
+entre outros possíveis documentos
+
+49
+00:02:11,959 --> 00:02:16,560
+basicamente todo e qualquer documento
+
+50
+00:02:14,440 --> 00:02:19,200
+interno ou externo que possa de alguma
+
+51
+00:02:16,560 --> 00:02:22,879
+maneira auxiliar na compreensão do
+
+52
+00:02:19,200 --> 00:02:25,000
+problema e na produção de
+
+53
+00:02:22,879 --> 00:02:28,599
+requisitos
+
+54
+00:02:25,000 --> 00:02:30,840
+ã esse tipo de técnica também é útil
+
+55
+00:02:28,599 --> 00:02:34,080
+para descobrir informações
+
+56
+00:02:30,840 --> 00:02:35,840
+quando os usuários chave ou seja
+
+57
+00:02:34,080 --> 00:02:39,040
+usuários que TM bastante conhecimento
+
+58
+00:02:35,840 --> 00:02:40,440
+sobre o domínio do problema ou sobre um
+
+59
+00:02:39,040 --> 00:02:43,680
+determinado funcionamento de um
+
+60
+00:02:40,440 --> 00:02:45,720
+determinado setor ou departamento Eles
+
+61
+00:02:43,680 --> 00:02:47,840
+não estão disponíveis isso é bastante
+
+62
+00:02:45,720 --> 00:02:51,040
+comum porque esse tipo de usuário
+
+63
+00:02:47,840 --> 00:02:53,760
+costuma ser caro para a empresa e muito
+
+64
+00:02:51,040 --> 00:02:56,000
+requisitado Portanto o tempo des
+
+65
+00:02:53,760 --> 00:02:58,840
+disponível para auxiliar os dinheiros e
+
+66
+00:02:56,000 --> 00:03:02,120
+requisitos às vezes é escasso
+
+67
+00:02:58,840 --> 00:03:04,760
+ã e a análise documental ela também
+
+68
+00:03:02,120 --> 00:03:08,360
+serve para validar os requisitos que
+
+69
+00:03:04,760 --> 00:03:11,519
+foram obtidos por outras técnicas eles
+
+70
+00:03:08,360 --> 00:03:13,680
+tentam determinar se os requisitos que
+
+71
+00:03:11,519 --> 00:03:17,120
+as outras técnicas obtiveram realmente
+
+72
+00:03:13,680 --> 00:03:21,760
+Corresponde à realidade porque às vezes
+
+73
+00:03:17,120 --> 00:03:23,200
+eh os usuários entrevistados eles
+
+74
+00:03:21,760 --> 00:03:26,799
+costumam
+
+75
+00:03:23,200 --> 00:03:29,920
+eh dizer que se comporta de uma maneira
+
+76
+00:03:26,799 --> 00:03:33,519
+para estar de acordo com que com a
+
+77
+00:03:29,920 --> 00:03:37,000
+instruções que são normas da empresa mas
+
+78
+00:03:33,519 --> 00:03:39,439
+que na prática agem de outra maneira por
+
+79
+00:03:37,000 --> 00:03:41,319
+exemplo então às vezes os requisitos
+
+80
+00:03:39,439 --> 00:03:44,000
+obtidos Não condizem realmente com a
+
+81
+00:03:41,319 --> 00:03:44,000
+realidade
+
+82
+00:03:44,200 --> 00:03:50,439
+ah a técnica de análise documental às
+
+83
+00:03:47,599 --> 00:03:53,360
+vezes ela pode precisar adotar eh
+
+84
+00:03:50,439 --> 00:03:54,400
+abordagem de miração de dados ou data
+
+85
+00:03:53,360 --> 00:03:57,879
+mining
+
+86
+00:03:54,400 --> 00:04:02,120
+eh então data mining são técnicas que
+
+87
+00:03:57,879 --> 00:04:05,519
+podem auxiliar na de dados para
+
+88
+00:04:02,120 --> 00:04:09,000
+categorizar esses dados determinar
+
+89
+00:04:05,519 --> 00:04:12,319
+padrões que são seguidos por esses dados
+
+90
+00:04:09,000 --> 00:04:14,840
+determinar identificar tendências entre
+
+91
+00:04:12,319 --> 00:04:20,040
+outros possíveis objetivos que serão
+
+92
+00:04:14,840 --> 00:04:20,040
+influenciados pelo escopo da análise de
+
+93
+00:04:20,880 --> 00:04:27,880
+documentos porém essa técnica de análise
+
+94
+00:04:24,000 --> 00:04:31,080
+de documentos ela pode ser bastante cara
+
+95
+00:04:27,880 --> 00:04:34,440
+e demorada então preciso tomar cuidado
+
+96
+00:04:31,080 --> 00:04:38,039
+com o tempo e o custo que essa técnica
+
+97
+00:04:34,440 --> 00:04:41,240
+demanda comparado com o benefício que
+
+98
+00:04:38,039 --> 00:04:44,800
+poderá ser obtido por meio desse exame
+
+99
+00:04:41,240 --> 00:04:47,199
+de documentos então Eh é necessário
+
+100
+00:04:44,800 --> 00:04:49,720
+selecionar os documentos que são
+
+101
+00:04:47,199 --> 00:04:52,199
+promissores que realmente aparentam ser
+
+102
+00:04:49,720 --> 00:04:55,280
+válidos para identificar requisitos ou
+
+103
+00:04:52,199 --> 00:04:56,639
+identificar partes interessadas e a
+
+104
+00:04:55,280 --> 00:04:59,000
+responsabilidade do engenheiro de
+
+105
+00:04:56,639 --> 00:05:00,800
+requisitos identificar Quais são os
+
+106
+00:04:59,000 --> 00:05:03,320
+documentos promissores os que deverão
+
+107
+00:05:00,800 --> 00:05:06,120
+ser realmente analisados caso contrário
+
+108
+00:05:03,320 --> 00:05:08,919
+ess o custo de aplicação dessa técnica
+
+109
+00:05:06,120 --> 00:05:11,919
+pode ser
+
+110
+00:05:08,919 --> 00:05:11,919
+ã
+
+111
+00:05:12,000 --> 00:05:18,840
+impeditivo bom então
+
+112
+00:05:15,080 --> 00:05:20,919
+a selecionar os documentos também eh
+
+113
+00:05:18,840 --> 00:05:23,280
+inclui garantir a sua
+
+114
+00:05:20,919 --> 00:05:25,400
+validade por quê porque pode existir
+
+115
+00:05:23,280 --> 00:05:27,520
+documentos que estão desatualizados
+
+116
+00:05:25,400 --> 00:05:30,759
+Então os requisitos obtidos por eles não
+
+117
+00:05:27,520 --> 00:05:33,800
+serão válidos incorreto o que é pior
+
+118
+00:05:30,759 --> 00:05:35,600
+ainda requisitos que não foram aliás
+
+119
+00:05:33,800 --> 00:05:36,840
+documentos que não foram revisados que
+
+120
+00:05:35,600 --> 00:05:38,960
+eram apenas
+
+121
+00:05:36,840 --> 00:05:41,880
+rascunhos requisitos que no final não
+
+122
+00:05:38,960 --> 00:05:44,080
+foram aprovados Então são documentos
+
+123
+00:05:41,880 --> 00:05:49,199
+Inválidos documentos que não devem ser
+
+124
+00:05:44,080 --> 00:05:51,440
+analisados porque ã além de eles não não
+
+125
+00:05:49,199 --> 00:05:53,160
+serem úteis pelo contrário eles podem
+
+126
+00:05:51,440 --> 00:05:57,680
+ser contraproducentes eles podem
+
+127
+00:05:53,160 --> 00:05:57,680
+produzir requisitos eh áridos
+
+128
+00:05:58,000 --> 00:06:03,600
+incorretos bom falar um pouquinho sobre
+
+129
+00:06:01,280 --> 00:06:06,199
+processo de análise de documentos então
+
+130
+00:06:03,600 --> 00:06:10,639
+ele possui três etapas principais que
+
+131
+00:06:06,199 --> 00:06:12,440
+são preparação revisão documental e
+
+132
+00:06:10,639 --> 00:06:16,680
+fechamento na
+
+133
+00:06:12,440 --> 00:06:19,120
+preparação na preparação se colecta e
+
+134
+00:06:16,680 --> 00:06:21,639
+avaliam os documentos que estão
+
+135
+00:06:19,120 --> 00:06:23,479
+disponíveis Então se considera a
+
+136
+00:06:21,639 --> 00:06:26,160
+disponibilidade do documento a sua
+
+137
+00:06:23,479 --> 00:06:28,599
+relevância a sua adequação a sua
+
+138
+00:06:26,160 --> 00:06:30,280
+corretude ou seja se ele está correto se
+
+139
+00:06:28,599 --> 00:06:33,479
+ele foi aprovado
+
+140
+00:06:30,280 --> 00:06:35,880
+e a sua atualização se ele não está
+
+141
+00:06:33,479 --> 00:06:39,800
+desatualizado é um trabalho um pouco
+
+142
+00:06:35,880 --> 00:06:42,240
+difícil é é essa preparação já é uma
+
+143
+00:06:39,800 --> 00:06:44,919
+prévia uma triagem prévia de quais
+
+144
+00:06:42,240 --> 00:06:47,120
+documentos são promissores e quais devem
+
+145
+00:06:44,919 --> 00:06:47,120
+ser
+
+146
+00:06:47,280 --> 00:06:51,800
+desconsiderados depois vem a fase de
+
+147
+00:06:49,400 --> 00:06:54,960
+revisão documental onde o material
+
+148
+00:06:51,800 --> 00:06:57,759
+selecionado ir é estudado os detalhes do
+
+149
+00:06:54,960 --> 00:07:01,240
+negócio são documentados e se elaboram
+
+150
+00:06:57,759 --> 00:07:03,280
+perguntas que deverão ser ser eh feitas
+
+151
+00:07:01,240 --> 00:07:05,960
+para os especialistas a respeito de
+
+152
+00:07:03,280 --> 00:07:07,680
+dúvidas eh sobre determinados eh
+
+153
+00:07:05,960 --> 00:07:10,319
+documentos para confirmação de
+
+154
+00:07:07,680 --> 00:07:14,319
+informações esse tipo de
+
+155
+00:07:10,319 --> 00:07:17,639
+coisa e no fechamento então após a
+
+156
+00:07:14,319 --> 00:07:20,240
+análise dos documentos se validam os
+
+157
+00:07:17,639 --> 00:07:22,080
+detalhes com os especialistas as
+
+158
+00:07:20,240 --> 00:07:27,720
+perguntas que foram
+
+159
+00:07:22,080 --> 00:07:30,319
+eh criadas elas vão ser eh esclarecidas
+
+160
+00:07:27,720 --> 00:07:32,520
+as dúvidas serão esclarecidas com os
+
+161
+00:07:30,319 --> 00:07:34,800
+especialistas e as informações serão
+
+162
+00:07:32,520 --> 00:07:37,599
+organizadas na forma de requisitos de
+
+163
+00:07:34,800 --> 00:07:39,919
+regras de negócio de modelos entre
+
+164
+00:07:37,599 --> 00:07:39,919
+outras
+
+165
+00:07:40,560 --> 00:07:45,120
+possibilidades vantagens da análise
+
+166
+00:07:42,759 --> 00:07:47,840
+documental não parte de uma folha de uma
+
+167
+00:07:45,120 --> 00:07:50,319
+folha em branco antes de aplicar outras
+
+168
+00:07:47,840 --> 00:07:51,720
+técnicas requisitos já se pode ter uma
+
+169
+00:07:50,319 --> 00:07:55,000
+ideia
+
+170
+00:07:51,720 --> 00:07:56,039
+eh bastante profunda do funcionamento da
+
+171
+00:07:55,000 --> 00:07:58,680
+empresa
+
+172
+00:07:56,039 --> 00:08:02,000
+eh e do domínio do problema e como
+
+173
+00:07:58,680 --> 00:08:05,080
+funcionam determinados departamentos e
+
+174
+00:08:02,000 --> 00:08:07,240
+setores também é uma forma de cruzamento
+
+175
+00:08:05,080 --> 00:08:10,240
+e validação de requisitos que poderão
+
+176
+00:08:07,240 --> 00:08:12,240
+ter sido obtidos por outras técnicas mas
+
+177
+00:08:10,240 --> 00:08:13,919
+com foco nos clientes e nos
+
+178
+00:08:12,240 --> 00:08:18,159
+especialistas de
+
+179
+00:08:13,919 --> 00:08:21,479
+domínio porém tem algumas desvantagens
+
+180
+00:08:18,159 --> 00:08:25,440
+H ela
+
+181
+00:08:21,479 --> 00:08:28,560
+não não produz insights ela não produz
+
+182
+00:08:25,440 --> 00:08:32,000
+não costuma produzir novas ideias ela
+
+183
+00:08:28,560 --> 00:08:35,440
+apenas identifica a situação atual ela
+
+184
+00:08:32,000 --> 00:08:37,760
+está limitada à perspectiva do como está
+
+185
+00:08:35,440 --> 00:08:41,240
+existe o problema dos documentos estarem
+
+186
+00:08:37,760 --> 00:08:43,519
+desatualizados ou incorretos Isso aí é
+
+187
+00:08:41,240 --> 00:08:45,000
+um risco que ã o engenheiro de
+
+188
+00:08:43,519 --> 00:08:46,880
+requisitos corre ele tem que fazer uma
+
+189
+00:08:45,000 --> 00:08:48,560
+análise profunda para determinar quais
+
+190
+00:08:46,880 --> 00:08:52,120
+requisitos são quais documentos são
+
+191
+00:08:48,560 --> 00:08:55,160
+válidos e ela pode ser trabalhosa pode
+
+192
+00:08:52,120 --> 00:08:58,800
+ser tediosa porque ler muitos documentos
+
+193
+00:08:55,160 --> 00:09:01,959
+é cansativo e podem consumir muito tempo
+
+194
+00:08:58,800 --> 00:09:04,760
+então H Como já foi falado antes é
+
+195
+00:09:01,959 --> 00:09:08,320
+preciso selecionar os documentos
+
+196
+00:09:04,760 --> 00:09:11,600
+adequados e selecionar documentos
+
+197
+00:09:08,320 --> 00:09:14,600
+suficientes para produzirem a
+
+198
+00:09:11,600 --> 00:09:18,160
+informações válidas mas sem que o seu
+
+199
+00:09:14,600 --> 00:09:18,160
+custo e tempo sejam
+
+200
+00:09:18,560 --> 00:09:23,440
+proibitivos bom vou falar um pouquinho
+
+201
+00:09:20,920 --> 00:09:25,800
+sobre a técnica de análise de regras de
+
+202
+00:09:23,440 --> 00:09:28,760
+negócio na verdade a técnica de análise
+
+203
+00:09:25,800 --> 00:09:30,760
+de regras de negócio é uma variação da
+
+204
+00:09:28,760 --> 00:09:33,440
+técnica de de análise documental A
+
+205
+00:09:30,760 --> 00:09:36,000
+diferença é que ela se especializa em
+
+206
+00:09:33,440 --> 00:09:38,040
+buscar por regras de negócio regras de
+
+207
+00:09:36,000 --> 00:09:41,200
+negócio Como já foi falado antes
+
+208
+00:09:38,040 --> 00:09:44,839
+estabelecem políticas normas restrições
+
+209
+00:09:41,200 --> 00:09:46,920
+condições leis regras que precisam ser
+
+210
+00:09:44,839 --> 00:09:49,200
+seguidas pelas funcionalidades do
+
+211
+00:09:46,920 --> 00:09:49,200
+sistema
+
+212
+00:09:50,519 --> 00:09:56,760
+Ahã então como eu falei essa técnica é
+
+213
+00:09:54,360 --> 00:10:01,320
+um tipo de análise de documentos Mas ela
+
+214
+00:09:56,760 --> 00:10:01,320
+é focada em regras de negócio
+
+215
+00:10:01,480 --> 00:10:07,480
+porém durante a análise documentos que a
+
+216
+00:10:04,079 --> 00:10:11,880
+gente estudou agora a pouco nada impede
+
+217
+00:10:07,480 --> 00:10:11,880
+que se examinem também regras de negócio
+
+218
+00:10:13,040 --> 00:10:20,279
+Ah bom Por que se devem estudar as
+
+219
+00:10:17,200 --> 00:10:22,360
+regras de negócio por quê Porque além de
+
+220
+00:10:20,279 --> 00:10:23,519
+auxiliar na identificação de requisitos
+
+221
+00:10:22,360 --> 00:10:26,440
+elas
+
+222
+00:10:23,519 --> 00:10:28,519
+estabelecem senão todas a maioria das
+
+223
+00:10:26,440 --> 00:10:32,160
+restrições que precisam ser aplicadas
+
+224
+00:10:28,519 --> 00:10:36,279
+aos que foram identificados e elas
+
+225
+00:10:32,160 --> 00:10:37,959
+também determinam uma parte bastante
+
+226
+00:10:36,279 --> 00:10:39,760
+importante do comportamentos doos
+
+227
+00:10:37,959 --> 00:10:42,040
+processos que irão implementar os
+
+228
+00:10:39,760 --> 00:10:44,519
+requisitos e portanto elas são
+
+229
+00:10:42,040 --> 00:10:47,839
+imprescindíveis para a construção dos
+
+230
+00:10:44,519 --> 00:10:51,600
+cenários para a representação dos
+
+231
+00:10:47,839 --> 00:10:54,279
+comportamentos das funcionalidades do
+
+232
+00:10:51,600 --> 00:10:57,560
+sistema
+
+233
+00:10:54,279 --> 00:10:59,839
+então durante a análise das regras de
+
+234
+00:10:57,560 --> 00:11:04,079
+negócio é necessário
+
+235
+00:10:59,839 --> 00:11:06,440
+Quem elaborou essas regras e se essas
+
+236
+00:11:04,079 --> 00:11:10,200
+pessoas ainda estiverem na organização
+
+237
+00:11:06,440 --> 00:11:14,320
+elas são candidatas bastante sérias a
+
+238
+00:11:10,200 --> 00:11:15,519
+fazerem a fazerem parte a comporem as
+
+239
+00:11:14,320 --> 00:11:18,079
+partes
+
+240
+00:11:15,519 --> 00:11:20,480
+interessadas E essas partes interessadas
+
+241
+00:11:18,079 --> 00:11:24,480
+então deverão ser consultadas e
+
+242
+00:11:20,480 --> 00:11:24,480
+envolvidas no processo de engenharia de
+
+243
+00:11:24,720 --> 00:11:29,480
+requisitos Ok vou falar um pouquinho
+
+244
+00:11:27,000 --> 00:11:32,639
+sobre a técnica de cenários na verdade é
+
+245
+00:11:29,480 --> 00:11:34,920
+uma técnica eh bastante Ampla e que se
+
+246
+00:11:32,639 --> 00:11:37,440
+estende durante análise e especificação
+
+247
+00:11:34,920 --> 00:11:40,560
+de requisitos nós vamos voltar a nos
+
+248
+00:11:37,440 --> 00:11:43,399
+aprofundar eh a sobre a técnica de
+
+249
+00:11:40,560 --> 00:11:45,440
+cenários eh em outras áreas em outras
+
+250
+00:11:43,399 --> 00:11:49,880
+aulas aqui nós vamos dar uma introdução
+
+251
+00:11:45,440 --> 00:11:51,800
+a essa técnica então o cenário
+
+252
+00:11:49,880 --> 00:11:55,959
+basicamente descreve como uma
+
+253
+00:11:51,800 --> 00:11:59,720
+funcionalidade irá se comportar em uma
+
+254
+00:11:55,959 --> 00:12:04,320
+situação elas apresentam as ações que o
+
+255
+00:11:59,720 --> 00:12:07,000
+usuário executa em durante nesse cenário
+
+256
+00:12:04,320 --> 00:12:10,160
+e quais serão as respostas do
+
+257
+00:12:07,000 --> 00:12:14,279
+sistema então basicamente um cenário é
+
+258
+00:12:10,160 --> 00:12:18,199
+uma história ele descreve uma situação
+
+259
+00:12:14,279 --> 00:12:21,480
+onde uma ou mais pessoas irão eh
+
+260
+00:12:18,199 --> 00:12:23,440
+executar uma atividade um conjunto de
+
+261
+00:12:21,480 --> 00:12:26,079
+passos no
+
+262
+00:12:23,440 --> 00:12:27,880
+sistema então cenários costumam
+
+263
+00:12:26,079 --> 00:12:29,720
+apresentar uma narrativa rica em
+
+264
+00:12:27,880 --> 00:12:32,279
+detalhes contextuais
+
+265
+00:12:29,720 --> 00:12:34,440
+e eles devem ter no mínimo um ator
+
+266
+00:12:32,279 --> 00:12:36,160
+principal podem haver outros atores
+
+267
+00:12:34,440 --> 00:12:39,680
+secundários e um
+
+268
+00:12:36,160 --> 00:12:42,399
+objetivo um cenário ele pode É um
+
+269
+00:12:39,680 --> 00:12:46,040
+cenário é basicamente texto em suas
+
+270
+00:12:42,399 --> 00:12:49,040
+representações mais simples tá então ele
+
+271
+00:12:46,040 --> 00:12:52,480
+pode ter várias frases mas no seu
+
+272
+00:12:49,040 --> 00:12:56,639
+formato mais básico ele é composto de um
+
+273
+00:12:52,480 --> 00:12:59,279
+parágrafo único vamos ver exemplos
+
+274
+00:12:56,639 --> 00:13:01,519
+disso então um cenário ele pode
+
+275
+00:12:59,279 --> 00:13:03,519
+descrever um cenário principal um
+
+276
+00:13:01,519 --> 00:13:05,240
+cenário alternativo um ou mais cenários
+
+277
+00:13:03,519 --> 00:13:07,839
+alternativos e um ou mais cenários de
+
+278
+00:13:05,240 --> 00:13:11,040
+excessão o cenário principal basicamente
+
+279
+00:13:07,839 --> 00:13:12,000
+é o caminho ideal o comportamento ideal
+
+280
+00:13:11,040 --> 00:13:14,240
+de uma
+
+281
+00:13:12,000 --> 00:13:17,440
+funcionalidade cenários alternativos
+
+282
+00:13:14,240 --> 00:13:20,600
+representam situações que podem ocorrer
+
+283
+00:13:17,440 --> 00:13:22,519
+ou não de acordo com determinadas
+
+284
+00:13:20,600 --> 00:13:26,399
+condições se essas condições forem
+
+285
+00:13:22,519 --> 00:13:29,800
+satisfeitas ou não e o cenário de sessão
+
+286
+00:13:26,399 --> 00:13:32,680
+descreve situações que não
+
+287
+00:13:29,800 --> 00:13:36,079
+são bem-vindas que são indesejadas mas
+
+288
+00:13:32,680 --> 00:13:39,000
+que precisam ser tratados caso
+
+289
+00:13:36,079 --> 00:13:44,800
+ocorram
+
+290
+00:13:39,000 --> 00:13:46,920
+Ah então produzir cenários com a
+
+291
+00:13:44,800 --> 00:13:49,920
+interação das partes
+
+292
+00:13:46,920 --> 00:13:52,600
+interessadas ajuda a compreender Qual é
+
+293
+00:13:49,920 --> 00:13:56,079
+o comportamento esperado para os
+
+294
+00:13:52,600 --> 00:14:00,000
+requisitos funcionais que irão compor o
+
+295
+00:13:56,079 --> 00:14:01,920
+sistema sobre as diversas situações
+
+296
+00:14:00,000 --> 00:14:06,120
+pelos quais eles podem
+
+297
+00:14:01,920 --> 00:14:07,839
+passar Além disso produzir cenários pode
+
+298
+00:14:06,120 --> 00:14:11,160
+ser mais fácil para as partes
+
+299
+00:14:07,839 --> 00:14:13,759
+interessadas por quê Porque elas terão
+
+300
+00:14:11,160 --> 00:14:17,160
+de pensar sobre situações da vida real
+
+301
+00:14:13,759 --> 00:14:20,000
+Que Elas costumam vivenciar ou que elas
+
+302
+00:14:17,160 --> 00:14:22,480
+poderão vivenciar então isso pode ser
+
+303
+00:14:20,000 --> 00:14:25,800
+mais fácil do que pensar em necessidades
+
+304
+00:14:22,480 --> 00:14:25,800
+abstratas para o
+
+305
+00:14:26,320 --> 00:14:31,360
+sistema além disso a o desenvolvimento
+
+306
+00:14:29,759 --> 00:14:34,759
+de cenários auxilia as partes
+
+307
+00:14:31,360 --> 00:14:37,920
+interessadas a pensar mais profundamente
+
+308
+00:14:34,759 --> 00:14:40,680
+mais detalhadamente sobre os
+
+309
+00:14:37,920 --> 00:14:42,639
+requisitos eles ajudam a que as partes
+
+310
+00:14:40,680 --> 00:14:44,600
+interessadas descrevam melhor as suas
+
+311
+00:14:42,639 --> 00:14:46,639
+necessidades e também permitem
+
+312
+00:14:44,600 --> 00:14:49,360
+identificar regras de
+
+313
+00:14:46,639 --> 00:14:52,759
+negócio cenários eles podem ser
+
+314
+00:14:49,360 --> 00:14:55,920
+descritos de forma textual de uma forma
+
+315
+00:14:52,759 --> 00:14:58,519
+textual livre de uma forma textual mais
+
+316
+00:14:55,920 --> 00:15:00,720
+estruturada ou por meio de casos de uso
+
+317
+00:14:58,519 --> 00:15:02,880
+entre entre outras
+
+318
+00:15:00,720 --> 00:15:04,920
+possibilidades nós vamos ver agora
+
+319
+00:15:02,880 --> 00:15:07,720
+alguns exemplos de cenários descritos de
+
+320
+00:15:04,920 --> 00:15:10,120
+forma textual não vamos abordar nessa
+
+321
+00:15:07,720 --> 00:15:12,720
+aula caso de uso principalmente porque
+
+322
+00:15:10,120 --> 00:15:15,680
+caso de uso embora descrevam cenários
+
+323
+00:15:12,720 --> 00:15:18,120
+Eles já são um produto da análise de
+
+324
+00:15:15,680 --> 00:15:20,600
+requisitos então nós iremos abordar
+
+325
+00:15:18,120 --> 00:15:24,199
+casos de uso mais profundamente no
+
+326
+00:15:20,600 --> 00:15:27,839
+futuro em outras áreas outras
+
+327
+00:15:24,199 --> 00:15:31,560
+aulas bom então Aqui nós temos um
+
+328
+00:15:27,839 --> 00:15:34,199
+exemplo deen textual aqui eu estou
+
+329
+00:15:31,560 --> 00:15:37,519
+enfocando a funcionalidade postar e
+
+330
+00:15:34,199 --> 00:15:39,399
+encomenda do sistema de Entregas de
+
+331
+00:15:37,519 --> 00:15:41,720
+Encomendas Mundial que nós estamos
+
+332
+00:15:39,399 --> 00:15:44,440
+utilizando como estudo de caso então
+
+333
+00:15:41,720 --> 00:15:46,000
+Aqui nós temos o primeiro cenário que é
+
+334
+00:15:44,440 --> 00:15:48,680
+o cenário
+
+335
+00:15:46,000 --> 00:15:51,880
+principal que identifica o caminho feriz
+
+336
+00:15:48,680 --> 00:15:55,880
+o caminho ideal da dessa funcionalidade
+
+337
+00:15:51,880 --> 00:15:59,040
+então o cenário um a encomenda atende às
+
+338
+00:15:55,880 --> 00:16:00,920
+condições de envio Então vamos lá aqui
+
+339
+00:15:59,040 --> 00:16:02,959
+nós temos a descrição do cenário o
+
+340
+00:16:00,920 --> 00:16:05,480
+cliente ele se dirige ao atendente e
+
+341
+00:16:02,959 --> 00:16:07,519
+apresenta a encomenda o atendente Toma
+
+342
+00:16:05,480 --> 00:16:09,440
+os dados do cliente e do destinatário
+
+343
+00:16:07,519 --> 00:16:12,560
+pergunta sobre o conteúdo da encomenda
+
+344
+00:16:09,440 --> 00:16:16,160
+mede suas dimensões ou seja altura e
+
+345
+00:16:12,560 --> 00:16:17,839
+largura bem como seu peso e insere esses
+
+346
+00:16:16,160 --> 00:16:20,759
+dados no
+
+347
+00:16:17,839 --> 00:16:23,319
+software o software ele calcula o preço
+
+348
+00:16:20,759 --> 00:16:26,199
+do envio o atendente informa o valor
+
+349
+00:16:23,319 --> 00:16:28,639
+para o envio E caso o cliente aceite ele
+
+350
+00:16:26,199 --> 00:16:30,199
+coloca a encomenda na esteira para que
+
+351
+00:16:28,639 --> 00:16:33,519
+se seja para que encomenda seja
+
+352
+00:16:30,199 --> 00:16:35,880
+analisada empacotada etiquetada e
+
+353
+00:16:33,519 --> 00:16:38,000
+despachada enquanto isso ocorre o
+
+354
+00:16:35,880 --> 00:16:40,600
+cliente paga pela encomenda e o
+
+355
+00:16:38,000 --> 00:16:42,880
+atendente registra o pagamento o sistema
+
+356
+00:16:40,600 --> 00:16:44,880
+então emite o recibo e o código de
+
+357
+00:16:42,880 --> 00:16:47,120
+rastreamento da encomenda Então esse O
+
+358
+00:16:44,880 --> 00:16:50,319
+caminho feliz tudo correu perfeitamente
+
+359
+00:16:47,120 --> 00:16:54,160
+bem o cliente conseguiu
+
+360
+00:16:50,319 --> 00:16:55,759
+ã realizar conseguiu postar a encomenda
+
+361
+00:16:54,160 --> 00:16:58,160
+na
+
+362
+00:16:55,759 --> 00:17:02,839
+empresa aqui nós temos um outro exemplo
+
+363
+00:16:58,160 --> 00:17:07,240
+é o segundo um cenário que representa
+
+364
+00:17:02,839 --> 00:17:10,319
+uma uma um cenário alternativo que não
+
+365
+00:17:07,240 --> 00:17:13,679
+deveria ocorrer mas que eventualmente
+
+366
+00:17:10,319 --> 00:17:15,439
+pode acontecer então esse cenário
+
+367
+00:17:13,679 --> 00:17:17,640
+identifica uma situação em que a
+
+368
+00:17:15,439 --> 00:17:20,319
+encomenda ela possui um item roubado ou
+
+369
+00:17:17,640 --> 00:17:22,880
+ilegal não necessariamente o cliente
+
+370
+00:17:20,319 --> 00:17:26,079
+sabe disso apenas o seu conteúdo é
+
+371
+00:17:22,880 --> 00:17:27,799
+roubado ou ilegal então durante o
+
+372
+00:17:26,079 --> 00:17:29,640
+escaneamento da encomenda quando a
+
+373
+00:17:27,799 --> 00:17:34,640
+encomenda ela é
+
+374
+00:17:29,640 --> 00:17:37,039
+é posta na esteira o sistema ele
+
+375
+00:17:34,640 --> 00:17:40,280
+escaneia de
+
+376
+00:17:37,039 --> 00:17:42,240
+forma utilizando técnicas avançadas
+
+377
+00:17:40,280 --> 00:17:44,960
+escaneia encomenda para determinar o seu
+
+378
+00:17:42,240 --> 00:17:46,880
+conteúdo o atendente Ele pergunta ao
+
+379
+00:17:44,960 --> 00:17:50,720
+cliente Qual é o conteúdo da encomenda
+
+380
+00:17:46,880 --> 00:17:53,000
+mas ele não abre isso é feito durante a
+
+381
+00:17:50,720 --> 00:17:56,120
+o escaneamento da encomenda na
+
+382
+00:17:53,000 --> 00:17:57,919
+esteira então durante o escalamento o
+
+383
+00:17:56,120 --> 00:18:00,880
+sistema detecta a presença de Um item
+
+384
+00:17:57,919 --> 00:18:04,039
+roubado ou ou ilegal como drogas ou
+
+385
+00:18:00,880 --> 00:18:07,080
+armas por exemplo então o sistema em
+
+386
+00:18:04,039 --> 00:18:09,200
+resposta ele aciona a polícia sem que o
+
+387
+00:18:07,080 --> 00:18:11,280
+cliente fique sabendo disso Avisa o
+
+388
+00:18:09,200 --> 00:18:14,200
+atendente do ocorrido e fotografa o
+
+389
+00:18:11,280 --> 00:18:17,799
+cliente a encomenda fica retida e não é
+
+390
+00:18:14,200 --> 00:18:20,840
+despachada Então esse é o segundo
+
+391
+00:18:17,799 --> 00:18:23,120
+cenário bom E aqui nós temos um terceiro
+
+392
+00:18:20,840 --> 00:18:24,760
+cenário que identifica uma situação em
+
+393
+00:18:23,120 --> 00:18:27,000
+que a encomenda ela possui um item
+
+394
+00:18:24,760 --> 00:18:29,559
+proibido ou que a empresa não aceita
+
+395
+00:18:27,000 --> 00:18:32,919
+enviar e que não necessariamente o
+
+396
+00:18:29,559 --> 00:18:35,840
+cliente saiba que o item é proibido
+
+397
+00:18:32,919 --> 00:18:38,400
+então ao escanear a encomenda o sistema
+
+398
+00:18:35,840 --> 00:18:40,280
+detecta a presença de Um item cujo envio
+
+399
+00:18:38,400 --> 00:18:43,080
+é proibido no país de origem ou de
+
+400
+00:18:40,280 --> 00:18:46,400
+destino ou de itens que a empresa se
+
+401
+00:18:43,080 --> 00:18:49,200
+recusa a enviar como itens contendo
+
+402
+00:18:46,400 --> 00:18:51,240
+líquidos porque eles podem derramar
+
+403
+00:18:49,200 --> 00:18:54,080
+elementos perecíveis porque eles podem
+
+404
+00:18:51,240 --> 00:18:56,400
+estragar ao longo do envio itens frágeis
+
+405
+00:18:54,080 --> 00:18:59,480
+porque eles podem quebrar itens vivos
+
+406
+00:18:56,400 --> 00:19:02,760
+por uma questão ética ou semente
+
+407
+00:18:59,480 --> 00:19:05,240
+porque enviar sementes pode ser perigoso
+
+408
+00:19:02,760 --> 00:19:08,159
+Às vezes as sementes elas entram em um
+
+409
+00:19:05,240 --> 00:19:11,280
+bioma diferente
+
+410
+00:19:08,159 --> 00:19:13,960
+que não que ao qual elas não pertenciam
+
+411
+00:19:11,280 --> 00:19:16,320
+elas podem causar muitos
+
+412
+00:19:13,960 --> 00:19:17,919
+problemas então o sistema Informa a
+
+413
+00:19:16,320 --> 00:19:20,559
+atendente que não é possível enviar
+
+414
+00:19:17,919 --> 00:19:22,400
+encomenda e dessa vez o atendente
+
+415
+00:19:20,559 --> 00:19:26,280
+informa o cliente que a encomenda foi
+
+416
+00:19:22,400 --> 00:19:28,799
+recusada e a devolve ao cliente no caso
+
+417
+00:19:26,280 --> 00:19:31,400
+não é exatamente um crime simplesmente
+
+418
+00:19:28,799 --> 00:19:32,960
+ente a empresa não pode enviar o
+
+419
+00:19:31,400 --> 00:19:36,360
+conteúdo então o atendente tem que
+
+420
+00:19:32,960 --> 00:19:39,080
+recusar a encomenda e explica ao cliente
+
+421
+00:19:36,360 --> 00:19:42,159
+O porquê disso então aqui nós vimos três
+
+422
+00:19:39,080 --> 00:19:44,360
+cenários um cenário ideal um cenário
+
+423
+00:19:42,159 --> 00:19:47,159
+alternativo e um cenário de
+
+424
+00:19:44,360 --> 00:19:49,400
+exceção exemplos de cenários textuais
+
+425
+00:19:47,159 --> 00:19:51,960
+como eu falei existem cenários
+
+426
+00:19:49,400 --> 00:19:53,320
+estruturados ainda textuais cenários
+
+427
+00:19:51,960 --> 00:19:55,880
+também podem ser representados por meio
+
+428
+00:19:53,320 --> 00:19:57,919
+de casos de uso mas nós vamos detalhar
+
+429
+00:19:55,880 --> 00:20:00,360
+isso melhor em outras áreas em outras
+
+430
+00:19:57,919 --> 00:20:01,919
+aulas ente quando nós entrarmos em
+
+431
+00:20:00,360 --> 00:20:04,200
+análise de
+
+432
+00:20:01,919 --> 00:20:07,679
+requisitos porque na verdade casos de
+
+433
+00:20:04,200 --> 00:20:10,200
+uso representam já requisitos do
+
+434
+00:20:07,679 --> 00:20:12,880
+sistema então nós terminamos mais essa
+
+435
+00:20:10,200 --> 00:20:14,919
+aula sobre técnicas de licitação eu
+
+436
+00:20:12,880 --> 00:20:18,080
+espero que essa aula tenha sido
+
+437
+00:20:14,919 --> 00:20:20,159
+considerada adequada por vocês se vocês
+
+438
+00:20:18,080 --> 00:20:23,880
+gostaram desse vídeo eu peço que vocês
+
+439
+00:20:20,159 --> 00:20:26,840
+curtam e Se vocês souberem de pessoas
+
+440
+00:20:23,880 --> 00:20:28,320
+que T interesse sobre esse tema eu peço
+
+441
+00:20:26,840 --> 00:20:29,520
+que vocês compartilhem esse vídeo com
+
+442
+00:20:28,320 --> 00:20:31,880
+elas
+
+443
+00:20:29,520 --> 00:20:36,520
+obrigado pela atenção nós nos vemos em
+
+444
+00:20:31,880 --> 00:20:36,520
+outras áreas outras aulas
+

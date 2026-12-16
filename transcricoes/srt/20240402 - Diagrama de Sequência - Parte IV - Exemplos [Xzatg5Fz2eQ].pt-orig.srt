@@ -1,0 +1,3112 @@
+1
+00:00:06,800 --> 00:00:09,600
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:08,300 --> 00:00:10,400
+Engenharia de Software com ênfase no
+
+3
+00:00:09,600 --> 00:00:11,900
+UML.
+
+4
+00:00:10,400 --> 00:00:13,200
+Eu sou o professor
+
+5
+00:00:11,900 --> 00:00:14,600
+e eu já atuo na área de modelagem de
+
+6
+00:00:13,200 --> 00:00:16,700
+software há vários anos e eu tenho
+
+7
+00:00:14,600 --> 00:00:18,200
+quatro livros publicados sobre o assunto
+
+8
+00:00:16,700 --> 00:00:20,000
+e eu já ministrei diversas palestras e
+
+9
+00:00:18,200 --> 00:00:23,800
+cursos técnicos sobre modelagem de
+
+10
+00:00:20,000 --> 00:00:26,400
+software utilizando a linguagem UML.
+
+11
+00:00:23,800 --> 00:00:28,000
+Ah, na aula de hoje eu pretendo
+
+12
+00:00:26,400 --> 00:00:30,800
+finalizar o
+
+13
+00:00:28,000 --> 00:00:34,200
+o tema sobre o diagrama de sequência.
+
+14
+00:00:30,800 --> 00:00:35,700
+Na nesta aula eu vou apresentar alguns
+
+15
+00:00:34,200 --> 00:00:38,800
+exemplos práticos
+
+16
+00:00:35,700 --> 00:00:41,200
+de modelagem de diagrama de sequência
+
+17
+00:00:38,800 --> 00:00:43,300
+ah referentes a casos de uso primários
+
+18
+00:00:41,200 --> 00:00:45,400
+do sistema de controle
+
+19
+00:00:43,300 --> 00:00:47,200
+bancário que eu tenho utilizado como
+
+20
+00:00:45,400 --> 00:00:48,900
+estudo de caso ao longo das nossas
+
+21
+00:00:47,200 --> 00:00:49,800
+aulas.
+
+22
+00:00:48,900 --> 00:00:51,800
+Então
+
+23
+00:00:49,800 --> 00:00:54,300
+vamos iniciar
+
+24
+00:00:51,800 --> 00:00:54,300
+a nossa aula.
+
+25
+00:00:56,700 --> 00:01:00,100
+Então, como eu falei, essa é a
+
+26
+00:00:58,900 --> 00:01:02,200
+quarta aula sobre o diagrama de
+
+27
+00:01:00,100 --> 00:01:03,400
+sequência e a última.
+
+28
+00:01:02,200 --> 00:01:05,300
+Vamos apresentar alguns exemplos
+
+29
+00:01:03,400 --> 00:01:06,900
+práticos.
+
+30
+00:01:05,300 --> 00:01:08,900
+Ah, eu gosto sempre de fazer uma pequena
+
+31
+00:01:06,900 --> 00:01:10,800
+propaganda.
+
+32
+00:01:08,900 --> 00:01:12,300
+Como eu falei, eu já publiquei quatro
+
+33
+00:01:10,800 --> 00:01:14,700
+livros sobre o assunto. O meu primeiro
+
+34
+00:01:12,300 --> 00:01:16,900
+livro foi UML uma abordagem prática, que
+
+35
+00:01:14,700 --> 00:01:20,000
+na época tratava da UML 1.5, mas já
+
+36
+00:01:16,900 --> 00:01:21,700
+abordava a UML 2 no final do livro.
+
+37
+00:01:20,000 --> 00:01:23,400
+Depois eu lancei o UML 2 guia de
+
+38
+00:01:21,700 --> 00:01:25,400
+consulta rápida.
+
+39
+00:01:23,400 --> 00:01:26,900
+Poucos anos depois eu lancei o UML 2
+
+40
+00:01:25,400 --> 00:01:28,900
+guia prático.
+
+41
+00:01:26,900 --> 00:01:30,800
+E finalmente eu lancei o meu livro mais
+
+42
+00:01:28,900 --> 00:01:32,300
+completo, que é o UML 2 uma abordagem
+
+43
+00:01:30,800 --> 00:01:33,700
+prática, que se encontra na terceira
+
+44
+00:01:32,300 --> 00:01:36,300
+edição.
+
+45
+00:01:33,700 --> 00:01:37,200
+Mas vamos ao conteúdo.
+
+46
+00:01:36,300 --> 00:01:40,000
+Bom,
+
+47
+00:01:37,200 --> 00:01:42,000
+eu vou começar ah enfocando o processo
+
+48
+00:01:40,000 --> 00:01:44,400
+de abertura de conta comum.
+
+49
+00:01:42,000 --> 00:01:46,100
+Mas nesse momento eu vou apresentar um
+
+50
+00:01:44,400 --> 00:01:48,000
+diagrama de sequência como modelo
+
+51
+00:01:46,100 --> 00:01:49,400
+preliminar.
+
+52
+00:01:48,000 --> 00:01:51,600
+Ah, normalmente os diagramas de
+
+53
+00:01:49,400 --> 00:01:53,400
+sequência eles são produzidos durante a
+
+54
+00:01:51,600 --> 00:01:56,200
+fase de projeto,
+
+55
+00:01:53,400 --> 00:01:57,700
+o que em geral eles já enfocam a solução
+
+56
+00:01:56,200 --> 00:02:00,200
+do problema.
+
+57
+00:01:57,700 --> 00:02:01,292
+Porém, alguns autores defendem que o
+
+58
+00:02:00,200 --> 00:02:03,492
+diagrama
+
+59
+00:02:01,292 --> 00:02:06,292
+ele já pode ser produzido durante a fase
+
+60
+00:02:03,492 --> 00:02:08,192
+de engenharia de requisitos.
+
+61
+00:02:06,292 --> 00:02:10,292
+Bom, mas acontece que a engenharia de
+
+62
+00:02:08,192 --> 00:02:12,992
+requisitos ela se preocupa em
+
+63
+00:02:10,292 --> 00:02:14,792
+identificar o problema,
+
+64
+00:02:12,992 --> 00:02:17,192
+não a solução.
+
+65
+00:02:14,792 --> 00:02:19,092
+Para primeiro, ela defende que durante a
+
+66
+00:02:17,192 --> 00:02:21,592
+engenharia de requisitos deve-se
+
+67
+00:02:19,092 --> 00:02:25,592
+compreender o que precisa ser feito
+
+68
+00:02:21,592 --> 00:02:27,792
+para então pensar no como vai ser feito.
+
+69
+00:02:25,592 --> 00:02:30,592
+Então,
+
+70
+00:02:27,792 --> 00:02:34,092
+nessa situação, nessa fase,
+
+71
+00:02:30,592 --> 00:02:34,992
+se for utilizar o diagrama de sequência,
+
+72
+00:02:34,092 --> 00:02:36,492
+ah,
+
+73
+00:02:34,992 --> 00:02:37,992
+os diagramas de sequência produzidos
+
+74
+00:02:36,492 --> 00:02:39,292
+eles devem ser tratados como caixas
+
+75
+00:02:37,992 --> 00:02:42,192
+pretas.
+
+76
+00:02:39,292 --> 00:02:44,092
+Ou seja, eles não devem especificar como
+
+77
+00:02:42,192 --> 00:02:46,492
+o processo vai se desenrolar
+
+78
+00:02:44,092 --> 00:02:48,692
+internamente.
+
+79
+00:02:46,492 --> 00:02:52,592
+Isso significa que nós não vamos
+
+80
+00:02:48,692 --> 00:02:54,792
+identificar os métodos, ah, disparados
+
+81
+00:02:52,592 --> 00:02:57,192
+entre as
+
+82
+00:02:54,792 --> 00:02:59,892
+das classes de entidade.
+
+83
+00:02:57,192 --> 00:03:01,892
+Lembrando que
+
+84
+00:02:59,892 --> 00:03:03,892
+classe de entidade são classes
+
+85
+00:03:01,892 --> 00:03:05,092
+relacionadas diretamente ao domínio do
+
+86
+00:03:03,892 --> 00:03:08,492
+problema,
+
+87
+00:03:05,092 --> 00:03:11,892
+elas contém a lógica do negócio,
+
+88
+00:03:08,492 --> 00:03:14,292
+ah, elas produzem muitos objetos e esses
+
+89
+00:03:11,892 --> 00:03:16,092
+objetos muitas vezes serão persistentes,
+
+90
+00:03:14,292 --> 00:03:17,592
+ou seja, precisarão ser gravados em
+
+91
+00:03:16,092 --> 00:03:19,392
+disco.
+
+92
+00:03:17,592 --> 00:03:21,792
+Então, um diagrama de sequência
+
+93
+00:03:19,392 --> 00:03:23,092
+produzido durante a fase de engenharia
+
+94
+00:03:21,792 --> 00:03:25,492
+de requisitos
+
+95
+00:03:23,092 --> 00:03:28,392
+ele identifica somente os atores que
+
+96
+00:03:25,492 --> 00:03:30,092
+estão envolvidos naquele processo,
+
+97
+00:03:28,392 --> 00:03:31,892
+as classes de visão,
+
+98
+00:03:30,092 --> 00:03:35,092
+que são as classes que servem de
+
+99
+00:03:31,892 --> 00:03:37,492
+intermédio entre os atores e o sistema,
+
+100
+00:03:35,092 --> 00:03:38,992
+e, eventualmente, as classes
+
+101
+00:03:37,492 --> 00:03:42,192
+controladoras,
+
+102
+00:03:38,992 --> 00:03:43,792
+mas não as classes de entidade.
+
+103
+00:03:42,192 --> 00:03:45,792
+Aliás, as
+
+104
+00:03:43,792 --> 00:03:48,092
+as classes de entidade.
+
+105
+00:03:45,792 --> 00:03:49,892
+Bom, aqui nós temos um exemplo de modelo
+
+106
+00:03:48,092 --> 00:03:51,692
+preliminar do diagrama de sequência do
+
+107
+00:03:49,892 --> 00:03:53,992
+processo de abertura.
+
+108
+00:03:51,692 --> 00:03:56,792
+Vocês percebem que nós temos
+
+109
+00:03:53,992 --> 00:03:59,292
+uma instância do ator cliente,
+
+110
+00:03:56,792 --> 00:04:01,992
+uma instância do ator funcionário
+
+111
+00:03:59,292 --> 00:04:04,794
+que interagem durante esse processo,
+
+112
+00:04:01,992 --> 00:04:06,894
+uma instância da classe visão abertura
+
+113
+00:04:04,794 --> 00:04:08,694
+de conta e uma instância da classe
+
+114
+00:04:06,894 --> 00:04:10,494
+controle abertura de conta.
+
+115
+00:04:08,694 --> 00:04:12,494
+A classe visão é uma classe boundary,
+
+116
+00:04:10,494 --> 00:04:14,994
+como demonstra seu estereótipo, ou seja,
+
+117
+00:04:12,494 --> 00:04:17,394
+é uma classe de fronteira, uma classe
+
+118
+00:04:14,994 --> 00:04:19,094
+que serve de intermédio entre os atores
+
+119
+00:04:17,394 --> 00:04:21,294
+e o sistema.
+
+120
+00:04:19,094 --> 00:04:23,094
+E a classe controladora é uma classe do
+
+121
+00:04:21,294 --> 00:04:24,594
+tipo controle, como também demonstra o
+
+122
+00:04:23,094 --> 00:04:25,994
+seu estereótipo, este estereótipo
+
+123
+00:04:24,594 --> 00:04:26,994
+gráfico que modifica o seu desenho
+
+124
+00:04:25,994 --> 00:04:29,194
+padrão
+
+125
+00:04:26,994 --> 00:04:30,894
+e interpreta os eventos que ocorrem na
+
+126
+00:04:29,194 --> 00:04:34,494
+visão.
+
+127
+00:04:30,894 --> 00:04:36,694
+Mas nós não temos classes de entidade.
+
+128
+00:04:34,494 --> 00:04:38,494
+Por quê? Porque se nós envolvermos
+
+129
+00:04:36,694 --> 00:04:41,094
+classe de entidade, nós começaremos a
+
+130
+00:04:38,494 --> 00:04:43,694
+trabalhar com a solução do problema que
+
+131
+00:04:41,094 --> 00:04:45,394
+não é objetivo da fase de engenharia de
+
+132
+00:04:43,694 --> 00:04:47,794
+requisitos.
+
+133
+00:04:45,394 --> 00:04:49,394
+Então o processo começa com o cliente
+
+134
+00:04:47,794 --> 00:04:51,594
+solicitando a abertura de conta ao
+
+135
+00:04:49,394 --> 00:04:54,094
+funcionário.
+
+136
+00:04:51,594 --> 00:04:56,794
+Lembrando que isto, que esta seta, ela
+
+137
+00:04:54,094 --> 00:04:58,894
+representa um evento,
+
+138
+00:04:56,794 --> 00:05:00,794
+certo? No caso, o evento de solicitação
+
+139
+00:04:58,894 --> 00:05:03,294
+de abertura de conta.
+
+140
+00:05:00,794 --> 00:05:04,894
+Hã, e o funcionário, ele dispara um
+
+141
+00:05:03,294 --> 00:05:06,494
+evento,
+
+142
+00:05:04,894 --> 00:05:09,194
+executa uma ação
+
+143
+00:05:06,494 --> 00:05:11,794
+no na interface do sistema.
+
+144
+00:05:09,194 --> 00:05:13,094
+Esse evento se traduz na consulta ao
+
+145
+00:05:11,794 --> 00:05:15,594
+cliente.
+
+146
+00:05:13,094 --> 00:05:18,194
+A visão, então, ela
+
+147
+00:05:15,594 --> 00:05:20,894
+repassa esse evento para a controladora,
+
+148
+00:05:18,194 --> 00:05:23,394
+transmitindo o CPF a ser consultado,
+
+149
+00:05:20,894 --> 00:05:25,194
+e a controladora ela apresenta os dados
+
+150
+00:05:23,394 --> 00:05:26,794
+do cliente.
+
+151
+00:05:25,194 --> 00:05:28,494
+Mas
+
+152
+00:05:26,794 --> 00:05:30,894
+de onde os dados do cliente foram
+
+153
+00:05:28,494 --> 00:05:35,394
+retirados? Deveria ter sido feita
+
+154
+00:05:30,894 --> 00:05:38,494
+consulta a uma classe hã pessoa física,
+
+155
+00:05:35,394 --> 00:05:40,894
+a uma lifeline da classe pessoa física.
+
+156
+00:05:38,494 --> 00:05:42,894
+Mas como pessoa física é uma classe de
+
+157
+00:05:40,894 --> 00:05:44,994
+entidade, ela não se encontra aqui.
+
+158
+00:05:42,894 --> 00:05:47,594
+Então o processo para recuperar esses
+
+159
+00:05:44,994 --> 00:05:49,294
+dados, ele está escondido.
+
+160
+00:05:47,594 --> 00:05:51,794
+Ele não é demonstrado, porque isto é um
+
+161
+00:05:49,294 --> 00:05:54,494
+modelo preliminar produzido durante a
+
+162
+00:05:51,794 --> 00:05:57,394
+fase de engenharia de requisitos.
+
+163
+00:05:54,494 --> 00:06:00,294
+Em seguida, após receber os dados do
+
+164
+00:05:57,394 --> 00:06:03,294
+cliente, o funcionário, ele pode, se
+
+165
+00:06:00,294 --> 00:06:05,595
+achar necessário, gerenciar o cadastro
+
+166
+00:06:03,294 --> 00:06:07,895
+de clientes.
+
+167
+00:06:05,595 --> 00:06:10,195
+E são C porque
+
+168
+00:06:07,895 --> 00:06:12,095
+hã o cadastro do cliente pode estar
+
+169
+00:06:10,195 --> 00:06:14,195
+desatualizado ou o cliente não ter
+
+170
+00:06:12,095 --> 00:06:16,595
+cadastro no banco.
+
+171
+00:06:14,195 --> 00:06:19,295
+Então, essa situação de C,
+
+172
+00:06:16,595 --> 00:06:21,995
+essa situação opcional, é representado
+
+173
+00:06:19,295 --> 00:06:23,895
+por um fragmento combinado do tipo opt.
+
+174
+00:06:21,995 --> 00:06:25,495
+Lembrando que fragmentos combinados,
+
+175
+00:06:23,895 --> 00:06:26,595
+como já foi ensinado em aulas
+
+176
+00:06:25,495 --> 00:06:29,695
+anteriores,
+
+177
+00:06:26,595 --> 00:06:33,895
+representam uma modelagem semi
+
+178
+00:06:29,695 --> 00:06:36,495
+independente de situações hã como teste
+
+179
+00:06:33,895 --> 00:06:38,295
+sem então, teste simples, como no caso
+
+180
+00:06:36,495 --> 00:06:41,895
+do fragmento combinado do tipo opt,
+
+181
+00:06:38,295 --> 00:06:44,495
+laços, hã operações atômicas, tratamento
+
+182
+00:06:41,895 --> 00:06:46,595
+de sessões, paralelismo, esse tipo de
+
+183
+00:06:44,495 --> 00:06:49,495
+coisa. No caso então, esse opt
+
+184
+00:06:46,595 --> 00:06:52,795
+representa uma situação possível,
+
+185
+00:06:49,495 --> 00:06:56,795
+mas não obrigatória, de ter que hã
+
+186
+00:06:52,795 --> 00:06:56,795
+atualizar o cadastro de clientes.
+
+187
+00:06:56,895 --> 00:07:00,795
+O fragmento combinado do tipo opt, como
+
+188
+00:06:59,095 --> 00:07:03,295
+já foi ensinado, muitas vezes
+
+189
+00:07:00,795 --> 00:07:05,895
+corresponde a uma associação do tipo
+
+190
+00:07:03,295 --> 00:07:07,895
+extend no modelo de caso de uso.
+
+191
+00:07:05,895 --> 00:07:09,795
+Bom, se for necessário,
+
+192
+00:07:07,895 --> 00:07:11,895
+então se faz referência ao processo
+
+193
+00:07:09,795 --> 00:07:13,995
+gerenciar clientes. Isto aqui, como
+
+194
+00:07:11,895 --> 00:07:16,495
+também já foi ensinado anteriormente,
+
+195
+00:07:13,995 --> 00:07:18,295
+representa um uso de interação ou
+
+196
+00:07:16,495 --> 00:07:20,395
+ocorrência de interação dependendo da
+
+197
+00:07:18,295 --> 00:07:22,595
+versão da UML.
+
+198
+00:07:20,395 --> 00:07:25,095
+Quer dizer que eu devo procurar por um
+
+199
+00:07:22,595 --> 00:07:28,395
+diagrama de mesmo nome que contém os
+
+200
+00:07:25,095 --> 00:07:31,195
+passos hã sobre como gerenciar o
+
+201
+00:07:28,395 --> 00:07:33,695
+cadastro dos clientes.
+
+202
+00:07:31,195 --> 00:07:36,195
+Então o uso de hã
+
+203
+00:07:33,695 --> 00:07:39,795
+referências a diagramas de sequência já
+
+204
+00:07:36,195 --> 00:07:41,095
+modelados torna a modelagem mais simples
+
+205
+00:07:39,795 --> 00:07:43,495
+e mais rápida
+
+206
+00:07:41,095 --> 00:07:45,495
+e também facilita a manutenção.
+
+207
+00:07:43,495 --> 00:07:48,395
+Bom, depois de verificar se é necessário
+
+208
+00:07:45,495 --> 00:07:49,895
+ou não cadastrar o cliente ou alterar o
+
+209
+00:07:48,395 --> 00:07:52,595
+seu cadastro,
+
+210
+00:07:49,895 --> 00:07:54,895
+o cliente ele escolhe a senha da conta,
+
+211
+00:07:52,595 --> 00:07:56,295
+o funcionário solicita a abertura da
+
+212
+00:07:54,895 --> 00:07:58,095
+conta à visão,
+
+213
+00:07:56,295 --> 00:07:59,395
+a visão solicita e avisa com a
+
+214
+00:07:58,095 --> 00:08:01,295
+controladora que foi feito uma
+
+215
+00:07:59,395 --> 00:08:03,695
+solicitação de abertura de conta e a
+
+216
+00:08:01,295 --> 00:08:05,695
+controladora ela solicita que a visão
+
+217
+00:08:03,695 --> 00:08:08,697
+emita o cartão da conta.
+
+218
+00:08:05,695 --> 00:08:10,497
+Mas todo o processo para abrir a conta
+
+219
+00:08:08,697 --> 00:08:12,097
+está escondido.
+
+220
+00:08:10,497 --> 00:08:13,697
+Porque, como eu já falei antes, isso é
+
+221
+00:08:12,097 --> 00:08:15,897
+um modelo preliminar,
+
+222
+00:08:13,697 --> 00:08:18,597
+e o processo de abertura de conta já faz
+
+223
+00:08:15,897 --> 00:08:21,497
+parte da solução.
+
+224
+00:08:18,597 --> 00:08:24,097
+Depois da conta ser aberta, o cliente
+
+225
+00:08:21,497 --> 00:08:26,297
+ele fornece o valor para depósito
+
+226
+00:08:24,097 --> 00:08:28,097
+e o funcionário informa o valor da
+
+227
+00:08:26,297 --> 00:08:30,097
+para depósito fazendo referência ao
+
+228
+00:08:28,097 --> 00:08:31,697
+processo de realizar depósito, que é um
+
+229
+00:08:30,097 --> 00:08:33,697
+outro processo que está modelado em um
+
+230
+00:08:31,697 --> 00:08:36,297
+outro diagrama de sequência e que só é
+
+231
+00:08:33,697 --> 00:08:37,897
+referenciado nesse diagrama.
+
+232
+00:08:36,297 --> 00:08:39,597
+Então isso aqui é um exemplo de modelo
+
+233
+00:08:37,897 --> 00:08:42,097
+preliminar do diagrama de sequência
+
+234
+00:08:39,597 --> 00:08:44,697
+produzido durante a fase de engenharia
+
+235
+00:08:42,097 --> 00:08:46,197
+de requisitos. Alguns autores defendem
+
+236
+00:08:44,697 --> 00:08:48,597
+que isso pode ser útil em algumas
+
+237
+00:08:46,197 --> 00:08:50,097
+situações. Eu pessoalmente defendo que o
+
+238
+00:08:48,597 --> 00:08:52,297
+diagrama de sequência
+
+239
+00:08:50,097 --> 00:08:53,997
+deve ser produzido durante a fase de
+
+240
+00:08:52,297 --> 00:08:56,797
+projeto.
+
+241
+00:08:53,997 --> 00:08:58,997
+Por quê? Como já foi falado antes,
+
+242
+00:08:56,797 --> 00:09:01,897
+ele apresenta muitas vantagens para o
+
+243
+00:08:58,997 --> 00:09:03,897
+projeto, uma vez que detalha as
+
+244
+00:09:01,897 --> 00:09:06,697
+mensagens que serão disparadas em um
+
+245
+00:09:03,897 --> 00:09:09,197
+determinado processo e identifica quais
+
+246
+00:09:06,697 --> 00:09:10,997
+os métodos vão ser disparados durante
+
+247
+00:09:09,197 --> 00:09:12,097
+essas mensagens. Esses métodos eles
+
+248
+00:09:10,997 --> 00:09:14,197
+permitem
+
+249
+00:09:12,097 --> 00:09:16,397
+transformar o modelo conceitual, que é
+
+250
+00:09:14,197 --> 00:09:17,497
+um diagrama de classes produzido na
+
+251
+00:09:16,397 --> 00:09:18,697
+durante a fase de engenharia de
+
+252
+00:09:17,497 --> 00:09:20,697
+requisitos,
+
+253
+00:09:18,697 --> 00:09:23,997
+hã sem detalhar
+
+254
+00:09:20,697 --> 00:09:27,297
+hã detalhes da solução, como os métodos,
+
+255
+00:09:23,997 --> 00:09:28,897
+e transformar esse modelo conceitual em
+
+256
+00:09:27,297 --> 00:09:31,197
+um modelo de domínio que é produzido
+
+257
+00:09:28,897 --> 00:09:32,897
+durante a fase de projeto.
+
+258
+00:09:31,197 --> 00:09:34,997
+No modelo de domínio eu tenho detalhes
+
+259
+00:09:32,897 --> 00:09:36,897
+de solução, como
+
+260
+00:09:34,997 --> 00:09:38,997
+os ditos métodos.
+
+261
+00:09:36,897 --> 00:09:38,997
+Bom,
+
+262
+00:09:39,097 --> 00:09:42,897
+aqui eu tenho o diagrama de sequência do
+
+263
+00:09:41,297 --> 00:09:44,497
+processo de abertura de
+
+264
+00:09:42,897 --> 00:09:46,697
+abertura de conta comum,
+
+265
+00:09:44,497 --> 00:09:49,497
+só que dessa vez representado o modelo
+
+266
+00:09:46,697 --> 00:09:52,797
+detalhado. É o mesmo processo, só que
+
+267
+00:09:49,497 --> 00:09:55,397
+dessa vez eu estou identificando classes
+
+268
+00:09:52,797 --> 00:09:58,197
+de entidades
+
+269
+00:09:55,397 --> 00:09:59,497
+e também os métodos disparados nessa
+
+270
+00:09:58,197 --> 00:10:01,397
+nessas
+
+271
+00:09:59,497 --> 00:10:03,097
+hã instâncias dessas classes de
+
+272
+00:10:01,397 --> 00:10:04,897
+entidades.
+
+273
+00:10:03,097 --> 00:10:06,897
+Hã
+
+274
+00:10:04,897 --> 00:10:09,297
+então isso só pode ser produzido durante
+
+275
+00:10:06,897 --> 00:10:12,098
+a fase de projeto e como eu falei,
+
+276
+00:10:09,297 --> 00:10:13,598
+à medida em que vou, hã, modelando o
+
+277
+00:10:12,098 --> 00:10:15,398
+diagrama de sequência, eu consigo
+
+278
+00:10:13,598 --> 00:10:17,298
+identificar quais os métodos necessários
+
+279
+00:10:15,398 --> 00:10:18,798
+a cada processo e com isso eu vou
+
+280
+00:10:17,298 --> 00:10:22,298
+enriquecendo o meu modelo conceitual e
+
+281
+00:10:18,798 --> 00:10:22,298
+transformando ele no modelo de domínio.
+
+282
+00:10:23,098 --> 00:10:27,498
+É claro que não basta só isso, eu tenho
+
+283
+00:10:24,998 --> 00:10:29,998
+que examinar o modelo de domínio e e
+
+284
+00:10:27,498 --> 00:10:32,298
+possivelmente acrescentar mais detalhes,
+
+285
+00:10:29,998 --> 00:10:34,898
+hã, referentes à solução.
+
+286
+00:10:32,298 --> 00:10:37,298
+Bom, mas aqui se acrescentou ao diagrama
+
+287
+00:10:34,898 --> 00:10:40,298
+de sequência abrir conta comum,
+
+288
+00:10:37,298 --> 00:10:42,298
+hã, uma, hã, lifeline da classe pessoa
+
+289
+00:10:40,298 --> 00:10:44,098
+física chamada
+
+290
+00:10:42,298 --> 00:10:47,898
+e uma lifeline da classe conta comum
+
+291
+00:10:44,098 --> 00:10:50,298
+chamada comum. Essas lifelines
+
+292
+00:10:47,898 --> 00:10:52,598
+elas se referem à classe de entidade.
+
+293
+00:10:50,298 --> 00:10:53,798
+Nesse momento não se aplicou o
+
+294
+00:10:52,598 --> 00:10:55,398
+estereótipo
+
+295
+00:10:53,798 --> 00:10:56,798
+a nenhuma delas
+
+296
+00:10:55,398 --> 00:11:00,098
+porque,
+
+297
+00:10:56,798 --> 00:11:01,198
+hã, eu quero manter a padronização com
+
+298
+00:11:00,098 --> 00:11:02,698
+os primeiros exemplos que foram
+
+299
+00:11:01,198 --> 00:11:04,698
+apresentados. Nos primeiros exemplos
+
+300
+00:11:02,698 --> 00:11:06,398
+ainda não se utilizava
+
+301
+00:11:04,698 --> 00:11:07,998
+os estereótipos
+
+302
+00:11:06,398 --> 00:11:09,798
+hã, nas classes de entidade. Nos
+
+303
+00:11:07,998 --> 00:11:11,698
+exemplos seguintes nós vamos aplicar os
+
+304
+00:11:09,798 --> 00:11:13,398
+estereótipos
+
+305
+00:11:11,698 --> 00:11:15,498
+Então,
+
+306
+00:11:13,398 --> 00:11:17,498
+após receber o CPF a consultar a
+
+307
+00:11:15,498 --> 00:11:19,998
+controladora solicita
+
+308
+00:11:17,498 --> 00:11:21,998
+que a lifeline
+
+309
+00:11:19,998 --> 00:11:24,198
+da classe de entidade pessoa física
+
+310
+00:11:21,998 --> 00:11:27,098
+dispare o método consultar CPF passando
+
+311
+00:11:24,198 --> 00:11:29,598
+como parâmetro o CPF,
+
+312
+00:11:27,098 --> 00:11:31,098
+representado por este long aqui. O texto
+
+313
+00:11:29,598 --> 00:11:34,798
+consultar cliente dois pontos era
+
+314
+00:11:31,098 --> 00:11:35,898
+meramente explicativo e opcional.
+
+315
+00:11:34,798 --> 00:11:37,998
+Hã,
+
+316
+00:11:35,898 --> 00:11:39,398
+depois disso,
+
+317
+00:11:37,998 --> 00:11:42,198
+depois de executar o método consultar
+
+318
+00:11:39,398 --> 00:11:46,498
+CPF, hã,
+
+319
+00:11:42,198 --> 00:11:48,698
+o objeto ele retorna os dados do cliente
+
+320
+00:11:46,498 --> 00:11:50,798
+do tipo string. Aqui vale a pena um
+
+321
+00:11:48,698 --> 00:11:52,398
+comentário que já havia sido feito nas
+
+322
+00:11:50,798 --> 00:11:53,798
+aulas anteriores.
+
+323
+00:11:52,398 --> 00:11:55,198
+No UML,
+
+324
+00:11:53,798 --> 00:11:56,798
+e principalmente no diagrama de
+
+325
+00:11:55,198 --> 00:11:58,998
+sequência,
+
+326
+00:11:56,798 --> 00:12:02,398
+não se costumam representar métodos do
+
+327
+00:11:58,998 --> 00:12:04,098
+tipo get e set, exceto em determinadas
+
+328
+00:12:02,398 --> 00:12:06,298
+situações. Por quê?
+
+329
+00:12:04,098 --> 00:12:08,798
+Porque os métodos get e set, eles podem
+
+330
+00:12:06,298 --> 00:12:11,698
+ser em grande quantidade,
+
+331
+00:12:08,798 --> 00:12:13,999
+vai deixar as classes muito grandes
+
+332
+00:12:11,698 --> 00:12:16,099
+e eles não acrescentam uma informação
+
+333
+00:12:13,999 --> 00:12:19,199
+importante.
+
+334
+00:12:16,099 --> 00:12:20,999
+Gets e sets são quase que óbvios. Então,
+
+335
+00:12:19,199 --> 00:12:22,499
+eles não precisam ser declarados no
+
+336
+00:12:20,999 --> 00:12:23,599
+diagrama de classes.
+
+337
+00:12:22,499 --> 00:12:25,399
+E eles também não costumam ser
+
+338
+00:12:23,599 --> 00:12:27,999
+representados no diagrama de sequência,
+
+339
+00:12:25,399 --> 00:12:30,099
+exceto em determinadas situações.
+
+340
+00:12:27,999 --> 00:12:31,899
+Situações que
+
+341
+00:12:30,099 --> 00:12:32,899
+são relativamente simples.
+
+342
+00:12:31,899 --> 00:12:35,999
+Agora,
+
+343
+00:12:32,899 --> 00:12:37,799
+hã eu preciso, nessa situação, retornar
+
+344
+00:12:35,999 --> 00:12:39,899
+várias informações sobre a pessoa
+
+345
+00:12:37,799 --> 00:12:42,499
+física. Não vale a pena num diagrama de
+
+346
+00:12:39,899 --> 00:12:44,499
+sequência pegar e criar um get para o
+
+347
+00:12:42,499 --> 00:12:46,699
+nome, um get para o endereço, um get
+
+348
+00:12:44,499 --> 00:12:47,899
+para cada um dos atributos da classe
+
+349
+00:12:46,699 --> 00:12:49,299
+pessoa física. Isso vai deixar o
+
+350
+00:12:47,899 --> 00:12:51,699
+diagrama de sequência muito extenso e
+
+351
+00:12:49,299 --> 00:12:53,499
+não vai acrescentar grande informação.
+
+352
+00:12:51,699 --> 00:12:55,299
+Então, se costuma utilizar um método
+
+353
+00:12:53,499 --> 00:12:57,299
+mais genérico. No caso eu chamei aqui um
+
+354
+00:12:55,299 --> 00:12:58,699
+método consultar CPF
+
+355
+00:12:57,299 --> 00:13:00,499
+e ele já
+
+356
+00:12:58,699 --> 00:13:02,499
+representa todos os possíveis gets
+
+357
+00:13:00,499 --> 00:13:04,499
+necessários aqui. Retorna os dados do
+
+358
+00:13:02,499 --> 00:13:05,499
+cliente.
+
+359
+00:13:04,499 --> 00:13:07,699
+Bom,
+
+360
+00:13:05,499 --> 00:13:09,899
+hã agora vocês vão notar também que o
+
+361
+00:13:07,699 --> 00:13:11,699
+meu fragmento combinado tipo opt, ele
+
+362
+00:13:09,899 --> 00:13:13,599
+abrange também as linhas de vida da
+
+363
+00:13:11,699 --> 00:13:16,099
+classe pessoa física um,
+
+364
+00:13:13,599 --> 00:13:17,399
+aliás, da classe pessoa física da a
+
+365
+00:13:16,099 --> 00:13:19,299
+lifeline pessoa física um da classe
+
+366
+00:13:17,399 --> 00:13:21,299
+pessoa física, uma vez que ela está
+
+367
+00:13:19,299 --> 00:13:23,499
+envolvida diretamente no processo de
+
+368
+00:13:21,299 --> 00:13:24,599
+gerenciar clientes.
+
+369
+00:13:23,499 --> 00:13:25,999
+Hã
+
+370
+00:13:24,599 --> 00:13:27,699
+depois que é feita a solicitação de
+
+371
+00:13:25,999 --> 00:13:31,299
+abertura de conta,
+
+372
+00:13:27,699 --> 00:13:32,899
+a controladora ela dispara um método que
+
+373
+00:13:31,299 --> 00:13:35,899
+eu chamei aqui de abrir conta, que
+
+374
+00:13:32,899 --> 00:13:38,299
+recebe como parâmetro a senha do objeto
+
+375
+00:13:35,899 --> 00:13:40,999
+a ser hã criado.
+
+376
+00:13:38,299 --> 00:13:42,499
+Então, vocês notem que o objeto comum da
+
+377
+00:13:40,999 --> 00:13:44,699
+classe conta comum
+
+378
+00:13:42,499 --> 00:13:46,599
+passa a existir somente nesse momento,
+
+379
+00:13:44,699 --> 00:13:48,699
+somente nessa altura do diagrama. Isso
+
+380
+00:13:46,599 --> 00:13:51,499
+significa que ele foi instanciado, que
+
+381
+00:13:48,699 --> 00:13:53,699
+ele foi criado nesse momento.
+
+382
+00:13:51,499 --> 00:13:54,999
+Então, isto aqui caracteriza um método
+
+383
+00:13:53,699 --> 00:13:56,499
+construtor.
+
+384
+00:13:54,999 --> 00:13:58,299
+Alguém pode dizer assim, não, espera aí,
+
+385
+00:13:56,499 --> 00:14:00,899
+em Java o método construtor tem que ter
+
+386
+00:13:58,299 --> 00:14:02,499
+o mesmo nome da classe. Sim, mas hã
+
+387
+00:14:00,899 --> 00:14:04,799
+métodos construtores variam muito de
+
+388
+00:14:02,499 --> 00:14:07,399
+linguagem para linguagem. Então, nós
+
+389
+00:14:04,799 --> 00:14:09,799
+criamos o método abrir conta, ele é um
+
+390
+00:14:07,399 --> 00:14:11,999
+método que vai abrir uma conta e nesse
+
+391
+00:14:09,799 --> 00:14:14,599
+processo vai instanciar um objeto da
+
+392
+00:14:11,999 --> 00:14:16,401
+classe comum.
+
+393
+00:14:14,599 --> 00:14:17,701
+Então, na hora de implementação,
+
+394
+00:14:16,401 --> 00:14:19,801
+dependendo da linguagem, algumas
+
+395
+00:14:17,701 --> 00:14:21,101
+pequenas adaptações precisariam ser
+
+396
+00:14:19,801 --> 00:14:22,101
+feitas.
+
+397
+00:14:21,101 --> 00:14:24,001
+Mas qualquer forma, isso aqui é um
+
+398
+00:14:22,101 --> 00:14:26,801
+método construtor que instancia um
+
+399
+00:14:24,001 --> 00:14:28,701
+objeto da classe comum um.
+
+400
+00:14:26,801 --> 00:14:30,301
+Aliás, instancia um objeto comum da
+
+401
+00:14:28,701 --> 00:14:33,001
+classe conta comum.
+
+402
+00:14:30,301 --> 00:14:35,501
+Então, a a instanciação desse desse
+
+403
+00:14:33,001 --> 00:14:37,101
+objeto retorna o número da conta do tipo
+
+404
+00:14:35,501 --> 00:14:39,101
+long.
+
+405
+00:14:37,101 --> 00:14:41,201
+Ali a controladora, ela solicita a
+
+406
+00:14:39,101 --> 00:14:42,801
+emissão do cartão da conta
+
+407
+00:14:41,201 --> 00:14:44,201
+e o cliente ele vai fornecer um valor
+
+408
+00:14:42,801 --> 00:14:46,901
+para depósito
+
+409
+00:14:44,201 --> 00:14:49,601
+que vai ser informado pelo funcionário e
+
+410
+00:14:46,901 --> 00:14:51,301
+vai invocar o processo de realizar
+
+411
+00:14:49,601 --> 00:14:53,701
+depósito por meio de um uso de
+
+412
+00:14:51,301 --> 00:14:53,701
+interação.
+
+413
+00:14:53,801 --> 00:14:58,301
+Então, este aqui é o processo de
+
+414
+00:14:56,001 --> 00:15:02,001
+abertura de conta comum completo.
+
+415
+00:14:58,301 --> 00:15:03,401
+Modelo detalhado produzido durante a
+
+416
+00:15:02,001 --> 00:15:05,501
+a fase de projeto.
+
+417
+00:15:03,401 --> 00:15:08,001
+Aqui então envolvendo classe de
+
+418
+00:15:05,501 --> 00:15:08,001
+entidade.
+
+419
+00:15:08,501 --> 00:15:16,401
+Inclusive em eh ilustrando um exemplo de
+
+420
+00:15:13,001 --> 00:15:19,901
+instanciação de criação de uma
+
+421
+00:15:16,401 --> 00:15:19,901
+do objeto da classe conta comum.
+
+422
+00:15:20,201 --> 00:15:24,101
+Bom, aqui nós temos um outro exemplo que
+
+423
+00:15:22,601 --> 00:15:27,401
+é o diagrama de sequência referente ao
+
+424
+00:15:24,101 --> 00:15:28,501
+processo de realizar depósito.
+
+425
+00:15:27,401 --> 00:15:31,401
+Então,
+
+426
+00:15:28,501 --> 00:15:33,101
+eu tenho novamente uma instância
+
+427
+00:15:31,401 --> 00:15:35,401
+da
+
+428
+00:15:33,101 --> 00:15:36,901
+do ator cliente, uma instância do ator
+
+429
+00:15:35,401 --> 00:15:40,201
+funcionário,
+
+430
+00:15:36,901 --> 00:15:42,101
+uma instância, o lifeline da classe
+
+431
+00:15:40,201 --> 00:15:44,701
+divisão realizar depósito,
+
+432
+00:15:42,101 --> 00:15:46,901
+uma instância da lifeline referente à
+
+433
+00:15:44,701 --> 00:15:49,901
+classe controle realizar depósito
+
+434
+00:15:46,901 --> 00:15:52,601
+e eu tenho uma lifeline da classe de
+
+435
+00:15:49,901 --> 00:15:54,201
+entidade conta comum. Eu sei que conta
+
+436
+00:15:52,601 --> 00:15:56,701
+comum é uma classe de entidade porque eu
+
+437
+00:15:54,201 --> 00:15:58,901
+apliquei o estereótipo entity nesta
+
+438
+00:15:56,701 --> 00:16:00,601
+lifeline. O estereótipo entity é um
+
+439
+00:15:58,901 --> 00:16:02,001
+estereótipo gráfico que modifica o
+
+440
+00:16:00,601 --> 00:16:05,501
+desenho padrão
+
+441
+00:16:02,001 --> 00:16:07,101
+do deste componente. Então, ao invés de,
+
+442
+00:16:05,501 --> 00:16:09,501
+como no exemplo anterior, ele ser
+
+443
+00:16:07,101 --> 00:16:11,801
+representado como um retângulo,
+
+444
+00:16:09,501 --> 00:16:13,301
+ele passa a ser representado como esse
+
+445
+00:16:11,801 --> 00:16:14,401
+símbolo, esse círculo com um traço
+
+446
+00:16:13,301 --> 00:16:16,401
+embaixo.
+
+447
+00:16:14,401 --> 00:16:20,702
+Este é o símbolo de
+
+448
+00:16:16,401 --> 00:16:24,102
+passes ou objetos de classe de entidade.
+
+449
+00:16:20,702 --> 00:16:26,002
+Então, eu tenho aqui uma lifeline da
+
+450
+00:16:24,102 --> 00:16:28,802
+classe conta comum.
+
+451
+00:16:26,002 --> 00:16:30,502
+Um objeto de uma classe de entidade.
+
+452
+00:16:28,802 --> 00:16:32,302
+Como já foi falado antes, um objeto de
+
+453
+00:16:30,502 --> 00:16:34,802
+uma classe de entidade,
+
+454
+00:16:32,302 --> 00:16:37,102
+aliás, uma classe de entidade que refere
+
+455
+00:16:34,802 --> 00:16:38,802
+ao domínio do problema, contém a lógica
+
+456
+00:16:37,102 --> 00:16:42,102
+do negócio,
+
+457
+00:16:38,802 --> 00:16:45,102
+eh e vai conter muitos objetos e eles
+
+458
+00:16:42,102 --> 00:16:46,902
+provavelmente deverão ser persistidos.
+
+459
+00:16:45,102 --> 00:16:49,902
+Então,
+
+460
+00:16:46,902 --> 00:16:52,702
+durante esse processo, o cliente, ele
+
+461
+00:16:49,902 --> 00:16:54,602
+solicita eh e informa o número da conta
+
+462
+00:16:52,702 --> 00:16:55,402
+ao funcionário.
+
+463
+00:16:54,602 --> 00:16:57,502
+Eh,
+
+464
+00:16:55,402 --> 00:16:59,302
+o funcionário, ele consulta a conta para
+
+465
+00:16:57,502 --> 00:17:00,402
+ver se ela existe. Ele faz isso por meio
+
+466
+00:16:59,302 --> 00:17:02,402
+da visão.
+
+467
+00:17:00,402 --> 00:17:04,302
+A visão repassa o evento pro para a
+
+468
+00:17:02,402 --> 00:17:06,102
+controladora.
+
+469
+00:17:04,302 --> 00:17:08,702
+A controladora então solicita o disparo
+
+470
+00:17:06,102 --> 00:17:10,602
+do método consultar conta em um objeto
+
+471
+00:17:08,702 --> 00:17:13,202
+da classe conta comum, passando como
+
+472
+00:17:10,602 --> 00:17:15,602
+parâmetro o número da conta.
+
+473
+00:17:13,202 --> 00:17:17,902
+Eh, esse método retorna verdadeiro,
+
+474
+00:17:15,602 --> 00:17:20,302
+significa que
+
+475
+00:17:17,902 --> 00:17:23,202
+a conta existe. Então a controladora
+
+476
+00:17:20,302 --> 00:17:25,402
+avisa ao funcionário por meio da visão
+
+477
+00:17:23,202 --> 00:17:27,402
+que a conta é válida.
+
+478
+00:17:25,402 --> 00:17:29,702
+Então o cliente é autorizado a fornecer
+
+479
+00:17:27,402 --> 00:17:32,302
+o valor a depositar. O funcionário
+
+480
+00:17:29,702 --> 00:17:34,302
+repassa o valor que deve ser depositado
+
+481
+00:17:32,302 --> 00:17:36,602
+na visão.
+
+482
+00:17:34,302 --> 00:17:37,902
+A visão repassa o valor a depositar para
+
+483
+00:17:36,602 --> 00:17:39,702
+a controladora
+
+484
+00:17:37,902 --> 00:17:41,502
+e a controladora solicita o disparo do
+
+485
+00:17:39,702 --> 00:17:44,202
+método depositar valor, passando como
+
+486
+00:17:41,502 --> 00:17:45,802
+parâmetro um long double, contendo o
+
+487
+00:17:44,202 --> 00:17:48,002
+número da conta e o valor a ser
+
+488
+00:17:45,802 --> 00:17:49,902
+depositado.
+
+489
+00:17:48,002 --> 00:17:51,902
+O método retorna verdadeiro,
+
+490
+00:17:49,902 --> 00:17:53,302
+significa que o depósito foi realizado
+
+491
+00:17:51,902 --> 00:17:56,102
+com sucesso
+
+492
+00:17:53,302 --> 00:17:57,802
+e a controladora avisa ao funcionário
+
+493
+00:17:56,102 --> 00:17:59,302
+por meio da visão que o depósito foi
+
+494
+00:17:57,802 --> 00:18:02,002
+concluído.
+
+495
+00:17:59,302 --> 00:18:04,202
+Em seguida, faz-se referência ao
+
+496
+00:18:02,002 --> 00:18:06,602
+processo de registrar movimento, uma vez
+
+497
+00:18:04,202 --> 00:18:09,402
+que é necessário registrar a operação de
+
+498
+00:18:06,602 --> 00:18:11,502
+depósito naquela conta. Isso está
+
+499
+00:18:09,402 --> 00:18:15,602
+definido num outro diagrama, então eu só
+
+500
+00:18:11,502 --> 00:18:17,702
+faço referência a esse processo. Eu
+
+501
+00:18:15,602 --> 00:18:21,303
+eu não preciso detalhar ele novamente,
+
+502
+00:18:17,702 --> 00:18:23,703
+eu simplesmente eh ah, insiro
+
+503
+00:18:21,303 --> 00:18:25,703
+essa
+
+504
+00:18:23,703 --> 00:18:27,003
+essa referência sobre de vida dos
+
+505
+00:18:25,703 --> 00:18:30,103
+objetos envolvidos.
+
+506
+00:18:27,003 --> 00:18:31,603
+Então, isto aqui, nesta situação,
+
+507
+00:18:30,103 --> 00:18:34,403
+eh, quando não existe uma condição a ser
+
+508
+00:18:31,603 --> 00:18:38,503
+atendida, corresponde a uma associação
+
+509
+00:18:34,403 --> 00:18:38,503
+de inclusão no modelo de caso de uso.
+
+510
+00:18:38,803 --> 00:18:43,703
+Aqui nós temos um outro diagrama de
+
+511
+00:18:41,103 --> 00:18:45,903
+sequência correspondente ao processo de
+
+512
+00:18:43,703 --> 00:18:47,503
+emitir extrato.
+
+513
+00:18:45,903 --> 00:18:50,103
+Então, no processo de emitir extrato, eu
+
+514
+00:18:47,503 --> 00:18:51,903
+tenho uma instância
+
+515
+00:18:50,103 --> 00:18:55,003
+da do ator cliente,
+
+516
+00:18:51,903 --> 00:18:56,603
+uma lifeline referente à classe visão
+
+517
+00:18:55,003 --> 00:18:59,503
+emitir extrato,
+
+518
+00:18:56,603 --> 00:19:02,103
+uma lifeline referente à classe de
+
+519
+00:18:59,503 --> 00:19:03,703
+controle de de de
+
+520
+00:19:02,103 --> 00:19:06,303
+de emitir extrato
+
+521
+00:19:03,703 --> 00:19:09,703
+e duas lifelines de classe entidade,
+
+522
+00:19:06,303 --> 00:19:09,703
+conta comum e movimento.
+
+523
+00:19:10,103 --> 00:19:15,803
+Todas essas classes já foram explicadas
+
+524
+00:19:12,403 --> 00:19:17,303
+nas aulas sobre o diagrama de classe.
+
+525
+00:19:15,803 --> 00:19:19,303
+Então, o processo inicia com o cliente
+
+526
+00:19:17,303 --> 00:19:21,303
+informando o número da conta.
+
+527
+00:19:19,303 --> 00:19:23,003
+O número da conta é passado pela visão
+
+528
+00:19:21,303 --> 00:19:25,703
+para a controladora. A controladora, em
+
+529
+00:19:23,003 --> 00:19:27,403
+resposta, consulta a conta.
+
+530
+00:19:25,703 --> 00:19:29,803
+Ah, o método retorna verdadeiro, quer
+
+531
+00:19:27,403 --> 00:19:32,003
+dizer que a conta existe.
+
+532
+00:19:29,803 --> 00:19:34,003
+A controladora então solicita a senha. O
+
+533
+00:19:32,003 --> 00:19:35,303
+o cliente informa a senha.
+
+534
+00:19:34,003 --> 00:19:36,703
+A senha informada é passada para a
+
+535
+00:19:35,303 --> 00:19:38,603
+controladora.
+
+536
+00:19:36,703 --> 00:19:41,003
+A controladora solicita a valida do a
+
+537
+00:19:38,603 --> 00:19:42,903
+validação da senha para a lifeline da
+
+538
+00:19:41,003 --> 00:19:44,603
+classe conta comum.
+
+539
+00:19:42,903 --> 00:19:46,803
+Ah,
+
+540
+00:19:44,603 --> 00:19:48,103
+o método retorna o método retorna o
+
+541
+00:19:46,803 --> 00:19:49,203
+valor verdadeiro, quer dizer que a senha
+
+542
+00:19:48,103 --> 00:19:52,603
+está valendo.
+
+543
+00:19:49,203 --> 00:19:54,603
+Ela é ela é válida.
+
+544
+00:19:52,603 --> 00:19:55,803
+A controladora informa que a senha é
+
+545
+00:19:54,603 --> 00:19:57,703
+válida.
+
+546
+00:19:55,803 --> 00:20:00,403
+Então, o cliente informa o período
+
+547
+00:19:57,703 --> 00:20:01,703
+inicial e final do extrato.
+
+548
+00:20:00,403 --> 00:20:03,503
+Ah,
+
+549
+00:20:01,703 --> 00:20:05,003
+os períodos informados são repassados
+
+550
+00:20:03,503 --> 00:20:07,103
+para a controladora.
+
+551
+00:20:05,003 --> 00:20:09,003
+A controladora então solicita a execução
+
+552
+00:20:07,103 --> 00:20:11,403
+do método emitir extrato, passando como
+
+553
+00:20:09,003 --> 00:20:12,103
+parâmetro dois tipos,
+
+554
+00:20:11,403 --> 00:20:14,103
+ah,
+
+555
+00:20:12,103 --> 00:20:15,703
+date.
+
+556
+00:20:14,103 --> 00:20:17,103
+Então,
+
+557
+00:20:15,703 --> 00:20:18,203
+ah,
+
+558
+00:20:17,103 --> 00:20:20,503
+a
+
+559
+00:20:18,203 --> 00:20:23,303
+a lifeline da classe conta comum,
+
+560
+00:20:20,503 --> 00:20:25,705
+ela dispara o método consultar movimento
+
+561
+00:20:23,303 --> 00:20:27,405
+em objetos da classe movimento.
+
+562
+00:20:25,705 --> 00:20:29,505
+Eles vão retornar
+
+563
+00:20:27,405 --> 00:20:31,505
+hã os valores referentes ao movimento
+
+564
+00:20:29,505 --> 00:20:33,305
+dentro daquele período.
+
+565
+00:20:31,505 --> 00:20:35,705
+Notem que nós temos aqui um fragmento
+
+566
+00:20:33,305 --> 00:20:37,705
+combinado do tipo loop
+
+567
+00:20:35,705 --> 00:20:40,205
+acompanhado pela condição de guarda para
+
+568
+00:20:37,705 --> 00:20:42,905
+cada movimento do período.
+
+569
+00:20:40,205 --> 00:20:45,805
+Isso significa que enquanto houverem
+
+570
+00:20:42,905 --> 00:20:48,005
+movimentos dentro do período informado,
+
+571
+00:20:45,805 --> 00:20:49,505
+vai se disparar esse método em objetos
+
+572
+00:20:48,005 --> 00:20:50,905
+da classe movimento.
+
+573
+00:20:49,505 --> 00:20:54,405
+Então aqui eu estou representando um
+
+574
+00:20:50,905 --> 00:20:56,705
+laço por meio de um fragmento combinado.
+
+575
+00:20:54,405 --> 00:20:58,605
+A a classe conta comum, então, recebe o
+
+576
+00:20:56,705 --> 00:21:00,705
+resultado dos movimentos e retorna o
+
+577
+00:20:58,605 --> 00:21:03,405
+extrato para a controladora e apresenta
+
+578
+00:21:00,705 --> 00:21:05,005
+o extrato na visão.
+
+579
+00:21:03,405 --> 00:21:07,105
+Então aqui nós temos mais um diagrama de
+
+580
+00:21:05,005 --> 00:21:09,605
+sequência referente ao processo de
+
+581
+00:21:07,105 --> 00:21:12,305
+emissão do extrato.
+
+582
+00:21:09,605 --> 00:21:14,205
+Bom, então esses são três exemplos de
+
+583
+00:21:12,305 --> 00:21:16,405
+diagrama de sequência.
+
+584
+00:21:14,205 --> 00:21:19,405
+Outros exemplos do sistema de controle
+
+585
+00:21:16,405 --> 00:21:20,905
+bancário foram apresentados
+
+586
+00:21:19,405 --> 00:21:22,605
+hã nas aulas sobre o diagrama de
+
+587
+00:21:20,905 --> 00:21:24,205
+sequência anteriores.
+
+588
+00:21:22,605 --> 00:21:26,805
+E agora nós vamos apresentar o diagrama
+
+589
+00:21:24,205 --> 00:21:29,005
+de sequência hã referentes ao padrão aos
+
+590
+00:21:26,805 --> 00:21:30,705
+padrões repository e DAO
+
+591
+00:21:29,005 --> 00:21:32,405
+e também foram explicados nas aulas
+
+592
+00:21:30,705 --> 00:21:34,305
+sobre o diagrama de classes.
+
+593
+00:21:32,405 --> 00:21:36,605
+Os padrões repository e DAO são padrões
+
+594
+00:21:34,305 --> 00:21:38,305
+de persistência, embora o repository ele
+
+595
+00:21:36,605 --> 00:21:40,205
+trabalha mais em memória,
+
+596
+00:21:38,305 --> 00:21:41,805
+mais não, ele trabalha em memória, mas
+
+597
+00:21:40,205 --> 00:21:43,105
+ele é um auxiliar para o processo de
+
+598
+00:21:41,805 --> 00:21:45,305
+persistência.
+
+599
+00:21:43,105 --> 00:21:46,405
+Ele gerencia coleções de objetos em
+
+600
+00:21:45,305 --> 00:21:48,805
+memória,
+
+601
+00:21:46,405 --> 00:21:51,305
+enquanto que o padrão DAO ele encapsula
+
+602
+00:21:48,805 --> 00:21:53,905
+a lógica para a gravação
+
+603
+00:21:51,305 --> 00:21:55,705
+de objetos em disco.
+
+604
+00:21:53,905 --> 00:21:58,305
+Então aqui nós temos
+
+605
+00:21:55,705 --> 00:22:00,005
+um diagrama
+
+606
+00:21:58,305 --> 00:22:02,905
+de classes, um trecho de um diagrama de
+
+607
+00:22:00,005 --> 00:22:04,905
+classes referente às classes utilizadas
+
+608
+00:22:02,905 --> 00:22:07,605
+pelo padrão DAO.
+
+609
+00:22:04,905 --> 00:22:09,005
+Hã, então aqui nós temos uma classe que
+
+610
+00:22:07,605 --> 00:22:12,105
+eu chamei repositório conta, que
+
+611
+00:22:09,005 --> 00:22:13,605
+substitui a classe business object, que
+
+612
+00:22:12,105 --> 00:22:15,405
+já foi ensinada
+
+613
+00:22:13,605 --> 00:22:18,505
+aí em outros vídeos.
+
+614
+00:22:15,405 --> 00:22:21,905
+A classe conta DAO propriamente dita,
+
+615
+00:22:18,505 --> 00:22:24,805
+que gerencia o processo de persistência
+
+616
+00:22:21,905 --> 00:22:27,406
+de objetos de classes conta comum ou
+
+617
+00:22:24,805 --> 00:22:31,906
+especial poupança.
+
+618
+00:22:27,406 --> 00:22:34,206
+Essa classe ela encapsula a lógica para
+
+619
+00:22:31,906 --> 00:22:35,506
+persistir informações na tabela conta
+
+620
+00:22:34,206 --> 00:22:37,906
+comum,
+
+621
+00:22:35,506 --> 00:22:40,406
+persistir objetos na tabela conta comum,
+
+622
+00:22:37,906 --> 00:22:42,106
+e ela utiliza uma uma
+
+623
+00:22:40,406 --> 00:22:45,206
+uma classe temporária
+
+624
+00:22:42,106 --> 00:22:46,906
+que eu chamei de conta transferência.
+
+625
+00:22:45,206 --> 00:22:49,906
+Bom, esse padrão já foi explicado
+
+626
+00:22:46,906 --> 00:22:52,106
+anteriormente no
+
+627
+00:22:49,906 --> 00:22:53,706
+nas aulas sobre o
+
+628
+00:22:52,106 --> 00:22:56,506
+diagrama de classe,
+
+629
+00:22:53,706 --> 00:22:57,506
+na aula nove.
+
+630
+00:22:56,506 --> 00:22:59,106
+Bom,
+
+631
+00:22:57,506 --> 00:23:00,506
+então aqui nós temos um diagrama de
+
+632
+00:22:59,106 --> 00:23:03,706
+sequência referência ao processo de
+
+633
+00:23:00,506 --> 00:23:05,606
+saque utilizando padrões de
+
+634
+00:23:03,706 --> 00:23:08,706
+o processo de saque já havia sido
+
+635
+00:23:05,606 --> 00:23:12,106
+explicado nas aulas anteriores,
+
+636
+00:23:08,706 --> 00:23:13,306
+mas agora nós nós inserimos a lógica
+
+637
+00:23:12,106 --> 00:23:15,306
+para
+
+638
+00:23:13,306 --> 00:23:17,406
+hã persistência
+
+639
+00:23:15,306 --> 00:23:20,706
+dos objetos persistência e recuperação
+
+640
+00:23:17,406 --> 00:23:22,006
+de objetos da classe conta comum.
+
+641
+00:23:20,706 --> 00:23:23,106
+Bom, esse diagrama ficou um pouco
+
+642
+00:23:22,006 --> 00:23:25,506
+extenso,
+
+643
+00:23:23,106 --> 00:23:28,606
+então aqui eu vou fazer um recorte da
+
+644
+00:23:25,506 --> 00:23:31,706
+parte de recuperação de objetos e
+
+645
+00:23:28,606 --> 00:23:32,406
+gravação de objetos.
+
+646
+00:23:31,706 --> 00:23:34,506
+Bom,
+
+647
+00:23:32,406 --> 00:23:36,806
+hã vocês notem que
+
+648
+00:23:34,506 --> 00:23:39,006
+o padrão é o o
+
+649
+00:23:36,806 --> 00:23:41,206
+o processo se inicia com a informação do
+
+650
+00:23:39,006 --> 00:23:42,506
+número da conta pelo cliente e passa
+
+651
+00:23:41,206 --> 00:23:45,106
+para a controladora.
+
+652
+00:23:42,506 --> 00:23:47,306
+Só que diferente de ir direto consultar
+
+653
+00:23:45,106 --> 00:23:50,106
+a conta como era utilizado
+
+654
+00:23:47,306 --> 00:23:50,806
+anteriormente, aqui nós temos a
+
+655
+00:23:50,106 --> 00:23:53,206
+o
+
+656
+00:23:50,806 --> 00:23:55,106
+o trecho referente à recuperação
+
+657
+00:23:53,206 --> 00:23:56,706
+desse objeto.
+
+658
+00:23:55,106 --> 00:23:58,506
+Bom, vamos
+
+659
+00:23:56,706 --> 00:24:00,406
+passar para o para a lâmina seguinte que
+
+660
+00:23:58,506 --> 00:24:02,106
+tem isto mais
+
+661
+00:24:00,406 --> 00:24:03,306
+hã tem um recorte mais detalhado dessa
+
+662
+00:24:02,106 --> 00:24:05,306
+parte.
+
+663
+00:24:03,306 --> 00:24:08,706
+Então
+
+664
+00:24:05,306 --> 00:24:10,306
+hã no momento em que o número da conta é
+
+665
+00:24:08,706 --> 00:24:12,906
+informado,
+
+666
+00:24:10,306 --> 00:24:15,906
+a controladora solicita ao repositório
+
+667
+00:24:12,906 --> 00:24:19,406
+da conta que retorne a conta consultada.
+
+668
+00:24:15,906 --> 00:24:20,606
+Lembrando que uma classe
+
+669
+00:24:19,406 --> 00:24:23,506
+ela
+
+670
+00:24:20,606 --> 00:24:26,706
+gerencia ela controla uma coleção de
+
+671
+00:24:23,506 --> 00:24:29,408
+objetos em memória, em memória RAM.
+
+672
+00:24:26,706 --> 00:24:32,607
+Então no caso a classe repositório ela
+
+673
+00:24:29,408 --> 00:24:34,107
+contém uma coleção de objetos
+
+674
+00:24:32,607 --> 00:24:35,507
+hã
+
+675
+00:24:34,107 --> 00:24:37,307
+do tipo conta.
+
+676
+00:24:35,507 --> 00:24:39,207
+Na verdade aqui uma lifeline da classe
+
+677
+00:24:37,307 --> 00:24:41,307
+repositório conta, então ela representa
+
+678
+00:24:39,207 --> 00:24:43,507
+um objeto dessa classe.
+
+679
+00:24:41,307 --> 00:24:45,307
+Então a controladora ela solicita o
+
+680
+00:24:43,507 --> 00:24:48,408
+retorno da conta,
+
+681
+00:24:45,307 --> 00:24:50,807
+mas nessa situação específica a
+
+682
+00:24:48,408 --> 00:24:52,107
+ao repositório ela não contém essa conta
+
+683
+00:24:50,807 --> 00:24:53,408
+na sua coleção.
+
+684
+00:24:52,107 --> 00:24:54,707
+Então ela tem que solicitar a sua
+
+685
+00:24:53,408 --> 00:24:56,007
+recuperação
+
+686
+00:24:54,707 --> 00:24:58,908
+do disco.
+
+687
+00:24:56,007 --> 00:25:00,807
+Então ela vai criar um objeto da classe
+
+688
+00:24:58,908 --> 00:25:02,807
+conta DAO,
+
+689
+00:25:00,807 --> 00:25:04,707
+tá aqui o método construtor,
+
+690
+00:25:02,807 --> 00:25:07,707
+e ela vai selecionar
+
+691
+00:25:04,707 --> 00:25:11,007
+hã a conta solicitada.
+
+692
+00:25:07,707 --> 00:25:12,607
+Então a conta DAO por sua vez ela vai
+
+693
+00:25:11,007 --> 00:25:14,807
+solicitar
+
+694
+00:25:12,607 --> 00:25:15,908
+a recuperação de dados da tabela conta
+
+695
+00:25:14,807 --> 00:25:19,507
+comum.
+
+696
+00:25:15,908 --> 00:25:23,707
+Os dados serão retornados à conta DAO
+
+697
+00:25:19,507 --> 00:25:25,507
+e a conta DAO vai criar um objeto hã
+
+698
+00:25:23,707 --> 00:25:26,807
+de transferência
+
+699
+00:25:25,507 --> 00:25:28,507
+que foi chamado aqui conta
+
+700
+00:25:26,807 --> 00:25:31,207
+transferência.
+
+701
+00:25:28,507 --> 00:25:33,507
+Ele foi criado a partir desse momento.
+
+702
+00:25:31,207 --> 00:25:35,507
+Ele vai retornar um objeto para a conta
+
+703
+00:25:33,507 --> 00:25:38,707
+DAO e a conta DAO vai retornar esse
+
+704
+00:25:35,507 --> 00:25:40,908
+objeto para o repositório.
+
+705
+00:25:38,707 --> 00:25:43,707
+O repositório vai então criar um objeto
+
+706
+00:25:40,908 --> 00:25:45,408
+da classe conta comum,
+
+707
+00:25:43,707 --> 00:25:46,307
+um objeto da classe de entidade conta
+
+708
+00:25:45,408 --> 00:25:49,908
+comum,
+
+709
+00:25:46,307 --> 00:25:51,207
+e vai ser trabalhado pelo processo de
+
+710
+00:25:49,908 --> 00:25:52,207
+hã saque.
+
+711
+00:25:51,207 --> 00:25:54,707
+Então
+
+712
+00:25:52,207 --> 00:25:56,807
+vai vai retornar verdadeiro, o a
+
+713
+00:25:54,707 --> 00:25:58,807
+controladora vai consultar a conta, vai
+
+714
+00:25:56,807 --> 00:26:01,507
+retornar verdadeiro, vai ser solicitada
+
+715
+00:25:58,807 --> 00:26:03,207
+a senha, a senha vai ser validada pelo
+
+716
+00:26:01,507 --> 00:26:04,607
+um objeto da classe conta comum,
+
+717
+00:26:03,207 --> 00:26:07,607
+verdadeiro,
+
+718
+00:26:04,607 --> 00:26:08,908
+hã ele existe, vai se informar o valor a
+
+719
+00:26:07,607 --> 00:26:10,908
+sacar,
+
+720
+00:26:08,908 --> 00:26:12,707
+hã vai ser disparado o método sacar
+
+721
+00:26:10,908 --> 00:26:15,007
+valor no objeto da classe conta comum,
+
+722
+00:26:12,707 --> 00:26:16,307
+verdadeiro, foi possível sacar, o valor
+
+723
+00:26:15,007 --> 00:26:18,207
+vai ser liberado,
+
+724
+00:26:16,307 --> 00:26:19,107
+vai se registrar o movimento.
+
+725
+00:26:18,207 --> 00:26:21,908
+OK.
+
+726
+00:26:19,107 --> 00:26:25,007
+Mas nesse momento eu quero persistir
+
+727
+00:26:21,908 --> 00:26:26,307
+essa atualização do objeto da classe
+
+728
+00:26:25,007 --> 00:26:28,707
+conta comum.
+
+729
+00:26:26,307 --> 00:26:30,707
+Então aqui é feito uma atualização da
+
+730
+00:26:28,707 --> 00:26:32,509
+conta no
+
+731
+00:26:30,707 --> 00:26:34,709
+objeto da classe repositório.
+
+732
+00:26:32,509 --> 00:26:36,509
+Poderia ficar só nisso enquanto nós
+
+733
+00:26:34,709 --> 00:26:39,209
+trabalhamos em memória, mas por algum
+
+734
+00:26:36,509 --> 00:26:42,109
+motivo, vamos supor que o espaço
+
+735
+00:26:39,209 --> 00:26:43,909
+disponível em memória já tá
+
+736
+00:26:42,109 --> 00:26:45,209
+já tá
+
+737
+00:26:43,909 --> 00:26:48,109
+muito grande,
+
+738
+00:26:45,209 --> 00:26:51,009
+então vai ser feita a persistência do
+
+739
+00:26:48,109 --> 00:26:52,509
+repositório ou deste objeto específico
+
+740
+00:26:51,009 --> 00:26:55,709
+em disco.
+
+741
+00:26:52,509 --> 00:26:56,509
+Então nós temos esse outro trecho aqui.
+
+742
+00:26:55,709 --> 00:26:58,709
+Então no momento que é feita a
+
+743
+00:26:56,509 --> 00:27:00,609
+solicitação de atualização de conta,
+
+744
+00:26:58,709 --> 00:27:03,309
+hã o
+
+745
+00:27:00,609 --> 00:27:05,509
+objeto transferência conta, ele recebe
+
+746
+00:27:03,309 --> 00:27:05,509
+esse
+
+747
+00:27:05,609 --> 00:27:11,209
+tá? Hã onde é atualizado o atributo
+
+748
+00:27:09,309 --> 00:27:14,009
+saldo desse objeto.
+
+749
+00:27:11,209 --> 00:27:17,509
+Depois é solicitado a é solicitada a
+
+750
+00:27:14,009 --> 00:27:19,609
+atualização no objeto da classe DAO.
+
+751
+00:27:17,509 --> 00:27:22,609
+A classe DAO, ela
+
+752
+00:27:19,609 --> 00:27:23,909
+hã solicita os dados do objeto
+
+753
+00:27:22,609 --> 00:27:28,009
+transferência
+
+754
+00:27:23,909 --> 00:27:29,909
+e ela atualiza os dados na tabela
+
+755
+00:27:28,009 --> 00:27:32,509
+hã conta comum.
+
+756
+00:27:29,909 --> 00:27:35,109
+Aqui, neste caso específico, nós estamos
+
+757
+00:27:32,509 --> 00:27:35,109
+utilizando
+
+758
+00:27:35,609 --> 00:27:38,409
+Mas como eu falei anteriormente,
+
+759
+00:27:36,909 --> 00:27:40,309
+normalmente os diagramas de sequência
+
+760
+00:27:38,409 --> 00:27:42,609
+não se usam. Nessa situação específica,
+
+761
+00:27:40,309 --> 00:27:44,909
+foi necessário hã utilizar para
+
+762
+00:27:42,609 --> 00:27:47,009
+exemplificar essa situação.
+
+763
+00:27:44,909 --> 00:27:50,709
+Então aqui nós temos um exemplo de como
+
+764
+00:27:47,009 --> 00:27:53,609
+funciona o processo de persistência
+
+765
+00:27:50,709 --> 00:27:55,109
+de objetos em memória e em disco por
+
+766
+00:27:53,609 --> 00:27:57,809
+meio de classe
+
+767
+00:27:55,109 --> 00:27:57,809
+e classes DAO.
+
+768
+00:27:59,109 --> 00:28:04,309
+E é isso, nós terminamos a nossa aula de
+
+769
+00:28:02,709 --> 00:28:06,509
+hoje.
+
+770
+00:28:04,309 --> 00:28:08,709
+Finalizamos o
+
+771
+00:28:06,509 --> 00:28:11,309
+tema sobre o diagrama de sequência.
+
+772
+00:28:08,709 --> 00:28:14,009
+Eu espero que o conteúdo tenha sido útil
+
+773
+00:28:11,309 --> 00:28:16,109
+e vocês gostaram dessa aula. Eu peço
+
+774
+00:28:14,009 --> 00:28:18,709
+então que vocês
+
+775
+00:28:16,109 --> 00:28:20,809
+hã curtam, compartilhem, quem ainda não
+
+776
+00:28:18,709 --> 00:28:23,109
+são inscritos no canal, se inscreva.
+
+777
+00:28:20,809 --> 00:28:25,509
+E eu agradeço a atenção de todos.
+
+778
+00:28:23,109 --> 00:28:25,509
+Obrigado.
+

@@ -1,0 +1,3840 @@
+1
+00:00:05,100 --> 00:00:08,600
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:07,000 --> 00:00:09,500
+Engenharia de Software com ênfase em
+
+3
+00:00:08,600 --> 00:00:11,300
+UML.
+
+4
+00:00:09,500 --> 00:00:12,800
+Eu sou o professor Gilvanes Guedes e eu
+
+5
+00:00:11,300 --> 00:00:14,000
+já atuo na área de modelagem de software
+
+6
+00:00:12,800 --> 00:00:15,400
+há vários anos.
+
+7
+00:00:14,000 --> 00:00:17,100
+Eu tenho quatro livros publicados sobre
+
+8
+00:00:15,400 --> 00:00:18,900
+o assunto e eu já ministrei diversas
+
+9
+00:00:17,100 --> 00:00:20,400
+palestras e cursos técnicos sobre
+
+10
+00:00:18,900 --> 00:00:22,300
+modelagem de software utilizando a
+
+11
+00:00:20,400 --> 00:00:24,700
+linguagem UML.
+
+12
+00:00:22,300 --> 00:00:26,000
+Na aula de hoje eu vou dar continuidade
+
+13
+00:00:24,700 --> 00:00:28,100
+ao conteúdo sobre o diagrama de
+
+14
+00:00:26,000 --> 00:00:31,000
+sequência. Eu vou apresentar alguns
+
+15
+00:00:28,100 --> 00:00:31,900
+exemplos práticos, mais completos
+
+16
+00:00:31,000 --> 00:00:34,500
+de
+
+17
+00:00:31,900 --> 00:00:36,500
+do diagrama de sequência e vou explicar
+
+18
+00:00:34,500 --> 00:00:39,300
+os conceitos de fragmentos de interação
+
+19
+00:00:36,500 --> 00:00:43,400
+e fragmentos combinados.
+
+20
+00:00:39,300 --> 00:00:43,400
+Então vamos iniciar a nossa aula.
+
+21
+00:00:46,100 --> 00:00:49,500
+Então essa é a segunda aula sobre o
+
+22
+00:00:47,400 --> 00:00:51,500
+diagrama de sequência.
+
+23
+00:00:49,500 --> 00:00:53,500
+Conforme falei, eu vou apresentar alguns
+
+24
+00:00:51,500 --> 00:00:55,400
+exemplos de conceitos mais avançados
+
+25
+00:00:53,500 --> 00:00:56,600
+sobre esse diagrama.
+
+26
+00:00:55,400 --> 00:00:59,200
+Então eu gosto sempre de fazer uma
+
+27
+00:00:56,600 --> 00:01:01,000
+pequena propaganda. Eu já ministrei
+
+28
+00:00:59,200 --> 00:01:03,200
+aliás, eu já publiquei quatro livros
+
+29
+00:01:01,000 --> 00:01:05,600
+sobre o assunto. No primeiro livro foi
+
+30
+00:01:03,200 --> 00:01:08,900
+UML uma abordagem prática, que na época
+
+31
+00:01:05,600 --> 00:01:11,600
+tratava da UML 1.5, mas já abordava o
+
+32
+00:01:08,900 --> 00:01:13,900
+MD2 no final do livro.
+
+33
+00:01:11,600 --> 00:01:15,700
+Depois eu lancei o livro o UML 2 guia de
+
+34
+00:01:13,900 --> 00:01:18,000
+consulta rápida.
+
+35
+00:01:15,700 --> 00:01:19,500
+Poucos anos depois eu transformei esse
+
+36
+00:01:18,000 --> 00:01:21,900
+livro num
+
+37
+00:01:19,500 --> 00:01:24,800
+livro um pouco mais completo que foi o
+
+38
+00:01:21,900 --> 00:01:27,900
+UML 2 guia prático.
+
+39
+00:01:24,800 --> 00:01:30,300
+E depois eu lancei o meu livro
+
+40
+00:01:27,900 --> 00:01:32,200
+mais atual, que é o UML 2 uma abordagem
+
+41
+00:01:30,300 --> 00:01:34,400
+prática, que se encontra na terceira
+
+42
+00:01:32,200 --> 00:01:36,700
+edição, mas eu já estou trabalhando na
+
+43
+00:01:34,400 --> 00:01:38,700
+quarta edição e pretendo lançar essa
+
+44
+00:01:36,700 --> 00:01:39,900
+nova edição ainda esse ano. Mas vamos ao
+
+45
+00:01:38,700 --> 00:01:41,700
+conteúdo.
+
+46
+00:01:39,900 --> 00:01:43,600
+Primeiramente vamos definir o conceito
+
+47
+00:01:41,700 --> 00:01:45,400
+de fragmentos de interação.
+
+48
+00:01:43,600 --> 00:01:47,100
+Essencialmente um fragmento de interação
+
+49
+00:01:45,400 --> 00:01:48,200
+é qualquer trecho de um diagrama de
+
+50
+00:01:47,100 --> 00:01:50,600
+interação.
+
+51
+00:01:48,200 --> 00:01:51,800
+No caso da aula de hoje,
+
+52
+00:01:50,600 --> 00:01:54,800
+qualquer trecho de um diagrama de
+
+53
+00:01:51,800 --> 00:01:57,400
+sequência, incluindo um diagrama de
+
+54
+00:01:54,800 --> 00:01:59,992
+sequência completo.
+
+55
+00:01:57,400 --> 00:02:02,192
+Isso é muito útil no momento em
+
+56
+00:01:59,992 --> 00:02:05,092
+eh nós podemos referenciar fragmentos de
+
+57
+00:02:02,192 --> 00:02:06,992
+interação. Vamos ver como ao longo dessa
+
+58
+00:02:05,092 --> 00:02:08,692
+aula.
+
+59
+00:02:06,992 --> 00:02:11,292
+Então aqui nós temos um exemplo de
+
+60
+00:02:08,692 --> 00:02:13,392
+fragmento de interação que se refere a
+
+61
+00:02:11,292 --> 00:02:17,892
+um diagrama de sequência completo.
+
+62
+00:02:13,392 --> 00:02:20,292
+Esse diagrama de sequência ele é um
+
+63
+00:02:17,892 --> 00:02:22,492
+ele está associado, ele se refere ao
+
+64
+00:02:20,292 --> 00:02:24,792
+processo de emissão de saldo
+
+65
+00:02:22,492 --> 00:02:25,692
+que foi definido no diagrama de caso de
+
+66
+00:02:24,792 --> 00:02:27,092
+uso.
+
+67
+00:02:25,692 --> 00:02:29,292
+Os diagramas de caso de uso foram
+
+68
+00:02:27,092 --> 00:02:31,892
+explicados nos vídeos sobre esse
+
+69
+00:02:29,292 --> 00:02:34,392
+diagrama. Nós nós vamos apresentar o
+
+70
+00:02:31,892 --> 00:02:35,892
+diagrama eh de caso de uso do sistema de
+
+71
+00:02:34,392 --> 00:02:37,392
+controle bancário
+
+72
+00:02:35,892 --> 00:02:39,592
+eh
+
+73
+00:02:37,392 --> 00:02:41,192
+para efeito de comparação ao longo dessa
+
+74
+00:02:39,592 --> 00:02:43,392
+aula.
+
+75
+00:02:41,192 --> 00:02:45,392
+Então esse é o diagrama de sequência do
+
+76
+00:02:43,392 --> 00:02:46,792
+processo de emissão de saldo do sistema
+
+77
+00:02:45,392 --> 00:02:48,892
+de controle bancário que nós temos
+
+78
+00:02:46,792 --> 00:02:49,992
+modelado ao longo do nosso dos nossos
+
+79
+00:02:48,892 --> 00:02:51,692
+vídeos.
+
+80
+00:02:49,992 --> 00:02:54,792
+Esse diagrama de sequência ele contém
+
+81
+00:02:51,692 --> 00:02:56,492
+quatro lifelines. Uma lifeline
+
+82
+00:02:54,792 --> 00:02:58,792
+essencialmente é uma instância que
+
+83
+00:02:56,492 --> 00:02:59,892
+participa de um processo.
+
+84
+00:02:58,792 --> 00:03:01,692
+Bom,
+
+85
+00:02:59,892 --> 00:03:04,892
+ela é chamada de lifeline porque ela
+
+86
+00:03:01,692 --> 00:03:07,492
+pode eh passar a ela pode existir desde
+
+87
+00:03:04,892 --> 00:03:10,692
+o início do processo ou ser criada ao
+
+88
+00:03:07,492 --> 00:03:12,692
+longo do processo ou mesmo ser destruída
+
+89
+00:03:10,692 --> 00:03:15,092
+durante esse processo. Então uma
+
+90
+00:03:12,692 --> 00:03:18,092
+lifeline ela possui uma linha de vida
+
+91
+00:03:15,092 --> 00:03:20,092
+que é uma linha tracejada abaixo da
+
+92
+00:03:18,092 --> 00:03:23,592
+instância, abaixo do objeto,
+
+93
+00:03:20,092 --> 00:03:25,792
+que determina o tempo em que essa esse
+
+94
+00:03:23,592 --> 00:03:28,292
+essa lifeline existe.
+
+95
+00:03:25,792 --> 00:03:30,492
+Quando a lifeline ela é engrossada, como
+
+96
+00:03:28,292 --> 00:03:32,792
+nós podemos ver aqui, isso é chamado de
+
+97
+00:03:30,492 --> 00:03:35,492
+foco de controle e representa uma
+
+98
+00:03:32,792 --> 00:03:38,492
+situação em que aquela lifeline está
+
+99
+00:03:35,492 --> 00:03:40,792
+participando ativamente do processo.
+
+100
+00:03:38,492 --> 00:03:43,392
+Então aqui nós temos uma lifeline
+
+101
+00:03:40,792 --> 00:03:44,892
+do ator cliente que foi definido no
+
+102
+00:03:43,392 --> 00:03:46,892
+diagrama de caso de uso do sistema de
+
+103
+00:03:44,892 --> 00:03:50,092
+controle bancário.
+
+104
+00:03:46,892 --> 00:03:51,892
+Nós temos uma lifeline da classe eh
+
+105
+00:03:50,092 --> 00:03:54,692
+visão emitir saldo
+
+106
+00:03:51,892 --> 00:03:57,592
+que se refere à
+
+107
+00:03:54,692 --> 00:03:59,492
+à interface
+
+108
+00:03:57,592 --> 00:04:01,292
+entre o cliente
+
+109
+00:03:59,492 --> 00:04:03,394
+e o sistema.
+
+110
+00:04:01,292 --> 00:04:05,794
+Nós temos uma lifeline da classe
+
+111
+00:04:03,394 --> 00:04:09,194
+controle emitir saldo e nós temos uma
+
+112
+00:04:05,794 --> 00:04:11,694
+lifeline da classe entidade conta comum.
+
+113
+00:04:09,194 --> 00:04:14,294
+Bom, eu sei que essas lifelines
+
+114
+00:04:11,694 --> 00:04:16,094
+pertencem a esse tipo de classes
+
+115
+00:04:14,294 --> 00:04:17,394
+porque elas receberam os estereótipos
+
+116
+00:04:16,094 --> 00:04:20,294
+dessas classes.
+
+117
+00:04:17,394 --> 00:04:22,594
+Ou seja, a lifeline de exame de saldo
+
+118
+00:04:20,294 --> 00:04:25,194
+recebeu o estereótipo boundary, ou seja,
+
+119
+00:04:22,594 --> 00:04:27,594
+é uma classe fronteira. Ela interage com
+
+120
+00:04:25,194 --> 00:04:29,194
+os usuários que
+
+121
+00:04:27,594 --> 00:04:32,094
+participam
+
+122
+00:04:29,194 --> 00:04:33,094
+eh desse processo.
+
+123
+00:04:32,094 --> 00:04:35,894
+Eh,
+
+124
+00:04:33,094 --> 00:04:37,994
+a lifeline controle emitir saldo recebeu
+
+125
+00:04:35,894 --> 00:04:40,694
+o estereótipo control, ou seja, ela
+
+126
+00:04:37,994 --> 00:04:42,394
+pertence a uma classe de controle que
+
+127
+00:04:40,694 --> 00:04:44,194
+que interpreta os eventos que ocorrem
+
+128
+00:04:42,394 --> 00:04:46,194
+sob a visão.
+
+129
+00:04:44,194 --> 00:04:48,794
+E a lifeline conta comum recebeu o
+
+130
+00:04:46,194 --> 00:04:50,894
+estereótipo entity identificando que ela
+
+131
+00:04:48,794 --> 00:04:53,594
+pertence a uma classe de entidade, uma
+
+132
+00:04:50,894 --> 00:04:55,694
+classe que contém a lógica do negócio.
+
+133
+00:04:53,594 --> 00:04:57,894
+Eh, ela contém muito ela possui muitos
+
+134
+00:04:55,694 --> 00:05:00,294
+objetos e esses objetos possivelmente
+
+135
+00:04:57,894 --> 00:05:01,094
+serão persistentes.
+
+136
+00:05:00,294 --> 00:05:03,094
+Bom,
+
+137
+00:05:01,094 --> 00:05:06,094
+num diagrama de sequência, como foi
+
+138
+00:05:03,094 --> 00:05:07,294
+explicado na aula anterior,
+
+139
+00:05:06,094 --> 00:05:09,194
+eh
+
+140
+00:05:07,294 --> 00:05:11,594
+ocorre muitos eventos que são
+
+141
+00:05:09,194 --> 00:05:13,994
+representados por mensagens
+
+142
+00:05:11,594 --> 00:05:15,694
+e essas mensagens muitas vezes disparam
+
+143
+00:05:13,994 --> 00:05:18,194
+métodos.
+
+144
+00:05:15,694 --> 00:05:21,894
+Então, eh aqui nós temos mensagens
+
+145
+00:05:18,194 --> 00:05:24,994
+disparadas entre o ator e uma lifeline,
+
+146
+00:05:21,894 --> 00:05:26,994
+mensagens disparadas entre lifelines
+
+147
+00:05:24,994 --> 00:05:31,194
+e nós temos mensagens de retorno que
+
+148
+00:05:26,994 --> 00:05:32,594
+contém o resultado da execução de eh
+
+149
+00:05:31,194 --> 00:05:33,394
+um método.
+
+150
+00:05:32,594 --> 00:05:37,194
+Bom,
+
+151
+00:05:33,394 --> 00:05:39,294
+eh é importante destacar que lifelines
+
+152
+00:05:37,194 --> 00:05:41,894
+de visão e de controle também podem
+
+153
+00:05:39,294 --> 00:05:44,694
+solicitar o disparo de métodos entre si,
+
+154
+00:05:41,894 --> 00:05:45,394
+mas nós nos concentramos em representar
+
+155
+00:05:44,694 --> 00:05:48,394
+eh
+
+156
+00:05:45,394 --> 00:05:50,094
+métodos disparados nas classes de
+
+157
+00:05:48,394 --> 00:05:53,094
+entidade, porque esses métodos
+
+158
+00:05:50,094 --> 00:05:54,094
+representam a lógica do negócio.
+
+159
+00:05:53,094 --> 00:05:55,194
+Bom,
+
+160
+00:05:54,094 --> 00:05:57,394
+eh
+
+161
+00:05:55,194 --> 00:05:57,394
+então,
+
+162
+00:05:57,494 --> 00:06:02,494
+como já foi explicado antes, uma
+
+163
+00:05:58,994 --> 00:06:04,694
+mensagem é é representada como uma seta.
+
+164
+00:06:02,494 --> 00:06:07,195
+Se uma seta ela é tracejada,
+
+165
+00:06:04,694 --> 00:06:09,895
+ela representa uma mensagem de retorno.
+
+166
+00:06:07,195 --> 00:06:11,595
+Isso já foi eh explicado
+
+167
+00:06:09,895 --> 00:06:15,095
+eh no vídeo anterior.
+
+168
+00:06:11,595 --> 00:06:19,295
+Mas então, o ator cliente ele dispara
+
+169
+00:06:15,095 --> 00:06:22,395
+uma mensagem na lifeline de visão
+
+170
+00:06:19,295 --> 00:06:23,595
+representando o evento que inicia esse
+
+171
+00:06:22,395 --> 00:06:25,795
+processo,
+
+172
+00:06:23,595 --> 00:06:28,395
+que esse evento é a informação do número
+
+173
+00:06:25,795 --> 00:06:31,295
+da conta para emissão do saldo.
+
+174
+00:06:28,395 --> 00:06:33,295
+A visão, ela repassa esse
+
+175
+00:06:31,295 --> 00:06:36,295
+número da conta para controlador
+
+176
+00:06:33,295 --> 00:06:38,095
+e a controladora, em resposta, solicita
+
+177
+00:06:36,295 --> 00:06:40,695
+que a lifeline conta comum execute o
+
+178
+00:06:38,095 --> 00:06:43,195
+método consultar conta, recebendo como
+
+179
+00:06:40,695 --> 00:06:45,095
+parâmetro um long que contém o número da
+
+180
+00:06:43,195 --> 00:06:47,095
+conta informado.
+
+181
+00:06:45,095 --> 00:06:48,595
+Eh,
+
+182
+00:06:47,095 --> 00:06:49,695
+a lifeline conta comum retorna
+
+183
+00:06:48,595 --> 00:06:51,995
+verdadeiro,
+
+184
+00:06:49,695 --> 00:06:54,395
+quer dizer que a conta existe.
+
+185
+00:06:51,995 --> 00:06:55,595
+A controladora, em resposta, solicita a
+
+186
+00:06:54,395 --> 00:06:57,895
+visão
+
+187
+00:06:55,595 --> 00:06:59,795
+que peça a senha ao cliente.
+
+188
+00:06:57,895 --> 00:07:00,995
+O cliente, em resposta, vai informar a
+
+189
+00:06:59,795 --> 00:07:02,995
+senha.
+
+190
+00:07:00,995 --> 00:07:04,395
+Abrindo o parênteses, a visão não
+
+191
+00:07:02,995 --> 00:07:06,395
+precisa
+
+192
+00:07:04,395 --> 00:07:08,895
+disparar uma mensagem do cliente. Como
+
+193
+00:07:06,395 --> 00:07:11,895
+ela representa essencialmente a
+
+194
+00:07:08,895 --> 00:07:13,695
+interface, o cliente já tá enxergando a
+
+195
+00:07:11,895 --> 00:07:14,895
+solicitação.
+
+196
+00:07:13,695 --> 00:07:16,395
+Então o cliente, em resposta, ele
+
+197
+00:07:14,895 --> 00:07:18,695
+informa a senha.
+
+198
+00:07:16,395 --> 00:07:20,695
+A senha é informada, a senha informada é
+
+199
+00:07:18,695 --> 00:07:23,695
+repassada para a controladora.
+
+200
+00:07:20,695 --> 00:07:26,295
+A controladora, em resposta, solicita
+
+201
+00:07:23,695 --> 00:07:28,695
+que a lifeline da classe conta comum
+
+202
+00:07:26,295 --> 00:07:32,895
+execute o método validar senha, passando
+
+203
+00:07:28,695 --> 00:07:35,195
+como parâmetro eh a senha informada.
+
+204
+00:07:32,895 --> 00:07:38,795
+Após a execução do método, a lifeline
+
+205
+00:07:35,195 --> 00:07:41,795
+retorna verdadeiro para a controladora.
+
+206
+00:07:38,795 --> 00:07:44,195
+Significa que a senha é válida.
+
+207
+00:07:41,795 --> 00:07:47,895
+Eh, em resposta a controladora, ela
+
+208
+00:07:44,195 --> 00:07:50,195
+solicita que a a lifeline conta comum
+
+209
+00:07:47,895 --> 00:07:52,995
+execute o método emitir saldo
+
+210
+00:07:50,195 --> 00:07:57,895
+e após a sua execução a lifeline conta
+
+211
+00:07:52,995 --> 00:07:59,495
+comum retorna o saldo daquela conta.
+
+212
+00:07:57,895 --> 00:08:02,095
+A controladora, então,
+
+213
+00:07:59,495 --> 00:08:03,495
+pede que a visão apresente o saldo para
+
+214
+00:08:02,095 --> 00:08:05,495
+o cliente.
+
+215
+00:08:03,495 --> 00:08:07,797
+Eh, alguns comentários. Esse é um
+
+216
+00:08:05,495 --> 00:08:09,897
+diagrama simples, mas ele é um diagrama
+
+217
+00:08:07,797 --> 00:08:11,497
+completo referente ao processo de
+
+218
+00:08:09,897 --> 00:08:13,197
+emissão de salto.
+
+219
+00:08:11,497 --> 00:08:15,597
+Um diagrama de sequência, ele
+
+220
+00:08:13,197 --> 00:08:18,497
+normalmente ele trabalha com o caminho
+
+221
+00:08:15,597 --> 00:08:21,497
+feliz, ou seja, ele apresenta situações
+
+222
+00:08:18,497 --> 00:08:24,597
+em que ah
+
+223
+00:08:21,497 --> 00:08:27,097
+tudo funciona conforme esperado.
+
+224
+00:08:24,597 --> 00:08:29,397
+Claro que é perfeitamente possível
+
+225
+00:08:27,097 --> 00:08:30,997
+representar situações alternativas e
+
+226
+00:08:29,397 --> 00:08:32,897
+situações de exceção.
+
+227
+00:08:30,997 --> 00:08:33,797
+Nós vamos ver exemplos disso na aula de
+
+228
+00:08:32,897 --> 00:08:35,597
+hoje
+
+229
+00:08:33,797 --> 00:08:37,897
+e também nas aulas seguintes.
+
+230
+00:08:35,597 --> 00:08:39,997
+Mas, na medida do possível,
+
+231
+00:08:37,897 --> 00:08:43,097
+deve se tentar procurar representar o
+
+232
+00:08:39,997 --> 00:08:46,097
+caminho feliz. Situação ideal.
+
+233
+00:08:43,097 --> 00:08:48,597
+Ah, só se representa ah situações
+
+234
+00:08:46,097 --> 00:08:50,497
+alternativas ou de exceção quando elas
+
+235
+00:08:48,597 --> 00:08:53,997
+forem realmente importantes para evitar
+
+236
+00:08:50,497 --> 00:08:56,497
+deixar o diagrama muito extenso.
+
+237
+00:08:53,997 --> 00:08:58,697
+Bom, continuando.
+
+238
+00:08:56,497 --> 00:09:00,197
+Então vou falar sobre uso de interação.
+
+239
+00:08:58,697 --> 00:09:01,997
+O uso de interação
+
+240
+00:09:00,197 --> 00:09:04,697
+é um recurso
+
+241
+00:09:01,997 --> 00:09:08,097
+inovador a partir da UML 2
+
+242
+00:09:04,697 --> 00:09:10,197
+que é bastante útil para deixar os
+
+243
+00:09:08,097 --> 00:09:13,197
+diagramas de sequência mais enxutos e
+
+244
+00:09:10,197 --> 00:09:14,897
+reaproveitar diagramas já modelados
+
+245
+00:09:13,197 --> 00:09:17,497
+anteriormente.
+
+246
+00:09:14,897 --> 00:09:19,697
+Então os usos de interação, basicamente
+
+247
+00:09:17,497 --> 00:09:21,497
+eles fazem referência a um diagrama que
+
+248
+00:09:19,697 --> 00:09:23,097
+já foi modelado anteriormente. Eles
+
+249
+00:09:21,497 --> 00:09:26,197
+reaproveitam
+
+250
+00:09:23,097 --> 00:09:28,597
+ah o comportamento daquele diagrama.
+
+251
+00:09:26,197 --> 00:09:30,897
+Então não é necessário modelar passos
+
+252
+00:09:28,597 --> 00:09:32,097
+que já foram modelados anteriormente.
+
+253
+00:09:30,897 --> 00:09:34,697
+Então isso torna a modelagem mais
+
+254
+00:09:32,097 --> 00:09:36,097
+rápida, facilita a manutenção.
+
+255
+00:09:34,697 --> 00:09:38,897
+Uma vez que eu só preciso, se houver
+
+256
+00:09:36,097 --> 00:09:41,697
+necessidade de alterar algum processo
+
+257
+00:09:38,897 --> 00:09:43,397
+referenciado, eu só faço a alteração no
+
+258
+00:09:41,697 --> 00:09:45,497
+processo propriamente dito, no diagrama
+
+259
+00:09:43,397 --> 00:09:47,597
+propriamente dito. Não tenho que mexer
+
+260
+00:09:45,497 --> 00:09:49,097
+nos outros diagramas.
+
+261
+00:09:47,597 --> 00:09:50,797
+Bom,
+
+262
+00:09:49,097 --> 00:09:52,597
+aqui nós temos o exemplo de uso de
+
+263
+00:09:50,797 --> 00:09:55,097
+interação. Esse uso de interação é
+
+264
+00:09:52,597 --> 00:09:57,597
+representado por esse retângulo contendo
+
+265
+00:09:55,097 --> 00:09:59,397
+o operador ref. Isso significa então que
+
+266
+00:09:57,597 --> 00:10:01,697
+se está fazendo referência ao diagrama
+
+267
+00:09:59,397 --> 00:10:03,897
+emitir salto. Eu tenho que procurar por
+
+268
+00:10:01,697 --> 00:10:06,097
+um diagrama de mesmo nome para
+
+269
+00:10:03,897 --> 00:10:07,497
+visualizar os passos que ocorrem nesse
+
+270
+00:10:06,097 --> 00:10:11,598
+processo.
+
+271
+00:10:07,497 --> 00:10:14,498
+Bom, aqui esse diagrama é um trecho do
+
+272
+00:10:11,598 --> 00:10:16,698
+processo encerrar conta,
+
+273
+00:10:14,498 --> 00:10:18,598
+conforme eu posso ver por esta aba aqui.
+
+274
+00:10:16,698 --> 00:10:20,898
+SD significa simplesmente sequence
+
+275
+00:10:18,598 --> 00:10:23,398
+diagram, é uma informação extra.
+
+276
+00:10:20,898 --> 00:10:24,998
+Bom, esse processo, ele contém cinco
+
+277
+00:10:23,398 --> 00:10:26,798
+lifelines.
+
+278
+00:10:24,998 --> 00:10:28,098
+Uma lifeline
+
+279
+00:10:26,798 --> 00:10:30,398
+da
+
+280
+00:10:28,098 --> 00:10:31,598
+do ator cliente, uma lifeline do ator
+
+281
+00:10:30,398 --> 00:10:33,398
+funcionário,
+
+282
+00:10:31,598 --> 00:10:35,498
+uma lifeline da visão do processo de
+
+283
+00:10:33,398 --> 00:10:37,398
+encerramento de conta, uma lifeline da
+
+284
+00:10:35,498 --> 00:10:40,098
+controladora do encerramento de conta e
+
+285
+00:10:37,398 --> 00:10:41,998
+uma lifeline da classe de entidade conta
+
+286
+00:10:40,098 --> 00:10:43,898
+especial.
+
+287
+00:10:41,998 --> 00:10:45,998
+Então, ah, cliente e funcionário são
+
+288
+00:10:43,898 --> 00:10:48,898
+instâncias dos atores representados no
+
+289
+00:10:45,998 --> 00:10:49,998
+modelo de caso de uso.
+
+290
+00:10:48,898 --> 00:10:53,198
+Ah,
+
+291
+00:10:49,998 --> 00:10:55,198
+e visão, controle e conta especial são
+
+292
+00:10:53,198 --> 00:10:57,198
+instâncias de classes definidas nos
+
+293
+00:10:55,198 --> 00:10:59,498
+modelos de classes
+
+294
+00:10:57,198 --> 00:11:01,398
+desse desse do projeto do sistema de
+
+295
+00:10:59,498 --> 00:11:04,398
+controle bancário.
+
+296
+00:11:01,398 --> 00:11:06,298
+Ah, cada uma dessas lifelines, dessas
+
+297
+00:11:04,398 --> 00:11:10,098
+três lifelines, visão, controle e conta
+
+298
+00:11:06,298 --> 00:11:13,198
+especial, recebeu o estereótipo do tipo
+
+299
+00:11:10,098 --> 00:11:15,198
+de classe que elas, ah, pertencem.
+
+300
+00:11:13,198 --> 00:11:16,698
+Então, visão é uma classe fronteira, ou
+
+301
+00:11:15,198 --> 00:11:18,698
+seja, é uma classe de interação entre o
+
+302
+00:11:16,698 --> 00:11:21,098
+funcionário e o sistema.
+
+303
+00:11:18,698 --> 00:11:22,198
+Controle é uma classe de controle,
+
+304
+00:11:21,098 --> 00:11:23,698
+controle de encerramento de conta é uma
+
+305
+00:11:22,198 --> 00:11:25,798
+classe de controle, ela interpreta os
+
+306
+00:11:23,698 --> 00:11:26,898
+eventos que ocorrem sob a visão.
+
+307
+00:11:25,798 --> 00:11:28,198
+E conta especial é uma classe de
+
+308
+00:11:26,898 --> 00:11:30,598
+entidade.
+
+309
+00:11:28,198 --> 00:11:32,398
+Recebe o estereótipo entity.
+
+310
+00:11:30,598 --> 00:11:35,598
+Então, uma classe de entidade é uma
+
+311
+00:11:32,398 --> 00:11:37,598
+classe que contém a lógica do negócio,
+
+312
+00:11:35,598 --> 00:11:40,498
+está ligada diretamente ao domínio do
+
+313
+00:11:37,598 --> 00:11:42,798
+problema, vai ter muitos objetos e eles
+
+314
+00:11:40,498 --> 00:11:44,898
+deverão ou provavelmente ser
+
+315
+00:11:42,798 --> 00:11:46,298
+persistentes.
+
+316
+00:11:44,898 --> 00:11:48,698
+Já controle recebeu um estereótipo
+
+317
+00:11:46,298 --> 00:11:50,898
+control e visão recebeu um estereótipo
+
+318
+00:11:48,698 --> 00:11:52,898
+boundary, estereótipo de fronteira.
+
+319
+00:11:50,898 --> 00:11:56,098
+Bom, mas nesse trecho do processo
+
+320
+00:11:52,898 --> 00:11:58,298
+encerrar conta, o cliente, ele solicita
+
+321
+00:11:56,098 --> 00:11:59,798
+ao funcionário o encerramento de conta,
+
+322
+00:11:58,298 --> 00:12:02,598
+isso é isso é representado por uma
+
+323
+00:11:59,798 --> 00:12:05,398
+mensagem entre esses dois atores.
+
+324
+00:12:02,598 --> 00:12:08,298
+Ah, essa interação não era totalmente
+
+325
+00:12:05,398 --> 00:12:10,698
+obrigatória, mas ela ajuda a deixar o
+
+326
+00:12:08,298 --> 00:12:12,098
+diagrama mais fácil de entender,
+
+327
+00:12:10,698 --> 00:12:13,799
+mais completo.
+
+328
+00:12:12,098 --> 00:12:15,599
+O funcionário, então, em resposta, ele
+
+329
+00:12:13,799 --> 00:12:17,499
+solicita a emissão de saldo.
+
+330
+00:12:15,599 --> 00:12:18,899
+Só que a emissão de saldo já está
+
+331
+00:12:17,499 --> 00:12:22,099
+modelada.
+
+332
+00:12:18,899 --> 00:12:24,299
+Nós modelamos isso agora pouquinho.
+
+333
+00:12:22,099 --> 00:12:27,699
+Aqui nós temos o diagrama de emissão de
+
+334
+00:12:24,299 --> 00:12:30,499
+saldo. Então, não é não é não é útil,
+
+335
+00:12:27,699 --> 00:12:32,099
+não é não é inteligente eu repetir esses
+
+336
+00:12:30,499 --> 00:12:33,699
+passos novamente no processo de encerrar
+
+337
+00:12:32,099 --> 00:12:34,999
+conta.
+
+338
+00:12:33,699 --> 00:12:37,499
+Então,
+
+339
+00:12:34,999 --> 00:12:38,999
+para deixar o diagrama mais enxuto,
+
+340
+00:12:37,499 --> 00:12:40,699
+para
+
+341
+00:12:38,999 --> 00:12:43,599
+fazer com que a modelagem se torne mais
+
+342
+00:12:40,699 --> 00:12:45,499
+rápida, eu simplesmente referencio o
+
+343
+00:12:43,599 --> 00:12:47,599
+processo de emissão de saldo colocando
+
+344
+00:12:45,499 --> 00:12:50,499
+esse processo sobre as linhas de vida
+
+345
+00:12:47,599 --> 00:12:53,099
+das minhas lifelines.
+
+346
+00:12:50,499 --> 00:12:55,599
+Agora, vamos fazer uma comparação com o
+
+347
+00:12:53,099 --> 00:12:57,599
+diagrama de caso de uso do do sistema de
+
+348
+00:12:55,599 --> 00:13:00,099
+controle bancário.
+
+349
+00:12:57,599 --> 00:13:01,499
+Esse diagrama ele já foi explicado nos
+
+350
+00:13:00,099 --> 00:13:02,699
+vídeos sobre o sistema de controle
+
+351
+00:13:01,499 --> 00:13:05,799
+bancário.
+
+352
+00:13:02,699 --> 00:13:08,599
+Mas notem que eu tenho aqui o caso de
+
+353
+00:13:05,799 --> 00:13:10,199
+uso encerrar conta,
+
+354
+00:13:08,599 --> 00:13:12,399
+hã,
+
+355
+00:13:10,199 --> 00:13:14,499
+no qual interagem
+
+356
+00:13:12,399 --> 00:13:17,199
+o cliente e o funcionário.
+
+357
+00:13:14,499 --> 00:13:19,299
+Mas esse caso de uso encerrar conta, ele
+
+358
+00:13:17,199 --> 00:13:21,499
+tem uma associação de inclusão com o
+
+359
+00:13:19,299 --> 00:13:23,999
+caso de uso emitir saldo.
+
+360
+00:13:21,499 --> 00:13:26,799
+A associação de inclusão, ela indica uma
+
+361
+00:13:23,999 --> 00:13:29,199
+obrigatoriedade. Significa que quando eu
+
+362
+00:13:26,799 --> 00:13:32,099
+executar o caso de uso encerrar conta,
+
+363
+00:13:29,199 --> 00:13:34,299
+eu tenho que obrigatoriamente executar o
+
+364
+00:13:32,099 --> 00:13:36,199
+caso de uso emitir saldo.
+
+365
+00:13:34,299 --> 00:13:37,899
+Ou seja, eu vou incluir o comportamento
+
+366
+00:13:36,199 --> 00:13:40,199
+do processo de emissão de saldo no
+
+367
+00:13:37,899 --> 00:13:42,599
+processo de encerramento de conta.
+
+368
+00:13:40,199 --> 00:13:45,799
+O momento em que
+
+369
+00:13:42,599 --> 00:13:47,199
+esse comportamento será incluído no
+
+370
+00:13:45,799 --> 00:13:49,099
+comportamento do processo de
+
+371
+00:13:47,199 --> 00:13:53,299
+encerramento de conta é definido na
+
+372
+00:13:49,099 --> 00:13:54,999
+documentação desse caso de uso ou então
+
+373
+00:13:53,299 --> 00:13:57,099
+por meio de
+
+374
+00:13:54,999 --> 00:13:58,699
+um diagrama de interação como o diagrama
+
+375
+00:13:57,099 --> 00:14:00,699
+de sequência, por exemplo.
+
+376
+00:13:58,699 --> 00:14:01,699
+Então aqui eu estou dizendo que
+
+377
+00:14:00,699 --> 00:14:03,299
+no momento que é solicitado o
+
+378
+00:14:01,699 --> 00:14:05,299
+encerramento de conta, a primeira coisa
+
+379
+00:14:03,299 --> 00:14:07,499
+que o funcionário faz é verificar o
+
+380
+00:14:05,299 --> 00:14:09,199
+saldo da conta, para verificar se ele
+
+381
+00:14:07,499 --> 00:14:10,399
+está positivo ou negativo ou se está
+
+382
+00:14:09,199 --> 00:14:13,099
+zerado.
+
+383
+00:14:10,399 --> 00:14:15,399
+Então isto aqui corresponde a uma
+
+384
+00:14:13,099 --> 00:14:18,001
+inclusão, a uma associação de inclusão
+
+385
+00:14:15,399 --> 00:14:19,501
+do, hã diagrama de caso de uso. Então,
+
+386
+00:14:18,001 --> 00:14:21,701
+normalmente, quando eu tenho uma
+
+387
+00:14:19,501 --> 00:14:24,501
+associação de inclusão no diagrama de
+
+388
+00:14:21,701 --> 00:14:26,401
+caso de uso, quando eu for modelar essas
+
+389
+00:14:24,501 --> 00:14:28,801
+interações por meio do diagrama de
+
+390
+00:14:26,401 --> 00:14:32,601
+sequência, por exemplo, eu vou ter que
+
+391
+00:14:28,801 --> 00:14:35,301
+utilizar um uso de interação.
+
+392
+00:14:32,601 --> 00:14:37,801
+OK? Bom, continuando. Aqui nós temos um
+
+393
+00:14:35,301 --> 00:14:39,201
+outro hã
+
+394
+00:14:37,801 --> 00:14:41,501
+diagrama de sequência,
+
+395
+00:14:39,201 --> 00:14:43,701
+é um fragmento de interação completo
+
+396
+00:14:41,501 --> 00:14:45,401
+e hã que se refere ao processo de
+
+397
+00:14:43,701 --> 00:14:47,101
+realizar saque.
+
+398
+00:14:45,401 --> 00:14:48,501
+Então aqui eu tenho também quatro
+
+399
+00:14:47,101 --> 00:14:50,401
+lifelines,
+
+400
+00:14:48,501 --> 00:14:53,901
+eu tenho
+
+401
+00:14:50,401 --> 00:14:56,401
+uma lifeline do ator cliente,
+
+402
+00:14:53,901 --> 00:14:57,701
+eu tenho uma lifeline
+
+403
+00:14:56,401 --> 00:15:00,101
+do
+
+404
+00:14:57,701 --> 00:15:02,101
+da classe decisão realizar saque,
+
+405
+00:15:00,101 --> 00:15:03,901
+que é uma classe de fronteira, como eu
+
+406
+00:15:02,101 --> 00:15:06,901
+posso perceber pelo estereótipo.
+
+407
+00:15:03,901 --> 00:15:10,201
+Lembrando que estereótipos
+
+408
+00:15:06,901 --> 00:15:11,701
+são uma forma de estender um determinado
+
+409
+00:15:10,201 --> 00:15:13,901
+componente, atribuindo-lhe
+
+410
+00:15:11,701 --> 00:15:17,101
+características novas,
+
+411
+00:15:13,901 --> 00:15:20,101
+diferenciando-o dos seus iguais.
+
+412
+00:15:17,101 --> 00:15:22,001
+A aqui eu tenho uma lifeline da classe
+
+413
+00:15:20,101 --> 00:15:23,301
+de controle realizar saque,
+
+414
+00:15:22,001 --> 00:15:24,501
+que é um receptor estereótipo de
+
+415
+00:15:23,301 --> 00:15:26,401
+controle,
+
+416
+00:15:24,501 --> 00:15:28,101
+ou seja, ela interpreta os eventos que
+
+417
+00:15:26,401 --> 00:15:30,701
+ocorrem sobre a visão
+
+418
+00:15:28,101 --> 00:15:32,501
+e solicita a execução de métodos em
+
+419
+00:15:30,701 --> 00:15:34,201
+classe de entidade, se ela julgar isso
+
+420
+00:15:32,501 --> 00:15:36,401
+necessário.
+
+421
+00:15:34,201 --> 00:15:38,801
+E aqui eu tenho uma lifeline de uma
+
+422
+00:15:36,401 --> 00:15:40,901
+classe de entidade, que no caso é a
+
+423
+00:15:38,801 --> 00:15:42,901
+classe conta comum
+
+424
+00:15:40,901 --> 00:15:44,701
+e recebeu o estereótipo
+
+425
+00:15:42,901 --> 00:15:48,701
+Então eu sei que ele é uma classe que
+
+426
+00:15:44,701 --> 00:15:51,001
+contém a lógica de negócios relativo a
+
+427
+00:15:48,701 --> 00:15:53,101
+esse trecho do do
+
+428
+00:15:51,001 --> 00:15:54,101
+do problema.
+
+429
+00:15:53,101 --> 00:15:57,101
+Hã
+
+430
+00:15:54,101 --> 00:15:59,801
+ela vai ter muitos objetos
+
+431
+00:15:57,101 --> 00:16:01,701
+e que também esses objetos provavelmente
+
+432
+00:15:59,801 --> 00:16:04,001
+deverão ser persistentes, ou seja,
+
+433
+00:16:01,701 --> 00:16:06,601
+precisarão ser gravados em disco.
+
+434
+00:16:04,001 --> 00:16:08,301
+Bom, então o processo e de realizar
+
+435
+00:16:06,601 --> 00:16:10,601
+saque, ele se inicia com o cliente
+
+436
+00:16:08,301 --> 00:16:13,401
+informando o número da conta à visão,
+
+437
+00:16:10,601 --> 00:16:16,001
+a visão ela ela dispara ela repassa o
+
+438
+00:16:13,401 --> 00:16:19,602
+número da conta para a controladora,
+
+439
+00:16:16,001 --> 00:16:20,802
+a A solicita que a lifeline da classe
+
+440
+00:16:19,602 --> 00:16:23,302
+conta comum
+
+441
+00:16:20,802 --> 00:16:25,802
+hã consulte a conta,
+
+442
+00:16:23,302 --> 00:16:27,202
+recebendo como parâmetro o número número
+
+443
+00:16:25,802 --> 00:16:28,902
+da conta informada.
+
+444
+00:16:27,202 --> 00:16:30,302
+Aqui no caso então é disparado o método
+
+445
+00:16:28,902 --> 00:16:31,202
+consultar conta.
+
+446
+00:16:30,302 --> 00:16:33,702
+Hã,
+
+447
+00:16:31,202 --> 00:16:36,302
+a lifeline conta comum retorna
+
+448
+00:16:33,702 --> 00:16:38,202
+verdadeiro, significando que
+
+449
+00:16:36,302 --> 00:16:42,002
+a conta existe.
+
+450
+00:16:38,202 --> 00:16:44,102
+A controladora então pede que a a visão
+
+451
+00:16:42,002 --> 00:16:45,802
+solicite a senha para o cliente. O
+
+452
+00:16:44,102 --> 00:16:47,302
+cliente informa a senha,
+
+453
+00:16:45,802 --> 00:16:49,502
+a visão repassa a senha para a
+
+454
+00:16:47,302 --> 00:16:51,302
+controladora.
+
+455
+00:16:49,502 --> 00:16:53,002
+A controladora então
+
+456
+00:16:51,302 --> 00:16:55,802
+solicita que seja executado o método
+
+457
+00:16:53,002 --> 00:16:58,602
+validar senha na lifeline conta comum.
+
+458
+00:16:55,802 --> 00:17:01,402
+Após a execução desse método a conta
+
+459
+00:16:58,602 --> 00:17:02,902
+comum retorna verdadeiro, quer dizer que
+
+460
+00:17:01,402 --> 00:17:06,302
+a senha é válida.
+
+461
+00:17:02,902 --> 00:17:09,902
+A controladora pede que a visão solicite
+
+462
+00:17:06,302 --> 00:17:12,502
+o valor a ser sacado para o cliente.
+
+463
+00:17:09,902 --> 00:17:14,602
+O cliente informa o valor a sacar,
+
+464
+00:17:12,502 --> 00:17:16,602
+o valor é repassado para a controladora,
+
+465
+00:17:14,602 --> 00:17:19,102
+a controladora dispara o método sacar
+
+466
+00:17:16,602 --> 00:17:22,202
+valor, passando como parâmetro o valor
+
+467
+00:17:19,102 --> 00:17:23,602
+informado para a lifeline da classe
+
+468
+00:17:22,202 --> 00:17:26,202
+conta comum
+
+469
+00:17:23,602 --> 00:17:28,102
+e a classe conta comum retorna aliás, a
+
+470
+00:17:26,202 --> 00:17:30,202
+lifeline da classe conta comum retorna
+
+471
+00:17:28,102 --> 00:17:32,102
+verdadeiro, indicando que
+
+472
+00:17:30,202 --> 00:17:34,302
+o método foi executado com sucesso, que
+
+473
+00:17:32,102 --> 00:17:36,902
+foi possível sacar o valor
+
+474
+00:17:34,302 --> 00:17:39,202
+e a controladora pede que a visão libere
+
+475
+00:17:36,902 --> 00:17:40,502
+a quantia para o cliente. A visão aqui
+
+476
+00:17:39,202 --> 00:17:43,302
+pode estar representando, por exemplo,
+
+477
+00:17:40,502 --> 00:17:45,002
+um caixa eletrônico.
+
+478
+00:17:43,302 --> 00:17:46,902
+Então
+
+479
+00:17:45,002 --> 00:17:50,702
+agora vocês vão notar que depois da
+
+480
+00:17:46,902 --> 00:17:52,502
+quantia ser liberada existe um hã uso de
+
+481
+00:17:50,702 --> 00:17:53,902
+uso de interação
+
+482
+00:17:52,502 --> 00:17:56,102
+ou também chamado de ocorrência de
+
+483
+00:17:53,902 --> 00:17:57,802
+interação em versões anteriores,
+
+484
+00:17:56,102 --> 00:17:59,502
+onde eu faço referência ao processo de
+
+485
+00:17:57,802 --> 00:18:02,402
+registrar movimento.
+
+486
+00:17:59,502 --> 00:18:04,902
+Quer dizer que após ter sido sacado
+
+487
+00:18:02,402 --> 00:18:08,702
+aquele valor é necessário registrar esse
+
+488
+00:18:04,902 --> 00:18:10,102
+movimento realizado sobre a aquela conta
+
+489
+00:18:08,702 --> 00:18:11,402
+comum.
+
+490
+00:18:10,102 --> 00:18:13,602
+Hã,
+
+491
+00:18:11,402 --> 00:18:14,602
+vocês vão perceber
+
+492
+00:18:13,602 --> 00:18:17,102
+se
+
+493
+00:18:14,602 --> 00:18:18,602
+nós voltarmos a examinar aquele diagrama
+
+494
+00:18:17,102 --> 00:18:20,802
+de caso de uso
+
+495
+00:18:18,602 --> 00:18:23,003
+que o processo de realizar saque possui
+
+496
+00:18:20,802 --> 00:18:25,003
+uma associação de inclusão com processo
+
+497
+00:18:23,003 --> 00:18:28,003
+de registrar movimento. Então, como eu
+
+498
+00:18:25,003 --> 00:18:30,103
+falei, numa inclusão
+
+499
+00:18:28,003 --> 00:18:31,703
+uma isso significa que o comportamento
+
+500
+00:18:30,103 --> 00:18:33,803
+do caso de uso incluído deverá ser
+
+501
+00:18:31,703 --> 00:18:34,803
+incluído no comportamento do caso de uso
+
+502
+00:18:33,803 --> 00:18:36,903
+que inclui.
+
+503
+00:18:34,803 --> 00:18:38,503
+Então aqui o comportamento do processo
+
+504
+00:18:36,903 --> 00:18:40,903
+de registrar movimento deverá ser
+
+505
+00:18:38,503 --> 00:18:42,303
+incluído no comportamento do processo de
+
+506
+00:18:40,903 --> 00:18:44,903
+realizar saque.
+
+507
+00:18:42,303 --> 00:18:47,803
+Isso é definido, o momento dessa dessa
+
+508
+00:18:44,903 --> 00:18:50,003
+inclusão de comportamento é definido
+
+509
+00:18:47,803 --> 00:18:51,903
+nessa situação por meio desse diagrama
+
+510
+00:18:50,003 --> 00:18:54,003
+de sequência.
+
+511
+00:18:51,903 --> 00:18:55,403
+Então aqui eu fiz um uso de interação,
+
+512
+00:18:54,003 --> 00:18:59,103
+simplesmente quando se trata de
+
+513
+00:18:55,403 --> 00:19:01,103
+inclusões, eu simplesmente coloco a
+
+514
+00:18:59,103 --> 00:19:02,903
+referência o uso de interação sobre as
+
+515
+00:19:01,103 --> 00:19:05,003
+linhas de vida das
+
+516
+00:19:02,903 --> 00:19:06,503
+desenvolvidas.
+
+517
+00:19:05,003 --> 00:19:08,303
+Bom,
+
+518
+00:19:06,503 --> 00:19:11,103
+agora eu vou falar sobre fragmentos
+
+519
+00:19:08,303 --> 00:19:13,303
+combinados e operadores de interação.
+
+520
+00:19:11,103 --> 00:19:15,803
+Esse é um recurso que passou a existir a
+
+521
+00:19:13,303 --> 00:19:18,303
+partir da UML 2
+
+522
+00:19:15,803 --> 00:19:20,603
+e resolveu um problema que os diagramas
+
+523
+00:19:18,303 --> 00:19:23,303
+de sequência tinham, que era a de
+
+524
+00:19:20,603 --> 00:19:24,303
+modelar situações como teste do tipo se
+
+525
+00:19:23,303 --> 00:19:27,203
+então,
+
+526
+00:19:24,303 --> 00:19:28,903
+ah, laços, operações atômicas,
+
+527
+00:19:27,203 --> 00:19:32,503
+processamentos paralelos, tratamento de
+
+528
+00:19:28,903 --> 00:19:34,303
+sessões, entre outras situações.
+
+529
+00:19:32,503 --> 00:19:36,303
+Então, ah,
+
+530
+00:19:34,303 --> 00:19:38,303
+os fragmentos combinados, eles permitem
+
+531
+00:19:36,303 --> 00:19:41,603
+uma modelagem semi independente, uma vez
+
+532
+00:19:38,303 --> 00:19:44,103
+que eles isolam aquele trecho do do
+
+533
+00:19:41,603 --> 00:19:47,203
+diagrama para tratar essa situação
+
+534
+00:19:44,103 --> 00:19:49,603
+específica. Nós vamos ver como
+
+535
+00:19:47,203 --> 00:19:51,003
+ao longo dessa aula.
+
+536
+00:19:49,603 --> 00:19:54,503
+Então, primeiramente eu vou falar sobre
+
+537
+00:19:51,003 --> 00:19:54,503
+o fragmento combinado do tipo
+
+538
+00:19:54,703 --> 00:19:59,503
+é abreviatura de
+
+539
+00:19:57,203 --> 00:20:01,903
+ou seja, alternativas. Ele define uma
+
+540
+00:19:59,503 --> 00:20:03,903
+situação em que é necessário escolher
+
+541
+00:20:01,903 --> 00:20:05,203
+entre dois ou mais comportamentos
+
+542
+00:20:03,903 --> 00:20:08,103
+possíveis.
+
+543
+00:20:05,203 --> 00:20:11,503
+Essa escolha ela é apoiada
+
+544
+00:20:08,103 --> 00:20:13,803
+por meio de condições de guarda.
+
+545
+00:20:11,503 --> 00:20:15,603
+Vamos ver um exemplo disso.
+
+546
+00:20:13,803 --> 00:20:17,603
+Então aqui nós temos uma continuação do
+
+547
+00:20:15,603 --> 00:20:19,103
+processo encerrar conta, ele ainda não
+
+548
+00:20:17,603 --> 00:20:23,103
+está concluído,
+
+549
+00:20:19,103 --> 00:20:25,705
+mas após a emissão do saldo, eu tenho
+
+550
+00:20:23,103 --> 00:20:27,505
+um fragmento combinado representando
+
+551
+00:20:25,705 --> 00:20:29,005
+duas possíveis alternativas.
+
+552
+00:20:27,505 --> 00:20:30,905
+Então aqui fragmento combinado que é
+
+553
+00:20:29,005 --> 00:20:32,605
+esse retângulo contendo esse operador
+
+554
+00:20:30,905 --> 00:20:36,305
+aqui chamado alt, que é abreviação de
+
+555
+00:20:32,605 --> 00:20:37,705
+alternativas, contendo dois ah operandos
+
+556
+00:20:36,305 --> 00:20:40,205
+de interação.
+
+557
+00:20:37,705 --> 00:20:42,505
+São duas as duas situações possíveis.
+
+558
+00:20:40,205 --> 00:20:44,505
+Esses operandos eles são divididos por
+
+559
+00:20:42,505 --> 00:20:47,405
+essa linha tracejada que é chamada
+
+560
+00:20:44,505 --> 00:20:48,705
+divisor de operando de interação.
+
+561
+00:20:47,405 --> 00:20:50,205
+E aqui eu tenho duas condições de
+
+562
+00:20:48,705 --> 00:20:52,005
+guarda, para cada operando de interação
+
+563
+00:20:50,205 --> 00:20:54,805
+tem uma condição de guarda, que é esse
+
+564
+00:20:52,005 --> 00:20:55,805
+trecho entre colchetes.
+
+565
+00:20:54,805 --> 00:20:58,305
+Então
+
+566
+00:20:55,805 --> 00:20:59,405
+ah a primeira situação é se o saldo for
+
+567
+00:20:58,305 --> 00:21:00,905
+positivo.
+
+568
+00:20:59,405 --> 00:21:03,305
+Se o saldo for se o saldo da conta for
+
+569
+00:21:00,905 --> 00:21:05,505
+positivo, após a emissão do saldo eu vou
+
+570
+00:21:03,305 --> 00:21:07,405
+descobrir o eu vou descobrir se o saldo
+
+571
+00:21:05,505 --> 00:21:09,505
+da conta é positivo ou negativo.
+
+572
+00:21:07,405 --> 00:21:10,905
+Então se o saldo for positivo eu faço
+
+573
+00:21:09,505 --> 00:21:12,005
+referência ao processo de realizar
+
+574
+00:21:10,905 --> 00:21:13,805
+saque.
+
+575
+00:21:12,005 --> 00:21:15,505
+Já se o saldo for negativo eu faço
+
+576
+00:21:13,805 --> 00:21:17,405
+referência ao processo de realizar
+
+577
+00:21:15,505 --> 00:21:18,505
+depósito.
+
+578
+00:21:17,405 --> 00:21:20,605
+Então isso aqui é um exemplo de
+
+579
+00:21:18,505 --> 00:21:22,505
+fragmento combinado do tipo alternativas
+
+580
+00:21:20,605 --> 00:21:24,805
+representando duas situações. Poderia
+
+581
+00:21:22,505 --> 00:21:27,005
+ter mais situações.
+
+582
+00:21:24,805 --> 00:21:28,305
+Nessa nessa neste exemplo temos apenas
+
+583
+00:21:27,005 --> 00:21:29,005
+duas.
+
+584
+00:21:28,305 --> 00:21:31,105
+Bom,
+
+585
+00:21:29,005 --> 00:21:32,705
+agora comparando com aquele mesmo modelo
+
+586
+00:21:31,105 --> 00:21:35,005
+de caso de uso que eu já tinha mostrado
+
+587
+00:21:32,705 --> 00:21:37,605
+anteriormente,
+
+588
+00:21:35,005 --> 00:21:39,305
+nós vamos ver que o processo encerrar
+
+589
+00:21:37,605 --> 00:21:41,005
+conta,
+
+590
+00:21:39,305 --> 00:21:42,905
+além de ter aquela associação de
+
+591
+00:21:41,005 --> 00:21:45,705
+inclusão com o processo de de emissão de
+
+592
+00:21:42,905 --> 00:21:46,905
+saldo, ele também tinha
+
+593
+00:21:45,705 --> 00:21:49,105
+uma
+
+594
+00:21:46,905 --> 00:21:51,205
+associação de extensão
+
+595
+00:21:49,105 --> 00:21:54,405
+com os processos de realizar saque,
+
+596
+00:21:51,205 --> 00:21:56,105
+realizar depósito e gerenciar clientes.
+
+597
+00:21:54,405 --> 00:21:58,205
+Uma associação de extensão é diferente
+
+598
+00:21:56,105 --> 00:22:01,605
+de uma associação de inclusão no momento
+
+599
+00:21:58,205 --> 00:22:04,605
+em que o comportamento estendido só
+
+600
+00:22:01,605 --> 00:22:06,905
+estenderá o comportamento que estende se
+
+601
+00:22:04,605 --> 00:22:08,305
+uma condição for satisfeita.
+
+602
+00:22:06,905 --> 00:22:10,605
+Enquanto que a inclusão indica uma
+
+603
+00:22:08,305 --> 00:22:12,205
+obrigatoriedade, tem que incluir o
+
+604
+00:22:10,605 --> 00:22:14,405
+comportamento.
+
+605
+00:22:12,205 --> 00:22:15,705
+A extensão não, inclui se uma condição
+
+606
+00:22:14,405 --> 00:22:18,805
+for satisfeita.
+
+607
+00:22:15,705 --> 00:22:21,505
+Então essa condição ela é demonstrada
+
+608
+00:22:18,805 --> 00:22:24,005
+por meio do fragmento combinado do tipo
+
+609
+00:22:21,505 --> 00:22:25,206
+alt, que estabelece aqui se o saldo for
+
+610
+00:22:24,005 --> 00:22:28,406
+positivo,
+
+611
+00:22:25,206 --> 00:22:30,706
+então estende o comportamento processo
+
+612
+00:22:28,406 --> 00:22:32,906
+encerrar conta por meio de do da
+
+613
+00:22:30,706 --> 00:22:35,006
+execução do processo realizar saque.
+
+614
+00:22:32,906 --> 00:22:36,906
+Já se o saldo for negativo, então
+
+615
+00:22:35,006 --> 00:22:38,806
+estende o comportamento do processo
+
+616
+00:22:36,906 --> 00:22:40,406
+encerrar conta por meio do comportamento
+
+617
+00:22:38,806 --> 00:22:42,306
+do realizar depósito.
+
+618
+00:22:40,406 --> 00:22:44,806
+Notem que
+
+619
+00:22:42,306 --> 00:22:46,306
+a inclusão do comportamento do processo
+
+620
+00:22:44,806 --> 00:22:48,206
+de emissão de saldo no processo de
+
+621
+00:22:46,306 --> 00:22:50,406
+encerrar conta não precisou de nenhum
+
+622
+00:22:48,206 --> 00:22:54,406
+fragmento. Simplesmente foi colocado
+
+623
+00:22:50,406 --> 00:22:54,406
+sobre a rede de vida, vai ser executado.
+
+624
+00:22:54,506 --> 00:22:59,206
+Eh, não existe opção de executar ou não,
+
+625
+00:22:56,606 --> 00:23:00,806
+será executado. Enquanto que os
+
+626
+00:22:59,206 --> 00:23:03,206
+processos de realizar saque e realizar
+
+627
+00:23:00,806 --> 00:23:06,306
+depósito serão executados ou não,
+
+628
+00:23:03,206 --> 00:23:08,506
+dependendo se a condição for satisfeita.
+
+629
+00:23:06,306 --> 00:23:10,706
+Então isso é necessário por quê? Porque
+
+630
+00:23:08,506 --> 00:23:13,606
+para encerrar uma conta eu preciso que o
+
+631
+00:23:10,706 --> 00:23:16,006
+saldo esteja igual a zero, esteja
+
+632
+00:23:13,606 --> 00:23:17,506
+zerado. Então tem que saber.
+
+633
+00:23:16,006 --> 00:23:19,606
+Se o saldo não estiver zerado, se ele
+
+634
+00:23:17,506 --> 00:23:21,306
+for positivo, eu tenho que sacar o valor
+
+635
+00:23:19,606 --> 00:23:23,106
+da conta antes de encerrá-lo.
+
+636
+00:23:21,306 --> 00:23:24,806
+Já se o saldo for negativo, antes de ser
+
+637
+00:23:23,106 --> 00:23:28,106
+encerrado, antes de ser encerrada a
+
+638
+00:23:24,806 --> 00:23:29,606
+conta precisa receber um depósito.
+
+639
+00:23:28,106 --> 00:23:31,206
+Bom, então vocês vão notar que o
+
+640
+00:23:29,606 --> 00:23:35,106
+diagrama de sequência do processo
+
+641
+00:23:31,206 --> 00:23:37,606
+encerrar conta, ele hã obedece
+
+642
+00:23:35,106 --> 00:23:40,006
+às associações que foram definidas no
+
+643
+00:23:37,606 --> 00:23:42,706
+modelo de caso de uso.
+
+644
+00:23:40,006 --> 00:23:44,706
+Agora nós vamos ver hã um exemplo de
+
+645
+00:23:42,706 --> 00:23:46,806
+fragmento combinado do tipo opt. Opt é
+
+646
+00:23:44,706 --> 00:23:49,506
+abreviatura de option, opção.
+
+647
+00:23:46,806 --> 00:23:53,806
+Um fragmento combinado tipo opt, ele
+
+648
+00:23:49,506 --> 00:23:55,606
+representa uma situação em que é
+
+649
+00:23:53,806 --> 00:23:58,006
+feito um teste simples
+
+650
+00:23:55,606 --> 00:24:00,106
+para ver se um comportamento
+
+651
+00:23:58,006 --> 00:24:01,706
+ou conjunto de operações poderá ser
+
+652
+00:24:00,106 --> 00:24:03,106
+executado ou não.
+
+653
+00:24:01,706 --> 00:24:05,906
+Diferente do alternativas, não há
+
+654
+00:24:03,106 --> 00:24:07,406
+escolha entre mais de uma opção.
+
+655
+00:24:05,906 --> 00:24:09,006
+Simplesmente tem uma opção única que
+
+656
+00:24:07,406 --> 00:24:11,106
+poderá ser executada ou não se a
+
+657
+00:24:09,006 --> 00:24:12,906
+condição for verdadeira.
+
+658
+00:24:11,106 --> 00:24:15,506
+Então aqui nós continuamos com o
+
+659
+00:24:12,906 --> 00:24:17,906
+processo encerrar conta, onde depois de
+
+660
+00:24:15,506 --> 00:24:21,006
+determinar se o saldo era positivo ou
+
+661
+00:24:17,906 --> 00:24:23,006
+negativo, se verifica se aquela conta
+
+662
+00:24:21,006 --> 00:24:24,906
+que está sendo encerrada é a única conta
+
+663
+00:24:23,006 --> 00:24:26,906
+do cliente. Então eu tenho um fragmento
+
+664
+00:24:24,906 --> 00:24:29,007
+combinado do tipo opt, option, que é
+
+665
+00:24:26,906 --> 00:24:30,807
+esse retângulo aqui. E eu tenho uma
+
+666
+00:24:29,007 --> 00:24:33,408
+condição de guarda. Se for a única
+
+667
+00:24:30,807 --> 00:24:36,408
+conta, eu faço referência ao processo de
+
+668
+00:24:33,408 --> 00:24:36,408
+gerenciar clientes.
+
+669
+00:24:36,507 --> 00:24:39,707
+Então,
+
+670
+00:24:38,207 --> 00:24:42,107
+novamente, comparando com o modelo de
+
+671
+00:24:39,707 --> 00:24:44,207
+caso de uso, nós percebemos que o
+
+672
+00:24:42,107 --> 00:24:46,107
+processo encerrar conta, ou seja, o caso
+
+673
+00:24:44,207 --> 00:24:48,207
+de uso encerrar conta, ele possui uma
+
+674
+00:24:46,107 --> 00:24:50,507
+associação de extensão com
+
+675
+00:24:48,207 --> 00:24:52,807
+o processo de gerenciar clientes. Quer
+
+676
+00:24:50,507 --> 00:24:54,507
+dizer que, se for a única conta daquele
+
+677
+00:24:52,807 --> 00:24:55,807
+cliente, ele tem que ser marcado como
+
+678
+00:24:54,507 --> 00:24:56,908
+inativo.
+
+679
+00:24:55,807 --> 00:24:58,507
+Por isso que esta é uma associação de
+
+680
+00:24:56,908 --> 00:25:00,007
+extensão, porque é uma condição que
+
+681
+00:24:58,507 --> 00:25:03,007
+precisa ser satisfeita.
+
+682
+00:25:00,007 --> 00:25:04,908
+Então, essa condição aqui é representada
+
+683
+00:25:03,007 --> 00:25:07,707
+por um fragmento combinado tipo opt,
+
+684
+00:25:04,908 --> 00:25:09,607
+apoiado pela condição de guarda se for a
+
+685
+00:25:07,707 --> 00:25:11,807
+única conta.
+
+686
+00:25:09,607 --> 00:25:14,207
+Então, aqui nós temos o processo
+
+687
+00:25:11,807 --> 00:25:15,807
+encerrar conta completo, o diagrama
+
+688
+00:25:14,207 --> 00:25:17,307
+referente ao processo encerrar conta
+
+689
+00:25:15,807 --> 00:25:19,807
+completo, é um fragmento de interação
+
+690
+00:25:17,307 --> 00:25:22,307
+completo. Então, vocês notem que só
+
+691
+00:25:19,807 --> 00:25:23,908
+depois que foi emitido o saldo, depois
+
+692
+00:25:22,307 --> 00:25:26,007
+que foi verificado se o saldo é positivo
+
+693
+00:25:23,908 --> 00:25:29,007
+ou negativo, depois que foi verificado
+
+694
+00:25:26,007 --> 00:25:30,908
+se é a única conta do cliente, então é
+
+695
+00:25:29,007 --> 00:25:32,207
+que o processo de encerrar conta é
+
+696
+00:25:30,908 --> 00:25:34,207
+executado
+
+697
+00:25:32,207 --> 00:25:35,607
+realmente. Então, após tudo isso, o
+
+698
+00:25:34,207 --> 00:25:36,707
+funcionário solicita o encerramento da
+
+699
+00:25:35,607 --> 00:25:39,607
+conta,
+
+700
+00:25:36,707 --> 00:25:41,908
+esse na visão, a visão repassa essa
+
+701
+00:25:39,607 --> 00:25:44,207
+solicitação para o controle,
+
+702
+00:25:41,908 --> 00:25:46,707
+o controle solicita a execução do método
+
+703
+00:25:44,207 --> 00:25:49,408
+encerrar conta na
+
+704
+00:25:46,707 --> 00:25:50,908
+lifeline da classe conta especial,
+
+705
+00:25:49,408 --> 00:25:53,607
+ela retorna verdadeiro,
+
+706
+00:25:50,908 --> 00:25:55,807
+e aí, então, significa que foi possível
+
+707
+00:25:53,607 --> 00:25:57,908
+encerrar a conta, lembrando que a conta
+
+708
+00:25:55,807 --> 00:25:59,707
+não vai ser excluída, apenas marcada
+
+709
+00:25:57,908 --> 00:26:01,908
+como encerrada.
+
+710
+00:25:59,707 --> 00:26:06,408
+Aí a controladora
+
+711
+00:26:01,908 --> 00:26:09,807
+ela pede que a visão
+
+712
+00:26:06,408 --> 00:26:11,307
+mostre a mensagem de que a conta foi
+
+713
+00:26:09,807 --> 00:26:13,107
+encerrada com sucesso para o
+
+714
+00:26:11,307 --> 00:26:14,807
+funcionário.
+
+715
+00:26:13,107 --> 00:26:17,507
+Então, mais um exemplo de diagrama de
+
+716
+00:26:14,807 --> 00:26:18,908
+sequência apresentado aqui.
+
+717
+00:26:17,507 --> 00:26:21,007
+Ah,
+
+718
+00:26:18,908 --> 00:26:22,408
+nós temos ainda fragmento de de
+
+719
+00:26:21,007 --> 00:26:25,107
+paralelo,
+
+720
+00:26:22,408 --> 00:26:28,707
+que basicamente representa uma situação
+
+721
+00:26:25,107 --> 00:26:32,107
+em que dois subprocessos ocorrem
+
+722
+00:26:28,707 --> 00:26:33,709
+concorrentemente, em paralelo.
+
+723
+00:26:32,107 --> 00:26:36,109
+Aqui nós temos um exemplo de fragmento
+
+724
+00:26:33,709 --> 00:26:38,009
+combinado do tipo par,
+
+725
+00:26:36,109 --> 00:26:40,109
+onde eu estou identificando um diagrama
+
+726
+00:26:38,009 --> 00:26:42,709
+de sequência chamado pesquisa de
+
+727
+00:26:40,109 --> 00:26:44,509
+informações. Ele representa uma situação
+
+728
+00:26:42,709 --> 00:26:47,109
+simplificada
+
+729
+00:26:44,509 --> 00:26:49,409
+de uma pesquisa web, onde, além de
+
+730
+00:26:47,109 --> 00:26:52,609
+retornar as informações relativas à
+
+731
+00:26:49,409 --> 00:26:55,809
+pesquisa, também são retornadas ofertas
+
+732
+00:26:52,609 --> 00:26:58,709
+relacionadas a essa pesquisa.
+
+733
+00:26:55,809 --> 00:27:00,409
+Então eu tenho cinco lifelines. Eu tenho
+
+734
+00:26:58,709 --> 00:27:02,009
+uma lifeline do
+
+735
+00:27:00,409 --> 00:27:04,209
+ator usuário,
+
+736
+00:27:02,009 --> 00:27:06,509
+eu tenho uma lifeline de uma classe de
+
+737
+00:27:04,209 --> 00:27:08,009
+visão que recebeu o estereótipo como a
+
+738
+00:27:06,509 --> 00:27:09,409
+gente pode ver aqui pelo símbolo
+
+739
+00:27:08,009 --> 00:27:11,309
+utilizado.
+
+740
+00:27:09,409 --> 00:27:12,409
+Eu tenho uma lifeline de controle
+
+741
+00:27:11,309 --> 00:27:14,409
+que
+
+742
+00:27:12,409 --> 00:27:15,509
+eh interpreta os eventos que ocorrem na
+
+743
+00:27:14,409 --> 00:27:17,509
+visão
+
+744
+00:27:15,509 --> 00:27:19,909
+e eu tenho duas lifelines de entidade, a
+
+745
+00:27:17,509 --> 00:27:23,009
+lifeline informação e a lifeline oferta.
+
+746
+00:27:19,909 --> 00:27:25,209
+Então a essas
+
+747
+00:27:23,009 --> 00:27:27,309
+lifelines elas contêm
+
+748
+00:27:25,209 --> 00:27:27,309
+eh
+
+749
+00:27:27,609 --> 00:27:32,009
+as informações que vão ser pesquisadas e
+
+750
+00:27:29,409 --> 00:27:33,109
+as ofertas que podem estar disponíveis.
+
+751
+00:27:32,009 --> 00:27:35,009
+Então
+
+752
+00:27:33,109 --> 00:27:36,409
+aqui eu tenho fragmento combinado, este
+
+753
+00:27:35,009 --> 00:27:39,609
+retângulo,
+
+754
+00:27:36,409 --> 00:27:41,109
+contendo o operador par de paralelo,
+
+755
+00:27:39,609 --> 00:27:42,809
+ou seja, paralelo,
+
+756
+00:27:41,109 --> 00:27:44,109
+que representa uma situação de
+
+757
+00:27:42,809 --> 00:27:47,109
+paralelismo
+
+758
+00:27:44,109 --> 00:27:48,809
+em que dois sub processos são executados
+
+759
+00:27:47,109 --> 00:27:49,909
+concorrentemente.
+
+760
+00:27:48,809 --> 00:27:51,909
+Então
+
+761
+00:27:49,909 --> 00:27:54,909
+aqui eh
+
+762
+00:27:51,909 --> 00:27:56,709
+também esse fragmento ele possui uma
+
+763
+00:27:54,909 --> 00:27:59,109
+divisão para identificar
+
+764
+00:27:56,709 --> 00:28:01,009
+cada uma das cada um dos sub processos e
+
+765
+00:27:59,109 --> 00:28:02,909
+essa divisão também apoiada por condição
+
+766
+00:28:01,009 --> 00:28:04,109
+de guarda, que são esses textos entre
+
+767
+00:28:02,909 --> 00:28:06,409
+colchetes,
+
+768
+00:28:04,109 --> 00:28:09,709
+busca de informações e busca de ofertas.
+
+769
+00:28:06,409 --> 00:28:10,809
+Então a controladora ela ela recebe da
+
+770
+00:28:09,709 --> 00:28:13,309
+visão
+
+771
+00:28:10,809 --> 00:28:16,309
+que foi solicitada uma pesquisa.
+
+772
+00:28:13,309 --> 00:28:18,509
+Então paralelamente ela solicita que é a
+
+773
+00:28:16,309 --> 00:28:20,609
+classe de entidade que a lifeline da
+
+774
+00:28:18,509 --> 00:28:23,009
+classe de entidade informação execute o
+
+775
+00:28:20,609 --> 00:28:25,509
+método pesquisar informação
+
+776
+00:28:23,009 --> 00:28:27,909
+e ao mesmo tempo ela solicita que a
+
+777
+00:28:25,509 --> 00:28:29,809
+lifeline da classe de oferta execute o
+
+778
+00:28:27,909 --> 00:28:32,309
+método pesquisar ofertas.
+
+779
+00:28:29,809 --> 00:28:34,810
+Então essas duas operações vão ser
+
+780
+00:28:32,309 --> 00:28:37,610
+executadas concorrentemente.
+
+781
+00:28:34,810 --> 00:28:39,910
+E então, a controladora, ela vai obter
+
+782
+00:28:37,610 --> 00:28:42,410
+as informações solicitadas pelo usuário
+
+783
+00:28:39,910 --> 00:28:45,510
+e ofertas relacionadas à pesquisa que
+
+784
+00:28:42,410 --> 00:28:47,410
+ele fez e vai apresentar as duas para o
+
+785
+00:28:45,510 --> 00:28:48,910
+usuário.
+
+786
+00:28:47,410 --> 00:28:51,310
+Então, isso aqui é um exemplo simples de
+
+787
+00:28:48,910 --> 00:28:52,810
+fragmento combinado do tipo
+
+788
+00:28:51,310 --> 00:28:55,110
+par.
+
+789
+00:28:52,810 --> 00:28:57,110
+Hã,
+
+790
+00:28:55,110 --> 00:28:58,010
+um outro tipo de operador é o operador
+
+791
+00:28:57,110 --> 00:29:00,410
+loop,
+
+792
+00:28:58,010 --> 00:29:01,610
+que é a abreviatura de looping, ou seja,
+
+793
+00:29:00,410 --> 00:29:03,410
+laço.
+
+794
+00:29:01,610 --> 00:29:05,010
+E como o nome diz, né, ele representa
+
+795
+00:29:03,410 --> 00:29:06,510
+uma situação que pode se repetir várias
+
+796
+00:29:05,010 --> 00:29:08,010
+vezes.
+
+797
+00:29:06,510 --> 00:29:10,810
+Então, aqui nós temos um exemplo. Aqui
+
+798
+00:29:08,010 --> 00:29:12,610
+nós estamos enfocando hã um processo de
+
+799
+00:29:10,810 --> 00:29:16,110
+atualizações de produto.
+
+800
+00:29:12,610 --> 00:29:18,610
+Então, imaginem uma empresa que possui
+
+801
+00:29:16,110 --> 00:29:21,610
+uma grande quantidade de produtos
+
+802
+00:29:18,610 --> 00:29:24,510
+divididos em categorias e se deseja
+
+803
+00:29:21,610 --> 00:29:25,710
+alterar o valor do produto,
+
+804
+00:29:24,510 --> 00:29:27,310
+o valor de todos os produtos de uma
+
+805
+00:29:25,710 --> 00:29:30,410
+determinada categoria.
+
+806
+00:29:27,310 --> 00:29:32,110
+Então, aqui eu tenho cinco lifelines.
+
+807
+00:29:30,410 --> 00:29:33,310
+Eu tenho uma lifeline do ator
+
+808
+00:29:32,110 --> 00:29:35,910
+funcionário,
+
+809
+00:29:33,310 --> 00:29:38,010
+uma lifeline da visão do processo de de
+
+810
+00:29:35,910 --> 00:29:40,410
+atualização de produtos,
+
+811
+00:29:38,010 --> 00:29:42,510
+uma lifeline da controladora do processo
+
+812
+00:29:40,410 --> 00:29:44,210
+de atualização de produtos
+
+813
+00:29:42,510 --> 00:29:46,110
+e uma lifeline da classe de entidade
+
+814
+00:29:44,210 --> 00:29:47,410
+categoria e uma lifeline da classe
+
+815
+00:29:46,110 --> 00:29:48,810
+entidade
+
+816
+00:29:47,410 --> 00:29:50,910
+hã
+
+817
+00:29:48,810 --> 00:29:52,010
+da classe da da classe de entidade
+
+818
+00:29:50,910 --> 00:29:54,710
+produto.
+
+819
+00:29:52,010 --> 00:29:56,610
+Então, categoria contém as categorias de
+
+820
+00:29:54,710 --> 00:29:58,510
+produtos que existem na empresa e os
+
+821
+00:29:56,610 --> 00:30:00,510
+produtos contém as informações dos
+
+822
+00:29:58,510 --> 00:30:02,410
+produtos propriamente ditos.
+
+823
+00:30:00,510 --> 00:30:03,610
+Então, o funcionário ele dispara uma
+
+824
+00:30:02,410 --> 00:30:05,810
+mensagem
+
+825
+00:30:03,610 --> 00:30:07,710
+solicitando a seleção de uma determinada
+
+826
+00:30:05,810 --> 00:30:10,410
+categoria.
+
+827
+00:30:07,710 --> 00:30:11,810
+Hã, a categoria selecionada é repassada
+
+828
+00:30:10,410 --> 00:30:15,010
+para a controladora.
+
+829
+00:30:11,810 --> 00:30:17,610
+A controladora consulta essa categoria
+
+830
+00:30:15,010 --> 00:30:19,610
+e solicitando que a lifeline da classe
+
+831
+00:30:17,610 --> 00:30:22,010
+categoria execute o método consultar
+
+832
+00:30:19,610 --> 00:30:24,810
+categoria.
+
+833
+00:30:22,010 --> 00:30:26,410
+Após isso, o funcionário ele
+
+834
+00:30:24,810 --> 00:30:29,310
+dispara um evento
+
+835
+00:30:26,410 --> 00:30:31,310
+informando o percentual de aumento
+
+836
+00:30:29,310 --> 00:30:32,310
+hã da visão. A visão repassa o
+
+837
+00:30:31,310 --> 00:30:33,910
+percentual de aumento para a
+
+838
+00:30:32,310 --> 00:30:37,612
+controladora
+
+839
+00:30:33,910 --> 00:30:39,112
+e a controladora ela inicia um laço
+
+840
+00:30:37,612 --> 00:30:41,012
+que é apresentado por esse retângulo,
+
+841
+00:30:39,112 --> 00:30:42,512
+contendo esse operador
+
+842
+00:30:41,012 --> 00:30:45,612
+ah, loop,
+
+843
+00:30:42,512 --> 00:30:47,912
+né? E apoiado pela
+
+844
+00:30:45,612 --> 00:30:50,112
+condição de guarda para cada produto.
+
+845
+00:30:47,912 --> 00:30:52,112
+Então, dentro desse laço, significa que
+
+846
+00:30:50,112 --> 00:30:54,112
+esse processo
+
+847
+00:30:52,112 --> 00:30:56,212
+vai ser executado várias vezes enquanto
+
+848
+00:30:54,112 --> 00:30:58,512
+essa condição for verdadeira, enquanto a
+
+849
+00:30:56,212 --> 00:30:59,612
+condição de que ainda existam produtos
+
+850
+00:30:58,512 --> 00:31:02,912
+for verdadeira.
+
+851
+00:30:59,612 --> 00:31:05,212
+Então, dentro desse laço é solicitado a
+
+852
+00:31:02,912 --> 00:31:06,912
+execução do método atualizar o valor do
+
+853
+00:31:05,212 --> 00:31:10,612
+produto
+
+854
+00:31:06,912 --> 00:31:12,412
+para a lifeline da
+
+855
+00:31:10,612 --> 00:31:14,312
+da classe produto.
+
+856
+00:31:12,412 --> 00:31:15,312
+Então, isso aqui vai se repetir várias
+
+857
+00:31:14,312 --> 00:31:16,812
+vezes
+
+858
+00:31:15,312 --> 00:31:19,112
+até que todos os produtos sejam
+
+859
+00:31:16,812 --> 00:31:20,412
+atualizados.
+
+860
+00:31:19,112 --> 00:31:22,512
+Bom,
+
+861
+00:31:20,412 --> 00:31:24,112
+então isso aqui é exemplo de laço,
+
+862
+00:31:22,512 --> 00:31:26,412
+de um laço representado por um fragmento
+
+863
+00:31:24,112 --> 00:31:27,712
+combinado tipo loop.
+
+864
+00:31:26,412 --> 00:31:29,112
+Ah,
+
+865
+00:31:27,712 --> 00:31:31,812
+nós temos também o fragmento combinado
+
+866
+00:31:29,112 --> 00:31:34,312
+tipo break. Break significa literalmente
+
+867
+00:31:31,812 --> 00:31:36,812
+quebra e normalmente é utilizado para
+
+868
+00:31:34,312 --> 00:31:40,012
+representar exceções.
+
+869
+00:31:36,812 --> 00:31:41,912
+Então, aqui dentro do mesmo exemplo de
+
+870
+00:31:40,012 --> 00:31:44,112
+atualização de produtos,
+
+871
+00:31:41,912 --> 00:31:46,012
+ah, dentro do laço de atualização, se
+
+872
+00:31:44,112 --> 00:31:48,712
+colocou outro fragmento combinado tipo
+
+873
+00:31:46,012 --> 00:31:51,312
+break e se acrescentou uma outra
+
+874
+00:31:48,712 --> 00:31:53,512
+lifeline da classe de exceção.
+
+875
+00:31:51,312 --> 00:31:55,812
+Essa lifeline, ela não recebeu nenhum
+
+876
+00:31:53,512 --> 00:31:58,012
+estereótipo. Então, ela ela utiliza o
+
+877
+00:31:55,812 --> 00:32:00,012
+desenho de objeto padrão contendo,
+
+878
+00:31:58,012 --> 00:32:01,212
+obviamente, a sua linha de vida.
+
+879
+00:32:00,012 --> 00:32:03,212
+Ah,
+
+880
+00:32:01,212 --> 00:32:04,812
+essa lifeline não recebeu estereótipo
+
+881
+00:32:03,212 --> 00:32:06,212
+porque ela não é uma classe de entidade,
+
+882
+00:32:04,812 --> 00:32:08,312
+não é uma classe de divisão, não é uma
+
+883
+00:32:06,212 --> 00:32:10,512
+classe de controle, ela está aqui para
+
+884
+00:32:08,312 --> 00:32:11,412
+tratar exceções.
+
+885
+00:32:10,512 --> 00:32:13,312
+Então,
+
+886
+00:32:11,412 --> 00:32:15,012
+ah, aqui eu tenho um fragmento combinado
+
+887
+00:32:13,312 --> 00:32:17,912
+tipo break
+
+888
+00:32:15,012 --> 00:32:20,012
+e ele tem a condição. Se alguma exceção
+
+889
+00:32:17,912 --> 00:32:23,012
+ocorrer, então deve ser disparado o
+
+890
+00:32:20,012 --> 00:32:24,712
+método tratar exceção na lifeline da
+
+891
+00:32:23,012 --> 00:32:28,412
+classe de exceção.
+
+892
+00:32:24,712 --> 00:32:31,312
+Então, esse essa exceção será tratada
+
+893
+00:32:28,412 --> 00:32:33,612
+e isso vai impedir que o laço seja
+
+894
+00:32:31,312 --> 00:32:35,912
+interrompido. Então, para isso que serve
+
+895
+00:32:33,612 --> 00:32:38,412
+esse break. Ocorreu algum problema, se
+
+896
+00:32:35,912 --> 00:32:40,013
+trata aquela exceção
+
+897
+00:32:38,412 --> 00:32:43,113
+representada aqui por esse fragmento
+
+898
+00:32:40,013 --> 00:32:43,113
+combinado do tipo
+
+899
+00:32:44,313 --> 00:32:47,613
+E existe também o fragmento combinado do
+
+900
+00:32:46,013 --> 00:32:48,613
+tipo
+
+901
+00:32:47,613 --> 00:32:51,413
+O
+
+902
+00:32:48,613 --> 00:32:54,313
+ele representa uma operação atômica.
+
+903
+00:32:51,413 --> 00:32:56,413
+Ou seja, uma situação que não pode ser
+
+904
+00:32:54,313 --> 00:33:00,213
+interrompida. Ela precisa ser concluída
+
+905
+00:32:56,413 --> 00:33:02,413
+até o final, não pode haver interrupção.
+
+906
+00:33:00,213 --> 00:33:04,313
+Então aqui nós temos um fragmento
+
+907
+00:33:02,413 --> 00:33:06,813
+combinado do tipo
+
+908
+00:33:04,313 --> 00:33:09,113
+do operador que envolve o laço e o
+
+909
+00:33:06,813 --> 00:33:11,413
+tratamento de exceção da atualização de
+
+910
+00:33:09,113 --> 00:33:12,713
+produtos. Por quê isso foi tratado como
+
+911
+00:33:11,413 --> 00:33:14,913
+operação atômica?
+
+912
+00:33:12,713 --> 00:33:17,713
+Porque imagine uma situação em que eu
+
+913
+00:33:14,913 --> 00:33:19,113
+tenha uma categoria com centenas ou
+
+914
+00:33:17,713 --> 00:33:21,113
+milhares de produtos.
+
+915
+00:33:19,113 --> 00:33:23,113
+Se durante a execução do laço ele for
+
+916
+00:33:21,113 --> 00:33:24,613
+interrompido, eu não tenho como saber
+
+917
+00:33:23,113 --> 00:33:26,213
+até onde foi feita a atualização dos
+
+918
+00:33:24,613 --> 00:33:28,613
+produtos. Isso pode me causar um grande
+
+919
+00:33:26,213 --> 00:33:30,913
+problema. Então aqui eu coloco um
+
+920
+00:33:28,613 --> 00:33:32,313
+fragmento combinado do tipo
+
+921
+00:33:30,913 --> 00:33:34,013
+indicando que a operação precisa ser
+
+922
+00:33:32,313 --> 00:33:36,213
+concluída até o final ou então
+
+923
+00:33:34,013 --> 00:33:39,813
+totalmente cancelada.
+
+924
+00:33:36,213 --> 00:33:41,213
+Então hã eu sei que esse laço não pode
+
+925
+00:33:39,813 --> 00:33:43,813
+ser interrompido.
+
+926
+00:33:41,213 --> 00:33:45,913
+Esse inclusive está aqui para impedir
+
+927
+00:33:43,813 --> 00:33:49,813
+que haja uma interrupção. Se houver
+
+928
+00:33:45,913 --> 00:33:52,013
+algum produto corrompido, esse
+
+929
+00:33:49,813 --> 00:33:54,513
+esse essa esse fragmento combinado ele
+
+930
+00:33:52,013 --> 00:33:56,813
+representa o tratamento da exceção
+
+931
+00:33:54,513 --> 00:33:58,913
+para impedir que o laço hã
+
+932
+00:33:56,813 --> 00:34:01,513
+sofra uma quebra.
+
+933
+00:33:58,913 --> 00:34:04,013
+Então depois da execução do laço, se
+
+934
+00:34:01,513 --> 00:34:06,213
+houver algum produto corrompido, hã é
+
+935
+00:34:04,013 --> 00:34:07,613
+gerado um um relatório de log dizendo,
+
+936
+00:34:06,213 --> 00:34:10,113
+olha, tal produto não pôde ser
+
+937
+00:34:07,613 --> 00:34:12,113
+atualizado por devido a determinado
+
+938
+00:34:10,113 --> 00:34:13,913
+problema.
+
+939
+00:34:12,113 --> 00:34:16,613
+Bom, então isso aqui é um exemplo de
+
+940
+00:34:13,913 --> 00:34:18,513
+fragmento combinado do tipo
+
+941
+00:34:16,613 --> 00:34:20,113
+representando operação atômica.
+
+942
+00:34:18,513 --> 00:34:22,113
+Eu também eu também consigo perceber que
+
+943
+00:34:20,113 --> 00:34:24,713
+eu posso colocar fragmentos combinados
+
+944
+00:34:22,113 --> 00:34:27,213
+dentro de fragmento combinado.
+
+945
+00:34:24,713 --> 00:34:29,013
+Na na verdade existem outros fragmentos
+
+946
+00:34:27,213 --> 00:34:31,613
+combinados ainda, mas esses são os que
+
+947
+00:34:29,013 --> 00:34:33,513
+eu considero mais importantes.
+
+948
+00:34:31,613 --> 00:34:35,813
+Mas se vocês pesquisarem vocês vão
+
+949
+00:34:33,513 --> 00:34:37,213
+encontrar outros tipos de fragmentos
+
+950
+00:34:35,813 --> 00:34:38,813
+combinados.
+
+951
+00:34:37,213 --> 00:34:40,413
+Bom.
+
+952
+00:34:38,813 --> 00:34:43,014
+Então
+
+953
+00:34:40,413 --> 00:34:45,414
+é isso. Nós concluímos
+
+954
+00:34:43,014 --> 00:34:48,114
+a aula de hoje. Eu espero que ela tenha
+
+955
+00:34:45,414 --> 00:34:51,014
+sido útil. Se vocês gostaram dessa aula,
+
+956
+00:34:48,114 --> 00:34:52,314
+eu peço que vocês curtam, compartilhem,
+
+957
+00:34:51,014 --> 00:34:54,314
+comentem.
+
+958
+00:34:52,314 --> 00:34:57,614
+Eu agradeço a atenção de todos
+
+959
+00:34:54,314 --> 00:35:01,114
+e nós nos vemos novamente na nos
+
+960
+00:34:57,614 --> 00:35:01,114
+próximos vídeos, nas próximas aulas.
+

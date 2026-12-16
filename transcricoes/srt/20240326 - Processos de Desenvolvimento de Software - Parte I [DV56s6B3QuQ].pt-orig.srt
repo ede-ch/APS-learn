@@ -1,0 +1,1656 @@
+1
+00:00:05,799 --> 00:00:10,519
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,759 --> 00:00:12,440
+de software comas média Eu sou professor
+
+3
+00:00:10,519 --> 00:00:14,799
+Denis gues eu já atuo na área de
+
+4
+00:00:12,440 --> 00:00:17,240
+modelagem H vários anos eu tenho quatro
+
+5
+00:00:14,799 --> 00:00:19,199
+vos publicados sobre o assunto e eu já
+
+6
+00:00:17,240 --> 00:00:21,680
+ministrei diversas palestras e cursos
+
+7
+00:00:19,199 --> 00:00:25,039
+técnicos sobre modelagem de software
+
+8
+00:00:21,680 --> 00:00:27,560
+coml na aula de hoje eu vou iniciar o
+
+9
+00:00:25,039 --> 00:00:33,840
+conteúdo a respeito de processos de
+
+10
+00:00:27,560 --> 00:00:33,840
+software então vamos dar início à nossa
+
+11
+00:00:35,920 --> 00:00:41,719
+aula Então primeiramente eu vou
+
+12
+00:00:38,879 --> 00:00:43,879
+apresentar alguns conceitos básicos de
+
+13
+00:00:41,719 --> 00:00:47,800
+alguns autores
+
+14
+00:00:43,879 --> 00:00:49,800
+renomados então de acordo com presma um
+
+15
+00:00:47,800 --> 00:00:52,680
+processo de software seria uma
+
+16
+00:00:49,800 --> 00:00:54,760
+metodologia para as atividades ações e
+
+17
+00:00:52,680 --> 00:00:58,920
+tarefas necessárias para desenvolver um
+
+18
+00:00:54,760 --> 00:01:01,600
+software de alta qualidade Já segundo
+
+19
+00:00:58,920 --> 00:01:03,399
+sandil um processo de software é um
+
+20
+00:01:01,600 --> 00:01:05,880
+conjunto de atividades relacionadas que
+
+21
+00:01:03,399 --> 00:01:09,920
+leva a produção de um produto de
+
+22
+00:01:05,880 --> 00:01:12,720
+software e finalmente de acordo com o
+
+23
+00:01:09,920 --> 00:01:15,000
+vsl um processo de desenvolvimento de
+
+24
+00:01:12,720 --> 00:01:17,759
+software é um conjunto de atividades
+
+25
+00:01:15,000 --> 00:01:20,759
+interdependentes com responsáveis e com
+
+26
+00:01:17,759 --> 00:01:24,640
+entradas e saídas definidas
+
+27
+00:01:20,759 --> 00:01:28,280
+eh antes de continuar o conteúdo
+
+28
+00:01:24,640 --> 00:01:30,159
+eh é importante destacar que muito do
+
+29
+00:01:28,280 --> 00:01:32,200
+conteúdo que vai ser apresentado muito
+
+30
+00:01:30,159 --> 00:01:35,000
+material que vai ser apresentado foi
+
+31
+00:01:32,200 --> 00:01:39,000
+baseado num material seguido pelo
+
+32
+00:01:35,000 --> 00:01:40,920
+professor João Pablo Silva da Silva
+
+33
+00:01:39,000 --> 00:01:43,040
+ah
+
+34
+00:01:40,920 --> 00:01:46,119
+Bom primeiramente Por que
+
+35
+00:01:43,040 --> 00:01:49,680
+desenvolveremos software se desenvolve
+
+36
+00:01:46,119 --> 00:01:53,719
+software para que problemas
+
+37
+00:01:49,680 --> 00:01:56,240
+que existem no mundo real possam ser
+
+38
+00:01:53,719 --> 00:01:57,840
+solucionados Total ou parcialmente por
+
+39
+00:01:56,240 --> 00:02:01,200
+meio de
+
+40
+00:01:57,840 --> 00:02:03,479
+computadores porém desenvolver software
+
+41
+00:02:01,200 --> 00:02:07,240
+não é uma tarefa simples pelo contrário
+
+42
+00:02:03,479 --> 00:02:10,720
+ela é uma tarefa bastante complexa então
+
+43
+00:02:07,240 --> 00:02:13,640
+para poder solucionar os problemas por
+
+44
+00:02:10,720 --> 00:02:16,160
+meio de software é preciso antes de mais
+
+45
+00:02:13,640 --> 00:02:18,959
+nada compreender corretamente o problema
+
+46
+00:02:16,160 --> 00:02:21,360
+em questão Eu costumo dizer com bastante
+
+47
+00:02:18,959 --> 00:02:24,280
+frequência se não se conhece
+
+48
+00:02:21,360 --> 00:02:27,360
+corretamente o problema não é possível
+
+49
+00:02:24,280 --> 00:02:29,879
+produzir uma solução correta para o
+
+50
+00:02:27,360 --> 00:02:32,319
+problema então Primeiro é preciso
+
+51
+00:02:29,879 --> 00:02:33,239
+preciso compreender bem o problema que
+
+52
+00:02:32,319 --> 00:02:37,599
+se quer
+
+53
+00:02:33,239 --> 00:02:41,239
+resolver depois disso então passa-se a
+
+54
+00:02:37,599 --> 00:02:43,959
+pensar estabelecer determinar como o
+
+55
+00:02:41,239 --> 00:02:43,959
+problema será
+
+56
+00:02:44,519 --> 00:02:48,640
+solucionado bom com relação aos
+
+57
+00:02:47,159 --> 00:02:52,239
+processos de desenvolvimento de software
+
+58
+00:02:48,640 --> 00:02:55,200
+bom eh a maioria das empresas de
+
+59
+00:02:52,239 --> 00:02:58,280
+desenvolvimento de software e mesmo os
+
+60
+00:02:55,200 --> 00:03:02,360
+profissionais que atuam de forma
+
+61
+00:02:58,280 --> 00:03:04,040
+particular e eles provavelmente terão ao
+
+62
+00:03:02,360 --> 00:03:08,280
+longo de
+
+63
+00:03:04,040 --> 00:03:11,280
+sua história ou ao longo de sua carreira
+
+64
+00:03:08,280 --> 00:03:15,120
+vivenciado casos de sucesso e casos de
+
+65
+00:03:11,280 --> 00:03:17,319
+fracasso bom ah existe aquela máxima
+
+66
+00:03:15,120 --> 00:03:19,159
+porque esse estuda história se estuda
+
+67
+00:03:17,319 --> 00:03:22,080
+história para não repetir os erros do
+
+68
+00:03:19,159 --> 00:03:24,159
+passado Então se estuda história se
+
+69
+00:03:22,080 --> 00:03:26,920
+Analisa que erros foram cometidos e
+
+70
+00:03:24,159 --> 00:03:28,360
+tenta-se evitá-los com relação aos
+
+71
+00:03:26,920 --> 00:03:31,680
+processos de desenvolvimento a
+
+72
+00:03:28,360 --> 00:03:34,799
+comparação é um pouco semelhante
+
+73
+00:03:31,680 --> 00:03:38,239
+provavelmente a empresa a equipe o
+
+74
+00:03:34,799 --> 00:03:41,400
+profissional tiveram casos de fracasso
+
+75
+00:03:38,239 --> 00:03:44,840
+então eles devem estudar esses casos e
+
+76
+00:03:41,400 --> 00:03:48,200
+tentar descobrir por houve esse
+
+77
+00:03:44,840 --> 00:03:50,799
+fracasso porque são situações que se
+
+78
+00:03:48,200 --> 00:03:53,519
+desejar por outro lado Muito
+
+79
+00:03:50,799 --> 00:03:57,560
+provavelmente a empresa a equipe ou
+
+80
+00:03:53,519 --> 00:04:00,799
+profissional obtiveram caso de sucesso e
+
+81
+00:03:57,560 --> 00:04:03,640
+eles querem repetir essa Então a gente
+
+82
+00:04:00,799 --> 00:04:06,360
+tem que estudar por aquele aquela
+
+83
+00:04:03,640 --> 00:04:10,439
+situação específica foi bem sucedida
+
+84
+00:04:06,360 --> 00:04:13,840
+então com base nas situações que deram
+
+85
+00:04:10,439 --> 00:04:16,519
+certo e com base nas situações que deram
+
+86
+00:04:13,840 --> 00:04:20,519
+errado tenta-se identificar
+
+87
+00:04:16,519 --> 00:04:24,840
+procedimentos e fatores
+
+88
+00:04:20,519 --> 00:04:28,280
+que permitam o sucesso de um projeto de
+
+89
+00:04:24,840 --> 00:04:32,199
+forma a repeti-los e da mesma maneira
+
+90
+00:04:28,280 --> 00:04:37,120
+quais procedimentos e fatores levar ao
+
+91
+00:04:32,199 --> 00:04:37,120
+fracasso de um projeto e como
+
+92
+00:04:37,840 --> 00:04:44,280
+evitados bom então um processo de
+
+93
+00:04:41,759 --> 00:04:45,360
+desenvolvimento ele é composto por um
+
+94
+00:04:44,280 --> 00:04:49,560
+conjunto de
+
+95
+00:04:45,360 --> 00:04:51,120
+etapas que irão envolver atores nós
+
+96
+00:04:49,560 --> 00:04:54,240
+vamos explicar que são atores daqui a
+
+97
+00:04:51,120 --> 00:04:58,800
+pouco mas basicamente são grupos
+
+98
+00:04:54,240 --> 00:05:02,600
+de atividades recursos e restrições que
+
+99
+00:04:58,800 --> 00:05:06,919
+lev de um produto de
+
+100
+00:05:02,600 --> 00:05:11,039
+só as etapas costumam representar as
+
+101
+00:05:06,919 --> 00:05:12,000
+experiências que foram eh identificadas
+
+102
+00:05:11,039 --> 00:05:15,680
+como
+
+103
+00:05:12,000 --> 00:05:18,520
+bem-sucedidas essas etapas elas devem
+
+104
+00:05:15,680 --> 00:05:21,759
+ser bem documentadas de tal forma que
+
+105
+00:05:18,520 --> 00:05:21,759
+elas possam ser
+
+106
+00:05:22,680 --> 00:05:27,800
+replicadas ã então processos de
+
+107
+00:05:25,759 --> 00:05:30,560
+desenvolvimento de software eles são
+
+108
+00:05:27,800 --> 00:05:33,280
+utilizados principalmente para
+
+109
+00:05:30,560 --> 00:05:35,199
+desenvolver software a partir do zero
+
+110
+00:05:33,280 --> 00:05:36,759
+desenvolver um software novo desenvolver
+
+111
+00:05:35,199 --> 00:05:40,680
+uma nova
+
+112
+00:05:36,759 --> 00:05:43,600
+solução manter ou seja alterar ou
+
+113
+00:05:40,680 --> 00:05:47,120
+evoluir softwares já
+
+114
+00:05:43,600 --> 00:05:50,080
+existentes e customizar ou adaptar um
+
+115
+00:05:47,120 --> 00:05:54,039
+software que foi desenvolvido por
+
+116
+00:05:50,080 --> 00:05:56,759
+terceiros Essas são as TR principais eh
+
+117
+00:05:54,039 --> 00:05:58,639
+atividades para as quais os processo de
+
+118
+00:05:56,759 --> 00:06:01,000
+desenvolvimento foram
+
+119
+00:05:58,639 --> 00:06:03,960
+projetados
+
+120
+00:06:01,000 --> 00:06:08,520
+bom os processos eles podem ser públicos
+
+121
+00:06:03,960 --> 00:06:10,120
+ou privados um processo público é um
+
+122
+00:06:08,520 --> 00:06:13,160
+processo que foi considerado
+
+123
+00:06:10,120 --> 00:06:14,599
+bem-sucedido para determinadas situações
+
+124
+00:06:13,160 --> 00:06:18,840
+e
+
+125
+00:06:14,599 --> 00:06:21,759
+cuja eh que foi documentado e foi
+
+126
+00:06:18,840 --> 00:06:24,000
+publicado divulgado Tornado disponível
+
+127
+00:06:21,759 --> 00:06:27,639
+para o público geral então qualquer
+
+128
+00:06:24,000 --> 00:06:30,160
+pessoa ou ou organização podem utilizar
+
+129
+00:06:27,639 --> 00:06:33,360
+os processos públicos já os processos
+
+130
+00:06:30,160 --> 00:06:35,199
+privados eles não são divulgados são
+
+131
+00:06:33,360 --> 00:06:37,599
+processos particulares processos
+
+132
+00:06:35,199 --> 00:06:40,400
+internos de organizações que só elas TM
+
+133
+00:06:37,599 --> 00:06:43,400
+direito de utilizar nós vamos trabalhar
+
+134
+00:06:40,400 --> 00:06:47,440
+obviamente com processos
+
+135
+00:06:43,400 --> 00:06:50,080
+públicos Bom na verdade toda organização
+
+136
+00:06:47,440 --> 00:06:52,199
+possui algum tipo de processo algumas
+
+137
+00:06:50,080 --> 00:06:56,599
+não sabem exatamente disso
+
+138
+00:06:52,199 --> 00:07:00,120
+ah existe os processos implícitos que
+
+139
+00:06:56,599 --> 00:07:03,240
+são processos que os prof
+
+140
+00:07:00,120 --> 00:07:06,919
+as equipes desenvolvem software a partir
+
+141
+00:07:03,240 --> 00:07:09,759
+da sua experiência sem seguir
+
+142
+00:07:06,919 --> 00:07:12,199
+nenhum conjunto de Passos específicos
+
+143
+00:07:09,759 --> 00:07:13,759
+apenas eles utilizam a experiência a
+
+144
+00:07:12,199 --> 00:07:16,720
+forma como estão acostumado a
+
+145
+00:07:13,759 --> 00:07:18,639
+desenvolver software podem ser tendo
+
+146
+00:07:16,720 --> 00:07:21,160
+simplesmente uma entrevista Geral com
+
+147
+00:07:18,639 --> 00:07:22,800
+cliente e partindo código não é o ciclo
+
+148
+00:07:21,160 --> 00:07:24,879
+de vida não é o processo de
+
+149
+00:07:22,800 --> 00:07:28,160
+desenvolvimento mais inteligente ou mais
+
+150
+00:07:24,879 --> 00:07:30,759
+profissional Mas é uma alternativa já
+
+151
+00:07:28,160 --> 00:07:33,000
+quando os processos são líos então eles
+
+152
+00:07:30,759 --> 00:07:35,000
+possuem Como já foi falado anteriormente
+
+153
+00:07:33,000 --> 00:07:39,840
+etapas e procedimentos que estão
+
+154
+00:07:35,000 --> 00:07:43,039
+definidos claramente são ensinados são
+
+155
+00:07:39,840 --> 00:07:46,280
+compartilhados são institucionalizados
+
+156
+00:07:43,039 --> 00:07:48,599
+todos os membros da das equipes de
+
+157
+00:07:46,280 --> 00:07:51,479
+desenvolvimento devem utilizar o
+
+158
+00:07:48,599 --> 00:07:54,000
+processo em questão pelo menos para
+
+159
+00:07:51,479 --> 00:07:56,159
+situações as quais eles Se mostraram
+
+160
+00:07:54,000 --> 00:07:56,159
+mais
+
+161
+00:07:56,720 --> 00:08:04,120
+adequados bom se um processo for fraco
+
+162
+00:08:00,879 --> 00:08:07,240
+muito geral por exemplo o produto isso
+
+163
+00:08:04,120 --> 00:08:09,159
+vai refletir no produto final o produto
+
+164
+00:08:07,240 --> 00:08:11,520
+final provavelmente será fraco ou seja
+
+165
+00:08:09,159 --> 00:08:15,080
+apresentará problemas não satisfará o
+
+166
+00:08:11,520 --> 00:08:17,759
+cliente já se o processo ele tiver uma
+
+167
+00:08:15,080 --> 00:08:23,879
+ênfase muito forte
+
+168
+00:08:17,759 --> 00:08:26,720
+hã em detal em detalhismo Então ele pode
+
+169
+00:08:23,879 --> 00:08:31,440
+causar pode acarretar uma perda de
+
+170
+00:08:26,720 --> 00:08:31,440
+produtividade e objetividade
+
+171
+00:08:32,760 --> 00:08:37,479
+bom vamos falar um pouquinho sobre as
+
+172
+00:08:35,120 --> 00:08:40,200
+características principais dos processos
+
+173
+00:08:37,479 --> 00:08:42,399
+de desenvolvimento software então um
+
+174
+00:08:40,200 --> 00:08:45,080
+processo de desenvolvimento software ele
+
+175
+00:08:42,399 --> 00:08:48,240
+utiliza recursos ele está sujeito a
+
+176
+00:08:45,080 --> 00:08:49,800
+restrições e gera artefatos
+
+177
+00:08:48,240 --> 00:08:52,680
+intermediários e
+
+178
+00:08:49,800 --> 00:08:56,760
+finais no contexto de engenharia de
+
+179
+00:08:52,680 --> 00:08:59,600
+software artefato é qualquer
+
+180
+00:08:56,760 --> 00:09:02,880
+produto intermediário a final como já fo
+
+181
+00:08:59,600 --> 00:09:05,040
+falado que é gerado durante o processo
+
+182
+00:09:02,880 --> 00:09:08,440
+de desenvolvimento software então o
+
+183
+00:09:05,040 --> 00:09:12,480
+artefato não necessariamente se traduz
+
+184
+00:09:08,440 --> 00:09:14,839
+em código executável um artefato ele
+
+185
+00:09:12,480 --> 00:09:17,800
+pode ser uma um documento de
+
+186
+00:09:14,839 --> 00:09:19,519
+especificação de requisitos podem ser
+
+187
+00:09:17,800 --> 00:09:21,959
+modelos
+
+188
+00:09:19,519 --> 00:09:24,880
+uml gerados tanto durante a fase de
+
+189
+00:09:21,959 --> 00:09:28,200
+engen requisitos Como projeto podem ser
+
+190
+00:09:24,880 --> 00:09:30,640
+casos de testes casos de aceitação etc
+
+191
+00:09:28,200 --> 00:09:34,000
+então basicamente uma de fato é qualquer
+
+192
+00:09:30,640 --> 00:09:36,360
+documento qualquer produto gerado ao
+
+193
+00:09:34,000 --> 00:09:40,399
+longo do processo de desenvolvimento de
+
+194
+00:09:36,360 --> 00:09:41,600
+softw ã um processo de software ele
+
+195
+00:09:40,399 --> 00:09:43,000
+também pode ser composto por
+
+196
+00:09:41,600 --> 00:09:45,800
+subprocessos
+
+197
+00:09:43,000 --> 00:09:48,760
+relacionados que estarão organizados em
+
+198
+00:09:45,800 --> 00:09:52,079
+uma hierarquia
+
+199
+00:09:48,760 --> 00:09:56,040
+eh e as atividades do processo costumam
+
+200
+00:09:52,079 --> 00:10:00,079
+ter critérios de entrada e saída bem
+
+201
+00:09:56,040 --> 00:10:03,640
+definidos ainda as atividades elas
+
+202
+00:10:00,079 --> 00:10:07,079
+possuem uma organização lógica
+
+203
+00:10:03,640 --> 00:10:10,040
+eh os processos costumam ter um conjunto
+
+204
+00:10:07,079 --> 00:10:13,480
+de diretrizes que servem de
+
+205
+00:10:10,040 --> 00:10:16,519
+justificativa para cada atividade e deve
+
+206
+00:10:13,480 --> 00:10:19,160
+haver provavelmente haverão restrições e
+
+207
+00:10:16,519 --> 00:10:23,640
+controles que são aplicados a uma
+
+208
+00:10:19,160 --> 00:10:23,640
+determinada atividade ou recurso ou
+
+209
+00:10:23,920 --> 00:10:29,600
+produto Aqui nós temos uma figura
+
+210
+00:10:27,200 --> 00:10:32,320
+representando a arquitetura básica de um
+
+211
+00:10:29,600 --> 00:10:34,680
+processo de desenvolvimento sót ele
+
+212
+00:10:32,320 --> 00:10:37,600
+possui um processo ele possui três
+
+213
+00:10:34,680 --> 00:10:41,160
+elementos principais que são os papéis
+
+214
+00:10:37,600 --> 00:10:43,160
+as tarefas e os produtos e esses eh
+
+215
+00:10:41,160 --> 00:10:45,519
+elementos principais eles são auxiliados
+
+216
+00:10:43,160 --> 00:10:48,079
+por orientações modelos e
+
+217
+00:10:45,519 --> 00:10:49,120
+ferramentas Vamos estudar isso ao longo
+
+218
+00:10:48,079 --> 00:10:52,399
+dessa
+
+219
+00:10:49,120 --> 00:10:55,639
+aula então vamos falar sobre atores
+
+220
+00:10:52,399 --> 00:10:58,639
+então atores eles representam grupos de
+
+221
+00:10:55,639 --> 00:11:01,240
+usuários pessoas que podem assumir um
+
+222
+00:10:58,639 --> 00:11:04,600
+determinado papel ao longo do processo
+
+223
+00:11:01,240 --> 00:11:08,040
+uma pessoa ela pode assumir o papel de
+
+224
+00:11:04,600 --> 00:11:10,760
+ah engenheira de requisitos ou de
+
+225
+00:11:08,040 --> 00:11:13,040
+projetista ou de testador ou de
+
+226
+00:11:10,760 --> 00:11:16,560
+codificador ao longo do processo por
+
+227
+00:11:13,040 --> 00:11:19,600
+exemplo Então os atores são as pessoas
+
+228
+00:11:16,560 --> 00:11:22,360
+responsáveis pela execução das tarefas
+
+229
+00:11:19,600 --> 00:11:25,120
+de um determinado processo de
+
+230
+00:11:22,360 --> 00:11:28,240
+desenvolvimento e cada papel ele vai
+
+231
+00:11:25,120 --> 00:11:30,920
+possuir uma um conjunto de
+
+232
+00:11:28,240 --> 00:11:34,360
+capacidades relacionadas às atividades
+
+233
+00:11:30,920 --> 00:11:34,360
+ah que ele é
+
+234
+00:11:34,600 --> 00:11:41,320
+responsável então como eu falei H papéis
+
+235
+00:11:38,880 --> 00:11:43,800
+não são exatamente pessoas papéis na
+
+236
+00:11:41,320 --> 00:11:46,480
+verdade se se referem a grupos de
+
+237
+00:11:43,800 --> 00:11:51,000
+pessoas classes de pessoas conjuntos de
+
+238
+00:11:46,480 --> 00:11:54,079
+pessoas Então as pessoas que atuam em um
+
+239
+00:11:51,000 --> 00:11:57,480
+processo elas são instâncias desse
+
+240
+00:11:54,079 --> 00:11:59,839
+papéis uma pessoa uma mesma pessoa pode
+
+241
+00:11:57,480 --> 00:12:03,320
+assumir mais de um papel ao longo de um
+
+242
+00:11:59,839 --> 00:12:05,639
+processo então por exemplo papéis podem
+
+243
+00:12:03,320 --> 00:12:08,160
+ser como eu já falei eh um engenheiro de
+
+244
+00:12:05,639 --> 00:12:10,880
+equisitos um analistas
+
+245
+00:12:08,160 --> 00:12:12,399
+requisitos um projetista um programador
+
+246
+00:12:10,880 --> 00:12:15,760
+um
+
+247
+00:12:12,399 --> 00:12:18,240
+testador bom com relação às tarefas
+
+248
+00:12:15,760 --> 00:12:21,079
+basicamente as tarefas são as ações que
+
+249
+00:12:18,240 --> 00:12:23,600
+irão produzir um resultado que vai
+
+250
+00:12:21,079 --> 00:12:25,160
+atender Total ou parcialmente um
+
+251
+00:12:23,600 --> 00:12:29,199
+objetivo
+
+252
+00:12:25,160 --> 00:12:33,440
+H as tarefas elas determinam o que cada
+
+253
+00:12:29,199 --> 00:12:36,760
+papel para se executar para gerar ou
+
+254
+00:12:33,440 --> 00:12:41,040
+modificar um determinado
+
+255
+00:12:36,760 --> 00:12:43,720
+produto as tarefas elas possuem entradas
+
+256
+00:12:41,040 --> 00:12:46,320
+que são basicamente as informações
+
+257
+00:12:43,720 --> 00:12:49,000
+necessárias para que elas possam ser
+
+258
+00:12:46,320 --> 00:12:50,440
+executadas e possuem saídas que são os
+
+259
+00:12:49,000 --> 00:12:53,440
+resultados dessas
+
+260
+00:12:50,440 --> 00:12:53,440
+tarefas
+
+261
+00:12:54,040 --> 00:13:00,560
+eh então a sequenciação das tarefas
+
+262
+00:12:57,560 --> 00:13:04,079
+determina quando determinado papel
+
+263
+00:13:00,560 --> 00:13:06,480
+deverá atuar naquela tarefa então alguns
+
+264
+00:13:04,079 --> 00:13:09,399
+exemplos de tarefa podem ser validar
+
+265
+00:13:06,480 --> 00:13:11,920
+requisitos estabelecer arquitetura
+
+266
+00:13:09,399 --> 00:13:15,279
+integrar um conjunto de
+
+267
+00:13:11,920 --> 00:13:18,600
+componentes entre outras
+
+268
+00:13:15,279 --> 00:13:22,440
+funções desenvolver modelos
+
+269
+00:13:18,600 --> 00:13:23,800
+eh projetar a solução do do do software
+
+270
+00:13:22,440 --> 00:13:28,120
+e assim
+
+271
+00:13:23,800 --> 00:13:31,720
+vai já os produtos são os artefatos
+
+272
+00:13:28,120 --> 00:13:34,800
+produzidos por meio de determinadas
+
+273
+00:13:31,720 --> 00:13:39,199
+tarefas executadas por um determinado
+
+274
+00:13:34,800 --> 00:13:40,480
+papel esses produtos ou artefatos eles
+
+275
+00:13:39,199 --> 00:13:42,480
+podem ser
+
+276
+00:13:40,480 --> 00:13:44,519
+intermediários como por exemplo um
+
+277
+00:13:42,480 --> 00:13:49,120
+diagrama de classe seja a de conceitual
+
+278
+00:13:44,519 --> 00:13:52,120
+de domínio ou podem ser artefatos sinais
+
+279
+00:13:49,120 --> 00:13:55,440
+que se traduzem no software
+
+280
+00:13:52,120 --> 00:13:58,040
+funcionando eles podem ser artefatos
+
+281
+00:13:55,440 --> 00:14:03,480
+novos ou podem
+
+282
+00:13:58,040 --> 00:14:03,480
+ser artefatos refinados refos
+
+283
+00:14:03,720 --> 00:14:09,839
+melhorados então alguns exemplos de de
+
+284
+00:14:06,519 --> 00:14:12,079
+produtos ou artefatos H documento de
+
+285
+00:14:09,839 --> 00:14:14,240
+especificaçõ de requisitos modelo de
+
+286
+00:14:12,079 --> 00:14:17,519
+classe conceitual modelo de classe de
+
+287
+00:14:14,240 --> 00:14:18,440
+domínio casos de teste existem n tipos
+
+288
+00:14:17,519 --> 00:14:22,440
+de teste
+
+289
+00:14:18,440 --> 00:14:26,560
+eh módulos funcionais do software
+
+290
+00:14:22,440 --> 00:14:26,560
+basicamente qu funcionar
+
+291
+00:14:27,240 --> 00:14:31,199
+eh vou falar um pouco pouquinho também
+
+292
+00:14:29,720 --> 00:14:33,440
+dos componentes complementares da
+
+293
+00:14:31,199 --> 00:14:35,160
+arquitetura básica do processo que são
+
+294
+00:14:33,440 --> 00:14:37,720
+os modelos as ferramentas e as
+
+295
+00:14:35,160 --> 00:14:41,040
+orientações modelos são essencialmente
+
+296
+00:14:37,720 --> 00:14:43,720
+diagramas que tentam ajudar na
+
+297
+00:14:41,040 --> 00:14:45,320
+compreensão do processo ou a definir a
+
+298
+00:14:43,720 --> 00:14:47,959
+solução do
+
+299
+00:14:45,320 --> 00:14:50,759
+produto Aliás na compreensão do problema
+
+300
+00:14:47,959 --> 00:14:54,759
+ou na solução de produto então o o uso
+
+301
+00:14:50,759 --> 00:14:57,399
+de modelos eh permitem H padronizar os
+
+302
+00:14:54,759 --> 00:14:59,920
+artefatos que são produzidos durante o
+
+303
+00:14:57,399 --> 00:15:02,480
+processo ferramenta
+
+304
+00:14:59,920 --> 00:15:04,720
+ferramentas são basicamente softw que
+
+305
+00:15:02,480 --> 00:15:06,720
+auxiliam ao longo do processo de
+
+306
+00:15:04,720 --> 00:15:10,600
+desenvolvimento então pode ser
+
+307
+00:15:06,720 --> 00:15:12,639
+ferramentas significa computer sofw
+
+308
+00:15:10,600 --> 00:15:15,720
+engia softw
+
+309
+00:15:12,639 --> 00:15:19,000
+computador podem ser ferramentas de
+
+310
+00:15:15,720 --> 00:15:21,360
+teste podem ser a própria linguagem de
+
+311
+00:15:19,000 --> 00:15:24,759
+programação utilizada e assim
+
+312
+00:15:21,360 --> 00:15:30,120
+vai e orientações
+
+313
+00:15:24,759 --> 00:15:32,519
+são diretrizes normas regras que
+
+314
+00:15:30,120 --> 00:15:37,000
+guardam alguma experiência anterior e
+
+315
+00:15:32,519 --> 00:15:41,199
+que ajudam a tomar a decisão durante a
+
+316
+00:15:37,000 --> 00:15:44,399
+execução de determinadas tarefas do
+
+317
+00:15:41,199 --> 00:15:46,360
+processo aqui eu vou apresentar alguns
+
+318
+00:15:44,399 --> 00:15:48,279
+tipos de fluxos de processo que serão
+
+319
+00:15:46,360 --> 00:15:50,360
+melhor aprofundados nas próximas aulas
+
+320
+00:15:48,279 --> 00:15:53,920
+então Aqui nós temos exemplo de fluxo de
+
+321
+00:15:50,360 --> 00:15:56,680
+processo linear onde cada etapa é
+
+322
+00:15:53,920 --> 00:15:58,480
+executada linearmente Ou seja você
+
+323
+00:15:56,680 --> 00:16:01,040
+executa uma etapa e depois passa para
+
+324
+00:15:58,480 --> 00:16:03,040
+seguinte is é mais comum nos processos
+
+325
+00:16:01,040 --> 00:16:05,680
+prescritivos que são um pouco mais
+
+326
+00:16:03,040 --> 00:16:08,160
+rígidos e com etapas um pouco mais
+
+327
+00:16:05,680 --> 00:16:10,560
+definidas nós vamos estudar processos
+
+328
+00:16:08,160 --> 00:16:12,959
+prescritivos nas próximas aulas Então as
+
+329
+00:16:10,560 --> 00:16:15,440
+etapas podem ser comunicação
+
+330
+00:16:12,959 --> 00:16:17,600
+planejamento modelagem construção e
+
+331
+00:16:15,440 --> 00:16:20,000
+entrega então isso aqui um fluxo de
+
+332
+00:16:17,600 --> 00:16:22,079
+processo linear você executa primeira
+
+333
+00:16:20,000 --> 00:16:25,480
+uma etapa Se conclui se passa para a
+
+334
+00:16:22,079 --> 00:16:27,079
+seguinte até concluir o processo e Aqui
+
+335
+00:16:25,480 --> 00:16:29,319
+nós temos um fluxo de processo
+
+336
+00:16:27,079 --> 00:16:31,759
+interativo aliás abrindo parênteses um
+
+337
+00:16:29,319 --> 00:16:33,600
+exemplo de fluxo de processo linear é o
+
+338
+00:16:31,759 --> 00:16:36,240
+modelo em cascata com suas diversas
+
+339
+00:16:33,600 --> 00:16:37,759
+variações e Aqui nós temos um exemplo de
+
+340
+00:16:36,240 --> 00:16:40,360
+fluxo de processo
+
+341
+00:16:37,759 --> 00:16:42,360
+interativo um exemplo de processo
+
+342
+00:16:40,360 --> 00:16:45,600
+interativo por exemplo é o processo
+
+343
+00:16:42,360 --> 00:16:48,880
+Unificado ele é interativo E incremental
+
+344
+00:16:45,600 --> 00:16:51,720
+então Aqui nós temos um fluxo que não é
+
+345
+00:16:48,880 --> 00:16:54,920
+exatamente linear ele pode possuir
+
+346
+00:16:51,720 --> 00:16:57,199
+vários ciclos e várias iterações então
+
+347
+00:16:54,920 --> 00:16:59,480
+aqui nós podemos ver nesse exemplo que
+
+348
+00:16:57,199 --> 00:17:01,480
+se conclui estap de comunica se passa
+
+349
+00:16:59,480 --> 00:17:03,399
+para etapa de planejamento por algum
+
+350
+00:17:01,480 --> 00:17:06,520
+motivo pode se voltar paraa etapa de
+
+351
+00:17:03,399 --> 00:17:08,880
+comunicação e ficar nesse ciclo diversas
+
+352
+00:17:06,520 --> 00:17:11,360
+vezes depois pode se passar para etapa
+
+353
+00:17:08,880 --> 00:17:13,919
+de modelagem que e produzir vários
+
+354
+00:17:11,360 --> 00:17:16,559
+ciclos de modelagem depois se passa para
+
+355
+00:17:13,919 --> 00:17:18,039
+a etapa de construção se produz um hipó
+
+356
+00:17:16,559 --> 00:17:21,199
+produz um ciclo que volta paraa
+
+357
+00:17:18,039 --> 00:17:24,039
+comunicação e assim vai existem alguns
+
+358
+00:17:21,199 --> 00:17:26,439
+processos interativos incrementais que
+
+359
+00:17:24,039 --> 00:17:29,480
+trabalham com esse tipo de conceito de
+
+360
+00:17:26,439 --> 00:17:31,960
+vários ciclos eh de trabalho
+
+361
+00:17:29,480 --> 00:17:34,280
+sem eh necessariamente em um determinado
+
+362
+00:17:31,960 --> 00:17:36,440
+ciclo concluir completamente o processo
+
+363
+00:17:34,280 --> 00:17:40,280
+mas apenas uma parte
+
+364
+00:17:36,440 --> 00:17:42,600
+dele existem também fluxo de processo
+
+365
+00:17:40,280 --> 00:17:46,559
+evolucionário em que
+
+366
+00:17:42,600 --> 00:17:49,919
+eh se enfoca a o conceito que o software
+
+367
+00:17:46,559 --> 00:17:52,919
+ele não é concluído quando o software
+
+368
+00:17:49,919 --> 00:17:56,400
+entregue mas sim que ele sofrerá
+
+369
+00:17:52,919 --> 00:17:59,600
+evoluções Ele precis precisará sofrer
+
+370
+00:17:56,400 --> 00:18:01,559
+manutenções precisará sofrer h evoluções
+
+371
+00:17:59,600 --> 00:18:03,480
+em termos da produção de novas versões
+
+372
+00:18:01,559 --> 00:18:08,840
+então
+
+373
+00:18:03,480 --> 00:18:12,400
+eh o o o a vida de software será
+
+374
+00:18:08,840 --> 00:18:14,200
+composta de diversas versões diversas
+
+375
+00:18:12,400 --> 00:18:16,159
+evoluções então por isso aqui é um
+
+376
+00:18:14,200 --> 00:18:18,159
+exemplo de fluxo de processo
+
+377
+00:18:16,159 --> 00:18:19,679
+evolucionário então a etapa de
+
+378
+00:18:18,159 --> 00:18:21,280
+comunicação passa para a etapa de
+
+379
+00:18:19,679 --> 00:18:23,400
+planejamento a etapa de planejamento
+
+380
+00:18:21,280 --> 00:18:25,360
+passa para etapa de modelagem a etapa de
+
+381
+00:18:23,400 --> 00:18:27,400
+modelagem passa para etapa de construção
+
+382
+00:18:25,360 --> 00:18:29,280
+a de construção passa de passa para
+
+383
+00:18:27,400 --> 00:18:32,960
+etapa de entrega
+
+384
+00:18:29,280 --> 00:18:35,440
+ela libera o software Total ou
+
+385
+00:18:32,960 --> 00:18:38,280
+parcialmente e depois se volta paraa
+
+386
+00:18:35,440 --> 00:18:41,080
+etapa de comunicação eh eventualmente
+
+387
+00:18:38,280 --> 00:18:44,159
+quando for ser necessário
+
+388
+00:18:41,080 --> 00:18:47,480
+eh produzir uma nova versão do
+
+389
+00:18:44,159 --> 00:18:49,880
+softw o fluxo de processo evolucionário
+
+390
+00:18:47,480 --> 00:18:52,679
+não impede que ele o desenvolvimento
+
+391
+00:18:49,880 --> 00:18:54,880
+seja trabalhado em ciclos
+
+392
+00:18:52,679 --> 00:18:56,559
+interativos e Aqui nós temos um outro
+
+393
+00:18:54,880 --> 00:18:59,720
+exemplo de fluxo que é o fluxo de
+
+394
+00:18:56,559 --> 00:19:00,720
+processo paralelo em que as etapas podem
+
+395
+00:18:59,720 --> 00:19:03,640
+ocorrer
+
+396
+00:19:00,720 --> 00:19:05,880
+paralelamente então por exemplo durante
+
+397
+00:19:03,640 --> 00:19:09,080
+as etapas de comunicação e planejamento
+
+398
+00:19:05,880 --> 00:19:11,200
+pode haver modelagem O que é comum se
+
+399
+00:19:09,080 --> 00:19:13,760
+pode produzir modelos já durante a
+
+400
+00:19:11,200 --> 00:19:16,480
+engenharia de quisitos e depois durante
+
+401
+00:19:13,760 --> 00:19:19,280
+a a fase de
+
+402
+00:19:16,480 --> 00:19:22,080
+projeto e depois se passa paraas etapas
+
+403
+00:19:19,280 --> 00:19:24,480
+de construção e entrega então is aqui um
+
+404
+00:19:22,080 --> 00:19:26,280
+exemplo de fluxo de processo paralelo CL
+
+405
+00:19:24,480 --> 00:19:29,720
+claro isso aqui são exemplos de fluxos
+
+406
+00:19:26,280 --> 00:19:33,520
+Gerais nas próximas aulas nós iremos
+
+407
+00:19:29,720 --> 00:19:36,240
+detalhar melhor alguns exemplos desses
+
+408
+00:19:33,520 --> 00:19:38,240
+flos então nós concluímos a nossa
+
+409
+00:19:36,240 --> 00:19:40,919
+primeira parte sobre o processo de
+
+410
+00:19:38,240 --> 00:19:44,159
+desenvolvimento de software eu espero
+
+411
+00:19:40,919 --> 00:19:47,520
+que esse conteúdo tenha sido útil Nós
+
+412
+00:19:44,159 --> 00:19:52,679
+voltamos a falar sobre esse tema nas
+
+413
+00:19:47,520 --> 00:19:52,679
+próximas aulas eu agradeço a atenção de
+
+414
+00:19:57,640 --> 00:20:00,960
+todos m
+

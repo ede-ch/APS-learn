@@ -1,0 +1,1052 @@
+1
+00:00:01,079 --> 00:00:05,000
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,919 --> 00:00:06,720
+de software com ênfase o ML eu sou o
+
+3
+00:00:05,000 --> 00:00:08,280
+professor Janes Guedes e eu já atuo na
+
+4
+00:00:06,720 --> 00:00:10,200
+área de modelagem de software a vários
+
+5
+00:00:08,280 --> 00:00:11,759
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,200 --> 00:00:13,519
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,759 --> 00:00:14,879
+diversas palestras e cursos técnicos so
+
+8
+00:00:13,519 --> 00:00:17,160
+modelagem de software utilizando a
+
+9
+00:00:14,879 --> 00:00:19,800
+linguagem uml na aula de hoje eu
+
+10
+00:00:17,160 --> 00:00:22,080
+pretendo dar continuidade ao tema sobre
+
+11
+00:00:19,800 --> 00:00:25,119
+arquiteturas de software dessa vez
+
+12
+00:00:22,080 --> 00:00:26,160
+enfocando principalmente estruturas e
+
+13
+00:00:25,119 --> 00:00:28,320
+visões
+
+14
+00:00:26,160 --> 00:00:31,640
+arquiteturais Então vamos iniciar o
+
+15
+00:00:28,320 --> 00:00:31,640
+nosso conteúdo
+
+16
+00:00:35,600 --> 00:00:40,160
+eu vou apresentar alguns conceitos
+
+17
+00:00:37,960 --> 00:00:43,559
+básicos sobre arquiteturas de software
+
+18
+00:00:40,160 --> 00:00:45,640
+baseados principalmente no livro sobre
+
+19
+00:00:43,559 --> 00:00:49,199
+arquiteturas de software do
+
+20
+00:00:45,640 --> 00:00:51,160
+Bass então de acordo com B eh uma
+
+21
+00:00:49,199 --> 00:00:54,039
+arquitetur de software ele é um conjunto
+
+22
+00:00:51,160 --> 00:00:58,399
+de estruturas de software esse conjunto
+
+23
+00:00:54,039 --> 00:01:00,480
+é formado por módulos componentes e
+
+24
+00:00:58,399 --> 00:01:04,199
+conectores e alocações
+
+25
+00:01:00,480 --> 00:01:04,199
+vamos falar um pouco sobre cada um
+
+26
+00:01:04,280 --> 00:01:10,720
+deles então os módulos eles são
+
+27
+00:01:07,560 --> 00:01:13,080
+estruturas estáticas eles enfocam
+
+28
+00:01:10,720 --> 00:01:16,119
+responsabilidades específicas e são a
+
+29
+00:01:13,080 --> 00:01:19,520
+base de trabalho para as equipes de
+
+30
+00:01:16,119 --> 00:01:22,200
+desenvolvimento o módulo ele pode conter
+
+31
+00:01:19,520 --> 00:01:22,200
+diversos
+
+32
+00:01:24,520 --> 00:01:28,920
+componentes ainda módulos costumam ser
+
+33
+00:01:27,600 --> 00:01:30,600
+um pouco maiores
+
+34
+00:01:28,920 --> 00:01:33,040
+ah
+
+35
+00:01:30,600 --> 00:01:35,759
+ah com relação aos componentes e
+
+36
+00:01:33,040 --> 00:01:40,720
+conectores eles são estruturas dinâmicas
+
+37
+00:01:35,759 --> 00:01:42,920
+e determinam como ah os elementos o eh
+
+38
+00:01:40,720 --> 00:01:45,280
+interagem os seus elementos internos
+
+39
+00:01:42,920 --> 00:01:47,240
+interagem para executar as
+
+40
+00:01:45,280 --> 00:01:51,640
+funcionalidades que eles
+
+41
+00:01:47,240 --> 00:01:53,880
+encapsulam Então nesse sentido com
+
+42
+00:01:51,640 --> 00:01:56,759
+relação à representação de uma
+
+43
+00:01:53,880 --> 00:01:59,000
+arquitetura de software de acordo com B
+
+44
+00:01:56,759 --> 00:02:00,799
+os componentes serão sempre entidades
+
+45
+00:01:59,000 --> 00:02:03,439
+executáveis
+
+46
+00:02:00,799 --> 00:02:06,200
+mas de acordo com outros autores
+
+47
+00:02:03,439 --> 00:02:07,880
+Inclusive eu próprio componentes não
+
+48
+00:02:06,200 --> 00:02:10,160
+necessariamente são somente de dados
+
+49
+00:02:07,880 --> 00:02:13,800
+executáveis em outras situações eles
+
+50
+00:02:10,160 --> 00:02:17,040
+podem representar arquivos como arquivos
+
+51
+00:02:13,800 --> 00:02:20,440
+de código fonte arquivos de configuração
+
+52
+00:02:17,040 --> 00:02:23,879
+arquivos eh auxiliares como arquivos de
+
+53
+00:02:20,440 --> 00:02:28,120
+help a bibliotecas
+
+54
+00:02:23,879 --> 00:02:32,519
+dlr apis etc
+
+55
+00:02:28,120 --> 00:02:35,360
+Ah mas ok vamos continuar e nós temos as
+
+56
+00:02:32,519 --> 00:02:39,280
+alocações que basicamente determinam de
+
+57
+00:02:35,360 --> 00:02:41,519
+que maneira os componentes e módulos
+
+58
+00:02:39,280 --> 00:02:43,800
+serão mapeados para as estruturas de
+
+59
+00:02:41,519 --> 00:02:46,040
+software nos ambientes a aos quais eles
+
+60
+00:02:43,800 --> 00:02:48,519
+se destinam esses ambientes podem ser o
+
+61
+00:02:46,040 --> 00:02:50,120
+ambiente da organização o ambiente de
+
+62
+00:02:48,519 --> 00:02:51,840
+desenvolvimento enquanto o software
+
+63
+00:02:50,120 --> 00:02:54,239
+ainda está sendo desenvolvido ou o
+
+64
+00:02:51,840 --> 00:02:58,200
+ambiente de execução onde o software
+
+65
+00:02:54,239 --> 00:02:58,200
+será executado
+
+66
+00:02:58,840 --> 00:03:04,519
+realmente Ah ainda segundo be uma
+
+67
+00:03:01,720 --> 00:03:07,599
+arquitetura de software é uma abstração
+
+68
+00:03:04,519 --> 00:03:09,680
+uma vez que ela suprime algumas
+
+69
+00:03:07,599 --> 00:03:12,400
+informações
+
+70
+00:03:09,680 --> 00:03:14,239
+eh ela representa os elementos do
+
+71
+00:03:12,400 --> 00:03:16,360
+software e como esses elementos se
+
+72
+00:03:14,239 --> 00:03:18,760
+relacionam mas ela omite certas
+
+73
+00:03:16,360 --> 00:03:22,120
+informações que não são consideradas
+
+74
+00:03:18,760 --> 00:03:23,959
+úteis para a compreensão do software no
+
+75
+00:03:22,120 --> 00:03:26,280
+sentido de compreender a
+
+76
+00:03:23,959 --> 00:03:30,080
+arquitetura em que o software está sendo
+
+77
+00:03:26,280 --> 00:03:31,400
+estruturado ah
+
+78
+00:03:30,080 --> 00:03:34,280
+e agora vou começar a falar sobre
+
+79
+00:03:31,400 --> 00:03:37,200
+estruturas e visões arquiteturais eh
+
+80
+00:03:34,280 --> 00:03:40,200
+então de acordo com be eh os arquitetos
+
+81
+00:03:37,200 --> 00:03:42,439
+eles projetam a estrutura da arquitetura
+
+82
+00:03:40,200 --> 00:03:45,920
+e documentam essa estrutura por meio de
+
+83
+00:03:42,439 --> 00:03:49,360
+diversas visões então uma estrutura é o
+
+84
+00:03:45,920 --> 00:03:53,040
+conjunto total de elementos contidos no
+
+85
+00:03:49,360 --> 00:03:56,120
+software e como eles estão
+
+86
+00:03:53,040 --> 00:03:59,040
+relacionados enquanto que as visões
+
+87
+00:03:56,120 --> 00:04:01,159
+representam uma parte desses elementos
+
+88
+00:03:59,040 --> 00:04:02,599
+representam um grupo coerente de
+
+89
+00:04:01,159 --> 00:04:04,920
+elementos arquiteturais E como eles
+
+90
+00:04:02,599 --> 00:04:06,760
+estão relacionados mas em geral não é o
+
+91
+00:04:04,920 --> 00:04:08,920
+total de elementos é apenas uma parte
+
+92
+00:04:06,760 --> 00:04:11,159
+por isso elas são chamadas visões porque
+
+93
+00:04:08,920 --> 00:04:14,560
+elas enfocam um aspecto específico
+
+94
+00:04:11,159 --> 00:04:16,919
+daquela estrutura então por exemplo Eh
+
+95
+00:04:14,560 --> 00:04:20,079
+vamos supor a estrutura complexa do
+
+96
+00:04:16,919 --> 00:04:22,840
+corpo humano ela é difícil de
+
+97
+00:04:20,079 --> 00:04:26,040
+compreender Então dessa forma nós
+
+98
+00:04:22,840 --> 00:04:28,479
+passamos a estudá-la em visões em que
+
+99
+00:04:26,040 --> 00:04:30,759
+nós enfocamos apenas uma faceta apenas
+
+100
+00:04:28,479 --> 00:04:33,000
+uma característica apenas um aspecto
+
+101
+00:04:30,759 --> 00:04:35,199
+dessa estrutura então aqui eu tenho
+
+102
+00:04:33,000 --> 00:04:39,280
+cinco visões diferentes do corpo humano
+
+103
+00:04:35,199 --> 00:04:43,240
+eu tenho a visão nervosa do sistema
+
+104
+00:04:39,280 --> 00:04:45,800
+nervoso onde identifico o cérebro e os
+
+105
+00:04:43,240 --> 00:04:48,759
+os seus neurônios as suas terminações
+
+106
+00:04:45,800 --> 00:04:50,440
+nervosas aqui eu tenho uma visão do
+
+107
+00:04:48,759 --> 00:04:51,720
+sistema vascular que basicamente eu
+
+108
+00:04:50,440 --> 00:04:54,680
+identifico
+
+109
+00:04:51,720 --> 00:04:57,680
+a As veias e
+
+110
+00:04:54,680 --> 00:05:01,120
+artérias aqui eu tenho uma visão dos
+
+111
+00:04:57,680 --> 00:05:04,759
+órgãos internos do do corpo humano aqui
+
+112
+00:05:01,120 --> 00:05:06,759
+eu tenho uma visão de como ela é ele é
+
+113
+00:05:04,759 --> 00:05:09,199
+estruturado em termos de músculos como é
+
+114
+00:05:06,759 --> 00:05:11,120
+que como a estrutura muscular do corpo
+
+115
+00:05:09,199 --> 00:05:14,080
+humano e aqui eu tenho uma visão do
+
+116
+00:05:11,120 --> 00:05:16,479
+esqueleto do corpo humano Então são
+
+117
+00:05:14,080 --> 00:05:21,600
+cinco visões diferentes para a mesma
+
+118
+00:05:16,479 --> 00:05:24,280
+estrutura então H com relação às visões
+
+119
+00:05:21,600 --> 00:05:26,759
+arquiteturais A lógica é a mesma nós
+
+120
+00:05:24,280 --> 00:05:28,960
+apresentamos diversas visões da
+
+121
+00:05:26,759 --> 00:05:31,400
+estrutura para compreender melhor
+
+122
+00:05:28,960 --> 00:05:34,400
+determinadas as facetas
+
+123
+00:05:31,400 --> 00:05:37,280
+dela então nós temos várias visões
+
+124
+00:05:34,400 --> 00:05:40,240
+arquiteturais entre elas nós temos a
+
+125
+00:05:37,280 --> 00:05:42,520
+visão conceitual a visão lógica a visão
+
+126
+00:05:40,240 --> 00:05:44,479
+de processo a visão de desenvolvimento e
+
+127
+00:05:42,520 --> 00:05:45,840
+a visão física vamos falar um pouco
+
+128
+00:05:44,479 --> 00:05:49,960
+sobre cada uma
+
+129
+00:05:45,840 --> 00:05:53,120
+delas a visão conceitual ela é uma visão
+
+130
+00:05:49,960 --> 00:05:55,840
+abstrata do software ela serve de base
+
+131
+00:05:53,120 --> 00:05:58,560
+para decomposição dos requisitos de alto
+
+132
+00:05:55,840 --> 00:06:01,039
+nível em especificações mais detalhadas
+
+133
+00:05:58,560 --> 00:06:03,600
+então eu posso ter eh requisitos de
+
+134
+00:06:01,039 --> 00:06:05,520
+negócio e requisitos de usuário e a
+
+135
+00:06:03,600 --> 00:06:08,639
+partir da produção dessa visão eu posso
+
+136
+00:06:05,520 --> 00:06:12,560
+produzir eh requisitos de sistema
+
+137
+00:06:08,639 --> 00:06:14,720
+ah essa visão ela a produção dessa visão
+
+138
+00:06:12,560 --> 00:06:18,080
+ela auxilia os engenheiros a tomarem
+
+139
+00:06:14,720 --> 00:06:21,120
+decisões sobre como os componentes
+
+140
+00:06:18,080 --> 00:06:22,880
+poderão ser utilizados se existem
+
+141
+00:06:21,120 --> 00:06:26,840
+componentes que podem ser utilizados
+
+142
+00:06:22,880 --> 00:06:31,000
+nessa arquitetura específica
+
+143
+00:06:26,840 --> 00:06:33,360
+eh a produção dessa visão exige que seja
+
+144
+00:06:31,000 --> 00:06:34,919
+consultada a especificação de requisitos
+
+145
+00:06:33,360 --> 00:06:37,800
+a especificação de requisitos
+
+146
+00:06:34,919 --> 00:06:39,280
+basicamente é um documento que detalha
+
+147
+00:06:37,800 --> 00:06:41,000
+os requisitos funcionais e não
+
+148
+00:06:39,280 --> 00:06:43,919
+funcionais que foram identificados para
+
+149
+00:06:41,000 --> 00:06:46,199
+aquele software a ênfase está nos
+
+150
+00:06:43,919 --> 00:06:47,639
+requisitos não funcionais e nos modelos
+
+151
+00:06:46,199 --> 00:06:50,039
+de caso de uso
+
+152
+00:06:47,639 --> 00:06:52,759
+eh requisitos não funcionais são
+
+153
+00:06:50,039 --> 00:06:56,360
+requisitos Gerais que devem ser seguidos
+
+154
+00:06:52,759 --> 00:06:58,599
+pelo sistema comum todo como por exemplo
+
+155
+00:06:56,360 --> 00:07:02,080
+eh requisitos não funcionais de
+
+156
+00:06:58,599 --> 00:07:05,120
+desempenho usabilidade manutenibilidade
+
+157
+00:07:02,080 --> 00:07:08,440
+escalabilidade confiabilidade proteção
+
+158
+00:07:05,120 --> 00:07:11,599
+segurança e diversos outros e os modelos
+
+159
+00:07:08,440 --> 00:07:13,639
+de caso de uso eles identificam os
+
+160
+00:07:11,599 --> 00:07:15,919
+diversos requisitos funcionais que irão
+
+161
+00:07:13,639 --> 00:07:18,199
+compor o sistema identificando seus
+
+162
+00:07:15,919 --> 00:07:20,360
+diversos cenários
+
+163
+00:07:18,199 --> 00:07:22,280
+ah durante a produção da Visão
+
+164
+00:07:20,360 --> 00:07:24,400
+conceitual a própria especificação de
+
+165
+00:07:22,280 --> 00:07:27,400
+requisitos ela pode ser evoluída pode
+
+166
+00:07:24,400 --> 00:07:31,520
+ser melhorada e os próprios modelos de
+
+167
+00:07:27,400 --> 00:07:35,440
+caso de uso também podem sofrer evolução
+
+168
+00:07:31,520 --> 00:07:38,160
+nós temos agora a visão lógica que ela
+
+169
+00:07:35,440 --> 00:07:41,599
+mostra Abstrações fundamentais do
+
+170
+00:07:38,160 --> 00:07:44,560
+sistema em termos de objetos ou classes
+
+171
+00:07:41,599 --> 00:07:47,120
+que irão compor esse sistema modelos de
+
+172
+00:07:44,560 --> 00:07:48,840
+classes conceituais que são modelos de
+
+173
+00:07:47,120 --> 00:07:50,039
+classes produzidos ainda durante a fase
+
+174
+00:07:48,840 --> 00:07:52,680
+de Engenharia e requisitos que
+
+175
+00:07:50,039 --> 00:07:54,680
+identificam somente classes de entidade
+
+176
+00:07:52,680 --> 00:07:57,800
+que são classes relacionados diretamente
+
+177
+00:07:54,680 --> 00:08:00,159
+ao domínio do problema que provavelmente
+
+178
+00:07:57,800 --> 00:08:02,120
+serão persistentes ou se seus objetos
+
+179
+00:08:00,159 --> 00:08:04,240
+deverão ser gravados em disco e que
+
+180
+00:08:02,120 --> 00:08:06,560
+conterão a lógica do
+
+181
+00:08:04,240 --> 00:08:08,879
+negócio também podde ser produzidos
+
+182
+00:08:06,560 --> 00:08:11,280
+modelos de objetos que são basicamente
+
+183
+00:08:08,879 --> 00:08:14,520
+uma visão de como alguns objetos das
+
+184
+00:08:11,280 --> 00:08:15,639
+classes contidas no modelo de classes eh
+
+185
+00:08:14,520 --> 00:08:20,520
+se
+
+186
+00:08:15,639 --> 00:08:24,400
+comportarão existe como eles estarão
+
+187
+00:08:20,520 --> 00:08:28,520
+ã em uma determinada visão daquela
+
+188
+00:08:24,400 --> 00:08:31,120
+classe uma forma de ilustrar como ã
+
+189
+00:08:28,520 --> 00:08:34,599
+auxiliar a comprender aquela classe
+
+190
+00:08:31,120 --> 00:08:37,599
+eh se produz um modelo de objetos então
+
+191
+00:08:34,599 --> 00:08:41,599
+o modelo de objetos apresenta uma visão
+
+192
+00:08:37,599 --> 00:08:44,640
+de como alguns objetos das
+
+193
+00:08:41,599 --> 00:08:46,480
+classes estarão representados existirão
+
+194
+00:08:44,640 --> 00:08:50,480
+se comportarão em determinado momento
+
+195
+00:08:46,480 --> 00:08:50,480
+como eles estarão relacionados entre si
+
+196
+00:08:50,800 --> 00:08:57,519
+ã
+
+197
+00:08:52,519 --> 00:09:00,120
+a a visão lógica Então ela desenvolve
+
+198
+00:08:57,519 --> 00:09:02,360
+consulta e aperfeiçoa
+
+199
+00:09:00,120 --> 00:09:03,880
+modelos de classes e modelos de objetos
+
+200
+00:09:02,360 --> 00:09:05,200
+principalmente modelos de classes
+
+201
+00:09:03,880 --> 00:09:09,720
+conceituais
+
+202
+00:09:05,200 --> 00:09:12,160
+Ah e nessa visão deve ser possível
+
+203
+00:09:09,720 --> 00:09:14,480
+relacionar os interesses das partes
+
+204
+00:09:12,160 --> 00:09:17,720
+interessadas dos clientes dos usuários
+
+205
+00:09:14,480 --> 00:09:19,680
+com as entidades as entidades no caso
+
+206
+00:09:17,720 --> 00:09:21,959
+são classes de entidade que como eu
+
+207
+00:09:19,680 --> 00:09:24,240
+falei estão relacionados diretamente ao
+
+208
+00:09:21,959 --> 00:09:25,640
+domínio do problema então se nós foss
+
+209
+00:09:24,240 --> 00:09:29,440
+fazer um exemplo do sistema de
+
+210
+00:09:25,640 --> 00:09:34,160
+biblioteca classe de entidade seriam eh
+
+211
+00:09:29,440 --> 00:09:36,839
+empréstimo seriam livro exemplar autor
+
+212
+00:09:34,160 --> 00:09:39,959
+esse tipo de coisa se fosse o sistema
+
+213
+00:09:36,839 --> 00:09:44,360
+bancário as classes de entidades seriam
+
+214
+00:09:39,959 --> 00:09:49,320
+ã conta corrente ou conta especial conta
+
+215
+00:09:44,360 --> 00:09:51,959
+poupança ã pessoas físicas pessoas eh
+
+216
+00:09:49,320 --> 00:09:55,839
+jurídicas movimentos que ocorrem sobre
+
+217
+00:09:51,959 --> 00:09:58,640
+as contas esse tipo de coisa
+
+218
+00:09:55,839 --> 00:10:02,519
+Ah nós temos também a visão de processo
+
+219
+00:09:58,640 --> 00:10:04,920
+ela mostra como em tempo de execução o
+
+220
+00:10:02,519 --> 00:10:06,399
+software será composto de diversos
+
+221
+00:10:04,920 --> 00:10:10,000
+processos
+
+222
+00:10:06,399 --> 00:10:11,680
+interativos Então ela permite analisar
+
+223
+00:10:10,000 --> 00:10:14,680
+as características não funcionais do
+
+224
+00:10:11,680 --> 00:10:18,560
+software e para isso ela pode se
+
+225
+00:10:14,680 --> 00:10:20,920
+produzir modelos de atividade sequência
+
+226
+00:10:18,560 --> 00:10:25,079
+visão Geral de interação que são todos
+
+227
+00:10:20,920 --> 00:10:28,200
+diagramas do ML ou mesmo diagramas BPMN
+
+228
+00:10:25,079 --> 00:10:29,760
+para identificar o processo como um todo
+
+229
+00:10:28,200 --> 00:10:31,320
+embora essa isso também também pode ser
+
+230
+00:10:29,760 --> 00:10:33,680
+feito por meio da Visão Geral de
+
+231
+00:10:31,320 --> 00:10:36,639
+interação
+
+232
+00:10:33,680 --> 00:10:40,360
+ã e nós temos a visão de
+
+233
+00:10:36,639 --> 00:10:43,600
+desenvolvimento ela decompõe o software
+
+234
+00:10:40,360 --> 00:10:45,160
+em diversos componentes determinar para
+
+235
+00:10:43,600 --> 00:10:48,920
+determinar como
+
+236
+00:10:45,160 --> 00:10:51,920
+eh as funcionalidades as classes serão
+
+237
+00:10:48,920 --> 00:10:53,959
+encapsuladas por cada componente e como
+
+238
+00:10:51,920 --> 00:10:56,639
+esses componentes deverão ser
+
+239
+00:10:53,959 --> 00:10:58,120
+desenvolvidos Então essa visão é útil
+
+240
+00:10:56,639 --> 00:11:00,760
+para o gerenciamento do projeto de
+
+241
+00:10:58,120 --> 00:11:02,880
+software e e para auxiliar a produzir
+
+242
+00:11:00,760 --> 00:11:05,480
+essa visão nós podemos criar modelos de
+
+243
+00:11:02,880 --> 00:11:07,959
+componentes da
+
+244
+00:11:05,480 --> 00:11:10,920
+uml e nós temos finalmente a visão
+
+245
+00:11:07,959 --> 00:11:13,160
+física que mostra o hardware necessário
+
+246
+00:11:10,920 --> 00:11:14,519
+para suportar o software e como os
+
+247
+00:11:13,160 --> 00:11:17,760
+componentes do software estarão
+
+248
+00:11:14,519 --> 00:11:22,240
+distribuídos nesse hardware em termos de
+
+249
+00:11:17,760 --> 00:11:24,639
+servidores por exemplo ela é útil quando
+
+250
+00:11:22,240 --> 00:11:28,480
+o sistema é um sistema distribuído entre
+
+251
+00:11:24,639 --> 00:11:30,519
+vários computadores e ela auxilia na no
+
+252
+00:11:28,480 --> 00:11:32,279
+planejamento implantação do software
+
+253
+00:11:30,519 --> 00:11:33,560
+então para produzir Essa visão nós
+
+254
+00:11:32,279 --> 00:11:35,680
+podemos utilizar o diagrama de
+
+255
+00:11:33,560 --> 00:11:40,240
+implantação da
+
+256
+00:11:35,680 --> 00:11:42,040
+uml então nós concluímos mais essa aula
+
+257
+00:11:40,240 --> 00:11:44,240
+eu espero que esse conteúdo tenha sido
+
+258
+00:11:42,040 --> 00:11:46,000
+útil se vocês gostaram dessa aula eu
+
+259
+00:11:44,240 --> 00:11:48,959
+peço que compartilhem com quem possa se
+
+260
+00:11:46,000 --> 00:11:50,560
+interessar curtam o vídeo e se vocês
+
+261
+00:11:48,959 --> 00:11:53,279
+ainda não estão inscritos eu peço que se
+
+262
+00:11:50,560 --> 00:11:57,120
+inscrevam obrigado pela atenção nós nos
+
+263
+00:11:53,279 --> 00:11:57,120
+vemos nas próximas aulas
+

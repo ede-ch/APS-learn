@@ -1,0 +1,3380 @@
+1
+00:00:01,760 --> 00:00:05,759
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,600 --> 00:00:08,040
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,759 --> 00:00:09,599
+professor Denis Gets e eu já atuo na aa
+
+4
+00:00:08,040 --> 00:00:11,480
+na área de modelagem de software há
+
+5
+00:00:09,599 --> 00:00:12,840
+vários anos eu tenho quatro livros
+
+6
+00:00:11,480 --> 00:00:14,280
+publicados sobre o assunto e eu já
+
+7
+00:00:12,840 --> 00:00:15,759
+ministrei diversas palestras cursos
+
+8
+00:00:14,280 --> 00:00:17,960
+técnicos sobre modelagem de software
+
+9
+00:00:15,759 --> 00:00:20,199
+utilizando a linguagem uml na aula de
+
+10
+00:00:17,960 --> 00:00:23,000
+hoje eu vou continuar com o tema sobre
+
+11
+00:00:20,199 --> 00:00:28,320
+negociação de requisitos dessa vez
+
+12
+00:00:23,000 --> 00:00:30,880
+abordando a metodologia Easy winwin uma
+
+13
+00:00:28,320 --> 00:00:35,360
+técnica de negociação de requisitos
+
+14
+00:00:30,880 --> 00:00:35,360
+colaborativo Então vamos iniciar a nossa
+
+15
+00:00:38,200 --> 00:00:45,039
+aula então como eu falei nós vamos
+
+16
+00:00:41,719 --> 00:00:48,320
+abordar hoje a Easy winwin ou a ganha
+
+17
+00:00:45,039 --> 00:00:50,399
+ganha fácil que é uma técnica de
+
+18
+00:00:48,320 --> 00:00:53,280
+negociação de requisitos ou uma
+
+19
+00:00:50,399 --> 00:00:56,960
+metodologia de negociação de requisitos
+
+20
+00:00:53,280 --> 00:01:00,480
+colaborativa Então vamos iniciar esse
+
+21
+00:00:56,960 --> 00:01:02,760
+conteúdo então a Easy winwin foi
+
+22
+00:01:00,480 --> 00:01:06,400
+proposta pela primeira vez por Paul
+
+23
+00:01:02,760 --> 00:01:08,720
+Green berer e Robert Briggs ela se
+
+24
+00:01:06,400 --> 00:01:11,360
+baseia no modelo de negociação ganha
+
+25
+00:01:08,720 --> 00:01:14,960
+ganha ou no modelo de negociação winwin
+
+26
+00:01:11,360 --> 00:01:17,520
+que já foi ensinado em vídeos
+
+27
+00:01:14,960 --> 00:01:20,320
+anteriores ela pretende fornecer uma
+
+28
+00:01:17,520 --> 00:01:23,000
+comunicação estruturada entre as partes
+
+29
+00:01:20,320 --> 00:01:25,079
+interessadas durante o processo de
+
+30
+00:01:23,000 --> 00:01:27,040
+negociação de requisitos Lembrando que
+
+31
+00:01:25,079 --> 00:01:28,759
+parte interessada é qualquer pessoa que
+
+32
+00:01:27,040 --> 00:01:31,600
+tem interesse no desenvolvimento do
+
+33
+00:01:28,759 --> 00:01:33,040
+software ou a afetará ou será afetado
+
+34
+00:01:31,600 --> 00:01:36,119
+por ele
+
+35
+00:01:33,040 --> 00:01:39,920
+ã Então
+
+36
+00:01:36,119 --> 00:01:43,240
+essa essa metodologia Por meio dessa
+
+37
+00:01:39,920 --> 00:01:46,000
+comunicação estruturada ela auxilia as
+
+38
+00:01:43,240 --> 00:01:48,280
+partes interessadas a obter uma
+
+39
+00:01:46,000 --> 00:01:51,119
+compreensão melhor e mais minuciosa do
+
+40
+00:01:48,280 --> 00:01:53,479
+problema e permite aprendizado
+
+41
+00:01:51,119 --> 00:01:56,079
+cooperativo considerando os pontos de
+
+42
+00:01:53,479 --> 00:01:59,960
+vista dos diversos participantes das
+
+43
+00:01:56,079 --> 00:01:59,960
+diversas partes interessadas
+
+44
+00:02:00,119 --> 00:02:05,920
+então a a Easy winwin ela combina o
+
+45
+00:02:03,439 --> 00:02:08,360
+modelo ganha ganha com técnicas de
+
+46
+00:02:05,920 --> 00:02:12,120
+conhecimento colaborativos e a automação
+
+47
+00:02:08,360 --> 00:02:14,920
+de um sistema de suporte de grupo um
+
+48
+00:02:12,120 --> 00:02:17,000
+sist esse tipo de software o sistema de
+
+49
+00:02:14,920 --> 00:02:21,319
+suporte grupo também chamado de group
+
+50
+00:02:17,000 --> 00:02:23,519
+support System ou GSS é uma suite de
+
+51
+00:02:21,319 --> 00:02:26,680
+ferramentas de software que tem o
+
+52
+00:02:23,519 --> 00:02:29,879
+objetivo de auxiliar na criação
+
+53
+00:02:26,680 --> 00:02:31,280
+manutenção e mudança de padrões
+
+54
+00:02:29,879 --> 00:02:33,920
+interação de
+
+55
+00:02:31,280 --> 00:02:38,280
+Grupo
+
+56
+00:02:33,920 --> 00:02:39,840
+Ah bom a isin obviamente ela é aplicada
+
+57
+00:02:38,280 --> 00:02:43,519
+durante a engenheria e
+
+58
+00:02:39,840 --> 00:02:46,159
+requisitos para diversas funções
+
+59
+00:02:43,519 --> 00:02:48,879
+principalmente para solucionar conflitos
+
+60
+00:02:46,159 --> 00:02:51,920
+mas também para auxiliar na construção
+
+61
+00:02:48,879 --> 00:02:54,920
+de uma visão de projeto compartilhado na
+
+62
+00:02:51,920 --> 00:02:56,879
+definição de requisitos de alto nível e
+
+63
+00:02:54,920 --> 00:02:58,400
+no detalhamento de requisitos de forma a
+
+64
+00:02:56,879 --> 00:03:01,319
+identificar características
+
+65
+00:02:58,400 --> 00:03:03,480
+funcionalidades e propi do software e na
+
+66
+00:03:01,319 --> 00:03:06,000
+identificação de requisitos que permitam
+
+67
+00:03:03,480 --> 00:03:09,720
+a transição do sistema para o cliente e
+
+68
+00:03:06,000 --> 00:03:14,640
+os usuários finais
+
+69
+00:03:09,720 --> 00:03:17,200
+ah a e winwin ela tem oito passos nós
+
+70
+00:03:14,640 --> 00:03:20,799
+vamos falar sobre cada um deles Aqui nós
+
+71
+00:03:17,200 --> 00:03:23,480
+temos um resumo que são refin e expandir
+
+72
+00:03:20,799 --> 00:03:25,000
+tópicos de negociação produzir condições
+
+73
+00:03:23,480 --> 00:03:27,480
+de ganho por meio de Tempestades
+
+74
+00:03:25,000 --> 00:03:29,920
+cerebrais convergir Nas condições de
+
+75
+00:03:27,480 --> 00:03:33,560
+Vitória definir um glossário de termo
+
+76
+00:03:29,920 --> 00:03:36,040
+chave priorizar condições de ganho fazer
+
+77
+00:03:33,560 --> 00:03:39,480
+surgir questões e restrições estruturar
+
+78
+00:03:36,040 --> 00:03:42,519
+a árvore ganha ganha o árvore de Vitória
+
+79
+00:03:39,480 --> 00:03:44,640
+eh e organizar os requisitos os
+
+80
+00:03:42,519 --> 00:03:48,239
+resultados da da negociação nós vamos
+
+81
+00:03:44,640 --> 00:03:48,239
+falar um pouco sobre cada um desses
+
+82
+00:03:48,439 --> 00:03:55,680
+Passos o primeiro passo então é refinar
+
+83
+00:03:52,000 --> 00:03:59,120
+e Expandir os tópicos de negociação
+
+84
+00:03:55,680 --> 00:04:02,120
+então para isso eh os participantes eles
+
+85
+00:03:59,120 --> 00:04:05,239
+recebem documento geral compartilhado
+
+86
+00:04:02,120 --> 00:04:08,840
+que eles visualizam esse documento ele
+
+87
+00:04:05,239 --> 00:04:11,040
+contém uma taxonomia ou seja um conjunto
+
+88
+00:04:08,840 --> 00:04:13,120
+de categorias a respeito de requisitos
+
+89
+00:04:11,040 --> 00:04:15,959
+do sistema Então os requisitos são
+
+90
+00:04:13,120 --> 00:04:17,759
+classificados em diversas categorias por
+
+91
+00:04:15,959 --> 00:04:20,079
+meio desse documento se tenta
+
+92
+00:04:17,759 --> 00:04:22,919
+estabelecer as maneiras de ganhar em
+
+93
+00:04:20,079 --> 00:04:24,440
+cada categoria durante o desenvolvimento
+
+94
+00:04:22,919 --> 00:04:28,199
+do
+
+95
+00:04:24,440 --> 00:04:30,960
+produto e as partes devem revisar o
+
+96
+00:04:28,199 --> 00:04:36,160
+documento e fazer sugestões de como
+
+97
+00:04:30,960 --> 00:04:36,160
+adaptar esse documento para cada projeto
+
+98
+00:04:36,800 --> 00:04:43,160
+específico ainda no passo de refinar e
+
+99
+00:04:39,800 --> 00:04:44,479
+expandir tópicos então ah durante a
+
+100
+00:04:43,160 --> 00:04:46,560
+revisão desse documento durante a
+
+101
+00:04:44,479 --> 00:04:50,000
+revisão do documento de taxonomia
+
+102
+00:04:46,560 --> 00:04:53,600
+eh isto serve a diversos
+
+103
+00:04:50,000 --> 00:04:57,280
+propósitos como o primeiro deles
+
+104
+00:04:53,600 --> 00:05:00,000
+eh lembrar as partes interessadas a
+
+105
+00:04:57,280 --> 00:05:01,800
+respeito de vários conceitos que elas
+
+106
+00:05:00,000 --> 00:05:05,440
+considerar e que muitas vezes Elas
+
+107
+00:05:01,800 --> 00:05:08,280
+costumam negligenciar como por exemplo
+
+108
+00:05:05,440 --> 00:05:10,000
+estabelecer as condições de Vitória a
+
+109
+00:05:08,280 --> 00:05:12,600
+respeito do requisito não funcional de
+
+110
+00:05:10,000 --> 00:05:15,039
+confiabilidade ou de desempenho ou de
+
+111
+00:05:12,600 --> 00:05:17,680
+proteção ou de escalabilidade entre
+
+112
+00:05:15,039 --> 00:05:22,000
+outros dependendo do
+
+113
+00:05:17,680 --> 00:05:25,160
+projeto um outro propósito é que
+
+114
+00:05:22,000 --> 00:05:28,000
+ah a medida que elas vão suprimir
+
+115
+00:05:25,160 --> 00:05:31,440
+algumas partes da da taxonomia que podem
+
+116
+00:05:28,000 --> 00:05:36,319
+não ser úteis ao determinado projeto
+
+117
+00:05:31,440 --> 00:05:39,280
+elas elaboram outras eh partes ou e
+
+118
+00:05:36,319 --> 00:05:40,639
+outras classificações dessa hum dessa
+
+119
+00:05:39,280 --> 00:05:43,680
+taxonomia
+
+120
+00:05:40,639 --> 00:05:47,080
+ã que permitem auxiliar a produzir
+
+121
+00:05:43,680 --> 00:05:53,080
+suposições e restrições sobre
+
+122
+00:05:47,080 --> 00:05:55,880
+projeto e ainda a a taxonomia que é
+
+123
+00:05:53,080 --> 00:06:00,080
+produzida ela se torna um arcab bolso ou
+
+124
+00:05:55,880 --> 00:06:01,960
+seja um Framework ou seja uma base para
+
+125
+00:06:00,080 --> 00:06:05,240
+organizar as condições de ganho
+
+126
+00:06:01,960 --> 00:06:07,120
+emergentes e também ela permite fornecer
+
+127
+00:06:05,240 --> 00:06:10,160
+uma lista de
+
+128
+00:06:07,120 --> 00:06:13,720
+verificação para garantir a
+
+129
+00:06:10,160 --> 00:06:13,720
+completude do trabalho
+
+130
+00:06:15,520 --> 00:06:22,759
+eh aliás para se testar se e mais
+
+131
+00:06:19,199 --> 00:06:27,280
+trabalho é necessário ao longo do
+
+132
+00:06:22,759 --> 00:06:30,960
+projeto bom ainda durante a o refino e
+
+133
+00:06:27,280 --> 00:06:33,160
+expansão de tópicos de negociação ah
+
+134
+00:06:30,960 --> 00:06:34,280
+Essas atividades elas el citam
+
+135
+00:06:33,160 --> 00:06:38,080
+conhecimento
+
+136
+00:06:34,280 --> 00:06:40,440
+Tácito ou seja elas indicam para as
+
+137
+00:06:38,080 --> 00:06:41,160
+partes interessadas uma lista de tópicos
+
+138
+00:06:40,440 --> 00:06:44,120
+de
+
+139
+00:06:41,160 --> 00:06:46,280
+negociação e permitem perguntar o que
+
+140
+00:06:44,120 --> 00:06:48,000
+está faltando e o que não pertence à
+
+141
+00:06:46,280 --> 00:06:51,280
+lista
+
+142
+00:06:48,000 --> 00:06:54,639
+ah então o conhecimento táo das partes
+
+143
+00:06:51,280 --> 00:06:57,879
+interessadas ela permite iniciar a
+
+144
+00:06:54,639 --> 00:07:00,840
+customização do espaço de
+
+145
+00:06:57,879 --> 00:07:02,759
+negociação o segundo passo é produzir
+
+146
+00:07:00,840 --> 00:07:04,720
+condições de ganho através de
+
+147
+00:07:02,759 --> 00:07:06,960
+Tempestades cerebrais tempestade
+
+148
+00:07:04,720 --> 00:07:09,080
+cerebral é uma técnica de licitação que
+
+149
+00:07:06,960 --> 00:07:12,120
+já foi ensinada nesse canal
+
+150
+00:07:09,080 --> 00:07:14,599
+H essencialmente ela permite produzir
+
+151
+00:07:12,120 --> 00:07:17,000
+muitas ideias a respeito de determinado
+
+152
+00:07:14,599 --> 00:07:20,520
+tema e as ideias são livres elas não
+
+153
+00:07:17,000 --> 00:07:23,919
+podem ser criticadas ou cerceadas
+
+154
+00:07:20,520 --> 00:07:26,360
+Ah então é aplicado uma tempestade
+
+155
+00:07:23,919 --> 00:07:29,720
+cerebral em um curto período de
+
+156
+00:07:26,360 --> 00:07:32,280
+tempo e as partes interessadas que e
+
+157
+00:07:29,720 --> 00:07:34,800
+elas apresentam as condições de Vitória
+
+158
+00:07:32,280 --> 00:07:37,479
+que elas conseguiram imaginar que elas
+
+159
+00:07:34,800 --> 00:07:40,639
+conseguiram produzir durante esse tempo
+
+160
+00:07:37,479 --> 00:07:44,240
+Ah elas fazem isso utilizando a
+
+161
+00:07:40,639 --> 00:07:47,120
+taxonomia que foi produzida e adaptada
+
+162
+00:07:44,240 --> 00:07:47,120
+na etapa
+
+163
+00:07:47,599 --> 00:07:54,000
+anterior na etapa no Passo seguinte que
+
+164
+00:07:50,720 --> 00:07:59,879
+é convergir Nas condições de Vitória
+
+165
+00:07:54,000 --> 00:08:02,039
+Ah então a equipe ela toma o resultado
+
+166
+00:07:59,879 --> 00:08:05,280
+das sessões de tempestade cerebral que
+
+167
+00:08:02,039 --> 00:08:06,560
+tende a ser livre prolixo com muitas
+
+168
+00:08:05,280 --> 00:08:09,720
+redundâncias
+
+169
+00:08:06,560 --> 00:08:10,599
+com muitas relevâncias com ideias que na
+
+170
+00:08:09,720 --> 00:08:13,400
+verdade
+
+171
+00:08:10,599 --> 00:08:16,440
+eh podem Em algum momento podem em um
+
+172
+00:08:13,400 --> 00:08:19,360
+segundo momento se mostrar não tão úteis
+
+173
+00:08:16,440 --> 00:08:22,360
+então a equipe ela deve filtrar os
+
+174
+00:08:19,360 --> 00:08:24,520
+resultados dess dessas sessões e a
+
+175
+00:08:22,360 --> 00:08:26,479
+partir daí convergir para uma lista de
+
+176
+00:08:24,520 --> 00:08:29,080
+condições de ganho que não sejam
+
+177
+00:08:26,479 --> 00:08:31,360
+redundantes e não sejam ambíguas ou seja
+
+178
+00:08:29,080 --> 00:08:33,560
+não podem ser passíveis de mais de uma
+
+179
+00:08:31,360 --> 00:08:35,159
+interpretação Para isso elas usam
+
+180
+00:08:33,560 --> 00:08:37,039
+conversação oral e eventualmente
+
+181
+00:08:35,159 --> 00:08:39,680
+ferramentas
+
+182
+00:08:37,039 --> 00:08:43,320
+colaborativas
+
+183
+00:08:39,680 --> 00:08:47,839
+ah depois o grupo discute cada condição
+
+184
+00:08:43,320 --> 00:08:51,160
+de ganho para eh compreender
+
+185
+00:08:47,839 --> 00:08:53,600
+eh e produzir uma compreensão
+
+186
+00:08:51,160 --> 00:08:54,920
+compartilhada do significado de cada
+
+187
+00:08:53,600 --> 00:09:00,200
+condição
+
+188
+00:08:54,920 --> 00:09:01,839
+a as partes interessadas elas podem h
+
+189
+00:09:00,200 --> 00:09:05,160
+discutir sobre o significado das
+
+190
+00:09:01,839 --> 00:09:07,279
+condições de ganho mas elas não podem
+
+191
+00:09:05,160 --> 00:09:10,160
+criticar não podem
+
+192
+00:09:07,279 --> 00:09:12,880
+objetar nenhuma das condições de
+
+193
+00:09:10,160 --> 00:09:18,120
+ganho possíveis questões possíveis
+
+194
+00:09:12,880 --> 00:09:18,120
+objeções podem ser discutidas nas etapas
+
+195
+00:09:19,200 --> 00:09:24,839
+seguintes ainda durante a esse passo
+
+196
+00:09:22,120 --> 00:09:26,920
+durante as discussões orais podem
+
+197
+00:09:24,839 --> 00:09:29,600
+eventualmente surgir novas condições de
+
+198
+00:09:26,920 --> 00:09:32,680
+ganho e elas devem ser adicionadas a
+
+199
+00:09:29,600 --> 00:09:37,279
+linha a lista compartilhada também pode
+
+200
+00:09:32,680 --> 00:09:40,160
+surgir termos Chaves durante as
+
+201
+00:09:37,279 --> 00:09:43,120
+discussões que podem ser ter um
+
+202
+00:09:40,160 --> 00:09:46,000
+significado especial para o projeto ou
+
+203
+00:09:43,120 --> 00:09:48,560
+que a equipe não tenha certeza se seu
+
+204
+00:09:46,000 --> 00:09:50,760
+significado seu significado eh pode
+
+205
+00:09:48,560 --> 00:09:53,560
+estar vago confuso
+
+206
+00:09:50,760 --> 00:09:57,079
+ambíguo então esses termos eles são
+
+207
+00:09:53,560 --> 00:10:00,320
+colocados em uma lista que a que será
+
+208
+00:09:57,079 --> 00:10:02,040
+discutida no Passo seguinte
+
+209
+00:10:00,320 --> 00:10:04,040
+que é justamente o de definir um
+
+210
+00:10:02,040 --> 00:10:06,720
+glossário de termo
+
+211
+00:10:04,040 --> 00:10:08,760
+chave então todos os termos Chaves que
+
+212
+00:10:06,720 --> 00:10:11,360
+foram identificados nas etapas
+
+213
+00:10:08,760 --> 00:10:12,800
+anteriores eles são inseridos em uma
+
+214
+00:10:11,360 --> 00:10:15,120
+lista
+
+215
+00:10:12,800 --> 00:10:18,000
+compartilhada Então a partir daí a
+
+216
+00:10:15,120 --> 00:10:22,519
+equipe se divide em pares e cada par
+
+217
+00:10:18,000 --> 00:10:25,880
+eh começa a definir um conjunto de
+
+218
+00:10:22,519 --> 00:10:27,970
+vários term chave e essas definições são
+
+219
+00:10:25,880 --> 00:10:29,839
+registradas na lista ã
+
+220
+00:10:27,970 --> 00:10:32,800
+[Música]
+
+221
+00:10:29,839 --> 00:10:36,000
+e ao final cada par relata As definições
+
+222
+00:10:32,800 --> 00:10:39,320
+que fo que eles elaboraram para o grupo
+
+223
+00:10:36,000 --> 00:10:39,320
+para a equipe como um todo
+
+224
+00:10:39,920 --> 00:10:49,200
+ah a partir daí o a equipe
+
+225
+00:10:44,839 --> 00:10:52,160
+ela entende o significado elaborado
+
+226
+00:10:49,200 --> 00:10:55,760
+negocia e concorda se estão de acordo
+
+227
+00:10:52,160 --> 00:10:59,720
+com o significado de cada termo
+
+228
+00:10:55,760 --> 00:11:04,079
+eh durante essa
+
+229
+00:10:59,720 --> 00:11:05,639
+essa etapa podem surgir novos termos e
+
+230
+00:11:04,079 --> 00:11:08,880
+se isso ocorrer eles precisam ser
+
+231
+00:11:05,639 --> 00:11:10,959
+adicionados à lista e eles devem ser
+
+232
+00:11:08,880 --> 00:11:14,240
+também definidos E
+
+233
+00:11:10,959 --> 00:11:17,800
+negociados então todos os termos deverão
+
+234
+00:11:14,240 --> 00:11:19,560
+ter um significado único e todas as
+
+235
+00:11:17,800 --> 00:11:22,320
+partes interessadas precisam estar de
+
+236
+00:11:19,560 --> 00:11:25,360
+acordo com isso
+
+237
+00:11:22,320 --> 00:11:27,880
+eh no momento que essas definições são
+
+238
+00:11:25,360 --> 00:11:31,120
+estabelecidas elas passam a ser válidas
+
+239
+00:11:27,880 --> 00:11:33,720
+para todo o projeto e isso é essencial
+
+240
+00:11:31,120 --> 00:11:36,079
+Por uma questão de evitar
+
+241
+00:11:33,720 --> 00:11:38,240
+ambiguidade entre outros problemas que
+
+242
+00:11:36,079 --> 00:11:42,639
+podem causar
+
+243
+00:11:38,240 --> 00:11:44,800
+eh termos com mais de um significado ou
+
+244
+00:11:42,639 --> 00:11:49,040
+significados válidos Como já foi
+
+245
+00:11:44,800 --> 00:11:55,040
+discutido em outros vídeos Mas ela
+
+246
+00:11:49,040 --> 00:11:55,800
+é sobretudo útil quando ocorre mudanças
+
+247
+00:11:55,040 --> 00:11:58,839
+na
+
+248
+00:11:55,800 --> 00:12:00,560
+equipe porque entra uma nova pessoa e
+
+249
+00:11:58,839 --> 00:12:03,560
+ela precisa se
+
+250
+00:12:00,560 --> 00:12:05,639
+inteirar dos termos entre outras
+
+251
+00:12:03,560 --> 00:12:07,800
+informações que estão sendo utilizadas
+
+252
+00:12:05,639 --> 00:12:10,399
+no
+
+253
+00:12:07,800 --> 00:12:11,760
+projeto ainda durante a definição do
+
+254
+00:12:10,399 --> 00:12:14,800
+glossário
+
+255
+00:12:11,760 --> 00:12:18,760
+eh o debate sobre o significado dos
+
+256
+00:12:14,800 --> 00:12:22,639
+termos agrega valor os requisitos
+
+257
+00:12:18,760 --> 00:12:24,519
+H porque a negociação dos significados
+
+258
+00:12:22,639 --> 00:12:27,600
+dos termos muitas vezes pode fazer
+
+259
+00:12:24,519 --> 00:12:30,720
+surgir restrições e suposições sobre o
+
+260
+00:12:27,600 --> 00:12:33,639
+projeto inclusive podem até mesmo surgir
+
+261
+00:12:30,720 --> 00:12:36,040
+novas partes interessadas que precisam
+
+262
+00:12:33,639 --> 00:12:39,240
+ser incluídas no processo de engenharia
+
+263
+00:12:36,040 --> 00:12:42,120
+de requisitos
+
+264
+00:12:39,240 --> 00:12:45,399
+ah como já foi falado anteriormente
+
+265
+00:12:42,120 --> 00:12:48,120
+eh termos podem ter muitos significados
+
+266
+00:12:45,399 --> 00:12:50,160
+isso é muito perigoso para engenheria de
+
+267
+00:12:48,120 --> 00:12:54,000
+quisitos
+
+268
+00:12:50,160 --> 00:12:55,920
+Então nesse caso quando os termos
+
+269
+00:12:54,000 --> 00:12:58,399
+assumem vários significados é preciso
+
+270
+00:12:55,920 --> 00:13:01,440
+definir um termo mais específico para
+
+271
+00:12:58,399 --> 00:13:04,360
+cada ificado e esses termos devem ser
+
+272
+00:13:01,440 --> 00:13:06,839
+adicionados à lista ou em outras
+
+273
+00:13:04,360 --> 00:13:09,720
+situações pode acontecer de haver vários
+
+274
+00:13:06,839 --> 00:13:12,600
+termos com o mesmo significado vários
+
+275
+00:13:09,720 --> 00:13:14,519
+sinônimos então nessas situações deve se
+
+276
+00:13:12,600 --> 00:13:17,440
+escolher somente um deles e todos os
+
+277
+00:13:14,519 --> 00:13:20,440
+outros devem ser descartados somente um
+
+278
+00:13:17,440 --> 00:13:23,959
+termo com somente um significado deve
+
+279
+00:13:20,440 --> 00:13:25,050
+ser aceito no glossário e aceito durante
+
+280
+00:13:23,959 --> 00:13:26,720
+todo o projeto de
+
+281
+00:13:25,050 --> 00:13:28,600
+[Música]
+
+282
+00:13:26,720 --> 00:13:30,040
+desenvolvimento ainda durante o
+
+283
+00:13:28,600 --> 00:13:33,240
+glossário
+
+284
+00:13:30,040 --> 00:13:35,480
+essa etapa ela pode se repetir muitas
+
+285
+00:13:33,240 --> 00:13:35,480
+vezes
+
+286
+00:13:36,079 --> 00:13:42,800
+ã a medida em que a equipe vai
+
+287
+00:13:38,480 --> 00:13:45,440
+identificando novos termos e eh quando
+
+288
+00:13:42,800 --> 00:13:47,519
+todos os termos tiverem sido definidos
+
+289
+00:13:45,440 --> 00:13:51,320
+Então as condições de ganho podem ser
+
+290
+00:13:47,519 --> 00:13:54,440
+redefinidas eh mais precisamente e essa
+
+291
+00:13:51,320 --> 00:13:57,440
+etapa ajuda a desenvolver uma compressão
+
+292
+00:13:54,440 --> 00:14:01,000
+mútua da linguagem todos vão estar
+
+293
+00:13:57,440 --> 00:14:03,000
+trabalhando sobre o mesmo significado
+
+294
+00:14:01,000 --> 00:14:06,160
+para cada termo
+
+295
+00:14:03,000 --> 00:14:09,240
+utilizado e isso eh
+
+296
+00:14:06,160 --> 00:14:11,600
+evitará afirmações ambíguas e que
+
+297
+00:14:09,240 --> 00:14:14,720
+requisitos sejam mal compreendidos e
+
+298
+00:14:11,600 --> 00:14:14,720
+interpretados de maneira
+
+299
+00:14:14,839 --> 00:14:21,199
+errônea depois nós passamos à etapa de
+
+300
+00:14:19,079 --> 00:14:24,079
+priorizar condições de ganho Então como
+
+301
+00:14:21,199 --> 00:14:26,040
+o nome já diz ah as condições de ganho
+
+302
+00:14:24,079 --> 00:14:29,480
+que foram estabelecidas elas são
+
+303
+00:14:26,040 --> 00:14:29,480
+pontuadas ã
+
+304
+00:14:29,759 --> 00:14:33,920
+levando em consideração dois critérios
+
+305
+00:14:32,000 --> 00:14:36,600
+principais a importância para o negócio
+
+306
+00:14:33,920 --> 00:14:40,040
+e a facilidade de realização a
+
+307
+00:14:36,600 --> 00:14:42,959
+importância para o negócio é medida de
+
+308
+00:14:40,040 --> 00:14:45,320
+de acordo com o grau em que o sucesso do
+
+309
+00:14:42,959 --> 00:14:49,399
+projeto depende da realização dessa
+
+310
+00:14:45,320 --> 00:14:51,440
+condição de de Vitória e a facilidade de
+
+311
+00:14:49,399 --> 00:14:54,120
+realização é medida de acordo com o grau
+
+312
+00:14:51,440 --> 00:14:55,759
+e que uma condição de ganho é realmente
+
+313
+00:14:54,120 --> 00:14:58,120
+possível
+
+314
+00:14:55,759 --> 00:15:04,639
+considerando restrições tecnológicas
+
+315
+00:14:58,120 --> 00:15:04,639
+sociais políticas econômicas etc
+
+316
+00:15:04,720 --> 00:15:11,639
+eh então durante a pração de condições
+
+317
+00:15:08,519 --> 00:15:16,440
+de ganho as partes interessadas elas
+
+318
+00:15:11,639 --> 00:15:18,399
+recebem instruções para não votar se não
+
+319
+00:15:16,440 --> 00:15:21,680
+estiverem aptas a avaliar uma
+
+320
+00:15:18,399 --> 00:15:21,680
+determinada condição de ganho
+
+321
+00:15:22,399 --> 00:15:28,040
+eh durante essa primeira etapa
+
+322
+00:15:25,399 --> 00:15:29,519
+a durante essa etapa de preação de
+
+323
+00:15:28,040 --> 00:15:31,639
+condições de ganho
+
+324
+00:15:29,519 --> 00:15:33,360
+as partes interessadas elas registram a
+
+325
+00:15:31,639 --> 00:15:36,360
+sua opinião sobre as condições de ganho
+
+326
+00:15:33,360 --> 00:15:40,240
+é a primeira vez que isso acontece Ah
+
+327
+00:15:36,360 --> 00:15:44,680
+esses resultados essa priorização
+
+328
+00:15:40,240 --> 00:15:46,639
+eh e esses registros de de opinião eles
+
+329
+00:15:44,680 --> 00:15:49,240
+não são usados para eliminar nenhuma
+
+330
+00:15:46,639 --> 00:15:50,759
+condição de ganho eles são utilizados
+
+331
+00:15:49,240 --> 00:15:53,800
+para permitir uma exploração bem
+
+332
+00:15:50,759 --> 00:15:56,519
+estruturada e muito contida nos Passos
+
+333
+00:15:53,800 --> 00:16:00,160
+seguintes
+
+334
+00:15:56,519 --> 00:16:01,880
+Ah no Passo seguinte então se faz surgir
+
+335
+00:16:00,160 --> 00:16:05,079
+questões e restrições
+
+336
+00:16:01,880 --> 00:16:07,319
+então o sistema de suporte grupo ele
+
+337
+00:16:05,079 --> 00:16:10,600
+mostra a variação média de cada condição
+
+338
+00:16:07,319 --> 00:16:12,959
+de ganho para cada critério e o grupo
+
+339
+00:16:10,600 --> 00:16:15,880
+mantém conversações para tentar explicar
+
+340
+00:16:12,959 --> 00:16:20,199
+porque um determinado item eh recebeu
+
+341
+00:16:15,880 --> 00:16:20,199
+avaliações altas ou baixas
+
+342
+00:16:20,319 --> 00:16:25,839
+eh durante essa etapa podem surgir
+
+343
+00:16:23,319 --> 00:16:25,839
+conhecimentos
+
+344
+00:16:26,000 --> 00:16:33,959
+ã com relação a
+
+345
+00:16:30,040 --> 00:16:35,959
+por exemplo a restrições de projeto que
+
+346
+00:16:33,959 --> 00:16:38,040
+são representados como questões
+
+347
+00:16:35,959 --> 00:16:41,519
+associadas a uma determinada condição de
+
+348
+00:16:38,040 --> 00:16:44,000
+ganho também pode surgir suposições
+
+349
+00:16:41,519 --> 00:16:47,399
+que passam a ser representadas como
+
+350
+00:16:44,000 --> 00:16:50,160
+anotações ligadas as condições de
+
+351
+00:16:47,399 --> 00:16:53,759
+ganho eventualmente podde também surgir
+
+352
+00:16:50,160 --> 00:16:56,800
+informações não compartilhadas
+
+353
+00:16:53,759 --> 00:16:59,079
+que represent que são representadas como
+
+354
+00:16:56,800 --> 00:17:01,399
+anotações
+
+355
+00:16:59,079 --> 00:17:03,559
+as condições de ganho e elas contêm
+
+356
+00:17:01,399 --> 00:17:05,880
+conhecimento de algumas poucas partes
+
+357
+00:17:03,559 --> 00:17:09,240
+interessadas que podem revelar por
+
+358
+00:17:05,880 --> 00:17:11,600
+exemplo que um requisito é mais complexo
+
+359
+00:17:09,240 --> 00:17:14,039
+de se desenvolver do que se havia
+
+360
+00:17:11,600 --> 00:17:15,000
+imaginado inicialmente pela maioria das
+
+361
+00:17:14,039 --> 00:17:18,559
+partes
+
+362
+00:17:15,000 --> 00:17:21,559
+interessadas também podem surgir agendas
+
+363
+00:17:18,559 --> 00:17:25,000
+ocultas que serão capturadas como novas
+
+364
+00:17:21,559 --> 00:17:29,120
+condições de Vitória ou de
+
+365
+00:17:25,000 --> 00:17:31,559
+ganho nós passamos então após isso para
+
+366
+00:17:29,120 --> 00:17:33,240
+a estruturação da árvore ganha ganha a
+
+367
+00:17:31,559 --> 00:17:35,919
+estruturação da árvore de
+
+368
+00:17:33,240 --> 00:17:38,120
+Vitória Então nesse passo são
+
+369
+00:17:35,919 --> 00:17:41,039
+identificadas condições de ganho
+
+370
+00:17:38,120 --> 00:17:44,240
+questões opções e concordâncias Como já
+
+371
+00:17:41,039 --> 00:17:46,520
+foi falado eh a respeito da da
+
+372
+00:17:44,240 --> 00:17:49,520
+metodologia ganha ganha condições de
+
+373
+00:17:46,520 --> 00:17:52,000
+ganha são condições de ganho são as
+
+374
+00:17:49,520 --> 00:17:55,720
+condições para que uma parte interessada
+
+375
+00:17:52,000 --> 00:17:58,200
+eh se sinta satisfeita eh com relação
+
+376
+00:17:55,720 --> 00:18:01,039
+aos seus objetivos à suas necessidades
+
+377
+00:17:58,200 --> 00:18:03,679
+as as questões é quando há algum
+
+378
+00:18:01,039 --> 00:18:06,120
+possível conflito ou eventualmente
+
+379
+00:18:03,679 --> 00:18:09,240
+alguma dúvida sobre uma determinada
+
+380
+00:18:06,120 --> 00:18:11,280
+condição de ganho as opções são as
+
+381
+00:18:09,240 --> 00:18:14,440
+formas de resolver essas questões e as
+
+382
+00:18:11,280 --> 00:18:15,840
+concordâncias são quando a as partes
+
+383
+00:18:14,440 --> 00:18:17,640
+interessados concordam com uma
+
+384
+00:18:15,840 --> 00:18:22,240
+determinada
+
+385
+00:18:17,640 --> 00:18:25,520
+opção Então a partir dessa identificação
+
+386
+00:18:22,240 --> 00:18:27,679
+embora essas esses essas informações
+
+387
+00:18:25,520 --> 00:18:31,200
+Principalmente as condições de ganho já
+
+388
+00:18:27,679 --> 00:18:33,840
+venham sido já estejam já venham
+
+389
+00:18:31,200 --> 00:18:37,559
+sendo identificadas ao longo de todos
+
+390
+00:18:33,840 --> 00:18:39,280
+todo esse processo eh a equipe Então ela
+
+391
+00:18:37,559 --> 00:18:41,600
+publica um um
+
+392
+00:18:39,280 --> 00:18:44,559
+esboço compartilhado entre todos os
+
+393
+00:18:41,600 --> 00:18:48,720
+membros em que todas as condições de
+
+394
+00:18:44,559 --> 00:18:52,080
+ganho são representadas como títulos
+
+395
+00:18:48,720 --> 00:18:54,120
+principais e a partir daí são realizados
+
+396
+00:18:52,080 --> 00:18:57,280
+três exames sobre esse exame sobre esse
+
+397
+00:18:54,120 --> 00:19:00,240
+sobre o esboço então no primeiro
+
+398
+00:18:57,280 --> 00:19:03,240
+exame cada parte interessada ler cada
+
+399
+00:19:00,240 --> 00:19:05,440
+condição de ganho e se elas tiverem
+
+400
+00:19:03,240 --> 00:19:08,360
+alguma questão algum conflito com uma
+
+401
+00:19:05,440 --> 00:19:10,360
+com uma condição de ganho alguma dúvida
+
+402
+00:19:08,360 --> 00:19:12,559
+relacionada à condição de ganho Então
+
+403
+00:19:10,360 --> 00:19:14,159
+ela escreve a questão como um subtítulo
+
+404
+00:19:12,559 --> 00:19:15,520
+para condição de Vitória para condição
+
+405
+00:19:14,159 --> 00:19:17,720
+de
+
+406
+00:19:15,520 --> 00:19:19,240
+ganho nesse momento as partes
+
+407
+00:19:17,720 --> 00:19:21,960
+interessadas elas não discutem as
+
+408
+00:19:19,240 --> 00:19:21,960
+questões de voz
+
+409
+00:19:22,000 --> 00:19:27,240
+alta depois no segundo exame cada
+
+410
+00:19:24,679 --> 00:19:31,080
+participante lê cada questão
+
+411
+00:19:27,240 --> 00:19:33,600
+Ah então então se alguma parte
+
+412
+00:19:31,080 --> 00:19:35,679
+interessada ela conseguir pensar em
+
+413
+00:19:33,600 --> 00:19:38,240
+alguma opção alguma alternativa para
+
+414
+00:19:35,679 --> 00:19:40,679
+resolver a questão então ela vai vai
+
+415
+00:19:38,240 --> 00:19:44,360
+registrar a opção como um subtítulo da
+
+416
+00:19:40,679 --> 00:19:46,159
+questão e quando todas as opções quando
+
+417
+00:19:44,360 --> 00:19:48,720
+todas as questões e opções tiverem sido
+
+418
+00:19:46,159 --> 00:19:50,520
+levantadas então o grupo inicia a
+
+419
+00:19:48,720 --> 00:19:54,720
+negociar
+
+420
+00:19:50,520 --> 00:19:57,600
+acordos tenta chegar em concordâncias
+
+421
+00:19:54,720 --> 00:20:00,000
+ah com relação a cerca de 1/3 das
+
+422
+00:19:57,600 --> 00:20:03,640
+condições de ganho geralmente Não Há
+
+423
+00:20:00,000 --> 00:20:06,840
+questões então depois de uma revisão
+
+424
+00:20:03,640 --> 00:20:09,200
+rápida esses itens eles são declarados
+
+425
+00:20:06,840 --> 00:20:13,760
+Como estando automaticamente em
+
+426
+00:20:09,200 --> 00:20:15,880
+concordância E a equipe considera esses
+
+427
+00:20:13,760 --> 00:20:18,360
+itens essas condições de ganho como
+
+428
+00:20:15,880 --> 00:20:20,720
+compromissos que precisam ser cumpridos
+
+429
+00:20:18,360 --> 00:20:24,080
+precisam ser executados
+
+430
+00:20:20,720 --> 00:20:29,640
+ah depois disso então a equipe negocia
+
+431
+00:20:24,080 --> 00:20:32,320
+as questões que não houve eh
+
+432
+00:20:29,640 --> 00:20:35,400
+ainda não se chegou no acordo e passa se
+
+433
+00:20:32,320 --> 00:20:35,400
+o terceiro exame
+
+434
+00:20:36,159 --> 00:20:43,159
+Ah então muitas vezes
+
+435
+00:20:39,640 --> 00:20:45,000
+a algumas das opções que foram postadas
+
+436
+00:20:43,159 --> 00:20:47,720
+a respeito de uma determinada questão
+
+437
+00:20:45,000 --> 00:20:51,400
+ela se torna a base para um
+
+438
+00:20:47,720 --> 00:20:54,039
+acordo isso é o ideal mas em outras
+
+439
+00:20:51,400 --> 00:20:57,720
+situações as partes interessadas
+
+440
+00:20:54,039 --> 00:20:59,799
+elas se engajam se envolvem em
+
+441
+00:20:57,720 --> 00:21:03,080
+discussões bastante longa sobre uma
+
+442
+00:20:59,799 --> 00:21:05,400
+determinada questão então nessas
+
+443
+00:21:03,080 --> 00:21:08,039
+situações Pode ser que surjam mais
+
+444
+00:21:05,400 --> 00:21:09,919
+suposições mais restrições mais termos
+
+445
+00:21:08,039 --> 00:21:12,640
+Chaves mais opções mais condições de
+
+446
+00:21:09,919 --> 00:21:14,520
+ganho e elas devem todas ser inseridas
+
+447
+00:21:12,640 --> 00:21:16,840
+na árvore de Vitória na árvore ganh
+
+448
+00:21:14,520 --> 00:21:16,840
+ganho
+
+449
+00:21:17,960 --> 00:21:23,880
+ah depois disso toda vez que um membro
+
+450
+00:21:20,799 --> 00:21:26,760
+da equipe ela propõe um acordo durante a
+
+451
+00:21:23,880 --> 00:21:30,919
+negociação Então esse acordo ele será
+
+452
+00:21:26,760 --> 00:21:33,480
+digitado como uma opção na árvore e
+
+453
+00:21:30,919 --> 00:21:35,640
+ainda durante a discussão os prós e
+
+454
+00:21:33,480 --> 00:21:39,200
+contras sobre cada opção são registrados
+
+455
+00:21:35,640 --> 00:21:41,279
+como anotações sobre a opção em questão
+
+456
+00:21:39,200 --> 00:21:43,720
+e eventualmente o grupo ele chega a um
+
+457
+00:21:41,279 --> 00:21:47,080
+acordo aceitável e o acordo é escrito
+
+458
+00:21:43,720 --> 00:21:47,080
+como um subtítulo para
+
+459
+00:21:48,720 --> 00:21:54,679
+opção se atinge o equilíbrio ganha ganha
+
+460
+00:21:52,720 --> 00:21:57,520
+quando todas as condições de ganho e
+
+461
+00:21:54,679 --> 00:22:00,880
+todas as opções eh obtiverem um
+
+462
+00:21:57,520 --> 00:22:02,679
+acordo eh também durante essa etapa
+
+463
+00:22:00,880 --> 00:22:04,720
+surgem conhecimentos sobre riscos
+
+464
+00:22:02,679 --> 00:22:07,200
+potenciais e problemas
+
+465
+00:22:04,720 --> 00:22:10,159
+eh eventualmente uma questão ela pode
+
+466
+00:22:07,200 --> 00:22:13,480
+parecer irresolvível para o possuidor da
+
+467
+00:22:10,159 --> 00:22:16,200
+condição de Vitória mas outra parte
+
+468
+00:22:13,480 --> 00:22:17,880
+interessada pode deificar respostas para
+
+469
+00:22:16,200 --> 00:22:20,880
+a questão
+
+470
+00:22:17,880 --> 00:22:20,880
+eh
+
+471
+00:22:21,799 --> 00:22:25,559
+identificada Finalmente nós passamos
+
+472
+00:22:23,720 --> 00:22:27,600
+para a etapa de organizar os resultados
+
+473
+00:22:25,559 --> 00:22:30,039
+da negociação Então as partes
+
+474
+00:22:27,600 --> 00:22:31,640
+interessadas elas postam as suas
+
+475
+00:22:30,039 --> 00:22:33,360
+condições de Vitória em uma lista
+
+476
+00:22:31,640 --> 00:22:36,480
+compartilhada
+
+477
+00:22:33,360 --> 00:22:38,760
+eh em seguida elas postam um conjunto de
+
+478
+00:22:36,480 --> 00:22:42,320
+repositórios que vão representar as
+
+479
+00:22:38,760 --> 00:22:45,760
+diversas categorias da taxonomia que foi
+
+480
+00:22:42,320 --> 00:22:49,120
+eh preparada e adaptada na primeira
+
+481
+00:22:45,760 --> 00:22:52,240
+etapa E a partir daí elas arrastam as
+
+482
+00:22:49,120 --> 00:22:55,440
+condições de ganho para as categorias da
+
+483
+00:22:52,240 --> 00:22:59,760
+taxonomia a que elas julgam que essas
+
+484
+00:22:55,440 --> 00:22:59,760
+condições eh pertencem
+
+485
+00:23:01,960 --> 00:23:08,840
+Ahã depois a equipe ela vai examinar
+
+486
+00:23:06,039 --> 00:23:11,960
+cada repositório com objetivo de revisar
+
+487
+00:23:08,840 --> 00:23:14,320
+o conteúdo do repositório em questão e
+
+488
+00:23:11,960 --> 00:23:17,720
+elas fazem algumas
+
+489
+00:23:14,320 --> 00:23:19,760
+perguntas por exemplo Há alguma coisa
+
+490
+00:23:17,720 --> 00:23:21,520
+nesse repositório que pertença a um
+
+491
+00:23:19,760 --> 00:23:24,200
+repositório
+
+492
+00:23:21,520 --> 00:23:25,840
+diferente se essa se a resposta dessa
+
+493
+00:23:24,200 --> 00:23:27,440
+pergunta for verdadeira então se
+
+494
+00:23:25,840 --> 00:23:31,600
+transfere
+
+495
+00:23:27,440 --> 00:23:34,919
+hã o item para outro
+
+496
+00:23:31,600 --> 00:23:37,000
+repositório outra outra pergunta Há
+
+497
+00:23:34,919 --> 00:23:40,520
+alguma coisa que pertença ao repositório
+
+498
+00:23:37,000 --> 00:23:43,159
+que nós ainda não possuímos nesse caso
+
+499
+00:23:40,520 --> 00:23:45,080
+se for verdadeira a resposta então a
+
+500
+00:23:43,159 --> 00:23:48,480
+equipe deve adicionar uma nova categoria
+
+501
+00:23:45,080 --> 00:23:51,799
+para taxonomia E então mover a condição
+
+502
+00:23:48,480 --> 00:23:54,720
+de ganho para o novo
+
+503
+00:23:51,799 --> 00:23:57,559
+repositório ainda há condições de ganho
+
+504
+00:23:54,720 --> 00:23:59,320
+faltando nesta categoria se a resposta
+
+505
+00:23:57,559 --> 00:24:01,480
+for for verd
+
+506
+00:23:59,320 --> 00:24:05,440
+a equipe captura a nova condição de
+
+507
+00:24:01,480 --> 00:24:08,120
+ganho na árvore ganha ganha e novamente
+
+508
+00:24:05,440 --> 00:24:10,919
+é iniciado uma nova rodada de questões
+
+509
+00:24:08,120 --> 00:24:10,919
+opções e
+
+510
+00:24:12,720 --> 00:24:19,400
+acordos também se uma das categorias for
+
+511
+00:24:16,480 --> 00:24:22,400
+preenchida povoada de forma
+
+512
+00:24:19,400 --> 00:24:25,600
+insuficiente outra iteração do processo
+
+513
+00:24:22,400 --> 00:24:25,600
+Easy Win deve ser
+
+514
+00:24:25,960 --> 00:24:31,919
+executada agora nós vamos ver um exemp
+
+515
+00:24:28,760 --> 00:24:33,799
+simples de aplicação da eas winwin para
+
+516
+00:24:31,919 --> 00:24:35,760
+o sistema de controle de encomendas que
+
+517
+00:24:33,799 --> 00:24:38,480
+nós temos utilizado como exemplo ao
+
+518
+00:24:35,760 --> 00:24:40,720
+longo desses vídeos Então primeiramente
+
+519
+00:24:38,480 --> 00:24:43,360
+vamos refinar e Expandir os tópicos de
+
+520
+00:24:40,720 --> 00:24:45,919
+negociação com relação ao sistema de
+
+521
+00:24:43,360 --> 00:24:48,600
+controle de encomendas O tópico
+
+522
+00:24:45,919 --> 00:24:50,480
+principal diz respeito a implementar um
+
+523
+00:24:48,600 --> 00:24:53,760
+sistema de controle de
+
+524
+00:24:50,480 --> 00:24:57,039
+encomendas que seja capaz de melhorar o
+
+525
+00:24:53,760 --> 00:24:59,960
+rastreamento das encomendas obviamente a
+
+526
+00:24:57,039 --> 00:25:02,720
+eficiência operacional e a comunicação
+
+527
+00:24:59,960 --> 00:25:05,880
+interna de forma a integrar as diversas
+
+528
+00:25:02,720 --> 00:25:08,720
+filiais e distribuidoras parceiras eh da
+
+529
+00:25:05,880 --> 00:25:12,000
+rede de encomendas da rede de entrega de
+
+530
+00:25:08,720 --> 00:25:14,320
+encomendas e nós temos alguns subtópicos
+
+531
+00:25:12,000 --> 00:25:16,720
+que são rastreamento em tempo real das
+
+532
+00:25:14,320 --> 00:25:18,679
+encomendas ferramentas de gestão para o
+
+533
+00:25:16,720 --> 00:25:21,559
+departamento de filiais e o departamento
+
+534
+00:25:18,679 --> 00:25:24,679
+de distribuidoras parceiras
+
+535
+00:25:21,559 --> 00:25:26,080
+eh que permitam eh fluxos de dados
+
+536
+00:25:24,679 --> 00:25:28,960
+integrados
+
+537
+00:25:26,080 --> 00:25:33,240
+eh e também notificações automatizados
+
+538
+00:25:28,960 --> 00:25:35,360
+para os clientes que apresentem o a
+
+539
+00:25:33,240 --> 00:25:38,360
+situação o status da entrega da
+
+540
+00:25:35,360 --> 00:25:38,360
+encomenda
+
+541
+00:25:39,799 --> 00:25:44,279
+Ahã agora nós passamos pro passo de
+
+542
+00:25:42,559 --> 00:25:46,000
+produzir condições de ganho por meio de
+
+543
+00:25:44,279 --> 00:25:49,039
+Tempestades cerebrais Aqui nós já
+
+544
+00:25:46,000 --> 00:25:51,320
+estamos apresentando o resultado Então
+
+545
+00:25:49,039 --> 00:25:53,279
+as condições de ganho para o cliente ele
+
+546
+00:25:51,320 --> 00:25:55,960
+deseja receber atualizações em tempo
+
+547
+00:25:53,279 --> 00:25:59,520
+real sobre a situação da encomenda Isso
+
+548
+00:25:55,960 --> 00:26:01,760
+inclui notificações de atraso ou entrega
+
+549
+00:25:59,520 --> 00:26:04,200
+antecipada para o funcionário de
+
+550
+00:26:01,760 --> 00:26:08,600
+Logística da filial a condição de ganho
+
+551
+00:26:04,200 --> 00:26:11,440
+eh diz respeito a que ele tem acesso a
+
+552
+00:26:08,600 --> 00:26:14,080
+um sistema que Facilite a organização de
+
+553
+00:26:11,440 --> 00:26:17,919
+encomendas a otimização de rotas e a
+
+554
+00:26:14,080 --> 00:26:17,919
+integração automática com o sistema
+
+555
+00:26:18,080 --> 00:26:23,640
+Central para o funcionário de Logística
+
+556
+00:26:20,919 --> 00:26:25,600
+da distribuidora parceira ah é
+
+557
+00:26:23,640 --> 00:26:27,440
+necessário um sistema simples para
+
+558
+00:26:25,600 --> 00:26:30,159
+relatar informações de entrega ao
+
+559
+00:26:27,440 --> 00:26:32,159
+sistema da empresa em tempo real e para
+
+560
+00:26:30,159 --> 00:26:34,080
+o gente de encomendas ele tem
+
+561
+00:26:32,159 --> 00:26:36,559
+necessidade de relatórios e indicadores
+
+562
+00:26:34,080 --> 00:26:38,919
+de desempenho tanto para as filiais
+
+563
+00:26:36,559 --> 00:26:41,440
+quanto para as distribuidoras parceiras
+
+564
+00:26:38,919 --> 00:26:46,320
+de tal forma que ele que seja possível
+
+565
+00:26:41,440 --> 00:26:46,320
+eh monitorar e otimizar o desempenho de
+
+566
+00:26:47,159 --> 00:26:52,440
+entrega passando agora para a etapa de
+
+567
+00:26:49,520 --> 00:26:55,720
+convergir Nas condições de Vitória bom
+
+568
+00:26:52,440 --> 00:26:57,640
+Ah então para o cliente a condição de
+
+569
+00:26:55,720 --> 00:26:59,440
+Vitória é receber notificações precisas
+
+570
+00:26:57,640 --> 00:27:02,919
+sobre citação da
+
+571
+00:26:59,440 --> 00:27:04,840
+Encomenda com atualizações em tempo real
+
+572
+00:27:02,919 --> 00:27:06,240
+já para os funcionários de logística
+
+573
+00:27:04,840 --> 00:27:09,480
+tanto das filiais como para as
+
+574
+00:27:06,240 --> 00:27:12,000
+distribuidoras a condição de Vitória é
+
+575
+00:27:09,480 --> 00:27:13,960
+ferramentas que permitam rastrear de
+
+576
+00:27:12,000 --> 00:27:17,240
+forma precisa
+
+577
+00:27:13,960 --> 00:27:22,679
+eh e que auxilie na gestão eficiente das
+
+578
+00:27:17,240 --> 00:27:25,440
+encomendas além de eh otimizar rotas e o
+
+579
+00:27:22,679 --> 00:27:27,159
+uso de recursos como veículos e
+
+580
+00:27:25,440 --> 00:27:29,520
+motoristas por
+
+581
+00:27:27,159 --> 00:27:31,279
+exemplo e para o gerente de encomendas a
+
+582
+00:27:29,520 --> 00:27:33,200
+condição de Vitória é um sistema que
+
+583
+00:27:31,279 --> 00:27:35,840
+permita monitorar o desempenho de
+
+584
+00:27:33,200 --> 00:27:38,480
+filiais e distribuidoras parceiras
+
+585
+00:27:35,840 --> 00:27:41,640
+Ah que ten a capacidade de gerar
+
+586
+00:27:38,480 --> 00:27:41,640
+relatórios para análise
+
+587
+00:27:43,159 --> 00:27:47,960
+detalhada ah depois é executada a etapa
+
+588
+00:27:45,919 --> 00:27:50,600
+de definir um glossário termo chave aqui
+
+589
+00:27:47,960 --> 00:27:52,519
+nós já temos o resultado os termos
+
+590
+00:27:50,600 --> 00:27:55,120
+Chaves identificados foram encomenda
+
+591
+00:27:52,519 --> 00:27:57,760
+rastreamento em tempo real notificação e
+
+592
+00:27:55,120 --> 00:27:59,399
+distribuidora parceira então encomenda
+
+593
+00:27:57,760 --> 00:28:01,559
+se se refere ao item que precisa ser
+
+594
+00:27:59,399 --> 00:28:05,039
+rastreado e
+
+595
+00:28:01,559 --> 00:28:05,960
+entregue rastreamento em tempo real se
+
+596
+00:28:05,039 --> 00:28:10,320
+refere
+
+597
+00:28:05,960 --> 00:28:12,519
+a a possibilidade de eh determinar a
+
+598
+00:28:10,320 --> 00:28:14,440
+localização e a situação de uma
+
+599
+00:28:12,519 --> 00:28:17,399
+determinada encomenda enquanto ele está
+
+600
+00:28:14,440 --> 00:28:19,960
+sobre transporte notificação
+
+601
+00:28:17,399 --> 00:28:21,760
+eh uma atualização que é enviada a
+
+602
+00:28:19,960 --> 00:28:25,240
+cliente sobre
+
+603
+00:28:21,760 --> 00:28:27,120
+a mudança de situação da de uma
+
+604
+00:28:25,240 --> 00:28:29,840
+encomenda que ele
+
+605
+00:28:27,120 --> 00:28:31,960
+postou e distribuidora parceira são as
+
+606
+00:28:29,840 --> 00:28:34,159
+entidades terceirizadas que operam em
+
+607
+00:28:31,960 --> 00:28:37,640
+regiões que não são cobertas pelas
+
+608
+00:28:34,159 --> 00:28:40,080
+filiais da empresa
+
+609
+00:28:37,640 --> 00:28:42,120
+eh depois nós passamos à etapa de
+
+610
+00:28:40,080 --> 00:28:46,200
+priorização condições de ganho
+
+611
+00:28:42,120 --> 00:28:48,240
+eh foram definidas três prioridades as
+
+612
+00:28:46,200 --> 00:28:50,120
+condições de ganho de alta prioridade
+
+613
+00:28:48,240 --> 00:28:52,720
+são rastreamento tempo real para os
+
+614
+00:28:50,120 --> 00:28:54,519
+clientes e interface de gestão para as
+
+615
+00:28:52,720 --> 00:28:58,399
+equipes de logística das filiais e
+
+616
+00:28:54,519 --> 00:29:00,320
+distribuidoras a
+
+617
+00:28:58,399 --> 00:29:02,799
+as condições de média prioridade são os
+
+618
+00:29:00,320 --> 00:29:05,600
+relatórios de desempenho que integram
+
+619
+00:29:02,799 --> 00:29:08,039
+dados de filiais e distribuidoras e as
+
+620
+00:29:05,600 --> 00:29:10,159
+condições de baixa prioridade diz
+
+621
+00:29:08,039 --> 00:29:11,880
+respeito à costumização das notificações
+
+622
+00:29:10,159 --> 00:29:14,760
+para incluir mais detalhes sobre o
+
+623
+00:29:11,880 --> 00:29:14,760
+horário previsto de
+
+624
+00:29:15,080 --> 00:29:19,559
+entrega depois nós passamos para a etapa
+
+625
+00:29:17,600 --> 00:29:23,399
+de fazer surgir questões e restrições
+
+626
+00:29:19,559 --> 00:29:25,360
+uma questão que surgiu nessa etapa foi
+
+627
+00:29:23,399 --> 00:29:27,399
+como garantir que as distribuidoras
+
+628
+00:29:25,360 --> 00:29:30,159
+parceiras T um sistema de integração
+
+629
+00:29:27,399 --> 00:29:33,559
+fluído para para relatar situações de
+
+630
+00:29:30,159 --> 00:29:35,279
+Encomendas em tempo real e uma restrição
+
+631
+00:29:33,559 --> 00:29:36,840
+que surgiu foi o sistema deve ser
+
+632
+00:29:35,279 --> 00:29:39,000
+compatível com as infraestruturas
+
+633
+00:29:36,840 --> 00:29:41,840
+tecnológicas existentes tanto nas
+
+634
+00:29:39,000 --> 00:29:41,840
+filiais quanto nas
+
+635
+00:29:42,120 --> 00:29:46,919
+distribuidoras depois nós passamos para
+
+636
+00:29:44,240 --> 00:29:49,360
+a estruturação da árvore ganha ganha a
+
+637
+00:29:46,919 --> 00:29:51,360
+primeira condição de ganho o cliente
+
+638
+00:29:49,360 --> 00:29:53,120
+recebe atualizações em tempo real sobre
+
+639
+00:29:51,360 --> 00:29:56,279
+a
+
+640
+00:29:53,120 --> 00:29:58,159
+encomenda questão o sistema consegue
+
+641
+00:29:56,279 --> 00:30:00,640
+enviar notificações precisas de de
+
+642
+00:29:58,159 --> 00:30:04,080
+atraso ou de entrega
+
+643
+00:30:00,640 --> 00:30:05,600
+antecipada opção implementar um sistema
+
+644
+00:30:04,080 --> 00:30:07,279
+de notificação integrado com
+
+645
+00:30:05,600 --> 00:30:10,159
+rastreamento em tempo
+
+646
+00:30:07,279 --> 00:30:11,880
+real acordo as notificações serão
+
+647
+00:30:10,159 --> 00:30:15,000
+enviadas automaticamente sempre que
+
+648
+00:30:11,880 --> 00:30:17,840
+houver alteração no status da
+
+649
+00:30:15,000 --> 00:30:19,840
+entrega condição de ganho dois
+
+650
+00:30:17,840 --> 00:30:23,000
+funcionários da logística da filial
+
+651
+00:30:19,840 --> 00:30:25,440
+organiza e otimiza Rotas com facilidade
+
+652
+00:30:23,000 --> 00:30:27,559
+questão a integração com o sistema
+
+653
+00:30:25,440 --> 00:30:29,640
+Central é eficiente o suficiente para
+
+654
+00:30:27,559 --> 00:30:32,799
+oiz rotas
+
+655
+00:30:29,640 --> 00:30:35,320
+automaticamente opção usar o algoritmo
+
+656
+00:30:32,799 --> 00:30:36,159
+de otimização de rotas integrado com o
+
+657
+00:30:35,320 --> 00:30:39,480
+sistema
+
+658
+00:30:36,159 --> 00:30:41,880
+Central acordo será desenvolvido o
+
+659
+00:30:39,480 --> 00:30:43,720
+módulo de otimização de rotas Com base
+
+660
+00:30:41,880 --> 00:30:46,440
+no histórico de
+
+661
+00:30:43,720 --> 00:30:48,240
+entregas condição de ganho três
+
+662
+00:30:46,440 --> 00:30:50,799
+funcionário da distribuidora parceira
+
+663
+00:30:48,240 --> 00:30:54,200
+relata entregas ao sistema da empresa em
+
+664
+00:30:50,799 --> 00:30:56,200
+tempo real questão a interface para
+
+665
+00:30:54,200 --> 00:30:59,320
+distribuidoras é simples o suficiente
+
+666
+00:30:56,200 --> 00:31:01,919
+para garantir o envio rápido dos dados
+
+667
+00:30:59,320 --> 00:31:05,120
+opção criar uma interface simplificada
+
+668
+00:31:01,919 --> 00:31:07,000
+para as distribuidoras parceiras acordo
+
+669
+00:31:05,120 --> 00:31:09,480
+uma interface simplificada será
+
+670
+00:31:07,000 --> 00:31:11,039
+desenvolvida garantindo a integração em
+
+671
+00:31:09,480 --> 00:31:14,559
+tempo
+
+672
+00:31:11,039 --> 00:31:16,559
+real condição de ganho qu gerente de
+
+673
+00:31:14,559 --> 00:31:19,240
+encomendas recebe relatórios de
+
+674
+00:31:16,559 --> 00:31:21,600
+desempenho das filiais e distribuidoras
+
+675
+00:31:19,240 --> 00:31:24,120
+questão os relatórios vão incluir
+
+676
+00:31:21,600 --> 00:31:25,320
+métricas comparativas entre filiais e
+
+677
+00:31:24,120 --> 00:31:28,799
+distribuidoras
+
+678
+00:31:25,320 --> 00:31:31,120
+parceiras opção incluir relatórios com
+
+679
+00:31:28,799 --> 00:31:34,519
+indicadores de desempenho segmentados
+
+680
+00:31:31,120 --> 00:31:37,000
+por tipo de operação acordo relatórios
+
+681
+00:31:34,519 --> 00:31:41,639
+detalhados serão gerados automaticamente
+
+682
+00:31:37,000 --> 00:31:41,639
+com com comparações entre filiais e
+
+683
+00:31:43,039 --> 00:31:47,519
+distribuidoras depois nós passamos a
+
+684
+00:31:45,080 --> 00:31:49,639
+etapa para organizar os resultados da
+
+685
+00:31:47,519 --> 00:31:53,399
+negociação então
+
+686
+00:31:49,639 --> 00:31:55,000
+h o documento final ele contém as
+
+687
+00:31:53,399 --> 00:31:58,360
+condições de Vitória que foram
+
+688
+00:31:55,000 --> 00:32:01,200
+priorizadas e organizadas o
+
+689
+00:31:58,360 --> 00:32:03,120
+o ele tem foco na melhoria da
+
+690
+00:32:01,200 --> 00:32:06,159
+experiência do cliente e na eficiência
+
+691
+00:32:03,120 --> 00:32:08,760
+interna da empresa e as próximas etapas
+
+692
+00:32:06,159 --> 00:32:10,960
+diz respeito a uma avaliação pós
+
+693
+00:32:08,760 --> 00:32:15,080
+implementação que será realizada para
+
+694
+00:32:10,960 --> 00:32:17,200
+determinar o desempenho das filiais e
+
+695
+00:32:15,080 --> 00:32:19,720
+distribuidores e agora nós vamos falar
+
+696
+00:32:17,200 --> 00:32:21,960
+sobre as vantagens da isn Então as
+
+697
+00:32:19,720 --> 00:32:24,559
+principais vantagens são foco e consenso
+
+698
+00:32:21,960 --> 00:32:26,840
+e colaboração transparência no processo
+
+699
+00:32:24,559 --> 00:32:28,679
+de tomada de decisões gestão de
+
+700
+00:32:26,840 --> 00:32:30,639
+conflitos integração de partes
+
+701
+00:32:28,679 --> 00:32:32,760
+interessadas diversas e documentação do
+
+702
+00:32:30,639 --> 00:32:34,399
+racional das decisões vamos falar um
+
+703
+00:32:32,760 --> 00:32:37,679
+pouquinho sobre cada uma
+
+704
+00:32:34,399 --> 00:32:39,760
+delas então foco consenso e colaboração
+
+705
+00:32:37,679 --> 00:32:42,159
+ele permite que todas as partes
+
+706
+00:32:39,760 --> 00:32:44,480
+envolvidas cheguem a acordos
+
+707
+00:32:42,159 --> 00:32:47,720
+colaborativos sobre os requisitos do
+
+708
+00:32:44,480 --> 00:32:49,760
+sistema isso promove uma solução ganha
+
+709
+00:32:47,720 --> 00:32:52,760
+ganha envolvendo todas as partes
+
+710
+00:32:49,760 --> 00:32:56,080
+interessadas e diminui a probabilidade
+
+711
+00:32:52,760 --> 00:32:59,120
+que conflitos ocorram durante o decorrer
+
+712
+00:32:56,080 --> 00:33:00,799
+do projeto
+
+713
+00:32:59,120 --> 00:33:03,559
+transparência no tomar no processo de
+
+714
+00:33:00,799 --> 00:33:07,240
+tomar de decisões uma vez que
+
+715
+00:33:03,559 --> 00:33:09,960
+e a comunicação e negociação ela é
+
+716
+00:33:07,240 --> 00:33:12,720
+aberta entre as partes interessadas isso
+
+717
+00:33:09,960 --> 00:33:14,840
+permite uma visão Clara das prioridades
+
+718
+00:33:12,720 --> 00:33:17,360
+e preocupações de todos então a
+
+719
+00:33:14,840 --> 00:33:20,440
+perspectiva de cada grupo de partes
+
+720
+00:33:17,360 --> 00:33:23,600
+interessadas é discutida e compreendida
+
+721
+00:33:20,440 --> 00:33:26,120
+por todos então essa transparência ela
+
+722
+00:33:23,600 --> 00:33:29,360
+aumenta a confiança e a aceitação dos
+
+723
+00:33:26,120 --> 00:33:30,880
+requisitos acordados
+
+724
+00:33:29,360 --> 00:33:33,039
+gestão de
+
+725
+00:33:30,880 --> 00:33:35,760
+conflitos que é um dos principais
+
+726
+00:33:33,039 --> 00:33:39,080
+enfoques dessa abordagem
+
+727
+00:33:35,760 --> 00:33:41,440
+eh ela permite identificar então e
+
+728
+00:33:39,080 --> 00:33:43,960
+resolver conflitos requisitos de maneira
+
+729
+00:33:41,440 --> 00:33:45,799
+proativa evita problemas que possam
+
+730
+00:33:43,960 --> 00:33:48,720
+surgir durante o desenvolvimento do
+
+731
+00:33:45,799 --> 00:33:50,559
+projeto e os compromissos eles são
+
+732
+00:33:48,720 --> 00:33:53,760
+negociados levando em consideração
+
+733
+00:33:50,559 --> 00:33:53,760
+critérios de preferência
+
+734
+00:33:54,840 --> 00:33:59,559
+Claros finalmente eh
+
+735
+00:33:58,399 --> 00:34:02,600
+as partes
+
+736
+00:33:59,559 --> 00:34:06,120
+interessadas de
+
+737
+00:34:02,600 --> 00:34:08,399
+vários de várias de vários setores com
+
+738
+00:34:06,120 --> 00:34:11,480
+várias perspectivas elas são
+
+739
+00:34:08,399 --> 00:34:12,320
+Integradas então é possível entregar
+
+740
+00:34:11,480 --> 00:34:15,159
+integrar
+
+741
+00:34:12,320 --> 00:34:17,520
+eh diversos grupos de partes
+
+742
+00:34:15,159 --> 00:34:20,679
+interessadas cada um com seus próprios
+
+743
+00:34:17,520 --> 00:34:24,720
+interesses próprias as perspectivas
+
+744
+00:34:20,679 --> 00:34:27,320
+próprias necessidades e obviamente com
+
+745
+00:34:24,720 --> 00:34:30,079
+seu conjunto de requisitos então isso
+
+746
+00:34:27,320 --> 00:34:32,720
+permite uma visão Geral do
+
+747
+00:34:30,079 --> 00:34:35,000
+projeto e a última vantagem é a
+
+748
+00:34:32,720 --> 00:34:39,280
+documentação do racional das decisões ou
+
+749
+00:34:35,000 --> 00:34:43,040
+seja ao longo do processo ã o racional
+
+750
+00:34:39,280 --> 00:34:46,200
+que sustenta cada decisão é capturado e
+
+751
+00:34:43,040 --> 00:34:51,839
+registrado isso permite um rastreamento
+
+752
+00:34:46,200 --> 00:34:54,760
+da origem de determinados requisitos e
+
+753
+00:34:51,839 --> 00:34:58,320
+eh também de porque determinadas
+
+754
+00:34:54,760 --> 00:34:59,920
+decisões foram tomadas
+
+755
+00:34:58,320 --> 00:35:03,320
+e agora nós vamos falar sobre as
+
+756
+00:34:59,920 --> 00:35:06,400
+desvantagens da is winwin bom a essa
+
+757
+00:35:03,320 --> 00:35:08,320
+metodologia tem quatro desvantagens
+
+758
+00:35:06,400 --> 00:35:10,760
+principais que são complexidade de
+
+759
+00:35:08,320 --> 00:35:14,079
+implementação riscos de compromissos sub
+
+760
+00:35:10,760 --> 00:35:16,760
+ótimos tempo intensivo e dificuldades na
+
+761
+00:35:14,079 --> 00:35:19,040
+gestão de interesses
+
+762
+00:35:16,760 --> 00:35:22,680
+divergentes então complexidade de
+
+763
+00:35:19,040 --> 00:35:25,960
+implementação bom Easy Win Win ela
+
+764
+00:35:22,680 --> 00:35:29,960
+facilita o processo de negociação
+
+765
+00:35:25,960 --> 00:35:32,400
+ã mas ela pode ser difícil de
+
+766
+00:35:29,960 --> 00:35:36,680
+implementar Principalmente quando
+
+767
+00:35:32,400 --> 00:35:38,960
+existem equipes grandes ou quando o
+
+768
+00:35:36,680 --> 00:35:42,079
+número de partes interessadas é bastante
+
+769
+00:35:38,960 --> 00:35:44,480
+grande então nessas situações isso exige
+
+770
+00:35:42,079 --> 00:35:47,400
+um tempo e um esforço consideráveis
+
+771
+00:35:44,480 --> 00:35:51,040
+para permitir o aliamento entre essas
+
+772
+00:35:47,400 --> 00:35:53,640
+diversas partes interessadas
+
+773
+00:35:51,040 --> 00:35:55,200
+eh com relação ao risco de compromissos
+
+774
+00:35:53,640 --> 00:35:57,920
+sub ótimos
+
+775
+00:35:55,200 --> 00:36:00,000
+então às vezes o Consenso não não é
+
+776
+00:35:57,920 --> 00:36:03,200
+atingido realmente
+
+777
+00:36:00,000 --> 00:36:06,359
+ã alguns dos compromissos que foram
+
+778
+00:36:03,200 --> 00:36:10,040
+acordados podem não ser eh ideais para
+
+779
+00:36:06,359 --> 00:36:13,200
+todos porque uma solução ganha ganha
+
+780
+00:36:10,040 --> 00:36:16,280
+pode pode pode ser necessário sacrificar
+
+781
+00:36:13,200 --> 00:36:19,440
+a qualidade ou inovação
+
+782
+00:36:16,280 --> 00:36:21,040
+eh para que haja uma aceitação eh
+
+783
+00:36:19,440 --> 00:36:23,400
+completa uma aceitação de todas as
+
+784
+00:36:21,040 --> 00:36:26,160
+partes
+
+785
+00:36:23,400 --> 00:36:29,560
+interessadas tempo intensivo esse
+
+786
+00:36:26,160 --> 00:36:29,560
+processo ele pode ser demor
+
+787
+00:36:29,760 --> 00:36:35,319
+eh Principalmente quando há uma grande
+
+788
+00:36:33,319 --> 00:36:38,200
+quantidade de partes interessadas e os
+
+789
+00:36:35,319 --> 00:36:41,200
+requisitos são complexos então para se
+
+790
+00:36:38,200 --> 00:36:44,440
+chegar a um consenso eh durante as
+
+791
+00:36:41,200 --> 00:36:46,160
+negociações isso pode demandar muito
+
+792
+00:36:44,440 --> 00:36:48,240
+tempo de
+
+793
+00:36:46,160 --> 00:36:50,920
+desenvolvimento isso pode eventualmente
+
+794
+00:36:48,240 --> 00:36:50,920
+atrasar os
+
+795
+00:36:51,480 --> 00:36:56,280
+cronogramas e nós temos a desvantagem
+
+796
+00:36:54,040 --> 00:36:58,480
+das dificuldades da gestão de interesses
+
+797
+00:36:56,280 --> 00:37:00,960
+divergentes
+
+798
+00:36:58,480 --> 00:37:02,599
+bom como eu já falei com relação a todas
+
+799
+00:37:00,960 --> 00:37:05,280
+as outras as outras técnicas de
+
+800
+00:37:02,599 --> 00:37:07,400
+negociação que nós temos estudado essas
+
+801
+00:37:05,280 --> 00:37:09,200
+técnicas elas funcionam no momento que
+
+802
+00:37:07,400 --> 00:37:11,640
+existe Boa Vontade das partes
+
+803
+00:37:09,200 --> 00:37:14,319
+interessadas o momento em que as partes
+
+804
+00:37:11,640 --> 00:37:17,160
+interessadas Estão realmente dispostas a
+
+805
+00:37:14,319 --> 00:37:20,280
+negociar e não a simplesmente impor a
+
+806
+00:37:17,160 --> 00:37:23,119
+sua vontade então no momento que existe
+
+807
+00:37:20,280 --> 00:37:26,640
+Boa Vontade existe cooperação a técnica
+
+808
+00:37:23,119 --> 00:37:30,160
+é boa mas em situações em que os
+
+809
+00:37:26,640 --> 00:37:32,920
+interesses são muito conflitantes então
+
+810
+00:37:30,160 --> 00:37:36,079
+uma situação ganha ganha real pode ser
+
+811
+00:37:32,920 --> 00:37:38,839
+difícil de ser atingida então para isso
+
+812
+00:37:36,079 --> 00:37:41,599
+vão ser necessárias muitas revisões e
+
+813
+00:37:38,839 --> 00:37:44,240
+revisões frequentes e as prioridades
+
+814
+00:37:41,599 --> 00:37:44,240
+precisarão ser
+
+815
+00:37:44,640 --> 00:37:50,880
+reavaliadas e ainda um último comentário
+
+816
+00:37:47,760 --> 00:37:55,240
+do dos autores sofin
+
+817
+00:37:50,880 --> 00:37:58,400
+etali eles afirmam que a isn ela é capaz
+
+818
+00:37:55,240 --> 00:38:01,480
+de resolver conflitos e requisitos porém
+
+819
+00:37:58,400 --> 00:38:03,720
+ela não é capaz de reduzir o defeitos
+
+820
+00:38:01,480 --> 00:38:06,119
+dos requisitos elicitados e isso
+
+821
+00:38:03,720 --> 00:38:09,000
+auxiliaria a produzir resultados de
+
+822
+00:38:06,119 --> 00:38:10,880
+negociação de qualidade mais alta porém
+
+823
+00:38:09,000 --> 00:38:12,480
+na verdade esse não é o objetivo da e
+
+824
+00:38:10,880 --> 00:38:15,480
+winwin
+
+825
+00:38:12,480 --> 00:38:17,319
+para eh identificar e remover defeitos
+
+826
+00:38:15,480 --> 00:38:19,079
+dos requisitos antes é necessário
+
+827
+00:38:17,319 --> 00:38:22,359
+aplicar técnicas de verificação e
+
+828
+00:38:19,079 --> 00:38:25,000
+validação como verificação baseada em
+
+829
+00:38:22,359 --> 00:38:26,599
+listas de verificação ou verificação
+
+830
+00:38:25,000 --> 00:38:30,079
+baseada em cenários ou verificação
+
+831
+00:38:26,599 --> 00:38:34,240
+basead em etivas entre outras técnicas
+
+832
+00:38:30,079 --> 00:38:37,200
+na verdade isso não é uma uma uns
+
+833
+00:38:34,240 --> 00:38:40,280
+objetivos da isin mas ela pode se
+
+834
+00:38:37,200 --> 00:38:44,560
+beneficiar do uso desse tipo de
+
+835
+00:38:40,280 --> 00:38:47,480
+técnica e nós concluímos mais essa aula
+
+836
+00:38:44,560 --> 00:38:50,440
+eu espero que vocês tenham gostado
+
+837
+00:38:47,480 --> 00:38:53,560
+ã dessa metodologia eu espero que vocês
+
+838
+00:38:50,440 --> 00:38:55,960
+tenham gostado da aula que foi
+
+839
+00:38:53,560 --> 00:38:57,839
+apresentada se vocês gostaram da aula eu
+
+840
+00:38:55,960 --> 00:38:59,400
+peço que vocês curtam esse vídeo
+
+841
+00:38:57,839 --> 00:39:01,880
+compartilhem com quem possa ter
+
+842
+00:38:59,400 --> 00:39:04,319
+interesse e se ainda não estão inscritos
+
+843
+00:39:01,880 --> 00:39:07,040
+no canal eu peço que se inscrevam
+
+844
+00:39:04,319 --> 00:39:10,480
+obrigado pela atenção nós nos vemos nas
+
+845
+00:39:07,040 --> 00:39:10,480
+próximas aulas
+

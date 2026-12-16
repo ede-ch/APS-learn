@@ -1,0 +1,3164 @@
+1
+00:00:05,160 --> 00:00:09,240
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,040 --> 00:00:11,120
+de software com ênfase M Eu sou
+
+3
+00:00:09,240 --> 00:00:12,920
+professor de Denis getes e eu já atuo na
+
+4
+00:00:11,120 --> 00:00:14,960
+área de modelagem de software há vários
+
+5
+00:00:12,920 --> 00:00:16,840
+anos eu tenho quatro livros publicados
+
+6
+00:00:14,960 --> 00:00:18,320
+sobre o assunto e eu já ministrei
+
+7
+00:00:16,840 --> 00:00:19,840
+diversas palestras de cursos técnicos
+
+8
+00:00:18,320 --> 00:00:23,560
+com modelagem de software utilizando a
+
+9
+00:00:19,840 --> 00:00:26,080
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:23,560 --> 00:00:28,560
+continuidade ao tema sobre scram essa
+
+11
+00:00:26,080 --> 00:00:30,320
+vai ser provavelmente a última aula
+
+12
+00:00:28,560 --> 00:00:34,280
+sobre processos de desenv movimento
+
+13
+00:00:30,320 --> 00:00:35,840
+ágeis e eu vou finalizar o tema sobre
+
+14
+00:00:34,280 --> 00:00:40,399
+esse
+
+15
+00:00:35,840 --> 00:00:40,399
+Framework Então vamos iniciar a nossa
+
+16
+00:00:41,920 --> 00:00:47,480
+aula
+
+17
+00:00:44,640 --> 00:00:52,520
+ah apenas Relembrando como foi
+
+18
+00:00:47,480 --> 00:00:57,559
+apresentado na aula anterior Este é uma
+
+19
+00:00:52,520 --> 00:01:00,000
+figura genérica sobre o processo scrum
+
+20
+00:00:57,559 --> 00:01:01,800
+então Inicialmente nós temos a etapa de
+
+21
+00:01:00,000 --> 00:01:04,000
+produção do produto de backlog que gera
+
+22
+00:01:01,800 --> 00:01:06,200
+o artefato produto de backlog que
+
+23
+00:01:04,000 --> 00:01:08,600
+essencialmente é uma lista de elementos
+
+24
+00:01:06,200 --> 00:01:10,360
+de requisitos de funcionalidades que
+
+25
+00:01:08,600 --> 00:01:12,840
+deverão constar no
+
+26
+00:01:10,360 --> 00:01:14,479
+produto depois se passa para o
+
+27
+00:01:12,840 --> 00:01:17,840
+planejamento Sprint que é a primeira
+
+28
+00:01:14,479 --> 00:01:20,640
+etapa do Sprint onde o product owner ele
+
+29
+00:01:17,840 --> 00:01:23,040
+seleciona itens do Product backlog para
+
+30
+00:01:20,640 --> 00:01:25,119
+constar no Sprint backlog Ou seja a
+
+31
+00:01:23,040 --> 00:01:27,920
+lista de funcionalidades que deverão ser
+
+32
+00:01:25,119 --> 00:01:32,399
+implementadas no no Sprint em questão
+
+33
+00:01:27,920 --> 00:01:35,159
+Lembrando que sprints são as op ações do
+
+34
+00:01:32,399 --> 00:01:38,520
+scrum depois se passa para a execução do
+
+35
+00:01:35,159 --> 00:01:43,119
+Sprint priamente dito que Poderá durar
+
+36
+00:01:38,520 --> 00:01:44,520
+várias semanas até um mês Onde o produto
+
+37
+00:01:43,119 --> 00:01:46,880
+será
+
+38
+00:01:44,520 --> 00:01:49,000
+desenvolvido diariamente vai ser
+
+39
+00:01:46,880 --> 00:01:52,840
+executado
+
+40
+00:01:49,000 --> 00:01:53,960
+uma uma reunião diária uma a o scr
+
+41
+00:01:52,840 --> 00:01:57,560
+diário
+
+42
+00:01:53,960 --> 00:01:59,560
+onde os membros da equipe dirão o que
+
+43
+00:01:57,560 --> 00:02:01,399
+fizeram No dia anterior o que pretendem
+
+44
+00:01:59,560 --> 00:02:03,039
+fazer no dia atual e quais são as
+
+45
+00:02:01,399 --> 00:02:04,600
+dificuldades que eles estão tendo E
+
+46
+00:02:03,039 --> 00:02:06,920
+essas dificuldades elas devem ser
+
+47
+00:02:04,600 --> 00:02:10,280
+sanadas pelo scrummaster
+
+48
+00:02:06,920 --> 00:02:12,120
+Ah o resultado do Sprint é o incremento
+
+49
+00:02:10,280 --> 00:02:15,480
+que é um conjunto de funcionalidades
+
+50
+00:02:12,120 --> 00:02:17,720
+utilizáveis pelo cliente que deverão ser
+
+51
+00:02:15,480 --> 00:02:20,720
+adicionadas ao
+
+52
+00:02:17,720 --> 00:02:23,560
+produto isso não significa que no Sprint
+
+53
+00:02:20,720 --> 00:02:25,560
+só se faça a codificação são feitas
+
+54
+00:02:23,560 --> 00:02:28,000
+atividades de engenharia de requisitos
+
+55
+00:02:25,560 --> 00:02:30,280
+de projeto de modelagem de testes e tudo
+
+56
+00:02:28,000 --> 00:02:33,720
+que for necessário para incluir o
+
+57
+00:02:30,280 --> 00:02:36,200
+produto apenas como todo método ágil não
+
+58
+00:02:33,720 --> 00:02:40,280
+se produz documentação inútil e
+
+59
+00:02:36,200 --> 00:02:42,680
+burocrática apenas se produzem eh esse
+
+60
+00:02:40,280 --> 00:02:46,360
+tipo de documentação quando ela auxilia
+
+61
+00:02:42,680 --> 00:02:49,400
+a solucionar o problema ou a identificar
+
+62
+00:02:46,360 --> 00:02:51,879
+a compreender o problema depois do
+
+63
+00:02:49,400 --> 00:02:55,280
+Sprint é feita uma revisão do Sprint que
+
+64
+00:02:51,879 --> 00:02:58,159
+basicamente se avalia o produto
+
+65
+00:02:55,280 --> 00:03:00,159
+resultante daquele Sprint o incremento
+
+66
+00:02:58,159 --> 00:03:01,959
+resultante e depois é feito feito uma
+
+67
+00:03:00,159 --> 00:03:04,680
+retrospectiva Sprint que se avalia o
+
+68
+00:03:01,959 --> 00:03:07,920
+Sprint propriamente dito no sentido de
+
+69
+00:03:04,680 --> 00:03:09,480
+melhorá-lo após isso se verifica se o
+
+70
+00:03:07,920 --> 00:03:12,400
+produto foi concluído se ele é
+
+71
+00:03:09,480 --> 00:03:15,440
+utilizável pelo cliente e pode-se então
+
+72
+00:03:12,400 --> 00:03:17,640
+encerrar o processo ou caso contrário se
+
+73
+00:03:15,440 --> 00:03:20,440
+passa a um novo planejamento Sprint se
+
+74
+00:03:17,640 --> 00:03:22,319
+selecionam novos itens do produto
+
+75
+00:03:20,440 --> 00:03:27,280
+backlog para serem implementados no
+
+76
+00:03:22,319 --> 00:03:30,760
+Sprint Lembrando que a seleção de um ã
+
+77
+00:03:27,280 --> 00:03:33,120
+dos elementos do produo backlog é função
+
+78
+00:03:30,760 --> 00:03:36,319
+do Product owner do dono do produto que
+
+79
+00:03:33,120 --> 00:03:38,879
+seleciona esses itens para constarem
+
+80
+00:03:36,319 --> 00:03:41,400
+dentro do Sprint backlog para isso ele
+
+81
+00:03:38,879 --> 00:03:43,040
+prioriza os requisitos prioriza as
+
+82
+00:03:41,400 --> 00:03:45,360
+funcionalidades que ele considera mais
+
+83
+00:03:43,040 --> 00:03:46,840
+importantes e isso é feito em conjunto
+
+84
+00:03:45,360 --> 00:03:50,640
+com a
+
+85
+00:03:46,840 --> 00:03:54,079
+equipe em resumo Lembrando que os três
+
+86
+00:03:50,640 --> 00:03:57,239
+artefatos do Sprint do scran São produto
+
+87
+00:03:54,079 --> 00:03:59,280
+backlog o Sprint backlog e o incremento
+
+88
+00:03:57,239 --> 00:04:01,720
+bom mas vamos dar continuidade ao nosso
+
+89
+00:03:59,280 --> 00:04:01,720
+conteúdo
+
+90
+00:04:01,920 --> 00:04:07,760
+Ah eu vou falar um pouco agora sobre os
+
+91
+00:04:04,560 --> 00:04:10,000
+pilares scram que são transparência
+
+92
+00:04:07,760 --> 00:04:12,200
+inspeção e
+
+93
+00:04:10,000 --> 00:04:15,079
+adaptação então
+
+94
+00:04:12,200 --> 00:04:18,639
+transparência todo o processo todo o
+
+95
+00:04:15,079 --> 00:04:22,199
+trabalho todos os artefatos produzidos
+
+96
+00:04:18,639 --> 00:04:24,639
+deve ser visível e compreensível tanto
+
+97
+00:04:22,199 --> 00:04:26,280
+para Quem realiza como para quem irá
+
+98
+00:04:24,639 --> 00:04:29,960
+receber o resultado do
+
+99
+00:04:26,280 --> 00:04:33,240
+trabalho as decisões a maioria das
+
+100
+00:04:29,960 --> 00:04:36,759
+decisões se não todas elas se baseiam no
+
+101
+00:04:33,240 --> 00:04:39,320
+estado percebido a partir dos três
+
+102
+00:04:36,759 --> 00:04:41,960
+artefatos do scran que Como já foi dito
+
+103
+00:04:39,320 --> 00:04:42,639
+são o product backlog o Sprint backlog e
+
+104
+00:04:41,960 --> 00:04:45,280
+o
+
+105
+00:04:42,639 --> 00:04:48,520
+incremento
+
+106
+00:04:45,280 --> 00:04:52,160
+ah com relação à transparência os
+
+107
+00:04:48,520 --> 00:04:55,800
+artefatos que tem baixa transparência
+
+108
+00:04:52,160 --> 00:04:58,560
+eles podem levar a decisões errôneas
+
+109
+00:04:55,800 --> 00:05:01,479
+falhas que vão acabar diminuindo o valor
+
+110
+00:04:58,560 --> 00:05:04,440
+e aumentando o risco do projeto
+
+111
+00:05:01,479 --> 00:05:06,759
+transparência deve permitir a inspeção
+
+112
+00:05:04,440 --> 00:05:08,960
+inspeções são técnicas que examinam um
+
+113
+00:05:06,759 --> 00:05:11,800
+determinado artefato em busca de
+
+114
+00:05:08,960 --> 00:05:14,160
+anomalias determinam se o artefato Está
+
+115
+00:05:11,800 --> 00:05:16,320
+correto se ele está seguindo os padrões
+
+116
+00:05:14,160 --> 00:05:20,240
+se ele não possui erros ou
+
+117
+00:05:16,320 --> 00:05:22,919
+falhas e uma inspeção sem transparência
+
+118
+00:05:20,240 --> 00:05:25,199
+ela é inútil e
+
+119
+00:05:22,919 --> 00:05:26,800
+enganosa é necessário que as duas
+
+120
+00:05:25,199 --> 00:05:29,680
+caminhem
+
+121
+00:05:26,800 --> 00:05:32,479
+juntas agora vamos falar sobre inspeção
+
+122
+00:05:29,680 --> 00:05:35,919
+como falei inspeção é um conjunto de
+
+123
+00:05:32,479 --> 00:05:38,759
+técnicas em que um determinado artefato
+
+124
+00:05:35,919 --> 00:05:40,800
+ele é inspecionado para ver se ele está
+
+125
+00:05:38,759 --> 00:05:42,520
+correto para ver se ele não possui
+
+126
+00:05:40,800 --> 00:05:43,960
+conflito se ele não possui falha se ele
+
+127
+00:05:42,520 --> 00:05:48,720
+não possui anomalia se ele está seguindo
+
+128
+00:05:43,960 --> 00:05:50,840
+os padrões etc Ah então os artefatos e o
+
+129
+00:05:48,720 --> 00:05:53,039
+progresso em direção aos objetivos eles
+
+130
+00:05:50,840 --> 00:05:56,120
+precisam ser inspecionados o mais
+
+131
+00:05:53,039 --> 00:05:58,280
+frequente e mais diligentemente possível
+
+132
+00:05:56,120 --> 00:06:00,160
+o objetivo disso como eu falei é para
+
+133
+00:05:58,280 --> 00:06:02,160
+detectar anomalia
+
+134
+00:06:00,160 --> 00:06:04,960
+erros variações que possam ser
+
+135
+00:06:02,160 --> 00:06:07,479
+potencialmente indesejadas problemas em
+
+136
+00:06:04,960 --> 00:06:10,360
+geral se esses problemas forem
+
+137
+00:06:07,479 --> 00:06:14,199
+identificados é necessário fazerem
+
+138
+00:06:10,360 --> 00:06:18,039
+adaptações nos artefatos no Sprint Então
+
+139
+00:06:14,199 --> 00:06:21,520
+as inspeções elas permitem a adaptação
+
+140
+00:06:18,039 --> 00:06:26,080
+inspeção sem adaptação não faz
+
+141
+00:06:21,520 --> 00:06:28,880
+sentido com relação a adaptação se algum
+
+142
+00:06:26,080 --> 00:06:30,080
+aspecto de um processo se algum aspecto
+
+143
+00:06:28,880 --> 00:06:32,000
+de um produto
+
+144
+00:06:30,080 --> 00:06:35,599
+se desviar dos limites considerados
+
+145
+00:06:32,000 --> 00:06:39,880
+aceitáveis ou se o produto não for
+
+146
+00:06:35,599 --> 00:06:42,120
+considerado aceitável então o processo
+
+147
+00:06:39,880 --> 00:06:45,720
+ou os materiais que foram produzidos
+
+148
+00:06:42,120 --> 00:06:48,160
+precisam ser ajustados adaptados e esse
+
+149
+00:06:45,720 --> 00:06:51,319
+ajuste essa adaptação ela precisa ser
+
+150
+00:06:48,160 --> 00:06:53,240
+feita muito rapidamente para minimizar
+
+151
+00:06:51,319 --> 00:06:56,800
+novos erros novos
+
+152
+00:06:53,240 --> 00:07:00,919
+desvios no caso se a equipe ela não é
+
+153
+00:06:56,800 --> 00:07:02,639
+suficientemente empoderada ou áv essa
+
+154
+00:07:00,919 --> 00:07:06,199
+adaptação pode se tornar bastante
+
+155
+00:07:02,639 --> 00:07:08,000
+difícil e complexa uma equipe no Scan
+
+156
+00:07:06,199 --> 00:07:11,440
+ela precisa ser empoderada e
+
+157
+00:07:08,000 --> 00:07:15,039
+autogerenciável no sentido em que ela
+
+158
+00:07:11,440 --> 00:07:18,800
+decide Quem fará o qu como e quando e
+
+159
+00:07:15,039 --> 00:07:20,919
+que e de que forma isso será feito
+
+160
+00:07:18,800 --> 00:07:23,639
+Ah vou falar um pouquinho sobre os
+
+161
+00:07:20,919 --> 00:07:27,680
+valores de scram os valores de scram São
+
+162
+00:07:23,639 --> 00:07:31,199
+cinco são compromisso foco abertura
+
+163
+00:07:27,680 --> 00:07:34,000
+respeito e coragem
+
+164
+00:07:31,199 --> 00:07:35,800
+compromisso a equipe scran ela precisa
+
+165
+00:07:34,000 --> 00:07:38,280
+ser comprometida Isso significa que ela
+
+166
+00:07:35,800 --> 00:07:39,800
+se compromete a atingir seus objetivos e
+
+167
+00:07:38,280 --> 00:07:42,199
+a se apoiar
+
+168
+00:07:39,800 --> 00:07:45,479
+mutuamente Então deve haver muita
+
+169
+00:07:42,199 --> 00:07:49,440
+Comunicação na equipe eles devem
+
+170
+00:07:45,479 --> 00:07:52,840
+informar suas dificuldades e devem se
+
+171
+00:07:49,440 --> 00:07:55,039
+auxiliar foco a equipe deve se
+
+172
+00:07:52,840 --> 00:07:58,000
+concentrar totalmente no trabalho a
+
+173
+00:07:55,039 --> 00:08:01,680
+equipe deve ter somente um objetivo a
+
+174
+00:07:58,000 --> 00:08:04,280
+cada itação e se focar nele ela precisa
+
+175
+00:08:01,680 --> 00:08:07,240
+estar comprometida a fazer o melhor
+
+176
+00:08:04,280 --> 00:08:10,560
+Progresso possível em direção a esse
+
+177
+00:08:07,240 --> 00:08:13,280
+objetivo e o foco Implica também que não
+
+178
+00:08:10,560 --> 00:08:16,639
+Devem haver distrações e que a equipe
+
+179
+00:08:13,280 --> 00:08:19,080
+deve se concentrar manter sua atenção no
+
+180
+00:08:16,639 --> 00:08:21,440
+que é mais importante para o projeto não
+
+181
+00:08:19,080 --> 00:08:24,000
+é aceitável que o membro da equipe possa
+
+182
+00:08:21,440 --> 00:08:26,039
+trabalhar em outras funções em outras
+
+183
+00:08:24,000 --> 00:08:29,479
+equipes em outros
+
+184
+00:08:26,039 --> 00:08:32,039
+projetos abertura A equipe e as partes
+
+185
+00:08:29,479 --> 00:08:35,640
+interessadas precisam estar abertas ao
+
+186
+00:08:32,039 --> 00:08:38,240
+trabalho e aos desafios respeito deve
+
+187
+00:08:35,640 --> 00:08:40,440
+haver respeito na equipe os membros da
+
+188
+00:08:38,240 --> 00:08:43,479
+equipe eles devem respeitar uns aos
+
+189
+00:08:40,440 --> 00:08:44,480
+outros senão isso prejudica a equipe
+
+190
+00:08:43,479 --> 00:08:47,720
+como um
+
+191
+00:08:44,480 --> 00:08:49,440
+todo a o respeito mútuo faz com que os
+
+192
+00:08:47,720 --> 00:08:52,560
+membros da equipe se tornem pessoas
+
+193
+00:08:49,440 --> 00:08:55,920
+capazes e independentes e também deve
+
+194
+00:08:52,560 --> 00:08:59,519
+haver respeito entre as pessoas que
+
+195
+00:08:55,920 --> 00:09:01,519
+interagem com a equipe com as pessoas
+
+196
+00:08:59,519 --> 00:09:05,160
+com as partes interessadas a equipe deve
+
+197
+00:09:01,519 --> 00:09:08,839
+respeitá-las e ser respeitadas por
+
+198
+00:09:05,160 --> 00:09:10,920
+elas coragem os membros da equipe eles
+
+199
+00:09:08,839 --> 00:09:13,560
+precisam ser Corajosos em termos que
+
+200
+00:09:10,920 --> 00:09:17,120
+eles devem fazer a coisa certa eles não
+
+201
+00:09:13,560 --> 00:09:20,480
+podem tentar desvios ou fazer algo
+
+202
+00:09:17,120 --> 00:09:22,399
+rápido mas de forma malfeita ou que não
+
+203
+00:09:20,480 --> 00:09:24,440
+preze pela qualidade que não siga os
+
+204
+00:09:22,399 --> 00:09:27,200
+padrões que deixe ma cheiros de código
+
+205
+00:09:24,440 --> 00:09:31,240
+por exemplo e eles devem ter a coragem
+
+206
+00:09:27,200 --> 00:09:33,000
+de trabalhar com problemas difíceis
+
+207
+00:09:31,240 --> 00:09:36,440
+agora nós vamos falar sobre os eventos
+
+208
+00:09:33,000 --> 00:09:39,480
+scran que basicamente são o Sprint
+
+209
+00:09:36,440 --> 00:09:41,640
+propriamente dito o Sprint planning ou
+
+210
+00:09:39,480 --> 00:09:45,360
+planejamento Sprint o Daily scran o
+
+211
+00:09:41,640 --> 00:09:47,360
+scran diário o o Sprint review ou
+
+212
+00:09:45,360 --> 00:09:50,200
+revisão do Sprint e o Sprint
+
+213
+00:09:47,360 --> 00:09:55,920
+retrospective ou retrospective Sprint Na
+
+214
+00:09:50,200 --> 00:09:59,399
+verdade o Sprint engloba todos esses
+
+215
+00:09:55,920 --> 00:10:02,399
+eventos bom vamos falar um pouco sobre
+
+216
+00:09:59,399 --> 00:10:05,480
+Sprint primeiramente os sprints eles são
+
+217
+00:10:02,399 --> 00:10:08,480
+o núcleo do scran É nos sprints que as
+
+218
+00:10:05,480 --> 00:10:10,040
+ideias se transformam em valor é onde o
+
+219
+00:10:08,480 --> 00:10:12,720
+produto realmente é
+
+220
+00:10:10,040 --> 00:10:14,440
+desenvolvido e cada Sprint ele é
+
+221
+00:10:12,720 --> 00:10:16,120
+considerado um projeto curto porque
+
+222
+00:10:14,440 --> 00:10:18,920
+diferente do que algumas possam algumas
+
+223
+00:10:16,120 --> 00:10:22,120
+pessoas possam pensar um scran assim
+
+224
+00:10:18,920 --> 00:10:23,839
+como todos os processos ágeis ele não se
+
+225
+00:10:22,120 --> 00:10:26,800
+resume a
+
+226
+00:10:23,839 --> 00:10:30,839
+codificação é feito engenharia de
+
+227
+00:10:26,800 --> 00:10:33,560
+requisitos é feito projeto é feito teste
+
+228
+00:10:30,839 --> 00:10:37,000
+não somente codificação algumas pessoas
+
+229
+00:10:33,560 --> 00:10:40,800
+confundem os métodos ágeis e o scran em
+
+230
+00:10:37,000 --> 00:10:45,279
+particular a ao método clássico de
+
+231
+00:10:40,800 --> 00:10:47,760
+desenvolver e testar isso não é ágil o
+
+232
+00:10:45,279 --> 00:10:50,600
+método ágil ele desenvolve outras
+
+233
+00:10:47,760 --> 00:10:52,760
+atividades além de codificação desde que
+
+234
+00:10:50,600 --> 00:10:54,680
+isso seja considerado necessário para
+
+235
+00:10:52,760 --> 00:10:57,240
+compreender o problema ou solucionar o
+
+236
+00:10:54,680 --> 00:10:57,240
+problema
+
+237
+00:10:58,240 --> 00:11:05,200
+ã Sprint ele costuma durar entre poucas
+
+238
+00:11:02,240 --> 00:11:05,200
+semanas a um
+
+239
+00:11:05,399 --> 00:11:10,200
+mês no início de cada Sprint é feito o
+
+240
+00:11:08,760 --> 00:11:13,160
+planejamento do
+
+241
+00:11:10,200 --> 00:11:15,079
+Sprint essa é uma reunião conhecida como
+
+242
+00:11:13,160 --> 00:11:18,920
+Sprint plan meeting ou reunião de
+
+243
+00:11:15,079 --> 00:11:21,839
+planejamento Sprint nessa reunião são
+
+244
+00:11:18,920 --> 00:11:24,480
+priorizados os os itens do produto de
+
+245
+00:11:21,839 --> 00:11:27,000
+backlog que deverão fazer parte do
+
+246
+00:11:24,480 --> 00:11:29,480
+Sprint backlog Como já foi ensinado
+
+247
+00:11:27,000 --> 00:11:31,519
+antes na aula anterior um produto back
+
+248
+00:11:29,480 --> 00:11:33,959
+log contém todas as funcionalidades que
+
+249
+00:11:31,519 --> 00:11:36,200
+o software deverá suportar e o Sprint
+
+250
+00:11:33,959 --> 00:11:39,200
+backlogs contém as funcionalidades que
+
+251
+00:11:36,200 --> 00:11:41,480
+foram selecionadas pelo produto para
+
+252
+00:11:39,200 --> 00:11:43,959
+serem implementadas em um determinado
+
+253
+00:11:41,480 --> 00:11:43,959
+Sprint
+
+254
+00:11:44,000 --> 00:11:48,959
+[Música]
+
+255
+00:11:45,320 --> 00:11:52,160
+ã então todo o trabalho necessário para
+
+256
+00:11:48,959 --> 00:11:55,720
+atingir o objetivo do produto incluindo
+
+257
+00:11:52,160 --> 00:11:58,560
+outros eventos Como já foi citado como
+
+258
+00:11:55,720 --> 00:12:00,800
+del scran como a retrospectiva Sprint
+
+259
+00:11:58,560 --> 00:12:03,720
+eles ocorrem dentro dos
+
+260
+00:12:00,800 --> 00:12:07,200
+sprints eventualmente
+
+261
+00:12:03,720 --> 00:12:10,279
+ã se o objetivo do Sprint se tornar
+
+262
+00:12:07,200 --> 00:12:13,399
+obsoleto seja por mudanças seja por
+
+263
+00:12:10,279 --> 00:12:16,120
+algum evento externo H Então ele pode
+
+264
+00:12:13,399 --> 00:12:18,880
+eventualmente ser cancelado mas isso só
+
+265
+00:12:16,120 --> 00:12:23,519
+só pode ser feito pelo produo
+
+266
+00:12:18,880 --> 00:12:26,040
+aer durante o Sprint não são aceitas não
+
+267
+00:12:23,519 --> 00:12:29,240
+são permitidas mudanças que ponham em
+
+268
+00:12:26,040 --> 00:12:31,199
+risco o objetivo do Sprint também
+
+269
+00:12:29,240 --> 00:12:34,399
+nenhuma nova funcionalidade pode ser
+
+270
+00:12:31,199 --> 00:12:40,079
+adicionada a de print e a qualidade não
+
+271
+00:12:34,399 --> 00:12:42,079
+pode diminuir existe o valor de coragem
+
+272
+00:12:40,079 --> 00:12:44,240
+Como já foi falado a equipe tem que ter
+
+273
+00:12:42,079 --> 00:12:46,560
+a coragem de fazer a coisa certa
+
+274
+00:12:44,240 --> 00:12:48,560
+mantendo o nível de qualidade não
+
+275
+00:12:46,560 --> 00:12:52,160
+adianta querer entregar um produto
+
+276
+00:12:48,560 --> 00:12:54,839
+rápido com uma qualidade uma qualidade
+
+277
+00:12:52,160 --> 00:12:56,600
+baixa o produto de backlog ele é
+
+278
+00:12:54,839 --> 00:12:59,360
+refinado sempre que for considerado
+
+279
+00:12:56,600 --> 00:13:01,600
+necessário e eventualmente o escopo ele
+
+280
+00:12:59,360 --> 00:13:04,000
+pode ser clarificado e eventualmente
+
+281
+00:13:01,600 --> 00:13:06,399
+renegociado com produto owner no momento
+
+282
+00:13:04,000 --> 00:13:08,760
+em que se adquire mais conhecimento
+
+283
+00:13:06,399 --> 00:13:11,079
+sobre o produto sobre as funcionalidades
+
+284
+00:13:08,760 --> 00:13:14,639
+que precisam ser
+
+285
+00:13:11,079 --> 00:13:17,199
+desenvolvidas os sprints eles permitem
+
+286
+00:13:14,639 --> 00:13:20,680
+previsibilidade ou seja Eles garantem
+
+287
+00:13:17,199 --> 00:13:23,800
+que seja possível inspecionar e adaptar
+
+288
+00:13:20,680 --> 00:13:26,360
+o progresso em direção ao objetivo do
+
+289
+00:13:23,800 --> 00:13:29,199
+produto eu consigo verificar o que já
+
+290
+00:13:26,360 --> 00:13:30,399
+foi feito o que falta fazer o que e
+
+291
+00:13:29,199 --> 00:13:33,279
+precisa ser
+
+292
+00:13:30,399 --> 00:13:36,079
+revisado Isso deve ser feito pelo menos
+
+293
+00:13:33,279 --> 00:13:39,639
+mensalmente mas quanto antes menor
+
+294
+00:13:36,079 --> 00:13:41,560
+melhor H os sprints eles não devem ser
+
+295
+00:13:39,639 --> 00:13:44,120
+longos demais por quê Porque quando o
+
+296
+00:13:41,560 --> 00:13:46,720
+Sprint ele é longo demais o objetivo do
+
+297
+00:13:44,120 --> 00:13:50,880
+Sprint ele pode se tornar inválido ele
+
+298
+00:13:46,720 --> 00:13:53,720
+pode se tornar obsoleto e a complexidade
+
+299
+00:13:50,880 --> 00:13:56,519
+e o risco podem
+
+300
+00:13:53,720 --> 00:13:58,720
+aumentar é recomendado que os sprints
+
+301
+00:13:56,519 --> 00:14:01,800
+sejam mais curtos por quê Porque eles
+
+302
+00:13:58,720 --> 00:14:05,000
+geram mais ciclos de aprendizagem e eles
+
+303
+00:14:01,800 --> 00:14:07,199
+limitam o risco de custo e esforço no
+
+304
+00:14:05,000 --> 00:14:10,320
+momento que existe um período menor de
+
+305
+00:14:07,199 --> 00:14:13,199
+desenvolvimento é a função do Product
+
+306
+00:14:10,320 --> 00:14:15,759
+owner atualizar o Sprint backlog de tal
+
+307
+00:14:13,199 --> 00:14:18,360
+forma que se demonstre Quais tarefas já
+
+308
+00:14:15,759 --> 00:14:21,120
+foram concluídas e quais ainda precisam
+
+309
+00:14:18,360 --> 00:14:23,399
+ser feitas
+
+310
+00:14:21,120 --> 00:14:26,639
+eh eu vou falar um pouquinho sobre
+
+311
+00:14:23,399 --> 00:14:29,279
+planejamento Sprint ou Sprint planning
+
+312
+00:14:26,639 --> 00:14:32,000
+eh
+
+313
+00:14:29,279 --> 00:14:34,519
+ele inicia o Sprint é a primeira
+
+314
+00:14:32,000 --> 00:14:38,360
+atividade do Sprint onde se estabelece o
+
+315
+00:14:34,519 --> 00:14:42,680
+que precisa ser feito o plano resultado
+
+316
+00:14:38,360 --> 00:14:45,800
+que se resultante dessa atividade ele é
+
+317
+00:14:42,680 --> 00:14:49,639
+criado por um trabalho colaborativo de
+
+318
+00:14:45,800 --> 00:14:52,279
+toda equipe scran então eventualmente a
+
+319
+00:14:49,639 --> 00:14:54,720
+equipe pode convidar outras pessoas a
+
+320
+00:14:52,279 --> 00:14:56,639
+participarem do planejamento Sprint como
+
+321
+00:14:54,720 --> 00:14:58,160
+por exemplo especialistas do domínio
+
+322
+00:14:56,639 --> 00:15:01,120
+pessoas que tenham bastante conhecimento
+
+323
+00:14:58,160 --> 00:15:03,279
+sobre o assunto que possam eh fornecer
+
+324
+00:15:01,120 --> 00:15:06,000
+informações sobre requisitos necessários
+
+325
+00:15:03,279 --> 00:15:07,920
+a aquele
+
+326
+00:15:06,000 --> 00:15:12,079
+Sprint
+
+327
+00:15:07,920 --> 00:15:13,720
+Ah o produto de aer ele deve garantir
+
+328
+00:15:12,079 --> 00:15:16,399
+que os participantes eles estejam
+
+329
+00:15:13,720 --> 00:15:19,360
+preparados para discutir os itens mais
+
+330
+00:15:16,399 --> 00:15:22,560
+importantes do produto de backlog e que
+
+331
+00:15:19,360 --> 00:15:25,040
+eles sejam capazes de mapear esses itens
+
+332
+00:15:22,560 --> 00:15:27,639
+do produto de backlog para os objetivos
+
+333
+00:15:25,040 --> 00:15:30,240
+do produto
+
+334
+00:15:27,639 --> 00:15:31,680
+Ahã o o planejamento Sprint ele deve
+
+335
+00:15:30,240 --> 00:15:34,839
+responder a três
+
+336
+00:15:31,680 --> 00:15:37,560
+perguntas por que este Sprint é
+
+337
+00:15:34,839 --> 00:15:42,319
+valioso o que pode ser feito nesse
+
+338
+00:15:37,560 --> 00:15:42,319
+Sprint e como será feito o trabalho
+
+339
+00:15:43,079 --> 00:15:48,199
+escolhido Vamos responder por esse
+
+340
+00:15:45,800 --> 00:15:51,880
+Sprint é valioso para responder essa
+
+341
+00:15:48,199 --> 00:15:54,839
+pergunta o product owner ele propõe como
+
+342
+00:15:51,880 --> 00:15:59,279
+o produto pode melhorar se valor e a
+
+343
+00:15:54,839 --> 00:16:01,040
+utilidade no Sprint atual a equipe inte
+
+344
+00:15:59,279 --> 00:16:04,000
+ela deve colaborar para definir um
+
+345
+00:16:01,040 --> 00:16:05,959
+objetivo de Sprint que comunique por
+
+346
+00:16:04,000 --> 00:16:08,759
+aquele Sprint é valioso para as partes
+
+347
+00:16:05,959 --> 00:16:11,680
+interessadas o que vai ser agregado ao
+
+348
+00:16:08,759 --> 00:16:13,560
+produto o objetivo do Sprint ele precisa
+
+349
+00:16:11,680 --> 00:16:16,120
+ser finalizado antes do término do
+
+350
+00:16:13,560 --> 00:16:18,639
+planejamento
+
+351
+00:16:16,120 --> 00:16:21,920
+sprint com relação à pergunta o que pode
+
+352
+00:16:18,639 --> 00:16:26,279
+ser feito neste Sprint ainda o product
+
+353
+00:16:21,920 --> 00:16:29,120
+owner ele através de diversas discussões
+
+354
+00:16:26,279 --> 00:16:31,440
+ele auxilia os desenvolvedores a
+
+355
+00:16:29,120 --> 00:16:32,920
+selecionar os itens do produto backlog
+
+356
+00:16:31,440 --> 00:16:35,120
+que serão incluídos que serão
+
+357
+00:16:32,920 --> 00:16:37,160
+implementados no Sprint atual mas é
+
+358
+00:16:35,120 --> 00:16:39,399
+importante destacar que a Palavra Final
+
+359
+00:16:37,160 --> 00:16:43,440
+de quais itens constarão no Sprint
+
+360
+00:16:39,399 --> 00:16:46,040
+backlog é do produ owner a equipe scran
+
+361
+00:16:43,440 --> 00:16:47,639
+ela pode e deve refinar esses itens
+
+362
+00:16:46,040 --> 00:16:50,839
+durante esse processo Como já foi
+
+363
+00:16:47,639 --> 00:16:54,560
+explicado no aula anterior o refinamento
+
+364
+00:16:50,839 --> 00:16:58,279
+se caracteriza por dividir melhorar a
+
+365
+00:16:54,560 --> 00:17:01,079
+compreensão dos itens e agregar novas
+
+366
+00:16:58,279 --> 00:17:03,799
+informações a eles como nível de
+
+367
+00:17:01,079 --> 00:17:07,160
+dificuldade importância para o cliente
+
+368
+00:17:03,799 --> 00:17:10,839
+ah descrições do que é necessário fazer
+
+369
+00:17:07,160 --> 00:17:12,559
+descrição de como a aqueles itens serão
+
+370
+00:17:10,839 --> 00:17:16,600
+validados para garantir que eles
+
+371
+00:17:12,559 --> 00:17:20,240
+atingiram a definição de de de pronto
+
+372
+00:17:16,600 --> 00:17:21,839
+esse tipo de coisa e nós temos a
+
+373
+00:17:20,240 --> 00:17:24,559
+pergunta como será feito o trabalho
+
+374
+00:17:21,839 --> 00:17:25,880
+escolhido então para responder essa
+
+375
+00:17:24,559 --> 00:17:29,000
+pergunta
+
+376
+00:17:25,880 --> 00:17:30,559
+ah para cada item do produt backlog
+
+377
+00:17:29,000 --> 00:17:32,840
+tenha sido selecionado os
+
+378
+00:17:30,559 --> 00:17:35,200
+desenvolvedores irão planejar Qual será
+
+379
+00:17:32,840 --> 00:17:37,559
+o trabalho necessário para criar um
+
+380
+00:17:35,200 --> 00:17:40,039
+incremento que atenda a definição de
+
+381
+00:17:37,559 --> 00:17:42,559
+feito Como já foi falado na aula
+
+382
+00:17:40,039 --> 00:17:45,640
+anterior a definição de feito estabelece
+
+383
+00:17:42,559 --> 00:17:48,120
+o que se espera daquela funcionalidade e
+
+384
+00:17:45,640 --> 00:17:50,600
+do produto como um todo com determinados
+
+385
+00:17:48,120 --> 00:17:51,880
+níveis de qualidade então
+
+386
+00:17:50,600 --> 00:17:55,280
+[Música]
+
+387
+00:17:51,880 --> 00:17:57,840
+ah para determinar
+
+388
+00:17:55,280 --> 00:18:01,559
+eh para fazer esse planejamento de
+
+389
+00:17:57,840 --> 00:18:03,760
+trabalho eh os desenvolvedores eles vão
+
+390
+00:18:01,559 --> 00:18:06,520
+decompor os itens do produto de backlog
+
+391
+00:18:03,760 --> 00:18:10,799
+em itens de trabalho menores que isso
+
+392
+00:18:06,520 --> 00:18:12,600
+ocupando cerca de um dia ou menos essa
+
+393
+00:18:10,799 --> 00:18:13,799
+decomposição faz parte do refinamento
+
+394
+00:18:12,600 --> 00:18:15,840
+dos
+
+395
+00:18:13,799 --> 00:18:19,799
+itens
+
+396
+00:18:15,840 --> 00:18:22,520
+Ahã o Sprint backlog ele vai ser então
+
+397
+00:18:19,799 --> 00:18:24,600
+formado pelo objetivo Sprint é o
+
+398
+00:18:22,520 --> 00:18:27,159
+objetivo que se espera atingir naquela
+
+399
+00:18:24,600 --> 00:18:28,880
+iteração os itens do produto de backlog
+
+400
+00:18:27,159 --> 00:18:31,440
+que deverão ser implementados naquele
+
+401
+00:18:28,880 --> 00:18:34,280
+Sprint ou seja o Sprint backlog e o
+
+402
+00:18:31,440 --> 00:18:35,960
+plano para que eles possam ser realmente
+
+403
+00:18:34,280 --> 00:18:37,480
+concluídos que eles possam ser realmente
+
+404
+00:18:35,960 --> 00:18:39,400
+feitos que eles possam ser realmente
+
+405
+00:18:37,480 --> 00:18:42,520
+considerados prontos
+
+406
+00:18:39,400 --> 00:18:46,480
+Ah o planejamento Sprint deve ocupar no
+
+407
+00:18:42,520 --> 00:18:48,880
+máximo 8 horas para um Sprint de 1 mês
+
+408
+00:18:46,480 --> 00:18:50,640
+Ah aqui de novo eu estou apresentando
+
+409
+00:18:48,880 --> 00:18:52,400
+uma figura retirada do livro do
+
+410
+00:18:50,640 --> 00:18:53,799
+professor Raul vats slav de engenharia
+
+411
+00:18:52,400 --> 00:18:56,320
+de software que mostra um exemplo de
+
+412
+00:18:53,799 --> 00:18:59,000
+Sprint backlock onde ele contém as
+
+413
+00:18:56,320 --> 00:19:00,559
+histórias selecionadas ou seja cada um
+
+414
+00:18:59,000 --> 00:19:03,039
+dos itens que foram selecionados para o
+
+415
+00:19:00,559 --> 00:19:05,159
+Sprint backlog as tarefas que precisam
+
+416
+00:19:03,039 --> 00:19:07,360
+ser feitas com relação a essas histórias
+
+417
+00:19:05,159 --> 00:19:08,679
+o que está em andamento que precisa ser
+
+418
+00:19:07,360 --> 00:19:10,919
+ainda verificado e o que já foi
+
+419
+00:19:08,679 --> 00:19:12,600
+terminado então ele é visível e
+
+420
+00:19:10,919 --> 00:19:15,000
+transparente para a
+
+421
+00:19:12,600 --> 00:19:17,280
+equipe e eu vou falar agora sobre o
+
+422
+00:19:15,000 --> 00:19:20,600
+Daily scran o Daily scran ou scran
+
+423
+00:19:17,280 --> 00:19:24,200
+diário é uma reunião dos desenvolvedores
+
+424
+00:19:20,600 --> 00:19:26,240
+ela deve ocorrer em pé não deve ser
+
+425
+00:19:24,200 --> 00:19:29,360
+muito extensa se recomenda que ela dure
+
+426
+00:19:26,240 --> 00:19:31,320
+cerca de 5 minutos 15 minutos Justamente
+
+427
+00:19:29,360 --> 00:19:33,039
+por isso ela deve ser feita em pé para
+
+428
+00:19:31,320 --> 00:19:36,200
+que as pessoas não ficam Não fiquem
+
+429
+00:19:33,039 --> 00:19:39,440
+perdendo muito tempo ela ocorre sempre
+
+430
+00:19:36,200 --> 00:19:42,200
+no mesmo horário e local todos os dias
+
+431
+00:19:39,440 --> 00:19:44,360
+com objetivo de reduzir a complexidade e
+
+432
+00:19:42,200 --> 00:19:45,840
+geralmente ela é realizada depois do
+
+433
+00:19:44,360 --> 00:19:49,280
+almoço se recomenda que ela seja
+
+434
+00:19:45,840 --> 00:19:51,000
+realizada depois do almoço para que as
+
+435
+00:19:49,280 --> 00:19:54,000
+pessoas
+
+436
+00:19:51,000 --> 00:19:57,280
+eh se concentre um pouco mais afasta um
+
+437
+00:19:54,000 --> 00:19:59,320
+pouco o cansaço o sono que o almoço traz
+
+438
+00:19:57,280 --> 00:20:01,159
+e é o momento que se acredita que elas
+
+439
+00:19:59,320 --> 00:20:06,200
+estejam mais focadas no
+
+440
+00:20:01,159 --> 00:20:08,440
+trabalho o Daily scram ele determina o
+
+441
+00:20:06,200 --> 00:20:11,080
+progresso em direção ao objetivo Sprint
+
+442
+00:20:08,440 --> 00:20:13,039
+ele tenta adaptar o Sprint backlog se
+
+443
+00:20:11,080 --> 00:20:16,679
+for necessário
+
+444
+00:20:13,039 --> 00:20:18,400
+ã se o product owner ou scrummaster
+
+445
+00:20:16,679 --> 00:20:20,159
+estiverem trabalhando ativamente em
+
+446
+00:20:18,400 --> 00:20:22,559
+algum item do Sprint back log eles
+
+447
+00:20:20,159 --> 00:20:24,440
+deverão participar como desenvolvedores
+
+448
+00:20:22,559 --> 00:20:27,720
+do Daily
+
+449
+00:20:24,440 --> 00:20:29,840
+scran e nesse Daily scran cada membro
+
+450
+00:20:27,720 --> 00:20:31,720
+irá declarar o que ele fez no dia
+
+451
+00:20:29,840 --> 00:20:34,360
+anterior o que ele está fazendo no dia
+
+452
+00:20:31,720 --> 00:20:36,919
+atual e quais as dificuldades que ele
+
+453
+00:20:34,360 --> 00:20:39,320
+está enfrentando essas dificuldades ou
+
+454
+00:20:36,919 --> 00:20:42,360
+impedimentos elas devem ser sanadas pelo
+
+455
+00:20:39,320 --> 00:20:44,360
+scram é dever do scram tentar auxiliar
+
+456
+00:20:42,360 --> 00:20:46,320
+cada desenvolvedor a superar essas
+
+457
+00:20:44,360 --> 00:20:49,240
+dificuldades ou
+
+458
+00:20:46,320 --> 00:20:50,960
+impedimentos os deles Scans ou os Scans
+
+459
+00:20:49,240 --> 00:20:54,320
+diários eles melhoram as comunicações
+
+460
+00:20:50,960 --> 00:20:56,960
+eles identificam endimentos promovem
+
+461
+00:20:54,320 --> 00:21:00,600
+rápida tomada de decisão eliminam a
+
+462
+00:20:56,960 --> 00:21:00,600
+necessidade de outros encontros
+
+463
+00:21:01,919 --> 00:21:08,520
+é importante destacar que o scran diário
+
+464
+00:21:04,919 --> 00:21:10,400
+ele não é a única reunião diária dos
+
+465
+00:21:08,520 --> 00:21:12,080
+desenvolvedores eventualmente os
+
+466
+00:21:10,400 --> 00:21:14,799
+desenvolvedores eles podem se reunir
+
+467
+00:21:12,080 --> 00:21:16,440
+para ajustar o plano em outros momentos
+
+468
+00:21:14,799 --> 00:21:18,279
+então eles podem discutir fazer
+
+469
+00:21:16,440 --> 00:21:20,520
+discuções mais detalhadas sobre como
+
+470
+00:21:18,279 --> 00:21:22,200
+adaptar ou replanejar o resto do
+
+471
+00:21:20,520 --> 00:21:24,760
+trabalho do
+
+472
+00:21:22,200 --> 00:21:28,799
+Sprint e agora vou falar sobre a revisão
+
+473
+00:21:24,760 --> 00:21:31,039
+de Sprint ou o Sprint review então o
+
+474
+00:21:28,799 --> 00:21:33,840
+propósito dessa revisão é inspecionar a
+
+475
+00:21:31,039 --> 00:21:37,400
+saída do Sprint e determinar possíveis
+
+476
+00:21:33,840 --> 00:21:41,520
+adaptações futuras então basicamente se
+
+477
+00:21:37,400 --> 00:21:44,159
+analisa o resultado daquele Sprint Ah
+
+478
+00:21:41,520 --> 00:21:46,559
+então a equipe scran ela apresenta os
+
+479
+00:21:44,159 --> 00:21:49,480
+resultados do seu trabalho para as
+
+480
+00:21:46,559 --> 00:21:51,039
+partes interessadas chave ou seja partes
+
+481
+00:21:49,480 --> 00:21:54,320
+interessadas que têm bastante
+
+482
+00:21:51,039 --> 00:21:56,880
+conhecimento sobre o produto ou
+
+483
+00:21:54,320 --> 00:21:58,919
+determinado setor onde o onde o software
+
+484
+00:21:56,880 --> 00:22:02,480
+deverá ser instalado
+
+485
+00:21:58,919 --> 00:22:05,279
+eh eventualmente também inclui o cliente
+
+486
+00:22:02,480 --> 00:22:07,240
+que paga pelo produto e em conjunto com
+
+487
+00:22:05,279 --> 00:22:09,360
+as partes interessadas eles discutem O
+
+488
+00:22:07,240 --> 00:22:11,760
+Progresso em direção ao objetivo do
+
+489
+00:22:09,360 --> 00:22:14,919
+produto
+
+490
+00:22:11,760 --> 00:22:16,840
+ah a equipe as partes interessadas elas
+
+491
+00:22:14,919 --> 00:22:20,320
+revisam o que já foi desenvolvido no
+
+492
+00:22:16,840 --> 00:22:22,039
+Sprint e o que foi alterado no ambiente
+
+493
+00:22:20,320 --> 00:22:25,279
+em termos de novas funcionalidades que
+
+494
+00:22:22,039 --> 00:22:28,200
+foram adicionados e com base nessa
+
+495
+00:22:25,279 --> 00:22:31,480
+informação se discute sobre o que se
+
+496
+00:22:28,200 --> 00:22:33,520
+deve Dev fazer levando em consideração o
+
+497
+00:22:31,480 --> 00:22:36,600
+que já se tem feito levando em
+
+498
+00:22:33,520 --> 00:22:39,559
+consideração o cronograma mudanças Eh
+
+499
+00:22:36,600 --> 00:22:42,360
+orçamento pode-se decidir se o que já
+
+500
+00:22:39,559 --> 00:22:44,480
+está desenvolvido é suficiente ou se um
+
+501
+00:22:42,360 --> 00:22:45,880
+novo Sprint deve ser realizado se novas
+
+502
+00:22:44,480 --> 00:22:49,039
+melhorias devem ser feitas se novas
+
+503
+00:22:45,880 --> 00:22:52,080
+funcionalidades devem ser adicionadas
+
+504
+00:22:49,039 --> 00:22:54,240
+ã o produto de backlog ele também pode
+
+505
+00:22:52,080 --> 00:22:58,559
+ser ajustado para atender a novas
+
+506
+00:22:54,240 --> 00:23:00,320
+situações ou novas mudanças e a revisão
+
+507
+00:22:58,559 --> 00:23:02,400
+do Sprint ela deve ser encarada como uma
+
+508
+00:23:00,320 --> 00:23:04,520
+sessão de trabalho e não deve ser
+
+509
+00:23:02,400 --> 00:23:07,880
+simplesmente uma
+
+510
+00:23:04,520 --> 00:23:10,600
+apresentação e nós temos depois o Sprint
+
+511
+00:23:07,880 --> 00:23:13,440
+retrospective ou retrospective Sprint
+
+512
+00:23:10,600 --> 00:23:16,279
+que basicamente tenta analisar o Sprint
+
+513
+00:23:13,440 --> 00:23:19,320
+como um todo eh
+
+514
+00:23:16,279 --> 00:23:21,360
+tenta permitir a melhoria contínua
+
+515
+00:23:19,320 --> 00:23:22,840
+permitir que o Sprint que a forma como o
+
+516
+00:23:21,360 --> 00:23:25,679
+Sprint é realizado por equipe seja
+
+517
+00:23:22,840 --> 00:23:29,640
+melhorado seja evoluído
+
+518
+00:23:25,679 --> 00:23:33,039
+Ah então a equipe scran ela questiona
+
+519
+00:23:29,640 --> 00:23:35,520
+como o último Sprint foi desempenhado
+
+520
+00:23:33,039 --> 00:23:37,840
+levando em consideração os indivíduos os
+
+521
+00:23:35,520 --> 00:23:40,520
+membros da equipe as partes interessadas
+
+522
+00:23:37,840 --> 00:23:43,480
+as interações os processos as
+
+523
+00:23:40,520 --> 00:23:45,760
+ferramentas e a definição de
+
+524
+00:23:43,480 --> 00:23:49,720
+pronto
+
+525
+00:23:45,760 --> 00:23:52,960
+eh se forem identificado suposições que
+
+526
+00:23:49,720 --> 00:23:55,880
+desencaminhar desencaminhar atrapalharam
+
+527
+00:23:52,960 --> 00:23:57,960
+prejudicaram de alguma forma o Sprint
+
+528
+00:23:55,880 --> 00:23:59,159
+Então vai tentar determinar as suas
+
+529
+00:23:57,960 --> 00:24:03,440
+origens
+
+530
+00:23:59,159 --> 00:24:06,039
+e vai tentar evitar com que que elas
+
+531
+00:24:03,440 --> 00:24:08,000
+ocorram novamente e a equipe scran ela
+
+532
+00:24:06,039 --> 00:24:10,799
+irá discutir o que foi bem durante
+
+533
+00:24:08,000 --> 00:24:13,000
+Sprint Quais problemas foram encontrados
+
+534
+00:24:10,799 --> 00:24:16,159
+e como esses problemas foram ou não
+
+535
+00:24:13,000 --> 00:24:19,120
+foram resolvidos
+
+536
+00:24:16,159 --> 00:24:21,919
+ah a equipe vai identificar Quais foram
+
+537
+00:24:19,120 --> 00:24:23,640
+as mudanças Quais foram as práticas que
+
+538
+00:24:21,919 --> 00:24:27,240
+foram consideradas mais úteis para
+
+539
+00:24:23,640 --> 00:24:29,360
+melhorar a efetividade do Sprint e as
+
+540
+00:24:27,240 --> 00:24:31,799
+melhoras mais impactantes Elas serão
+
+541
+00:24:29,360 --> 00:24:33,600
+abordadas o mais breve possível e podem
+
+542
+00:24:31,799 --> 00:24:35,600
+eventualmente ser adicionadas ao Sprint
+
+543
+00:24:33,600 --> 00:24:38,200
+backlog no próximo
+
+544
+00:24:35,600 --> 00:24:41,159
+Sprint a retrospectiva Sprint é
+
+545
+00:24:38,200 --> 00:24:43,559
+atividade final do Sprint ela deve durar
+
+546
+00:24:41,159 --> 00:24:47,080
+em torno de 3 horas para um Sprint de um
+
+547
+00:24:43,559 --> 00:24:49,919
+mês após a retrospectiva Sprint se
+
+548
+00:24:47,080 --> 00:24:52,399
+inicia um novo planejamento Sprint ou se
+
+549
+00:24:49,919 --> 00:24:55,159
+conclui o
+
+550
+00:24:52,399 --> 00:24:59,080
+processo agora nós vamos falar sobre as
+
+551
+00:24:55,159 --> 00:25:01,760
+vantagens do scran o scran ele fornece
+
+552
+00:24:59,080 --> 00:25:03,480
+maior flexibilidade Ele oferece uma
+
+553
+00:25:01,760 --> 00:25:05,960
+abordagem flexível para o
+
+554
+00:25:03,480 --> 00:25:09,279
+desenvolvimento de projetos Ah ele
+
+555
+00:25:05,960 --> 00:25:12,440
+permite Auto adaptação e resposta às
+
+556
+00:25:09,279 --> 00:25:14,720
+mudanças durante o desenvolvimento e
+
+557
+00:25:12,440 --> 00:25:16,960
+isso é útil para requisitos que estão em
+
+558
+00:25:14,720 --> 00:25:19,880
+constante
+
+559
+00:25:16,960 --> 00:25:23,159
+evolução Uma Outra vantagem é a entrega
+
+560
+00:25:19,880 --> 00:25:26,640
+de valor incremental ao final de cada
+
+561
+00:25:23,159 --> 00:25:29,000
+Sprint ou ainda durante um Sprint uma
+
+562
+00:25:26,640 --> 00:25:32,440
+parte de um produto incremento é
+
+563
+00:25:29,000 --> 00:25:35,640
+desenvolvido e entregue o cliente tem
+
+564
+00:25:32,440 --> 00:25:38,919
+acesso a funcionalidades Logo no início
+
+565
+00:25:35,640 --> 00:25:41,240
+devido essa prática Então a partir do
+
+566
+00:25:38,919 --> 00:25:43,440
+primeiro Sprint ele já pode ter código
+
+567
+00:25:41,240 --> 00:25:46,320
+funcionando e já pode utilizar esse
+
+568
+00:25:43,440 --> 00:25:48,480
+código isso permite que ele forneça
+
+569
+00:25:46,320 --> 00:25:51,919
+pareceres ou seja feedback sobre o
+
+570
+00:25:48,480 --> 00:25:54,080
+produto isso permite maior transparência
+
+571
+00:25:51,919 --> 00:25:56,760
+e maior adaptação permite que o produto
+
+572
+00:25:54,080 --> 00:25:58,360
+seja ajustado e como os requisitos mais
+
+573
+00:25:56,760 --> 00:26:00,399
+importantes
+
+574
+00:25:58,360 --> 00:26:02,200
+com maior nível de priorização São
+
+575
+00:26:00,399 --> 00:26:05,320
+definidos pelo produto de aer para
+
+576
+00:26:02,200 --> 00:26:07,480
+constar nos primeiros sprints os os
+
+577
+00:26:05,320 --> 00:26:09,480
+itens mais arriscados eles recebem
+
+578
+00:26:07,480 --> 00:26:14,120
+pareceres mais
+
+579
+00:26:09,480 --> 00:26:15,720
+eh Breves e isso evita eh riscos e
+
+580
+00:26:14,120 --> 00:26:18,960
+problemas para o projeto
+
+581
+00:26:15,720 --> 00:26:23,080
+eh essa constante entrega de
+
+582
+00:26:18,960 --> 00:26:25,520
+valor costuma satisfazer o cliente
+
+583
+00:26:23,080 --> 00:26:28,440
+tornar um cliente mais
+
+584
+00:26:25,520 --> 00:26:31,440
+satisfeito Uma Outra vantagem é a
+
+585
+00:26:28,440 --> 00:26:34,440
+colaboração e comunicação eficazes a
+
+586
+00:26:31,440 --> 00:26:37,480
+colaboração e comunicação é fortemente
+
+587
+00:26:34,440 --> 00:26:39,880
+incentivada no scran os membros da
+
+588
+00:26:37,480 --> 00:26:43,240
+equipe precisam colaborar e se comunicar
+
+589
+00:26:39,880 --> 00:26:45,039
+e se comunicar constantemente então por
+
+590
+00:26:43,240 --> 00:26:47,159
+exemplo durante as reuniões diárias
+
+591
+00:26:45,039 --> 00:26:49,440
+todos os membros compartilham o que eles
+
+592
+00:26:47,159 --> 00:26:51,240
+estão fazendo o que já foi concluído o
+
+593
+00:26:49,440 --> 00:26:53,720
+que eles pretendem fazer Quais são as
+
+594
+00:26:51,240 --> 00:26:55,919
+dificuldades que eles estão tendo isso
+
+595
+00:26:53,720 --> 00:26:58,480
+permite a identificação de possíveis
+
+596
+00:26:55,919 --> 00:27:00,679
+problemas e o scram mester tem a a
+
+597
+00:26:58,480 --> 00:27:02,159
+função de tentar resolver esses
+
+598
+00:27:00,679 --> 00:27:05,000
+problemas essas
+
+599
+00:27:02,159 --> 00:27:07,159
+dificuldades Além disso essa constante
+
+600
+00:27:05,000 --> 00:27:10,080
+comunicação e colaboração permite que a
+
+601
+00:27:07,159 --> 00:27:13,080
+equipe tome decisões rápidas e
+
+602
+00:27:10,080 --> 00:27:16,120
+eficazes melhoria contínua graças à
+
+603
+00:27:13,080 --> 00:27:18,760
+retrospectiva Sprint ah os experientes
+
+604
+00:27:16,120 --> 00:27:21,520
+estão em constante melhoria a equipe
+
+605
+00:27:18,760 --> 00:27:23,240
+analisa o que funcionou bem e o que não
+
+606
+00:27:21,520 --> 00:27:25,799
+funcionou também que precisa ser
+
+607
+00:27:23,240 --> 00:27:28,159
+melhorado então a equipe ela consegue
+
+608
+00:27:25,799 --> 00:27:29,679
+aprender com seus erros produzir um
+
+609
+00:27:28,159 --> 00:27:31,760
+processo de desenvolvimento cada vez
+
+610
+00:27:29,679 --> 00:27:34,080
+mais eficiente e
+
+611
+00:27:31,760 --> 00:27:36,360
+eficaz Uma Outra vantagem é a
+
+612
+00:27:34,080 --> 00:27:39,039
+visibilidade e transparência o scran é
+
+613
+00:27:36,360 --> 00:27:41,399
+muito transparente Então os membros da
+
+614
+00:27:39,039 --> 00:27:43,679
+equipe eles podem acompanhar as tarefas
+
+615
+00:27:41,399 --> 00:27:45,440
+que ainda estão em andamento as tarefas
+
+616
+00:27:43,679 --> 00:27:47,440
+que foram concluídas as tarefas que
+
+617
+00:27:45,440 --> 00:27:49,200
+precisam ser revisadas o que ainda falta
+
+618
+00:27:47,440 --> 00:27:52,360
+fazer
+
+619
+00:27:49,200 --> 00:27:54,840
+então isso permite a transparência e
+
+620
+00:27:52,360 --> 00:27:58,440
+facilita o monitoramento do Progresso do
+
+621
+00:27:54,840 --> 00:28:01,039
+projeto por todos os envolvidos
+
+622
+00:27:58,440 --> 00:28:03,240
+agora Existem algumas desvantagens com
+
+623
+00:28:01,039 --> 00:28:05,519
+relação à definição de prazos Isso é uma
+
+624
+00:28:03,240 --> 00:28:09,679
+desvantagem comum há vários processos
+
+625
+00:28:05,519 --> 00:28:12,240
+ágeis incluindo o scram como o scram é
+
+626
+00:28:09,679 --> 00:28:14,799
+um processo ágil que tende a ser
+
+627
+00:28:12,240 --> 00:28:18,600
+flexível e aceita mudanças nos
+
+628
+00:28:14,799 --> 00:28:22,440
+requisitos isso pode dificar definir
+
+629
+00:28:18,600 --> 00:28:25,120
+prazos rígidos para conclusão do projeto
+
+630
+00:28:22,440 --> 00:28:28,799
+éo difícil estabeler prazos no momento
+
+631
+00:28:25,120 --> 00:28:30,720
+que existem requisitos que são muito
+
+632
+00:28:28,799 --> 00:28:34,360
+voláteis que podem sofrer muitas
+
+633
+00:28:30,720 --> 00:28:36,640
+mudanças e que o cliente é incentivado a
+
+634
+00:28:34,360 --> 00:28:37,840
+ter ideias e a sugerir requisitos ao
+
+635
+00:28:36,640 --> 00:28:40,279
+longo do
+
+636
+00:28:37,840 --> 00:28:43,279
+projeto Então como esses requisitos eles
+
+637
+00:28:40,279 --> 00:28:46,760
+podem mudar ao longo do projeto é muito
+
+638
+00:28:43,279 --> 00:28:49,679
+difícil estimar com exatidão quando o
+
+639
+00:28:46,760 --> 00:28:53,679
+projeto será concluído se os requisitos
+
+640
+00:28:49,679 --> 00:28:56,240
+não mudam é fácil ou ainda fácil ou não
+
+641
+00:28:53,679 --> 00:28:59,200
+é mais fácil estimar agora quando os
+
+642
+00:28:56,240 --> 00:29:03,480
+requisitos eles mudam muito a estimativa
+
+643
+00:28:59,200 --> 00:29:06,240
+de tempo é bastante complexa e isso pode
+
+644
+00:29:03,480 --> 00:29:09,000
+ser problemático quando se lida com
+
+645
+00:29:06,240 --> 00:29:11,640
+clientes que exigem prazos bem
+
+646
+00:29:09,000 --> 00:29:15,159
+estabelecidos Claro existem técnicas que
+
+647
+00:29:11,640 --> 00:29:17,240
+auxiliam a estimar prazos mas com
+
+648
+00:29:15,159 --> 00:29:19,679
+relação a requisitos muito flexíveis
+
+649
+00:29:17,240 --> 00:29:23,440
+Isso é muito
+
+650
+00:29:19,679 --> 00:29:25,760
+difícil ela Exige uma equipe altamente
+
+651
+00:29:23,440 --> 00:29:28,840
+autogerenciável isso já isso já foi
+
+652
+00:29:25,760 --> 00:29:31,039
+destacado na aula anterior e Nesta aula
+
+653
+00:29:28,840 --> 00:29:33,399
+também a equipe ela tem que ser capaz de
+
+654
+00:29:31,039 --> 00:29:36,919
+autogerir determinar Quem fará o que
+
+655
+00:29:33,399 --> 00:29:39,200
+quando e como então para isso é
+
+656
+00:29:36,919 --> 00:29:41,600
+necessário uma equipe madura e com certo
+
+657
+00:29:39,200 --> 00:29:43,519
+grau de experiência ela precisa ter ser
+
+658
+00:29:41,600 --> 00:29:46,000
+capaz de se autogerir e tomar decisões
+
+659
+00:29:43,519 --> 00:29:47,679
+de maneira dependente isso pode ser
+
+660
+00:29:46,000 --> 00:29:50,559
+bastante difícil para equipes que não
+
+661
+00:29:47,679 --> 00:29:53,200
+têm experiência ou não tem maturidade
+
+662
+00:29:50,559 --> 00:29:55,200
+nesse tipo de eh
+
+663
+00:29:53,200 --> 00:29:57,399
+atividade se houver falta de
+
+664
+00:29:55,200 --> 00:30:00,960
+autogerenciamento isso pode levar a
+
+665
+00:29:57,399 --> 00:30:04,039
+atrasos e problemas na qualidade do
+
+666
+00:30:00,960 --> 00:30:05,440
+produto outra possível desvantagem não
+
+667
+00:30:04,039 --> 00:30:07,840
+necessariamente uma desvantagem mas
+
+668
+00:30:05,440 --> 00:30:11,399
+existe uma necessidade de colaboração
+
+669
+00:30:07,840 --> 00:30:14,360
+intensa Isso é uma característica muito
+
+670
+00:30:11,399 --> 00:30:17,919
+exigida no scran e em geral isso é
+
+671
+00:30:14,360 --> 00:30:19,840
+benéfico mas em algumas situações pode
+
+672
+00:30:17,919 --> 00:30:22,320
+não ser possível atingir essa
+
+673
+00:30:19,840 --> 00:30:24,159
+colaboração não po pode não ser possível
+
+674
+00:30:22,320 --> 00:30:26,679
+atingir essa colaboração pode não ser
+
+675
+00:30:24,159 --> 00:30:29,159
+possível haver comunicação e portanto a
+
+676
+00:30:26,679 --> 00:30:31,559
+produtividade pode ser judicado existem
+
+677
+00:30:29,159 --> 00:30:34,480
+situações que são bastante inadequadas
+
+678
+00:30:31,559 --> 00:30:36,960
+ao scram em geral onde pode haver
+
+679
+00:30:34,480 --> 00:30:38,960
+equipes distribuídas geograficamente com
+
+680
+00:30:36,960 --> 00:30:40,720
+membros que T horários diferentes ou
+
+681
+00:30:38,960 --> 00:30:42,720
+simplesmente que com membros que não
+
+682
+00:30:40,720 --> 00:30:45,840
+saibam colaborar tenham dificuldade de
+
+683
+00:30:42,720 --> 00:30:47,159
+comunicação então numas situações assim
+
+684
+00:30:45,840 --> 00:30:50,960
+isso pode ser
+
+685
+00:30:47,159 --> 00:30:53,600
+desvantajoso para o o processo
+
+686
+00:30:50,960 --> 00:30:56,320
+scram uma outra desvantagem é o risco de
+
+687
+00:30:53,600 --> 00:30:59,279
+sobrecarga de trabalho o scram se baseia
+
+688
+00:30:56,320 --> 00:31:01,720
+em sprints curtos e movimento e isso
+
+689
+00:30:59,279 --> 00:31:05,159
+pode ser
+
+690
+00:31:01,720 --> 00:31:06,600
+bastante PR pode ter uma pressão muito
+
+691
+00:31:05,159 --> 00:31:09,960
+grande nos membros da
+
+692
+00:31:06,600 --> 00:31:12,200
+equipe como se exige essa entrega de
+
+693
+00:31:09,960 --> 00:31:14,440
+incrementos constantes com alta
+
+694
+00:31:12,200 --> 00:31:16,600
+qualidade que agreguem valor em prazos
+
+695
+00:31:14,440 --> 00:31:19,519
+relativamente curtos isso pode
+
+696
+00:31:16,600 --> 00:31:23,080
+sobrecarregar a equipe e deixar ela
+
+697
+00:31:19,519 --> 00:31:25,919
+esgotada então é preciso garantir que
+
+698
+00:31:23,080 --> 00:31:27,880
+haja um ritmo constante de trabalho um
+
+699
+00:31:25,919 --> 00:31:29,840
+equilíbrio adequado entre a
+
+700
+00:31:27,880 --> 00:31:33,480
+produtividade e o bem-estar dos membros
+
+701
+00:31:29,840 --> 00:31:35,760
+da equipe de repente pode se quer se
+
+702
+00:31:33,480 --> 00:31:38,279
+criar sprints tendo um sprint backlog
+
+703
+00:31:35,760 --> 00:31:41,679
+com menos itens por exemplo para não
+
+704
+00:31:38,279 --> 00:31:41,679
+deixar a equipe tão
+
+705
+00:31:41,840 --> 00:31:46,919
+sobrecarregada uma outra desvantagem
+
+706
+00:31:44,440 --> 00:31:50,159
+requer um comprometimento total da
+
+707
+00:31:46,919 --> 00:31:53,159
+equipe a equipe precisa ser comprometida
+
+708
+00:31:50,159 --> 00:31:56,760
+ela todo membro precisa estar disponível
+
+709
+00:31:53,159 --> 00:31:59,679
+e está dedicado ao projeto durante toda
+
+710
+00:31:56,760 --> 00:32:01,639
+a a duração do print não pode acontecer
+
+711
+00:31:59,679 --> 00:32:04,200
+de um membro de equipe trabalhar em mais
+
+712
+00:32:01,639 --> 00:32:06,679
+de um projeto se houver falta de
+
+713
+00:32:04,200 --> 00:32:08,519
+comprometimento por algum membro isso
+
+714
+00:32:06,679 --> 00:32:11,039
+vai afetar negativamente o progresso e
+
+715
+00:32:08,519 --> 00:32:11,039
+eficácia da
+
+716
+00:32:11,600 --> 00:32:17,120
+equipe
+
+717
+00:32:13,399 --> 00:32:19,799
+Ainda vamos falar sobre quando não usar
+
+718
+00:32:17,120 --> 00:32:22,480
+scran não se deve usar scran quando o
+
+719
+00:32:19,799 --> 00:32:25,880
+problema é muito simples porque o scran
+
+720
+00:32:22,480 --> 00:32:28,360
+ele foi explicitamente projetado para
+
+721
+00:32:25,880 --> 00:32:30,399
+solucionar problemas complexos
+
+722
+00:32:28,360 --> 00:32:32,080
+se o problema não é complexo seria muito
+
+723
+00:32:30,399 --> 00:32:33,760
+simples o scram pode não ser adequado
+
+724
+00:32:32,080 --> 00:32:36,720
+para aquele
+
+725
+00:32:33,760 --> 00:32:39,159
+problema uma outra situação pressão por
+
+726
+00:32:36,720 --> 00:32:42,799
+entregas muito rápidas Como já foi
+
+727
+00:32:39,159 --> 00:32:45,760
+falado o Sprint ele os sprints eles
+
+728
+00:32:42,799 --> 00:32:49,039
+agregam valor ao cliente mas isso deve
+
+729
+00:32:45,760 --> 00:32:51,679
+ser feito a um ritmo sustentável e um
+
+730
+00:32:49,039 --> 00:32:54,919
+Sprint deve durar algumas semanas até um
+
+731
+00:32:51,679 --> 00:32:58,000
+mês ao longo de um Sprint pode se gerar
+
+732
+00:32:54,919 --> 00:33:02,760
+vários incrementos mas
+
+733
+00:32:58,000 --> 00:33:06,760
+o incremento só pelo menos só
+
+734
+00:33:02,760 --> 00:33:09,279
+será finalizado ao fim do Sprint então
+
+735
+00:33:06,760 --> 00:33:11,960
+não deve haver uma pressão por muitas
+
+736
+00:33:09,279 --> 00:33:14,080
+entregas em tempos mais curtos do que
+
+737
+00:33:11,960 --> 00:33:16,840
+algumas semanas ao mês porque isso
+
+738
+00:33:14,080 --> 00:33:18,519
+poderá sobrecarregar a equipe e ela
+
+739
+00:33:16,840 --> 00:33:20,399
+talvez não consiga atender a definição
+
+740
+00:33:18,519 --> 00:33:23,080
+de pronto ou seja não vai atender a
+
+741
+00:33:20,399 --> 00:33:25,799
+qualidade estabelecida para aquele
+
+742
+00:33:23,080 --> 00:33:28,200
+produto para os incrementos se há
+
+743
+00:33:25,799 --> 00:33:30,080
+necessidade de muitas entregas ráp
+
+744
+00:33:28,200 --> 00:33:33,240
+Talvez um outro processo seja mais
+
+745
+00:33:30,080 --> 00:33:33,240
+adequado como por exemplo
+
+746
+00:33:33,320 --> 00:33:37,919
+XP uma outra situação quando não usar
+
+747
+00:33:35,760 --> 00:33:40,200
+esran quando há dependências externas Ou
+
+748
+00:33:37,919 --> 00:33:45,440
+seja a equipe Depende de eventos
+
+749
+00:33:40,200 --> 00:33:47,279
+externos Depende de pessoas ã externas
+
+750
+00:33:45,440 --> 00:33:49,679
+que se tornem disponíveis como pessoas
+
+751
+00:33:47,279 --> 00:33:51,440
+especialistas no domínio depende Que
+
+752
+00:33:49,679 --> 00:33:54,159
+materiais se tornem disponíveis esse
+
+753
+00:33:51,440 --> 00:33:56,919
+tipo de coisa isso pode deixar a equipe
+
+754
+00:33:54,159 --> 00:33:59,720
+ociosa e desmotivada e pode estender
+
+755
+00:33:56,919 --> 00:34:03,440
+demais o scr e os Scans muito longos
+
+756
+00:33:59,720 --> 00:34:07,320
+aumentam o risco e a incerteza do
+
+757
+00:34:03,440 --> 00:34:10,760
+projeto outra situação várias equipes o
+
+758
+00:34:07,320 --> 00:34:13,040
+ideal é que haja apenas uma equipe scran
+
+759
+00:34:10,760 --> 00:34:14,760
+Mas se for necessário então é
+
+760
+00:34:13,040 --> 00:34:16,760
+recomendável que não hajam mais do que
+
+761
+00:34:14,760 --> 00:34:19,560
+três equipes trabalhando no mesmo
+
+762
+00:34:16,760 --> 00:34:24,359
+projeto e cada equipe precisa ser capaz
+
+763
+00:34:19,560 --> 00:34:24,359
+de compartilhar o produ backlog e o
+
+764
+00:34:25,359 --> 00:34:31,200
+produ se as equipes aumentarem muito
+
+765
+00:34:28,359 --> 00:34:34,079
+isso pode aumentar a interdependência
+
+766
+00:34:31,200 --> 00:34:36,200
+umas das outras elas podem ter que ficar
+
+767
+00:34:34,079 --> 00:34:37,679
+esperando o resultado de uma outra
+
+768
+00:34:36,200 --> 00:34:40,040
+equipe para poder fazer o seu próprio
+
+769
+00:34:37,679 --> 00:34:43,079
+trabalho e Isso poderá sobrecarregar o
+
+770
+00:34:40,040 --> 00:34:45,320
+produto de então muitas equipes não é o
+
+771
+00:34:43,079 --> 00:34:48,879
+ideal para um processo
+
+772
+00:34:45,320 --> 00:34:50,839
+scram outra situação é quando há
+
+773
+00:34:48,879 --> 00:34:53,599
+necessidade de produzir vários produtos
+
+774
+00:34:50,839 --> 00:34:56,320
+no scram a equipe trabalha em um produto
+
+775
+00:34:53,599 --> 00:34:58,920
+só por vez ela precisa ser focada é um
+
+776
+00:34:56,320 --> 00:35:00,839
+dos valores do scram necess trabalhar em
+
+777
+00:34:58,920 --> 00:35:03,599
+vários produtos isso vai contra os
+
+778
+00:35:00,839 --> 00:35:05,920
+preceitos do scran e vai tirar o foco e
+
+779
+00:35:03,599 --> 00:35:08,000
+vai sobrecarregar a equipe Então scran
+
+780
+00:35:05,920 --> 00:35:11,240
+não é adequado para essa
+
+781
+00:35:08,000 --> 00:35:13,920
+situação e nós terminamos essa segunda
+
+782
+00:35:11,240 --> 00:35:17,480
+aula sobre o
+
+783
+00:35:13,920 --> 00:35:20,000
+scran eu espero que essa aula tenha sido
+
+784
+00:35:17,480 --> 00:35:22,640
+útil para vocês se vocês consideraram
+
+785
+00:35:20,000 --> 00:35:25,640
+ela útil se ela agregou o valor para
+
+786
+00:35:22,640 --> 00:35:28,000
+vocês eu peço que vocês curtam esse
+
+787
+00:35:25,640 --> 00:35:30,560
+vídeo e compartilhem com queem se
+
+788
+00:35:28,000 --> 00:35:32,680
+interessar por esse assunto obrigado
+
+789
+00:35:30,560 --> 00:35:35,680
+pela atenção nós nos vemos nas próximas
+
+790
+00:35:32,680 --> 00:35:35,680
+aulas
+
+791
+00:35:36,760 --> 00:35:40,579
+[Música]
+

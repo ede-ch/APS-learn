@@ -1,0 +1,1028 @@
+1
+00:00:05,640 --> 00:00:09,719
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,680 --> 00:00:11,799
+de software com ênfase uml Eu sou
+
+3
+00:00:09,719 --> 00:00:13,679
+professor J Denes GES eu já atuo na área
+
+4
+00:00:11,799 --> 00:00:15,440
+de modelagem de software há vários anos
+
+5
+00:00:13,679 --> 00:00:17,119
+eu tenho quatro livros publicados sobre
+
+6
+00:00:15,440 --> 00:00:18,960
+o assunto e eu já ministrei diversas
+
+7
+00:00:17,119 --> 00:00:21,519
+palestras de cursos técnicos S modelagem
+
+8
+00:00:18,960 --> 00:00:24,640
+de software utilizando a linguagem
+
+9
+00:00:21,519 --> 00:00:26,599
+uml na aula de hoje eu pretendo dar
+
+10
+00:00:24,640 --> 00:00:30,759
+continuidade ao diagrama de máquina de
+
+11
+00:00:26,599 --> 00:00:32,719
+status dessa vez abordando alguns
+
+12
+00:00:30,759 --> 00:00:38,200
+aspectos um pouco mais avançados desse
+
+13
+00:00:32,719 --> 00:00:38,200
+diagrama Então vamos iniciar esse
+
+14
+00:00:40,239 --> 00:00:44,640
+conteúdo então como eu falei essa
+
+15
+00:00:42,440 --> 00:00:46,559
+segunda aula sobre o diagrama de máquina
+
+16
+00:00:44,640 --> 00:00:48,760
+de
+
+17
+00:00:46,559 --> 00:00:51,480
+status eu gosto sempre de fazer uma
+
+18
+00:00:48,760 --> 00:00:53,480
+pequena propaganda eu como falei já
+
+19
+00:00:51,480 --> 00:00:55,000
+publiquei quatro livros sobre sobre o m
+
+20
+00:00:53,480 --> 00:00:57,079
+o meu primeiro livro foi o Mr uma
+
+21
+00:00:55,000 --> 00:01:00,320
+abordagem prática que na época tratava
+
+22
+00:00:57,079 --> 00:01:03,000
+do mrr 1.5 mas que já abordava o MR2 no
+
+23
+00:01:00,320 --> 00:01:05,239
+final do livro depois eu lancei o em2
+
+24
+00:01:03,000 --> 00:01:08,080
+guia de consulta rápida em seguida eu
+
+25
+00:01:05,239 --> 00:01:09,799
+lancei o em2 guia prático e finalmente
+
+26
+00:01:08,080 --> 00:01:11,880
+eu lancei o meu livro mais completo que
+
+27
+00:01:09,799 --> 00:01:14,640
+é o m2 uma abordagem prática que se
+
+28
+00:01:11,880 --> 00:01:17,400
+encontra na terceira Edição Então vamos
+
+29
+00:01:14,640 --> 00:01:20,280
+iniciar o conteúdo priamente dito nós
+
+30
+00:01:17,400 --> 00:01:22,600
+vamos falar sobre autot transições na
+
+31
+00:01:20,280 --> 00:01:26,479
+aula anterior eu falei sobre transições
+
+32
+00:01:22,600 --> 00:01:29,880
+uma transição é um evento que causa a
+
+33
+00:01:26,479 --> 00:01:32,640
+mudança de um estado para um novo estado
+
+34
+00:01:29,880 --> 00:01:36,479
+é representada por uma seta que aponta
+
+35
+00:01:32,640 --> 00:01:39,600
+do Estado antigo para o novo estado uma
+
+36
+00:01:36,479 --> 00:01:42,799
+autotrans sição é uma transição que sai
+
+37
+00:01:39,600 --> 00:01:45,320
+de um estado e volta para o próprio
+
+38
+00:01:42,799 --> 00:01:47,320
+Estado então Aqui nós temos o exemplo de
+
+39
+00:01:45,320 --> 00:01:49,719
+de alut transição que é representado por
+
+40
+00:01:47,320 --> 00:01:52,520
+essa seta que sai do Estado Atendendo o
+
+41
+00:01:49,719 --> 00:01:54,360
+pedido e atinge o próprio estado
+
+42
+00:01:52,520 --> 00:01:56,520
+Atendendo o pedido aqui nós colocamos
+
+43
+00:01:54,360 --> 00:01:58,640
+até uma nota para deixar claro que isso
+
+44
+00:01:56,520 --> 00:02:03,000
+é uma autotrans sição então isso aqui é
+
+45
+00:01:58,640 --> 00:02:04,119
+um pequeno trecho de um processo onde é
+
+46
+00:02:03,000 --> 00:02:08,360
+feito
+
+47
+00:02:04,119 --> 00:02:10,119
+a a solicitação de um pedido onde o
+
+48
+00:02:08,360 --> 00:02:10,959
+primeiro estado se inicia com pedido
+
+49
+00:02:10,119 --> 00:02:13,879
+sendo
+
+50
+00:02:10,959 --> 00:02:17,400
+registrado depois se gera uma transição
+
+51
+00:02:13,879 --> 00:02:20,560
+para passar pro estado atendendo pedido
+
+52
+00:02:17,400 --> 00:02:24,120
+onde durante o atendimento desse pedido
+
+53
+00:02:20,560 --> 00:02:26,200
+alguns itens desse pedido são adquiridos
+
+54
+00:02:24,120 --> 00:02:28,879
+Mas pode acontecer que nem todos os
+
+55
+00:02:26,200 --> 00:02:30,640
+itens estejam disponíveis como demonstra
+
+56
+00:02:28,879 --> 00:02:33,720
+essa condição de guarda desse texto
+
+57
+00:02:30,640 --> 00:02:37,080
+entre colchetes então é gerado uma
+
+58
+00:02:33,720 --> 00:02:40,400
+transição que atinge novamente o estado
+
+59
+00:02:37,080 --> 00:02:42,200
+atendendo pedido agora se todos os itens
+
+60
+00:02:40,400 --> 00:02:44,800
+estiverem disponíveis como demonstra
+
+61
+00:02:42,200 --> 00:02:48,040
+esta condição de guarda então é gerado
+
+62
+00:02:44,800 --> 00:02:50,200
+uma transição para finalizar o pedido
+
+63
+00:02:48,040 --> 00:02:54,519
+para se gerar o estado finalizando o
+
+64
+00:02:50,200 --> 00:02:57,680
+pedido e após ela o processo será
+
+65
+00:02:54,519 --> 00:03:00,159
+encerrado bom nós temos também o pseudo
+
+66
+00:02:57,680 --> 00:03:03,920
+estado de escolha que basicamente ele
+
+67
+00:03:00,159 --> 00:03:06,280
+representa uma decisão onde um
+
+68
+00:03:03,920 --> 00:03:09,239
+determinado estado poderá ser gerado ou
+
+69
+00:03:06,280 --> 00:03:12,560
+não de acordo com as condições de guarda
+
+70
+00:03:09,239 --> 00:03:15,799
+que apoiarem esse pseudo estado de
+
+71
+00:03:12,560 --> 00:03:18,480
+escolha então Aqui nós temos o exemplo
+
+72
+00:03:15,799 --> 00:03:20,080
+do processo do do diagrama de máqu
+
+73
+00:03:18,480 --> 00:03:23,799
+estados para o processo de gerenciar
+
+74
+00:03:20,080 --> 00:03:27,280
+clientes onde é gerada uma transição que
+
+75
+00:03:23,799 --> 00:03:30,280
+representa a informação do CPF
+
+76
+00:03:27,280 --> 00:03:32,799
+e se passa ao estado com consultando
+
+77
+00:03:30,280 --> 00:03:34,680
+pessoa onde eu tenho aqui uma atividade
+
+78
+00:03:32,799 --> 00:03:37,400
+do tipo do uma atividade interna do tipo
+
+79
+00:03:34,680 --> 00:03:40,840
+do onde é disparado o método consultar
+
+80
+00:03:37,400 --> 00:03:42,519
+CPF é consultado CPF depois eu atinjo um
+
+81
+00:03:40,840 --> 00:03:45,080
+pseudo estado de escolha que
+
+82
+00:03:42,519 --> 00:03:49,120
+representado por este losângulo aqui
+
+83
+00:03:45,080 --> 00:03:51,239
+então se a pessoa tiver sido encontrada
+
+84
+00:03:49,120 --> 00:03:53,920
+Então se passa o estado apresentando
+
+85
+00:03:51,239 --> 00:03:59,840
+dados da pessoa se não se ela não tiver
+
+86
+00:03:53,920 --> 00:04:01,599
+sido encontrada Então se atinge um
+
+87
+00:03:59,840 --> 00:04:03,879
+um novo pseudo estado escolha que dessa
+
+88
+00:04:01,599 --> 00:04:08,760
+vez serve para unir o fluxo que foi
+
+89
+00:04:03,879 --> 00:04:13,120
+dividido e se determina se
+
+90
+00:04:08,760 --> 00:04:16,680
+ah for for desejado encerrar se encerra
+
+91
+00:04:13,120 --> 00:04:19,400
+o processo caso contrário se for
+
+92
+00:04:16,680 --> 00:04:21,680
+necessário incluir uma pessoa nova ou
+
+93
+00:04:19,400 --> 00:04:24,720
+alterar seus dados Então se passa ao
+
+94
+00:04:21,680 --> 00:04:27,800
+estado recebendo dado das pessoas dados
+
+95
+00:04:24,720 --> 00:04:31,199
+da pessoa depois que os dados tiverem
+
+96
+00:04:27,800 --> 00:04:34,000
+sido fornecidos se passa ao estado
+
+97
+00:04:31,199 --> 00:04:37,160
+registrando pessoa onde é executados os
+
+98
+00:04:34,000 --> 00:04:38,880
+métodos registrar pessoa e validar CPF e
+
+99
+00:04:37,160 --> 00:04:40,919
+se encerra
+
+100
+00:04:38,880 --> 00:04:43,680
+a o
+
+101
+00:04:40,919 --> 00:04:45,080
+diagrama então esses são exemplos de PC
+
+102
+00:04:43,680 --> 00:04:47,639
+de estado de
+
+103
+00:04:45,080 --> 00:04:50,800
+escolha Além disso nós temos os estados
+
+104
+00:04:47,639 --> 00:04:53,680
+compostos um estado composto basicamente
+
+105
+00:04:50,800 --> 00:04:56,639
+ele contém estados internos que são
+
+106
+00:04:53,680 --> 00:05:00,160
+conhecidos como Sub estados eles podem
+
+107
+00:04:56,639 --> 00:05:01,160
+conter uma região ou várias como nós
+
+108
+00:05:00,160 --> 00:05:03,600
+vamos ver
+
+109
+00:05:01,160 --> 00:05:06,240
+exemplos então Aqui nós temos um exemplo
+
+110
+00:05:03,600 --> 00:05:07,960
+de estado composto onde a gente fez uma
+
+111
+00:05:06,240 --> 00:05:09,170
+pequena modificação no exemplo anterior
+
+112
+00:05:07,960 --> 00:05:10,400
+então
+
+113
+00:05:09,170 --> 00:05:13,759
+[Música]
+
+114
+00:05:10,400 --> 00:05:16,720
+Eh aqui nós estamos representando uma
+
+115
+00:05:13,759 --> 00:05:19,240
+situação onde é solicitada abertura de
+
+116
+00:05:16,720 --> 00:05:22,520
+conta aliás esse exemplo não é referente
+
+117
+00:05:19,240 --> 00:05:24,199
+ao estado ao estado anterior e sim ao ao
+
+118
+00:05:22,520 --> 00:05:26,720
+processo é um trecho do processo de
+
+119
+00:05:24,199 --> 00:05:28,400
+abertura de conta então é gerada uma
+
+120
+00:05:26,720 --> 00:05:30,880
+transição para solicitar abertura de
+
+121
+00:05:28,400 --> 00:05:33,000
+conta se passa oo estado consultando
+
+122
+00:05:30,880 --> 00:05:35,080
+pessoa é executado o método consultar
+
+123
+00:05:33,000 --> 00:05:38,479
+CPF como demonstra atividade interna do
+
+124
+00:05:35,080 --> 00:05:40,840
+tipo Du e se faz um teste por um psu de
+
+125
+00:05:38,479 --> 00:05:43,240
+estado de escolha onde se for necessário
+
+126
+00:05:40,840 --> 00:05:45,680
+como demonstra a condição de guarda vai
+
+127
+00:05:43,240 --> 00:05:50,160
+ser feito o gerenciamento dos clientes
+
+128
+00:05:45,680 --> 00:05:52,400
+onde h vai se validar o CPF e se o CPF
+
+129
+00:05:50,160 --> 00:05:54,960
+estiver correto eh a pessoa será
+
+130
+00:05:52,400 --> 00:05:57,120
+registrada note então que o gerenciar
+
+131
+00:05:54,960 --> 00:05:59,639
+clientes é um estado composto que contém
+
+132
+00:05:57,120 --> 00:06:02,199
+dois substat os estados vai os substat
+
+133
+00:05:59,639 --> 00:06:05,479
+validando o CPF e o registrando pessoa
+
+134
+00:06:02,199 --> 00:06:09,840
+que são executados quando eh se está no
+
+135
+00:06:05,479 --> 00:06:12,599
+estado gerenciar clientes
+
+136
+00:06:09,840 --> 00:06:15,599
+hã e existe os estados compostos
+
+137
+00:06:12,599 --> 00:06:19,280
+ortogonais que são estados que possuem
+
+138
+00:06:15,599 --> 00:06:21,880
+mais de uma região então cada região vai
+
+139
+00:06:19,280 --> 00:06:25,840
+ter um conjunto próprio de substat
+
+140
+00:06:21,880 --> 00:06:28,000
+Ah esses eh substratos Eles são
+
+141
+00:06:25,840 --> 00:06:30,319
+assumidos de forma paralela ou seja eles
+
+142
+00:06:28,000 --> 00:06:34,120
+são executados paralelamente
+
+143
+00:06:30,319 --> 00:06:38,800
+Ahã então isso força o processo a ser
+
+144
+00:06:34,120 --> 00:06:41,000
+dividido em dois ou mais subprocessos
+
+145
+00:06:38,800 --> 00:06:43,720
+concorrentes então Aqui nós temos o
+
+146
+00:06:41,000 --> 00:06:46,360
+exemplo de estado composto ortogonal com
+
+147
+00:06:43,720 --> 00:06:47,560
+duas regiões então aqui é uma situação
+
+148
+00:06:46,360 --> 00:06:51,680
+onde
+
+149
+00:06:47,560 --> 00:06:54,000
+eh pode ocorrer de ao pesquisar um texto
+
+150
+00:06:51,680 --> 00:06:58,520
+na web
+
+151
+00:06:54,000 --> 00:07:02,599
+ã o browser além de buscar a informação
+
+152
+00:06:58,520 --> 00:07:05,879
+relacionada a ao que foi pesquisado ele
+
+153
+00:07:02,599 --> 00:07:08,879
+busca também ofertas de produtos
+
+154
+00:07:05,879 --> 00:07:10,520
+relacionados à pesquisa paralelamente
+
+155
+00:07:08,879 --> 00:07:13,080
+Então primeiramente
+
+156
+00:07:10,520 --> 00:07:15,919
+ã o processo se encontra no estado
+
+157
+00:07:13,080 --> 00:07:17,759
+aguardando o texto a pesquisar no
+
+158
+00:07:15,919 --> 00:07:21,560
+momento que o texto for informado se
+
+159
+00:07:17,759 --> 00:07:24,319
+passa ao estado realizando pesquisa que
+
+160
+00:07:21,560 --> 00:07:27,879
+é um estado composto ortogonal possui
+
+161
+00:07:24,319 --> 00:07:30,039
+duas regiões na primeira eh vão ser
+
+162
+00:07:27,879 --> 00:07:32,560
+buscado informações relacionadas ao
+
+163
+00:07:30,039 --> 00:07:36,639
+texto informado e na segunda serão
+
+164
+00:07:32,560 --> 00:07:39,319
+buscados ofertas relacionados ao mesmo
+
+165
+00:07:36,639 --> 00:07:40,919
+texto Então na primeira região ortogonal
+
+166
+00:07:39,319 --> 00:07:44,800
+ã
+
+167
+00:07:40,919 --> 00:07:47,400
+a o subprocesso inicia com uma transição
+
+168
+00:07:44,800 --> 00:07:49,879
+para buscar informações se passa ao
+
+169
+00:07:47,400 --> 00:07:51,440
+estado pesquisando informação no momento
+
+170
+00:07:49,879 --> 00:07:52,879
+que as informações são encontradas se
+
+171
+00:07:51,440 --> 00:07:54,800
+passa para o estado apresentando
+
+172
+00:07:52,879 --> 00:07:58,199
+informação e se
+
+173
+00:07:54,800 --> 00:08:00,240
+encerra já na segunda região ortogonal
+
+174
+00:07:58,199 --> 00:08:02,960
+são feitos a busca de ofertas como
+
+175
+00:08:00,240 --> 00:08:06,479
+demonstra a condição de guarda então é
+
+176
+00:08:02,960 --> 00:08:10,720
+gerada uma transição para que as ofertas
+
+177
+00:08:06,479 --> 00:08:13,080
+sejam buscadas Então nesse se passa ao
+
+178
+00:08:10,720 --> 00:08:15,919
+estado pesquisando ofertas quando as
+
+179
+00:08:13,080 --> 00:08:18,879
+ofertas forem descobertas se gera uma
+
+180
+00:08:15,919 --> 00:08:22,520
+transição para o estado apresentando
+
+181
+00:08:18,879 --> 00:08:24,520
+ofertas e se encerra esse
+
+182
+00:08:22,520 --> 00:08:27,159
+subprocesso
+
+183
+00:08:24,520 --> 00:08:31,039
+Ah nós temos também o pseudo estado de
+
+184
+00:08:27,159 --> 00:08:35,279
+bifurcação ou pseudo de União ele pode
+
+185
+00:08:31,039 --> 00:08:37,880
+ser utilizado para dividir um fluxo em
+
+186
+00:08:35,279 --> 00:08:41,719
+mais de um fluxo ou para unir dois ou
+
+187
+00:08:37,880 --> 00:08:45,160
+mais fluxos então
+
+188
+00:08:41,719 --> 00:08:48,399
+eh ele é aplicado principalmente em
+
+189
+00:08:45,160 --> 00:08:51,040
+Estados compostos ortogonais onde cada
+
+190
+00:08:48,399 --> 00:08:53,360
+região vai conter um conjunto vai vai
+
+191
+00:08:51,040 --> 00:08:55,920
+conter um um um dos Super
+
+192
+00:08:53,360 --> 00:08:58,560
+processos então Aqui nós temos o mesmo
+
+193
+00:08:55,920 --> 00:09:01,320
+exemplo anterior dessa vez utilizando um
+
+194
+00:08:58,560 --> 00:09:03,519
+pseudo estado bifurcação para demonstrar
+
+195
+00:09:01,320 --> 00:09:06,519
+o momento em que o fluxo foi dividido
+
+196
+00:09:03,519 --> 00:09:09,160
+então nós melhoramos o processo anterior
+
+197
+00:09:06,519 --> 00:09:11,040
+acrescentando um pseudo estado de
+
+198
+00:09:09,160 --> 00:09:13,680
+bifurcação que aqui é representado por
+
+199
+00:09:11,040 --> 00:09:15,920
+essa barra vertical ela pode ser
+
+200
+00:09:13,680 --> 00:09:18,440
+horizontal também eventualmente essa
+
+201
+00:09:15,920 --> 00:09:22,399
+mesma barra ela pode ser utilizada para
+
+202
+00:09:18,440 --> 00:09:24,640
+unir dois fluxos que foram divididos
+
+203
+00:09:22,399 --> 00:09:27,959
+anteriormente e nós temos o estado
+
+204
+00:09:24,640 --> 00:09:31,600
+sincronismo que ele é utilizado para
+
+205
+00:09:27,959 --> 00:09:33,040
+sincronizar os relógios de dois ou mais
+
+206
+00:09:31,600 --> 00:09:35,480
+subprocessos que ocorrem
+
+207
+00:09:33,040 --> 00:09:38,200
+concorrentemente então às vezes é
+
+208
+00:09:35,480 --> 00:09:40,680
+necessário que os relógios dos
+
+209
+00:09:38,200 --> 00:09:43,040
+subprocessos estejam sincronizados
+
+210
+00:09:40,680 --> 00:09:47,120
+porque um subprocesso pode depender do
+
+211
+00:09:43,040 --> 00:09:51,079
+outro então isso pode ser útil em
+
+212
+00:09:47,120 --> 00:09:53,920
+situações de eh transmissão de dados
+
+213
+00:09:51,079 --> 00:09:56,640
+onde tem que se saber exatamente Em que
+
+214
+00:09:53,920 --> 00:09:58,240
+momento a a mensagem tem que ser
+
+215
+00:09:56,640 --> 00:10:00,120
+transmitida Em que momento a mensagem
+
+216
+00:09:58,240 --> 00:10:02,920
+tem que ser lida por exemplo
+
+217
+00:10:00,120 --> 00:10:04,959
+temp então para isso para situações em
+
+218
+00:10:02,920 --> 00:10:06,680
+que é necessária essa sincronização eu
+
+219
+00:10:04,959 --> 00:10:08,079
+preciso utilizar um estado de
+
+220
+00:10:06,680 --> 00:10:10,720
+sincronismo
+
+221
+00:10:08,079 --> 00:10:13,079
+ã então o Estado sincronismo ele é
+
+222
+00:10:10,720 --> 00:10:17,000
+representado por um círculo contendo um
+
+223
+00:10:13,079 --> 00:10:18,880
+asterisco e ele fica na borda das duas
+
+224
+00:10:17,000 --> 00:10:21,320
+regiões então aqui eu estou
+
+225
+00:10:18,880 --> 00:10:25,880
+representando uma situação de duas
+
+226
+00:10:21,320 --> 00:10:28,720
+sinaleiras ou faróis
+
+227
+00:10:25,880 --> 00:10:30,120
+ou qual é o outro nome dependendo da
+
+228
+00:10:28,720 --> 00:10:33,360
+região do país a se usa um nome
+
+229
+00:10:30,120 --> 00:10:36,399
+diferente para para sinaleira então é
+
+230
+00:10:33,360 --> 00:10:39,320
+sinaleira é farol tem outros nomes mas
+
+231
+00:10:36,399 --> 00:10:42,160
+ok então aqui eu temos nós temos duas
+
+232
+00:10:39,320 --> 00:10:45,760
+sinaleiras Então a primeira ela está com
+
+233
+00:10:42,160 --> 00:10:49,200
+tá com com estado inicia com o estado eh
+
+234
+00:10:45,760 --> 00:10:51,600
+de sinal aberto enquanto que no outro na
+
+235
+00:10:49,200 --> 00:10:54,800
+outra região ortogonal
+
+236
+00:10:51,600 --> 00:11:01,360
+ã se está com com estado de sinal
+
+237
+00:10:54,800 --> 00:11:05,959
+fechado nós temos um um pseudo estado de
+
+238
+00:11:01,360 --> 00:11:05,959
+bifurcação onde se determina
+
+239
+00:11:06,279 --> 00:11:13,279
+que do sinal aberto do primeiro estado
+
+240
+00:11:09,519 --> 00:11:16,399
+ortogonal para o estado sinal fechado
+
+241
+00:11:13,279 --> 00:11:18,959
+também enviado um sinal para o estado de
+
+242
+00:11:16,399 --> 00:11:23,279
+sincronismo para avisar que
+
+243
+00:11:18,959 --> 00:11:26,680
+eh o sinal da outra sinaleira deve
+
+244
+00:11:23,279 --> 00:11:29,360
+também mudar para o estado de sinal
+
+245
+00:11:26,680 --> 00:11:31,160
+aberto
+
+246
+00:11:29,360 --> 00:11:33,360
+e é isso nós terminamos mais essa aula
+
+247
+00:11:31,160 --> 00:11:35,959
+sobre o diagrama de máquina de status eu
+
+248
+00:11:33,360 --> 00:11:38,320
+espero que esse conteúdo tenha sido útil
+
+249
+00:11:35,959 --> 00:11:41,160
+para vocês se vocês gostaram desse
+
+250
+00:11:38,320 --> 00:11:43,200
+conteúdo eu peço que vocês curtam esse
+
+251
+00:11:41,160 --> 00:11:45,880
+vídeo Se vocês
+
+252
+00:11:43,200 --> 00:11:47,360
+eh tiverem achado esse conteúdo válido
+
+253
+00:11:45,880 --> 00:11:52,320
+eu peço que compartilhem com quem possa
+
+254
+00:11:47,360 --> 00:11:53,079
+se interessar e eu agradeço a atenção de
+
+255
+00:11:52,320 --> 00:11:57,480
+de
+
+256
+00:11:53,079 --> 00:11:57,480
+todos nós nos vemos nas próximas
+
+257
+00:11:58,240 --> 00:12:02,200
+aulas Y
+

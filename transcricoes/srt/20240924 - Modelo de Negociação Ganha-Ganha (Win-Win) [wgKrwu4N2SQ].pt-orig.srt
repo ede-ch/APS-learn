@@ -1,0 +1,2336 @@
+1
+00:00:01,520 --> 00:00:05,640
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,399 --> 00:00:07,520
+de software com ênfase uml Eu sou
+
+3
+00:00:05,640 --> 00:00:09,200
+professor de Denis Gets e eu já atuo na
+
+4
+00:00:07,520 --> 00:00:10,800
+área de modelagem de software há vários
+
+5
+00:00:09,200 --> 00:00:12,480
+anos eu tenho quatro livos publicados
+
+6
+00:00:10,800 --> 00:00:13,920
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,480 --> 00:00:15,400
+diversas palestras e cursos técnicos
+
+8
+00:00:13,920 --> 00:00:18,240
+sobre modelagem de software utilizando a
+
+9
+00:00:15,400 --> 00:00:19,880
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:18,240 --> 00:00:22,519
+continuidade ao tema de negociação de
+
+11
+00:00:19,880 --> 00:00:24,720
+requisitos dessa vez abordando o modelo
+
+12
+00:00:22,519 --> 00:00:27,599
+de negociação ganha ganha o modelo de
+
+13
+00:00:24,720 --> 00:00:30,840
+negociação winwin Então vamos iniciar a
+
+14
+00:00:27,599 --> 00:00:30,840
+nossa aula
+
+15
+00:00:33,480 --> 00:00:36,239
+Então essa é segunda aula sobre
+
+16
+00:00:35,160 --> 00:00:39,160
+negociação de
+
+17
+00:00:36,239 --> 00:00:40,800
+requisitos na aula anterior eu
+
+18
+00:00:39,160 --> 00:00:42,719
+apresentei uma introdução sobre
+
+19
+00:00:40,800 --> 00:00:43,640
+negociação de requisitos e falei sobre a
+
+20
+00:00:42,719 --> 00:00:46,360
+teoria
+
+21
+00:00:43,640 --> 00:00:47,879
+w e hoje eu vou abordar um outro modelo
+
+22
+00:00:46,360 --> 00:00:51,320
+de negociação que é o modelo de
+
+23
+00:00:47,879 --> 00:00:52,960
+negociação ganha ganha ou winwin
+
+24
+00:00:51,320 --> 00:00:56,559
+negociation
+
+25
+00:00:52,960 --> 00:01:00,559
+Model B vamos dar início a nossa aula
+
+26
+00:00:56,559 --> 00:01:03,800
+então então o modelo nego
+
+27
+00:01:00,559 --> 00:01:04,600
+ganha ganha ou winwin ele foi proposto
+
+28
+00:01:03,800 --> 00:01:08,240
+pelo
+
+29
+00:01:04,600 --> 00:01:10,280
+bowen um dos um pesquisador da área de
+
+30
+00:01:08,240 --> 00:01:13,680
+gên de software que entre outras
+
+31
+00:01:10,280 --> 00:01:16,159
+contribuições Ele propôs o modelo
+
+32
+00:01:13,680 --> 00:01:18,240
+processo de desenvolvimento em espiral
+
+33
+00:01:16,159 --> 00:01:23,119
+Então esse modelo ele foi proposto pelo
+
+34
+00:01:18,240 --> 00:01:26,400
+boen no final da década de 90 e esse
+
+35
+00:01:23,119 --> 00:01:28,400
+modelo ele tem por objetivo garantir que
+
+36
+00:01:26,400 --> 00:01:31,840
+todas as partes interessadas atinjam
+
+37
+00:01:28,400 --> 00:01:35,240
+seus objetivos eh na
+
+38
+00:01:31,840 --> 00:01:38,640
+verdade os seus objetivos essenciais
+
+39
+00:01:35,240 --> 00:01:41,920
+porque essa técnica se caracteriza por
+
+40
+00:01:38,640 --> 00:01:44,439
+identificar Quais são as condições de
+
+41
+00:01:41,920 --> 00:01:47,680
+ganho essenciais para que as partes
+
+42
+00:01:44,439 --> 00:01:50,159
+interessadas eh saiam da negociação
+
+43
+00:01:47,680 --> 00:01:52,119
+satisfeitas ou pelo menos minimamente
+
+44
+00:01:50,159 --> 00:01:54,320
+satisfeitas mas vamos começar a estudar
+
+45
+00:01:52,119 --> 00:01:54,320
+essa
+
+46
+00:01:54,520 --> 00:02:01,280
+técnica então bom eh para esse modelo
+
+47
+00:01:58,200 --> 00:02:04,240
+funcionar é necessário uma certa Boa
+
+48
+00:02:01,280 --> 00:02:06,920
+Vontade das partes
+
+49
+00:02:04,240 --> 00:02:10,840
+interessadas elas precisam estar
+
+50
+00:02:06,920 --> 00:02:10,840
+dispostas a negociar de forma
+
+51
+00:02:11,800 --> 00:02:18,000
+colaborativa e tentar encontrar soluções
+
+52
+00:02:14,840 --> 00:02:21,879
+que atendam aos interesses de
+
+53
+00:02:18,000 --> 00:02:25,080
+todos ela não é tão eficiente em
+
+54
+00:02:21,879 --> 00:02:28,440
+situações em que os prazos são muito
+
+55
+00:02:25,080 --> 00:02:31,640
+rígidos o cronograma é muito curto ou
+
+56
+00:02:28,440 --> 00:02:34,440
+quando os objetivos são muito
+
+57
+00:02:31,640 --> 00:02:38,400
+conflitantes ou obviamente em situações
+
+58
+00:02:34,440 --> 00:02:40,760
+em que algumas das partes interessadas
+
+59
+00:02:38,400 --> 00:02:43,640
+não estão dispostas a ceder não estão
+
+60
+00:02:40,760 --> 00:02:46,840
+dispostas a negociar não estão dispostas
+
+61
+00:02:43,640 --> 00:02:50,239
+a colaborarem trabalharem de forma
+
+62
+00:02:46,840 --> 00:02:54,720
+colaborativa como eu falei
+
+63
+00:02:50,239 --> 00:03:00,519
+eh a negociação de requisitos
+
+64
+00:02:54,720 --> 00:03:01,959
+ela pode ser resolvida quando as pessoas
+
+65
+00:03:00,519 --> 00:03:04,440
+estão dispostas
+
+66
+00:03:01,959 --> 00:03:06,799
+a a discutir
+
+67
+00:03:04,440 --> 00:03:09,840
+civilizadamente sem se impor
+
+68
+00:03:06,799 --> 00:03:13,519
+eh umas sobre as outras existem
+
+69
+00:03:09,840 --> 00:03:16,159
+situações em que há pessoas imaturas que
+
+70
+00:03:13,519 --> 00:03:17,959
+não estão dispostas a ceder elas são
+
+71
+00:03:16,159 --> 00:03:19,480
+pessoas com egos bem alimentados que
+
+72
+00:03:17,959 --> 00:03:21,720
+acreditam que estão sempre certas e
+
+73
+00:03:19,480 --> 00:03:23,640
+querem impor sua vontade às vezes querem
+
+74
+00:03:21,720 --> 00:03:26,560
+impor a sua vontade mesmo quando sabem
+
+75
+00:03:23,640 --> 00:03:28,799
+que estão erradas Então nesse tipo de
+
+76
+00:03:26,560 --> 00:03:32,000
+situação com esse tipo de pessoa é muito
+
+77
+00:03:28,799 --> 00:03:35,159
+difícil qualquer modelo de negociação
+
+78
+00:03:32,000 --> 00:03:38,560
+funcionar agora em situações em que as
+
+79
+00:03:35,159 --> 00:03:40,760
+pessoas estão dispostas a negociar estão
+
+80
+00:03:38,560 --> 00:03:44,840
+dispostas a colaborar para encontrar uma
+
+81
+00:03:40,760 --> 00:03:50,159
+situação que agrade a todos
+
+82
+00:03:44,840 --> 00:03:52,439
+minimamente então esse modelo é bastante
+
+83
+00:03:50,159 --> 00:03:56,319
+útil bom
+
+84
+00:03:52,439 --> 00:03:59,159
+eh o modelo ganha ganha ele tem algumas
+
+85
+00:03:56,319 --> 00:04:01,480
+atividades chave que são primeiramente
+
+86
+00:03:59,159 --> 00:04:04,040
+ident as partes interessadas críticas
+
+87
+00:04:01,480 --> 00:04:06,840
+para o sucesso ou seja Quais são as
+
+88
+00:04:04,040 --> 00:04:10,920
+partes interessadas que TM influência
+
+89
+00:04:06,840 --> 00:04:13,079
+sobre o problema em questão e em seguida
+
+90
+00:04:10,920 --> 00:04:15,920
+estabelecer Quais são as condições de
+
+91
+00:04:13,079 --> 00:04:17,519
+ganho Quais são as condições de Vitória
+
+92
+00:04:15,920 --> 00:04:20,519
+no caso são as condições de ganho
+
+93
+00:04:17,519 --> 00:04:23,759
+primárias ou seja qual é o essencial
+
+94
+00:04:20,519 --> 00:04:27,479
+para se para se sentirem eh minimamente
+
+95
+00:04:23,759 --> 00:04:30,199
+satisfeitas minimamente atendidas eh em
+
+96
+00:04:27,479 --> 00:04:32,240
+um processo de negociação definir O que
+
+97
+00:04:30,199 --> 00:04:34,120
+é essencial para elas o que elas não
+
+98
+00:04:32,240 --> 00:04:37,199
+podem abrir
+
+99
+00:04:34,120 --> 00:04:39,800
+mão a partir daí negociar situações
+
+100
+00:04:37,199 --> 00:04:42,280
+ganha ganha mutuamente satisfatórias
+
+101
+00:04:39,800 --> 00:04:44,800
+então tentar encontrar uma situação em
+
+102
+00:04:42,280 --> 00:04:46,560
+que as condições de ganho primário ou
+
+103
+00:04:44,800 --> 00:04:49,400
+seja as suas necessidades os seus
+
+104
+00:04:46,560 --> 00:04:52,720
+objetivos as suas restrições essenciais
+
+105
+00:04:49,400 --> 00:04:55,160
+sejam satisfeitas de alguma maneira
+
+106
+00:04:52,720 --> 00:04:57,720
+depois disso realizar monitoramento e
+
+107
+00:04:55,160 --> 00:05:00,080
+controle tentando manter um equilíbrio
+
+108
+00:04:57,720 --> 00:05:01,960
+ganha ganha durante o processo de
+
+109
+00:05:00,080 --> 00:05:04,400
+desenvolvimento do
+
+110
+00:05:01,960 --> 00:05:08,520
+software
+
+111
+00:05:04,400 --> 00:05:10,880
+ah existem quatro artefatos conceituais
+
+112
+00:05:08,520 --> 00:05:14,600
+principais nesse modelo de negociação
+
+113
+00:05:10,880 --> 00:05:16,840
+que são condição de ganho questão opção
+
+114
+00:05:14,600 --> 00:05:19,160
+e concordância vamos falar um pouco
+
+115
+00:05:16,840 --> 00:05:23,280
+sobre cada
+
+116
+00:05:19,160 --> 00:05:26,520
+um condição de ganho essencialmente a
+
+117
+00:05:23,280 --> 00:05:28,840
+condição de ganho é o termo de
+
+118
+00:05:26,520 --> 00:05:32,240
+Vitória de uma determinada parte
+
+119
+00:05:28,840 --> 00:05:36,000
+interessada Ah uma condição de ganho
+
+120
+00:05:32,240 --> 00:05:39,000
+captura ou identifica os objetivos as
+
+121
+00:05:36,000 --> 00:05:41,639
+expectativas e as restrições que são
+
+122
+00:05:39,000 --> 00:05:44,280
+desejados por uma parte interessada ou
+
+123
+00:05:41,639 --> 00:05:47,319
+que precisam ser atendidos por ela então
+
+124
+00:05:44,280 --> 00:05:53,360
+ess esses são seus termos de Vitória o
+
+125
+00:05:47,319 --> 00:05:53,360
+que ela precisa atender o que ela deseja
+
+126
+00:05:53,880 --> 00:06:01,919
+atingir questão bom questão diz respeito
+
+127
+00:05:57,759 --> 00:06:05,080
+a um conflito quando existe
+
+128
+00:06:01,919 --> 00:06:07,680
+Ah um uma
+
+129
+00:06:05,080 --> 00:06:10,319
+uma um conflito entre as condições de
+
+130
+00:06:07,680 --> 00:06:13,080
+ganho entre duas ou mais partes
+
+131
+00:06:10,319 --> 00:06:17,400
+interessadas quando o que uma parte
+
+132
+00:06:13,080 --> 00:06:20,240
+interessada quer entra em atrito com a
+
+133
+00:06:17,400 --> 00:06:22,680
+com que outra parte interada quer o qual
+
+134
+00:06:20,240 --> 00:06:25,199
+com outra condição de ganho
+
+135
+00:06:22,680 --> 00:06:28,199
+ah então uma questão ela captura o
+
+136
+00:06:25,199 --> 00:06:33,199
+conflito entre as condições de ganho e
+
+137
+00:06:28,199 --> 00:06:36,479
+os riscos e certezas Associados a a esse
+
+138
+00:06:33,199 --> 00:06:39,720
+conflito Então as questões elas surgem
+
+139
+00:06:36,479 --> 00:06:42,160
+basicamente quando ã as condições de
+
+140
+00:06:39,720 --> 00:06:44,880
+ganho de diferentes partes interessadas
+
+141
+00:06:42,160 --> 00:06:48,160
+entram em conflito
+
+142
+00:06:44,880 --> 00:06:49,599
+eh ou ainda em situações que as
+
+143
+00:06:48,160 --> 00:06:52,400
+condições de uma parte interessada
+
+144
+00:06:49,599 --> 00:06:54,479
+enfrentam incertezas ou riscos e essas
+
+145
+00:06:52,400 --> 00:06:58,080
+questões elas precisam ser
+
+146
+00:06:54,479 --> 00:06:59,960
+resolvidas Porque caso não seja elas
+
+147
+00:06:58,080 --> 00:07:01,879
+trarão problemas ao ao longo do
+
+148
+00:06:59,960 --> 00:07:03,680
+desenvolvimento software
+
+149
+00:07:01,879 --> 00:07:06,599
+Além disso
+
+150
+00:07:03,680 --> 00:07:08,160
+eh é essencial que elas sejam resolvidas
+
+151
+00:07:06,599 --> 00:07:11,039
+para que todas as partes interessadas
+
+152
+00:07:08,160 --> 00:07:12,960
+fiquem satisfeitas ao longo do processo
+
+153
+00:07:11,039 --> 00:07:15,080
+caso contrário alguma parte interessada
+
+154
+00:07:12,960 --> 00:07:19,039
+pode sentir não atendida
+
+155
+00:07:15,080 --> 00:07:22,599
+eh pelo software que está sendo
+
+156
+00:07:19,039 --> 00:07:26,360
+desenvolvido então opção opção ela
+
+157
+00:07:22,599 --> 00:07:29,520
+representa uma alternativa uma escolha ã
+
+158
+00:07:26,360 --> 00:07:31,039
+de decisão que pode resolver uma questão
+
+159
+00:07:29,520 --> 00:07:33,599
+questão que foi
+
+160
+00:07:31,039 --> 00:07:36,520
+identificada Então essas alternativas
+
+161
+00:07:33,599 --> 00:07:38,960
+essas opções elas podem ser escolhidas
+
+162
+00:07:36,520 --> 00:07:41,800
+para resolver uma determinada questão e
+
+163
+00:07:38,960 --> 00:07:45,680
+elas oferecem soluções para os conflitos
+
+164
+00:07:41,800 --> 00:07:45,680
+entre as condições de ganho das partes
+
+165
+00:07:45,879 --> 00:07:53,080
+interessadas e a concordância é quando
+
+166
+00:07:49,759 --> 00:07:56,039
+uma das opções eh realmente resolve o
+
+167
+00:07:53,080 --> 00:07:57,639
+problema e as partes interessadas que
+
+168
+00:07:56,039 --> 00:08:01,080
+estavam em conflito que estavam em
+
+169
+00:07:57,639 --> 00:08:04,080
+questão concordam com essa
+
+170
+00:08:01,080 --> 00:08:05,960
+alternativa então uma concordância ela
+
+171
+00:08:04,080 --> 00:08:09,319
+captura o conjunto de condições de ganho
+
+172
+00:08:05,960 --> 00:08:11,120
+que satisfazem a parte interessada ah ou
+
+173
+00:08:09,319 --> 00:08:12,280
+captura as opções para resolver essas
+
+174
+00:08:11,120 --> 00:08:15,120
+questões
+
+175
+00:08:12,280 --> 00:08:18,400
+Ah e a concordância basicamente é o
+
+176
+00:08:15,120 --> 00:08:21,319
+acordo que é estabelecido entre as
+
+177
+00:08:18,400 --> 00:08:24,120
+partes interessadas ah em que as suas
+
+178
+00:08:21,319 --> 00:08:26,800
+condições de ganho elas são satisfeitas
+
+179
+00:08:24,120 --> 00:08:29,800
+ou minimamente satisfeitas por meio de
+
+180
+00:08:26,800 --> 00:08:32,680
+determinadas opções
+
+181
+00:08:29,800 --> 00:08:34,599
+e então ela representa um ponto em que
+
+182
+00:08:32,680 --> 00:08:39,360
+todas as partes envolvidas podem se
+
+183
+00:08:34,599 --> 00:08:41,640
+dizer satisfeitas pelo menos na no
+
+184
+00:08:39,360 --> 00:08:44,839
+essencial com resultado de negociação
+
+185
+00:08:41,640 --> 00:08:47,880
+Elas tiveram as suas demandas
+
+186
+00:08:44,839 --> 00:08:50,920
+razoavelmente atendidas o essencial das
+
+187
+00:08:47,880 --> 00:08:53,640
+suas necessidades foi
+
+188
+00:08:50,920 --> 00:08:57,560
+atingido então um modelo de negociação
+
+189
+00:08:53,640 --> 00:09:00,839
+ganha ganha ou winwin ele é um guia
+
+190
+00:08:57,560 --> 00:09:04,839
+paraas partes interessadas alcançar o
+
+191
+00:09:00,839 --> 00:09:08,880
+sucesso então por meio desse guia elas
+
+192
+00:09:04,839 --> 00:09:08,880
+elaboram acordos que sejam mutuamente
+
+193
+00:09:09,399 --> 00:09:14,120
+satisfatórios e as partes interessadas
+
+194
+00:09:11,720 --> 00:09:15,880
+elas expressam seus objetivos como
+
+195
+00:09:14,120 --> 00:09:18,959
+condições de Vitória como condições de
+
+196
+00:09:15,880 --> 00:09:21,519
+ganho e se todos concordarem com essas
+
+197
+00:09:18,959 --> 00:09:24,440
+com essas condições de ganho Então as
+
+198
+00:09:21,519 --> 00:09:27,560
+condições de ganho se tornam
+
+199
+00:09:24,440 --> 00:09:31,440
+acordos Porém quando as partes
+
+200
+00:09:27,560 --> 00:09:33,880
+interessadas elas não con ord
+
+201
+00:09:31,440 --> 00:09:36,079
+então existem condições de ganho que
+
+202
+00:09:33,880 --> 00:09:38,680
+estão em conflito essas condições de
+
+203
+00:09:36,079 --> 00:09:41,839
+ganho elas estão em atrito elas se
+
+204
+00:09:38,680 --> 00:09:44,279
+contradizem de alguma maneira então as
+
+205
+00:09:41,839 --> 00:09:47,920
+partes interessadas elas registram esses
+
+206
+00:09:44,279 --> 00:09:50,640
+conflitos como questões a partir daí as
+
+207
+00:09:47,920 --> 00:09:52,680
+partes interessadas elas tentam criar
+
+208
+00:09:50,640 --> 00:09:55,720
+opções para ganho
+
+209
+00:09:52,680 --> 00:09:59,440
+mútuo ou seja elas
+
+210
+00:09:55,720 --> 00:10:02,320
+exploram possibilidades
+
+211
+00:09:59,440 --> 00:10:06,360
+cedendo e ganhando um pouco mas tentando
+
+212
+00:10:02,320 --> 00:10:10,240
+manter a essência das suas condições de
+
+213
+00:10:06,360 --> 00:10:12,519
+ganho ah bom essas opções elas podem ser
+
+214
+00:10:10,240 --> 00:10:15,399
+discutidas várias vezes
+
+215
+00:10:12,519 --> 00:10:17,920
+e ao longo do tempo serem transformadas
+
+216
+00:10:15,399 --> 00:10:19,760
+em acordo num numa situação em que todas
+
+217
+00:10:17,920 --> 00:10:22,480
+as partes interessadas envolvidas
+
+218
+00:10:19,760 --> 00:10:22,480
+concordarem
+
+219
+00:10:23,640 --> 00:10:29,920
+ah deve-se destacar que questões abertas
+
+220
+00:10:27,480 --> 00:10:32,640
+e não resolvidas são problem áticas para
+
+221
+00:10:29,920 --> 00:10:36,000
+projeto se elas não forem resolvidas
+
+222
+00:10:32,640 --> 00:10:39,399
+cedo Elas irão surgir novamente ao longo
+
+223
+00:10:36,000 --> 00:10:41,880
+do projeto e provavelmente acarretarão
+
+224
+00:10:39,399 --> 00:10:43,680
+problemas maiores problemas não
+
+225
+00:10:41,880 --> 00:10:45,040
+resolvidos terão um custo maior Se eles
+
+226
+00:10:43,680 --> 00:10:48,120
+forem Deixados para depois então as
+
+227
+00:10:45,040 --> 00:10:51,480
+questões têm que ser identificadas e
+
+228
+00:10:48,120 --> 00:10:51,480
+elas precisam ser
+
+229
+00:10:52,279 --> 00:10:57,920
+resolvidas então o modelo ganha ganha
+
+230
+00:10:55,120 --> 00:10:59,959
+ele utiliza uma taxonomia ou seja uma
+
+231
+00:10:57,920 --> 00:11:03,160
+classificação de domínio
+
+232
+00:10:59,959 --> 00:11:05,160
+para organizar os artefatos os artefatos
+
+233
+00:11:03,160 --> 00:11:06,880
+que já foram explicados e também
+
+234
+00:11:05,160 --> 00:11:09,200
+trabalha com glossário para definir
+
+235
+00:11:06,880 --> 00:11:12,680
+temos termos importantes como já foi
+
+236
+00:11:09,200 --> 00:11:14,440
+falado em outras aulas glossários são
+
+237
+00:11:12,680 --> 00:11:16,839
+extremamente importantes para engenharia
+
+238
+00:11:14,440 --> 00:11:19,160
+de requisitos porque os termos variam
+
+239
+00:11:16,839 --> 00:11:20,680
+muito de área para área então é
+
+240
+00:11:19,160 --> 00:11:23,320
+importante ter um glossário com a
+
+241
+00:11:20,680 --> 00:11:25,720
+definição exata de cada termo essa exata
+
+242
+00:11:23,320 --> 00:11:29,320
+tem que ser a única aceita durante todo
+
+243
+00:11:25,720 --> 00:11:31,959
+o projeto para evitar ambiguidades
+
+244
+00:11:29,320 --> 00:11:34,959
+ambiguidades são uma ameaça gravíssima
+
+245
+00:11:31,959 --> 00:11:38,120
+para engenheria de quisitos
+
+246
+00:11:34,959 --> 00:11:40,240
+Ah então as partes interessadas ela
+
+247
+00:11:38,120 --> 00:11:44,200
+atingem o estado de Equilíbrio ganha
+
+248
+00:11:40,240 --> 00:11:45,959
+ganha quando a concordância em que elas
+
+249
+00:11:44,200 --> 00:11:49,680
+chegaram cobre todas as condições de
+
+250
+00:11:45,959 --> 00:11:52,000
+ganho e não existem questões
+
+251
+00:11:49,680 --> 00:11:54,279
+pendentes Aqui nós temos uma figura
+
+252
+00:11:52,000 --> 00:11:56,839
+baseada em boen
+
+253
+00:11:54,279 --> 00:12:00,079
+2006 que demonstra o modelo de
+
+254
+00:11:56,839 --> 00:12:02,120
+negociação ganha ganha então Aqui nós
+
+255
+00:12:00,079 --> 00:12:04,519
+temos os quatro os quatro artefatos que
+
+256
+00:12:02,120 --> 00:12:08,079
+são produzidos que são as condições de
+
+257
+00:12:04,519 --> 00:12:11,079
+ganho as possíveis questões que envolvem
+
+258
+00:12:08,079 --> 00:12:13,880
+as condições de ganho as opções que
+
+259
+00:12:11,079 --> 00:12:16,680
+enfocam essas questões esses conflitos e
+
+260
+00:12:13,880 --> 00:12:19,360
+as concordâncias que adotam determinadas
+
+261
+00:12:16,680 --> 00:12:21,399
+opções e que cobrem minimamente as
+
+262
+00:12:19,360 --> 00:12:24,399
+condições de ganho de todas as partes
+
+263
+00:12:21,399 --> 00:12:27,040
+interessadas e elas todas todos esses
+
+264
+00:12:24,399 --> 00:12:29,720
+artefatos eles trabalham eles utilizam
+
+265
+00:12:27,040 --> 00:12:33,760
+uma taxonomia para
+
+266
+00:12:29,720 --> 00:12:36,600
+definir os termos utilizados ao longo do
+
+267
+00:12:33,760 --> 00:12:38,480
+processo então o objetivo é sair de
+
+268
+00:12:36,600 --> 00:12:42,199
+condições dos Artefatos de condições de
+
+269
+00:12:38,480 --> 00:12:47,160
+ganho e atingir os artefatos de
+
+270
+00:12:42,199 --> 00:12:49,360
+concordâncias bom e a negociação ela vai
+
+271
+00:12:47,160 --> 00:12:51,360
+prosseguir até que se atinjam duas
+
+272
+00:12:49,360 --> 00:12:54,800
+possibilidades todas as condições de
+
+273
+00:12:51,360 --> 00:12:57,320
+ganho das partes interessadas sejam
+
+274
+00:12:54,800 --> 00:13:00,279
+atingidas sejam aliás
+
+275
+00:12:57,320 --> 00:13:02,440
+sejam levantadas e o estado de
+
+276
+00:13:00,279 --> 00:13:06,240
+Equilíbrio ganha ganha seja atingido ou
+
+277
+00:13:02,440 --> 00:13:08,160
+em uma situação não ideal em que as
+
+278
+00:13:06,240 --> 00:13:10,639
+partes interessadas concordam que o
+
+279
+00:13:08,160 --> 00:13:13,040
+projeto não pode ser continuado que ele
+
+280
+00:13:10,639 --> 00:13:16,720
+precisa ser abandonado porque existem
+
+281
+00:13:13,040 --> 00:13:16,720
+questões que são irresolvível
+
+282
+00:13:19,760 --> 00:13:24,399
+encontrar um equilíbrio ganha ganha para
+
+283
+00:13:22,720 --> 00:13:27,519
+determinada questão
+
+284
+00:13:24,399 --> 00:13:30,480
+a as condições de ganho estão num
+
+285
+00:13:27,519 --> 00:13:33,199
+conflito que não é é possível de
+
+286
+00:13:30,480 --> 00:13:36,440
+resolver seja porque realmente não
+
+287
+00:13:33,199 --> 00:13:41,760
+existe uma solução para ele o que não é
+
+288
+00:13:36,440 --> 00:13:43,839
+sempre eh muito comum ou seja porque as
+
+289
+00:13:41,760 --> 00:13:46,480
+partes interessadas não estão realmente
+
+290
+00:13:43,839 --> 00:13:50,320
+dispostas a negociar e
+
+291
+00:13:46,480 --> 00:13:52,800
+aceder bom ah Aqui nós temos um exemplo
+
+292
+00:13:50,320 --> 00:13:55,120
+prático um exemplo simples prático de
+
+293
+00:13:52,800 --> 00:13:58,519
+aplicação do modelo de negociação ganha
+
+294
+00:13:55,120 --> 00:13:59,759
+ganha aqui nós enfocamos novamente a
+
+295
+00:13:58,519 --> 00:14:03,399
+empresa
+
+296
+00:13:59,759 --> 00:14:06,360
+de que de envio de comendas
+
+297
+00:14:03,399 --> 00:14:08,880
+internacionais envio de comendas globais
+
+298
+00:14:06,360 --> 00:14:11,920
+Então se pretende desenvolver um sistema
+
+299
+00:14:08,880 --> 00:14:14,600
+de controle de encomendas que deve gerar
+
+300
+00:14:11,920 --> 00:14:17,480
+gerenciar entregas em qualquer parte do
+
+301
+00:14:14,600 --> 00:14:19,639
+mundo essas entregas podem ser feitas
+
+302
+00:14:17,480 --> 00:14:23,279
+tanto pelas filiais quanto pelas
+
+303
+00:14:19,639 --> 00:14:26,120
+distribuidoras parceiras existem locais
+
+304
+00:14:23,279 --> 00:14:27,839
+do mundo existem regiões que a empresa
+
+305
+00:14:26,120 --> 00:14:29,720
+não tem filiais então ela precisa de
+
+306
+00:14:27,839 --> 00:14:31,440
+distribuidoras parceiras para ajudar
+
+307
+00:14:29,720 --> 00:14:34,160
+elas na entrega
+
+308
+00:14:31,440 --> 00:14:37,199
+ah existe uma divisão de gerência de
+
+309
+00:14:34,160 --> 00:14:39,600
+encomendas que é responsável por se por
+
+310
+00:14:37,199 --> 00:14:42,519
+supervisionar as operações globais de
+
+311
+00:14:39,600 --> 00:14:44,880
+entregas e ela possui dois departamentos
+
+312
+00:14:42,519 --> 00:14:46,000
+subordinados a ela que são departamento
+
+313
+00:14:44,880 --> 00:14:47,399
+de filiais o departamento de
+
+314
+00:14:46,000 --> 00:14:49,199
+distribuidoras
+
+315
+00:14:47,399 --> 00:14:50,639
+parceiras o departamento de
+
+316
+00:14:49,199 --> 00:14:52,800
+distribuidoras parceiras como nome já
+
+317
+00:14:50,639 --> 00:14:55,680
+diz coordena a relação com essas
+
+318
+00:14:52,800 --> 00:14:58,120
+distribuidoras porém existe um conflito
+
+319
+00:14:55,680 --> 00:15:00,720
+entre a gerência e o departamento de
+
+320
+00:14:58,120 --> 00:15:04,680
+distribuidores para parceiras
+
+321
+00:15:00,720 --> 00:15:07,360
+ah a agência de encomendas ela deseja
+
+322
+00:15:04,680 --> 00:15:10,880
+garantir um controle Centralizado
+
+323
+00:15:07,360 --> 00:15:14,240
+rigoroso sobre todas as operações de
+
+324
+00:15:10,880 --> 00:15:15,920
+entrega incluindo as que são realizadas
+
+325
+00:15:14,240 --> 00:15:18,880
+pelas distribuidoras
+
+326
+00:15:15,920 --> 00:15:21,399
+parceiras Então ela deseja que todas as
+
+327
+00:15:18,880 --> 00:15:23,639
+informações e decisões relacionadas às
+
+328
+00:15:21,399 --> 00:15:26,279
+encomendas passem pelo sistema
+
+329
+00:15:23,639 --> 00:15:29,199
+Centralizado e que estejam visíveis para
+
+330
+00:15:26,279 --> 00:15:31,240
+as filiais mantendo um controle muito M
+
+331
+00:15:29,199 --> 00:15:33,399
+rigoroso da qualidade e eficiência das
+
+332
+00:15:31,240 --> 00:15:33,399
+das
+
+333
+00:15:33,680 --> 00:15:38,440
+entregas porém o departamento de
+
+334
+00:15:36,040 --> 00:15:40,639
+distribuidoras parceiras ele deseja que
+
+335
+00:15:38,440 --> 00:15:43,959
+as distribuidoras seja possuam uma
+
+336
+00:15:40,639 --> 00:15:46,120
+autonomia operacional maior de forma que
+
+337
+00:15:43,959 --> 00:15:49,519
+elas possam fazer ajustes rápidos nas
+
+338
+00:15:46,120 --> 00:15:50,639
+rotas e nas datas de entrega porende
+
+339
+00:15:49,519 --> 00:15:54,199
+possíveis
+
+340
+00:15:50,639 --> 00:15:56,800
+situações sem que essas mudanças esses
+
+341
+00:15:54,199 --> 00:15:59,480
+ajustes precisam ser aprovados pelas
+
+342
+00:15:56,800 --> 00:16:02,360
+filiais ou pela gerência Central
+
+343
+00:15:59,480 --> 00:16:05,040
+por quê para que haja mais agilidade no
+
+344
+00:16:02,360 --> 00:16:05,040
+cumprimento das
+
+345
+00:16:05,480 --> 00:16:10,680
+entregas bom a gerência de encomendas
+
+346
+00:16:09,040 --> 00:16:12,720
+aqui nós vamos primeiramente identificar
+
+347
+00:16:10,680 --> 00:16:14,199
+as partes interessadas críticas para o
+
+348
+00:16:12,720 --> 00:16:16,839
+sucesso
+
+349
+00:16:14,199 --> 00:16:19,959
+a obviamente então uma delas é a
+
+350
+00:16:16,839 --> 00:16:22,319
+gerência de encomendas que ela
+
+351
+00:16:19,959 --> 00:16:24,880
+representa a alta gerência ela é
+
+352
+00:16:22,319 --> 00:16:26,920
+responsável por coordenar as operações
+
+353
+00:16:24,880 --> 00:16:29,040
+globais de entrega de
+
+354
+00:16:26,920 --> 00:16:31,759
+encomendas ela quer manter um um
+
+355
+00:16:29,040 --> 00:16:34,319
+controle Centralizado e ela quer ter uma
+
+356
+00:16:31,759 --> 00:16:37,160
+visibilidade completa sobre todas as
+
+357
+00:16:34,319 --> 00:16:39,759
+operações mesmo as delegadas para as
+
+358
+00:16:37,160 --> 00:16:39,759
+distribuidoras
+
+359
+00:16:40,040 --> 00:16:43,880
+parceiras já o departamento de
+
+360
+00:16:42,240 --> 00:16:47,279
+distribuidoras parceiras ele é
+
+361
+00:16:43,880 --> 00:16:49,600
+subordinado a gerência de encomendas ele
+
+362
+00:16:47,279 --> 00:16:54,240
+gerencia a relação com as
+
+363
+00:16:49,600 --> 00:16:56,720
+distribuidoras ele faz contratos ele
+
+364
+00:16:54,240 --> 00:16:57,839
+entra em contato com as distribuidoras
+
+365
+00:16:56,720 --> 00:17:00,759
+Repassa
+
+366
+00:16:57,839 --> 00:17:04,160
+ã encomendas para elas esse tipo de
+
+367
+00:17:00,759 --> 00:17:07,360
+coisa esse departamento Ele defende que
+
+368
+00:17:04,160 --> 00:17:09,799
+as distribuidoras parceiras devam
+
+369
+00:17:07,360 --> 00:17:11,959
+possuir uma autonomia maior de forma que
+
+370
+00:17:09,799 --> 00:17:14,679
+elas possam ajustar as rotas de entrega
+
+371
+00:17:11,959 --> 00:17:17,600
+e os prazos localmente porque pode eles
+
+372
+00:17:14,679 --> 00:17:19,799
+podem mudar por eles pores situações
+
+373
+00:17:17,600 --> 00:17:22,720
+então eles defendem que isso garantirá
+
+374
+00:17:19,799 --> 00:17:25,720
+uma operação mais ágil das
+
+375
+00:17:22,720 --> 00:17:25,720
+distribuidoras
+
+376
+00:17:27,000 --> 00:17:31,160
+Ah aqui nós vamos vamos agora
+
+377
+00:17:29,640 --> 00:17:33,760
+identificar as condições de ganho
+
+378
+00:17:31,160 --> 00:17:36,360
+primário das partes interessadas
+
+379
+00:17:33,760 --> 00:17:38,840
+críticas a condição de ganho para a
+
+380
+00:17:36,360 --> 00:17:41,120
+gerência de encomendas manter controle
+
+381
+00:17:38,840 --> 00:17:42,760
+Centralizado sobre todas as encomendas
+
+382
+00:17:41,120 --> 00:17:45,960
+de forma a garantir que o fluxo de
+
+383
+00:17:42,760 --> 00:17:48,200
+informações e a coordenação com com as
+
+384
+00:17:45,960 --> 00:17:52,400
+distribuidoras sejam monitorados pelo
+
+385
+00:17:48,200 --> 00:17:54,480
+sistema central e sejam visíveis para as
+
+386
+00:17:52,400 --> 00:17:55,960
+filiais as condições de ganha do
+
+387
+00:17:54,480 --> 00:17:58,039
+departamento distribuidoras parceiras
+
+388
+00:17:55,960 --> 00:17:59,960
+são obter mais autonomia para as
+
+389
+00:17:58,039 --> 00:18:02,919
+distribuidoras parceiras de maneira que
+
+390
+00:17:59,960 --> 00:18:06,280
+elas possam ajustar suas rotas e prazos
+
+391
+00:18:02,919 --> 00:18:08,760
+de entrega sem precisar de aprovação
+
+392
+00:18:06,280 --> 00:18:10,120
+formal das filiais ou da gerência ou da
+
+393
+00:18:08,760 --> 00:18:12,640
+gerência
+
+394
+00:18:10,120 --> 00:18:15,679
+Central garantindo que as operações
+
+395
+00:18:12,640 --> 00:18:15,679
+sejam ágeis e
+
+396
+00:18:16,880 --> 00:18:22,880
+eficientes bom existe uma questão ou
+
+397
+00:18:19,520 --> 00:18:26,480
+seja um conflito a agência de encomendas
+
+398
+00:18:22,880 --> 00:18:29,280
+quer controle rigoroso e visibilidade
+
+399
+00:18:26,480 --> 00:18:32,000
+centralizada e o distribuidoras
+
+400
+00:18:29,280 --> 00:18:35,480
+parceiras ela ele quer flexibilidade e
+
+401
+00:18:32,000 --> 00:18:35,480
+agilidade operacional para as
+
+402
+00:18:36,480 --> 00:18:40,400
+distribuidoras foi identificada uma
+
+403
+00:18:38,679 --> 00:18:42,880
+opção após uma
+
+404
+00:18:40,400 --> 00:18:45,039
+negociação então a opção seria
+
+405
+00:18:42,880 --> 00:18:46,679
+desenvolver o sistema que conceda
+
+406
+00:18:45,039 --> 00:18:50,240
+autonomia limitada para as
+
+407
+00:18:46,679 --> 00:18:52,520
+distribuidoras parceiras de forma que
+
+408
+00:18:50,240 --> 00:18:54,559
+seja possível que elas ajustem rotas e
+
+409
+00:18:52,520 --> 00:18:57,320
+prazos dentro de limites pré-definidos
+
+410
+00:18:54,559 --> 00:18:59,400
+pela gerência de encomendas e que essas
+
+411
+00:18:57,320 --> 00:19:02,559
+alterações sejam notificadas
+
+412
+00:18:59,400 --> 00:19:06,000
+automaticamente as filiais e a
+
+413
+00:19:02,559 --> 00:19:09,960
+gerência bom houve uma concordância
+
+414
+00:19:06,000 --> 00:19:12,919
+a as partes concordaram que
+
+415
+00:19:09,960 --> 00:19:16,039
+ã isso satisfaz as suas necessidades
+
+416
+00:19:12,919 --> 00:19:19,120
+razoavelmente bem então elas concordam
+
+417
+00:19:16,039 --> 00:19:21,280
+que o sistema ele equilibre a autonomia
+
+418
+00:19:19,120 --> 00:19:23,200
+das distribuidoras parceiras com o
+
+419
+00:19:21,280 --> 00:19:24,720
+monitoramento e controle Centralizado
+
+420
+00:19:23,200 --> 00:19:27,720
+que é desejado pela gerência de
+
+421
+00:19:24,720 --> 00:19:27,720
+encomendas
+
+422
+00:19:29,039 --> 00:19:33,360
+e com relação ao monitoramento e
+
+423
+00:19:30,880 --> 00:19:35,480
+controle a solução ela vai ser
+
+424
+00:19:33,360 --> 00:19:38,360
+monitorada por meio de auditorias e
+
+425
+00:19:35,480 --> 00:19:40,960
+relatórios gerados pelo sistema vai ser
+
+426
+00:19:38,360 --> 00:19:43,919
+desenvolvido um programa piloto que vai
+
+427
+00:19:40,960 --> 00:19:46,400
+ser implementado em algumas regiões
+
+428
+00:19:43,919 --> 00:19:47,640
+específicas assim a gerência de
+
+429
+00:19:46,400 --> 00:19:50,559
+encomendas e o departamento de
+
+430
+00:19:47,640 --> 00:19:53,600
+distribuidoras parceiras eh poderão
+
+431
+00:19:50,559 --> 00:19:55,559
+testar essa nova configuração e
+
+432
+00:19:53,600 --> 00:20:00,039
+eventualmente ajustar o equilíbrio entre
+
+433
+00:19:55,559 --> 00:20:00,039
+o controle Centralizado e a autonomia
+
+434
+00:20:01,240 --> 00:20:06,000
+então Este foi um exemplo simples do
+
+435
+00:20:03,880 --> 00:20:07,640
+modelo de negociação ganha ganha vamos
+
+436
+00:20:06,000 --> 00:20:12,039
+falar um pouco de suas
+
+437
+00:20:07,640 --> 00:20:13,679
+vantagens vantagem satisfação mútua ã
+
+438
+00:20:12,039 --> 00:20:16,200
+então no momento que se encontra
+
+439
+00:20:13,679 --> 00:20:19,760
+soluções que atendam as condições de
+
+440
+00:20:16,200 --> 00:20:21,960
+ganho de todos os envolvidos isso
+
+441
+00:20:19,760 --> 00:20:25,000
+aumenta a satisfação das partes
+
+442
+00:20:21,960 --> 00:20:26,600
+envolvidas e o seu comprometimento com o
+
+443
+00:20:25,000 --> 00:20:30,120
+resultado final com o
+
+444
+00:20:26,600 --> 00:20:33,640
+sistema não vai haver tanta resistência
+
+445
+00:20:30,120 --> 00:20:37,520
+ou mesmo Sabotagem Em algumas
+
+446
+00:20:33,640 --> 00:20:41,679
+situações colaboração Uma Outra vantagem
+
+447
+00:20:37,520 --> 00:20:43,480
+Ah o método ele enfatiza que as pessoas
+
+448
+00:20:41,679 --> 00:20:45,120
+colaborem que as partes interessadas
+
+449
+00:20:43,480 --> 00:20:48,320
+colaborem as partes em conflito com
+
+450
+00:20:45,120 --> 00:20:50,679
+Labor para solucionar o problema para
+
+451
+00:20:48,320 --> 00:20:51,880
+encontrar uma situação que satisfaça
+
+452
+00:20:50,679 --> 00:20:54,440
+todas as
+
+453
+00:20:51,880 --> 00:20:56,360
+partes Então as partes interessadas elas
+
+454
+00:20:54,440 --> 00:20:58,960
+devem trabalhar juntas para resolver
+
+455
+00:20:56,360 --> 00:21:01,039
+conflitos isso resulta em maior
+
+456
+00:20:58,960 --> 00:21:05,720
+comunicação e uma comunicação mais
+
+457
+00:21:01,039 --> 00:21:09,520
+aberta E construtiva e aumenta fortalece
+
+458
+00:21:05,720 --> 00:21:09,520
+o relacionamento entre as partes
+
+459
+00:21:09,880 --> 00:21:14,679
+envolvidas soluções de longo prazo no
+
+460
+00:21:12,400 --> 00:21:17,279
+momento que os objetivos e restrições de
+
+461
+00:21:14,679 --> 00:21:19,320
+todos são minimamente satisfeitos isso
+
+462
+00:21:17,279 --> 00:21:21,559
+gera soluções sustentáveis que vão
+
+463
+00:21:19,320 --> 00:21:25,520
+evitar que problemas futuros
+
+464
+00:21:21,559 --> 00:21:29,080
+ã ressurjam novamente causando
+
+465
+00:21:25,520 --> 00:21:32,039
+prejuízos Então esse processo ele
+
+466
+00:21:29,080 --> 00:21:34,799
+identifica e mitiga muitos dos riscos e
+
+467
+00:21:32,039 --> 00:21:36,720
+certezas Então as soluções costumam ser
+
+468
+00:21:34,799 --> 00:21:39,640
+mais
+
+469
+00:21:36,720 --> 00:21:41,520
+robustas redução de conflitos obviamente
+
+470
+00:21:39,640 --> 00:21:45,480
+uma das grandes vantagens do modelo
+
+471
+00:21:41,520 --> 00:21:49,640
+então a as partes elas buscam resoluções
+
+472
+00:21:45,480 --> 00:21:52,240
+satisfatórias para todos então uma vez
+
+473
+00:21:49,640 --> 00:21:55,600
+que esse é
+
+474
+00:21:52,240 --> 00:21:58,679
+objetivo a possibilidade de que seam
+
+475
+00:21:55,600 --> 00:22:00,640
+gerados ressentimentos ou conflitos
+
+476
+00:21:58,679 --> 00:22:03,320
+manentes não resolvidos
+
+477
+00:22:00,640 --> 00:22:05,000
+eh se mantém ao longo do desenvolvimento
+
+478
+00:22:03,320 --> 00:22:08,320
+Ele é bem menor
+
+479
+00:22:05,000 --> 00:22:11,440
+Ah então o processo ele ajuda a diminuir
+
+480
+00:22:08,320 --> 00:22:12,320
+disputas e alinhar as expectativas Logo
+
+481
+00:22:11,440 --> 00:22:13,559
+no início do
+
+482
+00:22:12,320 --> 00:22:17,120
+[Música]
+
+483
+00:22:13,559 --> 00:22:20,880
+desenvolvimento há um apoio à inovação
+
+484
+00:22:17,120 --> 00:22:24,240
+as pessoas os envolvidos são
+
+485
+00:22:20,880 --> 00:22:27,679
+incentivados a criar soluções
+
+486
+00:22:24,240 --> 00:22:30,320
+inteligentes inovativas que beneficiem
+
+487
+00:22:27,679 --> 00:22:32,679
+as partes interessados então ele
+
+488
+00:22:30,320 --> 00:22:35,679
+estimula a criatividade e a busca por
+
+489
+00:22:32,679 --> 00:22:37,480
+opções inovadoras e que muitas vezes
+
+490
+00:22:35,679 --> 00:22:39,320
+pode resultar em ganhos adicionais que o
+
+491
+00:22:37,480 --> 00:22:41,520
+software saja saia melhor do que havia
+
+492
+00:22:39,320 --> 00:22:45,240
+sido
+
+493
+00:22:41,520 --> 00:22:48,200
+planejado porém há desvantagens uma
+
+494
+00:22:45,240 --> 00:22:51,080
+delas é a demanda de tempo esse processo
+
+495
+00:22:48,200 --> 00:22:54,080
+é um processo que pode exigir muito
+
+496
+00:22:51,080 --> 00:22:57,360
+tempo de dedicação
+
+497
+00:22:54,080 --> 00:22:59,320
+Hã Porque ele exige a identificação das
+
+498
+00:22:57,360 --> 00:23:03,039
+condições de ganho de todas as partes
+
+499
+00:22:59,320 --> 00:23:05,760
+envolvidas a exploração de soluções para
+
+500
+00:23:03,039 --> 00:23:08,120
+questões ou seja conflitos e a criação
+
+501
+00:23:05,760 --> 00:23:10,919
+de acordos que venham atender a todos
+
+502
+00:23:08,120 --> 00:23:12,559
+isso não é muito fácil então demora um
+
+503
+00:23:10,919 --> 00:23:14,559
+certo
+
+504
+00:23:12,559 --> 00:23:16,559
+tempo
+
+505
+00:23:14,559 --> 00:23:18,400
+complexidade Principalmente quando o
+
+506
+00:23:16,559 --> 00:23:19,480
+número de partes interessadas envolvidas
+
+507
+00:23:18,400 --> 00:23:22,600
+é grande
+
+508
+00:23:19,480 --> 00:23:25,400
+ã ou quando os objetivos restrições Eles
+
+509
+00:23:22,600 --> 00:23:26,640
+são muito conflitantes e esses conflitos
+
+510
+00:23:25,400 --> 00:23:29,799
+são muito
+
+511
+00:23:26,640 --> 00:23:32,440
+complexos então o processo de negociação
+
+512
+00:23:29,799 --> 00:23:38,039
+ele pode ser muito difícil de gerenciar
+
+513
+00:23:32,440 --> 00:23:38,039
+e exigir um esforço bastante grande do
+
+514
+00:23:38,840 --> 00:23:44,600
+mediador uma outra uma outra desvantagem
+
+515
+00:23:42,039 --> 00:23:48,080
+mas que foi falada Logo no início Na
+
+516
+00:23:44,600 --> 00:23:51,039
+verdade é um requisito desse modelo
+
+517
+00:23:48,080 --> 00:23:53,520
+existe a necessidade de compromisso as
+
+518
+00:23:51,039 --> 00:23:55,960
+pessoas envolvidas as partes
+
+519
+00:23:53,520 --> 00:23:58,919
+interessadas em conflito Elas têm que
+
+520
+00:23:55,960 --> 00:24:01,600
+estar dispostas a negociar tê que estar
+
+521
+00:23:58,919 --> 00:24:02,960
+dispostas a entender a perspectiva das
+
+522
+00:24:01,600 --> 00:24:04,720
+outras partes interessadas as
+
+523
+00:24:02,960 --> 00:24:06,799
+necessidades das outras partes
+
+524
+00:24:04,720 --> 00:24:09,159
+interessadas tem que estar disposta a
+
+525
+00:24:06,799 --> 00:24:11,720
+colaborar a trabalhar
+
+526
+00:24:09,159 --> 00:24:13,520
+cooperativamente então se não houver
+
+527
+00:24:11,720 --> 00:24:16,000
+esse tipo de
+
+528
+00:24:13,520 --> 00:24:19,440
+disposição se existir alguma parte
+
+529
+00:24:16,000 --> 00:24:22,799
+interessada com ego super alimentado que
+
+530
+00:24:19,440 --> 00:24:26,240
+eh quer impor a sua vontade em
+
+531
+00:24:22,799 --> 00:24:28,679
+detrimento das dos outros então numa
+
+532
+00:24:26,240 --> 00:24:31,880
+situação Onde existe tipo de parte
+
+533
+00:24:28,679 --> 00:24:34,200
+interessada inflexível intransigente ou
+
+534
+00:24:31,880 --> 00:24:37,200
+que não quer participar do processo
+
+535
+00:24:34,200 --> 00:24:39,880
+então o modelo pode não funcionar Mas o
+
+536
+00:24:37,200 --> 00:24:43,679
+problema não é tanto do modelo em si mas
+
+537
+00:24:39,880 --> 00:24:47,720
+sim do de determinadas pessoas que
+
+538
+00:24:43,679 --> 00:24:47,720
+ah não são capazes de
+
+539
+00:24:48,080 --> 00:24:53,520
+negociar e nós temos o alto custo de
+
+540
+00:24:50,840 --> 00:24:56,760
+implementação esse processo ele tem
+
+541
+00:24:53,520 --> 00:25:00,159
+muitas vantagens ele produz software
+
+542
+00:24:56,760 --> 00:25:03,279
+mais robusto ele resolve muitos riscos
+
+543
+00:25:00,159 --> 00:25:05,480
+ele resolve muitos problemas e as partes
+
+544
+00:25:03,279 --> 00:25:09,559
+interessadas saem minimamente
+
+545
+00:25:05,480 --> 00:25:13,600
+satisfeitas porém ele por ser demorado
+
+546
+00:25:09,559 --> 00:25:16,320
+ele possui um custo alto e isso é mais
+
+547
+00:25:13,600 --> 00:25:19,120
+Evidente quando se trata de projetos
+
+548
+00:25:16,320 --> 00:25:21,480
+grandes e complexos então o custo em
+
+549
+00:25:19,120 --> 00:25:23,679
+termos de tempo e recursos para que as
+
+550
+00:25:21,480 --> 00:25:26,080
+negociações sejam realizadas é
+
+551
+00:25:23,679 --> 00:25:28,600
+significativo e isso pode afetar a
+
+552
+00:25:26,080 --> 00:25:30,840
+viabilidade da aplicação
+
+553
+00:25:28,600 --> 00:25:33,440
+no entanto justamente para projetos
+
+554
+00:25:30,840 --> 00:25:35,279
+grandes e complexos que essa técnica
+
+555
+00:25:33,440 --> 00:25:38,279
+esse modelo deve ser
+
+556
+00:25:35,279 --> 00:25:38,279
+aplicado
+
+557
+00:25:38,600 --> 00:25:43,520
+Ah um outro problema são resultados
+
+558
+00:25:41,399 --> 00:25:46,360
+limitados uma outra desvantagem pode ser
+
+559
+00:25:43,520 --> 00:25:49,039
+resultados limitados Então são situações
+
+560
+00:25:46,360 --> 00:25:51,679
+que o conflito é muito grande
+
+561
+00:25:49,039 --> 00:25:53,799
+ah ou em situações que as partes
+
+562
+00:25:51,679 --> 00:25:56,480
+interessadas tem objetivos
+
+563
+00:25:53,799 --> 00:25:58,640
+irreconciliáveis não conseguem negociar
+
+564
+00:25:56,480 --> 00:26:01,240
+ah
+
+565
+00:25:58,640 --> 00:26:02,799
+as condições de ganho de duas ou mais
+
+566
+00:26:01,240 --> 00:26:05,399
+partes interessadas são totalmente
+
+567
+00:26:02,799 --> 00:26:07,880
+incompatíveis uma uma com as outras
+
+568
+00:26:05,399 --> 00:26:11,559
+então às vezes pode ser muito difícil ou
+
+569
+00:26:07,880 --> 00:26:15,000
+mesmo impossível alcançar uma situação
+
+570
+00:26:11,559 --> 00:26:16,880
+de ganha ganha verdadeira então talvez
+
+571
+00:26:15,000 --> 00:26:19,120
+em situações como essa o modelo pode não
+
+572
+00:26:16,880 --> 00:26:22,880
+ser a melhor
+
+573
+00:26:19,120 --> 00:26:25,919
+escolha e nós terminamos o modelo de
+
+574
+00:26:22,880 --> 00:26:30,720
+negociação ganha ganha eu espero que
+
+575
+00:26:25,919 --> 00:26:33,480
+vocês tenham achado essa a aula razoável
+
+576
+00:26:30,720 --> 00:26:35,279
+essa aula agradável que vocês tenham
+
+577
+00:26:33,480 --> 00:26:38,520
+aprendido sobre esse modelo de
+
+578
+00:26:35,279 --> 00:26:41,000
+negociação Ah se vocês gostaram desse
+
+579
+00:26:38,520 --> 00:26:42,440
+vídeo eu peço então que vocês curtam e
+
+580
+00:26:41,000 --> 00:26:44,039
+compartilhem com quem possa ter
+
+581
+00:26:42,440 --> 00:26:45,520
+interesse e se ainda não estiverem
+
+582
+00:26:44,039 --> 00:26:48,279
+inscritos eu peço que se inscrevam no
+
+583
+00:26:45,520 --> 00:26:52,080
+canal obrigado pela atenção nós nos
+
+584
+00:26:48,279 --> 00:26:52,080
+vemos nas próximas aulas
+

@@ -1,0 +1,1152 @@
+1
+00:00:06,040 --> 00:00:10,280
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:08,120 --> 00:00:12,440
+de software com ênfase uml Eu sou
+
+3
+00:00:10,280 --> 00:00:14,080
+professor Jes Guedes e eu já atuo na
+
+4
+00:00:12,440 --> 00:00:16,039
+área de modelagem de software há vários
+
+5
+00:00:14,080 --> 00:00:18,039
+anos eu tenho quatro livos publicados
+
+6
+00:00:16,039 --> 00:00:19,520
+sobre o assunto e eu já meistre diversas
+
+7
+00:00:18,039 --> 00:00:20,960
+palestras e cursos técnicos sobre
+
+8
+00:00:19,520 --> 00:00:23,680
+modelagem de software utilizando a
+
+9
+00:00:20,960 --> 00:00:27,119
+linguagem uml na aula de hoje eu
+
+10
+00:00:23,680 --> 00:00:29,359
+pretendo iniciar o conteúdo a respeito
+
+11
+00:00:27,119 --> 00:00:31,480
+do diagrama de máquina de estados é um
+
+12
+00:00:29,359 --> 00:00:35,440
+conteúdo bastante extenso e vai ser
+
+13
+00:00:31,480 --> 00:00:39,280
+dividido em quatro vídeos Então vamos
+
+14
+00:00:35,440 --> 00:00:39,280
+dar início à nossa
+
+15
+00:00:40,000 --> 00:00:45,039
+aula então como eu falei essa é a
+
+16
+00:00:42,760 --> 00:00:47,760
+primeira parte a respeito do tema do
+
+17
+00:00:45,039 --> 00:00:49,760
+diagrama de mác deestados eu gosto
+
+18
+00:00:47,760 --> 00:00:51,559
+sempre de fazer uma pequena propaganda
+
+19
+00:00:49,760 --> 00:00:54,039
+eu já publiquei quatro livros sobre o
+
+20
+00:00:51,559 --> 00:00:56,320
+assunto o meu primeiro livro foi o mé
+
+21
+00:00:54,039 --> 00:00:59,600
+uma abordagem prática que tratava da umr
+
+22
+00:00:56,320 --> 00:01:01,320
+1.5 mas já incluí a ml2 no final do
+
+23
+00:00:59,600 --> 00:01:03,399
+livro
+
+24
+00:01:01,320 --> 00:01:06,240
+depois eu lancei o MR2 guia de consulta
+
+25
+00:01:03,399 --> 00:01:10,040
+rápida que é exclusivo sobre o MR2 em
+
+26
+00:01:06,240 --> 00:01:12,680
+seguida eu lancei o o MR2 dia prático e
+
+27
+00:01:10,040 --> 00:01:15,960
+finalmente eu lancei o meu livro mais
+
+28
+00:01:12,680 --> 00:01:17,600
+completo mais atualizado que é o MR2 uma
+
+29
+00:01:15,960 --> 00:01:19,280
+abordagem prática se encontra na
+
+30
+00:01:17,600 --> 00:01:21,960
+terceira
+
+31
+00:01:19,280 --> 00:01:25,400
+Edição Então vamos falar sobre o
+
+32
+00:01:21,960 --> 00:01:27,600
+diagrama de ma status o diagrama de Mac
+
+33
+00:01:25,400 --> 00:01:30,479
+statos ele Demonstra o comportamento de
+
+34
+00:01:27,600 --> 00:01:33,520
+um elemento em geral um objet objeto ou
+
+35
+00:01:30,479 --> 00:01:36,000
+um caso de uso por meio de um conjunto
+
+36
+00:01:33,520 --> 00:01:39,119
+finito de transições de
+
+37
+00:01:36,000 --> 00:01:41,360
+Estado então existem basicamente dois
+
+38
+00:01:39,119 --> 00:01:43,880
+tipos de diagrama de mác de estados
+
+39
+00:01:41,360 --> 00:01:46,320
+existem os diagramas de mác de estados
+
+40
+00:01:43,880 --> 00:01:47,799
+comportamentais e os diagramas de Maas
+
+41
+00:01:46,320 --> 00:01:50,840
+estados de
+
+42
+00:01:47,799 --> 00:01:53,479
+protocolo os as macas estados
+
+43
+00:01:50,840 --> 00:01:56,840
+comportamentais elas elas expressam
+
+44
+00:01:53,479 --> 00:02:00,240
+comportamento de uma parte sistema e as
+
+45
+00:01:56,840 --> 00:02:03,240
+máquinas est de protocolo elas exess um
+
+46
+00:02:00,240 --> 00:02:06,799
+protocolo de uso de parte de um sistema
+
+47
+00:02:03,240 --> 00:02:08,599
+nós vamos nos concentrar em a máquinas
+
+48
+00:02:06,799 --> 00:02:12,959
+de estados
+
+49
+00:02:08,599 --> 00:02:15,599
+comportamentais ao longo dessas aulas
+
+50
+00:02:12,959 --> 00:02:17,680
+Ah então uma máquina de estado
+
+51
+00:02:15,599 --> 00:02:19,760
+comportamental ela pode ser utilizada
+
+52
+00:02:17,680 --> 00:02:22,800
+para especificar o comportamento de
+
+53
+00:02:19,760 --> 00:02:24,680
+vários elementos do modelo como eu falei
+
+54
+00:02:22,800 --> 00:02:28,360
+pode ser um objeto ou pode ser um caso
+
+55
+00:02:24,680 --> 00:02:28,360
+de uso entre outras opções
+
+56
+00:02:28,840 --> 00:02:33,800
+eh e uma máquina de estados
+
+57
+00:02:31,120 --> 00:02:37,400
+comportamentais ela vai possuir pelo
+
+58
+00:02:33,800 --> 00:02:39,159
+menos uma região ela pode possuir mais
+
+59
+00:02:37,400 --> 00:02:43,720
+de uma como nós vamos ver ao longo
+
+60
+00:02:39,159 --> 00:02:46,040
+desses vídeos Ah uma região ela contém
+
+61
+00:02:43,720 --> 00:02:48,120
+um determinado conjunto de vértices
+
+62
+00:02:46,040 --> 00:02:50,400
+basicamente os vértices são os elementos
+
+63
+00:02:48,120 --> 00:02:53,840
+modelados dentro daquela região
+
+64
+00:02:50,400 --> 00:02:56,879
+Ah podem ser por exemplo
+
+65
+00:02:53,840 --> 00:02:59,120
+estados e os vértices eles são
+
+66
+00:02:56,879 --> 00:03:03,720
+interconectados por arcos que
+
+67
+00:02:59,120 --> 00:03:03,720
+representam as transições Entre esses
+
+68
+00:03:04,599 --> 00:03:11,680
+estados então um estado ele representa
+
+69
+00:03:08,440 --> 00:03:15,360
+uma situação em que o elemento sobre
+
+70
+00:03:11,680 --> 00:03:19,120
+modelagem se encontra em um determinado
+
+71
+00:03:15,360 --> 00:03:21,799
+momento um objeto ou um elemento ele
+
+72
+00:03:19,120 --> 00:03:24,000
+pode passar por vários estados durante
+
+73
+00:03:21,799 --> 00:03:24,000
+um
+
+74
+00:03:24,080 --> 00:03:30,280
+processo um estado ele pode demonstrar a
+
+75
+00:03:28,319 --> 00:03:33,000
+espera pela ocorrência de
+
+76
+00:03:30,280 --> 00:03:36,000
+a reação a um estímulo a execução de
+
+77
+00:03:33,000 --> 00:03:39,720
+alguma atividade a satisfação de alguma
+
+78
+00:03:36,000 --> 00:03:42,840
+condição entre outras opções Existem
+
+79
+00:03:39,720 --> 00:03:46,280
+três tipos de estados estado simples
+
+80
+00:03:42,840 --> 00:03:48,599
+estado composto e estado subra na aula
+
+81
+00:03:46,280 --> 00:03:50,920
+de hoje nós vamos nos concentrar em
+
+82
+00:03:48,599 --> 00:03:55,439
+estad
+
+83
+00:03:50,920 --> 00:03:58,000
+simples um estado simples ele não tem
+
+84
+00:03:55,439 --> 00:04:00,200
+substatus diferente de estados compostos
+
+85
+00:03:58,000 --> 00:04:02,400
+ou Estados subm
+
+86
+00:04:00,200 --> 00:04:05,760
+e ele não pode ser subdividido em
+
+87
+00:04:02,400 --> 00:04:08,079
+Estados internos o estado simples é o
+
+88
+00:04:05,760 --> 00:04:11,400
+tipo mais comum de
+
+89
+00:04:08,079 --> 00:04:14,040
+estado um estado simples ele representar
+
+90
+00:04:11,400 --> 00:04:18,160
+na oml como um retângulo com as bordas
+
+91
+00:04:14,040 --> 00:04:20,880
+arredondadas como nesse exemplo aqui um
+
+92
+00:04:18,160 --> 00:04:24,759
+estado um estado simples representando o
+
+93
+00:04:20,880 --> 00:04:24,759
+estado contativa para uma
+
+94
+00:04:25,400 --> 00:04:33,639
+conta as transições elas representam Umo
+
+95
+00:04:30,199 --> 00:04:37,160
+que causa uma mudança no estado do
+
+96
+00:04:33,639 --> 00:04:40,440
+objeto normalmente gerando um estado
+
+97
+00:04:37,160 --> 00:04:41,440
+novo então Aqui nós temos dois estados o
+
+98
+00:04:40,440 --> 00:04:45,039
+estado
+
+99
+00:04:41,440 --> 00:04:47,800
+contativa e o estado conta encerrado a
+
+100
+00:04:45,039 --> 00:04:50,360
+transição é representada por essa seta
+
+101
+00:04:47,800 --> 00:04:52,360
+eh eu sei que no início do vídeo eu
+
+102
+00:04:50,360 --> 00:04:54,880
+falei que eles são Arcos mas em geral
+
+103
+00:04:52,360 --> 00:04:58,360
+esses Arcos são representados como
+
+104
+00:04:54,880 --> 00:05:01,919
+setas representando a transição do
+
+105
+00:04:58,360 --> 00:05:05,720
+Estado contativa para o estado contra
+
+106
+00:05:01,919 --> 00:05:08,320
+encerrada essa transição ela contém uma
+
+107
+00:05:05,720 --> 00:05:11,520
+descrição que
+
+108
+00:05:08,320 --> 00:05:14,680
+eh identifica qual evento causou a
+
+109
+00:05:11,520 --> 00:05:17,880
+mudança no no no
+
+110
+00:05:14,680 --> 00:05:21,199
+estado bom existem também o pseudo
+
+111
+00:05:17,880 --> 00:05:23,520
+estado Inicial e o estado final o pseudo
+
+112
+00:05:21,199 --> 00:05:27,639
+estado Inicial ele determina o início da
+
+113
+00:05:23,520 --> 00:05:30,600
+modelagem o início do diagrama
+
+114
+00:05:27,639 --> 00:05:34,120
+Ah uma transição de estado Inicial ele
+
+115
+00:05:30,600 --> 00:05:36,319
+ela pode conter ou não uma
+
+116
+00:05:34,120 --> 00:05:39,319
+descrição pode ser útil Em algumas
+
+117
+00:05:36,319 --> 00:05:42,199
+situações para identificar qual evento
+
+118
+00:05:39,319 --> 00:05:42,199
+iniciou o
+
+119
+00:05:42,240 --> 00:05:49,440
+processo e o estado final ele serve para
+
+120
+00:05:46,240 --> 00:05:51,840
+determinar que o diagrama se encerrou a
+
+121
+00:05:49,440 --> 00:05:55,000
+partir daquele momento então Aqui nós
+
+122
+00:05:51,840 --> 00:05:58,639
+temos essa figura que apresenta exemplos
+
+123
+00:05:55,000 --> 00:06:01,759
+de um pseudo estado Inicial e um estado
+
+124
+00:05:58,639 --> 00:06:04,960
+final curiosamente enquanto que existe o
+
+125
+00:06:01,759 --> 00:06:06,840
+pseudo stado Inicial o estado final é
+
+126
+00:06:04,960 --> 00:06:09,160
+considerado um tipo especial de estado
+
+127
+00:06:06,840 --> 00:06:12,039
+enquanto que o Estado o pseudo estado
+
+128
+00:06:09,160 --> 00:06:15,720
+Inicial é um pseudo estado mas
+
+129
+00:06:12,039 --> 00:06:17,319
+eh é assim não o me então o pseudo
+
+130
+00:06:15,720 --> 00:06:19,800
+estado Inicial ele representado por um
+
+131
+00:06:17,319 --> 00:06:22,039
+círculo preenchido e o estado final é
+
+132
+00:06:19,800 --> 00:06:24,360
+representado por um círculo contendo um
+
+133
+00:06:22,039 --> 00:06:25,800
+círculo preenchido dentro dele então o o
+
+134
+00:06:24,360 --> 00:06:27,880
+pseo Estado Inicial indica que o
+
+135
+00:06:25,800 --> 00:06:29,960
+diagrama começa a partir desse momento e
+
+136
+00:06:27,880 --> 00:06:32,080
+o estado final determina que o di ama se
+
+137
+00:06:29,960 --> 00:06:33,680
+encerrou a partir desse momento então
+
+138
+00:06:32,080 --> 00:06:36,160
+Aqui nós temos um pequeno diagrama de
+
+139
+00:06:33,680 --> 00:06:38,160
+Marcina de estados comportamental que
+
+140
+00:06:36,160 --> 00:06:42,880
+representa os estados porque passa uma
+
+141
+00:06:38,160 --> 00:06:46,039
+conta então o Estado Inicial ele gera
+
+142
+00:06:42,880 --> 00:06:49,280
+uma transição denominada Abrir conta que
+
+143
+00:06:46,039 --> 00:06:51,919
+gera o estado contativo em algum momento
+
+144
+00:06:49,280 --> 00:06:54,840
+é gerada uma transição que representa o
+
+145
+00:06:51,919 --> 00:06:57,560
+evento do encerramento da conta que gera
+
+146
+00:06:54,840 --> 00:07:01,280
+o estado conta inativa e depois se
+
+147
+00:06:57,560 --> 00:07:01,280
+encerra o diagrama
+
+148
+00:07:01,360 --> 00:07:08,199
+Aqui nós temos um diagrama simples
+
+149
+00:07:05,400 --> 00:07:11,919
+representando os estados do processo de
+
+150
+00:07:08,199 --> 00:07:14,560
+emissão de salo então
+
+151
+00:07:11,919 --> 00:07:18,199
+ah Aqui nós temos um diagrama de macr
+
+152
+00:07:14,560 --> 00:07:19,879
+estados Essa abinha ela contém o nome do
+
+153
+00:07:18,199 --> 00:07:24,039
+estado e o tipo de diagrama que está
+
+154
+00:07:19,879 --> 00:07:26,479
+sendo representado stm eh state Machine
+
+155
+00:07:24,039 --> 00:07:28,440
+abreviatura state Machine então o
+
+156
+00:07:26,479 --> 00:07:29,960
+processo se inicia com o número da conta
+
+157
+00:07:28,440 --> 00:07:34,160
+informada
+
+158
+00:07:29,960 --> 00:07:35,919
+então a conta passa a o processo de
+
+159
+00:07:34,160 --> 00:07:38,520
+emissão de saldo passa assumir o estado
+
+160
+00:07:35,919 --> 00:07:40,360
+consultando conta no momento que a conta
+
+161
+00:07:38,520 --> 00:07:42,599
+for encontrada se passa ao estado
+
+162
+00:07:40,360 --> 00:07:43,960
+recebendo senha no momento que a senha
+
+163
+00:07:42,599 --> 00:07:46,759
+for informada se passa ao estado
+
+164
+00:07:43,960 --> 00:07:48,360
+validando senha no momento que a senha
+
+165
+00:07:46,759 --> 00:07:50,919
+estiver correta se passa a estado
+
+166
+00:07:48,360 --> 00:07:53,960
+consultando o saldo no momento que o
+
+167
+00:07:50,919 --> 00:07:56,680
+saldo for eh recuperado se passa o
+
+168
+00:07:53,960 --> 00:07:58,919
+estado apresentando o saldo e se encerra
+
+169
+00:07:56,680 --> 00:08:01,639
+o diagrama então isso aqui um exemplo
+
+170
+00:07:58,919 --> 00:08:03,879
+simples de diagrama de marca de estados
+
+171
+00:08:01,639 --> 00:08:06,840
+representando um processo de emissão do
+
+172
+00:08:03,879 --> 00:08:09,039
+processo de emissão de salvo um são
+
+173
+00:08:06,840 --> 00:08:11,639
+conjuntos de estados de um determinado
+
+174
+00:08:09,039 --> 00:08:13,840
+caso de ú
+
+175
+00:08:11,639 --> 00:08:15,759
+Ah falar um pouquinho sobre alguns
+
+176
+00:08:13,840 --> 00:08:19,120
+detalhes do diagrama de Marc de estados
+
+177
+00:08:15,759 --> 00:08:20,599
+que é sobre atividades internas eh
+
+178
+00:08:19,120 --> 00:08:22,240
+basicamente Existem três tipos de
+
+179
+00:08:20,599 --> 00:08:23,080
+atividades internas que nós vamos
+
+180
+00:08:22,240 --> 00:08:25,440
+estudar
+
+181
+00:08:23,080 --> 00:08:28,680
+eh ao longo dessa
+
+182
+00:08:25,440 --> 00:08:31,039
+aula as atividades internas elas são as
+
+183
+00:08:28,680 --> 00:08:34,959
+atividades que um objeto pode executar
+
+184
+00:08:31,039 --> 00:08:38,240
+quando se encontra em determinado estado
+
+185
+00:08:34,959 --> 00:08:39,560
+elas são opcionais não é obrigatório que
+
+186
+00:08:38,240 --> 00:08:42,680
+elas existam
+
+187
+00:08:39,560 --> 00:08:45,920
+h não necessariamente um estado irá
+
+188
+00:08:42,680 --> 00:08:48,519
+possuir Essas atividades internas Mas
+
+189
+00:08:45,920 --> 00:08:51,680
+elas são úteis para fornecer informações
+
+190
+00:08:48,519 --> 00:08:53,560
+extras sobre o que o objeto o que o
+
+191
+00:08:51,680 --> 00:08:57,640
+elemento está fazendo quando ele se
+
+192
+00:08:53,560 --> 00:08:57,640
+encontra em um determinado estado
+
+193
+00:08:57,880 --> 00:09:02,720
+Ah então as atividades internas elas
+
+194
+00:09:00,920 --> 00:09:07,760
+podem ser detalhadas por meio das
+
+195
+00:09:02,720 --> 00:09:12,120
+cláusulas entry Exit e do a cláusula
+
+196
+00:09:07,760 --> 00:09:15,200
+entry ela identifica
+
+197
+00:09:12,120 --> 00:09:18,040
+eh atividades que são executadas quando
+
+198
+00:09:15,200 --> 00:09:20,600
+o objeto assume o estado Então sempre
+
+199
+00:09:18,040 --> 00:09:23,079
+que o estado for assumido o
+
+200
+00:09:20,600 --> 00:09:28,360
+comportamento estabelecido pela cláusula
+
+201
+00:09:23,079 --> 00:09:32,000
+entry eh precisa ser eh
+
+202
+00:09:28,360 --> 00:09:33,560
+executado Ah já a cláusula Exit é o
+
+203
+00:09:32,000 --> 00:09:34,880
+contrário ela identifica uma atividade
+
+204
+00:09:33,560 --> 00:09:38,240
+que tem que ser executada quando o
+
+205
+00:09:34,880 --> 00:09:39,880
+objeto sai de um estado Então sempre que
+
+206
+00:09:38,240 --> 00:09:41,959
+o objeto for sair de um estado o
+
+207
+00:09:39,880 --> 00:09:43,600
+comportamento que a cláusula identifica
+
+208
+00:09:41,959 --> 00:09:48,320
+precisará ser
+
+209
+00:09:43,600 --> 00:09:50,040
+executado e nós temos a cláusula Du que
+
+210
+00:09:48,320 --> 00:09:52,440
+também
+
+211
+00:09:50,040 --> 00:09:55,120
+identifica atividades que são chamadas
+
+212
+00:09:52,440 --> 00:09:57,440
+atividades de estado São atividades
+
+213
+00:09:55,120 --> 00:10:00,440
+normalmente mais complexas e que são
+
+214
+00:09:57,440 --> 00:10:02,720
+realizadas enquanto elemento se encontra
+
+215
+00:10:00,440 --> 00:10:06,640
+naquele estado
+
+216
+00:10:02,720 --> 00:10:12,240
+ah as cláusulas entre e Exit
+
+217
+00:10:06,640 --> 00:10:14,760
+eh são chamadas de ações de estado e
+
+218
+00:10:12,240 --> 00:10:18,480
+elas estão mais associadas às transições
+
+219
+00:10:14,760 --> 00:10:22,839
+do que ao estado realmente
+
+220
+00:10:18,480 --> 00:10:26,200
+eh porque elas são executadas quando o o
+
+221
+00:10:22,839 --> 00:10:27,240
+elemento ele assume um estado ou sai de
+
+222
+00:10:26,200 --> 00:10:29,920
+um
+
+223
+00:10:27,240 --> 00:10:32,959
+estado já
+
+224
+00:10:29,920 --> 00:10:36,079
+as atividades de estado representadas
+
+225
+00:10:32,959 --> 00:10:38,000
+pelas cláusulas Du elas representam
+
+226
+00:10:36,079 --> 00:10:40,680
+métodos que são executados pelo objeto
+
+227
+00:10:38,000 --> 00:10:42,279
+quando eles se encontram em estado e
+
+228
+00:10:40,680 --> 00:10:45,200
+também
+
+229
+00:10:42,279 --> 00:10:48,519
+a as atividades representadas pelas
+
+230
+00:10:45,200 --> 00:10:52,200
+Claus entry e Exit Elas costumam ser
+
+231
+00:10:48,519 --> 00:10:54,360
+menores são atividades mais simples como
+
+232
+00:10:52,200 --> 00:10:57,560
+por exemplo a atribuição de um valor a
+
+233
+00:10:54,360 --> 00:11:01,360
+atributo ou a geração de uma
+
+234
+00:10:57,560 --> 00:11:04,040
+saída aqui nós temos o mesmo diagrama
+
+235
+00:11:01,360 --> 00:11:07,399
+mas dessa vez nós enriquecemos ele
+
+236
+00:11:04,040 --> 00:11:09,399
+representando atividades internas então
+
+237
+00:11:07,399 --> 00:11:11,480
+o Estado consultando conta ele tem uma
+
+238
+00:11:09,399 --> 00:11:13,600
+atividade de estado onde é executado o
+
+239
+00:11:11,480 --> 00:11:17,079
+método consultar conta representado pela
+
+240
+00:11:13,600 --> 00:11:18,839
+cláusula do já o estado recebendo senha
+
+241
+00:11:17,079 --> 00:11:22,720
+ele tem duas cláusulas uma cláusula
+
+242
+00:11:18,839 --> 00:11:24,839
+entry e uma cláusula Exit então quando o
+
+243
+00:11:22,720 --> 00:11:27,639
+se entra quando o elemento entra nesse
+
+244
+00:11:24,839 --> 00:11:30,440
+estado Aqui nós temos uma instrução set
+
+245
+00:11:27,639 --> 00:11:32,440
+e off quer dizer que que não é possível
+
+246
+00:11:30,440 --> 00:11:35,079
+ecar o que está sendo digitado no
+
+247
+00:11:32,440 --> 00:11:38,680
+teclado quando Ah se estiver informando
+
+248
+00:11:35,079 --> 00:11:41,160
+a senha já quando elemento sair desse eh
+
+249
+00:11:38,680 --> 00:11:44,000
+de sair desse estado Então se executa
+
+250
+00:11:41,160 --> 00:11:45,839
+atividade set Eco on quer dizer que é
+
+251
+00:11:44,000 --> 00:11:47,920
+para voltar a mostrar os valores
+
+252
+00:11:45,839 --> 00:11:50,320
+digitados teclado
+
+253
+00:11:47,920 --> 00:11:52,639
+Ah também quando se entra no estado
+
+254
+00:11:50,320 --> 00:11:54,240
+validando senha é executado o método
+
+255
+00:11:52,639 --> 00:11:56,399
+validar senha representado por uma
+
+256
+00:11:54,240 --> 00:11:59,639
+cláusula Du quando você entra no estado
+
+257
+00:11:56,399 --> 00:12:04,079
+conando saldo vai ser executado o met
+
+258
+00:11:59,639 --> 00:12:06,839
+emitir saldo e quando se entrar no no
+
+259
+00:12:04,079 --> 00:12:10,399
+estado apresentando o saldo eh existe
+
+260
+00:12:06,839 --> 00:12:10,399
+uma cláusula entry que
+
+261
+00:12:10,440 --> 00:12:17,320
+eh manda que seja apresentado o salvo
+
+262
+00:12:14,040 --> 00:12:21,320
+então aqui são exemplos de atividades
+
+263
+00:12:17,320 --> 00:12:24,240
+internas do tipo entry Exit e
+
+264
+00:12:21,320 --> 00:12:26,680
+do e nós temos também as transições as
+
+265
+00:12:24,240 --> 00:12:29,199
+transições internas as transições
+
+266
+00:12:26,680 --> 00:12:31,399
+internas são transições que não produz
+
+267
+00:12:29,199 --> 00:12:34,040
+eem modificações no estado de um objeto
+
+268
+00:12:31,399 --> 00:12:36,519
+enquanto ele executa aquela transição
+
+269
+00:12:34,040 --> 00:12:38,920
+interna ele permanece naquele Estado
+
+270
+00:12:36,519 --> 00:12:43,399
+então aqui eu tenho o estado registrando
+
+271
+00:12:38,920 --> 00:12:46,079
+pessoa onde enquanto é executado o
+
+272
+00:12:43,399 --> 00:12:48,199
+método registrar pessoa é executado
+
+273
+00:12:46,079 --> 00:12:51,199
+também o método para validar o CPF da
+
+274
+00:12:48,199 --> 00:12:54,680
+dessa pessoa então esse
+
+275
+00:12:51,199 --> 00:12:57,880
+eh essa instituição validar CPF é uma
+
+276
+00:12:54,680 --> 00:13:01,160
+transição interna Porque mesmo validando
+
+277
+00:12:57,880 --> 00:13:04,680
+CPF ainda o objeto se encontra no estado
+
+278
+00:13:01,160 --> 00:13:06,920
+registrando pessoa e é isso nós
+
+279
+00:13:04,680 --> 00:13:10,120
+terminamos a nossa primeira aula sobre o
+
+280
+00:13:06,920 --> 00:13:13,560
+diagrama de máquina de St eu espero que
+
+281
+00:13:10,120 --> 00:13:16,360
+esse conteúdo tenha sido útil se vocês
+
+282
+00:13:13,560 --> 00:13:20,680
+gostaram desse conteúdo eu peço então
+
+283
+00:13:16,360 --> 00:13:22,120
+que vocês curtam compartilhem e se
+
+284
+00:13:20,680 --> 00:13:24,720
+inscrevam se ainda não estiverem
+
+285
+00:13:22,120 --> 00:13:28,120
+inscritos nesse canal eh obrigado pela
+
+286
+00:13:24,720 --> 00:13:30,130
+atenção nós nos vemos nas próximas
+
+287
+00:13:28,120 --> 00:13:33,940
+aulas Y
+
+288
+00:13:30,130 --> 00:13:33,940
+[Música]
+

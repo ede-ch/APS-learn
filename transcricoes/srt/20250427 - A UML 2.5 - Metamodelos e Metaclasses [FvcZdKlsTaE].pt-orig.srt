@@ -1,0 +1,3536 @@
+1
+00:00:01,160 --> 00:00:04,839
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:02,480 --> 00:00:06,440
+Engenharia de Software com ênfase ML. Eu
+
+3
+00:00:04,839 --> 00:00:07,960
+sou o professor Gilianes Getes e eu já
+
+4
+00:00:06,440 --> 00:00:09,679
+atuo na área de moderagem de software há
+
+5
+00:00:07,960 --> 00:00:11,320
+vários anos. Eu tenho quatro livros
+
+6
+00:00:09,679 --> 00:00:12,799
+publicados sobre o assunto e eu já
+
+7
+00:00:11,320 --> 00:00:14,280
+ministrei diversas palestras e cursos
+
+8
+00:00:12,799 --> 00:00:16,920
+técnicos sobre modagem de software
+
+9
+00:00:14,280 --> 00:00:20,439
+utilizando a linguagem UMR. Na aula de
+
+10
+00:00:16,920 --> 00:00:23,880
+hoje eu vou abordar a estrutura da UMR
+
+11
+00:00:20,439 --> 00:00:25,519
+2.5. vai ser uma aula um pouco
+
+12
+00:00:23,880 --> 00:00:28,439
+mais
+
+13
+00:00:25,519 --> 00:00:29,279
+técnica, uma vez que eu vou falar sobre
+
+14
+00:00:28,439 --> 00:00:32,399
+o
+
+15
+00:00:29,279 --> 00:00:34,520
+metamodelo da própria linguagem UML, ou
+
+16
+00:00:32,399 --> 00:00:38,239
+seja, eu vou descrever algumas das
+
+17
+00:00:34,520 --> 00:00:42,480
+metaclasses mais básicas que permitem a
+
+18
+00:00:38,239 --> 00:00:46,760
+criação de modelos na linguagem UML.
+
+19
+00:00:42,480 --> 00:00:46,760
+Então, vamos iniciar a nossa aula.
+
+20
+00:00:48,120 --> 00:00:54,559
+Então, esta vai ser uma aula sobre a
+
+21
+00:00:51,600 --> 00:00:57,039
+estrutura interna da UMR
+
+22
+00:00:54,559 --> 00:01:01,600
+2.5. Ah, na verdade, a UMR atualmente se
+
+23
+00:00:57,039 --> 00:01:06,000
+encontra na versão 2.5.1, é a mais
+
+24
+00:01:01,600 --> 00:01:06,000
+atual. Bom, como de
+
+25
+00:01:06,759 --> 00:01:12,080
+prast. Como eu falei, eu já publiquei
+
+26
+00:01:08,960 --> 00:01:14,320
+quatro livros sobre o MR. O meu primeiro
+
+27
+00:01:12,080 --> 00:01:17,159
+livro foi um abordagem prática, que na
+
+28
+00:01:14,320 --> 00:01:20,360
+época tratava da UMR 1.5, mas que já
+
+29
+00:01:17,159 --> 00:01:22,640
+abordava 2 no final do livro. Depois eu
+
+30
+00:01:20,360 --> 00:01:24,520
+lancei o meu livro guia de consulta
+
+31
+00:01:22,640 --> 00:01:27,640
+rápida, que era exclusivamente sobre
+
+32
+00:01:24,520 --> 00:01:29,200
+MRI2. Poucos anos depois eu melhorei
+
+33
+00:01:27,640 --> 00:01:32,200
+esse guia, transformei num livro mais
+
+34
+00:01:29,200 --> 00:01:34,320
+completo que foi o MR2, guia prático. E
+
+35
+00:01:32,200 --> 00:01:36,200
+depois eu lancei o meu carro chefe, o
+
+36
+00:01:34,320 --> 00:01:38,360
+meu livro mais completo, meu livro mais
+
+37
+00:01:36,200 --> 00:01:40,200
+atual, que é o ML2, uma abordagem
+
+38
+00:01:38,360 --> 00:01:42,520
+prática que se encontra atualmente na
+
+39
+00:01:40,200 --> 00:01:45,439
+terceira edição. Mas vamos dar início à
+
+40
+00:01:42,520 --> 00:01:49,000
+nossa aula.
+
+41
+00:01:45,439 --> 00:01:52,159
+Então, eh, a respeito da UMR 2.5, como
+
+42
+00:01:49,000 --> 00:01:56,840
+eu falei, eh, nessa aula, eu vou abordar
+
+43
+00:01:52,159 --> 00:02:00,159
+a estrutura interna da UML 2.5, ou seja,
+
+44
+00:01:56,840 --> 00:02:02,600
+como eh ela está estruturada em
+
+45
+00:02:00,159 --> 00:02:04,320
+metaclasses e metamodelos. Claro que eu
+
+46
+00:02:02,600 --> 00:02:06,240
+não vou poder falar de todas as
+
+47
+00:02:04,320 --> 00:02:08,479
+metaclasses, não vou poder descrever
+
+48
+00:02:06,240 --> 00:02:10,360
+completamente o metamodelo ML, porque
+
+49
+00:02:08,479 --> 00:02:12,879
+ele é bastante extenso e eu precisaria
+
+50
+00:02:10,360 --> 00:02:15,200
+de várias aulas para isso, mas eu vou
+
+51
+00:02:12,879 --> 00:02:18,959
+apresentar as principais metaclasses, as
+
+52
+00:02:15,200 --> 00:02:23,440
+metaclasses mais básicas que servem de
+
+53
+00:02:18,959 --> 00:02:25,360
+base para toda a estrutura do metamodelo
+
+54
+00:02:23,440 --> 00:02:27,120
+ML.
+
+55
+00:02:25,360 --> 00:02:31,040
+Bom,
+
+56
+00:02:27,120 --> 00:02:32,959
+ah, anteriormente a UML ela era dividida
+
+57
+00:02:31,040 --> 00:02:35,120
+em dois documentos formais. A
+
+58
+00:02:32,959 --> 00:02:38,959
+especificação da linguagem possuía dois
+
+59
+00:02:35,120 --> 00:02:41,200
+documentos formais, que o primeiro ele
+
+60
+00:02:38,959 --> 00:02:44,200
+tratava sobre a infraestrutura da
+
+61
+00:02:41,200 --> 00:02:46,440
+linguagem e o segundo trabalhava a sua
+
+62
+00:02:44,200 --> 00:02:48,319
+superestrutura.
+
+63
+00:02:46,440 --> 00:02:50,360
+Mas a partir da versão
+
+64
+00:02:48,319 --> 00:02:55,080
+2.5,
+
+65
+00:02:50,360 --> 00:02:58,319
+a OMG, que é a que gerencia a UML,
+
+66
+00:02:55,080 --> 00:03:01,720
+decidiu ã organizar tudo num documento
+
+67
+00:02:58,319 --> 00:03:04,200
+de especificação só, de forma a tornar
+
+68
+00:03:01,720 --> 00:03:06,799
+mais fácil a leitura do documento e
+
+69
+00:03:04,200 --> 00:03:08,799
+eliminar redundâncias, tornar mais fácil
+
+70
+00:03:06,799 --> 00:03:10,360
+em termos, porque não é um documento
+
+71
+00:03:08,799 --> 00:03:14,959
+fácil de
+
+72
+00:03:10,360 --> 00:03:16,840
+ler, mas ficou um pouco mais fácil.
+
+73
+00:03:14,959 --> 00:03:18,440
+Bom, vamos falar sobre as áreas
+
+74
+00:03:16,840 --> 00:03:20,599
+semânticas da
+
+75
+00:03:18,440 --> 00:03:23,599
+UMR. Então,
+
+76
+00:03:20,599 --> 00:03:27,319
+a, então, a semântica da UMR, ela
+
+77
+00:03:23,599 --> 00:03:29,000
+procura tratar do significado padrão das
+
+78
+00:03:27,319 --> 00:03:32,120
+das declarações que são feitas em um
+
+79
+00:03:29,000 --> 00:03:35,400
+modelo ML sobre o sistema que está sendo
+
+80
+00:03:32,120 --> 00:03:39,239
+modelado. Ah, basicamente, o que isso
+
+81
+00:03:35,400 --> 00:03:41,840
+significa? Significa que a UML ela
+
+82
+00:03:39,239 --> 00:03:45,200
+fornece diversas metaclasses e cada
+
+83
+00:03:41,840 --> 00:03:49,159
+metaclasse representa um conceito que
+
+84
+00:03:45,200 --> 00:03:51,599
+está sendo modelado em um modelo ML.
+
+85
+00:03:49,159 --> 00:03:54,120
+Então, basicamente, a coisa funciona em
+
+86
+00:03:51,599 --> 00:03:57,040
+camadas. Nós temos a camada de
+
+87
+00:03:54,120 --> 00:03:58,879
+metamodelagem, que basicamente são a
+
+88
+00:03:57,040 --> 00:04:02,040
+representa a
+
+89
+00:03:58,879 --> 00:04:04,120
+estrutura, o metamodelo da OMR dividido
+
+90
+00:04:02,040 --> 00:04:05,159
+em diversas metaclasses, organizado em
+
+91
+00:04:04,120 --> 00:04:08,120
+diversas
+
+92
+00:04:05,159 --> 00:04:10,640
+metaclasses. Ah, em um segundo nível nós
+
+93
+00:04:08,120 --> 00:04:13,239
+temos os modelos. Então, os elementos
+
+94
+00:04:10,640 --> 00:04:15,799
+que compõem o modelo nada mais são que
+
+95
+00:04:13,239 --> 00:04:19,320
+instâncias das metaclasses que compõem o
+
+96
+00:04:15,799 --> 00:04:22,199
+metamodelo da OMR. E depois nós temos os
+
+97
+00:04:19,320 --> 00:04:25,880
+objetos. Os objetos, as instâncias que
+
+98
+00:04:22,199 --> 00:04:28,400
+são eh instanciadas, os objetos são
+
+99
+00:04:25,880 --> 00:04:29,479
+instanciados a partir dos elementos de
+
+100
+00:04:28,400 --> 00:04:32,479
+um
+
+101
+00:04:29,479 --> 00:04:33,800
+modelo. Então, um objeto instanciado a
+
+102
+00:04:32,479 --> 00:04:36,919
+partir de uma classe é uma instância
+
+103
+00:04:33,800 --> 00:04:40,360
+dessa classe, mas a classe por si só,
+
+104
+00:04:36,919 --> 00:04:43,440
+ela é uma instância de uma metaclasse
+
+105
+00:04:40,360 --> 00:04:46,000
+definida no metamodelo MR.
+
+106
+00:04:43,440 --> 00:04:47,720
+Bom, as construções de modelagem do ML,
+
+107
+00:04:46,000 --> 00:04:49,600
+elas se dividem em duas categorias
+
+108
+00:04:47,720 --> 00:04:51,520
+semânticas, a semântica estrutural e a
+
+109
+00:04:49,600 --> 00:04:54,240
+semântica comportamental. Como eu já
+
+110
+00:04:51,520 --> 00:04:56,280
+falei em outros vídeos, nós temos
+
+111
+00:04:54,240 --> 00:04:58,639
+diagramas UMR, que são estruturais e
+
+112
+00:04:56,280 --> 00:05:01,039
+diagramas UMR que são comportamentais.
+
+113
+00:04:58,639 --> 00:05:03,600
+Então, diagramas UMRs eh estruturais,
+
+114
+00:05:01,039 --> 00:05:04,919
+por exemplo, são diagrama de classes,
+
+115
+00:05:03,600 --> 00:05:06,199
+diagrama de objetos, diagrama de
+
+116
+00:05:04,919 --> 00:05:08,720
+pacotes, diagrama de componentes,
+
+117
+00:05:06,199 --> 00:05:11,720
+diagrama de estruturas compostas e assim
+
+118
+00:05:08,720 --> 00:05:13,759
+vai. enquanto que os comportamentais são
+
+119
+00:05:11,720 --> 00:05:16,639
+os diagramas de caso de uso, o diagrama
+
+120
+00:05:13,759 --> 00:05:19,759
+de atividade, os diagramas de
+
+121
+00:05:16,639 --> 00:05:26,000
+sequência, entre outros.
+
+122
+00:05:19,759 --> 00:05:30,160
+Bom, então a a UML, a o metamodelo ML,
+
+123
+00:05:26,000 --> 00:05:33,560
+ele desenvolve, ele eh representa
+
+124
+00:05:30,160 --> 00:05:36,120
+metaclasses que permitem eh definir a
+
+125
+00:05:33,560 --> 00:05:40,759
+semântica estrutural desses modelos ou a
+
+126
+00:05:36,120 --> 00:05:43,080
+semântica comportamental de modelos UMR
+
+127
+00:05:40,759 --> 00:05:45,880
+comportamentais. Então, a semântica
+
+128
+00:05:43,080 --> 00:05:48,160
+estrutural, ela define o significado de
+
+129
+00:05:45,880 --> 00:05:50,560
+elementos de modelos estruturais. Então,
+
+130
+00:05:48,160 --> 00:05:53,759
+como eu falei, eu terei metaclasses para
+
+131
+00:05:50,560 --> 00:05:58,319
+representar eh classes,
+
+132
+00:05:53,759 --> 00:06:02,520
+objetos, associações, componentes,
+
+133
+00:05:58,319 --> 00:06:04,199
+pacotes, nós, esse tipo de coisa. E a
+
+134
+00:06:02,520 --> 00:06:06,360
+semântica
+
+135
+00:06:04,199 --> 00:06:08,080
+comportamental, por sua vez, define o
+
+136
+00:06:06,360 --> 00:06:11,120
+significado de elementos de modelos
+
+137
+00:06:08,080 --> 00:06:14,400
+comportamentais. esses modelos, eh,
+
+138
+00:06:11,120 --> 00:06:17,080
+esses elementos, eles fazem declarações
+
+139
+00:06:14,400 --> 00:06:19,440
+sobre como os indivíduos do domínio que
+
+140
+00:06:17,080 --> 00:06:21,400
+está sendo modelado, eles sofrem
+
+141
+00:06:19,440 --> 00:06:23,720
+mutações, eles sofrem transformações ao
+
+142
+00:06:21,400 --> 00:06:26,280
+longo do tempo. Então, esses indivíduos
+
+143
+00:06:23,720 --> 00:06:28,000
+são os elementos do modelo. Então, por
+
+144
+00:06:26,280 --> 00:06:30,960
+exemplo, podem ser lifelines, um
+
+145
+00:06:28,000 --> 00:06:33,400
+diagrama de sequência, podem ser estados
+
+146
+00:06:30,960 --> 00:06:36,400
+num diagrama de máquinas de estados, por
+
+147
+00:06:33,400 --> 00:06:36,400
+exemplo.
+
+148
+00:06:36,919 --> 00:06:41,160
+falando sobre a semântica estrutural.
+
+149
+00:06:38,960 --> 00:06:42,440
+Então, a semântica estrutural, ela
+
+150
+00:06:41,160 --> 00:06:45,199
+estabelece a
+
+151
+00:06:42,440 --> 00:06:46,479
+base para a semântica comportamental. Eu
+
+152
+00:06:45,199 --> 00:06:48,319
+primeiro preciso definir a semântica
+
+153
+00:06:46,479 --> 00:06:50,759
+estrutural e a partir dela eu posso
+
+154
+00:06:48,319 --> 00:06:53,880
+criar uma semântica comportamental, uma
+
+155
+00:06:50,759 --> 00:06:57,479
+vez que os comportamentos representam eh
+
+156
+00:06:53,880 --> 00:07:00,919
+os elementos eh os elementos contidos
+
+157
+00:06:57,479 --> 00:07:02,560
+nos modelos estruturais, eu não consigo
+
+158
+00:07:00,919 --> 00:07:04,479
+fazer um diagrama de sequência se eu não
+
+159
+00:07:02,560 --> 00:07:07,280
+tiver um diagrama de classes
+
+160
+00:07:04,479 --> 00:07:08,759
+antes. Ah, então as construções de
+
+161
+00:07:07,280 --> 00:07:11,879
+modelagem estrutural, elas são
+
+162
+00:07:08,759 --> 00:07:13,759
+organizados sobre uma base comum e essa
+
+163
+00:07:11,879 --> 00:07:16,759
+base comum ela contém conceitos
+
+164
+00:07:13,759 --> 00:07:20,000
+fundamentais. tais como tipo, espaço de
+
+165
+00:07:16,759 --> 00:07:22,199
+nomes ou namespace, relacionamentos e
+
+166
+00:07:20,000 --> 00:07:25,479
+dependências. Nós vamos falar sobre um
+
+167
+00:07:22,199 --> 00:07:28,919
+pouco sobre isso ao longo dessa
+
+168
+00:07:25,479 --> 00:07:31,199
+aula. Ah, então construções de modelagem
+
+169
+00:07:28,919 --> 00:07:34,360
+específica, elas incluem um determinado
+
+170
+00:07:31,199 --> 00:07:36,599
+número de tipos de classificadores,
+
+171
+00:07:34,360 --> 00:07:39,960
+como, por exemplo, tipos de dados,
+
+172
+00:07:36,599 --> 00:07:42,919
+classes, sinais, interfaces e
+
+173
+00:07:39,960 --> 00:07:45,199
+componentes, entre outros.
+
+174
+00:07:42,919 --> 00:07:48,599
+Ah, essas construções elas são
+
+175
+00:07:45,199 --> 00:07:52,039
+necessárias para que eu possa modelar
+
+176
+00:07:48,599 --> 00:07:55,280
+valores e instâncias, pacotes e perfis.
+
+177
+00:07:52,039 --> 00:07:59,000
+Hã, lembrando que pacotes são, eh,
+
+178
+00:07:55,280 --> 00:08:01,759
+divisões lógicas de
+
+179
+00:07:59,000 --> 00:08:04,759
+um, de um modelo. Eles podem servir para
+
+180
+00:08:01,759 --> 00:08:07,599
+representar a arquitetura eh de um
+
+181
+00:08:04,759 --> 00:08:09,720
+software e representar como o software
+
+182
+00:08:07,599 --> 00:08:13,759
+tá dividido.
+
+183
+00:08:09,720 --> 00:08:16,960
+Logicamente, perfis são uma forma de eu
+
+184
+00:08:13,759 --> 00:08:19,400
+especializar a UML de maneira que ela
+
+185
+00:08:16,960 --> 00:08:21,240
+possa ser aplicada para um domínio que
+
+186
+00:08:19,400 --> 00:08:24,000
+ela não foi projetada
+
+187
+00:08:21,240 --> 00:08:25,680
+originalmente. Eu tenho vídeos sobre o
+
+188
+00:08:24,000 --> 00:08:29,520
+diagrama de pacotes e sobre o diagrama
+
+189
+00:08:25,680 --> 00:08:33,200
+de perfis nesse canal, ah, que vocês
+
+190
+00:08:29,520 --> 00:08:35,640
+podem consultar se assim o desejarem.
+
+191
+00:08:33,200 --> 00:08:38,519
+com relação à semântica comportamental.
+
+192
+00:08:35,640 --> 00:08:42,039
+Então, a semântica comportamental, ela
+
+193
+00:08:38,519 --> 00:08:44,200
+está estruturada sobre a fundação
+
+194
+00:08:42,039 --> 00:08:47,279
+estrutural. Essa essa fundação
+
+195
+00:08:44,200 --> 00:08:50,000
+estrutural ela estabelece um arcabolso,
+
+196
+00:08:47,279 --> 00:08:51,880
+ou seja, um framework básico que permite
+
+197
+00:08:50,000 --> 00:08:53,360
+a execução de comportamentos. Como eu
+
+198
+00:08:51,880 --> 00:08:56,120
+falei, eu preciso de elementos
+
+199
+00:08:53,360 --> 00:08:59,240
+estruturais para que eu possa ã
+
+200
+00:08:56,120 --> 00:09:02,200
+desenvolver ã representar o
+
+201
+00:08:59,240 --> 00:09:04,680
+comportamento eh dos meus modelos.
+
+202
+00:09:02,200 --> 00:09:07,160
+Então essa semântica comportamental, ela
+
+203
+00:09:04,680 --> 00:09:09,079
+enfoca também a comunicação que pode
+
+204
+00:09:07,160 --> 00:09:11,200
+eventualmente ocorrer entre objetos
+
+205
+00:09:09,079 --> 00:09:13,720
+estruturais com o seu devido
+
+206
+00:09:11,200 --> 00:09:13,720
+comportamento
+
+207
+00:09:15,120 --> 00:09:20,240
+associado. Ah, as unidades eh de
+
+208
+00:09:18,399 --> 00:09:23,240
+comportamento fundamental da semântica
+
+209
+00:09:20,240 --> 00:09:26,399
+comportamental são as ações que elas
+
+210
+00:09:23,240 --> 00:09:29,680
+definem comportamentos de granularidade
+
+211
+00:09:26,399 --> 00:09:33,560
+fina. Basicamente essas ações elas são
+
+212
+00:09:29,680 --> 00:09:35,800
+elas são representadas pelos nós de ação
+
+213
+00:09:33,560 --> 00:09:37,800
+do diagrama de atividades. Então os nós
+
+214
+00:09:35,800 --> 00:09:41,200
+de ação representam os elementos mais
+
+215
+00:09:37,800 --> 00:09:43,839
+básicos de um determinado comportamento,
+
+216
+00:09:41,200 --> 00:09:47,480
+representa um passo. Mas existem outras
+
+217
+00:09:43,839 --> 00:09:49,560
+construções de modelagem que ah podem
+
+218
+00:09:47,480 --> 00:09:52,360
+possuir aspectos tanto estruturais como
+
+219
+00:09:49,560 --> 00:09:56,959
+comportamentais, como por exemplo casos
+
+220
+00:09:52,360 --> 00:10:00,000
+de uso, implantações e fluxo de
+
+221
+00:09:56,959 --> 00:10:01,440
+formação. Ah, falando um pouquinho sobre
+
+222
+00:10:00,000 --> 00:10:04,120
+modelos.
+
+223
+00:10:01,440 --> 00:10:06,399
+Então, o modelo, como já foi falado em
+
+224
+00:10:04,120 --> 00:10:09,399
+outras aulas, ele captura uma visão de
+
+225
+00:10:06,399 --> 00:10:10,880
+um sistema físico. Essencialmente, ele é
+
+226
+00:10:09,399 --> 00:10:13,800
+uma abstração do
+
+227
+00:10:10,880 --> 00:10:16,120
+sistema com um determinado propósito que
+
+228
+00:10:13,800 --> 00:10:18,399
+pode ser de descrever aspectos
+
+229
+00:10:16,120 --> 00:10:21,480
+estruturais ou aspectos comportamentais
+
+230
+00:10:18,399 --> 00:10:24,839
+do software. E esse propósito estabelece
+
+231
+00:10:21,480 --> 00:10:27,519
+o que é útil incluir o modelo e o que é
+
+232
+00:10:24,839 --> 00:10:28,839
+irrelevante para o propósito do modelo.
+
+233
+00:10:27,519 --> 00:10:30,680
+Então, por exemplo, modelo de casos de
+
+234
+00:10:28,839 --> 00:10:33,120
+uso, eu vou essencialmente representar
+
+235
+00:10:30,680 --> 00:10:35,680
+atores e as funcionalidades que eles
+
+236
+00:10:33,120 --> 00:10:37,839
+podem ter acesso, ou seja, os casos de
+
+237
+00:10:35,680 --> 00:10:39,920
+uso. Em um modelo de classes, eu vou
+
+238
+00:10:37,839 --> 00:10:43,079
+representar as classes e como elas estão
+
+239
+00:10:39,920 --> 00:10:44,360
+associadas entre si e assim vai. Então,
+
+240
+00:10:43,079 --> 00:10:46,880
+o modelo, ele vai descrever
+
+241
+00:10:44,360 --> 00:10:49,160
+completamente os aspectos do sistema
+
+242
+00:10:46,880 --> 00:10:52,040
+físico que são relevantes ao propósito
+
+243
+00:10:49,160 --> 00:10:53,760
+do modelo no nível apropriado de
+
+244
+00:10:52,040 --> 00:10:56,760
+detalhe. Então, o modelo de caso de uso,
+
+245
+00:10:53,760 --> 00:10:59,360
+ele tem um nível de detalhe um pouco ã
+
+246
+00:10:56,760 --> 00:11:01,440
+menor, enquanto que outros diagramas
+
+247
+00:10:59,360 --> 00:11:04,160
+mais avançados podem ter um nível de
+
+248
+00:11:01,440 --> 00:11:07,160
+detalhamento bem mais
+
+249
+00:11:04,160 --> 00:11:09,120
+profundo. H, agora vamos falar sobre
+
+250
+00:11:07,160 --> 00:11:11,440
+metamodelos. Bom, nós falamos de
+
+251
+00:11:09,120 --> 00:11:14,279
+modelos. Então, modelo é uma abstração
+
+252
+00:11:11,440 --> 00:11:16,279
+do sistema, é uma visão de um
+
+253
+00:11:14,279 --> 00:11:18,200
+determinado aspecto do sistema, um
+
+254
+00:11:16,279 --> 00:11:20,480
+aspecto estrutural ou um aspecto
+
+255
+00:11:18,200 --> 00:11:23,440
+comportamental.
+
+256
+00:11:20,480 --> 00:11:26,480
+Agora, metamodelos são compostos por um
+
+257
+00:11:23,440 --> 00:11:28,120
+conjunto de metaclasses que e e cada uma
+
+258
+00:11:26,480 --> 00:11:31,160
+dessas metaclasses representa um
+
+259
+00:11:28,120 --> 00:11:33,880
+conceito cujas instâncias poderão
+
+260
+00:11:31,160 --> 00:11:36,079
+representar elementos de um modelo.
+
+261
+00:11:33,880 --> 00:11:38,440
+Então, em essência, um metamodelo
+
+262
+00:11:36,079 --> 00:11:41,959
+estabelece uma linguagem para expressar
+
+263
+00:11:38,440 --> 00:11:44,839
+modelos. Então, a linguagem UML é um
+
+264
+00:11:41,959 --> 00:11:47,000
+conjunto de metamodelos. Ela é
+
+265
+00:11:44,839 --> 00:11:49,519
+representada por, na verdade, um
+
+266
+00:11:47,000 --> 00:11:53,399
+metamodelo bastante grande que é
+
+267
+00:11:49,519 --> 00:11:55,440
+subdividido eh em metamodelos menores.
+
+268
+00:11:53,399 --> 00:11:57,240
+Então, o papel do metamodelo, ele é
+
+269
+00:11:55,440 --> 00:11:59,399
+definir a semântica para modelar os
+
+270
+00:11:57,240 --> 00:12:02,240
+elementos dentro de uma dentro de um
+
+271
+00:11:59,399 --> 00:12:06,360
+modelo que está sendo instanciado.
+
+272
+00:12:02,240 --> 00:12:07,800
+Ah, e assim, o modelo nada mais é que
+
+273
+00:12:06,360 --> 00:12:10,120
+uma instância de um
+
+274
+00:12:07,800 --> 00:12:12,160
+metamodelo. E aí nós temos as
+
+275
+00:12:10,120 --> 00:12:15,639
+metaclasses. Então, como eu falei, uma
+
+276
+00:12:12,160 --> 00:12:16,920
+metaclasse, ela é uma espécie de classe
+
+277
+00:12:15,639 --> 00:12:19,800
+em um
+
+278
+00:12:16,920 --> 00:12:21,720
+metamodelo que representa conceitos.
+
+279
+00:12:19,800 --> 00:12:24,800
+Esses conceitos serão instâncias de
+
+280
+00:12:21,720 --> 00:12:26,320
+elementos concretos da OML. Então, esses
+
+281
+00:12:24,800 --> 00:12:28,600
+eh essas instâncias, elementos
+
+282
+00:12:26,320 --> 00:12:30,519
+concretos, podem ser classes, podem ser
+
+283
+00:12:28,600 --> 00:12:33,360
+casos de uso, podem ser associações,
+
+284
+00:12:30,519 --> 00:12:35,680
+podem ser atores, podem ser lifelines,
+
+285
+00:12:33,360 --> 00:12:39,160
+podem ser componentes, podem ser
+
+286
+00:12:35,680 --> 00:12:42,199
+pacotes, podem ser nós de ação, podem
+
+287
+00:12:39,160 --> 00:12:44,600
+ser atividades, podem ser nodos num
+
+288
+00:12:42,199 --> 00:12:46,959
+nodos num diagrama de implantação.
+
+289
+00:12:44,600 --> 00:12:50,639
+Então, basicamente, qualquer elemento
+
+290
+00:12:46,959 --> 00:12:53,279
+modelado no modelo ML, ele é uma
+
+291
+00:12:50,639 --> 00:12:55,600
+instância de uma metacasse. Existe uma
+
+292
+00:12:53,279 --> 00:12:58,399
+metaclasse que representa o conceito que
+
+293
+00:12:55,600 --> 00:13:00,680
+aquele elemento está representando,
+
+294
+00:12:58,399 --> 00:13:02,560
+modelo. Então, as metaclasses elas são
+
+295
+00:13:00,680 --> 00:13:05,760
+usadas para construir metamodelos. O
+
+296
+00:13:02,560 --> 00:13:07,880
+metamodelo UML, ele é composto de um
+
+297
+00:13:05,760 --> 00:13:10,560
+grande número de metaclasses. Cada
+
+298
+00:13:07,880 --> 00:13:12,240
+metaclasse representa um conceito. A
+
+299
+00:13:10,560 --> 00:13:15,560
+instância de uma
+
+300
+00:13:12,240 --> 00:13:18,000
+metaclasse é um elemento em um modelo
+
+301
+00:13:15,560 --> 00:13:21,760
+ML que, como eu falei, pode apresentar
+
+302
+00:13:18,000 --> 00:13:26,320
+classes, associações, componentes, eh no
+
+303
+00:13:21,760 --> 00:13:29,720
+de ação, ah, estados, associações,
+
+304
+00:13:26,320 --> 00:13:34,199
+atores, casos de uso
+
+305
+00:13:29,720 --> 00:13:37,160
+e pacotes e outros e qualquer outro
+
+306
+00:13:34,199 --> 00:13:39,560
+elemento ML. Então, basicamente, como eu
+
+307
+00:13:37,160 --> 00:13:43,839
+já falei,
+
+308
+00:13:39,560 --> 00:13:46,760
+a existem camadas de modelagem. Eu tenho
+
+309
+00:13:43,839 --> 00:13:47,920
+a camada de metamodelagem, onde eu
+
+310
+00:13:46,760 --> 00:13:50,360
+defino os
+
+311
+00:13:47,920 --> 00:13:52,759
+metamodelos compostos por um conjunto de
+
+312
+00:13:50,360 --> 00:13:56,480
+metaclasses. Depois, nós temos a camada
+
+313
+00:13:52,759 --> 00:13:58,759
+de modelo, onde eu vou representar
+
+314
+00:13:56,480 --> 00:14:01,199
+instâncias de metaclasses que vão
+
+315
+00:13:58,759 --> 00:14:03,040
+representar os elementos do modelo,
+
+316
+00:14:01,199 --> 00:14:05,279
+como, por exemplo, classes, objetos,
+
+317
+00:14:03,040 --> 00:14:08,160
+atores, casos de uso, etc.
+
+318
+00:14:05,279 --> 00:14:12,639
+E eu tenho a camada de
+
+319
+00:14:08,160 --> 00:14:15,240
+objetos, que serão instâncias eh
+
+320
+00:14:12,639 --> 00:14:17,519
+implementadas, talvez em uma linguagem a
+
+321
+00:14:15,240 --> 00:14:20,160
+partir dos conceitos representados em um
+
+322
+00:14:17,519 --> 00:14:22,279
+modelo. Então eu posso eh no momento que
+
+323
+00:14:20,160 --> 00:14:24,600
+eu desenvolvo, que eu desenvolvo uma
+
+324
+00:14:22,279 --> 00:14:26,360
+classe numa linguagem de programação,
+
+325
+00:14:24,600 --> 00:14:30,560
+aquela classe vai ser uma instância da
+
+326
+00:14:26,360 --> 00:14:33,000
+classe representada no modelo ML.
+
+327
+00:14:30,560 --> 00:14:36,320
+Hã, bom, vamos falar então um pouquinho
+
+328
+00:14:33,000 --> 00:14:38,560
+sobre a estrutura comum da UML 2.5.
+
+329
+00:14:36,320 --> 00:14:41,360
+Então, a estrutura comum da UML, ela
+
+330
+00:14:38,560 --> 00:14:43,160
+estabelece conceitos de modelagem básica
+
+331
+00:14:41,360 --> 00:14:46,440
+a partir da qual toda a modelagem
+
+332
+00:14:43,160 --> 00:14:48,000
+estrutural do ML é baseada. Então,
+
+333
+00:14:46,440 --> 00:14:50,199
+muitas dessas metaclasses, elas são
+
+334
+00:14:48,000 --> 00:14:53,360
+abstratas. Na verdade, elas são
+
+335
+00:14:50,199 --> 00:14:55,079
+utilizadas para especializar metaclasses
+
+336
+00:14:53,360 --> 00:14:59,240
+mais
+
+337
+00:14:55,079 --> 00:15:00,240
+detalhadas, eh, mais detalhadas e mais e
+
+338
+00:14:59,240 --> 00:15:02,440
+e
+
+339
+00:15:00,240 --> 00:15:08,440
+concretas. Bom, vamos falar um pouquinho
+
+340
+00:15:02,440 --> 00:15:10,320
+sobre a raiz ou root da UMR 2.5. Então,
+
+341
+00:15:08,440 --> 00:15:14,399
+ã,
+
+342
+00:15:10,320 --> 00:15:18,680
+basicamente os conceitos mais básicos da
+
+343
+00:15:14,399 --> 00:15:20,720
+OML são element e relationship. Elemento
+
+344
+00:15:18,680 --> 00:15:23,199
+significa elemento, relationship
+
+345
+00:15:20,720 --> 00:15:25,959
+significa relacionamento. Então, esses
+
+346
+00:15:23,199 --> 00:15:28,480
+dois conceitos, eles fornecem a base
+
+347
+00:15:25,959 --> 00:15:30,199
+para que eu possa especializar todos os
+
+348
+00:15:28,480 --> 00:15:31,959
+outros conceitos de modelagem da
+
+349
+00:15:30,199 --> 00:15:35,399
+linguagem
+
+350
+00:15:31,959 --> 00:15:37,440
+UMR. Então, aqui nós temos o metamodelo
+
+351
+00:15:35,399 --> 00:15:40,000
+referente à raiz da estrutura comum da
+
+352
+00:15:37,440 --> 00:15:43,600
+OML. Então ele é composto de quatro
+
+353
+00:15:40,000 --> 00:15:45,759
+metaclasses, a metaclasse element, a
+
+354
+00:15:43,600 --> 00:15:47,440
+metaclasse relationship, que é uma
+
+355
+00:15:45,759 --> 00:15:51,240
+especialização de elemento, como vocês
+
+356
+00:15:47,440 --> 00:15:53,560
+podem ver, por essa por esse símbolo de
+
+357
+00:15:51,240 --> 00:15:55,079
+especialização, a metacass direct
+
+358
+00:15:53,560 --> 00:15:59,279
+relationship, que é uma especialização
+
+359
+00:15:55,079 --> 00:16:01,680
+de relationship, e a metaclasse comment.
+
+360
+00:15:59,279 --> 00:16:03,720
+Ah, vocês podem notar então que element
+
+361
+00:16:01,680 --> 00:16:06,440
+se relaciona com todas as outras
+
+362
+00:16:03,720 --> 00:16:09,399
+metaclasses, apesar de relationship
+
+363
+00:16:06,440 --> 00:16:11,959
+director relationship serem
+
+364
+00:16:09,399 --> 00:16:13,360
+especializações de elementas metaclasses
+
+365
+00:16:11,959 --> 00:16:14,920
+se relacionam com a própria elemento
+
+366
+00:16:13,360 --> 00:16:17,800
+também.
+
+367
+00:16:14,920 --> 00:16:19,560
+Ahã. Então o elemento ele representa
+
+368
+00:16:17,800 --> 00:16:21,800
+qualquer elemento
+
+369
+00:16:19,560 --> 00:16:24,720
+ML, na
+
+370
+00:16:21,800 --> 00:16:26,680
+verdade representa elementos e as suas
+
+371
+00:16:24,720 --> 00:16:29,079
+especializações irão representar
+
+372
+00:16:26,680 --> 00:16:30,759
+determinados elementos da OML. O
+
+373
+00:16:29,079 --> 00:16:33,480
+relationship representa os
+
+374
+00:16:30,759 --> 00:16:37,240
+relacionamentos que podem ser
+
+375
+00:16:33,480 --> 00:16:39,880
+podem ocorrer, podem eh pode ocorrer
+
+376
+00:16:37,240 --> 00:16:42,319
+sobre os elementos de um modelo, como
+
+377
+00:16:39,880 --> 00:16:43,839
+por exemplo associações. E o directed
+
+378
+00:16:42,319 --> 00:16:46,680
+relationship representa um
+
+379
+00:16:43,839 --> 00:16:48,839
+relacionamento direcionado. Ah, aqui
+
+380
+00:16:46,680 --> 00:16:51,800
+existe uma situação
+
+381
+00:16:48,839 --> 00:16:54,680
+de ah elemento forte, elemento fraco,
+
+382
+00:16:51,800 --> 00:16:57,720
+quando um elemento depende de outro, por
+
+383
+00:16:54,680 --> 00:17:00,160
+exemplo. E o comment, embora não seja
+
+384
+00:16:57,720 --> 00:17:03,920
+obrigatório, é uma metaclasse que
+
+385
+00:17:00,160 --> 00:17:06,240
+permite ah acrescentar informações,
+
+386
+00:17:03,920 --> 00:17:08,120
+explicar melhor um elemento. O próprio
+
+387
+00:17:06,240 --> 00:17:09,959
+comment também é uma especialização de
+
+388
+00:17:08,120 --> 00:17:13,240
+elemento, como a gente pode ver aqui por
+
+389
+00:17:09,959 --> 00:17:14,919
+esta associação de
+
+390
+00:17:13,240 --> 00:17:17,760
+especialização. Bom, vamos falar um
+
+391
+00:17:14,919 --> 00:17:22,240
+pouquinho mais sobre a metacassement.
+
+392
+00:17:17,760 --> 00:17:25,640
+Ah, então um element é um elemento, é um
+
+393
+00:17:22,240 --> 00:17:27,480
+constituinte de um modelo. Então,
+
+394
+00:17:25,640 --> 00:17:30,720
+basicamente todas as metaclasses
+
+395
+00:17:27,480 --> 00:17:33,000
+derivadas de elemento ou de ou derivadas
+
+396
+00:17:30,720 --> 00:17:35,960
+de metaclasse derivadas de elemento,
+
+397
+00:17:33,000 --> 00:17:39,039
+elas estabelecem a semântica para que eu
+
+398
+00:17:35,960 --> 00:17:41,160
+possa representar conceitos eh
+
+399
+00:17:39,039 --> 00:17:43,840
+necessários aos modelos do
+
+400
+00:17:41,160 --> 00:17:45,600
+ML. Ah, todo elemento, ele tem a
+
+401
+00:17:43,840 --> 00:17:47,960
+capacidade de possuir outros elementos.
+
+402
+00:17:45,600 --> 00:17:51,360
+Vocês podem notar isso por meio dessa
+
+403
+00:17:47,960 --> 00:17:54,600
+associação de composição que representa
+
+404
+00:17:51,360 --> 00:17:56,679
+uma uma associação onde existe um
+
+405
+00:17:54,600 --> 00:17:58,280
+elemento um elemento todo e vários
+
+406
+00:17:56,679 --> 00:18:00,280
+elementos parte que complementam a
+
+407
+00:17:58,280 --> 00:18:03,039
+informação do elemento todo. Então,
+
+408
+00:18:00,280 --> 00:18:05,640
+basicamente isso representa que um
+
+409
+00:18:03,039 --> 00:18:06,880
+elemento ele pode possuir outros
+
+410
+00:18:05,640 --> 00:18:09,880
+elementos se isso for julgado
+
+411
+00:18:06,880 --> 00:18:09,880
+necessário.
+
+412
+00:18:10,320 --> 00:18:18,320
+Ah, então, e ainda relacionado a isso,
+
+413
+00:18:15,640 --> 00:18:20,320
+que é uma característica da composição,
+
+414
+00:18:18,320 --> 00:18:22,360
+quando o elemento ele é removido de
+
+415
+00:18:20,320 --> 00:18:24,240
+modelo, todos os elementos que estão
+
+416
+00:18:22,360 --> 00:18:27,120
+possuídos por ele terão serão também
+
+417
+00:18:24,240 --> 00:18:28,919
+removidos. é o que exige o
+
+418
+00:18:27,120 --> 00:18:31,039
+relacionamento de composição aqui
+
+419
+00:18:28,919 --> 00:18:33,640
+representado por esse losângulo
+
+420
+00:18:31,039 --> 00:18:36,080
+preenchido. E a síntese abstrata para
+
+421
+00:18:33,640 --> 00:18:39,440
+cada tipo de elemento especifica quais
+
+422
+00:18:36,080 --> 00:18:42,039
+outros tipos de elementos ele poderá
+
+423
+00:18:39,440 --> 00:18:44,400
+possuir. Bom, falando um pouquinho sobre
+
+424
+00:18:42,039 --> 00:18:45,760
+a metaclasse comment, ela também é um
+
+425
+00:18:44,400 --> 00:18:48,679
+elemento, é uma especialização da
+
+426
+00:18:45,760 --> 00:18:51,480
+metaclasse element. Ela está relacionada
+
+427
+00:18:48,679 --> 00:18:54,120
+à metaclasse elementa, mas ela
+
+428
+00:18:51,480 --> 00:18:56,559
+basicamente ela permite que eu que eu
+
+429
+00:18:54,120 --> 00:18:58,320
+faça comentários explicativos sobre um
+
+430
+00:18:56,559 --> 00:19:01,240
+elemento
+
+431
+00:18:58,320 --> 00:19:04,000
+específico. Ah, eles não adicionam nada
+
+432
+00:19:01,240 --> 00:19:05,799
+à semântica, mas servem para apresentar
+
+433
+00:19:04,000 --> 00:19:09,640
+uma informação complementar que pode ser
+
+434
+00:19:05,799 --> 00:19:11,360
+útil a quem leia o modelo.
+
+435
+00:19:09,640 --> 00:19:13,600
+Depois nós temos a metaclasse
+
+436
+00:19:11,360 --> 00:19:16,520
+relationship, que é uma especialização
+
+437
+00:19:13,600 --> 00:19:19,919
+de elemento e também se relaciona com
+
+438
+00:19:16,520 --> 00:19:22,520
+essa metaclasse, tá? Um um
+
+439
+00:19:19,919 --> 00:19:24,120
+relacionamento pode estar relacionado a
+
+440
+00:19:22,520 --> 00:19:26,640
+no mínimo no máximo muitos elementos,
+
+441
+00:19:24,120 --> 00:19:28,919
+como demonstra a
+
+442
+00:19:26,640 --> 00:19:32,640
+associação.
+
+443
+00:19:28,919 --> 00:19:36,320
+Então, um relationship representa um
+
+444
+00:19:32,640 --> 00:19:38,520
+tipo de relacionamento entre elementos.
+
+445
+00:19:36,320 --> 00:19:40,640
+Ah, e os descendentes do relationship,
+
+446
+00:19:38,520 --> 00:19:42,039
+eles fornecem semântica que é que é
+
+447
+00:19:40,640 --> 00:19:43,520
+necessária ao conceito que eles
+
+448
+00:19:42,039 --> 00:19:47,320
+representam. Então, a partir de
+
+449
+00:19:43,520 --> 00:19:50,480
+relationship, eu posso, por exemplo, eh
+
+450
+00:19:47,320 --> 00:19:53,360
+criar a as associações entre classes,
+
+451
+00:19:50,480 --> 00:19:56,159
+por exemplo, que é um tipo de
+
+452
+00:19:53,360 --> 00:19:58,080
+relacionamento. E nós temos o directed
+
+453
+00:19:56,159 --> 00:20:00,840
+relationship, que é uma especialização
+
+454
+00:19:58,080 --> 00:20:02,720
+de relationship, e ele representa um
+
+455
+00:20:00,840 --> 00:20:04,360
+relacionamento entre uma coleção de
+
+456
+00:20:02,720 --> 00:20:07,600
+elementos de modelo fonte e uma coleção
+
+457
+00:20:04,360 --> 00:20:09,720
+de elementos de um modelo destino. E o
+
+458
+00:20:07,600 --> 00:20:11,960
+directory relationship, ele é
+
+459
+00:20:09,720 --> 00:20:14,320
+direcionado a partir dos elementos fonte
+
+460
+00:20:11,960 --> 00:20:16,600
+para os elementos de destino. Um exemplo
+
+461
+00:20:14,320 --> 00:20:19,280
+de directed relationship pode ser o
+
+462
+00:20:16,600 --> 00:20:22,159
+relacionamento de dependência, onde o
+
+463
+00:20:19,280 --> 00:20:24,600
+elemento pode, um ou mais elementos pode
+
+464
+00:20:22,159 --> 00:20:27,280
+depender de
+
+465
+00:20:24,600 --> 00:20:30,480
+outro. Bom, falar um pouquinho sobre
+
+466
+00:20:27,280 --> 00:20:32,880
+namespaces. Então, o namespace também é
+
+467
+00:20:30,480 --> 00:20:34,720
+um tipo de elemento, é especializado a
+
+468
+00:20:32,880 --> 00:20:37,159
+partir de elemento e ele contém um
+
+469
+00:20:34,720 --> 00:20:40,000
+conjunto de elementos nomeados.
+
+470
+00:20:37,159 --> 00:20:41,640
+elementos que possuem um nome, ou seja,
+
+471
+00:20:40,000 --> 00:20:46,080
+que eles podem ser identificados pelo
+
+472
+00:20:41,640 --> 00:20:50,440
+nome. Então, eh, um exemplo de espaço de
+
+473
+00:20:46,080 --> 00:20:55,280
+nomes é o são os packages, que eles
+
+474
+00:20:50,440 --> 00:20:58,600
+contêm um conjunto de outros elementos,
+
+475
+00:20:55,280 --> 00:21:01,840
+ã, que também são nomeados. Então é uma
+
+476
+00:20:58,600 --> 00:21:04,120
+é uma forma de organizar o modelo. Eles
+
+477
+00:21:01,840 --> 00:21:07,080
+são utilizados principalmente, mas não
+
+478
+00:21:04,120 --> 00:21:09,960
+somente para representar arquiteturas de
+
+479
+00:21:07,080 --> 00:21:12,279
+software. E existem outros espaços de
+
+480
+00:21:09,960 --> 00:21:14,520
+nome, como por exemplo,
+
+481
+00:21:12,279 --> 00:21:17,360
+classificadores que contêm features
+
+482
+00:21:14,520 --> 00:21:20,120
+nomeadas. Features são basicamente
+
+483
+00:21:17,360 --> 00:21:23,159
+atributos. E tem os behavioral elements
+
+484
+00:21:20,120 --> 00:21:25,840
+que contêm parâmetros nomeados. Então,
+
+485
+00:21:23,159 --> 00:21:27,840
+por exemplo, um método, ele vai conter
+
+486
+00:21:25,840 --> 00:21:29,640
+uma série de parâmetros que vão
+
+487
+00:21:27,840 --> 00:21:31,039
+representar os dados que aquele método
+
+488
+00:21:29,640 --> 00:21:32,559
+precisa
+
+489
+00:21:31,039 --> 00:21:35,799
+receber.
+
+490
+00:21:32,559 --> 00:21:39,240
+Ahã. Aqui nós temos o metamodelo
+
+491
+00:21:35,799 --> 00:21:41,360
+namespace. Então, na verdade, isso aqui
+
+492
+00:21:39,240 --> 00:21:42,720
+tudo faz parte de um metamodelo só, mas
+
+493
+00:21:41,360 --> 00:21:44,279
+nós estamos apresentando os
+
+494
+00:21:42,720 --> 00:21:47,200
+submetamodelos, alguns dos
+
+495
+00:21:44,279 --> 00:21:49,480
+submetamodelos da UNIL. Então, no
+
+496
+00:21:47,200 --> 00:21:52,240
+metamodelo names, nós temos a metaclasse
+
+497
+00:21:49,480 --> 00:21:53,760
+namespace, que é derivada da metaclasse
+
+498
+00:21:52,240 --> 00:21:56,600
+named element, que por sua vez é
+
+499
+00:21:53,760 --> 00:22:00,000
+derivada da metacasse element.
+
+500
+00:21:56,600 --> 00:22:03,000
+E o namespace ele se relaciona com a
+
+501
+00:22:00,000 --> 00:22:05,799
+metaclasse packageable element, com a
+
+502
+00:22:03,000 --> 00:22:07,039
+metaclasse element, com a metaclasse
+
+503
+00:22:05,799 --> 00:22:09,080
+package
+
+504
+00:22:07,039 --> 00:22:10,919
+importaclasse constraint, ou seja,
+
+505
+00:22:09,080 --> 00:22:13,679
+restrições.
+
+506
+00:22:10,919 --> 00:22:16,400
+Element import, packet import são
+
+507
+00:22:13,679 --> 00:22:18,360
+especializações de directed
+
+508
+00:22:16,400 --> 00:22:20,080
+relationship, relacionamento
+
+509
+00:22:18,360 --> 00:22:24,360
+direcionado,
+
+510
+00:22:20,080 --> 00:22:26,360
+ã, que já foi explicado agora a pouco,
+
+511
+00:22:24,360 --> 00:22:28,840
+enquanto que o package de element, além
+
+512
+00:22:26,360 --> 00:22:32,320
+de ser também um elemento nomeado, ele
+
+513
+00:22:28,840 --> 00:22:35,919
+também uma especialização de paramet
+
+514
+00:22:32,320 --> 00:22:37,760
+parameter element, o elemento
+
+515
+00:22:35,919 --> 00:22:39,240
+parametrizado. Bom, vamos falar um
+
+516
+00:22:37,760 --> 00:22:42,320
+pouquinho sobre cada uma dessas
+
+517
+00:22:39,240 --> 00:22:45,960
+metaclasses. Notem que um namespace, um
+
+518
+00:22:42,320 --> 00:22:47,919
+espaço de nomes, ele pode conter, ele
+
+519
+00:22:45,960 --> 00:22:51,960
+pode estar
+
+520
+00:22:47,919 --> 00:22:54,200
+relacionado a muitos elementos nomeados.
+
+521
+00:22:51,960 --> 00:22:57,000
+Então, esses elementos nomeados nessa
+
+522
+00:22:54,200 --> 00:22:59,000
+associação, eles desempenham o papel de
+
+523
+00:22:57,000 --> 00:23:02,400
+elemento nomeado, elemento possuído. Ou
+
+524
+00:22:59,000 --> 00:23:06,840
+seja, um name space, ele pode conter
+
+525
+00:23:02,400 --> 00:23:10,440
+vários ah elementos nomeados.
+
+526
+00:23:06,840 --> 00:23:13,960
+Ah, além disso, um name space, ele pode
+
+527
+00:23:10,440 --> 00:23:16,760
+eh estar relacionado a elementos
+
+528
+00:23:13,960 --> 00:23:19,640
+impacotáveis, seria assim o packagable
+
+529
+00:23:16,760 --> 00:23:21,200
+element. Bom, vamos falar um pouquinho
+
+530
+00:23:19,640 --> 00:23:23,039
+mais sobre essas
+
+531
+00:23:21,200 --> 00:23:26,679
+metaclasses. Então, a metaclasse
+
+532
+00:23:23,039 --> 00:23:29,360
+namespace, ela é um contêiner para name
+
+533
+00:23:26,679 --> 00:23:31,760
+elementos. que ela contém uma série de
+
+534
+00:23:29,360 --> 00:23:33,840
+elementos nomeados e esses elementos
+
+535
+00:23:31,760 --> 00:23:38,480
+nomeados são chamados os seus membros
+
+536
+00:23:33,840 --> 00:23:40,159
+possuídos ou members. Um namespace ele
+
+537
+00:23:38,480 --> 00:23:42,440
+eventualmente ele pode importar
+
+538
+00:23:40,159 --> 00:23:44,480
+elementos nomeados de outros
+
+539
+00:23:42,440 --> 00:23:46,760
+namespaces através de, por exemplo, a
+
+540
+00:23:44,480 --> 00:23:50,039
+importação de um pacote, por
+
+541
+00:23:46,760 --> 00:23:53,200
+exemplo. Uma forma também de representar
+
+542
+00:23:50,039 --> 00:23:55,600
+os elementos de um namespace é por meio
+
+543
+00:23:53,200 --> 00:23:58,120
+de nomes qualificados. Então, por
+
+544
+00:23:55,600 --> 00:24:01,520
+exemplo, se houver um name space que é
+
+545
+00:23:58,120 --> 00:24:04,880
+denominado n e um name element que é
+
+546
+00:24:01,520 --> 00:24:07,080
+denominado x e que seja membro do
+
+547
+00:24:04,880 --> 00:24:11,200
+namespace, faça parte daquele espaço de
+
+548
+00:24:07,080 --> 00:24:13,880
+nomes do membro do space do namespace N,
+
+549
+00:24:11,200 --> 00:24:17,799
+então eu posso representar
+
+550
+00:24:13,880 --> 00:24:20,159
+eh eu posso me referir a esse membro do
+
+551
+00:24:17,799 --> 00:24:24,559
+espaço de nomes através do nome
+
+552
+00:24:20,159 --> 00:24:27,360
+qualificado na forma de n pon dois
+
+553
+00:24:24,559 --> 00:24:32,320
+pontos, dois pontos X. Então isso lê que
+
+554
+00:24:27,360 --> 00:24:35,799
+X pertence a N. Então o elemento nomeado
+
+555
+00:24:32,320 --> 00:24:38,120
+X está contido ou pertence ao espaço de
+
+556
+00:24:35,799 --> 00:24:42,440
+nomes
+
+557
+00:24:38,120 --> 00:24:44,039
+N. Ah, então aqui nós temos a metaclasse
+
+558
+00:24:42,440 --> 00:24:49,240
+namespace.
+
+559
+00:24:44,039 --> 00:24:49,240
+Ela é uma especialização de named
+
+560
+00:24:50,679 --> 00:24:55,679
+elementacse. E como eu falei, um nome,
+
+561
+00:24:53,120 --> 00:24:58,720
+um espaço de nomes, ele pode conter
+
+562
+00:24:55,679 --> 00:25:00,679
+muitos eh elementos nomeados como como é
+
+563
+00:24:58,720 --> 00:25:04,000
+representada como é representado por
+
+564
+00:25:00,679 --> 00:25:06,159
+essa associação de composição. Então,
+
+565
+00:25:04,000 --> 00:25:11,159
+vários elementos nomeados podem fazer
+
+566
+00:25:06,159 --> 00:25:11,159
+parte de um espaço de nomes.
+
+567
+00:25:12,880 --> 00:25:18,399
+falando um pouco sobre a metacass named
+
+568
+00:25:15,120 --> 00:25:22,080
+element. Então, um named é um elemento,
+
+569
+00:25:18,399 --> 00:25:25,039
+é uma especialização de elemento, ah, e
+
+570
+00:25:22,080 --> 00:25:27,120
+pode possuir um nome. Se é um name de
+
+571
+00:25:25,039 --> 00:25:29,320
+elemento, obviamente ele tem um nome.
+
+572
+00:25:27,120 --> 00:25:31,440
+Ah, e o nome pode ser utilizado para
+
+573
+00:25:29,320 --> 00:25:35,080
+identificar o elemento nomeado dentro de
+
+574
+00:25:31,440 --> 00:25:37,320
+um espaço de nomes em que o o nome desse
+
+575
+00:25:35,080 --> 00:25:40,080
+elemento em questão ele é acessível.
+
+576
+00:25:37,320 --> 00:25:41,760
+Então, novamente aqui nós vemos que um
+
+577
+00:25:40,080 --> 00:25:43,799
+namespace é uma especialização de name
+
+578
+00:25:41,760 --> 00:25:46,200
+de element. O próprio name space é um
+
+579
+00:25:43,799 --> 00:25:48,360
+elemento nomeado e ele pode conter
+
+580
+00:25:46,200 --> 00:25:50,679
+diversos elementos
+
+581
+00:25:48,360 --> 00:25:52,840
+nomeados. E nós temos a metaclasse
+
+582
+00:25:50,679 --> 00:25:55,039
+packageable element, o elemento
+
+583
+00:25:52,840 --> 00:25:58,520
+impacotável.
+
+584
+00:25:55,039 --> 00:26:03,080
+Bom, ã, o pack de elemento também é um
+
+585
+00:25:58,520 --> 00:26:05,440
+elemento, é um é um elemento nomeado,
+
+586
+00:26:03,080 --> 00:26:08,600
+ã, e ele pode ser possuído diretamente
+
+587
+00:26:05,440 --> 00:26:10,000
+por um pacote, um package. Por isso que
+
+588
+00:26:08,600 --> 00:26:11,600
+ele é chamado de de elemento
+
+589
+00:26:10,000 --> 00:26:13,799
+impacotável, um elemento que pode estar
+
+590
+00:26:11,600 --> 00:26:16,520
+contido em um pacote. E o pacote por si
+
+591
+00:26:13,799 --> 00:26:18,240
+só também é um espaço de nomes, mas
+
+592
+00:26:16,520 --> 00:26:20,240
+basicamente um package elemento, é um
+
+593
+00:26:18,240 --> 00:26:22,520
+elemento que pode estar contido em um
+
+594
+00:26:20,240 --> 00:26:25,559
+pacote, um
+
+595
+00:26:22,520 --> 00:26:29,080
+package. E nós temos a metaclasse
+
+596
+00:26:25,559 --> 00:26:32,200
+element, que ela é uma especialização de
+
+597
+00:26:29,080 --> 00:26:34,880
+um relacionamento direcionado, directed
+
+598
+00:26:32,200 --> 00:26:38,480
+relationship. Então,
+
+599
+00:26:34,880 --> 00:26:38,480
+eh, o elemento
+
+600
+00:26:39,559 --> 00:26:43,799
+importamento, é um relacionamento
+
+601
+00:26:41,720 --> 00:26:49,200
+direcionado que existe entre um
+
+602
+00:26:43,799 --> 00:26:51,000
+namespace que importa e um elemento ã
+
+603
+00:26:49,200 --> 00:26:54,520
+empacotável.
+
+604
+00:26:51,000 --> 00:26:57,520
+H, então, por meio do elemento
+
+605
+00:26:54,520 --> 00:27:00,120
+import, ele permite adicionar o nome do
+
+606
+00:26:57,520 --> 00:27:03,279
+elemento empacotado ao namespace
+
+607
+00:27:00,120 --> 00:27:05,799
+importador, mas ele atua em conjunto com
+
+608
+00:27:03,279 --> 00:27:08,240
+outra metaclasse, que é a metaclasse
+
+609
+00:27:05,799 --> 00:27:11,080
+package import, que também é um
+
+610
+00:27:08,240 --> 00:27:13,760
+relacionamento direcionado
+
+611
+00:27:11,080 --> 00:27:16,440
+ã entre o elemento, entre o mspace
+
+612
+00:27:13,760 --> 00:27:18,559
+importador e um package. Notem que um
+
+613
+00:27:16,440 --> 00:27:21,480
+package import está relacionado à
+
+614
+00:27:18,559 --> 00:27:24,720
+metaclasse package. Ah, então o
+
+615
+00:27:21,480 --> 00:27:28,279
+namespace importador ele faz com que ah
+
+616
+00:27:24,720 --> 00:27:30,159
+os membros do pacote sejam adicionados a
+
+617
+00:27:28,279 --> 00:27:34,480
+um espaço de
+
+618
+00:27:30,159 --> 00:27:36,120
+nomes. Bom, ah, e aqui nós temos as
+
+619
+00:27:34,480 --> 00:27:38,600
+metaclasses são utilizadas para
+
+620
+00:27:36,120 --> 00:27:42,399
+modelagem de classes. É a partir dessas
+
+621
+00:27:38,600 --> 00:27:46,360
+metaclasses que eu consigo criar
+
+622
+00:27:42,399 --> 00:27:49,960
+modelos de classes. Então eu tenho aqui
+
+623
+00:27:46,360 --> 00:27:53,159
+a metaclasse classe, a metaclasse class.
+
+624
+00:27:49,960 --> 00:27:55,600
+Bom, a metaclasse class, ela é uma é uma
+
+625
+00:27:53,159 --> 00:27:58,480
+metaclasse especializada a partir de
+
+626
+00:27:55,600 --> 00:28:00,720
+encapsulated classifier e behavor
+
+627
+00:27:58,480 --> 00:28:02,960
+behaviorized classifier, classificador
+
+628
+00:28:00,720 --> 00:28:06,799
+comportamentado e classificador
+
+629
+00:28:02,960 --> 00:28:08,720
+encapsulado. Então, ã, e o o
+
+630
+00:28:06,799 --> 00:28:10,679
+classificador encapsulado, ele é uma
+
+631
+00:28:08,720 --> 00:28:12,840
+especialização do classificador
+
+632
+00:28:10,679 --> 00:28:14,200
+estruturado. e o o classificador
+
+633
+00:28:12,840 --> 00:28:16,480
+estruturado e o classificador
+
+634
+00:28:14,200 --> 00:28:18,679
+comportamentados, o structure ad
+
+635
+00:28:16,480 --> 00:28:20,320
+classifier, behavior ad classifier, são
+
+636
+00:28:18,679 --> 00:28:23,200
+especial são especializações da
+
+637
+00:28:20,320 --> 00:28:26,919
+metaclasse classifier, tá? que é o
+
+638
+00:28:23,200 --> 00:28:29,799
+classificador mais genérico ã do
+
+639
+00:28:26,919 --> 00:28:32,519
+metamodelo. Na verdade, eu não consigo
+
+640
+00:28:29,799 --> 00:28:35,600
+criar instâncias do classificador. Eu só
+
+641
+00:28:32,519 --> 00:28:37,000
+consigo criar instâncias das metaclasses
+
+642
+00:28:35,600 --> 00:28:39,919
+derivadas a partir
+
+643
+00:28:37,000 --> 00:28:42,840
+dele, mas ele é essencial para que eu
+
+644
+00:28:39,919 --> 00:28:44,960
+possa criar classes. Então vocês podem
+
+645
+00:28:42,840 --> 00:28:47,799
+notar que a classe que o que a
+
+646
+00:28:44,960 --> 00:28:50,000
+metaclasse class ela se relaciona com a
+
+647
+00:28:47,799 --> 00:28:52,159
+metaclasse classifier, se relaciona com
+
+648
+00:28:50,000 --> 00:28:54,600
+a metaclasse property, que basicamente
+
+649
+00:28:52,159 --> 00:28:57,159
+representa os atributos da classe. A
+
+650
+00:28:54,600 --> 00:28:58,640
+metaclasse property é uma característica
+
+651
+00:28:57,159 --> 00:29:01,600
+estruturada, uma especialização da
+
+652
+00:28:58,640 --> 00:29:03,840
+metaclasse característica estruturada.
+
+653
+00:29:01,600 --> 00:29:05,760
+Ah, também a metaclasse class, ela se
+
+654
+00:29:03,840 --> 00:29:07,559
+relaciona com a metaclasse operation,
+
+655
+00:29:05,760 --> 00:29:12,039
+que basicamente representa os métodos
+
+656
+00:29:07,559 --> 00:29:14,440
+que a classe irá possuir. Notem que
+
+657
+00:29:12,039 --> 00:29:17,399
+eh isso os relacionamentos são todos
+
+658
+00:29:14,440 --> 00:29:18,840
+relacionamentos de composição. Então, a
+
+659
+00:29:17,399 --> 00:29:21,519
+classe ela pode conter várias
+
+660
+00:29:18,840 --> 00:29:23,679
+propriedades, várias operações. Uma
+
+661
+00:29:21,519 --> 00:29:28,039
+classe, ela também se relaciona com a
+
+662
+00:29:23,679 --> 00:29:31,159
+metaclasse reception, que representa a
+
+663
+00:29:28,039 --> 00:29:33,159
+os sinais que uma classe pode receber.
+
+664
+00:29:31,159 --> 00:29:35,519
+Isso foi ensinado em outros vídeos sobre
+
+665
+00:29:33,159 --> 00:29:37,399
+o diagrama de classes.
+
+666
+00:29:35,519 --> 00:29:39,640
+Operation e B reception são
+
+667
+00:29:37,399 --> 00:29:41,480
+especializações de feature
+
+668
+00:29:39,640 --> 00:29:43,880
+comportamentada, não, feature
+
+669
+00:29:41,480 --> 00:29:46,360
+comportamental da metaclasse behavioral
+
+670
+00:29:43,880 --> 00:29:49,360
+feature. E a metaclasse class, ela ainda
+
+671
+00:29:46,360 --> 00:29:50,799
+se relaciona com a metaclasse extension,
+
+672
+00:29:49,360 --> 00:29:53,080
+pode se relacionar com a metaclasse
+
+673
+00:29:50,799 --> 00:29:55,399
+extension. O que permite criar
+
+674
+00:29:53,080 --> 00:29:58,320
+estereótipos das classes. Estereótipos
+
+675
+00:29:55,399 --> 00:30:01,919
+já foram ensinados em vídeos sobre
+
+676
+00:29:58,320 --> 00:30:03,120
+classes nesse canal.
+
+677
+00:30:01,919 --> 00:30:05,320
+Então, v falar um pouquinho sobre a
+
+678
+00:30:03,120 --> 00:30:07,480
+metaclasse classifier ou a metaclasse
+
+679
+00:30:05,320 --> 00:30:10,480
+classificador. Ela é uma metaclasse
+
+680
+00:30:07,480 --> 00:30:13,039
+abstrata, ou seja, ela não tem objetos
+
+681
+00:30:10,480 --> 00:30:15,159
+próprios dela e ela representa uma
+
+682
+00:30:13,039 --> 00:30:17,000
+classificação de instâncias. Então, ela
+
+683
+00:30:15,159 --> 00:30:19,519
+descreve um conjunto de instâncias com
+
+684
+00:30:17,000 --> 00:30:22,480
+características em comum. Ela é um
+
+685
+00:30:19,519 --> 00:30:25,039
+espaço de nomes cujos membros podem
+
+686
+00:30:22,480 --> 00:30:28,240
+incluir essas características.
+
+687
+00:30:25,039 --> 00:30:30,840
+E um classificador é um tipo e pode ter
+
+688
+00:30:28,240 --> 00:30:33,200
+generalizações, aliás, ele tem várias.
+
+689
+00:30:30,840 --> 00:30:35,640
+Isso permite eh definir relacionamentos
+
+690
+00:30:33,200 --> 00:30:38,760
+de generalização para outros
+
+691
+00:30:35,640 --> 00:30:40,840
+classificadores. Bom, ah, então essa
+
+692
+00:30:38,760 --> 00:30:43,480
+essa metaclasse ela permite especificar
+
+693
+00:30:40,840 --> 00:30:45,720
+uma hierarquia de generalizações
+
+694
+00:30:43,480 --> 00:30:47,360
+ã por meio de referência aos seus
+
+695
+00:30:45,720 --> 00:30:50,440
+classificadores gerais. Então eu posso
+
+696
+00:30:47,360 --> 00:30:52,840
+ter vários elementos derivados a partir
+
+697
+00:30:50,440 --> 00:30:55,159
+da metaclasse classifier. Isso pode ser
+
+698
+00:30:52,840 --> 00:30:59,600
+visto nesta figura. Eu tenho aqui a
+
+699
+00:30:55,159 --> 00:31:01,480
+metaclasse classifier, que especializa a
+
+700
+00:30:59,600 --> 00:31:03,880
+metaclasse structured classifier, que é
+
+701
+00:31:01,480 --> 00:31:06,480
+especializada na metaclasse de capsulad
+
+702
+00:31:03,880 --> 00:31:08,639
+classifier, que é que é especializada na
+
+703
+00:31:06,480 --> 00:31:11,320
+metaclasse class. Então, posso ter
+
+704
+00:31:08,639 --> 00:31:14,720
+vários níveis de
+
+705
+00:31:11,320 --> 00:31:16,200
+especialização. Ah, bom, a metacasse
+
+706
+00:31:14,720 --> 00:31:18,000
+classifier, ela é um elemento
+
+707
+00:31:16,200 --> 00:31:20,679
+redefinível, mas ela só pode ser
+
+708
+00:31:18,000 --> 00:31:22,679
+utilizada em metamodelos. Ela não pode
+
+709
+00:31:20,679 --> 00:31:24,240
+ser utilizada em um modelo, somente suas
+
+710
+00:31:22,679 --> 00:31:26,279
+instâncias, na verdade, somente as
+
+711
+00:31:24,240 --> 00:31:28,120
+instâncias das metaclasses
+
+712
+00:31:26,279 --> 00:31:30,399
+especializadas a partir dela, uma vez
+
+713
+00:31:28,120 --> 00:31:31,559
+que ela é uma metaclasse abstrata.
+
+714
+00:31:30,399 --> 00:31:34,159
+Então, a partir da beta classe
+
+715
+00:31:31,559 --> 00:31:38,039
+classifier, eu posso
+
+716
+00:31:34,159 --> 00:31:41,240
+ã eu posso não, eu especializo a
+
+717
+00:31:38,039 --> 00:31:43,320
+metaclasse class. Os elementos, as
+
+718
+00:31:41,240 --> 00:31:45,240
+instâncias da metaclasse class podem
+
+719
+00:31:43,320 --> 00:31:48,240
+compor modelos, modelos de classe,
+
+720
+00:31:45,240 --> 00:31:48,240
+obviamente.
+
+721
+00:31:49,240 --> 00:31:52,880
+Ah, então um classificador é um
+
+722
+00:31:51,159 --> 00:31:55,799
+mecanismo que descreve características
+
+723
+00:31:52,880 --> 00:31:57,440
+comportamentais e estruturais, mas as
+
+724
+00:31:55,799 --> 00:31:59,120
+instâncias de um classificador não são
+
+725
+00:31:57,440 --> 00:32:02,840
+objetos como as instâncias de uma
+
+726
+00:31:59,120 --> 00:32:04,880
+classe, mas elementos m concretos que
+
+727
+00:32:02,840 --> 00:32:07,000
+incluem as próprias classes além de
+
+728
+00:32:04,880 --> 00:32:10,159
+outros
+
+729
+00:32:07,000 --> 00:32:11,960
+elementos. E nós temos a metaclasse
+
+730
+00:32:10,159 --> 00:32:14,360
+strictad classifier, que é uma
+
+731
+00:32:11,960 --> 00:32:16,960
+especialização de classifier.
+
+732
+00:32:14,360 --> 00:32:19,360
+também é uma metaclasse abstrata, ou
+
+733
+00:32:16,960 --> 00:32:22,480
+seja, eu não posso trabalhar com eh
+
+734
+00:32:19,360 --> 00:32:24,320
+instâncias dela, ela serve para criar
+
+735
+00:32:22,480 --> 00:32:26,399
+novas especializações.
+
+736
+00:32:24,320 --> 00:32:29,760
+Ã, classificadores estruturados, eles
+
+737
+00:32:26,399 --> 00:32:31,960
+podem possuir uma estrutura interna que
+
+738
+00:32:29,760 --> 00:32:34,799
+pode conter uma rede de papéis
+
+739
+00:32:31,960 --> 00:32:36,600
+conectados, que por si só podem eles
+
+740
+00:32:34,799 --> 00:32:37,880
+mesmos serem instâncias de de outros
+
+741
+00:32:36,600 --> 00:32:40,880
+classificadores
+
+742
+00:32:37,880 --> 00:32:43,039
+estruturados e uma estrutura externa que
+
+743
+00:32:40,880 --> 00:32:44,919
+vai consistir de uma ou mais portas.
+
+744
+00:32:43,039 --> 00:32:46,360
+Então, se você lembrarem sobre o vídeo
+
+745
+00:32:44,919 --> 00:32:48,080
+sobre o diagrama de componentes, vocês
+
+746
+00:32:46,360 --> 00:32:51,919
+vão lembrar que componentes eles podem
+
+747
+00:32:48,080 --> 00:32:54,279
+ter elementos internos. Então eles são
+
+748
+00:32:51,919 --> 00:32:56,240
+classificador, eles são instâncias, são
+
+749
+00:32:54,279 --> 00:32:58,639
+especializações de classificadores
+
+750
+00:32:56,240 --> 00:33:00,440
+estruturados. E esses elementos internos
+
+751
+00:32:58,639 --> 00:33:04,480
+de um componente se comunicam com os
+
+752
+00:33:00,440 --> 00:33:07,399
+elementos externos por meio de portas.
+
+753
+00:33:04,480 --> 00:33:10,039
+Ah, ainda falando, aliás, agora falando
+
+754
+00:33:07,399 --> 00:33:13,880
+sobre a a encapsulated classifier, o
+
+755
+00:33:10,039 --> 00:33:18,159
+classificador encapsulado, que permite o
+
+756
+00:33:13,880 --> 00:33:20,919
+encapsulamento de, ã, que permite, que
+
+757
+00:33:18,159 --> 00:33:22,960
+garante a característica encapsulamento
+
+758
+00:33:20,919 --> 00:33:24,720
+das classes, uma vez que uma classe ela
+
+759
+00:33:22,960 --> 00:33:27,360
+é uma especialização do encapsulated
+
+760
+00:33:24,720 --> 00:33:29,799
+classifier.
+
+761
+00:33:27,360 --> 00:33:31,880
+Então, ela permite que um classificador
+
+762
+00:33:29,799 --> 00:33:33,960
+encapsulado seja isolado do seu
+
+763
+00:33:31,880 --> 00:33:38,120
+ambiente, ou seja, não se sabe o que ele
+
+764
+00:33:33,960 --> 00:33:40,279
+faz interamente, ã, a não ser por meio
+
+765
+00:33:38,120 --> 00:33:44,919
+das suas portas que permitem a
+
+766
+00:33:40,279 --> 00:33:48,000
+comunicação com os elementos externos.
+
+767
+00:33:44,919 --> 00:33:49,159
+Ah, falando sobre Haver classifier, o
+
+768
+00:33:48,000 --> 00:33:52,360
+classificador
+
+769
+00:33:49,159 --> 00:33:55,360
+comportamentado, ele é um classificador
+
+770
+00:33:52,360 --> 00:33:59,120
+que cria especificações de comportamento
+
+771
+00:33:55,360 --> 00:34:02,480
+que são definidas no seu espaço de
+
+772
+00:33:59,120 --> 00:34:05,080
+nomes. E nós temos a estructural feature
+
+773
+00:34:02,480 --> 00:34:07,240
+ou a característica estrutural, que é
+
+774
+00:34:05,080 --> 00:34:09,440
+também uma metaclasse abstrata,
+
+775
+00:34:07,240 --> 00:34:10,639
+representa uma característica tipada de
+
+776
+00:34:09,440 --> 00:34:13,879
+um
+
+777
+00:34:10,639 --> 00:34:17,919
+classificador e e especifica a estrutura
+
+778
+00:34:13,879 --> 00:34:21,040
+de instância do classificador. Então,
+
+779
+00:34:17,919 --> 00:34:23,960
+por meio de uma estructural feature, eu
+
+780
+00:34:21,040 --> 00:34:26,480
+posso, por exemplo, ã, definir os
+
+781
+00:34:23,960 --> 00:34:29,320
+atributos de uma classe, seriam
+
+782
+00:34:26,480 --> 00:34:32,079
+especializações da structural
+
+783
+00:34:29,320 --> 00:34:34,359
+feature. E nós temos a behavioral
+
+784
+00:34:32,079 --> 00:34:36,800
+feature, que é uma característica de um
+
+785
+00:34:34,359 --> 00:34:39,240
+classificador que especifica um aspecto
+
+786
+00:34:36,800 --> 00:34:40,399
+do comportamento de suas instâncias.
+
+787
+00:34:39,240 --> 00:34:42,839
+Então, uma característica
+
+788
+00:34:40,399 --> 00:34:45,560
+comportamental, ou seja, uma behavoral
+
+789
+00:34:42,839 --> 00:34:48,639
+feature, é implementada por um
+
+790
+00:34:45,560 --> 00:34:50,119
+comportamento e ele especifica que um
+
+791
+00:34:48,639 --> 00:34:52,520
+classificador responderá a uma
+
+792
+00:34:50,119 --> 00:34:55,839
+requisição por meio da invocação de seu
+
+793
+00:34:52,520 --> 00:34:58,800
+método implementado. Então, um método
+
+794
+00:34:55,839 --> 00:35:00,960
+ele é uma
+
+795
+00:34:58,800 --> 00:35:02,960
+especialização, a metaclasse que
+
+796
+00:35:00,960 --> 00:35:06,920
+representa métodos é uma especialização
+
+797
+00:35:02,960 --> 00:35:08,560
+da metaclasse feature.
+
+798
+00:35:06,920 --> 00:35:10,520
+Ah, então agora falando sobre a
+
+799
+00:35:08,560 --> 00:35:13,240
+metaclasse property, ela é uma
+
+800
+00:35:10,520 --> 00:35:15,960
+especialização da estructural feature,
+
+801
+00:35:13,240 --> 00:35:20,640
+da característica estrutural. Ah, então
+
+802
+00:35:15,960 --> 00:35:23,800
+uma propriedade ela eh ela é relacionada
+
+803
+00:35:20,640 --> 00:35:27,119
+pelo elemento possuído. Oed
+
+804
+00:35:23,800 --> 00:35:30,119
+elementador ah, desde que ele não seja
+
+805
+00:35:27,119 --> 00:35:32,680
+uma associação e representa basicamente
+
+806
+00:35:30,119 --> 00:35:34,480
+um atributo. Então, uma property
+
+807
+00:35:32,680 --> 00:35:36,640
+representa os atributos de uma
+
+808
+00:35:34,480 --> 00:35:40,520
+classe e pode eventualmente também
+
+809
+00:35:36,640 --> 00:35:40,520
+representar um final de associação.
+
+810
+00:35:40,920 --> 00:35:44,440
+ela relaciona uma instância de um
+
+811
+00:35:42,119 --> 00:35:46,400
+classificador a um valor ou conjunto de
+
+812
+00:35:44,440 --> 00:35:51,079
+valores do tipo do
+
+813
+00:35:46,400 --> 00:35:51,079
+atributo. Então, se nós voltarmos na
+
+814
+00:35:51,319 --> 00:35:57,119
+figura, nós percebemos que uma
+
+815
+00:35:54,079 --> 00:36:00,520
+metaclasse ela pode possuir, aliás, uma
+
+816
+00:35:57,119 --> 00:36:02,720
+uma uma metaclasse class, ela pode
+
+817
+00:36:00,520 --> 00:36:05,160
+possuir diversas propriedades. Essas
+
+818
+00:36:02,720 --> 00:36:08,400
+propriedades representam os atributos de
+
+819
+00:36:05,160 --> 00:36:11,240
+uma classe quando for ah instanciada,
+
+820
+00:36:08,400 --> 00:36:13,400
+quando for inserida no modelo. Da mesma
+
+821
+00:36:11,240 --> 00:36:15,119
+forma, os operations representam os
+
+822
+00:36:13,400 --> 00:36:18,720
+métodos de uma classe quando for
+
+823
+00:36:15,119 --> 00:36:21,000
+inserida em um modelo ML.
+
+824
+00:36:18,720 --> 00:36:21,000
+Então,
+
+825
+00:36:23,520 --> 00:36:27,280
+continuando. Então, como eu falei, nós
+
+826
+00:36:25,640 --> 00:36:29,560
+temos também a Meta Classe Operation,
+
+827
+00:36:27,280 --> 00:36:32,160
+que é uma especialização de
+
+828
+00:36:29,560 --> 00:36:33,920
+behavore. Ela é, portanto, uma
+
+829
+00:36:32,160 --> 00:36:36,280
+característica comportamental de um
+
+830
+00:36:33,920 --> 00:36:39,040
+classificador. Ela especifica o nome, o
+
+831
+00:36:36,280 --> 00:36:40,960
+tipo, os parâmetros e, possivelmente, as
+
+832
+00:36:39,040 --> 00:36:44,160
+restrições que são necessárias para
+
+833
+00:36:40,960 --> 00:36:47,000
+invocar um comportamento eh associado a
+
+834
+00:36:44,160 --> 00:36:50,040
+uma classe.
+
+835
+00:36:47,000 --> 00:36:53,280
+Ah, nós temos a metacs reception, que
+
+836
+00:36:50,040 --> 00:36:56,240
+ela declara que um classificador pode
+
+837
+00:36:53,280 --> 00:36:57,720
+receber um sinal. Se vocês voltarem nos
+
+838
+00:36:56,240 --> 00:37:00,280
+vídeos sobre o diagrama de classe, vocês
+
+839
+00:36:57,720 --> 00:37:03,440
+vão ver que na quarta divisão de uma
+
+840
+00:37:00,280 --> 00:37:05,760
+classe eu posso representar as possíveis
+
+841
+00:37:03,440 --> 00:37:08,280
+recepções que uma classe pode possuir,
+
+842
+00:37:05,760 --> 00:37:09,960
+quais sinais ela pode receber. Então,
+
+843
+00:37:08,280 --> 00:37:11,720
+isso é representado pela metaclasse
+
+844
+00:37:09,960 --> 00:37:14,280
+Reception.
+
+845
+00:37:11,720 --> 00:37:17,040
+E nós temos a metacass extension, que
+
+846
+00:37:14,280 --> 00:37:21,680
+ela é utilizada
+
+847
+00:37:17,040 --> 00:37:26,040
+para permitir a a criação de um
+
+848
+00:37:21,680 --> 00:37:27,720
+estereótipo para ã classes. Estereótipos
+
+849
+00:37:26,040 --> 00:37:28,760
+foram foram ensinados em outros vídeos
+
+850
+00:37:27,720 --> 00:37:31,280
+sobre diagrama de classe, mas
+
+851
+00:37:28,760 --> 00:37:33,640
+basicamente eles permitem
+
+852
+00:37:31,280 --> 00:37:38,000
+acrescentar características a um
+
+853
+00:37:33,640 --> 00:37:40,640
+elemento que o que a que diferencie esse
+
+854
+00:37:38,000 --> 00:37:42,599
+elemento dos seus pares. Então, eu posso
+
+855
+00:37:40,640 --> 00:37:44,040
+criar, por exemplo, estereótipos para
+
+856
+00:37:42,599 --> 00:37:46,480
+uma
+
+857
+00:37:44,040 --> 00:37:49,280
+classe. Existem vários, como já que já
+
+858
+00:37:46,480 --> 00:37:51,640
+forem dados, já foram estudados, como o
+
+859
+00:37:49,280 --> 00:37:53,160
+estereótipo entity, o estereótipo
+
+860
+00:37:51,640 --> 00:37:55,040
+control, o estereótipo boundar, o
+
+861
+00:37:53,160 --> 00:37:57,040
+estereótipo enumeration, estereótipo
+
+862
+00:37:55,040 --> 00:37:59,720
+table e assim por
+
+863
+00:37:57,040 --> 00:38:01,640
+diante. Então, a metaclasse extension,
+
+864
+00:37:59,720 --> 00:38:03,800
+ela permite adicionar ou remover
+
+865
+00:38:01,640 --> 00:38:07,760
+estereótipos em uma
+
+866
+00:38:03,800 --> 00:38:10,319
+classe. E nós concluímos mais essa aula.
+
+867
+00:38:07,760 --> 00:38:13,560
+Então, nós apresentamos alguns dos
+
+868
+00:38:10,319 --> 00:38:16,599
+elementos mais básicos do metamodelo
+
+869
+00:38:13,560 --> 00:38:19,480
+ML. Descrevemos como é a estrutura
+
+870
+00:38:16,599 --> 00:38:21,520
+interna da linguagem UML. Claro que
+
+871
+00:38:19,480 --> 00:38:23,599
+existem muitas outras metaclasses que
+
+872
+00:38:21,520 --> 00:38:25,200
+não foram ensinadas aqui, porque não
+
+873
+00:38:23,599 --> 00:38:27,200
+haveria tempo hábil para
+
+874
+00:38:25,200 --> 00:38:30,920
+isso.
+
+875
+00:38:27,200 --> 00:38:34,040
+Ah, mas eu espero então que vocês tenham
+
+876
+00:38:30,920 --> 00:38:36,680
+gostado dessa aula. Se essa aula foi
+
+877
+00:38:34,040 --> 00:38:38,359
+considerada útil, eu peço que vocês
+
+878
+00:38:36,680 --> 00:38:39,560
+compartilhem esse conteúdo com quem
+
+879
+00:38:38,359 --> 00:38:42,000
+possa
+
+880
+00:38:39,560 --> 00:38:44,440
+interessar. Curtam esse vídeo e se ainda
+
+881
+00:38:42,000 --> 00:38:47,119
+não estiverem inscritos, se inscrevam no
+
+882
+00:38:44,440 --> 00:38:49,319
+meu canal. Eu agradeço a atenção de
+
+883
+00:38:47,119 --> 00:38:53,240
+todos e nós nos vemos nas próximas
+
+884
+00:38:49,319 --> 00:38:53,240
+aulas. Obrigado pela atenção.
+

@@ -1,0 +1,3180 @@
+1
+00:00:00,960 --> 00:00:04,920
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,840 --> 00:00:06,839
+de software com ênfase uml eu sou o
+
+3
+00:00:04,920 --> 00:00:08,519
+professor julan GS e eu já atuo na área
+
+4
+00:00:06,839 --> 00:00:10,040
+de modelagem de software H vários anos
+
+5
+00:00:08,519 --> 00:00:11,480
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,040 --> 00:00:12,799
+o assunto e eu já ministrei diversas
+
+7
+00:00:11,480 --> 00:00:14,280
+palestras cursos técnicos sobre
+
+8
+00:00:12,799 --> 00:00:17,080
+modelagem de software utilizando a
+
+9
+00:00:14,280 --> 00:00:19,240
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,080 --> 00:00:22,039
+continuidade ao tema sobre negociação de
+
+11
+00:00:19,240 --> 00:00:26,599
+requisitos dessa vez abordando o modelo
+
+12
+00:00:22,039 --> 00:00:31,519
+de negociação Easy Win Win Kia ou Easy
+
+13
+00:00:26,599 --> 00:00:34,320
+Wi Win Quality assurance ou seja Easy
+
+14
+00:00:31,519 --> 00:00:36,280
+Win Win integrado com técnicas de
+
+15
+00:00:34,320 --> 00:00:40,719
+garantia de
+
+16
+00:00:36,280 --> 00:00:40,719
+qualidade Então vamos iniciar a nossa
+
+17
+00:00:41,879 --> 00:00:46,360
+aula
+
+18
+00:00:43,920 --> 00:00:48,520
+então nessa aula nós vamos estudar mais
+
+19
+00:00:46,360 --> 00:00:50,480
+um modelo de negociação de requisitos
+
+20
+00:00:48,520 --> 00:00:54,520
+dessa vez nós vamos estudar a Easy
+
+21
+00:00:50,480 --> 00:00:57,480
+winwin quity assurance ou Easy Win Win
+
+22
+00:00:54,520 --> 00:01:00,600
+integrada com técnicas de garantia de
+
+23
+00:00:57,480 --> 00:01:03,359
+qualidade bom
+
+24
+00:01:00,600 --> 00:01:06,080
+então técnicas de garantia de qualidade
+
+25
+00:01:03,359 --> 00:01:10,840
+são técnicas de verificação e validação
+
+26
+00:01:06,080 --> 00:01:15,040
+que elas buscam encontrar e remover
+
+27
+00:01:10,840 --> 00:01:17,159
+defeitos em diversos artefatos do
+
+28
+00:01:15,040 --> 00:01:19,960
+produzidos durante o desenvolvimento do
+
+29
+00:01:17,159 --> 00:01:22,960
+software Lembrando que artefato é
+
+30
+00:01:19,960 --> 00:01:26,600
+qualquer resultado do processo de
+
+31
+00:01:22,960 --> 00:01:28,960
+desenvolvimento Ah então essas técnicas
+
+32
+00:01:26,600 --> 00:01:31,040
+de garantia de qualidade dentro da
+
+33
+00:01:28,960 --> 00:01:35,439
+engenharia de requisitos elas são
+
+34
+00:01:31,040 --> 00:01:37,680
+utilizadas para encontrar e remover
+
+35
+00:01:35,439 --> 00:01:40,759
+possíveis defeitos na especificação de
+
+36
+00:01:37,680 --> 00:01:43,920
+requisitos tais como declarações de
+
+37
+00:01:40,759 --> 00:01:47,759
+requisitos pouco Claras incompletas
+
+38
+00:01:43,920 --> 00:01:50,399
+obsoletas incorretas contendo erros
+
+39
+00:01:47,759 --> 00:01:53,719
+anomalias falhas entre outras
+
+40
+00:01:50,399 --> 00:01:56,560
+possibilidades e essa
+
+41
+00:01:53,719 --> 00:02:00,880
+remoção de desse tipo de defeito não é
+
+42
+00:01:56,560 --> 00:02:03,719
+suportado pela ah técnica eas Win
+
+43
+00:02:00,880 --> 00:02:06,840
+original pelo modelo de negociação Easy
+
+44
+00:02:03,719 --> 00:02:10,080
+winwin original então a Easy winwin
+
+45
+00:02:06,840 --> 00:02:13,319
+Quality assurance incorpora diversas
+
+46
+00:02:10,080 --> 00:02:16,879
+técnicas para garantir qualidade ou seja
+
+47
+00:02:13,319 --> 00:02:19,280
+diversas técnicas de inspeção eh da área
+
+48
+00:02:16,879 --> 00:02:22,120
+de verificação e validação várias delas
+
+49
+00:02:19,280 --> 00:02:25,599
+que nós Já estudamos
+
+50
+00:02:22,120 --> 00:02:32,200
+anteriormente bom então como eu falei a
+
+51
+00:02:25,599 --> 00:02:35,680
+Easy Wi a ela estende a metodologia o
+
+52
+00:02:32,200 --> 00:02:39,159
+modelo de negociação Easy Wi Win por
+
+53
+00:02:35,680 --> 00:02:43,239
+meio da incorporação de técnicas e
+
+54
+00:02:39,159 --> 00:02:45,080
+práticas que garantem qualidade ou seja
+
+55
+00:02:43,239 --> 00:02:48,519
+técnicas de verificação e
+
+56
+00:02:45,080 --> 00:02:51,280
+validação diversos tipos de técnicas de
+
+57
+00:02:48,519 --> 00:02:57,040
+inspeção então
+
+58
+00:02:51,280 --> 00:03:00,200
+eh a eas que a ela tenta segurar que os
+
+59
+00:02:57,040 --> 00:03:01,800
+requisitos as condições de ganho e os
+
+60
+00:03:00,200 --> 00:03:04,120
+acordos finais entre as partes
+
+61
+00:03:01,800 --> 00:03:06,560
+interessadas quando há conflito entre as
+
+62
+00:03:04,120 --> 00:03:08,879
+condições de ganho estejam alinhadas com
+
+63
+00:03:06,560 --> 00:03:11,560
+os critérios de qualidade que são
+
+64
+00:03:08,879 --> 00:03:13,560
+essenciais para que o projeto seja bem
+
+65
+00:03:11,560 --> 00:03:17,680
+sucedido
+
+66
+00:03:13,560 --> 00:03:23,120
+então a
+
+67
+00:03:17,680 --> 00:03:26,480
+iwq ela procura identificar e prevenir
+
+68
+00:03:23,120 --> 00:03:30,560
+problemas de qualidade
+
+69
+00:03:26,480 --> 00:03:32,760
+eh isso é necessário para que eles não
+
+70
+00:03:30,560 --> 00:03:35,159
+se manifestem eles não ocorram não
+
+71
+00:03:32,760 --> 00:03:39,239
+surjam em etapas subsequentes do
+
+72
+00:03:35,159 --> 00:03:42,840
+desenvolvimento o que tornaria os a sua
+
+73
+00:03:39,239 --> 00:03:45,319
+remoção a sua solução muito mais cara e
+
+74
+00:03:42,840 --> 00:03:49,519
+o retrabalho muito
+
+75
+00:03:45,319 --> 00:03:53,760
+maior bom então a Easy Wi Win quity
+
+76
+00:03:49,519 --> 00:03:57,239
+assurance ela incorpora diversas
+
+77
+00:03:53,760 --> 00:04:00,680
+técnicas de qualidade a wiwin
+
+78
+00:03:57,239 --> 00:04:04,519
+ah e isso pode permitir a redução de
+
+79
+00:04:00,680 --> 00:04:05,920
+riscos de projeto na verdade a as
+
+80
+00:04:04,519 --> 00:04:08,360
+técnicas de qualidade que são
+
+81
+00:04:05,920 --> 00:04:11,959
+incorporadas a e
+
+82
+00:04:08,360 --> 00:04:15,200
+wwq elas não são
+
+83
+00:04:11,959 --> 00:04:17,680
+explícitas elas é deixado e aberto quais
+
+84
+00:04:15,200 --> 00:04:20,759
+técnicas de qualidade podem ser
+
+85
+00:04:17,680 --> 00:04:24,440
+aplicadas podem ser sugeridas técnicas
+
+86
+00:04:20,759 --> 00:04:26,720
+mas não não nada impede que elas sejam
+
+87
+00:04:24,440 --> 00:04:28,360
+substituídas por outras ou que outras
+
+88
+00:04:26,720 --> 00:04:30,960
+técnicas sejam
+
+89
+00:04:28,360 --> 00:04:33,000
+adicionadas B bom
+
+90
+00:04:30,960 --> 00:04:39,000
+ah
+
+91
+00:04:33,000 --> 00:04:41,560
+o o modelo de negociação e Ink ele
+
+92
+00:04:39,000 --> 00:04:44,080
+possui três fases principais
+
+93
+00:04:41,560 --> 00:04:46,840
+preparação criação de valor e
+
+94
+00:04:44,080 --> 00:04:49,000
+finalização nós vamos estudar cada uma
+
+95
+00:04:46,840 --> 00:04:52,960
+delas
+
+96
+00:04:49,000 --> 00:04:55,199
+Ahã então ao longo dessas três fases
+
+97
+00:04:52,960 --> 00:04:55,919
+várias técnicas de garantia de qualidade
+
+98
+00:04:55,199 --> 00:04:58,639
+são
+
+99
+00:04:55,919 --> 00:05:01,080
+aplicadas existe uma integração entre
+
+100
+00:04:58,639 --> 00:05:02,919
+essas fases e técnicas de garantia de
+
+101
+00:05:01,080 --> 00:05:05,720
+qualidade técnicas de
+
+102
+00:05:02,919 --> 00:05:09,440
+viiv inspeções
+
+103
+00:05:05,720 --> 00:05:12,080
+Então essas inspeções essas técnicas de
+
+104
+00:05:09,440 --> 00:05:14,960
+garantia de qualidade elas são aplicadas
+
+105
+00:05:12,080 --> 00:05:17,800
+antes durante e depois do processo de
+
+106
+00:05:14,960 --> 00:05:20,160
+negociação o objetivo é reduzir
+
+107
+00:05:17,800 --> 00:05:23,120
+possíveis complexidades e possíveis
+
+108
+00:05:20,160 --> 00:05:27,039
+riscos que possam ser causados por
+
+109
+00:05:23,120 --> 00:05:30,039
+defeitos na especificação de
+
+110
+00:05:27,039 --> 00:05:32,520
+requisitos então
+
+111
+00:05:30,039 --> 00:05:34,160
+vamos falar um pouquinho sobre cada uma
+
+112
+00:05:32,520 --> 00:05:36,960
+dessas fases vamos falar primeiro
+
+113
+00:05:34,160 --> 00:05:39,840
+obviamente pela sobre a fase de
+
+114
+00:05:36,960 --> 00:05:42,319
+preparação então na fase de
+
+115
+00:05:39,840 --> 00:05:45,080
+preparação se aplicam técnicas de
+
+116
+00:05:42,319 --> 00:05:48,000
+garantia de qualidade antes mesmo que a
+
+117
+00:05:45,080 --> 00:05:50,720
+negociação inicie Então primeiramente se
+
+118
+00:05:48,000 --> 00:05:54,759
+tenta determinar se a especificação de
+
+119
+00:05:50,720 --> 00:05:57,319
+requisitos está correta completa livre
+
+120
+00:05:54,759 --> 00:06:00,520
+de ambiguidades livre de conflitos entre
+
+121
+00:05:57,319 --> 00:06:02,840
+outros possíveis erros e anomalias
+
+122
+00:06:00,520 --> 00:06:06,360
+o objetivo disso é evitar incluir
+
+123
+00:06:02,840 --> 00:06:09,880
+requisitos com problemas incompletos
+
+124
+00:06:06,360 --> 00:06:14,319
+ambíguos ou com possíveis outros erros e
+
+125
+00:06:09,880 --> 00:06:14,319
+que isso possa afetar o processo de
+
+126
+00:06:14,599 --> 00:06:19,520
+negociação algumas técnicas de qualidade
+
+127
+00:06:17,280 --> 00:06:22,599
+que podem ser aplicadas durante a fase
+
+128
+00:06:19,520 --> 00:06:25,440
+de preparação essa é uma lista não
+
+129
+00:06:22,599 --> 00:06:27,919
+exaustiva então pode-se aplicar inspeção
+
+130
+00:06:25,440 --> 00:06:30,000
+baseada em lista de verificação inspeção
+
+131
+00:06:27,919 --> 00:06:32,280
+baseada em cenários inspeção baseada em
+
+132
+00:06:30,000 --> 00:06:35,520
+perspectivas essas três técnicas de
+
+133
+00:06:32,280 --> 00:06:37,720
+inspeção já foram eh ensinadas
+
+134
+00:06:35,520 --> 00:06:40,840
+anteriormente também pode se aplicar
+
+135
+00:06:37,720 --> 00:06:43,199
+validação protótipos entrevistas e
+
+136
+00:06:40,840 --> 00:06:45,759
+workshops com partes interessadas
+
+137
+00:06:43,199 --> 00:06:48,599
+modelagem e análise de requisitos e
+
+138
+00:06:45,759 --> 00:06:51,400
+análise de impacto de mudanças de novo
+
+139
+00:06:48,599 --> 00:06:54,240
+esta não é uma lista exaustiva quer
+
+140
+00:06:51,400 --> 00:06:57,160
+dizer que outras técnicas de verificação
+
+141
+00:06:54,240 --> 00:07:00,280
+e validação outras técnicas de qualidade
+
+142
+00:06:57,160 --> 00:07:03,160
+podem ser incorporada essa lista ou pode
+
+143
+00:07:00,280 --> 00:07:06,840
+substituir uma ou mais
+
+144
+00:07:03,160 --> 00:07:09,919
+dessas técnicas de qualidade
+
+145
+00:07:06,840 --> 00:07:13,360
+sugeridas bom ah vamos falar um
+
+146
+00:07:09,919 --> 00:07:16,759
+pouquinho sobre cada uma dessas técnicas
+
+147
+00:07:13,360 --> 00:07:18,879
+então com relação a inspeção inspeção
+
+148
+00:07:16,759 --> 00:07:20,879
+baseada em lista de verificação o nome
+
+149
+00:07:18,879 --> 00:07:24,039
+já diz é uma inspeção que utiliza uma
+
+150
+00:07:20,879 --> 00:07:27,199
+lista de verificação para encontrar
+
+151
+00:07:24,039 --> 00:07:30,000
+erros Então são elaboradas listas de
+
+152
+00:07:27,199 --> 00:07:32,400
+verificação nessa técnica que procuram
+
+153
+00:07:30,000 --> 00:07:33,919
+por fazem perguntas que ajudam a
+
+154
+00:07:32,400 --> 00:07:35,919
+encontrar determinados erros
+
+155
+00:07:33,919 --> 00:07:39,080
+determinadas
+
+156
+00:07:35,919 --> 00:07:41,800
+anomalias para verificar se os
+
+157
+00:07:39,080 --> 00:07:44,479
+requisitos eles são claros precisos
+
+158
+00:07:41,800 --> 00:07:46,680
+completos não ambíguos
+
+159
+00:07:44,479 --> 00:07:51,319
+consistentes e se não possui qualquer
+
+160
+00:07:46,680 --> 00:07:51,319
+outro tipo de erro falha ou anomalia
+
+161
+00:07:52,479 --> 00:07:58,720
+ã já a inspeção baseada em
+
+162
+00:07:55,360 --> 00:08:02,280
+cenários se desenvolvem cenários de uso
+
+163
+00:07:58,720 --> 00:08:05,520
+de terados requisitos funcionais para
+
+164
+00:08:02,280 --> 00:08:07,000
+para para para descobrir possíveis erros
+
+165
+00:08:05,520 --> 00:08:10,319
+possíveis anomalias possíveis
+
+166
+00:08:07,000 --> 00:08:12,080
+incompletitud possíveis falhas e isso é
+
+167
+00:08:10,319 --> 00:08:14,919
+feito por meio da simulação da
+
+168
+00:08:12,080 --> 00:08:17,840
+utilização do determinados requisitos
+
+169
+00:08:14,919 --> 00:08:20,039
+funcionais em situações específicas eh
+
+170
+00:08:17,840 --> 00:08:22,240
+representadas pelos pelos cenários então
+
+171
+00:08:20,039 --> 00:08:25,960
+esses cenários eles podem representar
+
+172
+00:08:22,240 --> 00:08:28,360
+eh fluxos principais ou alternativos ou
+
+173
+00:08:25,960 --> 00:08:30,520
+de exceção de um determinado requisito
+
+174
+00:08:28,360 --> 00:08:33,839
+funcional
+
+175
+00:08:30,520 --> 00:08:36,800
+eh já a inspeção baseada em perspectiva
+
+176
+00:08:33,839 --> 00:08:39,599
+é outra técnica de verificação outra
+
+177
+00:08:36,800 --> 00:08:41,719
+técnica de qualidade que busca
+
+178
+00:08:39,599 --> 00:08:45,800
+inspecionar os requisitos
+
+179
+00:08:41,719 --> 00:08:47,440
+eh considerando eh Várias Vários
+
+180
+00:08:45,800 --> 00:08:50,240
+possíveis pontos de vistas vários
+
+181
+00:08:47,440 --> 00:08:53,279
+possíveis perspectivas eh como por
+
+182
+00:08:50,240 --> 00:08:55,320
+exemplo as perspectivas do usuário final
+
+183
+00:08:53,279 --> 00:08:58,160
+do projetista do desenvolvedor do
+
+184
+00:08:55,320 --> 00:09:01,720
+gerente de projeto do testador do
+
+185
+00:08:58,160 --> 00:09:04,279
+auditor e entre
+
+186
+00:09:01,720 --> 00:09:08,880
+outros e nós temos também a validação
+
+187
+00:09:04,279 --> 00:09:12,920
+por hum por protótipos onde como o nome
+
+188
+00:09:08,880 --> 00:09:16,560
+já dá a entender devem ser criados
+
+189
+00:09:12,920 --> 00:09:18,920
+protótipos de baixa qualidade que
+
+190
+00:09:16,560 --> 00:09:23,000
+permitam uma melhor comunicação com as
+
+191
+00:09:18,920 --> 00:09:25,279
+partes interessadas que permitam
+
+192
+00:09:23,000 --> 00:09:28,360
+demonstrar ou visualizar como os
+
+193
+00:09:25,279 --> 00:09:31,240
+requisitos se materializaram no sistema
+
+194
+00:09:28,360 --> 00:09:35,040
+final e também demonstrar o que a equipe
+
+195
+00:09:31,240 --> 00:09:38,120
+de desenvolvimento entendeu ou propõe
+
+196
+00:09:35,040 --> 00:09:39,440
+para o software então Isso facilita
+
+197
+00:09:38,120 --> 00:09:42,200
+muito a comunicação com as partes
+
+198
+00:09:39,440 --> 00:09:44,880
+interessadas ajuda a esclarecer muitos
+
+199
+00:09:42,200 --> 00:09:48,399
+Mal entendidos ah muitos novos
+
+200
+00:09:44,880 --> 00:09:50,200
+requisitos podem ser eh produzidos e
+
+201
+00:09:48,399 --> 00:09:52,560
+requisitos anteriores podem ser melhor
+
+202
+00:09:50,200 --> 00:09:56,760
+detalhados melhor
+
+203
+00:09:52,560 --> 00:10:00,160
+esclarecidos e também H vários possíveis
+
+204
+00:09:56,760 --> 00:10:02,600
+erros problemas incompletudes podem ser
+
+205
+00:10:00,160 --> 00:10:05,519
+identificados pelas partes interessadas
+
+206
+00:10:02,600 --> 00:10:08,920
+e corrigidos
+
+207
+00:10:05,519 --> 00:10:11,440
+ah uma outra técnica de qualidade são
+
+208
+00:10:08,920 --> 00:10:13,600
+entrevistas e oficinas com as partes
+
+209
+00:10:11,440 --> 00:10:16,200
+interessadas na verdade isso também é
+
+210
+00:10:13,600 --> 00:10:20,120
+uma técnica de elicitação que já foi que
+
+211
+00:10:16,200 --> 00:10:23,360
+já foi ensinado mas nesse sentido se
+
+212
+00:10:20,120 --> 00:10:25,440
+aplicam entrevistas ou oficinas de
+
+213
+00:10:23,360 --> 00:10:27,959
+requisitos ou qualquer outro outra
+
+214
+00:10:25,440 --> 00:10:30,800
+técnica de licitação em grupo com as
+
+215
+00:10:27,959 --> 00:10:32,279
+partes interessadas de forma a revisar
+
+216
+00:10:30,800 --> 00:10:36,440
+os requisitos que já haviam sido
+
+217
+00:10:32,279 --> 00:10:39,920
+elicitados preliminarmente e também
+
+218
+00:10:36,440 --> 00:10:42,680
+identificar formas de melhorar esses
+
+219
+00:10:39,920 --> 00:10:44,720
+requisitos além de encontrar erros
+
+220
+00:10:42,680 --> 00:10:48,399
+possíveis erros neles antes que a
+
+221
+00:10:44,720 --> 00:10:51,440
+negociação seja realmente executada
+
+222
+00:10:48,399 --> 00:10:53,320
+Ah e nós temos outra técnica que é
+
+223
+00:10:51,440 --> 00:10:56,519
+modelagem e análise de
+
+224
+00:10:53,320 --> 00:10:59,279
+riscos que ela tenta identificar quais
+
+225
+00:10:56,519 --> 00:11:04,000
+requisitos são mais suscetíveis
+
+226
+00:10:59,279 --> 00:11:07,639
+a riscos Ou seja que eles podem ser mais
+
+227
+00:11:04,000 --> 00:11:10,639
+propensos a mudanças eh mais propensos a
+
+228
+00:11:07,639 --> 00:11:14,720
+ter uma complexidade maior do que foi
+
+229
+00:11:10,639 --> 00:11:17,040
+eh estimada entre outras
+
+230
+00:11:14,720 --> 00:11:20,040
+possibilidades então isso permite
+
+231
+00:11:17,040 --> 00:11:23,480
+definir controles eh planos de
+
+232
+00:11:20,040 --> 00:11:25,800
+contingência para evitar Ou pelo menos
+
+233
+00:11:23,480 --> 00:11:29,360
+diminuir a possibilidade de que esses
+
+234
+00:11:25,800 --> 00:11:32,040
+riscos realmente ocorram eh essa técnica
+
+235
+00:11:29,360 --> 00:11:35,160
+ela pode aplicar ferramentas do tipo
+
+236
+00:11:32,040 --> 00:11:38,519
+fmea ou que é abreviatura de failure
+
+237
+00:11:35,160 --> 00:11:41,920
+mode and effect analyses ou seja modo de
+
+238
+00:11:38,519 --> 00:11:44,560
+falha e análise de efeito de forma a
+
+239
+00:11:41,920 --> 00:11:47,279
+prescrever a possibilidade de falhas
+
+240
+00:11:44,560 --> 00:11:49,440
+ocorrerem nos requisitos ou durante a
+
+241
+00:11:47,279 --> 00:11:49,440
+sua
+
+242
+00:11:49,800 --> 00:11:53,560
+implementação e nós temos também a
+
+243
+00:11:52,000 --> 00:11:55,480
+técnica de análise de impacto de
+
+244
+00:11:53,560 --> 00:11:57,880
+mudanças que como o nome já disz tenta
+
+245
+00:11:55,480 --> 00:12:00,160
+determinar qual seria o impacto da
+
+246
+00:11:57,880 --> 00:12:01,639
+mudança para cada cada requisito
+
+247
+00:12:00,160 --> 00:12:04,600
+específico
+
+248
+00:12:01,639 --> 00:12:07,240
+Então essa técnica ela tenta verificar
+
+249
+00:12:04,600 --> 00:12:10,519
+qual seria o efeito de mudanças nos
+
+250
+00:12:07,240 --> 00:12:13,079
+requisitos em termos de por exemplo qual
+
+251
+00:12:10,519 --> 00:12:15,920
+seria o custo qual seria o tempo qual
+
+252
+00:12:13,079 --> 00:12:18,000
+seria o nível de complexidade de mudar
+
+253
+00:12:15,920 --> 00:12:20,360
+um um determinado
+
+254
+00:12:18,000 --> 00:12:23,560
+requisito dessa forma
+
+255
+00:12:20,360 --> 00:12:26,480
+eh se tenta identificar requisitos
+
+256
+00:12:23,560 --> 00:12:29,560
+críticos que se forem alterados podem
+
+257
+00:12:26,480 --> 00:12:33,440
+causar impactos muito grandes no projeto
+
+258
+00:12:29,560 --> 00:12:36,240
+e afetar diversas outros artefatos do
+
+259
+00:12:33,440 --> 00:12:38,600
+sistema então aqui é importante utilizar
+
+260
+00:12:36,240 --> 00:12:41,199
+matrizes de
+
+261
+00:12:38,600 --> 00:12:43,959
+rastreabilidade bom agora nós vamos
+
+262
+00:12:41,199 --> 00:12:46,680
+falar sobre a fase de criação de valor
+
+263
+00:12:43,959 --> 00:12:48,959
+na fase de criação de valor é onde já
+
+264
+00:12:46,680 --> 00:12:51,760
+começa onde é feita a a negociação
+
+265
+00:12:48,959 --> 00:12:54,120
+propriamente dita no estilo Easy Wi Win
+
+266
+00:12:51,760 --> 00:12:56,760
+que já foi ensinado anteriormente então
+
+267
+00:12:54,120 --> 00:12:59,440
+o foco dessa fase ele se concentra na
+
+268
+00:12:56,760 --> 00:13:01,800
+colaboração e na negociação entre as
+
+269
+00:12:59,440 --> 00:13:04,720
+partes interessadas
+
+270
+00:13:01,800 --> 00:13:06,519
+eh como já foi falado com relação a
+
+271
+00:13:04,720 --> 00:13:10,839
+outras técnicas
+
+272
+00:13:06,519 --> 00:13:14,560
+a a técnica Easy Wi Win Quality
+
+273
+00:13:10,839 --> 00:13:17,040
+assurance ela funciona desde que haja
+
+274
+00:13:14,560 --> 00:13:19,959
+uma certa Boa Vontade das partes
+
+275
+00:13:17,040 --> 00:13:22,959
+interessadas as partes interessadas têm
+
+276
+00:13:19,959 --> 00:13:26,160
+que estar dispostas a ouvir o ponto de
+
+277
+00:13:22,959 --> 00:13:27,639
+vista a ouvir a opinião a ouvir as
+
+278
+00:13:26,160 --> 00:13:29,920
+necessidades das outras partes
+
+279
+00:13:27,639 --> 00:13:33,920
+interessadas
+
+280
+00:13:29,920 --> 00:13:37,040
+tem que estar disposta a negociar o seu
+
+281
+00:13:33,920 --> 00:13:41,120
+as suas próprias necessidades tem que
+
+282
+00:13:37,040 --> 00:13:43,480
+estar disposta a ouvir compreender
+
+283
+00:13:41,120 --> 00:13:46,519
+dialogar
+
+284
+00:13:43,480 --> 00:13:49,800
+civilizadamente Então se houver Boa
+
+285
+00:13:46,519 --> 00:13:53,360
+Vontade das partes interessadas esta
+
+286
+00:13:49,800 --> 00:13:57,279
+técnica assim como outras já ensinadas
+
+287
+00:13:53,360 --> 00:13:59,360
+funciona agora se houver alguma parte
+
+288
+00:13:57,279 --> 00:14:02,839
+interessada um conjunto de partes
+
+289
+00:13:59,360 --> 00:14:04,839
+interessadas que não aceita negociar não
+
+290
+00:14:02,839 --> 00:14:08,360
+aceita ceder em nada
+
+291
+00:14:04,839 --> 00:14:10,360
+ah possui ego super alimentados e acham
+
+292
+00:14:08,360 --> 00:14:13,440
+que estão sempre com razão ou querem
+
+293
+00:14:10,360 --> 00:14:15,720
+simplesmente sempre impor a sua vontade
+
+294
+00:14:13,440 --> 00:14:18,000
+não existe técnica de de negociação que
+
+295
+00:14:15,720 --> 00:14:19,399
+funcione é necessário que haja um mínimo
+
+296
+00:14:18,000 --> 00:14:21,800
+de boa
+
+297
+00:14:19,399 --> 00:14:25,000
+vontade bom então de qualquer forma o
+
+298
+00:14:21,800 --> 00:14:26,560
+foco da fase de criação de valor está na
+
+299
+00:14:25,000 --> 00:14:28,720
+colaboração e na negociação entre as
+
+300
+00:14:26,560 --> 00:14:30,560
+partes interessadas como eu falei as
+
+301
+00:14:28,720 --> 00:14:32,959
+partes interessadas têm que estar
+
+302
+00:14:30,560 --> 00:14:36,079
+dispostas a colaborar e negociar
+
+303
+00:14:32,959 --> 00:14:37,880
+negociar significa muitas vezes além de
+
+304
+00:14:36,079 --> 00:14:41,680
+entender o ponto de vista da outra parte
+
+305
+00:14:37,880 --> 00:14:44,600
+interessada ceder um pouco para ganhar
+
+306
+00:14:41,680 --> 00:14:47,040
+um outro
+
+307
+00:14:44,600 --> 00:14:49,480
+aspecto então o objetivo dessa
+
+308
+00:14:47,040 --> 00:14:51,320
+colaboração e dessa negociação é chegar
+
+309
+00:14:49,480 --> 00:14:53,839
+a um consenso sobre as condições de
+
+310
+00:14:51,320 --> 00:14:55,000
+ganho e os acordos Lembrando que
+
+311
+00:14:53,839 --> 00:14:59,560
+condições de
+
+312
+00:14:55,000 --> 00:15:02,440
+ganho estabelecem as necessidades
+
+313
+00:14:59,560 --> 00:15:07,600
+o que uma determinada parte interessada
+
+314
+00:15:02,440 --> 00:15:10,920
+precisa que o software atenda e a ela
+
+315
+00:15:07,600 --> 00:15:13,440
+ah as condições de ganho deve devem
+
+316
+00:15:10,920 --> 00:15:15,480
+capturar a essência das necessidades das
+
+317
+00:15:13,440 --> 00:15:17,160
+partes interessadas e a partir dessas
+
+318
+00:15:15,480 --> 00:15:19,560
+condições de ganho quando existe
+
+319
+00:15:17,160 --> 00:15:23,120
+conflito entre as condições de ganho a
+
+320
+00:15:19,560 --> 00:15:27,279
+iswi Win tenta chegar a um acordo isso
+
+321
+00:15:23,120 --> 00:15:27,279
+já foi estudado em outro vídeo bom
+
+322
+00:15:27,440 --> 00:15:33,959
+ã então Então as técnicas de qualidade
+
+323
+00:15:30,639 --> 00:15:36,720
+elas ajudam a garantir que o processo de
+
+324
+00:15:33,959 --> 00:15:40,360
+negociação seja eficiente
+
+325
+00:15:36,720 --> 00:15:42,199
+Ah uma vez que ela tenta trabalhar com
+
+326
+00:15:40,360 --> 00:15:45,040
+requisitos
+
+327
+00:15:42,199 --> 00:15:49,279
+corretos e também que os requisitos que
+
+328
+00:15:45,040 --> 00:15:51,959
+saiam dessa fase eles sejam completos
+
+329
+00:15:49,279 --> 00:15:54,160
+consistentes e de alta
+
+330
+00:15:51,959 --> 00:15:57,959
+qualidade
+
+331
+00:15:54,160 --> 00:16:00,639
+ã algumas técnicas para que podem ser
+
+332
+00:15:57,959 --> 00:16:03,199
+aplicadas para fase de criação de valor
+
+333
+00:16:00,639 --> 00:16:05,360
+novamente esta não é uma lista exaustiva
+
+334
+00:16:03,199 --> 00:16:08,240
+podem ser aplicadas outras técnicas de
+
+335
+00:16:05,360 --> 00:16:10,800
+qualidade podem se substituir essas
+
+336
+00:16:08,240 --> 00:16:13,000
+técnicas que estão sendo sugeridas Mas
+
+337
+00:16:10,800 --> 00:16:16,720
+algumas técnicas são revisão por pares
+
+338
+00:16:13,000 --> 00:16:19,839
+ou peer review prototipagem interativa e
+
+339
+00:16:16,720 --> 00:16:23,519
+inspeção baseada em cenários dessa vez
+
+340
+00:16:19,839 --> 00:16:26,079
+aplicado às condições de ganho
+
+341
+00:16:23,519 --> 00:16:29,600
+bom então falar um pouquinho sobre
+
+342
+00:16:26,079 --> 00:16:31,600
+revisão prop pares então
+
+343
+00:16:29,600 --> 00:16:34,319
+como o nome já diz durante as
+
+344
+00:16:31,600 --> 00:16:36,360
+negociações as partes interessadas elas
+
+345
+00:16:34,319 --> 00:16:38,880
+revisam as condições de ganho e os
+
+346
+00:16:36,360 --> 00:16:41,600
+acordos propostos a partir
+
+347
+00:16:38,880 --> 00:16:43,360
+delas o objetivo é garantir que
+
+348
+00:16:41,600 --> 00:16:47,000
+diferentes pontos de vista sejam
+
+349
+00:16:43,360 --> 00:16:51,360
+considerados e que erros ou ambiguidades
+
+350
+00:16:47,000 --> 00:16:54,160
+possam ser identificados e
+
+351
+00:16:51,360 --> 00:16:57,920
+retirados por exemplo uma parte
+
+352
+00:16:54,160 --> 00:17:01,920
+interessada técnica ela pode revisar os
+
+353
+00:16:57,920 --> 00:17:04,400
+requisitos de usabilidade propostos por
+
+354
+00:17:01,920 --> 00:17:07,280
+uma parte interessada da área de
+
+355
+00:17:04,400 --> 00:17:11,039
+negócios o objetivo é validar a
+
+356
+00:17:07,280 --> 00:17:14,160
+viabilidade e completude desses
+
+357
+00:17:11,039 --> 00:17:17,600
+requisitos já a técnica de prototipagem
+
+358
+00:17:14,160 --> 00:17:18,640
+interativa ela cria vários protótipos de
+
+359
+00:17:17,600 --> 00:17:22,000
+baixa
+
+360
+00:17:18,640 --> 00:17:25,240
+qualidade de baixa fidelidade perdão
+
+361
+00:17:22,000 --> 00:17:27,240
+ã juntamente com diversas outras partes
+
+362
+00:17:25,240 --> 00:17:28,919
+interessadas além dos membros da equipe
+
+363
+00:17:27,240 --> 00:17:31,039
+isso permite que essas partes
+
+364
+00:17:28,919 --> 00:17:33,160
+interessadas elas testem e validem os
+
+365
+00:17:31,039 --> 00:17:35,400
+requisitos durante a negociação eles
+
+366
+00:17:33,160 --> 00:17:39,240
+enxergam como os requisitos irão se
+
+367
+00:17:35,400 --> 00:17:40,880
+comportar enxergam como a proposta
+
+368
+00:17:39,240 --> 00:17:44,000
+negociada
+
+369
+00:17:40,880 --> 00:17:47,400
+eh se comportará de uma forma visual de
+
+370
+00:17:44,000 --> 00:17:52,919
+uma forma mais clara então isso permite
+
+371
+00:17:47,400 --> 00:17:55,240
+eh identificar falhas no desenho da dos
+
+372
+00:17:52,919 --> 00:17:57,760
+protótipos e também identificar
+
+373
+00:17:55,240 --> 00:17:59,600
+possíveis inconsistências nos requisitos
+
+374
+00:17:57,760 --> 00:18:01,679
+a partir do qual os dos quais os
+
+375
+00:17:59,600 --> 00:18:04,400
+protótipos estão sendo
+
+376
+00:18:01,679 --> 00:18:06,280
+construídos então por exemplo um
+
+377
+00:18:04,400 --> 00:18:08,880
+protótipo de interface pode ser
+
+378
+00:18:06,280 --> 00:18:10,799
+apresentado as partes interessadas com o
+
+379
+00:18:08,880 --> 00:18:14,200
+objetivo de validar seus requisitos de
+
+380
+00:18:10,799 --> 00:18:16,000
+usabilidade atend as suas expectativas
+
+381
+00:18:14,200 --> 00:18:18,280
+não necessariamente usabilidade pode ser
+
+382
+00:18:16,000 --> 00:18:21,159
+outros requisitos
+
+383
+00:18:18,280 --> 00:18:25,400
+eh e nós temos a inspeção baseada em
+
+384
+00:18:21,159 --> 00:18:26,600
+cenários que ah no caso na fase de
+
+385
+00:18:25,400 --> 00:18:31,120
+criação de valor
+
+386
+00:18:26,600 --> 00:18:33,720
+eh ela ela procura testar as condições
+
+387
+00:18:31,120 --> 00:18:37,360
+de ganho que foram estabelecidas por
+
+388
+00:18:33,720 --> 00:18:40,440
+meio de determinados cenários então isso
+
+389
+00:18:37,360 --> 00:18:42,080
+permite que as partes interessadas vejam
+
+390
+00:18:40,440 --> 00:18:44,760
+como os requisitos realmente se
+
+391
+00:18:42,080 --> 00:18:48,600
+comportariam em situações reais de uso
+
+392
+00:18:44,760 --> 00:18:52,640
+então H isso permite ajudar a
+
+393
+00:18:48,600 --> 00:18:56,760
+identificar eventuais falhas ou formas
+
+394
+00:18:52,640 --> 00:18:59,559
+de melhorar as determinadas condições de
+
+395
+00:18:56,760 --> 00:19:01,320
+ganho então por exemplo
+
+396
+00:18:59,559 --> 00:19:03,159
+podee testar como o sistema de entrega
+
+397
+00:19:01,320 --> 00:19:04,640
+de encomendas geraria notificações
+
+398
+00:19:03,159 --> 00:19:06,960
+automáticas para os
+
+399
+00:19:04,640 --> 00:19:08,200
+clientes com base nos requisitos que
+
+400
+00:19:06,960 --> 00:19:12,000
+foram
+
+401
+00:19:08,200 --> 00:19:14,360
+acordados durante a negociação de
+
+402
+00:19:12,000 --> 00:19:17,240
+requisitos já durante a fase de
+
+403
+00:19:14,360 --> 00:19:19,799
+finalização após as negociações ainda
+
+404
+00:19:17,240 --> 00:19:23,360
+pode se aplicar técnicas de garantia de
+
+405
+00:19:19,799 --> 00:19:27,080
+qualidade ou seja inspeções
+
+406
+00:19:23,360 --> 00:19:30,000
+para garantir que os requisitos e
+
+407
+00:19:27,080 --> 00:19:32,600
+acordos finais estejam completos e bem
+
+408
+00:19:30,000 --> 00:19:34,320
+definidos de forma a garantir que eles
+
+409
+00:19:32,600 --> 00:19:35,919
+estejam alinhados com os critérios de
+
+410
+00:19:34,320 --> 00:19:40,200
+sucesso do
+
+411
+00:19:35,919 --> 00:19:42,360
+projeto então o objetivo é produzir
+
+412
+00:19:40,200 --> 00:19:45,400
+requisitos
+
+413
+00:19:42,360 --> 00:19:47,880
+consolidados requisitos bem definidos
+
+414
+00:19:45,400 --> 00:19:51,360
+livres de erros então o objetivo é
+
+415
+00:19:47,880 --> 00:19:55,240
+garantir que todos AC todos os acordos
+
+416
+00:19:51,360 --> 00:19:57,760
+eles estejam documentados eles estejam
+
+417
+00:19:55,240 --> 00:20:01,799
+consistentes livres de conflitos entre
+
+418
+00:19:57,760 --> 00:20:05,080
+si e prontos para serem implementados
+
+419
+00:20:01,799 --> 00:20:07,600
+Ah então aqui as técnicas de qualidade
+
+420
+00:20:05,080 --> 00:20:10,400
+elas tentam garantir que o resultado
+
+421
+00:20:07,600 --> 00:20:13,120
+final esteja livre de defeitos e que
+
+422
+00:20:10,400 --> 00:20:15,679
+esteja pronto para a
+
+423
+00:20:13,120 --> 00:20:17,520
+transição para as fases seguintes do
+
+424
+00:20:15,679 --> 00:20:20,480
+processo de desenvolvimento como por
+
+425
+00:20:17,520 --> 00:20:22,799
+exemplo para fase de projeto
+
+426
+00:20:20,480 --> 00:20:25,799
+ah algumas técnicas que podem ser
+
+427
+00:20:22,799 --> 00:20:28,200
+aplicadas na fase de finalização são
+
+428
+00:20:25,799 --> 00:20:30,640
+validação de requisitos monitoramento de
+
+429
+00:20:28,200 --> 00:20:33,240
+requisitos revisão final de conformidade
+
+430
+00:20:30,640 --> 00:20:36,720
+e documentação e aprovação
+
+431
+00:20:33,240 --> 00:20:39,679
+formal lembrando novamente que essa é
+
+432
+00:20:36,720 --> 00:20:43,039
+uma lista não exaustiva novos requisitos
+
+433
+00:20:39,679 --> 00:20:46,120
+novas técnicas de inspeção podem ser
+
+434
+00:20:43,039 --> 00:20:49,320
+adicionadas ou podem substituir estas
+
+435
+00:20:46,120 --> 00:20:52,320
+que estão sendo apresentadas aqui então
+
+436
+00:20:49,320 --> 00:20:55,120
+a validação de requisitos como o nome já
+
+437
+00:20:52,320 --> 00:20:57,640
+diz é uma validação final dos requisitos
+
+438
+00:20:55,120 --> 00:20:59,480
+que foram acordados levando em
+
+439
+00:20:57,640 --> 00:21:01,520
+consideração critério de qualidade esses
+
+440
+00:20:59,480 --> 00:21:04,000
+critérios são testabilidade
+
+441
+00:21:01,520 --> 00:21:06,360
+verificabilidade e alinhamento com os
+
+442
+00:21:04,000 --> 00:21:08,799
+objetivos do negócio podem haver outros
+
+443
+00:21:06,360 --> 00:21:10,640
+critérios de qualidade então o objetivo
+
+444
+00:21:08,799 --> 00:21:12,520
+dessa técnica é garantir que todos
+
+445
+00:21:10,640 --> 00:21:15,720
+requisitos eles poss ser
+
+446
+00:21:12,520 --> 00:21:18,960
+testados dentro de um tempo e um custo
+
+447
+00:21:15,720 --> 00:21:21,400
+razoável e implementados
+
+448
+00:21:18,960 --> 00:21:23,240
+corretamente e nós temos a técnica de
+
+449
+00:21:21,400 --> 00:21:25,360
+monitoro de requisitos que tenta
+
+450
+00:21:23,240 --> 00:21:27,440
+garantir que o que foi
+
+451
+00:21:25,360 --> 00:21:29,240
+negociado está realmente sendo
+
+452
+00:21:27,440 --> 00:21:31,960
+implementado
+
+453
+00:21:29,240 --> 00:21:35,360
+eh ou ainda que será realmente
+
+454
+00:21:31,960 --> 00:21:37,880
+implementado e também tenta ajudar a
+
+455
+00:21:35,360 --> 00:21:40,600
+tenta ajudar a mapear as condições de
+
+456
+00:21:37,880 --> 00:21:42,799
+ganho para os testes de aceitação do
+
+457
+00:21:40,600 --> 00:21:46,159
+usuário
+
+458
+00:21:42,799 --> 00:21:48,279
+final então por exemplo essa técnica ela
+
+459
+00:21:46,159 --> 00:21:50,200
+busca garantir que todos os requisitos
+
+460
+00:21:48,279 --> 00:21:52,799
+para notificações automáticas do sistema
+
+461
+00:21:50,200 --> 00:21:54,640
+de entrega estejam vinculados
+
+462
+00:21:52,799 --> 00:21:57,960
+diretamente às condições de ganho que
+
+463
+00:21:54,640 --> 00:21:57,960
+foram acordadas
+
+464
+00:21:58,760 --> 00:22:04,320
+e nós temos a técnica de revisão final
+
+465
+00:22:00,600 --> 00:22:07,279
+de conformidade que examina formalmente
+
+466
+00:22:04,320 --> 00:22:10,039
+o documento de especificação final de
+
+467
+00:22:07,279 --> 00:22:13,240
+requisitos com objetivo de verificar a
+
+468
+00:22:10,039 --> 00:22:15,360
+aderência aos padrões de qualidade se os
+
+469
+00:22:13,240 --> 00:22:17,600
+padrões estão sendo seguidos foram
+
+470
+00:22:15,360 --> 00:22:19,559
+realmente adotados pela especificação e
+
+471
+00:22:17,600 --> 00:22:21,679
+requisitos a conformidade com as
+
+472
+00:22:19,559 --> 00:22:24,360
+necessidades do projeto e que todos os
+
+473
+00:22:21,679 --> 00:22:26,279
+riscos levantados foram enfocados e
+
+474
+00:22:24,360 --> 00:22:28,520
+mitigados ou seja existem planos de
+
+475
+00:22:26,279 --> 00:22:30,400
+contingência para evitá-los ou para
+
+476
+00:22:28,520 --> 00:22:34,640
+diminuir o seu
+
+477
+00:22:30,400 --> 00:22:35,919
+Impacto então por exemplo Ah pode ser
+
+478
+00:22:34,640 --> 00:22:38,880
+feita uma revisão completa dos
+
+479
+00:22:35,919 --> 00:22:41,919
+relatórios de desempenho e como será
+
+480
+00:22:38,880 --> 00:22:46,360
+feita a integração do sistema de de
+
+481
+00:22:41,919 --> 00:22:49,600
+entrega com parceiros de logística
+
+482
+00:22:46,360 --> 00:22:53,080
+Ah e nós temos a documentação e
+
+483
+00:22:49,600 --> 00:22:54,960
+aprovação formal em que se busca
+
+484
+00:22:53,080 --> 00:22:58,799
+garantir que todos os requisitos eles
+
+485
+00:22:54,960 --> 00:23:00,960
+estão documentados de forma Clara
+
+486
+00:22:58,799 --> 00:23:02,159
+e eles foram aprovados por todas as
+
+487
+00:23:00,960 --> 00:23:05,039
+partes
+
+488
+00:23:02,159 --> 00:23:08,440
+interessadas então após
+
+489
+00:23:05,039 --> 00:23:11,279
+essa aprovação formal as partes
+
+490
+00:23:08,440 --> 00:23:13,600
+interessadas elas assinam formalmente o
+
+491
+00:23:11,279 --> 00:23:16,080
+documento final de especificação de
+
+492
+00:23:13,600 --> 00:23:17,799
+requisitos e dessa forma existe a
+
+493
+00:23:16,080 --> 00:23:20,799
+garantia de um acordo formal sobre os
+
+494
+00:23:17,799 --> 00:23:24,080
+requisitos que foram elicitados que
+
+495
+00:23:20,799 --> 00:23:26,480
+foram negociados que foram acordados
+
+496
+00:23:24,080 --> 00:23:29,360
+então isso se evita que hajam Mal
+
+497
+00:23:26,480 --> 00:23:31,320
+entendidos nas fases seguintes
+
+498
+00:23:29,360 --> 00:23:33,799
+bom vamos ver um exemplo bastante
+
+499
+00:23:31,320 --> 00:23:36,200
+simples de aplicação da
+
+500
+00:23:33,799 --> 00:23:38,240
+iwq com relação ao sistema de controle
+
+501
+00:23:36,200 --> 00:23:40,640
+de encomendas que nós temos utilizado
+
+502
+00:23:38,240 --> 00:23:43,080
+como exemplo em vários outros vídeos
+
+503
+00:23:40,640 --> 00:23:45,080
+então o sistema ele precisa atender às
+
+504
+00:23:43,080 --> 00:23:48,360
+necessidades das partes interessadas
+
+505
+00:23:45,080 --> 00:23:51,440
+Isso inclui o cliente funcionários de
+
+506
+00:23:48,360 --> 00:23:53,559
+logística e o gerente de encomendas e os
+
+507
+00:23:51,440 --> 00:23:54,919
+principais requisitos são as
+
+508
+00:23:53,559 --> 00:23:57,480
+notificações
+
+509
+00:23:54,919 --> 00:24:01,559
+automáticas para o cliente para o
+
+510
+00:23:57,480 --> 00:24:04,120
+gerente e a otimização de rotas ã para
+
+511
+00:24:01,559 --> 00:24:06,559
+facilitar a entrega pelos funcionários
+
+512
+00:24:04,120 --> 00:24:08,919
+de logística tanto nas filiais quanto
+
+513
+00:24:06,559 --> 00:24:11,240
+nas distribuidoras
+
+514
+00:24:08,919 --> 00:24:13,080
+parcelas aqui nós selecionamos duas
+
+515
+00:24:11,240 --> 00:24:14,600
+técnicas de qualidade que são inspeção
+
+516
+00:24:13,080 --> 00:24:16,520
+baseada em iní de verificação e a
+
+517
+00:24:14,600 --> 00:24:17,240
+inspeção baseada em perspectiva que já
+
+518
+00:24:16,520 --> 00:24:20,080
+foram
+
+519
+00:24:17,240 --> 00:24:22,799
+eh explicadas
+
+520
+00:24:20,080 --> 00:24:25,279
+anteriormente então a inspeção eh
+
+521
+00:24:22,799 --> 00:24:27,120
+baseada em início de verificação Antes
+
+522
+00:24:25,279 --> 00:24:29,080
+de iniciar a negociação propriamente
+
+523
+00:24:27,120 --> 00:24:30,919
+dita ela
+
+524
+00:24:29,080 --> 00:24:33,120
+tenta buscar por erros e anomalias na
+
+525
+00:24:30,919 --> 00:24:35,480
+especificação de requisitos e utiliza
+
+526
+00:24:33,120 --> 00:24:39,520
+uma lista de verificação que
+
+527
+00:24:35,480 --> 00:24:43,120
+vai apresentar diversas perguntas para
+
+528
+00:24:39,520 --> 00:24:44,760
+buscar erros que precisam ser
+
+529
+00:24:43,120 --> 00:24:47,080
+verificados no documento de
+
+530
+00:24:44,760 --> 00:24:50,480
+especificação
+
+531
+00:24:47,080 --> 00:24:52,240
+Ah e a inspeção baseada em perspectiva
+
+532
+00:24:50,480 --> 00:24:56,120
+ela examina a especificação de
+
+533
+00:24:52,240 --> 00:24:59,360
+requisitos considerando a ótica a visão
+
+534
+00:24:56,120 --> 00:25:02,440
+a perspectiva de diferentes interessadas
+
+535
+00:24:59,360 --> 00:25:04,000
+como por exemplo usuários no caso a
+
+536
+00:25:02,440 --> 00:25:06,360
+visão do cliente do funcionário de
+
+537
+00:25:04,000 --> 00:25:08,080
+logística e do agente de encomendas do
+
+538
+00:25:06,360 --> 00:25:13,640
+desenvolvedor do testador do gente
+
+539
+00:25:08,080 --> 00:25:16,880
+projeto do auditor entre outros
+
+540
+00:25:13,640 --> 00:25:19,600
+ah então o objetivo é verificar se as
+
+541
+00:25:16,880 --> 00:25:22,960
+necessidades de cada um desses grupos
+
+542
+00:25:19,600 --> 00:25:25,200
+estão representados adequadamente e se
+
+543
+00:25:22,960 --> 00:25:28,760
+outros erros e anomalias ainda existem e
+
+544
+00:25:25,200 --> 00:25:31,000
+precisam ser retirados
+
+545
+00:25:28,760 --> 00:25:33,679
+então a equipe ela busca garantir que
+
+546
+00:25:31,000 --> 00:25:36,480
+todos os requisitos eles estejam Claros
+
+547
+00:25:33,679 --> 00:25:38,679
+sem erros sem ambiguidades ou quaisquer
+
+548
+00:25:36,480 --> 00:25:41,799
+outras
+
+549
+00:25:38,679 --> 00:25:44,360
+anomalias como nesse caso os requisitos
+
+550
+00:25:41,799 --> 00:25:46,760
+relacionados às notificações
+
+551
+00:25:44,360 --> 00:25:49,159
+automáticas então a equipe verifica com
+
+552
+00:25:46,760 --> 00:25:50,919
+o cliente se as mensagens elas precisam
+
+553
+00:25:49,159 --> 00:25:53,640
+incluir informações sobre atrasos e
+
+554
+00:25:50,919 --> 00:25:55,200
+entregas antecipadas e dessa forma Eles
+
+555
+00:25:53,640 --> 00:25:58,880
+garantem que esse requisito está de
+
+556
+00:25:55,200 --> 00:26:01,840
+acordo com o que é esperado
+
+557
+00:25:58,880 --> 00:26:03,679
+eh durante a fase de criação de valor
+
+558
+00:26:01,840 --> 00:26:06,480
+são aplicadas foram selecionadas as
+
+559
+00:26:03,679 --> 00:26:09,120
+técnicas de qualidade inspeção baseada
+
+560
+00:26:06,480 --> 00:26:11,480
+em cenários e monitoramento de
+
+561
+00:26:09,120 --> 00:26:15,000
+requisitos durante a inspeção baseada em
+
+562
+00:26:11,480 --> 00:26:18,120
+cenários a equipe eh elabora diversos
+
+563
+00:26:15,000 --> 00:26:21,200
+cenários práticos para
+
+564
+00:26:18,120 --> 00:26:23,279
+validar se os requisitos de notificações
+
+565
+00:26:21,200 --> 00:26:25,520
+automáticas e otimização de rotas
+
+566
+00:26:23,279 --> 00:26:28,760
+realmente atendem às necessidades
+
+567
+00:26:25,520 --> 00:26:32,279
+operacionais do sistema ah
+
+568
+00:26:28,760 --> 00:26:34,240
+e cada parte interessada ela avalia se o
+
+569
+00:26:32,279 --> 00:26:36,360
+cenário ela realmente contempla suas
+
+570
+00:26:34,240 --> 00:26:38,640
+necessidades Então ela pode identificar
+
+571
+00:26:36,360 --> 00:26:40,919
+possíveis melhorias ou pode identificar
+
+572
+00:26:38,640 --> 00:26:43,320
+erros e outras anomalias que ainda
+
+573
+00:26:40,919 --> 00:26:43,320
+passaram
+
+574
+00:26:43,640 --> 00:26:47,919
+Ahã já aplicando a técnica de
+
+575
+00:26:45,919 --> 00:26:49,440
+monitoramento de requisitos no momento
+
+576
+00:26:47,919 --> 00:26:51,880
+que as condições de ganho foram
+
+577
+00:26:49,440 --> 00:26:53,720
+estabelecidas então a equipe mapeia
+
+578
+00:26:51,880 --> 00:26:56,000
+essas condições com relação aos
+
+579
+00:26:53,720 --> 00:26:57,480
+requisitos do software isso é feito para
+
+580
+00:26:56,000 --> 00:26:58,840
+garantir que os requisitos eles sejam
+
+581
+00:26:57,480 --> 00:27:01,039
+monitorados
+
+582
+00:26:58,840 --> 00:27:05,200
+tentando evitar que algum aspecto
+
+583
+00:27:01,039 --> 00:27:05,200
+negociado seja perdido seja
+
+584
+00:27:06,080 --> 00:27:13,000
+desconsiderado então Eh durante a fase
+
+585
+00:27:10,000 --> 00:27:15,000
+de criação de valor eh o funcionário de
+
+586
+00:27:13,000 --> 00:27:17,840
+Logística da filial ele revisa um
+
+587
+00:27:15,000 --> 00:27:20,000
+cenário em que a entrega sofre um atraso
+
+588
+00:27:17,840 --> 00:27:22,200
+e a notificação precisa ser enviada
+
+589
+00:27:20,000 --> 00:27:24,440
+automaticamente ao cliente então o
+
+590
+00:27:22,200 --> 00:27:27,720
+cenário ele é validado e integrado ao
+
+591
+00:27:24,440 --> 00:27:30,840
+software e a equipe monitora
+
+592
+00:27:27,720 --> 00:27:32,919
+continuamente Eh esses requisitos para
+
+593
+00:27:30,840 --> 00:27:35,399
+garantir que o sistema de notificações e
+
+594
+00:27:32,919 --> 00:27:38,760
+o mecanismo de otimização de rotas eles
+
+595
+00:27:35,399 --> 00:27:38,760
+funcionem conforme foi
+
+596
+00:27:40,279 --> 00:27:45,279
+negociado finalmente durante a fase de
+
+597
+00:27:42,840 --> 00:27:47,440
+finalização selecionaram-se as técnicas
+
+598
+00:27:45,279 --> 00:27:48,960
+de monitoramento de requisitos e revisão
+
+599
+00:27:47,440 --> 00:27:50,880
+final de
+
+600
+00:27:48,960 --> 00:27:54,279
+consistência então na fase de
+
+601
+00:27:50,880 --> 00:27:56,799
+monitoramento de requisitos a equipe ela
+
+602
+00:27:54,279 --> 00:28:00,600
+revisa todos os requisitos que já foram
+
+603
+00:27:56,799 --> 00:28:03,120
+negociados e garante que eles estão
+
+604
+00:28:00,600 --> 00:28:05,760
+documentados de forma correta e que
+
+605
+00:28:03,120 --> 00:28:07,480
+podem ser implementados então se map é
+
+606
+00:28:05,760 --> 00:28:10,399
+cada requisito para os testes de
+
+607
+00:28:07,480 --> 00:28:12,039
+aceitação final do cliente e tenta-se
+
+608
+00:28:10,399 --> 00:28:14,159
+verificar se cada um deles está
+
+609
+00:28:12,039 --> 00:28:16,559
+associado a uma condição de ganho que
+
+610
+00:28:14,159 --> 00:28:18,880
+foi definida
+
+611
+00:28:16,559 --> 00:28:21,159
+anteriormente e a revisão final de
+
+612
+00:28:18,880 --> 00:28:24,679
+consistência antes de fechar o acordo
+
+613
+00:28:21,159 --> 00:28:28,519
+final a equipe faz uma última revisão
+
+614
+00:28:24,679 --> 00:28:31,440
+para garantir que não ou nenhum conflito
+
+615
+00:28:28,519 --> 00:28:34,320
+ainda exista e que todos os requisitos
+
+616
+00:28:31,440 --> 00:28:37,279
+Eles foram tratados de forma
+
+617
+00:28:34,320 --> 00:28:40,480
+adequada então a equipe ela finaliza o
+
+618
+00:28:37,279 --> 00:28:42,200
+processo garantindo que garantindo que
+
+619
+00:28:40,480 --> 00:28:44,080
+as condições de ganho para as
+
+620
+00:28:42,200 --> 00:28:46,159
+notificações automáticas e para
+
+621
+00:28:44,080 --> 00:28:48,880
+otimização de rotas elas estão
+
+622
+00:28:46,159 --> 00:28:51,279
+vinculadas diretamente aos testes de
+
+623
+00:28:48,880 --> 00:28:54,320
+aceitação e agora nós vamos falar sobre
+
+624
+00:28:51,279 --> 00:28:57,399
+as vantagens da dessa técnica da técnica
+
+625
+00:28:54,320 --> 00:28:59,320
+Easy Quality assurance Então as
+
+626
+00:28:57,399 --> 00:29:01,200
+vantagens são detecção precoce de
+
+627
+00:28:59,320 --> 00:29:03,640
+efeitos prevenção de problemas de
+
+628
+00:29:01,200 --> 00:29:05,679
+qualidade redução de complexidade e
+
+629
+00:29:03,640 --> 00:29:07,240
+riscos e maior confiança nos requisitos
+
+630
+00:29:05,679 --> 00:29:09,519
+finais
+
+631
+00:29:07,240 --> 00:29:13,360
+Eh vamos falar um pouquinho sobre cada
+
+632
+00:29:09,519 --> 00:29:15,320
+uma dessas vantagens então ah detecção
+
+633
+00:29:13,360 --> 00:29:17,799
+precoce de efeitos uma vez que se
+
+634
+00:29:15,320 --> 00:29:20,039
+aplicam eh várias técnicas de garantia
+
+635
+00:29:17,799 --> 00:29:22,799
+deidade de qualidade ou seja várias
+
+636
+00:29:20,039 --> 00:29:25,760
+técnicas de verificação e validação
+
+637
+00:29:22,799 --> 00:29:30,000
+eh
+
+638
+00:29:25,760 --> 00:29:32,760
+eh então isso permite eh identificar
+
+639
+00:29:30,000 --> 00:29:34,799
+defeitos erros anomalias ambiguidades
+
+640
+00:29:32,760 --> 00:29:38,399
+nos requisitos
+
+641
+00:29:34,799 --> 00:29:42,159
+e isso previne problemas maiores
+
+642
+00:29:38,399 --> 00:29:45,399
+H nas fases subsequentes do projeto
+
+643
+00:29:42,159 --> 00:29:47,240
+então evitam que erros surjam durante o
+
+644
+00:29:45,399 --> 00:29:49,559
+projeto durante os testes durante a
+
+645
+00:29:47,240 --> 00:29:51,080
+codificação isso diminui bastante o
+
+646
+00:29:49,559 --> 00:29:53,000
+custo de
+
+647
+00:29:51,080 --> 00:29:55,679
+retrabalho
+
+648
+00:29:53,000 --> 00:29:57,519
+ah durante com relação à vantagem de
+
+649
+00:29:55,679 --> 00:30:00,000
+prevenção de problemas de qualidade
+
+650
+00:29:57,519 --> 00:30:02,679
+então Então as técnicas de qualidade
+
+651
+00:30:00,000 --> 00:30:05,039
+elas tentam garantir que os requisitos
+
+652
+00:30:02,679 --> 00:30:08,480
+acordados eles estão alinhados com os
+
+653
+00:30:05,039 --> 00:30:11,240
+critérios de qualidade do projeto e isso
+
+654
+00:30:08,480 --> 00:30:15,120
+permite isso produz maior precisão e
+
+655
+00:30:11,240 --> 00:30:17,679
+clareza dos requisitos e uma diminuição
+
+656
+00:30:15,120 --> 00:30:17,679
+dos riscos
+
+657
+00:30:18,640 --> 00:30:25,200
+ah com relação à redução e complexidade
+
+658
+00:30:21,440 --> 00:30:28,519
+de riscos novamente as técnicas de ã
+
+659
+00:30:25,200 --> 00:30:31,480
+garantia de qualidade elas
+
+660
+00:30:28,519 --> 00:30:34,120
+permitem reduzir a complexidade do
+
+661
+00:30:31,480 --> 00:30:37,559
+processo de negociação e isso Por
+
+662
+00:30:34,120 --> 00:30:39,519
+conseguinte diminuir os riscos de falhas
+
+663
+00:30:37,559 --> 00:30:41,960
+nos requisitos ou Que hajam Mal
+
+664
+00:30:39,519 --> 00:30:43,679
+entendidos então há uma redução de
+
+665
+00:30:41,960 --> 00:30:47,919
+riscos e Por conseguinte há uma redução
+
+666
+00:30:43,679 --> 00:30:50,960
+de complexidade e a longo prazo o custo
+
+667
+00:30:47,919 --> 00:30:53,159
+de desenvolvimento como um todo eh
+
+668
+00:30:50,960 --> 00:30:55,840
+diminui
+
+669
+00:30:53,159 --> 00:30:58,760
+ã existe maior confiança no nos
+
+670
+00:30:55,840 --> 00:31:01,200
+requisitos finais eh
+
+671
+00:30:58,760 --> 00:31:03,120
+a aplicação das técnicas de qualidade
+
+672
+00:31:01,200 --> 00:31:05,519
+aumenta confiabilidade dos requisitos
+
+673
+00:31:03,120 --> 00:31:08,559
+existe uma maior certeza que eles estão
+
+674
+00:31:05,519 --> 00:31:11,480
+corretos e permite que a que a equipe
+
+675
+00:31:08,559 --> 00:31:14,080
+ela tenha uma segurança maior de que o
+
+676
+00:31:11,480 --> 00:31:16,039
+que foi negociado O que foi acordado
+
+677
+00:31:14,080 --> 00:31:19,720
+será realmente implementado
+
+678
+00:31:16,039 --> 00:31:22,240
+conforme foi definido mas há também
+
+679
+00:31:19,720 --> 00:31:24,760
+desvantagens as desvantagens principais
+
+680
+00:31:22,240 --> 00:31:27,039
+são complexidade do processo demanda por
+
+681
+00:31:24,760 --> 00:31:29,000
+expertise consumo de tempo e custo
+
+682
+00:31:27,039 --> 00:31:31,039
+adicional
+
+683
+00:31:29,000 --> 00:31:33,960
+com relação à complexidade do processo
+
+684
+00:31:31,039 --> 00:31:36,080
+bom eventualmente uma a incorporação de
+
+685
+00:31:33,960 --> 00:31:38,000
+técnicas de qualidade de garantia de
+
+686
+00:31:36,080 --> 00:31:40,039
+qualidade pode adicionar uma
+
+687
+00:31:38,000 --> 00:31:42,279
+complexidade Extra ao processo de
+
+688
+00:31:40,039 --> 00:31:44,679
+negociação de requisitos mas na verdade
+
+689
+00:31:42,279 --> 00:31:47,840
+muitas vezes é o contrário uma vez que
+
+690
+00:31:44,679 --> 00:31:50,279
+elas garantem requisitos livres de erros
+
+691
+00:31:47,840 --> 00:31:52,880
+muitas vezes não há por negociar
+
+692
+00:31:50,279 --> 00:31:55,440
+requisitos porque o conflito na verdade
+
+693
+00:31:52,880 --> 00:31:58,559
+ele se devia aos requisitos estarem mal
+
+694
+00:31:55,440 --> 00:32:00,799
+especificados Então muitos conflitos não
+
+695
+00:31:58,559 --> 00:32:02,159
+chegam a surgir Então na verdade o
+
+696
+00:32:00,799 --> 00:32:06,000
+processo de negociação de requisitos
+
+697
+00:32:02,159 --> 00:32:07,279
+pode até se tornar melhor mais simples
+
+698
+00:32:06,000 --> 00:32:10,880
+mas eventualmente
+
+699
+00:32:07,279 --> 00:32:14,480
+Pode adicionar complexidade a adição
+
+700
+00:32:10,880 --> 00:32:17,919
+dessas técnicas de garantia de
+
+701
+00:32:14,480 --> 00:32:20,120
+qualidade e obviamente a necessidade de
+
+702
+00:32:17,919 --> 00:32:21,279
+realizar revisões adicionais pode tornar
+
+703
+00:32:20,120 --> 00:32:24,279
+o processo mais
+
+704
+00:32:21,279 --> 00:32:26,039
+demorado mas isso se trata do processo
+
+705
+00:32:24,279 --> 00:32:28,919
+de
+
+706
+00:32:26,039 --> 00:32:31,519
+negociação ou nem tanto o processo de
+
+707
+00:32:28,919 --> 00:32:33,559
+negociação mas sim o o processo de de
+
+708
+00:32:31,519 --> 00:32:36,279
+engenharia de requisitos como um todo o
+
+709
+00:32:33,559 --> 00:32:37,519
+processo de especificação de requisitos
+
+710
+00:32:36,279 --> 00:32:40,200
+mas isso
+
+711
+00:32:37,519 --> 00:32:43,039
+eh pode tornar a engenharia de
+
+712
+00:32:40,200 --> 00:32:45,440
+requisitos mais demorada Mas em
+
+713
+00:32:43,039 --> 00:32:48,519
+compensação as outras fases serão mais
+
+714
+00:32:45,440 --> 00:32:51,559
+rápidas porque ah os requisitos estarão
+
+715
+00:32:48,519 --> 00:32:54,600
+corretos completos N sem ambiguidades
+
+716
+00:32:51,559 --> 00:32:57,440
+então não haverá problemas a serem
+
+717
+00:32:54,600 --> 00:32:59,760
+encontradas no projeto ou nos testes ou
+
+718
+00:32:57,440 --> 00:33:03,679
+na modificação Ou pelo menos eles
+
+719
+00:32:59,760 --> 00:33:03,679
+diminuirão muito
+
+720
+00:33:04,840 --> 00:33:10,200
+Ahã uma outra desvantagem pode ser a
+
+721
+00:33:07,720 --> 00:33:12,760
+demanda por expertise como são aplicadas
+
+722
+00:33:10,200 --> 00:33:14,519
+várias técnicas de qualidade ou podem
+
+723
+00:33:12,760 --> 00:33:16,679
+ser aplicadas várias técnicas de
+
+724
+00:33:14,519 --> 00:33:20,320
+garantia de qualidade então é necessário
+
+725
+00:33:16,679 --> 00:33:22,799
+que ã hajam profissionais que tenham
+
+726
+00:33:20,320 --> 00:33:27,159
+experiência em utilizar essas técnicas
+
+727
+00:33:22,799 --> 00:33:29,279
+para identificar defeitos e avaliar o o
+
+728
+00:33:27,159 --> 00:33:31,559
+grau de de severidade dos problemas que
+
+729
+00:33:29,279 --> 00:33:31,559
+foram
+
+730
+00:33:31,600 --> 00:33:35,799
+encontrados bom uma outra possível
+
+731
+00:33:33,799 --> 00:33:37,600
+desvantagem é o consumo de tempo porque
+
+732
+00:33:35,799 --> 00:33:41,559
+já que é necessário fazer essa grande
+
+733
+00:33:37,600 --> 00:33:45,120
+quantidade de revisões e inspeções isso
+
+734
+00:33:41,559 --> 00:33:47,399
+vai consumir um tempo maior o que pode
+
+735
+00:33:45,120 --> 00:33:50,639
+atrasar
+
+736
+00:33:47,399 --> 00:33:54,480
+ã que se passe para as fases seguintes
+
+737
+00:33:50,639 --> 00:33:56,600
+do processo de desenvolvimento e em em
+
+738
+00:33:54,480 --> 00:33:59,880
+projetos com cronogramas restritos isso
+
+739
+00:33:56,600 --> 00:34:02,519
+pode ser um pouco prejudicial mas também
+
+740
+00:33:59,880 --> 00:34:05,960
+é discutível que há um consumo de tempo
+
+741
+00:34:02,519 --> 00:34:08,320
+Inicial porém o resultado pode tornar as
+
+742
+00:34:05,960 --> 00:34:10,200
+outras fases mais rápidas já que Como já
+
+743
+00:34:08,320 --> 00:34:12,879
+foi falado os requisitos estarão
+
+744
+00:34:10,200 --> 00:34:15,040
+realmente corretos Então as outras fases
+
+745
+00:34:12,879 --> 00:34:18,399
+no final poderão ser desenvolvidas mais
+
+746
+00:34:15,040 --> 00:34:21,159
+rápidas gasta a graças ao tempo
+
+747
+00:34:18,399 --> 00:34:24,040
+eh
+
+748
+00:34:21,159 --> 00:34:26,520
+eh aplicado
+
+749
+00:34:24,040 --> 00:34:29,000
+para garantir que os requisitos estão
+
+750
+00:34:26,520 --> 00:34:31,320
+corretos
+
+751
+00:34:29,000 --> 00:34:34,800
+e existe o custo
+
+752
+00:34:31,320 --> 00:34:36,839
+adicional em um primeiro momento pode se
+
+753
+00:34:34,800 --> 00:34:39,399
+pensar que é um custo adicional Porque é
+
+754
+00:34:36,839 --> 00:34:41,359
+necessário aplicar todas essas técnicas
+
+755
+00:34:39,399 --> 00:34:43,399
+Ou pelo menos algumas dessas técnicas de
+
+756
+00:34:41,359 --> 00:34:46,839
+garantia de qualidade
+
+757
+00:34:43,399 --> 00:34:50,159
+então é necessário mais pessoas
+
+758
+00:34:46,839 --> 00:34:52,119
+especializadas nessa nessas técnicas ou
+
+759
+00:34:50,159 --> 00:34:55,599
+então é necessário treinar pessoas
+
+760
+00:34:52,119 --> 00:34:57,880
+nessas técnicas de inspeção e Isso pode
+
+761
+00:34:55,599 --> 00:35:00,160
+impactar o orçamento do projeto mas
+
+762
+00:34:57,880 --> 00:35:03,920
+novamente Isso é uma desvantagem
+
+763
+00:35:00,160 --> 00:35:05,560
+relativa porque ao mesmo tempo que há um
+
+764
+00:35:03,920 --> 00:35:09,200
+custo maior
+
+765
+00:35:05,560 --> 00:35:11,640
+Inicial esse custo se paga ao longo do
+
+766
+00:35:09,200 --> 00:35:14,240
+projeto nas fases seguintes e ao longo
+
+767
+00:35:11,640 --> 00:35:16,880
+da quando for necessário manter e
+
+768
+00:35:14,240 --> 00:35:19,680
+evoluir o software Então
+
+769
+00:35:16,880 --> 00:35:22,760
+existe essa desvantagem não chega a ser
+
+770
+00:35:19,680 --> 00:35:24,880
+uma desvantagem real se as técnicas
+
+771
+00:35:22,760 --> 00:35:29,200
+foram aplicadas de maneira
+
+772
+00:35:24,880 --> 00:35:35,040
+correta Porque existe uma
+
+773
+00:35:29,200 --> 00:35:38,079
+uma lenda uma má informação uma opinião
+
+774
+00:35:35,040 --> 00:35:40,520
+errada de que técnicas de verificação e
+
+775
+00:35:38,079 --> 00:35:42,280
+validação aumentam o custo do
+
+776
+00:35:40,520 --> 00:35:44,839
+desenvolvimento de software mas na
+
+777
+00:35:42,280 --> 00:35:47,160
+verdade é o contrário elas diminuem o
+
+778
+00:35:44,839 --> 00:35:49,680
+custo já que elas identificam muitos dos
+
+779
+00:35:47,160 --> 00:35:52,200
+erros muitos dos riscos dos requisitos
+
+780
+00:35:49,680 --> 00:35:54,440
+Logo no início não deixam que eles sejam
+
+781
+00:35:52,200 --> 00:35:57,640
+descobertos em fases posteriores onde
+
+782
+00:35:54,440 --> 00:35:59,160
+corrigir esses erros eh se torna muito
+
+783
+00:35:57,640 --> 00:36:02,200
+muito mais
+
+784
+00:35:59,160 --> 00:36:04,160
+caro bom e nós terminamos mais essa
+
+785
+00:36:02,200 --> 00:36:06,880
+técnica de negociação
+
+786
+00:36:04,160 --> 00:36:09,359
+Ah eu espero que vocês tenham
+
+787
+00:36:06,880 --> 00:36:12,480
+considerado essa aula válida eu espero
+
+788
+00:36:09,359 --> 00:36:14,280
+que vocês tenham gostado desse conteúdo
+
+789
+00:36:12,480 --> 00:36:17,119
+se vocês gostaram desse vídeo eu peço
+
+790
+00:36:14,280 --> 00:36:18,599
+que vocês curtam esse essa aula
+
+791
+00:36:17,119 --> 00:36:20,640
+compartilhem com quem possa se
+
+792
+00:36:18,599 --> 00:36:22,560
+interessar pelo assunto e se ainda não
+
+793
+00:36:20,640 --> 00:36:25,319
+estão inscritos eu peço que se inscrevam
+
+794
+00:36:22,560 --> 00:36:28,960
+no canal obrigado pela atenção nós nos
+
+795
+00:36:25,319 --> 00:36:28,960
+vemos nas próximas aulas
+

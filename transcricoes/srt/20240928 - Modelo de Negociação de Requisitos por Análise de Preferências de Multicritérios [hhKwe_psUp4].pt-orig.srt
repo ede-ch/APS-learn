@@ -1,0 +1,1976 @@
+1
+00:00:01,280 --> 00:00:05,240
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,120 --> 00:00:07,240
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,240 --> 00:00:09,040
+professor Jenes GES e eu já atuo na área
+
+4
+00:00:07,240 --> 00:00:10,519
+de modelagem de software há vários anos
+
+5
+00:00:09,040 --> 00:00:12,000
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,519 --> 00:00:13,360
+o assunto e eu já ministrei diversas
+
+7
+00:00:12,000 --> 00:00:14,679
+palestras de cursos técnicos sobre
+
+8
+00:00:13,360 --> 00:00:17,439
+modelagem de software utilizando a
+
+9
+00:00:14,679 --> 00:00:19,480
+linguagem M na aula de hoje eu vou dar
+
+10
+00:00:17,439 --> 00:00:22,439
+continuidade ao tema sobre negociação de
+
+11
+00:00:19,480 --> 00:00:25,720
+requisitos dessa vez abordando o modelo
+
+12
+00:00:22,439 --> 00:00:28,439
+de negociação Baseado Em análise de
+
+13
+00:00:25,720 --> 00:00:30,400
+preferências de mul por multicritérios
+
+14
+00:00:28,439 --> 00:00:33,519
+ou MPN
+
+15
+00:00:30,400 --> 00:00:33,519
+Vamos então iniciar nossa
+
+16
+00:00:35,960 --> 00:00:41,960
+aula então como eu falei essa é a quarta
+
+17
+00:00:38,920 --> 00:00:46,360
+aula sobre negociação de requisitos e o
+
+18
+00:00:41,960 --> 00:00:49,039
+tema dessa aula é o modelo M que
+
+19
+00:00:46,360 --> 00:00:52,000
+significa multicriteria preference
+
+20
+00:00:49,039 --> 00:00:53,559
+analysis requirement negociation ou
+
+21
+00:00:52,000 --> 00:00:55,120
+modelo de negociação de requisitos por
+
+22
+00:00:53,559 --> 00:00:57,280
+análise de preferência de
+
+23
+00:00:55,120 --> 00:01:00,280
+multicritérios Então vamos iniciar nosso
+
+24
+00:00:57,280 --> 00:01:00,280
+conteúdo
+
+25
+00:01:00,879 --> 00:01:05,960
+Então esse é um modelo de negociação
+
+26
+00:01:03,600 --> 00:01:09,040
+leve porém
+
+27
+00:01:05,960 --> 00:01:11,240
+sistemático ele tem oito fases bem
+
+28
+00:01:09,040 --> 00:01:14,840
+definidas que nós vamos estudar ao longo
+
+29
+00:01:11,240 --> 00:01:17,200
+desse vídeo e como todo mundo é
+
+30
+00:01:14,840 --> 00:01:20,960
+negociação ele tem o objetivo de servir
+
+31
+00:01:17,200 --> 00:01:24,280
+de guia para as partes interessadas na
+
+32
+00:01:20,960 --> 00:01:26,320
+avaliação negociação e concordância
+
+33
+00:01:24,280 --> 00:01:31,040
+sobre alternativas para a solução de
+
+34
+00:01:26,320 --> 00:01:31,040
+conflitos entre requisitos
+
+35
+00:01:33,079 --> 00:01:42,040
+eh esse esse modelo
+
+36
+00:01:36,920 --> 00:01:45,399
+ele é baseado na no modelo Win Win ou
+
+37
+00:01:42,040 --> 00:01:50,040
+ganha ganha que já foi ensinado em
+
+38
+00:01:45,399 --> 00:01:51,560
+vídeos anteriores ele adota ou adapta
+
+39
+00:01:50,040 --> 00:01:55,439
+muitas de suas
+
+40
+00:01:51,560 --> 00:01:56,920
+atividades então o mne ele usa a teoria
+
+41
+00:01:55,439 --> 00:01:59,399
+de análise de preferência de
+
+42
+00:01:56,920 --> 00:02:01,880
+multicritérios nós vamos explicar ao
+
+43
+00:01:59,399 --> 00:02:05,360
+longo de vídeo é importante lembrar que
+
+44
+00:02:01,880 --> 00:02:08,560
+todos esses métodos de negociação eles
+
+45
+00:02:05,360 --> 00:02:10,440
+são úteis desde que as partes
+
+46
+00:02:08,560 --> 00:02:13,160
+interessadas as partes envolvidas no
+
+47
+00:02:10,440 --> 00:02:16,920
+conflito estejam dispostas a negociar
+
+48
+00:02:13,160 --> 00:02:21,160
+ele não funciona se alguma das partes
+
+49
+00:02:16,920 --> 00:02:22,879
+não esteja disposta a ceder nada na
+
+50
+00:02:21,160 --> 00:02:25,480
+negociação
+
+51
+00:02:22,879 --> 00:02:28,040
+mas ã
+
+52
+00:02:25,480 --> 00:02:31,000
+havendo pessoas razoavelmente
+
+53
+00:02:28,040 --> 00:02:35,680
+civilizadas e Raz razoavelmente
+
+54
+00:02:31,000 --> 00:02:39,000
+dispostas a ajudar a resolver o conflito
+
+55
+00:02:35,680 --> 00:02:41,800
+durante a negociação essas técnicas
+
+56
+00:02:39,000 --> 00:02:45,400
+funcionam bom então vamos continuar o
+
+57
+00:02:41,800 --> 00:02:45,400
+assunto então
+
+58
+00:02:46,440 --> 00:02:52,560
+Eh incorporou-se A análise de
+
+59
+00:02:49,280 --> 00:02:56,000
+preferência de multicritérios ao modelo
+
+60
+00:02:52,560 --> 00:02:57,640
+ganha ganha de forma a determinar
+
+61
+00:02:56,000 --> 00:03:01,280
+critérios que devem ser considerados
+
+62
+00:02:57,640 --> 00:03:04,159
+pelo grupo diversos possíveis critérios
+
+63
+00:03:01,280 --> 00:03:06,440
+e também para avaliar o desempenho
+
+64
+00:03:04,159 --> 00:03:08,959
+alternativo de cada um desses critérios
+
+65
+00:03:06,440 --> 00:03:13,239
+com relação
+
+66
+00:03:08,959 --> 00:03:16,560
+as condições de ganho de cada parte
+
+67
+00:03:13,239 --> 00:03:18,080
+interessada e também para el citar as
+
+68
+00:03:16,560 --> 00:03:20,560
+preferências relativas sobre os
+
+69
+00:03:18,080 --> 00:03:24,640
+critérios de cada participante do
+
+70
+00:03:20,560 --> 00:03:26,680
+grupo então o MP ele fornece um conjunto
+
+71
+00:03:24,640 --> 00:03:30,200
+de oito atividades
+
+72
+00:03:26,680 --> 00:03:33,239
+estruturadas que servem para para
+
+73
+00:03:30,200 --> 00:03:37,159
+auxiliar as partes interessadas a
+
+74
+00:03:33,239 --> 00:03:41,120
+entender as perspectivas umas das outras
+
+75
+00:03:37,159 --> 00:03:47,280
+então Por meio dessa
+
+76
+00:03:41,120 --> 00:03:51,239
+a compreensão é possível chegar a um
+
+77
+00:03:47,280 --> 00:03:53,239
+acordo as fases do MPN são elicitar
+
+78
+00:03:51,239 --> 00:03:55,760
+condições de ganho identificar questões
+
+79
+00:03:53,239 --> 00:03:58,239
+ou conflitos explorar opções de
+
+80
+00:03:55,760 --> 00:04:00,879
+resolução de conflito explorar critérios
+
+81
+00:03:58,239 --> 00:04:03,480
+objetivos avaliar opções baseadas nos
+
+82
+00:04:00,879 --> 00:04:06,040
+critérios avaliar os pesos relativos dos
+
+83
+00:04:03,480 --> 00:04:08,640
+critérios por cada parte interessada
+
+84
+00:04:06,040 --> 00:04:11,720
+classificar as opções e a última
+
+85
+00:04:08,640 --> 00:04:13,799
+atividade é a pós análise para
+
+86
+00:04:11,720 --> 00:04:15,359
+concordância vamos falar um pouco sobre
+
+87
+00:04:13,799 --> 00:04:18,199
+cada uma
+
+88
+00:04:15,359 --> 00:04:20,079
+delas então com relação à elão à
+
+89
+00:04:18,199 --> 00:04:22,360
+elicitação de condições de ganho ou
+
+90
+00:04:20,079 --> 00:04:25,759
+condições de Vitória
+
+91
+00:04:22,360 --> 00:04:28,840
+é bastante semelhante às técnicas de
+
+92
+00:04:25,759 --> 00:04:32,320
+negociação ã ensinadas anteriormente
+
+93
+00:04:28,840 --> 00:04:34,479
+como a ganha ganha onde cada parte
+
+94
+00:04:32,320 --> 00:04:36,240
+interessada ela identifica as suas
+
+95
+00:04:34,479 --> 00:04:39,160
+condições de ganho ou condições de
+
+96
+00:04:36,240 --> 00:04:42,120
+Vitória basicamente as condições de
+
+97
+00:04:39,160 --> 00:04:45,039
+ganho determinam as necessidades que a
+
+98
+00:04:42,120 --> 00:04:47,080
+parte interessada tem a respeito do
+
+99
+00:04:45,039 --> 00:04:49,520
+sistema os objetivos que ela pretende
+
+100
+00:04:47,080 --> 00:04:54,560
+alcançar as restrições que ela precisa
+
+101
+00:04:49,520 --> 00:04:57,160
+obedecer Então essa fase ela fornece
+
+102
+00:04:54,560 --> 00:04:59,960
+uma uma base para identificar as
+
+103
+00:04:57,160 --> 00:05:03,759
+características ideais do projeto do
+
+104
+00:04:59,960 --> 00:05:08,280
+ponto de vista de cada parte interessada
+
+105
+00:05:03,759 --> 00:05:10,720
+a a segunda fase ou segundo atividade é
+
+106
+00:05:08,280 --> 00:05:15,600
+identificar questões ou conflitos então
+
+107
+00:05:10,720 --> 00:05:19,120
+uma questão eh ocorre quando
+
+108
+00:05:15,600 --> 00:05:23,319
+a duas ou mais condições de ganho elas
+
+109
+00:05:19,120 --> 00:05:27,520
+se contradizem elas T um impacto
+
+110
+00:05:23,319 --> 00:05:31,479
+negativo umas sobre as outras então
+
+111
+00:05:27,520 --> 00:05:33,840
+Eh na fase de ent ação de questões Então
+
+112
+00:05:31,479 --> 00:05:38,120
+as condições de ganho de cada parte
+
+113
+00:05:33,840 --> 00:05:41,199
+interessada eh São revisadas e
+
+114
+00:05:38,120 --> 00:05:45,000
+possivelmente podem ocorrer podem ser
+
+115
+00:05:41,199 --> 00:05:48,479
+identificados conflitos diretos ou
+
+116
+00:05:45,000 --> 00:05:52,039
+potenciais então em situações em que as
+
+117
+00:05:48,479 --> 00:05:55,560
+condições de ganho elas entram em
+
+118
+00:05:52,039 --> 00:05:58,000
+conflito já na fase de explorar opções
+
+119
+00:05:55,560 --> 00:06:01,000
+de resolução de conflitos Então as
+
+120
+00:05:58,000 --> 00:06:04,199
+partes interessadas elas procuram gerar
+
+121
+00:06:01,000 --> 00:06:08,039
+alternativas para a solução do conflito
+
+122
+00:06:04,199 --> 00:06:10,280
+Então são geradas uma lista de opções
+
+123
+00:06:08,039 --> 00:06:12,280
+que enfatizam as características
+
+124
+00:06:10,280 --> 00:06:14,800
+preferidas por cada uma das partes
+
+125
+00:06:12,280 --> 00:06:17,080
+interessadas mas que tentam incluir
+
+126
+00:06:14,800 --> 00:06:19,560
+algum alguma forma de balanço alguma
+
+127
+00:06:17,080 --> 00:06:21,919
+forma de Equilíbrio eh de forma a
+
+128
+00:06:19,560 --> 00:06:24,960
+representar as condições necessárias
+
+129
+00:06:21,919 --> 00:06:24,960
+para todas as partes
+
+130
+00:06:25,240 --> 00:06:32,280
+interessadas já na fase de explorar
+
+131
+00:06:27,720 --> 00:06:35,520
+critérios objetivos eh bom então são são
+
+132
+00:06:32,280 --> 00:06:38,120
+eh determinados são estabelecidos
+
+133
+00:06:35,520 --> 00:06:40,960
+critérios de importância ou seja se
+
+134
+00:06:38,120 --> 00:06:44,800
+estabelece os critérios utilizados para
+
+135
+00:06:40,960 --> 00:06:48,199
+avaliar a cada uma das opções então
+
+136
+00:06:44,800 --> 00:06:51,440
+esses critérios eles podem ser relativos
+
+137
+00:06:48,199 --> 00:06:54,919
+a custos prazos qualidade impacto no
+
+138
+00:06:51,440 --> 00:06:58,319
+usuário ou nível de risco entre outras
+
+139
+00:06:54,919 --> 00:07:01,000
+possibilidades então o objetivo nesta
+
+140
+00:06:58,319 --> 00:07:03,440
+nesta fase é garantir que as opções
+
+141
+00:07:01,000 --> 00:07:06,840
+sejam avaliadas de maneira
+
+142
+00:07:03,440 --> 00:07:09,639
+objetiva E além disso se tenta também
+
+143
+00:07:06,840 --> 00:07:12,400
+identificar a as opções sobre
+
+144
+00:07:09,639 --> 00:07:15,240
+consideração e pontuar os critérios
+
+145
+00:07:12,400 --> 00:07:17,720
+identificados e também determinar H
+
+146
+00:07:15,240 --> 00:07:20,759
+relações de tradeoff no sentido em que
+
+147
+00:07:17,720 --> 00:07:25,360
+eh De que maneira as partes interessadas
+
+148
+00:07:20,759 --> 00:07:27,720
+estão dispostas a negociar a as suas
+
+149
+00:07:25,360 --> 00:07:30,879
+condições de
+
+150
+00:07:27,720 --> 00:07:34,280
+ganho ainda
+
+151
+00:07:30,879 --> 00:07:36,639
+depois disso cada parte interessada ela
+
+152
+00:07:34,280 --> 00:07:39,360
+poderá avaliar as suas funções de
+
+153
+00:07:36,639 --> 00:07:42,080
+negociação com o propósito de
+
+154
+00:07:39,360 --> 00:07:45,039
+compartilhar características das opções
+
+155
+00:07:42,080 --> 00:07:48,560
+para a solução do conflito
+
+156
+00:07:45,039 --> 00:07:50,800
+que podem ser consideradas bastante
+
+157
+00:07:48,560 --> 00:07:54,800
+bastante importantes para as outras
+
+158
+00:07:50,800 --> 00:07:58,120
+partes interessadas então no momento que
+
+159
+00:07:54,800 --> 00:08:01,240
+ocorre esse esse compartilhamento isso
+
+160
+00:07:58,120 --> 00:08:04,400
+permite uma melhor compreensão do que
+
+161
+00:08:01,240 --> 00:08:08,759
+cada parte interessada deseja e forma
+
+162
+00:08:04,400 --> 00:08:11,759
+uma base para projetos de sistemas mais
+
+163
+00:08:08,759 --> 00:08:11,759
+avançados mais
+
+164
+00:08:12,000 --> 00:08:17,599
+robustos na fase de avaliar as opções
+
+165
+00:08:14,720 --> 00:08:20,080
+baseadas nos critérios então Eh cada
+
+166
+00:08:17,599 --> 00:08:22,800
+parte interessada avaria o desempenho de
+
+167
+00:08:20,080 --> 00:08:25,479
+cada opção com base em cada critério que
+
+168
+00:08:22,800 --> 00:08:27,599
+foi listado anteriormente Então as
+
+169
+00:08:25,479 --> 00:08:31,759
+pontuações elas são avaliadas para cada
+
+170
+00:08:27,599 --> 00:08:33,959
+uma das opções em cada critério e essa
+
+171
+00:08:31,759 --> 00:08:36,880
+pontuação ela precisa refletir como cada
+
+172
+00:08:33,959 --> 00:08:40,320
+parte interessada valoriza o desempenho
+
+173
+00:08:36,880 --> 00:08:42,399
+de cada opção relativo a cada critério
+
+174
+00:08:40,320 --> 00:08:44,519
+essa atividade Então tenta encontrar a
+
+175
+00:08:42,399 --> 00:08:47,160
+melhor opção para cada conflito
+
+176
+00:08:44,519 --> 00:08:48,839
+considerandoos critérios elicitados nas
+
+177
+00:08:47,160 --> 00:08:51,480
+etapas
+
+178
+00:08:48,839 --> 00:08:54,040
+anteriores depois são avaliados os pesos
+
+179
+00:08:51,480 --> 00:08:56,240
+relativos dos critérios por cada parte
+
+180
+00:08:54,040 --> 00:08:59,000
+interessada então nessa atividade são
+
+181
+00:08:56,240 --> 00:09:00,160
+obtidos os pesos relativos para os
+
+182
+00:08:59,000 --> 00:09:02,839
+critérios
+
+183
+00:09:00,160 --> 00:09:05,320
+relacionados a cada parte interessada e
+
+184
+00:09:02,839 --> 00:09:08,279
+se avalia a importância desses critérios
+
+185
+00:09:05,320 --> 00:09:10,560
+no desenvolvimento do sistema assim o
+
+186
+00:09:08,279 --> 00:09:13,320
+critério que tiver o peso mais alto será
+
+187
+00:09:10,560 --> 00:09:13,320
+considerado mais
+
+188
+00:09:16,959 --> 00:09:23,760
+importante ainda nós temos depois a
+
+189
+00:09:20,320 --> 00:09:26,680
+atividade classificar as opções então
+
+190
+00:09:23,760 --> 00:09:29,839
+levando em consideração os resultados
+
+191
+00:09:26,680 --> 00:09:32,480
+das atividades anteriores
+
+192
+00:09:29,839 --> 00:09:34,399
+as opções elas são classificadas por
+
+193
+00:09:32,480 --> 00:09:36,920
+cada uma das partes interessadas levando
+
+194
+00:09:34,399 --> 00:09:40,880
+em consideração a ordem de preferência
+
+195
+00:09:36,920 --> 00:09:43,680
+Então essa classificação ela permite Ou
+
+196
+00:09:40,880 --> 00:09:45,519
+pelo menos auxilia a identificar quais
+
+197
+00:09:43,680 --> 00:09:47,720
+opções são consideradas mais adequados
+
+198
+00:09:45,519 --> 00:09:50,399
+para resolver os
+
+199
+00:09:47,720 --> 00:09:53,480
+conflitos e Finalmente nós temos após
+
+200
+00:09:50,399 --> 00:09:56,120
+análise para a concordância então H
+
+201
+00:09:53,480 --> 00:09:58,839
+nesse momento se busca
+
+202
+00:09:56,120 --> 00:10:01,000
+alcançar a convergência das partes
+
+203
+00:09:58,839 --> 00:10:03,440
+interess
+
+204
+00:10:01,000 --> 00:10:07,360
+para que se chegue a uma solução
+
+205
+00:10:03,440 --> 00:10:09,040
+satisfatória para todas elas então Eh o
+
+206
+00:10:07,360 --> 00:10:10,720
+m Partner então ele fornece um meio
+
+207
+00:10:09,040 --> 00:10:12,440
+sistemático para identificar as
+
+208
+00:10:10,720 --> 00:10:16,160
+condições de ganho de todas as partes
+
+209
+00:10:12,440 --> 00:10:21,560
+interessadas e analisar
+
+210
+00:10:16,160 --> 00:10:25,000
+ah essas essas essas condições de ganho
+
+211
+00:10:21,560 --> 00:10:27,600
+por meio de multicritérios então cada
+
+212
+00:10:25,000 --> 00:10:29,839
+visão de parte interessada de cada
+
+213
+00:10:27,600 --> 00:10:33,000
+desempenho de opção sobre cada critério
+
+214
+00:10:29,839 --> 00:10:34,399
+considerado importante é analisada e
+
+215
+00:10:33,000 --> 00:10:37,320
+quantificada
+
+216
+00:10:34,399 --> 00:10:39,120
+eh Aqui nós temos uma figura
+
+217
+00:10:37,320 --> 00:10:42,160
+representando as fases do
+
+218
+00:10:39,120 --> 00:10:43,639
+MPN no passo um são el citadas as
+
+219
+00:10:42,160 --> 00:10:45,600
+condições de ganho no Passo dois são
+
+220
+00:10:43,639 --> 00:10:48,720
+identificadas as questões ou seja
+
+221
+00:10:45,600 --> 00:10:51,600
+possíveis conflitos no Passo três são
+
+222
+00:10:48,720 --> 00:10:55,279
+exploradas opções de solução de conflito
+
+223
+00:10:51,600 --> 00:10:57,760
+nos dos Passos Quatro a s eles estão eh
+
+224
+00:10:55,279 --> 00:11:00,040
+englobados na análise de preferências
+
+225
+00:10:57,760 --> 00:11:01,760
+onde são explorados critérios objetivos
+
+226
+00:11:00,040 --> 00:11:04,240
+avaliados as opções baseadas nos
+
+227
+00:11:01,760 --> 00:11:06,480
+critérios avaliados os pesos relativos
+
+228
+00:11:04,240 --> 00:11:08,680
+dos critérios por cada parte interessada
+
+229
+00:11:06,480 --> 00:11:10,000
+e as opções são classificadas de acordo
+
+230
+00:11:08,680 --> 00:11:12,639
+com esses
+
+231
+00:11:10,000 --> 00:11:15,680
+pesos finalmente é feita pós análise
+
+232
+00:11:12,639 --> 00:11:17,600
+para concordância onde as pessoas tentam
+
+233
+00:11:15,680 --> 00:11:20,519
+chegar a um consenso
+
+234
+00:11:17,600 --> 00:11:22,920
+Ah esse passo ele leva em consideração
+
+235
+00:11:20,519 --> 00:11:26,480
+ainda as condições de ganho determinadas
+
+236
+00:11:22,920 --> 00:11:26,480
+no Passo ã no passo
+
+237
+00:11:27,480 --> 00:11:33,920
+um a agora nós vamos apresentar um
+
+238
+00:11:30,680 --> 00:11:36,399
+exemplo de como aplicar o
+
+239
+00:11:33,920 --> 00:11:39,279
+mpar vamos primeiro falar sobre o
+
+240
+00:11:36,399 --> 00:11:43,000
+cenário existe uma empresa de entrega de
+
+241
+00:11:39,279 --> 00:11:44,959
+encomendas global que está desenvolvendo
+
+242
+00:11:43,000 --> 00:11:47,200
+um sistema para controle de encomendas
+
+243
+00:11:44,959 --> 00:11:48,480
+para que possa gerenciar melhor as suas
+
+244
+00:11:47,200 --> 00:11:51,519
+operações
+
+245
+00:11:48,480 --> 00:11:52,839
+eh Existem duas partes interessadas
+
+246
+00:11:51,519 --> 00:11:55,519
+principais que estão envolvidas no
+
+247
+00:11:52,839 --> 00:11:56,760
+processo a o departamento de gerência de
+
+248
+00:11:55,519 --> 00:11:59,639
+encomendas e o departamento de
+
+249
+00:11:56,760 --> 00:12:02,600
+Tecnologia de Informação o a a gerência
+
+250
+00:11:59,639 --> 00:12:06,760
+de encomendas como o nome já diz ela
+
+251
+00:12:02,600 --> 00:12:08,839
+tenta garantir que as operações na fil
+
+252
+00:12:06,760 --> 00:12:11,839
+nas filiais e nas distribuidoras
+
+253
+00:12:08,839 --> 00:12:14,079
+parceiras sejam realizadas a
+
+254
+00:12:11,839 --> 00:12:15,920
+contento enquanto que o departamento de
+
+255
+00:12:14,079 --> 00:12:17,720
+Tecnologia de Informação ele é o
+
+256
+00:12:15,920 --> 00:12:19,440
+responsável propriamente dito pela
+
+257
+00:12:17,720 --> 00:12:23,160
+implementação e manutenção do novo
+
+258
+00:12:19,440 --> 00:12:26,160
+sistema então aqui o foco da negociação
+
+259
+00:12:23,160 --> 00:12:30,040
+eh enfoca as funcionalidades específicas
+
+260
+00:12:26,160 --> 00:12:32,920
+relacionadas ao desempenho do sistema
+
+261
+00:12:30,040 --> 00:12:35,279
+Então primeiramente na fase de elicitar
+
+262
+00:12:32,920 --> 00:12:37,160
+condições de ganho então cada parte
+
+263
+00:12:35,279 --> 00:12:39,959
+interessada irá expressar as suas
+
+264
+00:12:37,160 --> 00:12:42,279
+condições de ganho ou de Vitória Então
+
+265
+00:12:39,959 --> 00:12:45,440
+as condições de ganho para a gerência de
+
+266
+00:12:42,279 --> 00:12:47,480
+encomenda são ela precisa de um sistema
+
+267
+00:12:45,440 --> 00:12:49,959
+robusto que suporte um grande volume de
+
+268
+00:12:47,480 --> 00:12:52,519
+transações e que ofereça atualizações em
+
+269
+00:12:49,959 --> 00:12:56,480
+tempo real sobre o estatus das
+
+270
+00:12:52,519 --> 00:12:59,279
+encomendas já o departamento ti ele
+
+271
+00:12:56,480 --> 00:13:02,839
+necessita de um sistema que seja fácil
+
+272
+00:12:59,279 --> 00:13:05,360
+de manter escalável e seguro e que evite
+
+273
+00:13:02,839 --> 00:13:08,240
+sobrecarga e
+
+274
+00:13:05,360 --> 00:13:10,480
+vulnerabilidades onde está o conflito a
+
+275
+00:13:08,240 --> 00:13:12,360
+gerência de encomendas Agora nós estamos
+
+276
+00:13:10,480 --> 00:13:15,160
+na atividade de identificar questões
+
+277
+00:13:12,360 --> 00:13:17,320
+então questões são conflitos então a
+
+278
+00:13:15,160 --> 00:13:20,760
+agência de encomendas ela deseja um
+
+279
+00:13:17,320 --> 00:13:23,600
+sistema de tempo real que seja altamente
+
+280
+00:13:20,760 --> 00:13:25,440
+responsvel e portanto irá exigir
+
+281
+00:13:23,600 --> 00:13:26,959
+servidores bastante poderosos nós
+
+282
+00:13:25,440 --> 00:13:30,160
+teremos que fazer um investimento forte
+
+283
+00:13:26,959 --> 00:13:32,839
+em hardware também porém o departamento
+
+284
+00:13:30,160 --> 00:13:35,839
+de Tecnologia de Informação ele possui a
+
+285
+00:13:32,839 --> 00:13:38,680
+preocupação de que ao implementar essas
+
+286
+00:13:35,839 --> 00:13:40,959
+exigências isso torne o sistema difícil
+
+287
+00:13:38,680 --> 00:13:42,880
+de escalar e aumente os custos de
+
+288
+00:13:40,959 --> 00:13:46,440
+manutenção e
+
+289
+00:13:42,880 --> 00:13:48,399
+segurança bom então nós vamos paraa
+
+290
+00:13:46,440 --> 00:13:52,320
+atividade explorar opções de solução de
+
+291
+00:13:48,399 --> 00:13:55,120
+conflito Então as partes interessadas
+
+292
+00:13:52,320 --> 00:13:58,759
+conversaram ouviram a perspectiva de
+
+293
+00:13:55,120 --> 00:14:00,920
+cada lado entenderam essas perspectivas
+
+294
+00:13:58,759 --> 00:14:04,560
+e cada uma sugeriu opções para tentar
+
+295
+00:14:00,920 --> 00:14:08,040
+resolver o conflito então foram eh
+
+296
+00:14:04,560 --> 00:14:10,199
+levantadas eh três possíveis opções
+
+297
+00:14:08,040 --> 00:14:12,360
+opção um implementar um sistema com
+
+298
+00:14:10,199 --> 00:14:14,040
+atualizações em tempo real mas com
+
+299
+00:14:12,360 --> 00:14:15,240
+limite sobre a quantidade de dados
+
+300
+00:14:14,040 --> 00:14:17,880
+transferidos
+
+301
+00:14:15,240 --> 00:14:20,199
+simultaneamente opção dois criar um
+
+302
+00:14:17,880 --> 00:14:22,160
+sistema com atualizações periódicas em
+
+303
+00:14:20,199 --> 00:14:24,600
+intervalos curtos ao invés de
+
+304
+00:14:22,160 --> 00:14:26,839
+autorizações deem tempo real opção três
+
+305
+00:14:24,600 --> 00:14:29,399
+desenvolver o sistema em fases começando
+
+306
+00:14:26,839 --> 00:14:32,680
+com o volume de transações moderado e
+
+307
+00:14:29,399 --> 00:14:35,880
+conforme a infraestrutura for
+
+308
+00:14:32,680 --> 00:14:35,880
+otimizada bom
+
+309
+00:14:36,079 --> 00:14:43,320
+ah agora vai se explorar os critérios
+
+310
+00:14:38,959 --> 00:14:46,000
+objetivos Então as partes definem
+
+311
+00:14:43,320 --> 00:14:48,040
+estabelecem quais critérios guiarão a
+
+312
+00:14:46,000 --> 00:14:51,160
+escolha da melhor opção então para
+
+313
+00:14:48,040 --> 00:14:52,639
+gerência de encomenda nessa ordem os
+
+314
+00:14:51,160 --> 00:14:55,360
+critérios mais importantes são
+
+315
+00:14:52,639 --> 00:14:57,399
+desempenho escalabilidade e impacto no
+
+316
+00:14:55,360 --> 00:14:59,040
+atendimento ao cliente enquanto que para
+
+317
+00:14:57,399 --> 00:15:02,160
+o departamento de Tecnologia de
+
+318
+00:14:59,040 --> 00:15:04,320
+informação os critérios são manutenção
+
+319
+00:15:02,160 --> 00:15:05,519
+custos segurança e capacidade de
+
+320
+00:15:04,320 --> 00:15:10,240
+escalabilidade
+
+321
+00:15:05,519 --> 00:15:12,399
+futura bom Ah então nós passamos para a
+
+322
+00:15:10,240 --> 00:15:15,639
+atividade avaliar opções baseadas nos
+
+323
+00:15:12,399 --> 00:15:19,320
+critérios que foram ã elicitados na
+
+324
+00:15:15,639 --> 00:15:21,600
+atividade anterior então cada uma das
+
+325
+00:15:19,320 --> 00:15:24,480
+opções é avaliada considerando esses
+
+326
+00:15:21,600 --> 00:15:27,279
+critérios a opção um ela atende ao
+
+327
+00:15:24,480 --> 00:15:30,240
+desempenho desejado porém ela aumenta os
+
+328
+00:15:27,279 --> 00:15:33,720
+custos de manutenção já a opção dois ela
+
+329
+00:15:30,240 --> 00:15:36,240
+reduz custos todavia ela compromete o
+
+330
+00:15:33,720 --> 00:15:36,920
+desempenho que é desejado pela gerência
+
+331
+00:15:36,240 --> 00:15:39,720
+de
+
+332
+00:15:36,920 --> 00:15:41,279
+encomendas finalmente a opção três ela
+
+333
+00:15:39,720 --> 00:15:44,160
+equilibra a demanda de desempenho
+
+334
+00:15:41,279 --> 00:15:47,720
+Inicial e também oferece espaço para
+
+335
+00:15:44,160 --> 00:15:51,399
+otimizações futuras mas ela pode levar
+
+336
+00:15:47,720 --> 00:15:51,399
+mais tempo para ser implementada
+
+337
+00:15:52,279 --> 00:15:56,959
+ah em seguida vão se avaliar os pesos
+
+338
+00:15:55,040 --> 00:15:59,040
+relativos dos critérios por cada parte
+
+339
+00:15:56,959 --> 00:16:01,480
+interessada
+
+340
+00:15:59,040 --> 00:16:03,560
+Então as partes interessadas eles elas
+
+341
+00:16:01,480 --> 00:16:06,040
+atribuem pesos diferentes para os
+
+342
+00:16:03,560 --> 00:16:09,240
+critérios então para a gerência de
+
+343
+00:16:06,040 --> 00:16:11,160
+encomendas um peso maior é atribuído ao
+
+344
+00:16:09,240 --> 00:16:14,199
+desempenho ele tem a prioridade mais
+
+345
+00:16:11,160 --> 00:16:16,680
+alta e o menor na escalabilidade
+
+346
+00:16:14,199 --> 00:16:17,759
+imediata já o departamento de Tecnologia
+
+347
+00:16:16,680 --> 00:16:21,360
+de Informação
+
+348
+00:16:17,759 --> 00:16:23,639
+H atribui O maior peso à manutenção e
+
+349
+00:16:21,360 --> 00:16:27,399
+segurança e um peso menor para o
+
+350
+00:16:23,639 --> 00:16:27,399
+desempenho imediato
+
+351
+00:16:27,600 --> 00:16:32,680
+Ahã a agora as opções serão
+
+352
+00:16:29,920 --> 00:16:35,279
+classificadas então com base nos pesos
+
+353
+00:16:32,680 --> 00:16:37,800
+que foram atribuídos a cada parte
+
+354
+00:16:35,279 --> 00:16:40,199
+interessada irá classificar as opções
+
+355
+00:16:37,800 --> 00:16:42,600
+então a gerência de encomendas Ela
+
+356
+00:16:40,199 --> 00:16:45,279
+prefere a opção um porque oferece um
+
+357
+00:16:42,600 --> 00:16:47,000
+desempenho imediato já o departamento de
+
+358
+00:16:45,279 --> 00:16:49,120
+Tecnologia de Informação ele prefere a
+
+359
+00:16:47,000 --> 00:16:51,240
+opção três porque é mais fácil de manter
+
+360
+00:16:49,120 --> 00:16:53,839
+e
+
+361
+00:16:51,240 --> 00:16:56,720
+escalar Finalmente nós chegamos na pós
+
+362
+00:16:53,839 --> 00:16:59,240
+análise para concordância então análise
+
+363
+00:16:56,720 --> 00:17:01,360
+analisam-se os prós e contras e as
+
+364
+00:16:59,240 --> 00:17:04,760
+partes interessadas chegam ao acordo
+
+365
+00:17:01,360 --> 00:17:06,720
+sobre a opção TR porque a implementação
+
+366
+00:17:04,760 --> 00:17:09,319
+em fases ela vai permitir que a gerência
+
+367
+00:17:06,720 --> 00:17:11,919
+de encomendas Comece a usar o sistema e
+
+368
+00:17:09,319 --> 00:17:13,919
+o o departamento ti ele vai trabalhar em
+
+369
+00:17:11,919 --> 00:17:15,679
+melhorias de escalabilidade e segurança
+
+370
+00:17:13,919 --> 00:17:18,199
+nas fases
+
+371
+00:17:15,679 --> 00:17:20,319
+seguintes bom Então esse foi um exemplo
+
+372
+00:17:18,199 --> 00:17:22,559
+prático de aplicação do
+
+373
+00:17:20,319 --> 00:17:25,600
+MP vamos falar um pouquinho sobre as
+
+374
+00:17:22,559 --> 00:17:28,160
+vantagens do as vantagens dop são
+
+375
+00:17:25,600 --> 00:17:30,880
+decisões baseadas em critérios objetivos
+
+376
+00:17:28,160 --> 00:17:33,679
+transpar no processo de negociação
+
+377
+00:17:30,880 --> 00:17:37,039
+flexibilidade na análise de
+
+378
+00:17:33,679 --> 00:17:41,000
+alternativas facilidade de priorizar os
+
+379
+00:17:37,039 --> 00:17:43,320
+requisitos e foco na resolução de
+
+380
+00:17:41,000 --> 00:17:45,880
+conflitos com relação às decisões
+
+381
+00:17:43,320 --> 00:17:48,520
+baseadas em critérios objetivos então MP
+
+382
+00:17:45,880 --> 00:17:50,480
+ele permite análise de opções com base
+
+383
+00:17:48,520 --> 00:17:53,760
+nos critérios que foram definidos
+
+384
+00:17:50,480 --> 00:17:55,960
+claramente e definidos e ponderados
+
+385
+00:17:53,760 --> 00:17:59,159
+claramente isso garante uma abordagem
+
+386
+00:17:55,960 --> 00:18:01,440
+estruturada e objetiva permite a ção de
+
+387
+00:17:59,159 --> 00:18:04,600
+conflitos entre as partes
+
+388
+00:18:01,440 --> 00:18:07,559
+interessadas a transparência no processo
+
+389
+00:18:04,600 --> 00:18:09,039
+de negociação por quê Porque as partes
+
+390
+00:18:07,559 --> 00:18:13,520
+envolvidas elas
+
+391
+00:18:09,039 --> 00:18:16,200
+eh visualizam e participam eh na forma
+
+392
+00:18:13,520 --> 00:18:17,559
+como as opções são avaliadas levando em
+
+393
+00:18:16,200 --> 00:18:20,840
+consideração os critérios que elas
+
+394
+00:18:17,559 --> 00:18:23,039
+próprias ajudar a definir então assim a
+
+395
+00:18:20,840 --> 00:18:25,559
+maior transparência no processo de
+
+396
+00:18:23,039 --> 00:18:27,360
+negociação e as pessoas se sentem mais
+
+397
+00:18:25,559 --> 00:18:29,720
+satisfeitas com isso e os acordos são
+
+398
+00:18:27,360 --> 00:18:34,200
+feitos com maior facilidade já que elas
+
+399
+00:18:29,720 --> 00:18:37,080
+participam de como as as opções vão ser
+
+400
+00:18:34,200 --> 00:18:39,799
+avaliadas com relação à flexibilidade na
+
+401
+00:18:37,080 --> 00:18:42,200
+análise de alternativas então o mpar ele
+
+402
+00:18:39,799 --> 00:18:44,760
+permite comparar diversas alternativas
+
+403
+00:18:42,200 --> 00:18:47,840
+possíveis levando em consideração os
+
+404
+00:18:44,760 --> 00:18:50,200
+múltiplos critérios H levantados Então
+
+405
+00:18:47,840 --> 00:18:52,200
+isso é bastante útil quando existem
+
+406
+00:18:50,200 --> 00:18:55,240
+cenários complexos em que as
+
+407
+00:18:52,200 --> 00:18:59,640
+necessidades e os objetivos das partes
+
+408
+00:18:55,240 --> 00:18:59,640
+interessadas divergem Ahã
+
+409
+00:19:00,240 --> 00:19:05,320
+também uma Outra vantagem é que os a
+
+410
+00:19:02,600 --> 00:19:08,440
+priorização de requisitos é facilitada
+
+411
+00:19:05,320 --> 00:19:11,159
+então já que as opções para as questões
+
+412
+00:19:08,440 --> 00:19:13,760
+elas são classificadas com base nos
+
+413
+00:19:11,159 --> 00:19:17,039
+impactos e na importância dos critérios
+
+414
+00:19:13,760 --> 00:19:19,000
+esse método esse modelo ele ajuda a
+
+415
+00:19:17,039 --> 00:19:22,159
+priorizar os requisitos que maximizem o
+
+416
+00:19:19,000 --> 00:19:22,159
+valor para todas as partes
+
+417
+00:19:25,039 --> 00:19:31,080
+envolvidas e finalmente é o foco na
+
+418
+00:19:27,600 --> 00:19:34,200
+solução de conflitos Então esse modelo
+
+419
+00:19:31,080 --> 00:19:36,760
+ele fornece uma estrutura Clara que
+
+420
+00:19:34,200 --> 00:19:37,960
+permite abordar questões entre as
+
+421
+00:19:36,760 --> 00:19:40,240
+condições de ganha das partes
+
+422
+00:19:37,960 --> 00:19:43,280
+interessadas então isso promove a busca
+
+423
+00:19:40,240 --> 00:19:45,320
+por soluções mutuamente aceitáveis
+
+424
+00:19:43,280 --> 00:19:49,280
+agora vamos falar um pouquinho sobre as
+
+425
+00:19:45,320 --> 00:19:52,760
+desvantagens Ah o emip parne ele
+
+426
+00:19:49,280 --> 00:19:54,159
+eh pode ser complexo no proc pode
+
+427
+00:19:52,760 --> 00:19:55,720
+apresentar certa complexidade no
+
+428
+00:19:54,159 --> 00:19:58,080
+processo no processamento de múltiplos
+
+429
+00:19:55,720 --> 00:20:01,039
+critérios pode haver dependência da
+
+430
+00:19:58,080 --> 00:20:03,159
+definição de critérios Claros pode haver
+
+431
+00:20:01,039 --> 00:20:05,840
+dificuldade na atribuição de pesos
+
+432
+00:20:03,159 --> 00:20:09,000
+relativos pode haver um foco excessivo
+
+433
+00:20:05,840 --> 00:20:11,120
+em aspectos quantitativos e ao problema
+
+434
+00:20:09,000 --> 00:20:13,640
+de custo e
+
+435
+00:20:11,120 --> 00:20:16,200
+tempo então com relação à complexidade
+
+436
+00:20:13,640 --> 00:20:19,000
+do processamento e múltiplos critérios
+
+437
+00:20:16,200 --> 00:20:23,320
+Então esse método ele pode se tornar
+
+438
+00:20:19,000 --> 00:20:25,880
+complexo e consumir um tempo excessivo
+
+439
+00:20:23,320 --> 00:20:29,159
+sobretudo quando o número de partes
+
+440
+00:20:25,880 --> 00:20:31,000
+interessadas é bastante grande e existem
+
+441
+00:20:29,159 --> 00:20:34,400
+muitos critérios que precisam ser
+
+442
+00:20:31,000 --> 00:20:36,679
+considerados E ponderados então isso vai
+
+443
+00:20:34,400 --> 00:20:38,000
+aumentar a complexidade da da aplicação
+
+444
+00:20:36,679 --> 00:20:41,159
+desse
+
+445
+00:20:38,000 --> 00:20:43,280
+modelo uma outra desvantagem é a
+
+446
+00:20:41,159 --> 00:20:45,440
+dependência da definição de critérios
+
+447
+00:20:43,280 --> 00:20:48,640
+Claros Então os critérios precisam ser
+
+448
+00:20:45,440 --> 00:20:52,000
+definidos de forma Clara porque o MP
+
+449
+00:20:48,640 --> 00:20:54,360
+depende muito de da capacidade de
+
+450
+00:20:52,000 --> 00:20:56,240
+identificar e definir corretamente os
+
+451
+00:20:54,360 --> 00:20:58,600
+critérios que serão utilizados para
+
+452
+00:20:56,240 --> 00:21:01,240
+avaliação Então se os critérios forem
+
+453
+00:20:58,600 --> 00:21:03,200
+mal definidos Ou eles tiverem forem
+
+454
+00:21:01,240 --> 00:21:05,559
+subjetivos demais então isso pode
+
+455
+00:21:03,200 --> 00:21:08,000
+comprometer o resultado da
+
+456
+00:21:05,559 --> 00:21:10,880
+negociação
+
+457
+00:21:08,000 --> 00:21:14,240
+eh com relação à dificuldade na
+
+458
+00:21:10,880 --> 00:21:16,440
+atribuição de pesos relativos Então os
+
+459
+00:21:14,240 --> 00:21:19,120
+pesos relativos aos critérios às vezes
+
+460
+00:21:16,440 --> 00:21:21,159
+eles podem ser um tanto subjetivos e
+
+461
+00:21:19,120 --> 00:21:23,919
+pode haver discordância entre as partes
+
+462
+00:21:21,159 --> 00:21:25,960
+interessadas então é necessário um
+
+463
+00:21:23,919 --> 00:21:29,400
+esforço maior para se chegar a um
+
+464
+00:21:25,960 --> 00:21:31,600
+consenso entre elas
+
+465
+00:21:29,400 --> 00:21:34,520
+um outro problema é que pode haver um
+
+466
+00:21:31,600 --> 00:21:38,400
+foco maior em aspectos
+
+467
+00:21:34,520 --> 00:21:41,039
+quantitativos o método MPN ele procura
+
+468
+00:21:38,400 --> 00:21:41,039
+ser objetivo
+
+469
+00:21:41,919 --> 00:21:48,880
+ã mas alguns aspectos qualitativos
+
+470
+00:21:46,279 --> 00:21:52,080
+eh considerados bastante importantes
+
+471
+00:21:48,880 --> 00:21:55,600
+como preferências pessoais ou detalhes
+
+472
+00:21:52,080 --> 00:21:59,520
+da negociação eles podem ser
+
+473
+00:21:55,600 --> 00:22:03,840
+eh aliás detalhes do negócio eles podem
+
+474
+00:21:59,520 --> 00:22:06,720
+ser negligenciados ou ter um valor a
+
+475
+00:22:03,840 --> 00:22:08,279
+quem do que deveriam receber no processo
+
+476
+00:22:06,720 --> 00:22:10,760
+de
+
+477
+00:22:08,279 --> 00:22:12,039
+negociação e finalmente é o custo e o
+
+478
+00:22:10,760 --> 00:22:16,559
+tempo
+
+479
+00:22:12,039 --> 00:22:18,679
+Ah então o mne ele pode ser demorado e
+
+480
+00:22:16,559 --> 00:22:21,760
+portanto ele pode ser caro
+
+481
+00:22:18,679 --> 00:22:23,200
+eh principalmente em ambientes que as
+
+482
+00:22:21,760 --> 00:22:25,799
+partes interessadas não estão
+
+483
+00:22:23,200 --> 00:22:31,000
+familiarizadas com esse modelo
+
+484
+00:22:25,799 --> 00:22:34,720
+eh e isso exige um treinamento maior
+
+485
+00:22:31,000 --> 00:22:37,520
+para elas um suporte mais
+
+486
+00:22:34,720 --> 00:22:40,600
+especializado bem então nós concluímos
+
+487
+00:22:37,520 --> 00:22:44,000
+mais essa aula
+
+488
+00:22:40,600 --> 00:22:46,960
+sobre negociação de requisitos eu espero
+
+489
+00:22:44,000 --> 00:22:49,000
+que vocês tenham gostado desse vídeo Se
+
+490
+00:22:46,960 --> 00:22:51,600
+vocês gostaram desse vídeo eu peço então
+
+491
+00:22:49,000 --> 00:22:53,559
+que vocês curtam esse esse vídeo
+
+492
+00:22:51,600 --> 00:22:55,960
+compartilhe esse conteúdo que possa ter
+
+493
+00:22:53,559 --> 00:23:01,480
+interesse e nós nos vemos nas próximas
+
+494
+00:22:55,960 --> 00:23:01,480
+aulas obrigado pela atenção l
+

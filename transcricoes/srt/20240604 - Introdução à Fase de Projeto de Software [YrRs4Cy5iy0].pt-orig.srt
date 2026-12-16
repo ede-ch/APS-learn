@@ -1,0 +1,2340 @@
+1
+00:00:01,520 --> 00:00:05,440
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,399 --> 00:00:07,359
+de software com ênfase uml Eu sou
+
+3
+00:00:05,440 --> 00:00:09,120
+professor julianes GS e eu já tu na área
+
+4
+00:00:07,359 --> 00:00:10,800
+de modelagem de software há vários anos
+
+5
+00:00:09,120 --> 00:00:12,280
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,800 --> 00:00:13,599
+o assunto e eu já ministrei diversas
+
+7
+00:00:12,280 --> 00:00:15,000
+palestras e cursos técnicos sobre
+
+8
+00:00:13,599 --> 00:00:17,680
+modelagem de software utilizando a
+
+9
+00:00:15,000 --> 00:00:19,920
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:17,680 --> 00:00:22,119
+começar a falar sobre a fase de projeto
+
+11
+00:00:19,920 --> 00:00:24,960
+introduzindo alguns princípios e
+
+12
+00:00:22,119 --> 00:00:28,920
+conceitos básicos sobre essa fase Então
+
+13
+00:00:24,960 --> 00:00:28,920
+vamos iniciar a nossa aula
+
+14
+00:00:35,360 --> 00:00:40,160
+eu vou começar apresentando alguns
+
+15
+00:00:37,480 --> 00:00:43,559
+conceitos básicos então de acordo com
+
+16
+00:00:40,160 --> 00:00:45,480
+pigler um projeto é o processo criativo
+
+17
+00:00:43,559 --> 00:00:48,600
+para transformar o problema em uma
+
+18
+00:00:45,480 --> 00:00:50,559
+solução e essa é uma definição bastante
+
+19
+00:00:48,600 --> 00:00:52,039
+simples mas ela está perfeitamente
+
+20
+00:00:50,559 --> 00:00:55,879
+correta
+
+21
+00:00:52,039 --> 00:01:00,120
+ah basicamente Como já falei
+
+22
+00:00:55,879 --> 00:01:02,359
+eh em outras aulas existem as fases de
+
+23
+00:01:00,120 --> 00:01:04,960
+Aria de requisitos e a fase de projeto
+
+24
+00:01:02,359 --> 00:01:07,960
+de software depois nós temos outras
+
+25
+00:01:04,960 --> 00:01:11,280
+fases como testes codificação
+
+26
+00:01:07,960 --> 00:01:13,640
+implantação etc bom na fase de
+
+27
+00:01:11,280 --> 00:01:16,560
+engenharia de requisitos se tenta
+
+28
+00:01:13,640 --> 00:01:18,960
+identificar o que precisa ser feito ou
+
+29
+00:01:16,560 --> 00:01:21,759
+seja qual é o problema a solucionar já
+
+30
+00:01:18,960 --> 00:01:24,360
+na fase de projeto se identifica como
+
+31
+00:01:21,759 --> 00:01:27,640
+solucionar esse problema então essa
+
+32
+00:01:24,360 --> 00:01:31,159
+definição do pigler embora simples ela
+
+33
+00:01:27,640 --> 00:01:34,720
+está perfeitamente correta
+
+34
+00:01:31,159 --> 00:01:36,720
+Ah já de acordo com suvel um projeto de
+
+35
+00:01:34,720 --> 00:01:39,240
+software é uma descrição da estrutura do
+
+36
+00:01:36,720 --> 00:01:41,759
+software a ser implementado dos modelos
+
+37
+00:01:39,240 --> 00:01:43,600
+e estrutura de dados usados pelo sistema
+
+38
+00:01:41,759 --> 00:01:47,479
+das interfaces entre os componentes do
+
+39
+00:01:43,600 --> 00:01:51,479
+sistema e às vezes dos algoritmos
+
+40
+00:01:47,479 --> 00:01:53,360
+usados e o presman ele fala sobre
+
+41
+00:01:51,479 --> 00:01:55,439
+projeto de software afirmando que ele
+
+42
+00:01:53,360 --> 00:01:57,960
+engloba um conjunto de princípios
+
+43
+00:01:55,439 --> 00:02:00,640
+conceitos e práticas que tem por
+
+44
+00:01:57,960 --> 00:02:04,200
+objetivo produzir software com alta
+
+45
+00:02:00,640 --> 00:02:06,719
+qualidade durante a fase de projeto são
+
+46
+00:02:04,200 --> 00:02:09,080
+criadas várias representações ou visões
+
+47
+00:02:06,719 --> 00:02:11,920
+do software que são
+
+48
+00:02:09,080 --> 00:02:14,160
+H representações de determinadas
+
+49
+00:02:11,920 --> 00:02:16,680
+características ou facetas do software
+
+50
+00:02:14,160 --> 00:02:20,760
+para facilitar a sua compreensão e elas
+
+51
+00:02:16,680 --> 00:02:20,760
+servem como um guia para a construção do
+
+52
+00:02:21,800 --> 00:02:28,480
+produto então na fase de projeto Como já
+
+53
+00:02:25,720 --> 00:02:31,319
+foi falado se busca estabelecer como o
+
+54
+00:02:28,480 --> 00:02:33,640
+problema será solucionado
+
+55
+00:02:31,319 --> 00:02:36,080
+ela determina como o sistema funcionará
+
+56
+00:02:33,640 --> 00:02:38,200
+para atender aos requisitos que foram
+
+57
+00:02:36,080 --> 00:02:40,720
+identificados durante a fase de
+
+58
+00:02:38,200 --> 00:02:42,440
+engenharia de requisitos como eu falei a
+
+59
+00:02:40,720 --> 00:02:46,400
+engenharia de requisitos identifica o
+
+60
+00:02:42,440 --> 00:02:48,319
+problemas trabalha com o que com o que
+
+61
+00:02:46,400 --> 00:02:52,040
+precisa ser solucionado a fase de
+
+62
+00:02:48,319 --> 00:02:52,879
+projeto ela determina como o problema
+
+63
+00:02:52,040 --> 00:02:55,440
+será
+
+64
+00:02:52,879 --> 00:02:57,879
+solucionado ah nessa fase são
+
+65
+00:02:55,440 --> 00:03:00,080
+considerados aspectos físicos e
+
+66
+00:02:57,879 --> 00:03:02,760
+dependentes de implementação e e são
+
+67
+00:03:00,080 --> 00:03:05,840
+aplicadas restrições de tecnologia além
+
+68
+00:03:02,760 --> 00:03:08,879
+de outras restrições como ah por exemplo
+
+69
+00:03:05,840 --> 00:03:08,879
+cronograma e
+
+70
+00:03:11,920 --> 00:03:18,400
+orçamento na fase de projeto se é
+
+71
+00:03:15,319 --> 00:03:21,840
+necessário tomar uma série de decisões
+
+72
+00:03:18,400 --> 00:03:22,799
+essas decisões elas estabelecem qual o
+
+73
+00:03:21,840 --> 00:03:25,640
+padrão
+
+74
+00:03:22,799 --> 00:03:27,239
+arquitetural a a necessário que será
+
+75
+00:03:25,640 --> 00:03:31,760
+adotado
+
+76
+00:03:27,239 --> 00:03:31,760
+eh um padrão arquitetural
+
+77
+00:03:31,799 --> 00:03:37,120
+basicamente a documentação de uma
+
+78
+00:03:34,360 --> 00:03:40,400
+arquitetura que foi que se comprovou
+
+79
+00:03:37,120 --> 00:03:43,480
+útil para determinadas situações e que
+
+80
+00:03:40,400 --> 00:03:46,200
+pode ser replicada em situações
+
+81
+00:03:43,480 --> 00:03:48,200
+semelhantes outras decisões diz respeito
+
+82
+00:03:46,200 --> 00:03:49,239
+a como atender aos requisitos funcionais
+
+83
+00:03:48,200 --> 00:03:51,840
+e não
+
+84
+00:03:49,239 --> 00:03:53,239
+funcionais e outras decisões lev em
+
+85
+00:03:51,840 --> 00:03:55,439
+consideração como encapsular as
+
+86
+00:03:53,239 --> 00:03:57,439
+funcionalidades em Componentes e modos
+
+87
+00:03:55,439 --> 00:03:59,920
+além de diversas outras decisões que
+
+88
+00:03:57,439 --> 00:04:03,079
+precisam ser tomadas E essas decisões
+
+89
+00:03:59,920 --> 00:04:07,079
+vão influenciar fortemente no sucesso do
+
+90
+00:04:03,079 --> 00:04:11,040
+software desenvolvido e na facilidade de
+
+91
+00:04:07,079 --> 00:04:11,040
+manter e evoluir este software
+
+92
+00:04:12,159 --> 00:04:17,639
+hã continuando vou falar um pouquinho
+
+93
+00:04:14,920 --> 00:04:20,320
+sobre os objetivos da fase de projeto os
+
+94
+00:04:17,639 --> 00:04:23,840
+objetivos entre os objetivos da fase de
+
+95
+00:04:20,320 --> 00:04:26,960
+projeto estão correção completude
+
+96
+00:04:23,840 --> 00:04:29,360
+eficiência flexibilidade consistência e
+
+97
+00:04:26,960 --> 00:04:31,919
+manutenibilidade falaremos um pouco
+
+98
+00:04:29,360 --> 00:04:35,360
+sobre sobre cada um desses
+
+99
+00:04:31,919 --> 00:04:38,080
+objetivos correção um projeto ele
+
+100
+00:04:35,360 --> 00:04:40,600
+precisa estar correto baseado em
+
+101
+00:04:38,080 --> 00:04:42,240
+requisitos corretos não adianta fazer um
+
+102
+00:04:40,600 --> 00:04:45,080
+projeto correto se os requisitos
+
+103
+00:04:42,240 --> 00:04:47,479
+estiverem errados o projeto estará
+
+104
+00:04:45,080 --> 00:04:50,120
+errado também então o projeto precisa
+
+105
+00:04:47,479 --> 00:04:52,600
+estar correto e se basear em requisitos
+
+106
+00:04:50,120 --> 00:04:54,479
+corretos se o projeto estiver incorreto
+
+107
+00:04:52,600 --> 00:04:57,800
+é a mesma coisa que ter o mapa errado
+
+108
+00:04:54,479 --> 00:04:59,880
+ele não vai servir para nada pelo
+
+109
+00:04:57,800 --> 00:05:02,520
+contrário vai prejudicar o
+
+110
+00:04:59,880 --> 00:05:02,520
+desenvolvimento do
+
+111
+00:05:04,080 --> 00:05:07,080
+software
+
+112
+00:05:07,960 --> 00:05:14,800
+hã uma outra um outro objetivo da fase
+
+113
+00:05:10,880 --> 00:05:17,280
+de projeto é a completude então para
+
+114
+00:05:14,800 --> 00:05:19,199
+estar completo Um Projeto ele precisa
+
+115
+00:05:17,280 --> 00:05:22,080
+representar todos os elementos
+
+116
+00:05:19,199 --> 00:05:24,759
+necessários ao projeto como estruturas
+
+117
+00:05:22,080 --> 00:05:27,479
+lógicas os comportamentos dos seus
+
+118
+00:05:24,759 --> 00:05:30,639
+processos os componentes que comporão o
+
+119
+00:05:27,479 --> 00:05:33,560
+software os módulos que
+
+120
+00:05:30,639 --> 00:05:35,639
+incorporarão conjuntos de componentes à
+
+121
+00:05:33,560 --> 00:05:37,880
+interfaces externas e internas desses
+
+122
+00:05:35,639 --> 00:05:40,880
+componentes e
+
+123
+00:05:37,880 --> 00:05:44,800
+módulos
+
+124
+00:05:40,880 --> 00:05:48,560
+Ah um projeto ele precisa ser
+
+125
+00:05:44,800 --> 00:05:51,560
+eficiente por eficiente significa
+
+126
+00:05:48,560 --> 00:05:55,240
+projetar um software que utilize os
+
+127
+00:05:51,560 --> 00:05:58,520
+recursos de maneira racional e significa
+
+128
+00:05:55,240 --> 00:06:01,440
+que os recursos de hardware e software
+
+129
+00:05:58,520 --> 00:06:05,960
+de apoio serão utilizados sem serem
+
+130
+00:06:01,440 --> 00:06:09,479
+sobrecarregados sem serem exigidos em
+
+131
+00:06:05,960 --> 00:06:11,720
+excesso flexibilidade o software ele
+
+132
+00:06:09,479 --> 00:06:16,000
+precisa ser projetado de maneira que ele
+
+133
+00:06:11,720 --> 00:06:18,080
+seja flexível a mudanças em tempo de
+
+134
+00:06:16,000 --> 00:06:19,720
+desenvolvimento ainda durante o
+
+135
+00:06:18,080 --> 00:06:22,880
+desenvolvimento do
+
+136
+00:06:19,720 --> 00:06:26,319
+produto isso quer dizer que ele poderá
+
+137
+00:06:22,880 --> 00:06:28,720
+ser fácil de modificar e adaptar se
+
+138
+00:06:26,319 --> 00:06:31,560
+houverem mudanças nos requisitos durante
+
+139
+00:06:28,720 --> 00:06:31,560
+o projeto
+
+140
+00:06:32,160 --> 00:06:36,160
+com relação à consistência primeiramente
+
+141
+00:06:34,479 --> 00:06:37,800
+o projeto deve estar de acordo com os
+
+142
+00:06:36,160 --> 00:06:39,319
+requisitos se ele não tiver de acordo
+
+143
+00:06:37,800 --> 00:06:40,800
+com os requisitos não importa o que ele
+
+144
+00:06:39,319 --> 00:06:43,479
+o que ele ofereça não importa o que ele
+
+145
+00:06:40,800 --> 00:06:46,560
+faça ele vai estar errado estará
+
+146
+00:06:43,479 --> 00:06:49,520
+inconsistente e não pode haver conflitos
+
+147
+00:06:46,560 --> 00:06:51,960
+entre as visões por exemplo não é
+
+148
+00:06:49,520 --> 00:06:53,960
+aceitável que exista um objetos e um
+
+149
+00:06:51,960 --> 00:06:55,720
+diagrama de sequência sem que haja o
+
+150
+00:06:53,960 --> 00:06:58,080
+equivalente em classes no diagrama de
+
+151
+00:06:55,720 --> 00:06:59,720
+classes Isso demonstra um projeto
+
+152
+00:06:58,080 --> 00:07:01,800
+inconsistente
+
+153
+00:06:59,720 --> 00:07:06,199
+também não são toleradas informações
+
+154
+00:07:01,800 --> 00:07:06,199
+faltantes incompletas ou
+
+155
+00:07:07,080 --> 00:07:12,520
+Erradas com relação à manutenibilidade
+
+156
+00:07:10,000 --> 00:07:14,720
+manutenibilidade é a capacidade de eu
+
+157
+00:07:12,520 --> 00:07:16,879
+alterar o meu software de eu evoluir o
+
+158
+00:07:14,720 --> 00:07:18,800
+meu software então o software precisa
+
+159
+00:07:16,879 --> 00:07:21,879
+ser projetado de tal forma que ele possa
+
+160
+00:07:18,800 --> 00:07:24,440
+ser alterado adaptado e evoluído de
+
+161
+00:07:21,879 --> 00:07:26,520
+maneira fácil e sem causar efeitos
+
+162
+00:07:24,440 --> 00:07:29,520
+colaterais de manutenção efeitos
+
+163
+00:07:26,520 --> 00:07:30,319
+colaterais de manutenção ocorrem quando
+
+164
+00:07:29,520 --> 00:07:35,360
+eu
+
+165
+00:07:30,319 --> 00:07:39,199
+ah altero modifico uma funcionalidade ou
+
+166
+00:07:35,360 --> 00:07:40,599
+um componente ou mesmo um módulo e
+
+167
+00:07:39,199 --> 00:07:42,879
+outros componentes outras
+
+168
+00:07:40,599 --> 00:07:45,000
+funcionalidades outros módulos passam a
+
+169
+00:07:42,879 --> 00:07:47,319
+apresentar problemas Quando antes eles
+
+170
+00:07:45,000 --> 00:07:50,840
+estavam funcionando perfeitamente
+
+171
+00:07:47,319 --> 00:07:53,680
+ah além disso a manutenibilidade
+
+172
+00:07:50,840 --> 00:07:57,520
+implica a capacidade de estimar o
+
+173
+00:07:53,680 --> 00:08:01,319
+impacto das mudanças é necessário saber
+
+174
+00:07:57,520 --> 00:08:03,919
+como uma mudança afetará o projeto em
+
+175
+00:08:01,319 --> 00:08:06,879
+termos de tempo em termos de custos e
+
+176
+00:08:03,919 --> 00:08:09,840
+quais outros artefatos serão afetados
+
+177
+00:08:06,879 --> 00:08:11,919
+quando o requisito for modificado para
+
+178
+00:08:09,840 --> 00:08:14,919
+isso é importante trabalhar com a
+
+179
+00:08:11,919 --> 00:08:18,240
+rastreabilidade para a frente a
+
+180
+00:08:14,919 --> 00:08:21,639
+rastreabilidade para frente determina os
+
+181
+00:08:18,240 --> 00:08:24,599
+artefatos que serão impactados quando o
+
+182
+00:08:21,639 --> 00:08:27,400
+requisito for modificado
+
+183
+00:08:24,599 --> 00:08:30,919
+Ah falar um pouquinho sobre as etapas de
+
+184
+00:08:27,400 --> 00:08:33,120
+projeto então a a fase de projeto ela
+
+185
+00:08:30,919 --> 00:08:36,360
+costuma ser dividida em duas etapas
+
+186
+00:08:33,120 --> 00:08:39,120
+principais a o projeto arquitetural ou
+
+187
+00:08:36,360 --> 00:08:41,680
+projeto preliminar e o projeto detalhado
+
+188
+00:08:39,120 --> 00:08:44,120
+no projeto arquitetural se define a
+
+189
+00:08:41,680 --> 00:08:46,040
+arquitetura e no projeto detalhado se
+
+190
+00:08:44,120 --> 00:08:47,080
+detalham como os requisitos funcionais
+
+191
+00:08:46,040 --> 00:08:50,680
+serão
+
+192
+00:08:47,080 --> 00:08:52,440
+atendidos existem alguns autores que
+
+193
+00:08:50,680 --> 00:08:54,320
+afirmam a existência de uma terceira
+
+194
+00:08:52,440 --> 00:08:56,720
+etapa que seria a de projeto de
+
+195
+00:08:54,320 --> 00:08:58,880
+interface mas em geral o projeto de
+
+196
+00:08:56,720 --> 00:09:00,720
+interface costuma ser englobado no
+
+197
+00:08:58,880 --> 00:09:03,160
+projeto
+
+198
+00:09:00,720 --> 00:09:06,160
+detalhado falar um pouco sobre projeto
+
+199
+00:09:03,160 --> 00:09:09,640
+arquitetural então nessa etapa é
+
+200
+00:09:06,160 --> 00:09:12,279
+consolidada a arquitetura do software
+
+201
+00:09:09,640 --> 00:09:16,680
+bom o que é uma arquitetura a
+
+202
+00:09:12,279 --> 00:09:18,920
+arquitetura ela determina a estrutura
+
+203
+00:09:16,680 --> 00:09:21,160
+lógica do software como ele estará
+
+204
+00:09:18,920 --> 00:09:24,160
+dividido como
+
+205
+00:09:21,160 --> 00:09:26,959
+ã ele estará como como será sua
+
+206
+00:09:24,160 --> 00:09:29,560
+estrutura geral tá é o esqueleto do
+
+207
+00:09:26,959 --> 00:09:31,800
+software e ela leva em consideração são
+
+208
+00:09:29,560 --> 00:09:34,720
+principalmente os requisitos não
+
+209
+00:09:31,800 --> 00:09:38,040
+funcionais na verdade
+
+210
+00:09:34,720 --> 00:09:41,600
+a a definição o estabelecimento da
+
+211
+00:09:38,040 --> 00:09:44,560
+arquitetura ela é uma fase intermediária
+
+212
+00:09:41,600 --> 00:09:48,680
+entre a fase de engenharia de requisitos
+
+213
+00:09:44,560 --> 00:09:51,680
+e a fase de projeto então
+
+214
+00:09:48,680 --> 00:09:54,640
+Eh na uma saída da engenharia de
+
+215
+00:09:51,680 --> 00:09:58,519
+requisitos é uma proposta ainda um pouco
+
+216
+00:09:54,640 --> 00:10:02,959
+abstrata de uma arquitetura que ela é
+
+217
+00:09:58,519 --> 00:10:02,959
+validada e consolidada na fase de
+
+218
+00:10:03,320 --> 00:10:10,880
+projeto já no projeto detalhado ele
+
+219
+00:10:08,000 --> 00:10:13,480
+estabelece como os requisitos funcionais
+
+220
+00:10:10,880 --> 00:10:15,600
+serão atendidos principalmente
+
+221
+00:10:13,480 --> 00:10:17,839
+requisitos funcionais e ele produz
+
+222
+00:10:15,600 --> 00:10:19,680
+diversas visões estruturais e
+
+223
+00:10:17,839 --> 00:10:22,040
+comportamentais para
+
+224
+00:10:19,680 --> 00:10:24,480
+eh solucionar esses requisitos
+
+225
+00:10:22,040 --> 00:10:27,720
+funcionais determinar como eles serão
+
+226
+00:10:24,480 --> 00:10:31,800
+atendidos como eles se comportarão
+
+227
+00:10:27,720 --> 00:10:33,839
+ã e também a a fase de projeto detalhado
+
+228
+00:10:31,800 --> 00:10:34,800
+determina como eles serão encapsulados
+
+229
+00:10:33,839 --> 00:10:37,360
+em
+
+230
+00:10:34,800 --> 00:10:38,880
+Componentes e como esses componentes
+
+231
+00:10:37,360 --> 00:10:41,360
+serão encapsulados por sua vez em
+
+232
+00:10:38,880 --> 00:10:43,760
+módulos e como esses módulos serão eh
+
+233
+00:10:41,360 --> 00:10:47,560
+alocados na arquitetura proposta
+
+234
+00:10:43,760 --> 00:10:50,200
+eh Relembrando requisitos funcionais
+
+235
+00:10:47,560 --> 00:10:51,839
+dizem respeito a funções serviços
+
+236
+00:10:50,200 --> 00:10:54,000
+funcionalidades que o software deve
+
+237
+00:10:51,839 --> 00:10:55,800
+atender enquanto que requisitos não
+
+238
+00:10:54,000 --> 00:10:57,600
+funcionais leva em consideração
+
+239
+00:10:55,800 --> 00:10:59,480
+características gerais do software que
+
+240
+00:10:57,600 --> 00:11:02,320
+são também chamados de atributos de
+
+241
+00:10:59,480 --> 00:11:04,959
+qualidade como desempenho escalabilidade
+
+242
+00:11:02,320 --> 00:11:08,040
+eh manutenibilidade
+
+243
+00:11:04,959 --> 00:11:10,360
+confiabilidade segurança proteção esse
+
+244
+00:11:08,040 --> 00:11:10,360
+tipo de
+
+245
+00:11:10,680 --> 00:11:15,680
+coisa vou falar um pouquinho sobre as
+
+246
+00:11:13,120 --> 00:11:18,399
+diretrizes de qualidade de um projeto
+
+247
+00:11:15,680 --> 00:11:20,760
+algumas diretrizes são modularidade
+
+248
+00:11:18,399 --> 00:11:24,440
+múltiplas visões distintas Independência
+
+249
+00:11:20,760 --> 00:11:27,480
+funcional interface simples abstração
+
+250
+00:11:24,440 --> 00:11:30,079
+encapsulamento particionamento ou
+
+251
+00:11:27,480 --> 00:11:31,160
+decomposição vamos falar um pouco sobre
+
+252
+00:11:30,079 --> 00:11:34,519
+cada uma
+
+253
+00:11:31,160 --> 00:11:36,800
+delas então modularidade é
+
+254
+00:11:34,519 --> 00:11:39,560
+essencialmente a capacidade de dividir o
+
+255
+00:11:36,800 --> 00:11:42,720
+software em diversos módulos lógicos
+
+256
+00:11:39,560 --> 00:11:44,880
+como eu falei módulos incorporam um
+
+257
+00:11:42,720 --> 00:11:46,760
+conjunto de componentes esses
+
+258
+00:11:44,880 --> 00:11:48,800
+componentes por sua vez incorporam um
+
+259
+00:11:46,760 --> 00:11:51,160
+conjunto de funcionalidades esses
+
+260
+00:11:48,800 --> 00:11:54,040
+módulos eles são alocados nas divisões
+
+261
+00:11:51,160 --> 00:11:56,680
+lógicas da arquitetura de acordo com as
+
+262
+00:11:54,040 --> 00:11:59,680
+funcionalidades que e dos componentes
+
+263
+00:11:56,680 --> 00:12:02,040
+das funcionalidades que eles contêm e e
+
+264
+00:11:59,680 --> 00:12:03,839
+o conceito de trabalhar com módulos se
+
+265
+00:12:02,040 --> 00:12:05,839
+baseia na filosofia de dividir para
+
+266
+00:12:03,839 --> 00:12:08,800
+conquistar nós temos um problema
+
+267
+00:12:05,839 --> 00:12:12,800
+complexo vamos dividir ele em problemas
+
+268
+00:12:08,800 --> 00:12:15,199
+menores separados e vamos trabalhar em
+
+269
+00:12:12,800 --> 00:12:18,000
+cada um desses problemas menores
+
+270
+00:12:15,199 --> 00:12:21,320
+individualmente depois nós juntamos tudo
+
+271
+00:12:18,000 --> 00:12:23,839
+então isso é uma forma de H resolver um
+
+272
+00:12:21,320 --> 00:12:23,839
+problema mais
+
+273
+00:12:25,320 --> 00:12:30,720
+complexo múltiplas visões distintas Como
+
+274
+00:12:28,279 --> 00:12:33,480
+já foi falado no projeto detalhado são
+
+275
+00:12:30,720 --> 00:12:36,240
+produzidos múltiplas visões visões
+
+276
+00:12:33,480 --> 00:12:38,399
+enfocam uma faceta uma característica
+
+277
+00:12:36,240 --> 00:12:40,880
+específica do software ainda está de
+
+278
+00:12:38,399 --> 00:12:43,160
+acordo com o conceito de dividir para
+
+279
+00:12:40,880 --> 00:12:46,959
+conquistar como eu falei nós temos um
+
+280
+00:12:43,160 --> 00:12:49,600
+problema complexo Então nós vamos
+
+281
+00:12:46,959 --> 00:12:51,399
+enfocar diversas facetas menores desse
+
+282
+00:12:49,600 --> 00:12:53,880
+problema diversas características
+
+283
+00:12:51,399 --> 00:12:56,199
+específicas desse problema e depois nós
+
+284
+00:12:53,880 --> 00:12:59,639
+juntamos tudo numa visão
+
+285
+00:12:56,199 --> 00:13:02,320
+H geral numa visão global aqui eu tenho
+
+286
+00:12:59,639 --> 00:13:05,000
+até uma figurinha para identificar ah
+
+287
+00:13:02,320 --> 00:13:07,639
+ilustrar o conceito de Visões Aqui nós
+
+288
+00:13:05,000 --> 00:13:09,680
+temos nós estamos identificando a
+
+289
+00:13:07,639 --> 00:13:12,320
+estrutura do corpo humano que é algo
+
+290
+00:13:09,680 --> 00:13:14,240
+bastante complexo então para facilitar a
+
+291
+00:13:12,320 --> 00:13:17,839
+sua compressão nós temos cinco visões
+
+292
+00:13:14,240 --> 00:13:20,160
+diferentes uma visão para identificar
+
+293
+00:13:17,839 --> 00:13:22,320
+o o sistema
+
+294
+00:13:20,160 --> 00:13:25,760
+ã
+
+295
+00:13:22,320 --> 00:13:26,800
+neural do do corpo humano outra para
+
+296
+00:13:25,760 --> 00:13:29,800
+identificar
+
+297
+00:13:26,800 --> 00:13:32,160
+a o sistema vascular
+
+298
+00:13:29,800 --> 00:13:34,760
+como o corpo humano é dividido em em
+
+299
+00:13:32,160 --> 00:13:38,160
+veias e artérias
+
+300
+00:13:34,760 --> 00:13:40,519
+ã outra para identificar os seus órgãos
+
+301
+00:13:38,160 --> 00:13:43,000
+internos outra para identificar o seu
+
+302
+00:13:40,519 --> 00:13:45,560
+sistema muscular e outra para
+
+303
+00:13:43,000 --> 00:13:48,680
+identificar a estrutura do seu esqueleto
+
+304
+00:13:45,560 --> 00:13:51,720
+Então são várias visões sobre o mesmo
+
+305
+00:13:48,680 --> 00:13:53,680
+problema mas cada uma identificando uma
+
+306
+00:13:51,720 --> 00:13:56,079
+faceta uma característica específica
+
+307
+00:13:53,680 --> 00:13:58,440
+então Isso facilita a compreensão do
+
+308
+00:13:56,079 --> 00:14:00,199
+todo então seguindo esse mesmo
+
+309
+00:13:58,440 --> 00:14:02,959
+raciocínio projetos costumam ter
+
+310
+00:14:00,199 --> 00:14:05,160
+múltiplas visões distintas E isso está
+
+311
+00:14:02,959 --> 00:14:06,800
+de acordo com o objetivo da completude
+
+312
+00:14:05,160 --> 00:14:08,880
+então o projeto ele deve apresentar
+
+313
+00:14:06,800 --> 00:14:10,920
+múltiplas visões que permitam
+
+314
+00:14:08,880 --> 00:14:13,480
+representar as estruturas lógicas do
+
+315
+00:14:10,920 --> 00:14:17,079
+software os comportamentos dos seus
+
+316
+00:14:13,480 --> 00:14:20,360
+processos os componentes que irão
+
+317
+00:14:17,079 --> 00:14:23,759
+englobar esses comportamentos os módulos
+
+318
+00:14:20,360 --> 00:14:25,959
+que englobaram esses componentes e a
+
+319
+00:14:23,759 --> 00:14:27,720
+arquitetura como um todo bem como as
+
+320
+00:14:25,959 --> 00:14:31,040
+interfaces externas e internas dos
+
+321
+00:14:27,720 --> 00:14:31,040
+componentes e dos módulos
+
+322
+00:14:32,279 --> 00:14:37,079
+Independência funcional uma outra
+
+323
+00:14:34,199 --> 00:14:39,759
+diretriz de qualidade então o componente
+
+324
+00:14:37,079 --> 00:14:42,199
+ele é mais ou menos independente
+
+325
+00:14:39,759 --> 00:14:44,440
+dependendo do grau de dependência com
+
+326
+00:14:42,199 --> 00:14:45,720
+outros componentes quanto menos
+
+327
+00:14:44,440 --> 00:14:48,160
+dependência ele tiver com outros
+
+328
+00:14:45,720 --> 00:14:48,959
+componentes mais independente ele é isso
+
+329
+00:14:48,160 --> 00:14:51,480
+é
+
+330
+00:14:48,959 --> 00:14:54,560
+influenciado por duas características
+
+331
+00:14:51,480 --> 00:14:54,560
+Coesão e acomplamento
+
+332
+00:14:55,639 --> 00:15:01,759
+coesão identifica a quantidade de
+
+333
+00:14:58,560 --> 00:15:04,279
+serviços que são oferecidos por um
+
+334
+00:15:01,759 --> 00:15:06,600
+determinado componente e acoplamento
+
+335
+00:15:04,279 --> 00:15:09,000
+identifica o grau de dependência com
+
+336
+00:15:06,600 --> 00:15:11,759
+outros componentes propriamente dito
+
+337
+00:15:09,000 --> 00:15:15,399
+então quanto mais coeso um componente
+
+338
+00:15:11,759 --> 00:15:18,040
+for em geral menor será o seu
+
+339
+00:15:15,399 --> 00:15:21,120
+acomplamento então o melhor é que um
+
+340
+00:15:18,040 --> 00:15:24,480
+componente ofereça poucos serviços para
+
+341
+00:15:21,120 --> 00:15:26,440
+ter um nível de acomplamento menor assim
+
+342
+00:15:24,480 --> 00:15:30,079
+o seu grau de dependência a sua
+
+343
+00:15:26,440 --> 00:15:32,279
+independência funcional será maior
+
+344
+00:15:30,079 --> 00:15:34,560
+a independência funcional ela permite um
+
+345
+00:15:32,279 --> 00:15:36,560
+maior reuso de componentes quanto mais
+
+346
+00:15:34,560 --> 00:15:39,199
+independente O componente for mais fácil
+
+347
+00:15:36,560 --> 00:15:41,880
+é reaproveitar ele em outros projetos
+
+348
+00:15:39,199 --> 00:15:44,759
+mais facilidade e rapidez de
+
+349
+00:15:41,880 --> 00:15:47,880
+manutenção uma vez que ele vai ter
+
+350
+00:15:44,759 --> 00:15:50,880
+poucas funcionalidades a serem a a serem
+
+351
+00:15:47,880 --> 00:15:53,240
+mantidas e Menor duplicação de código
+
+352
+00:15:50,880 --> 00:15:55,360
+ele vai ser responsabilidade vai ser vai
+
+353
+00:15:53,240 --> 00:15:57,920
+ter responsabilidade por uma por um
+
+354
+00:15:55,360 --> 00:16:01,440
+conjunto pequeno de
+
+355
+00:15:57,920 --> 00:16:03,480
+funcionalidades eh uma outra diretriz de
+
+356
+00:16:01,440 --> 00:16:06,360
+qualidade diz respeito à interfac
+
+357
+00:16:03,480 --> 00:16:10,079
+Simples então as interfaces nesse
+
+358
+00:16:06,360 --> 00:16:11,880
+sentido específico elas estabelecem como
+
+359
+00:16:10,079 --> 00:16:15,319
+os componentes
+
+360
+00:16:11,880 --> 00:16:18,240
+eh se e os módulos eles se comunicarão
+
+361
+00:16:15,319 --> 00:16:21,480
+entre si e o ambiente externo a eles
+
+362
+00:16:18,240 --> 00:16:24,440
+então deve-se projetar interfaces o
+
+363
+00:16:21,480 --> 00:16:26,120
+menos complexas possíveis basicamente
+
+364
+00:16:24,440 --> 00:16:29,519
+elas devem descrever o que cada
+
+365
+00:16:26,120 --> 00:16:32,519
+componente oferece E também o que ele
+
+366
+00:16:29,519 --> 00:16:37,920
+necessita o que ele solicita sem
+
+367
+00:16:32,519 --> 00:16:40,839
+detalhar como isso é feito então os eh
+
+368
+00:16:37,920 --> 00:16:43,120
+componentes eles devem atuar como caixa
+
+369
+00:16:40,839 --> 00:16:45,880
+caixas pretas apenas se comunicando por
+
+370
+00:16:43,120 --> 00:16:48,560
+meio de interfaces E essas interfaces
+
+371
+00:16:45,880 --> 00:16:52,040
+devem ser o mais fácil o mais simples
+
+372
+00:16:48,560 --> 00:16:55,399
+possíveis vamos falar um pouquinho sobre
+
+373
+00:16:52,040 --> 00:16:59,040
+o princípio de projeto de
+
+374
+00:16:55,399 --> 00:17:00,160
+abstração então ele é essencial para
+
+375
+00:16:59,040 --> 00:17:02,759
+lidar com
+
+376
+00:17:00,160 --> 00:17:04,480
+complexidade também trabalha um pouco
+
+377
+00:17:02,759 --> 00:17:06,880
+com o conceito de dividir para
+
+378
+00:17:04,480 --> 00:17:09,559
+conquistar mas basicamente ele
+
+379
+00:17:06,880 --> 00:17:12,799
+estabelece que os elementos visões de
+
+380
+00:17:09,559 --> 00:17:16,280
+estruturas eles seram descritos o mais
+
+381
+00:17:12,799 --> 00:17:18,280
+simples possível porém sem sacrificar a
+
+382
+00:17:16,280 --> 00:17:21,240
+compreensão do elemento da Visão ou da
+
+383
+00:17:18,280 --> 00:17:24,280
+estrutura eles devem apresentar as suas
+
+384
+00:17:21,240 --> 00:17:25,760
+características essenciais sem colocar
+
+385
+00:17:24,280 --> 00:17:28,160
+informações
+
+386
+00:17:25,760 --> 00:17:31,000
+desnecessárias somente as informações
+
+387
+00:17:28,160 --> 00:17:33,600
+necessárias para aquela visão específica
+
+388
+00:17:31,000 --> 00:17:35,799
+de acordo com a função daquela função da
+
+389
+00:17:33,600 --> 00:17:36,679
+daquela visão de acordo com o objetivo
+
+390
+00:17:35,799 --> 00:17:39,640
+daquela
+
+391
+00:17:36,679 --> 00:17:43,480
+visão mas de novo
+
+392
+00:17:39,640 --> 00:17:46,039
+ah deve-se garantir que apesar de
+
+393
+00:17:43,480 --> 00:17:50,760
+simples a função estrutura ou
+
+394
+00:17:46,039 --> 00:17:50,760
+comportamento sejam compreensíveis
+
+395
+00:17:51,400 --> 00:17:59,919
+Ahã Então pode haver modelos ou visões
+
+396
+00:17:55,559 --> 00:18:02,440
+com níveis de Abstrações diversos
+
+397
+00:17:59,919 --> 00:18:05,799
+isso considerando a quem se destina a
+
+398
+00:18:02,440 --> 00:18:08,559
+informação o que se o que se deseja
+
+399
+00:18:05,799 --> 00:18:10,720
+representar e o quão detalhado Isso deve
+
+400
+00:18:08,559 --> 00:18:13,240
+ser quanto mais simples uma
+
+401
+00:18:10,720 --> 00:18:17,400
+representação maior o nível de
+
+402
+00:18:13,240 --> 00:18:18,840
+abstração então é uma visão a informação
+
+403
+00:18:17,400 --> 00:18:22,080
+é mais
+
+404
+00:18:18,840 --> 00:18:25,640
+geral quanto mais detalhada e complexa
+
+405
+00:18:22,080 --> 00:18:28,200
+uma representação menor o nível de
+
+406
+00:18:25,640 --> 00:18:29,480
+abstração é necessário apresentar mais
+
+407
+00:18:28,200 --> 00:18:32,960
+informa
+
+408
+00:18:29,480 --> 00:18:36,039
+para de um em um nível mais baixo para
+
+409
+00:18:32,960 --> 00:18:38,000
+que a quem se a a pessoa quem se destine
+
+410
+00:18:36,039 --> 00:18:40,760
+o conjunto de pessoas que se destina
+
+411
+00:18:38,000 --> 00:18:44,120
+consiga compreender completamente aquela
+
+412
+00:18:40,760 --> 00:18:44,120
+visão Aquele modelo
+
+413
+00:18:44,240 --> 00:18:49,640
+ah Então dependendo de para quem se
+
+414
+00:18:46,760 --> 00:18:49,640
+destina o modelo
+
+415
+00:18:49,799 --> 00:18:55,400
+ã o nível de abstração deve ser mais
+
+416
+00:18:53,280 --> 00:18:59,280
+Raso ou mais
+
+417
+00:18:55,400 --> 00:19:03,080
+profundo se o modelo se destinar a
+
+418
+00:18:59,280 --> 00:19:05,039
+a apresentar ou esclarecer informações
+
+419
+00:19:03,080 --> 00:19:07,799
+para partes
+
+420
+00:19:05,039 --> 00:19:10,799
+interessadas Ou seja pessoas que têm
+
+421
+00:19:07,799 --> 00:19:14,760
+interesse no no desenvolvimento do
+
+422
+00:19:10,799 --> 00:19:17,000
+software ou serão afetados por ele então
+
+423
+00:19:14,760 --> 00:19:20,760
+o nível de abstração precisa ser alto
+
+424
+00:19:17,000 --> 00:19:23,080
+não adianta eu apresentar informações
+
+425
+00:19:20,760 --> 00:19:25,120
+muito técnicas que as partes
+
+426
+00:19:23,080 --> 00:19:26,640
+interessadas não conseguirão compreender
+
+427
+00:19:25,120 --> 00:19:29,159
+eu tenho que ter um nível de abstração
+
+428
+00:19:26,640 --> 00:19:33,559
+mais alto que explique o que o modelo
+
+429
+00:19:29,159 --> 00:19:37,360
+deseja representar sem eh deixar a a
+
+430
+00:19:33,559 --> 00:19:40,760
+informação complexa demais para as
+
+431
+00:19:37,360 --> 00:19:44,280
+pessoas a qual ele se
+
+432
+00:19:40,760 --> 00:19:46,000
+destina já se o modelo se destina a
+
+433
+00:19:44,280 --> 00:19:48,960
+demonstrar o comportamento de uma
+
+434
+00:19:46,000 --> 00:19:52,720
+funcionalidade para para pessoas com
+
+435
+00:19:48,960 --> 00:19:53,799
+conhecimento mais técnico como pessoas
+
+436
+00:19:52,720 --> 00:19:55,760
+da equipe de
+
+437
+00:19:53,799 --> 00:19:57,360
+desenvolvimento então o nível de
+
+438
+00:19:55,760 --> 00:19:59,400
+abstração precisa ser mais baixo eu
+
+439
+00:19:57,360 --> 00:20:04,760
+tenho que apresentar
+
+440
+00:19:59,400 --> 00:20:07,960
+detalhes mais complexos mais profundos
+
+441
+00:20:04,760 --> 00:20:09,360
+Ah uma abstração ela pode passar por
+
+442
+00:20:07,960 --> 00:20:13,720
+diversos
+
+443
+00:20:09,360 --> 00:20:15,640
+refinamentos Então os modelos eles podem
+
+444
+00:20:13,720 --> 00:20:18,600
+inicialmente apresentar um nível de
+
+445
+00:20:15,640 --> 00:20:22,080
+abstração Alto uma vez que ainda se está
+
+446
+00:20:18,600 --> 00:20:24,360
+iniciando a solucionar o problema e
+
+447
+00:20:22,080 --> 00:20:27,240
+durante o desenvolvimento do projeto à
+
+448
+00:20:24,360 --> 00:20:30,039
+medida que o projeto avança que o
+
+449
+00:20:27,240 --> 00:20:32,720
+problema começa a ser melhor solucionado
+
+450
+00:20:30,039 --> 00:20:35,919
+então os modelos apresentam maiores
+
+451
+00:20:32,720 --> 00:20:38,760
+detalhes e maior complexidade e é comum
+
+452
+00:20:35,919 --> 00:20:42,039
+que alguns modelos inicialmente simples
+
+453
+00:20:38,760 --> 00:20:44,559
+eles possam ser serem aprofundados serem
+
+454
+00:20:42,039 --> 00:20:47,720
+mais detalhados ao longo do
+
+455
+00:20:44,559 --> 00:20:49,039
+projeto isso é comum por exemplo eh
+
+456
+00:20:47,720 --> 00:20:50,960
+quando se trabalha com modelos
+
+457
+00:20:49,039 --> 00:20:53,919
+conceituais e modelos de domínio por
+
+458
+00:20:50,960 --> 00:20:56,320
+exemplo já foram explicados em outros
+
+459
+00:20:53,919 --> 00:20:58,840
+vídeos vou falar um pouquinho sobre o
+
+460
+00:20:56,320 --> 00:21:01,720
+princípio de projeto de encapsulamento
+
+461
+00:20:58,840 --> 00:21:05,559
+que ele prescreve a ocultação de
+
+462
+00:21:01,720 --> 00:21:09,480
+recursos de um componente ou módulo ou
+
+463
+00:21:05,559 --> 00:21:12,600
+seja por exemplo dados ou comportamentos
+
+464
+00:21:09,480 --> 00:21:14,919
+Ah esses recursos eles só poderão ser
+
+465
+00:21:12,600 --> 00:21:18,039
+acessados por meio das interfaces
+
+466
+00:21:14,919 --> 00:21:21,880
+lógicas do componente não é necessário
+
+467
+00:21:18,039 --> 00:21:24,799
+saber como eh O componente realiza
+
+468
+00:21:21,880 --> 00:21:28,679
+a aquelas funcionalidades ou oferece
+
+469
+00:21:24,799 --> 00:21:32,880
+aqueles aqueles recursos apenas que ela
+
+470
+00:21:28,679 --> 00:21:32,880
+são oferecidas por aquele componente
+
+471
+00:21:33,159 --> 00:21:40,360
+específico então o encapsulamento ele
+
+472
+00:21:36,200 --> 00:21:42,960
+facilita o reuso simplifica a
+
+473
+00:21:40,360 --> 00:21:45,640
+manutenção auxilia na elaboração e
+
+474
+00:21:42,960 --> 00:21:49,840
+execução de testes TNA o projeto mais
+
+475
+00:21:45,640 --> 00:21:49,840
+simples mais enxuto e mais fácil de
+
+476
+00:21:50,679 --> 00:21:54,720
+entender e eu vou falar agora um
+
+477
+00:21:52,919 --> 00:21:57,760
+pouquinho sobre particionamento ou
+
+478
+00:21:54,720 --> 00:22:00,159
+decomposição eh como eu já falei um
+
+479
+00:21:57,760 --> 00:22:02,679
+projeto e costuma apresentar diversas
+
+480
+00:22:00,159 --> 00:22:05,440
+visões da solução
+
+481
+00:22:02,679 --> 00:22:07,559
+eh como já foi falado isso permite
+
+482
+00:22:05,440 --> 00:22:11,120
+diminuir a complexidade do software
+
+483
+00:22:07,559 --> 00:22:14,000
+auxilia solucionar o problema e enfoca
+
+484
+00:22:11,120 --> 00:22:16,720
+partes do problema de maneira isolada e
+
+485
+00:22:14,000 --> 00:22:19,159
+cada visão deve ser o mais simples
+
+486
+00:22:16,720 --> 00:22:21,640
+possível e como eu falei isso tem por
+
+487
+00:22:19,159 --> 00:22:24,520
+objetivo facilitar a compreensão e
+
+488
+00:22:21,640 --> 00:22:27,400
+diminuir a complexidade da do
+
+489
+00:22:24,520 --> 00:22:29,799
+desenvolvimento da solução a união de
+
+490
+00:22:27,400 --> 00:22:32,880
+diversas visões paradas
+
+491
+00:22:29,799 --> 00:22:35,600
+eh permitem solucionar o problema como
+
+492
+00:22:32,880 --> 00:22:35,600
+um todo
+
+493
+00:22:35,919 --> 00:22:41,400
+eh o mesmo princípio de particionamento
+
+494
+00:22:38,640 --> 00:22:45,200
+do ou decomposição ele também prescreve
+
+495
+00:22:41,400 --> 00:22:47,760
+a divisão lógica do software que está de
+
+496
+00:22:45,200 --> 00:22:49,600
+acordo com o princípio de modularidade
+
+497
+00:22:47,760 --> 00:22:51,480
+Então as funcionalidades elas precisam
+
+498
+00:22:49,600 --> 00:22:53,440
+ser agrupadas em
+
+499
+00:22:51,480 --> 00:22:56,120
+Componentes esses componentes serão
+
+500
+00:22:53,440 --> 00:22:57,760
+alocados em módulos e esses módulos
+
+501
+00:22:56,120 --> 00:23:00,840
+Serão distribuídos ao longo da
+
+502
+00:22:57,760 --> 00:23:03,919
+arquitetura então isso permite a
+
+503
+00:23:00,840 --> 00:23:03,919
+modularização do
+
+504
+00:23:04,080 --> 00:23:09,840
+software falar um pouquinho sobre os
+
+505
+00:23:07,120 --> 00:23:11,320
+modelos umrs que são produzido são
+
+506
+00:23:09,840 --> 00:23:13,559
+produzidos durante a fase de engenharia
+
+507
+00:23:11,320 --> 00:23:16,360
+de requisitos projeto arquitetural e
+
+508
+00:23:13,559 --> 00:23:18,120
+projeto detalhado então eu vou falar
+
+509
+00:23:16,360 --> 00:23:20,640
+sobre engenharia de requisitos também
+
+510
+00:23:18,120 --> 00:23:23,039
+porque ela está relacionada ela o
+
+511
+00:23:20,640 --> 00:23:24,799
+projeto depende dela então na fase de
+
+512
+00:23:23,039 --> 00:23:27,360
+engenharia de requisitos se costuma
+
+513
+00:23:24,799 --> 00:23:29,840
+produzir modelos de caso de uso modelos
+
+514
+00:23:27,360 --> 00:23:32,279
+conceituais que são diagramas de classe
+
+515
+00:23:29,840 --> 00:23:35,400
+que enfocam apenas um problema não a
+
+516
+00:23:32,279 --> 00:23:37,279
+solução e identificam classe de entidade
+
+517
+00:23:35,400 --> 00:23:40,400
+como elas estão associadas seus
+
+518
+00:23:37,279 --> 00:23:42,120
+atributos e possíveis restrições mas não
+
+519
+00:23:40,400 --> 00:23:44,039
+seus métodos porque os métodos fazem
+
+520
+00:23:42,120 --> 00:23:46,720
+parte da solução e solução faz parte do
+
+521
+00:23:44,039 --> 00:23:49,400
+projeto a solução é identificada durante
+
+522
+00:23:46,720 --> 00:23:51,159
+o projeto e também são produzidos
+
+523
+00:23:49,400 --> 00:23:52,840
+diagramas e atividades quando eu preciso
+
+524
+00:23:51,159 --> 00:23:55,720
+entender melhor um determinado caso de
+
+525
+00:23:52,840 --> 00:23:57,240
+uso alguns processos com processo
+
+526
+00:23:55,720 --> 00:23:59,039
+Unificado às vezes até identific os
+
+527
+00:23:57,240 --> 00:24:02,320
+diagramas de atividade antes dos modelos
+
+528
+00:23:59,039 --> 00:24:04,720
+de caso de uso Em algumas
+
+529
+00:24:02,320 --> 00:24:07,320
+situações Já na fase de projeto
+
+530
+00:24:04,720 --> 00:24:09,039
+arquitetural se costuma produzir
+
+531
+00:24:07,320 --> 00:24:11,720
+diagramas de pacotes e diagramas de
+
+532
+00:24:09,039 --> 00:24:14,039
+componentes os diagramas de pacotes eles
+
+533
+00:24:11,720 --> 00:24:16,600
+servem para
+
+534
+00:24:14,039 --> 00:24:20,240
+estruturar demonstrar como a arquitetura
+
+535
+00:24:16,600 --> 00:24:21,880
+está eh dividida e os componentes
+
+536
+00:24:20,240 --> 00:24:24,679
+identificam
+
+537
+00:24:21,880 --> 00:24:26,919
+H os elementos que irão
+
+538
+00:24:24,679 --> 00:24:30,760
+eh encapsular as diversas
+
+539
+00:24:26,919 --> 00:24:33,640
+funcionalidades que o software oferece
+
+540
+00:24:30,760 --> 00:24:36,720
+eh Em algumas situações podem haver
+
+541
+00:24:33,640 --> 00:24:39,520
+pacotes dentro de pacotes nós podemos
+
+542
+00:24:36,720 --> 00:24:42,200
+assim representar os módulos do software
+
+543
+00:24:39,520 --> 00:24:43,840
+e Quais componentes eles englobaram o
+
+544
+00:24:42,200 --> 00:24:47,000
+diagrama de componentes ele pode ser
+
+545
+00:24:43,840 --> 00:24:51,039
+melhor detalhado e pode ser re eh
+
+546
+00:24:47,000 --> 00:24:51,039
+refatorado durante a fase de projeto
+
+547
+00:24:51,399 --> 00:24:55,960
+detalhado nessa fase na fase de projeto
+
+548
+00:24:53,960 --> 00:24:58,520
+detalhado Então se costuma produzir
+
+549
+00:24:55,960 --> 00:25:01,480
+diagramas de sequência ou comunicação
+
+550
+00:24:58,520 --> 00:25:05,080
+para detalhar como os processos se
+
+551
+00:25:01,480 --> 00:25:07,799
+comportarão modelos de domínio que são
+
+552
+00:25:05,080 --> 00:25:11,120
+diagramas de classe que pegam modelos
+
+553
+00:25:07,799 --> 00:25:13,880
+conceituais e os deixam mais
+
+554
+00:25:11,120 --> 00:25:17,320
+aprofundados mais detalhados
+
+555
+00:25:13,880 --> 00:25:19,919
+eh estabelecendo por exemplo os métodos
+
+556
+00:25:17,320 --> 00:25:21,600
+necessários às classes que na verdade
+
+557
+00:25:19,919 --> 00:25:25,200
+vão ser identificados pelos diagramas de
+
+558
+00:25:21,600 --> 00:25:26,520
+sequência e que a partir daí o modelos
+
+559
+00:25:25,200 --> 00:25:27,960
+os modelos conceituais serão
+
+560
+00:25:26,520 --> 00:25:29,679
+enriquecidos e transformados em modelos
+
+561
+00:25:27,960 --> 00:25:31,799
+de domínio
+
+562
+00:25:29,679 --> 00:25:35,520
+também pode ser necessário produzir
+
+563
+00:25:31,799 --> 00:25:37,840
+diagramas de estados caso os objetos de
+
+564
+00:25:35,520 --> 00:25:40,960
+um envolvidos determinado processo
+
+565
+00:25:37,840 --> 00:25:43,640
+tenham múltiplos estados pode-se criar
+
+566
+00:25:40,960 --> 00:25:45,720
+diagramas de implantação caso o software
+
+567
+00:25:43,640 --> 00:25:48,679
+a ser desenvolvido Deva rodar em
+
+568
+00:25:45,720 --> 00:25:50,320
+múltiplos servidores em outras Em
+
+569
+00:25:48,679 --> 00:25:52,720
+algumas situações específicas outros
+
+570
+00:25:50,320 --> 00:25:55,520
+diagramas uml podem ser necessários com
+
+571
+00:25:52,720 --> 00:25:59,000
+por exemplo diagramas de visão geral ou
+
+572
+00:25:55,520 --> 00:26:00,600
+diagramas de tempo se for o sistema de
+
+573
+00:25:59,000 --> 00:26:03,840
+tempo real por
+
+574
+00:26:00,600 --> 00:26:06,320
+exemplo bom e nós concluímos essa
+
+575
+00:26:03,840 --> 00:26:09,240
+introdução à fase de
+
+576
+00:26:06,320 --> 00:26:12,200
+projeto eu espero que essa aula tenha
+
+577
+00:26:09,240 --> 00:26:14,440
+sido útil se vocês gostaram dessa aula
+
+578
+00:26:12,200 --> 00:26:15,760
+eu peço que compartilhem com quem possa
+
+579
+00:26:14,440 --> 00:26:18,520
+se interessar pelo
+
+580
+00:26:15,760 --> 00:26:20,640
+assunto se ela foi útil para vocês eu
+
+581
+00:26:18,520 --> 00:26:22,080
+peço que vocês curtam esse vídeo e se
+
+582
+00:26:20,640 --> 00:26:24,840
+ainda não estão inscritos no canal eu
+
+583
+00:26:22,080 --> 00:26:28,279
+peço que se inscreva obrigado pela
+
+584
+00:26:24,840 --> 00:26:30,919
+atenção nós nos vemos nas próximas aulas
+
+585
+00:26:28,279 --> 00:26:30,919
+l
+

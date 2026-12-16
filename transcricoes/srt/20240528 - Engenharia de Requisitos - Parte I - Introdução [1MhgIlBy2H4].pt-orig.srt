@@ -1,0 +1,2344 @@
+1
+00:00:01,160 --> 00:00:05,080
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,000 --> 00:00:07,040
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,080 --> 00:00:08,800
+professor Janes GS e eu já atuo na área
+
+4
+00:00:07,040 --> 00:00:10,400
+de modelagem de software há vários anos
+
+5
+00:00:08,800 --> 00:00:11,920
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,400 --> 00:00:13,240
+o assunto e eu já ministrei diversas
+
+7
+00:00:11,920 --> 00:00:14,559
+palestras de cursos técnicos sobre
+
+8
+00:00:13,240 --> 00:00:17,400
+modelagem de software utilizando a
+
+9
+00:00:14,559 --> 00:00:20,359
+linguagem uml na aula de hoje eu
+
+10
+00:00:17,400 --> 00:00:22,960
+pretendo introduzir alguns fundamentos
+
+11
+00:00:20,359 --> 00:00:25,920
+sobre engenharia de requisitos Então
+
+12
+00:00:22,960 --> 00:00:25,920
+vamos iniciar a nossa
+
+13
+00:00:28,000 --> 00:00:32,680
+aula então este é o primeiro vídeo que
+
+14
+00:00:30,880 --> 00:00:35,040
+eu pretendo gravar sobre engenharia de
+
+15
+00:00:32,680 --> 00:00:38,360
+requisitos ele vai ser dividido em
+
+16
+00:00:35,040 --> 00:00:41,719
+várias partes porque é uma um tema
+
+17
+00:00:38,360 --> 00:00:46,199
+bastante extenso Mas vamos iniciar eh
+
+18
+00:00:41,719 --> 00:00:48,960
+esse tema introduzindo alguns conceitos
+
+19
+00:00:46,199 --> 00:00:51,960
+básicos então a engenharia de requisitos
+
+20
+00:00:48,960 --> 00:00:54,719
+ela busca identificar compreender e
+
+21
+00:00:51,960 --> 00:00:56,920
+detalhar claro e precisamente os
+
+22
+00:00:54,719 --> 00:01:00,239
+problemas que precisam ser solucionados
+
+23
+00:00:56,920 --> 00:01:02,120
+por um determinado software em essência
+
+24
+00:01:00,239 --> 00:01:05,320
+a engenharia de requisitos ela tenta
+
+25
+00:01:02,120 --> 00:01:08,600
+determinar o que precisa ser
+
+26
+00:01:05,320 --> 00:01:11,040
+feito Isso inclui estabelecer as
+
+27
+00:01:08,600 --> 00:01:13,720
+necessidades das entidades que irão
+
+28
+00:01:11,040 --> 00:01:16,200
+utilizar um software e as possíveis
+
+29
+00:01:13,720 --> 00:01:17,280
+restrições que deverão ser impostas a
+
+30
+00:01:16,200 --> 00:01:20,240
+estas
+
+31
+00:01:17,280 --> 00:01:22,400
+necessidades essas restrições podem ser
+
+32
+00:01:20,240 --> 00:01:26,520
+por exemplo regras de
+
+33
+00:01:22,400 --> 00:01:29,920
+negócio consistências validações ou
+
+34
+00:01:26,520 --> 00:01:32,200
+mesmo definição de atributos de
+
+35
+00:01:29,920 --> 00:01:34,200
+qualidade como nível de desempenho ou
+
+36
+00:01:32,200 --> 00:01:37,240
+confiabilidade necessários ao
+
+37
+00:01:34,200 --> 00:01:38,880
+software a partir dessas informações a
+
+38
+00:01:37,240 --> 00:01:40,799
+engenheria de requisitos ela tenta
+
+39
+00:01:38,880 --> 00:01:44,479
+garantir que se irá desenvolver o
+
+40
+00:01:40,799 --> 00:01:44,479
+produto certo da maneira
+
+41
+00:01:45,119 --> 00:01:50,439
+certa então um processo de inaria de
+
+42
+00:01:47,960 --> 00:01:53,640
+requisitos ele costuma ser composto por
+
+43
+00:01:50,439 --> 00:01:56,680
+diversas etapas as principais delas as
+
+44
+00:01:53,640 --> 00:02:00,039
+mais importantes são elicitação de
+
+45
+00:01:56,680 --> 00:02:02,240
+requisitos onde busca-se levantar os
+
+46
+00:02:00,039 --> 00:02:04,079
+requisitos necessários análise de
+
+47
+00:02:02,240 --> 00:02:06,479
+requisitos onde os requisitos levantados
+
+48
+00:02:04,079 --> 00:02:08,360
+serão como o nome já diz analisados
+
+49
+00:02:06,479 --> 00:02:10,879
+especificação de requisitos que irá
+
+50
+00:02:08,360 --> 00:02:13,040
+documentar esses requisitos e validação
+
+51
+00:02:10,879 --> 00:02:16,519
+de requisitos e que se irá procurar por
+
+52
+00:02:13,040 --> 00:02:19,959
+anomalias erros falhas e inconsistências
+
+53
+00:02:16,519 --> 00:02:19,959
+na especificação de
+
+54
+00:02:20,640 --> 00:02:25,239
+requisitos falar um pouquinho sobre
+
+55
+00:02:22,560 --> 00:02:27,640
+elicitação de requisitos então como eu
+
+56
+00:02:25,239 --> 00:02:30,080
+já falei a elicitação de requisitos ela
+
+57
+00:02:27,640 --> 00:02:33,360
+identifica as necessidades das partes
+
+58
+00:02:30,080 --> 00:02:36,319
+interessadas relacionadas a um problema
+
+59
+00:02:33,360 --> 00:02:38,000
+específico partes interessadas são todas
+
+60
+00:02:36,319 --> 00:02:40,120
+as pessoas que têm interesse no
+
+61
+00:02:38,000 --> 00:02:44,239
+desenvolvimento do software ou serão de
+
+62
+00:02:40,120 --> 00:02:46,400
+alguma forma afetadas por ele então a
+
+63
+00:02:44,239 --> 00:02:49,400
+engenharia de requisitos como o nome já
+
+64
+00:02:46,400 --> 00:02:52,120
+disse a Aliás a elicitação de requisitos
+
+65
+00:02:49,400 --> 00:02:54,840
+ela busca determinar quais requisitos um
+
+66
+00:02:52,120 --> 00:02:54,840
+software deve
+
+67
+00:02:55,400 --> 00:03:00,400
+satisfazer existe uma série de técnicas
+
+68
+00:02:58,720 --> 00:03:03,480
+de licitação de requisitos
+
+69
+00:03:00,400 --> 00:03:06,319
+que vão desde as clássicas porque podem
+
+70
+00:03:03,480 --> 00:03:10,200
+ser entrevistas ou questionários
+
+71
+00:03:06,319 --> 00:03:13,599
+aplicados aos usuários passando por eh
+
+72
+00:03:10,200 --> 00:03:18,440
+tempestades cerebrais grupos focais indo
+
+73
+00:03:13,599 --> 00:03:20,519
+até ah análise de documentos ou eh
+
+74
+00:03:18,440 --> 00:03:22,360
+investigação observação de como os
+
+75
+00:03:20,519 --> 00:03:24,760
+usuários trabalham na realidade no seu
+
+76
+00:03:22,360 --> 00:03:27,599
+ambiente existem uma série de técnicas
+
+77
+00:03:24,760 --> 00:03:31,280
+mais de 20 Não não nós não vamos ver
+
+78
+00:03:27,599 --> 00:03:34,959
+essas técnicas Neste vídeo por enquanto
+
+79
+00:03:31,280 --> 00:03:37,920
+Ah bom então já falei os requisitos eles
+
+80
+00:03:34,959 --> 00:03:39,400
+podem ser obtidos ah por meio de
+
+81
+00:03:37,920 --> 00:03:42,640
+diretamente a partir das partes
+
+82
+00:03:39,400 --> 00:03:44,799
+interessadas por meio de avaliação de
+
+83
+00:03:42,640 --> 00:03:47,519
+documentos pela observação como os
+
+84
+00:03:44,799 --> 00:03:51,760
+usuários trabalham pela compreensão Doo
+
+85
+00:03:47,519 --> 00:03:54,040
+do problema solucionado entre outras
+
+86
+00:03:51,760 --> 00:03:56,799
+possibilidades Fala um pouquinho sobre
+
+87
+00:03:54,040 --> 00:03:58,640
+análise requisitos na análise requisitos
+
+88
+00:03:56,799 --> 00:04:00,360
+o nome já diz os requisitos são
+
+89
+00:03:58,640 --> 00:04:04,079
+analisados eles são
+
+90
+00:04:00,360 --> 00:04:07,040
+examinados e melhor detalhados então
+
+91
+00:04:04,079 --> 00:04:10,480
+H basicamente durante a licitação de
+
+92
+00:04:07,040 --> 00:04:12,879
+requisitos se identificam principalmente
+
+93
+00:04:10,480 --> 00:04:14,640
+requisitos de negócio e de usuário
+
+94
+00:04:12,879 --> 00:04:17,560
+requisitos de negócio e de usuário são
+
+95
+00:04:14,640 --> 00:04:20,560
+requisitos de um nível mais alto então
+
+96
+00:04:17,560 --> 00:04:23,560
+durante a análise esses requisitos eles
+
+97
+00:04:20,560 --> 00:04:25,199
+são inclusive melhor identificados novos
+
+98
+00:04:23,560 --> 00:04:27,440
+requisitos de negócio de usuários podem
+
+99
+00:04:25,199 --> 00:04:29,840
+surgir e esses requisitos eles são
+
+100
+00:04:27,440 --> 00:04:32,039
+transformados em requisitos de sistema
+
+101
+00:04:29,840 --> 00:04:35,160
+que são requisitos com uma profundidade
+
+102
+00:04:32,039 --> 00:04:39,520
+maior com detalhamento maior em relação
+
+103
+00:04:35,160 --> 00:04:41,440
+aos requisitos de usuário e muitas vezes
+
+104
+00:04:39,520 --> 00:04:43,960
+se descobre novos
+
+105
+00:04:41,440 --> 00:04:45,560
+requisitos no momento em que os
+
+106
+00:04:43,960 --> 00:04:49,520
+requisitos que foram elicitados
+
+107
+00:04:45,560 --> 00:04:52,000
+previamente passam a ser melhor
+
+108
+00:04:49,520 --> 00:04:53,880
+examinados além disso a análise
+
+109
+00:04:52,000 --> 00:04:55,960
+requisitos ela também tenta determinar
+
+110
+00:04:53,880 --> 00:04:58,560
+se os requisitos foram bem compreendidos
+
+111
+00:04:55,960 --> 00:04:59,880
+se eles não possuem conflitos ou
+
+112
+00:04:58,560 --> 00:05:02,320
+ambiguidades
+
+113
+00:04:59,880 --> 00:05:04,440
+inconsistências e outras outras
+
+114
+00:05:02,320 --> 00:05:06,000
+anomalias ambiguidades é quando o
+
+115
+00:05:04,440 --> 00:05:07,960
+requisito ele é passível de mais de uma
+
+116
+00:05:06,000 --> 00:05:10,759
+interpretação O que é um problema grave
+
+117
+00:05:07,960 --> 00:05:13,280
+para engenheiria de requisitos e também
+
+118
+00:05:10,759 --> 00:05:16,039
+eh para garantir que os requisitos
+
+119
+00:05:13,280 --> 00:05:17,800
+refletem realmente os recursos e
+
+120
+00:05:16,039 --> 00:05:20,479
+funcionalidades que o produto deve
+
+121
+00:05:17,800 --> 00:05:22,680
+suportar uma funcionalidade é uma função
+
+122
+00:05:20,479 --> 00:05:25,360
+serviço que o software deve oferecer aos
+
+123
+00:05:22,680 --> 00:05:27,759
+seus usuários e também as restrições
+
+124
+00:05:25,360 --> 00:05:30,880
+condições regras de negócio que precisam
+
+125
+00:05:27,759 --> 00:05:30,880
+ser obedecidas
+
+126
+00:05:31,520 --> 00:05:39,919
+eh durante a análise requisitos também
+
+127
+00:05:34,960 --> 00:05:43,960
+eh se consolida a visão do produto
+
+128
+00:05:39,919 --> 00:05:46,639
+a a visão do produto ela determina Qual
+
+129
+00:05:43,960 --> 00:05:49,919
+o problema se quer resolver a qual
+
+130
+00:05:46,639 --> 00:05:52,639
+público o software se destina Qual o
+
+131
+00:05:49,919 --> 00:05:54,240
+propósito final do software que se que
+
+132
+00:05:52,639 --> 00:05:58,160
+se pretende desenvolver
+
+133
+00:05:54,240 --> 00:06:02,319
+ã então basicamente estabelece o motivo
+
+134
+00:05:58,160 --> 00:06:04,759
+básico para que o software seja
+
+135
+00:06:02,319 --> 00:06:07,240
+desenvolvido e nós temos o escopo do
+
+136
+00:06:04,759 --> 00:06:09,520
+software o escopo do software e a visão
+
+137
+00:06:07,240 --> 00:06:12,759
+do produto estão interrelacionados mas
+
+138
+00:06:09,520 --> 00:06:14,759
+não são exatamente a mesma coisa a visão
+
+139
+00:06:12,759 --> 00:06:16,479
+ela determina o que o produto deverá
+
+140
+00:06:14,759 --> 00:06:19,759
+fazer para satisfazer as necessidades
+
+141
+00:06:16,479 --> 00:06:23,080
+dos clientes e seus usuários finais já o
+
+142
+00:06:19,759 --> 00:06:26,560
+Esopo determina o que pode ser realmente
+
+143
+00:06:23,080 --> 00:06:29,680
+feito ele também define as fronteiras do
+
+144
+00:06:26,560 --> 00:06:32,160
+software O que é muito importante para
+
+145
+00:06:29,680 --> 00:06:34,599
+determinar quais requisitos fazem
+
+146
+00:06:32,160 --> 00:06:37,120
+realmente parte do escopo que realmente
+
+147
+00:06:34,599 --> 00:06:39,360
+são pertencentes à aquele produto e os
+
+148
+00:06:37,120 --> 00:06:42,840
+que estão fora do seu propósito isso é
+
+149
+00:06:39,360 --> 00:06:47,039
+muito útil para primeiro Diminuir a
+
+150
+00:06:42,840 --> 00:06:51,039
+quantidade de trabalho a ser eh
+
+151
+00:06:47,039 --> 00:06:55,000
+desenvolvido e também para já Logo no
+
+152
+00:06:51,039 --> 00:06:56,639
+início não deixar eh os clientes as
+
+153
+00:06:55,000 --> 00:06:59,120
+partes interessadas com falsas
+
+154
+00:06:56,639 --> 00:07:01,599
+expectativas já deixar bem claro o que
+
+155
+00:06:59,120 --> 00:07:04,319
+faz parte do produto e o que não faz
+
+156
+00:07:01,599 --> 00:07:04,319
+parte do produto
+
+157
+00:07:04,879 --> 00:07:08,879
+ã falando um pouquinho sobre
+
+158
+00:07:07,080 --> 00:07:11,400
+especificação e requisitos
+
+159
+00:07:08,879 --> 00:07:14,840
+a basicamente a especificação de
+
+160
+00:07:11,400 --> 00:07:17,240
+requisitos ela produz documentos esses
+
+161
+00:07:14,840 --> 00:07:19,919
+documentos eles identificam claramente o
+
+162
+00:07:17,240 --> 00:07:22,599
+problema a ser solucionado
+
+163
+00:07:19,919 --> 00:07:24,160
+Ah e eles devem expressar corretamente
+
+164
+00:07:22,599 --> 00:07:28,400
+os requisitos que são necessários ao
+
+165
+00:07:24,160 --> 00:07:30,120
+produto de maneira que seja possível na
+
+166
+00:07:28,400 --> 00:07:32,639
+fase de projeto
+
+167
+00:07:30,120 --> 00:07:35,160
+projetar uma solução correta para o
+
+168
+00:07:32,639 --> 00:07:35,160
+problema em
+
+169
+00:07:36,639 --> 00:07:41,039
+questão então uma especificação de
+
+170
+00:07:39,039 --> 00:07:44,000
+requisitos ela deve ser escrita de tal
+
+171
+00:07:41,039 --> 00:07:48,919
+forma que ela possa
+
+172
+00:07:44,000 --> 00:07:51,319
+ser avaliada inspecionada e aprovada de
+
+173
+00:07:48,919 --> 00:07:53,680
+maneira
+
+174
+00:07:51,319 --> 00:07:55,520
+sistemática falando um pouquinho sobre
+
+175
+00:07:53,680 --> 00:07:58,960
+validação de requisitos a validação de
+
+176
+00:07:55,520 --> 00:08:01,440
+requisitos ela procura examinar o
+
+177
+00:07:58,960 --> 00:08:05,280
+documento de especificação de requisitos
+
+178
+00:08:01,440 --> 00:08:08,400
+para garantir que ele não possua falhas
+
+179
+00:08:05,280 --> 00:08:12,039
+anomalias para garantir que
+
+180
+00:08:08,400 --> 00:08:14,479
+eh os requisitos estão definidos de
+
+181
+00:08:12,039 --> 00:08:16,479
+maneira correta seguindo padrões
+
+182
+00:08:14,479 --> 00:08:19,080
+atendendo as qualidades de um bom
+
+183
+00:08:16,479 --> 00:08:21,560
+requisito e que estão de acordo com o
+
+184
+00:08:19,080 --> 00:08:24,720
+cliente e as outras partes interessadas
+
+185
+00:08:21,560 --> 00:08:27,919
+solicitaram e necessitam
+
+186
+00:08:24,720 --> 00:08:32,519
+eh bom mas isso não é somente isso pode
+
+187
+00:08:27,919 --> 00:08:34,839
+não ser suficiente ah determinar se os
+
+188
+00:08:32,519 --> 00:08:38,120
+requisitos foram especificados de
+
+189
+00:08:34,839 --> 00:08:40,360
+maneira correta garante somente que se
+
+190
+00:08:38,120 --> 00:08:41,760
+está desenvolvendo certo o produto isso
+
+191
+00:08:40,360 --> 00:08:44,039
+na verdade é uma
+
+192
+00:08:41,760 --> 00:08:47,200
+verificação não garante que se está
+
+193
+00:08:44,039 --> 00:08:49,560
+desenvolvendo o produto certo ou seja se
+
+194
+00:08:47,200 --> 00:08:52,160
+o software realmente irá satisfazer as
+
+195
+00:08:49,560 --> 00:08:55,680
+necessidades do cliente Isso sim é
+
+196
+00:08:52,160 --> 00:08:59,839
+validação e é bem mais complexo
+
+197
+00:08:55,680 --> 00:09:01,920
+Ah um exemplo clássico é o do fabricante
+
+198
+00:08:59,839 --> 00:09:03,680
+rolhas se Um fabricante rolhas ele
+
+199
+00:09:01,920 --> 00:09:06,000
+recebe uma determinada encomenda de
+
+200
+00:09:03,680 --> 00:09:08,320
+rolhas e quando as rolhas estiverem
+
+201
+00:09:06,000 --> 00:09:10,399
+prontas ele verifica se elas têm as
+
+202
+00:09:08,320 --> 00:09:12,640
+medidas que foram solicitadas ele está
+
+203
+00:09:10,399 --> 00:09:14,480
+fazendo uma verificação Agora se ele
+
+204
+00:09:12,640 --> 00:09:16,640
+realmente pega uma garrafa do cliente
+
+205
+00:09:14,480 --> 00:09:18,720
+dele e tenta fechar com a rolha para ver
+
+206
+00:09:16,640 --> 00:09:22,440
+se realmente a rolha fecha aquela
+
+207
+00:09:18,720 --> 00:09:22,440
+garrafa então está fazendo uma
+
+208
+00:09:22,720 --> 00:09:29,480
+validação bom falar brevemente sobre
+
+209
+00:09:26,320 --> 00:09:33,320
+gerenciamento de requisitos ã
+
+210
+00:09:29,480 --> 00:09:36,320
+que é uma uma fase Extra da engenharia
+
+211
+00:09:33,320 --> 00:09:37,959
+de quisitos ou uma atividade extra além
+
+212
+00:09:36,320 --> 00:09:39,760
+das quatro que eu citei mas bastante
+
+213
+00:09:37,959 --> 00:09:42,200
+importante
+
+214
+00:09:39,760 --> 00:09:45,600
+eh ela é muito importante porque os
+
+215
+00:09:42,200 --> 00:09:49,160
+requisitos eh podem
+
+216
+00:09:45,600 --> 00:09:51,519
+eh ser modificados isso é bastante
+
+217
+00:09:49,160 --> 00:09:54,320
+frequente os requisitos podem mudar ao
+
+218
+00:09:51,519 --> 00:09:57,120
+longo do projeto também pode acontecer
+
+219
+00:09:54,320 --> 00:09:59,360
+que requisitos surjam ao longo do
+
+220
+00:09:57,120 --> 00:10:02,120
+desenvolvimento software ou mesmo que
+
+221
+00:09:59,360 --> 00:10:04,720
+quisitos sejam abandonados e
+
+222
+00:10:02,120 --> 00:10:06,480
+substituídos por outros eles podem em um
+
+223
+00:10:04,720 --> 00:10:07,800
+determinado fase do projeto se perceber
+
+224
+00:10:06,480 --> 00:10:10,279
+que na verdade eles não são mais
+
+225
+00:10:07,800 --> 00:10:12,880
+necessários então isso pode acontecer
+
+226
+00:10:10,279 --> 00:10:15,519
+então é necessário uma forma de poder
+
+227
+00:10:12,880 --> 00:10:17,399
+gerenciar as modificações as mudanças
+
+228
+00:10:15,519 --> 00:10:19,880
+dos
+
+229
+00:10:17,399 --> 00:10:22,040
+requisitos bom vamos continuar falando
+
+230
+00:10:19,880 --> 00:10:24,440
+sobre alguns conceitos básicos da
+
+231
+00:10:22,040 --> 00:10:26,680
+engenharia de requisitos a iner de
+
+232
+00:10:24,440 --> 00:10:29,839
+requisitos ela é a primeira tarefa a ser
+
+233
+00:10:26,680 --> 00:10:31,640
+executada ah na verdade o som defensor
+
+234
+00:10:29,839 --> 00:10:33,839
+da engenharia de requisitos na minha
+
+235
+00:10:31,640 --> 00:10:35,800
+opinião a engenharia de requisitos é a
+
+236
+00:10:33,839 --> 00:10:37,600
+fase mais importante da engenharia de
+
+237
+00:10:35,800 --> 00:10:40,560
+software uma vez que ela define o
+
+238
+00:10:37,600 --> 00:10:43,240
+problema a a palavra chave aqui é o qu o
+
+239
+00:10:40,560 --> 00:10:46,560
+que precisa ser feito o problema deve
+
+240
+00:10:43,240 --> 00:10:48,800
+ser compreendido claramente se não não
+
+241
+00:10:46,560 --> 00:10:50,920
+importa com quão bem o software seja
+
+242
+00:10:48,800 --> 00:10:53,440
+desenvolvido ele não irá atender as
+
+243
+00:10:50,920 --> 00:10:55,880
+necessidades do usuário então a
+
+244
+00:10:53,440 --> 00:10:59,639
+engenheria de quisitos ela precisa ser
+
+245
+00:10:55,880 --> 00:11:02,720
+executada com muita seriedade de maneira
+
+246
+00:10:59,639 --> 00:11:05,440
+a evitar grandes prejuízos erros de
+
+247
+00:11:02,720 --> 00:11:08,360
+requisitos causam tem um custo muito
+
+248
+00:11:05,440 --> 00:11:12,639
+alto normalmente evitar atrasos evitar
+
+249
+00:11:08,360 --> 00:11:12,639
+retrabalho durante a construção do
+
+250
+00:11:12,760 --> 00:11:17,000
+produto então como eu falei saber
+
+251
+00:11:15,040 --> 00:11:20,000
+corretamente o que precisa ser feito é
+
+252
+00:11:17,000 --> 00:11:24,000
+essencial para que o projeto seja bem
+
+253
+00:11:20,000 --> 00:11:26,880
+sucedido uma vez que nós nos basearmos
+
+254
+00:11:24,000 --> 00:11:29,320
+em uma compreensão errada do problema
+
+255
+00:11:26,880 --> 00:11:31,240
+durante o desenvolvimento software é um
+
+256
+00:11:29,320 --> 00:11:34,000
+os fatores mais comuns para que o
+
+257
+00:11:31,240 --> 00:11:36,120
+projeto fracasse e quanto mais tarde Se
+
+258
+00:11:34,000 --> 00:11:39,760
+descobre uma falha nos requisitos maior
+
+259
+00:11:36,120 --> 00:11:39,760
+é o custo para corrigi-los
+
+260
+00:11:40,279 --> 00:11:44,639
+ah falando um pouquinho sobre as fases
+
+261
+00:11:42,920 --> 00:11:47,120
+de engenharia de requisitos que eu falei
+
+262
+00:11:44,639 --> 00:11:48,680
+há pouco é importante destacar que elas
+
+263
+00:11:47,120 --> 00:11:50,880
+não precisam ser executadas
+
+264
+00:11:48,680 --> 00:11:52,079
+completamente para se passar para outra
+
+265
+00:11:50,880 --> 00:11:54,399
+fase não é necessário fazer uma
+
+266
+00:11:52,079 --> 00:11:56,760
+licitação completa uma análise completa
+
+267
+00:11:54,399 --> 00:11:58,760
+uma especificação completa mesmo porque
+
+268
+00:11:56,760 --> 00:12:00,959
+muitas vezes é algumas dessas fases elas
+
+269
+00:11:58,760 --> 00:12:03,639
+podem ocorrer em paralelo análise e
+
+270
+00:12:00,959 --> 00:12:06,920
+especificação pode muitas vezes pode não
+
+271
+00:12:03,639 --> 00:12:10,079
+em geral ocorre em paralelo e Então nada
+
+272
+00:12:06,920 --> 00:12:11,920
+impede que as fases da engenharia de
+
+273
+00:12:10,079 --> 00:12:15,760
+quisitos elas sejam executadas de forma
+
+274
+00:12:11,920 --> 00:12:18,560
+iterativa e incremental ou seja um grupo
+
+275
+00:12:15,760 --> 00:12:19,839
+de requisitos vai ser analisado
+
+276
+00:12:18,560 --> 00:12:22,639
+especificado por
+
+277
+00:12:19,839 --> 00:12:24,639
+vez e também muitas vezes o final de uma
+
+278
+00:12:22,639 --> 00:12:27,079
+fase ela se confunde com o início de
+
+279
+00:12:24,639 --> 00:12:30,079
+outra e como eu falei pode ocorrer
+
+280
+00:12:27,079 --> 00:12:31,880
+paralelismo a fase de licitação já gera
+
+281
+00:12:30,079 --> 00:12:33,440
+uma certa especificação de requisitos a
+
+282
+00:12:31,880 --> 00:12:35,240
+fase de análise produz muita
+
+283
+00:12:33,440 --> 00:12:37,480
+especificação de requisitos e assim por
+
+284
+00:12:35,240 --> 00:12:40,399
+diante
+
+285
+00:12:37,480 --> 00:12:42,519
+Ah então os requisitos Eles foram a base
+
+286
+00:12:40,399 --> 00:12:45,399
+de todo o projeto a partir do qual o
+
+287
+00:12:42,519 --> 00:12:47,519
+produto será construído e ele é a medida
+
+288
+00:12:45,399 --> 00:12:50,399
+básica para determinar a qualidade de um
+
+289
+00:12:47,519 --> 00:12:52,760
+software se um software não atende aos
+
+290
+00:12:50,399 --> 00:12:56,240
+requisitos solicitados ele não tem
+
+291
+00:12:52,760 --> 00:12:58,600
+qualidade não importa o que faça então
+
+292
+00:12:56,240 --> 00:13:01,120
+já que os requisitos eles são o alicerce
+
+293
+00:12:58,600 --> 00:13:04,199
+a partir do qual o projeto ser será
+
+294
+00:13:01,120 --> 00:13:06,440
+construído eles precisam ser muito bem
+
+295
+00:13:04,199 --> 00:13:08,360
+compreendidos muito bem especificados
+
+296
+00:13:06,440 --> 00:13:11,639
+eles precisam ser compreendidos
+
+297
+00:13:08,360 --> 00:13:14,240
+corretamente senão Muito provavelmente o
+
+298
+00:13:11,639 --> 00:13:14,240
+projeto
+
+299
+00:13:15,120 --> 00:13:20,639
+fracassará Então os requisitos eles
+
+300
+00:13:17,920 --> 00:13:22,959
+representam basicamente as necessidades
+
+301
+00:13:20,639 --> 00:13:26,240
+dos clientes e das outras partes
+
+302
+00:13:22,959 --> 00:13:29,480
+interessadas com relação a um problema
+
+303
+00:13:26,240 --> 00:13:33,040
+específico então estas necessidades com
+
+304
+00:13:29,480 --> 00:13:33,040
+o software ser desenvolvido precisa
+
+305
+00:13:33,760 --> 00:13:37,600
+satisfazer Então os requisitos eles
+
+306
+00:13:35,920 --> 00:13:39,240
+representam as funções que o software
+
+307
+00:13:37,600 --> 00:13:42,240
+deverá oferecer a seus usuários quando
+
+308
+00:13:39,240 --> 00:13:44,320
+ele tiver concluído ou seja suas
+
+309
+00:13:42,240 --> 00:13:46,120
+funcionalidades e as possíveis
+
+310
+00:13:44,320 --> 00:13:48,040
+restrições aplicadas a elas
+
+311
+00:13:46,120 --> 00:13:50,440
+consistências validações regras de
+
+312
+00:13:48,040 --> 00:13:50,440
+negócio
+
+313
+00:13:51,240 --> 00:13:55,759
+etc agora por que os requisitos eles são
+
+314
+00:13:54,079 --> 00:13:57,320
+tão importantes Bom eu acho que já falei
+
+315
+00:13:55,759 --> 00:14:00,639
+um pouco sobre isso mas vamos deixar
+
+316
+00:13:57,320 --> 00:14:02,279
+mais claro por definem o que o software
+
+317
+00:14:00,639 --> 00:14:04,880
+deverá
+
+318
+00:14:02,279 --> 00:14:07,720
+fazer então eles são
+
+319
+00:14:04,880 --> 00:14:10,480
+essenciais é preciso compreender o que o
+
+320
+00:14:07,720 --> 00:14:13,000
+software deverá fazer é preciso
+
+321
+00:14:10,480 --> 00:14:15,399
+compreender corretamente as necessidades
+
+322
+00:14:13,000 --> 00:14:17,680
+das partes interessadas de tal forma que
+
+323
+00:14:15,399 --> 00:14:19,480
+o projeto de software seja bem sucedido
+
+324
+00:14:17,680 --> 00:14:22,120
+se os requisitos foram mal compreendidos
+
+325
+00:14:19,480 --> 00:14:25,519
+ou foram mal definidos então Muito
+
+326
+00:14:22,120 --> 00:14:27,839
+provavelmente o projeto fracassará
+
+327
+00:14:25,519 --> 00:14:30,480
+Ah falar um pouquinho sobre alguns
+
+328
+00:14:27,839 --> 00:14:32,639
+autores que reitera o que eu estou
+
+329
+00:14:30,480 --> 00:14:36,480
+falando então nós temos por exemplo
+
+330
+00:14:32,639 --> 00:14:38,759
+beren Bach que ele afirma que estudos
+
+331
+00:14:36,480 --> 00:14:40,959
+indicam que cerca de Metade dos fatores
+
+332
+00:14:38,759 --> 00:14:43,079
+Associados com o sucesso de projetos
+
+333
+00:14:40,959 --> 00:14:45,199
+estão relacionados aos requisitos e que
+
+334
+00:14:43,079 --> 00:14:47,680
+o sucesso de um projeto de software está
+
+335
+00:14:45,199 --> 00:14:51,320
+diretamente ligado à qualidade desses
+
+336
+00:14:47,680 --> 00:14:52,160
+requisitos o hull ele corrobora essa
+
+337
+00:14:51,320 --> 00:14:55,800
+afirmação
+
+338
+00:14:52,160 --> 00:14:57,360
+eh e juntamente com presma em que eles
+
+339
+00:14:55,800 --> 00:14:59,120
+afirmam que a definição incorreta dos
+
+340
+00:14:57,360 --> 00:15:01,040
+requisitos do sistema é um dos
+
+341
+00:14:59,120 --> 00:15:05,320
+principais fatores para fala de um
+
+342
+00:15:01,040 --> 00:15:08,800
+projeto e o regnal ele afirma que a
+
+343
+00:15:05,320 --> 00:15:10,759
+licitação análise e documentação ou seja
+
+344
+00:15:08,800 --> 00:15:13,680
+especificação de requisitos em Sistemas
+
+345
+00:15:10,759 --> 00:15:17,639
+complexos é uma tarefa crucial e não
+
+346
+00:15:13,680 --> 00:15:19,600
+trivial ou seja não é fácil o hull ele
+
+347
+00:15:17,639 --> 00:15:22,120
+acrescenta que os requisitos eles são a
+
+348
+00:15:19,600 --> 00:15:23,720
+base de Todo projeto eles definem o que
+
+349
+00:15:22,120 --> 00:15:26,480
+as partes interessadas necessitam do
+
+350
+00:15:23,720 --> 00:15:28,360
+sistema e o que o sistema deve fazer de
+
+351
+00:15:26,480 --> 00:15:30,959
+forma a satisfazer essas estas
+
+352
+00:15:28,360 --> 00:15:30,959
+necessidades
+
+353
+00:15:31,519 --> 00:15:37,360
+bom então os requisitos eles formam base
+
+354
+00:15:34,920 --> 00:15:39,560
+para o planejamento do projeto para o
+
+355
+00:15:37,360 --> 00:15:42,440
+gerenciamento de riscos riscos são
+
+356
+00:15:39,560 --> 00:15:44,279
+qualquer possibilidade de falha de erro
+
+357
+00:15:42,440 --> 00:15:49,319
+de problema que possa ocorrer ao longo
+
+358
+00:15:44,279 --> 00:15:50,800
+do projeto para os testes os testes n
+
+359
+00:15:49,319 --> 00:15:53,440
+testes mas por exemplo os testes de
+
+360
+00:15:50,800 --> 00:15:56,319
+aceitação é a comparação do que foi
+
+361
+00:15:53,440 --> 00:16:00,000
+pedido com que o software faz ah para
+
+362
+00:15:56,319 --> 00:16:02,759
+tradeoff Escolha entre opções Anes e
+
+363
+00:16:00,000 --> 00:16:02,759
+para o controle de
+
+364
+00:16:04,680 --> 00:16:11,560
+mudança então definir os requisitos
+
+365
+00:16:09,000 --> 00:16:12,920
+e basicamente é compreender as
+
+366
+00:16:11,560 --> 00:16:15,279
+necessidades dos clientes e das partes
+
+367
+00:16:12,920 --> 00:16:19,199
+interessadas Então o que se
+
+368
+00:16:15,279 --> 00:16:21,440
+deve inquirir durante a identificação
+
+369
+00:16:19,199 --> 00:16:23,759
+dos requisitos Qual o problema ser
+
+370
+00:16:21,440 --> 00:16:26,560
+resolvido quais funcionalidades o
+
+371
+00:16:23,759 --> 00:16:27,920
+software precisa suportar quem poderá
+
+372
+00:16:26,560 --> 00:16:29,600
+usar estas
+
+373
+00:16:27,920 --> 00:16:34,000
+funcionalidades como os usuários
+
+374
+00:16:29,600 --> 00:16:34,000
+interagiram com elas além de outras
+
+375
+00:16:35,279 --> 00:16:42,880
+informações agora falar um pouquinho
+
+376
+00:16:38,160 --> 00:16:44,680
+sobre o custo de erros nos requisitos
+
+377
+00:16:42,880 --> 00:16:46,720
+então quanto mais cedo os erros em
+
+378
+00:16:44,680 --> 00:16:49,440
+requisitos forem encontrados então o
+
+379
+00:16:46,720 --> 00:16:52,319
+custo de reparo desses erros Será
+
+380
+00:16:49,440 --> 00:16:54,680
+menor se for encontrado um erro na fase
+
+381
+00:16:52,319 --> 00:16:59,920
+requisitos na fase de engenharia de
+
+382
+00:16:54,680 --> 00:17:01,600
+requisitos então o o custo é de c a 10
+
+383
+00:16:59,920 --> 00:17:04,000
+vezes menor do que se for encontrado um
+
+384
+00:17:01,600 --> 00:17:08,000
+erro na fase de codificação
+
+385
+00:17:04,000 --> 00:17:10,480
+ah e o custo detectar um erro durante a
+
+386
+00:17:08,000 --> 00:17:13,760
+fase de manutenção é 20 vezes maior do
+
+387
+00:17:10,480 --> 00:17:13,760
+que na fase de engenharia de
+
+388
+00:17:13,880 --> 00:17:19,319
+requisitos
+
+389
+00:17:15,880 --> 00:17:21,880
+ah com relação aos erros cometidos na
+
+390
+00:17:19,319 --> 00:17:24,280
+fase de projeto projeto Ela já trabalha
+
+391
+00:17:21,880 --> 00:17:26,280
+com a solução do problema eles podem ser
+
+392
+00:17:24,280 --> 00:17:29,400
+divididos em duas categorias principais
+
+393
+00:17:26,280 --> 00:17:31,520
+erros reais de projeto e erros que
+
+394
+00:17:29,400 --> 00:17:33,120
+poderiam ter sido detectados como erros
+
+395
+00:17:31,520 --> 00:17:35,880
+de
+
+396
+00:17:33,120 --> 00:17:40,080
+requisitos erros de
+
+397
+00:17:35,880 --> 00:17:43,400
+projeto eles são cometidos tomando como
+
+398
+00:17:40,080 --> 00:17:45,960
+base um conjunto de requisitos uma
+
+399
+00:17:43,400 --> 00:17:49,160
+especificação de requisitos correta
+
+400
+00:17:45,960 --> 00:17:51,919
+então são erros da equipe de projeto
+
+401
+00:17:49,160 --> 00:17:55,159
+erros que a equipe cometeu e não a
+
+402
+00:17:51,919 --> 00:17:57,679
+equipe de engenharia de requisitos já
+
+403
+00:17:55,159 --> 00:18:00,159
+erros que deveriam ter sido detectados
+
+404
+00:17:57,679 --> 00:18:03,200
+durante a fase de engia requisitos mas
+
+405
+00:18:00,159 --> 00:18:06,360
+que foram aceitos pela equipe de projeto
+
+406
+00:18:03,200 --> 00:18:09,240
+então eles
+
+407
+00:18:06,360 --> 00:18:12,159
+eh por melhor que o projeto tenha sido
+
+408
+00:18:09,240 --> 00:18:13,840
+feito o projeto se encontra errado em
+
+409
+00:18:12,159 --> 00:18:15,360
+sua origem uma vez que os requisitos
+
+410
+00:18:13,840 --> 00:18:17,000
+foram mal elaborados foram mal
+
+411
+00:18:15,360 --> 00:18:19,400
+identificados foram mal especificados
+
+412
+00:18:17,000 --> 00:18:19,400
+foram mal
+
+413
+00:18:19,520 --> 00:18:25,640
+analisados então quando isso ocorre com
+
+414
+00:18:22,880 --> 00:18:27,840
+relação a essa segunda categoria essa
+
+415
+00:18:25,640 --> 00:18:31,039
+esse tipo de erro ele é costuma ser
+
+416
+00:18:27,840 --> 00:18:33,480
+muito mais caro por duas razões Quando
+
+417
+00:18:31,039 --> 00:18:35,640
+os erros requisitos foram descobertos já
+
+418
+00:18:33,480 --> 00:18:37,720
+se já se investiu muito tempo e esforço
+
+419
+00:18:35,640 --> 00:18:40,360
+em construir um projeto a partir de
+
+420
+00:18:37,720 --> 00:18:43,080
+requisitos errados então o projeto terá
+
+421
+00:18:40,360 --> 00:18:44,640
+que ser descartado Ou pelo menos sofrer
+
+422
+00:18:43,080 --> 00:18:48,280
+grande
+
+423
+00:18:44,640 --> 00:18:50,960
+refatoração e a verdadeira natureza do
+
+424
+00:18:48,280 --> 00:18:53,120
+erro pode estar disfarçada porque a
+
+425
+00:18:50,960 --> 00:18:56,840
+equipe de projeto assume que eles estão
+
+426
+00:18:53,120 --> 00:18:58,760
+procurando por erros do projeto no
+
+427
+00:18:56,840 --> 00:19:01,120
+durante as atividades de inspeção ou
+
+428
+00:18:58,760 --> 00:19:04,480
+atividades e teste então vai se gastar
+
+429
+00:19:01,120 --> 00:19:07,480
+um tempo esforço bastante grande
+
+430
+00:19:04,480 --> 00:19:10,159
+procurando erros que na verdade não eram
+
+431
+00:19:07,480 --> 00:19:13,200
+erros de projeto e sim de de erros da
+
+432
+00:19:10,159 --> 00:19:14,840
+engenharia de requisitos então o custo é
+
+433
+00:19:13,200 --> 00:19:17,159
+muito
+
+434
+00:19:14,840 --> 00:19:19,520
+maior vou falar um pouquinho sobre os
+
+435
+00:19:17,159 --> 00:19:21,760
+diversos tipos de partes interessadas
+
+436
+00:19:19,520 --> 00:19:24,000
+para isso Eu me basei principalmente no
+
+437
+00:19:21,760 --> 00:19:28,760
+sboc
+
+438
+00:19:24,000 --> 00:19:30,760
+eh então grande parte dos requisitos
+
+439
+00:19:28,760 --> 00:19:32,960
+costuma ser identificada a partir de
+
+440
+00:19:30,760 --> 00:19:34,559
+interação com as partes interessadas as
+
+441
+00:19:32,960 --> 00:19:37,000
+partes interessadas também são
+
+442
+00:19:34,559 --> 00:19:40,280
+conhecidas como stakeholders ou usuários
+
+443
+00:19:37,000 --> 00:19:42,960
+Chaves e São pessoas que
+
+444
+00:19:40,280 --> 00:19:46,240
+eh TM interesse no desenvolvimento do
+
+445
+00:19:42,960 --> 00:19:49,000
+software ou serão afetadas por ele então
+
+446
+00:19:46,240 --> 00:19:50,640
+Eh as partes interessadas elas podem
+
+447
+00:19:49,000 --> 00:19:51,960
+formar podem ser formadas Então por
+
+448
+00:19:50,640 --> 00:19:52,840
+qualquer pessoa como falei qualquer
+
+449
+00:19:51,960 --> 00:19:54,440
+pessoa que tem interesse no
+
+450
+00:19:52,840 --> 00:19:58,760
+desenvolvimento software qualquer pessoa
+
+451
+00:19:54,440 --> 00:20:01,320
+que fé ven a ser afetada por ele
+
+452
+00:19:58,760 --> 00:20:04,440
+Então as partes interessadas elas podem
+
+453
+00:20:01,320 --> 00:20:06,840
+ser divididas em usuários clientes
+
+454
+00:20:04,440 --> 00:20:09,760
+analista de mercado reguladores
+
+455
+00:20:06,840 --> 00:20:12,039
+Engenheiros de software entre outros
+
+456
+00:20:09,760 --> 00:20:14,120
+vamos falar um pouquinho desses
+
+457
+00:20:12,039 --> 00:20:16,320
+cinco então
+
+458
+00:20:14,120 --> 00:20:18,440
+usuários basicamente são as pessoas que
+
+459
+00:20:16,320 --> 00:20:21,720
+irão utilizar o software eles vão
+
+460
+00:20:18,440 --> 00:20:27,000
+assumir diversos papéis ah a utilizar
+
+461
+00:20:21,720 --> 00:20:30,559
+esse software e cada papel terá acesso a
+
+462
+00:20:27,000 --> 00:20:33,679
+requisitos diferentes
+
+463
+00:20:30,559 --> 00:20:35,919
+Ah o grupo de usuários ele pode ser
+
+464
+00:20:33,679 --> 00:20:39,440
+dividido em primários secundários E
+
+465
+00:20:35,919 --> 00:20:41,320
+terciários então usuários primários são
+
+466
+00:20:39,440 --> 00:20:44,880
+os usuários que realmente irão utilizar
+
+467
+00:20:41,320 --> 00:20:47,960
+o software ou seja os usuários finais os
+
+468
+00:20:44,880 --> 00:20:49,799
+eh usuários secundários são as pessoas
+
+469
+00:20:47,960 --> 00:20:53,520
+que eventualmente pode utilizar o
+
+470
+00:20:49,799 --> 00:20:55,840
+software e os terciários são pessoas ou
+
+471
+00:20:53,520 --> 00:20:58,679
+entidades que irão ser afetados de
+
+472
+00:20:55,840 --> 00:21:00,480
+alguma maneira pelo software esse a a a
+
+473
+00:20:58,679 --> 00:21:02,919
+forma como ele será afetado Eles serão
+
+474
+00:21:00,480 --> 00:21:06,000
+afetados pode ser Econômica ou
+
+475
+00:21:02,919 --> 00:21:08,400
+profissionalmente E essas pessoas H esse
+
+476
+00:21:06,000 --> 00:21:12,600
+tipo de usuário terciário muitas vezes
+
+477
+00:21:08,400 --> 00:21:12,600
+Eles tomam decisões sobre o produto
+
+478
+00:21:13,039 --> 00:21:18,640
+Ah então muitas vezes ah os clientes
+
+479
+00:21:17,120 --> 00:21:20,720
+podem ser considerados os vários
+
+480
+00:21:18,640 --> 00:21:22,600
+terciários também que são eles que pagam
+
+481
+00:21:20,720 --> 00:21:24,480
+eles que tomam a grande parte das
+
+482
+00:21:22,600 --> 00:21:27,679
+decisões finais
+
+483
+00:21:24,480 --> 00:21:29,840
+ah com relação ainda aos usuários alguns
+
+484
+00:21:27,679 --> 00:21:31,960
+desses usuários eles são profissionais
+
+485
+00:21:29,840 --> 00:21:33,840
+que possuem um conhecimento avançado
+
+486
+00:21:31,960 --> 00:21:35,559
+Sobre o domínio do problema que se
+
+487
+00:21:33,840 --> 00:21:38,760
+pretende resolver com o usuário com o
+
+488
+00:21:35,559 --> 00:21:41,760
+software Ah e como determinado processo
+
+489
+00:21:38,760 --> 00:21:44,039
+ou Setor funciona então os esse tipo de
+
+490
+00:21:41,760 --> 00:21:46,279
+usuário chamado usuário chave ele é
+
+491
+00:21:44,039 --> 00:21:48,760
+essencial para a engenharia de
+
+492
+00:21:46,279 --> 00:21:51,960
+requisitos uma vez que ele possui
+
+493
+00:21:48,760 --> 00:21:53,880
+conhecimento sobre um determinado
+
+494
+00:21:51,960 --> 00:21:55,279
+processo o setor ou tem bastante
+
+495
+00:21:53,880 --> 00:21:57,000
+conhecimento sobre o problema que se
+
+496
+00:21:55,279 --> 00:21:59,679
+está tentando solucionar que está
+
+497
+00:21:57,000 --> 00:22:02,720
+tentando eh
+
+498
+00:21:59,679 --> 00:22:05,279
+resolver então eles são usuários que
+
+499
+00:22:02,720 --> 00:22:11,120
+precisam muitas vezes ser consultados
+
+500
+00:22:05,279 --> 00:22:13,679
+para eh levantar para identificar os
+
+501
+00:22:11,120 --> 00:22:16,559
+requisitos do sistema Normalmente eles
+
+502
+00:22:13,679 --> 00:22:18,520
+fornecem muitos requisitos importantes e
+
+503
+00:22:16,559 --> 00:22:20,640
+muitas vezes eles tê mais conhecimento
+
+504
+00:22:18,520 --> 00:22:24,320
+sobre determinados
+
+505
+00:22:20,640 --> 00:22:27,320
+ã setores da empresa do que o próprio
+
+506
+00:22:24,320 --> 00:22:28,880
+cliente às vezes ele sabe melhor sobre o
+
+507
+00:22:27,320 --> 00:22:30,679
+problem sobre domí do problema problema
+
+508
+00:22:28,880 --> 00:22:33,919
+sai melhor como determinado processo
+
+509
+00:22:30,679 --> 00:22:36,520
+funciona do que do que o cliente pagador
+
+510
+00:22:33,919 --> 00:22:39,480
+Ah então como eu falei a participação D
+
+511
+00:22:36,520 --> 00:22:41,400
+tipo de usuário é em geral essencial uma
+
+512
+00:22:39,480 --> 00:22:43,880
+vez que ele tem conhecimento profundo
+
+513
+00:22:41,400 --> 00:22:46,279
+sobre as áreas que eu falei então ele é
+
+514
+00:22:43,880 --> 00:22:48,600
+muito útil na concepção e identificação
+
+515
+00:22:46,279 --> 00:22:51,760
+de requisitos considerados importantes e
+
+516
+00:22:48,600 --> 00:22:54,279
+necessários ao software porém esses
+
+517
+00:22:51,760 --> 00:22:56,520
+requisitos esses usuários essenciais
+
+518
+00:22:54,279 --> 00:22:59,520
+para engenharia de quisitos eles também
+
+519
+00:22:56,520 --> 00:23:04,039
+são essenciais para entidade solicitant
+
+520
+00:22:59,520 --> 00:23:08,919
+então o tempo e dedicação que eles podem
+
+521
+00:23:04,039 --> 00:23:11,720
+ã doar ao projeto doar a equipe de
+
+522
+00:23:08,919 --> 00:23:14,000
+engenheiria de requisitos e ao projeto e
+
+523
+00:23:11,720 --> 00:23:17,799
+ao ciclo de desenvolvimento como um todo
+
+524
+00:23:14,000 --> 00:23:19,799
+eh costuma ser exíguo e caro porque eles
+
+525
+00:23:17,799 --> 00:23:21,960
+são essenciais para a empresa também a
+
+526
+00:23:19,799 --> 00:23:23,320
+empresa não pode prescindir deles
+
+527
+00:23:21,960 --> 00:23:26,159
+durante muito
+
+528
+00:23:23,320 --> 00:23:28,760
+tempo agora vou falar sobre outro tipo
+
+529
+00:23:26,159 --> 00:23:30,640
+de parte interessada que são os clientes
+
+530
+00:23:28,760 --> 00:23:34,200
+que são basicamente quem solicita e paga
+
+531
+00:23:30,640 --> 00:23:36,240
+pelo software ou ainda que representam o
+
+532
+00:23:34,200 --> 00:23:39,279
+mercado para o qual o software se
+
+533
+00:23:36,240 --> 00:23:40,679
+destina ah muitas vezes esses clientes
+
+534
+00:23:39,279 --> 00:23:44,039
+podem ser considerados também como
+
+535
+00:23:40,679 --> 00:23:44,039
+usuários terciários
+
+536
+00:23:45,279 --> 00:23:51,600
+ah apesar de serem eles que pagam pelo
+
+537
+00:23:49,000 --> 00:23:53,480
+produto às vezes eles não têm um
+
+538
+00:23:51,600 --> 00:23:55,520
+conhecimento Tão Profundo sobre uma
+
+539
+00:23:53,480 --> 00:23:57,440
+determinada característica do problema
+
+540
+00:23:55,520 --> 00:24:00,640
+ou sobre um determinado setor ou
+
+541
+00:23:57,440 --> 00:24:02,640
+processo onde o software será eh
+
+542
+00:24:00,640 --> 00:24:04,799
+implantado ou
+
+543
+00:24:02,640 --> 00:24:07,880
+usufruído
+
+544
+00:24:04,799 --> 00:24:09,840
+então pode haver usuários Chaves que
+
+545
+00:24:07,880 --> 00:24:12,640
+tenham mais familiaridade mais
+
+546
+00:24:09,840 --> 00:24:14,679
+conhecimento sobre o problema ou sobre
+
+547
+00:24:12,640 --> 00:24:17,559
+determinados setores da empresa a qual o
+
+548
+00:24:14,679 --> 00:24:17,559
+software se destina
+
+549
+00:24:17,760 --> 00:24:25,880
+eh falar um pouquinho sobre os analistas
+
+550
+00:24:20,240 --> 00:24:28,399
+de mercado que eles são bastante úteis
+
+551
+00:24:25,880 --> 00:24:31,080
+quando o software se destina a um grande
+
+552
+00:24:28,399 --> 00:24:34,000
+público não a uma empresa específica
+
+553
+00:24:31,080 --> 00:24:35,720
+Então esse tipo de parte interessada os
+
+554
+00:24:34,000 --> 00:24:37,960
+analistas de mercado eles são
+
+555
+00:24:35,720 --> 00:24:41,880
+responsáveis por determinar o que o
+
+556
+00:24:37,960 --> 00:24:41,880
+mercado quer e o que o mercado
+
+557
+00:24:42,200 --> 00:24:48,000
+necessita e nós temos os reguladores que
+
+558
+00:24:45,480 --> 00:24:50,360
+eles são as autoridades reguladoras que
+
+559
+00:24:48,000 --> 00:24:54,080
+se baseiam em leis externas ou normas
+
+560
+00:24:50,360 --> 00:24:57,760
+internas e que estabelecem
+
+561
+00:24:54,080 --> 00:25:00,000
+eh requisitos e restrições que precisam
+
+562
+00:24:57,760 --> 00:25:01,880
+ser obedecidos pelo software então eles
+
+563
+00:25:00,000 --> 00:25:03,960
+podem influenciar fortemente as regras
+
+564
+00:25:01,880 --> 00:25:06,799
+de negócio dos requisitos regras de
+
+565
+00:25:03,960 --> 00:25:11,159
+negócio são como o nome diz normas que
+
+566
+00:25:06,799 --> 00:25:13,520
+precisam ser obedecidas por determinadas
+
+567
+00:25:11,159 --> 00:25:16,080
+funcionalidades e nós temos o engenheiro
+
+568
+00:25:13,520 --> 00:25:18,200
+de software que são os responsáveis pelo
+
+569
+00:25:16,080 --> 00:25:19,960
+projeto como um todo eles têm interesse
+
+570
+00:25:18,200 --> 00:25:21,840
+em compreender o problema solucionado
+
+571
+00:25:19,960 --> 00:25:23,559
+uma vez que a responsabilidade deles
+
+572
+00:25:21,840 --> 00:25:26,159
+desenvolver o software e eles querem que
+
+573
+00:25:23,559 --> 00:25:29,679
+o projeto seja bem
+
+574
+00:25:26,159 --> 00:25:32,120
+sucedido e é isso nós terminamos essa
+
+575
+00:25:29,679 --> 00:25:36,480
+primeira parte essa introdução sobre
+
+576
+00:25:32,120 --> 00:25:39,440
+engenharia de requisitos em outras aulas
+
+577
+00:25:36,480 --> 00:25:42,240
+posteriores nós iremos aprofundar um
+
+578
+00:25:39,440 --> 00:25:44,399
+pouco mais no tema eu agradeço a atenção
+
+579
+00:25:42,240 --> 00:25:46,880
+de todos Espero que esse conteúdo tenha
+
+580
+00:25:44,399 --> 00:25:49,039
+sido útil se vocês gostaram do vídeo eu
+
+581
+00:25:46,880 --> 00:25:50,360
+peço que vocês curtam esse vídeo
+
+582
+00:25:49,039 --> 00:25:51,760
+compartilhem com quem possa se
+
+583
+00:25:50,360 --> 00:25:53,000
+interessar e se vocês ainda não estão
+
+584
+00:25:51,760 --> 00:25:55,440
+inscritos Eu gostaria que você se
+
+585
+00:25:53,000 --> 00:26:00,039
+inscrevesse no canal obrigado pela
+
+586
+00:25:55,440 --> 00:26:00,039
+atenção nós nos vemos em outras aulas
+

@@ -1,0 +1,3728 @@
+1
+00:00:01,199 --> 00:00:05,120
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,040 --> 00:00:06,919
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,120 --> 00:00:08,480
+professor G Denis getes e eu já atuo na
+
+4
+00:00:06,919 --> 00:00:10,320
+área de modelagem de software há vários
+
+5
+00:00:08,480 --> 00:00:11,719
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,320 --> 00:00:13,360
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,719 --> 00:00:15,000
+diversas palestras e cursos técnicos so
+
+8
+00:00:13,360 --> 00:00:17,920
+Model de software utilizando a linguagem
+
+9
+00:00:15,000 --> 00:00:19,600
+uml na aula de hoje nós vamos dar
+
+10
+00:00:17,920 --> 00:00:22,480
+continuidade ao tema sobre especificação
+
+11
+00:00:19,600 --> 00:00:24,640
+de requisitos dessa vez abordando o
+
+12
+00:00:22,480 --> 00:00:25,840
+padrão internacional de especificação de
+
+13
+00:00:24,640 --> 00:00:31,320
+requisitos da
+
+14
+00:00:25,840 --> 00:00:31,320
+i3e Então vamos iniciar a nossa aula
+
+15
+00:00:34,079 --> 00:00:38,760
+então o padrão internacional de
+
+16
+00:00:36,000 --> 00:00:41,520
+especificação de requisitos da ISO bar
+
+17
+00:00:38,760 --> 00:00:44,000
+IEC Bar i3e ou seja foi feito em
+
+18
+00:00:41,520 --> 00:00:45,879
+conjunto eh entre essas três
+
+19
+00:00:44,000 --> 00:00:48,320
+instituições
+
+20
+00:00:45,879 --> 00:00:52,000
+e numerado como
+
+21
+00:00:48,320 --> 00:00:55,719
+29148 e e a sua última versão é a de
+
+22
+00:00:52,000 --> 00:00:58,879
+2018 é um padrão bastante extenso
+
+23
+00:00:55,719 --> 00:01:01,160
+bastante completo ele cobre quatro tipos
+
+24
+00:00:58,879 --> 00:01:05,040
+de de espf a ações de software
+
+25
+00:01:01,160 --> 00:01:06,799
+diferentes e ele abrange muitos tópicos
+
+26
+00:01:05,040 --> 00:01:10,400
+que podem compor uma especificação de
+
+27
+00:01:06,799 --> 00:01:12,040
+requisitos porém é preciso
+
+28
+00:01:10,400 --> 00:01:16,159
+um
+
+29
+00:01:12,040 --> 00:01:20,000
+aviso de que muitos desses tópicos que
+
+30
+00:01:16,159 --> 00:01:22,880
+são eh cobertos paraa especificação
+
+31
+00:01:20,000 --> 00:01:25,240
+eh muitos muitas vezes eles não serão
+
+32
+00:01:22,880 --> 00:01:27,439
+necessários dependendo do software
+
+33
+00:01:25,240 --> 00:01:30,479
+alguns desses tópicos são muito
+
+34
+00:01:27,439 --> 00:01:33,640
+específicos e são particulares para
+
+35
+00:01:30,479 --> 00:01:35,520
+determinadas situações então em muitos
+
+36
+00:01:33,640 --> 00:01:38,320
+casos Eles talvez não sejam tão
+
+37
+00:01:35,520 --> 00:01:42,200
+necessários Mas nós vamos estudar de
+
+38
+00:01:38,320 --> 00:01:47,159
+estudos hoje então vamos iniciar a nossa
+
+39
+00:01:42,200 --> 00:01:49,000
+aula então como eu falei o padrão da i3e
+
+40
+00:01:47,159 --> 00:01:52,000
+29148 padrão internacional de
+
+41
+00:01:49,000 --> 00:01:56,320
+especificação de requisitos ele
+
+42
+00:01:52,000 --> 00:01:58,320
+eh suporta quatro especificações a
+
+43
+00:01:56,320 --> 00:02:00,079
+especificação de requisitos de negócio a
+
+44
+00:01:58,320 --> 00:02:01,840
+especificação de requisitos de par
+
+45
+00:02:00,079 --> 00:02:04,119
+interessadas a especificação de
+
+46
+00:02:01,840 --> 00:02:06,719
+requisitos de sistema e a especificação
+
+47
+00:02:04,119 --> 00:02:09,280
+de requisitos de software cada um com
+
+48
+00:02:06,719 --> 00:02:12,360
+uma determinada função uma determinada
+
+49
+00:02:09,280 --> 00:02:14,680
+característica mas uma especificação de
+
+50
+00:02:12,360 --> 00:02:17,480
+requisitos completa tem que suportar
+
+51
+00:02:14,680 --> 00:02:20,080
+essas quatro
+
+52
+00:02:17,480 --> 00:02:22,720
+especificações no entanto como eu falei
+
+53
+00:02:20,080 --> 00:02:25,400
+muitos dos seus itens muitos dos seus
+
+54
+00:02:22,720 --> 00:02:27,760
+tópicos podem ser desnecessários em
+
+55
+00:02:25,400 --> 00:02:27,760
+várias
+
+56
+00:02:27,920 --> 00:02:32,560
+situações Então vamos falar ah
+
+57
+00:02:30,720 --> 00:02:34,239
+primeiramente do conteúdo Geral das
+
+58
+00:02:32,560 --> 00:02:36,200
+especificações vamos falar sobre algumas
+
+59
+00:02:34,239 --> 00:02:37,959
+características que são comuns a todas
+
+60
+00:02:36,200 --> 00:02:41,640
+as especificações Então não vai ser
+
+61
+00:02:37,959 --> 00:02:43,879
+necessário repetir Eh esses tópicos em
+
+62
+00:02:41,640 --> 00:02:46,239
+cada uma delas falar novamente sobre
+
+63
+00:02:43,879 --> 00:02:49,239
+cada um deles
+
+64
+00:02:46,239 --> 00:02:52,319
+então toda especificação ela possui uma
+
+65
+00:02:49,239 --> 00:02:55,680
+identificação que pode incluir um título
+
+66
+00:02:52,319 --> 00:02:58,480
+e possivelmente uma nota de revisão essa
+
+67
+00:02:55,680 --> 00:03:00,080
+nota de revisão ela é utilizada quando
+
+68
+00:02:58,480 --> 00:03:01,879
+eh
+
+69
+00:03:00,080 --> 00:03:04,760
+é uma nova versão da especificação de
+
+70
+00:03:01,879 --> 00:03:07,400
+requisitos ou quando é a primeira versão
+
+71
+00:03:04,760 --> 00:03:09,640
+eh de maneira a identificar de forma
+
+72
+00:03:07,400 --> 00:03:12,239
+única o documento de especificação de
+
+73
+00:03:09,640 --> 00:03:15,440
+requisitos
+
+74
+00:03:12,239 --> 00:03:18,640
+ah outras informações que podem estar
+
+75
+00:03:15,440 --> 00:03:22,120
+contidas na informação sobre a revisão é
+
+76
+00:03:18,640 --> 00:03:24,720
+o nome do projeto que é bastante útil o
+
+77
+00:03:22,120 --> 00:03:28,239
+número da versão documento a data em que
+
+78
+00:03:24,720 --> 00:03:30,920
+a em que a especificação foi lançada ã
+
+79
+00:03:28,239 --> 00:03:33,760
+as assinaturas da as pessoas envolvidas
+
+80
+00:03:30,920 --> 00:03:36,799
+que aprovaram o documento uma lista de
+
+81
+00:03:33,760 --> 00:03:40,040
+subcláusulas que pode ter sido alteradas
+
+82
+00:03:36,799 --> 00:03:42,360
+na Nessa versão específica uma lista de
+
+83
+00:03:40,040 --> 00:03:43,840
+números de versões e datas de lançamento
+
+84
+00:03:42,360 --> 00:03:45,319
+de todas as versões anteriores do
+
+85
+00:03:43,840 --> 00:03:47,640
+documento isso é bom para acompanhar o
+
+86
+00:03:45,319 --> 00:03:49,920
+histórico eh de modificações que o
+
+87
+00:03:47,640 --> 00:03:54,760
+documento
+
+88
+00:03:49,920 --> 00:03:57,760
+sofreu prefácio é basicamente o Sumário
+
+89
+00:03:54,760 --> 00:04:00,360
+o índice dos Tópicos que serão abordados
+
+90
+00:03:57,760 --> 00:04:02,200
+na especificação de requisitos seguido
+
+91
+00:04:00,360 --> 00:04:04,920
+de lista de possíveis figuras listas de
+
+92
+00:04:02,200 --> 00:04:08,840
+possíveis tabelas definições
+
+93
+00:04:04,920 --> 00:04:12,079
+é basicamente um glossário ela contém
+
+94
+00:04:08,840 --> 00:04:15,599
+como o nome já diz eh definições
+
+95
+00:04:12,079 --> 00:04:19,479
+significados para todas palavras termos
+
+96
+00:04:15,599 --> 00:04:21,239
+ou frases que sejam importantes para o
+
+97
+00:04:19,479 --> 00:04:24,479
+projeto importantes para o contexto do
+
+98
+00:04:21,239 --> 00:04:27,080
+problema ou que possam ser interpretadas
+
+99
+00:04:24,479 --> 00:04:30,759
+de maneira diferente Ou seja que elas
+
+100
+00:04:27,080 --> 00:04:32,960
+podem ter mais de uma
+
+101
+00:04:30,759 --> 00:04:35,880
+interpretação issso significa
+
+102
+00:04:32,960 --> 00:04:37,759
+ambiguidade e é algo muito perigoso para
+
+103
+00:04:35,880 --> 00:04:40,680
+uma especificação de requisitos
+
+104
+00:04:37,759 --> 00:04:43,039
+ambiguidade é inaceitável desse tipo de
+
+105
+00:04:40,680 --> 00:04:46,800
+documento porque Muito provavelmente
+
+106
+00:04:43,039 --> 00:04:49,400
+levará a falhas de projeto levará a
+
+107
+00:04:46,800 --> 00:04:51,560
+interpretações erradas levará a produzir
+
+108
+00:04:49,400 --> 00:04:53,360
+funcionalidades que não atendem às
+
+109
+00:04:51,560 --> 00:04:55,440
+necessidades do cliente então
+
+110
+00:04:53,360 --> 00:04:57,360
+ambiguidades não são toleráveis em
+
+111
+00:04:55,440 --> 00:05:00,280
+especificações e requisitos por isso a
+
+112
+00:04:57,360 --> 00:05:03,639
+importância de glossários ou definições
+
+113
+00:05:00,280 --> 00:05:06,840
+todo termo toda palavra ou mesmo frase
+
+114
+00:05:03,639 --> 00:05:11,720
+que possua mais de uma interpretação
+
+115
+00:05:06,840 --> 00:05:14,880
+deve deve possuir um uma descrição um
+
+116
+00:05:11,720 --> 00:05:17,520
+significado único que será aceito em
+
+117
+00:05:14,880 --> 00:05:19,960
+Todo projeto nenhum outro significado
+
+118
+00:05:17,520 --> 00:05:22,560
+nenhuma outra interpretação pode ser
+
+119
+00:05:19,960 --> 00:05:25,600
+aceita no projeto em questão na
+
+120
+00:05:22,560 --> 00:05:27,120
+especificação em questão
+
+121
+00:05:25,600 --> 00:05:30,400
+ah
+
+122
+00:05:27,120 --> 00:05:32,360
+referências são uma lista
+
+123
+00:05:30,400 --> 00:05:35,360
+de todos os possíveis documentos que
+
+124
+00:05:32,360 --> 00:05:37,360
+sejam referenciados pela especificação
+
+125
+00:05:35,360 --> 00:05:39,840
+então cada documento precisa ser
+
+126
+00:05:37,360 --> 00:05:44,039
+identificado por seu título e número do
+
+127
+00:05:39,840 --> 00:05:46,560
+relatório e se for necessário a data e
+
+128
+00:05:44,039 --> 00:05:49,680
+organização editorial e possíveis fontes
+
+129
+00:05:46,560 --> 00:05:53,199
+das referências acrônimos e abreviações
+
+130
+00:05:49,680 --> 00:05:56,400
+são a descrição de qualquer acrônimo
+
+131
+00:05:53,199 --> 00:06:00,360
+qualquer abreviação que tiver sido
+
+132
+00:05:56,400 --> 00:06:00,360
+utilizada pelo documento
+
+133
+00:06:00,600 --> 00:06:05,000
+Vamos falar agora sobre a especificação
+
+134
+00:06:02,720 --> 00:06:09,360
+de requisitos de negócio essa
+
+135
+00:06:05,000 --> 00:06:12,520
+especificação ela descreve o motivo a
+
+136
+00:06:09,360 --> 00:06:15,360
+justificativa da organização para que o
+
+137
+00:06:12,520 --> 00:06:17,520
+sistema sob especificação seja
+
+138
+00:06:15,360 --> 00:06:20,800
+desenvolvido ou que uma nova versão
+
+139
+00:06:17,520 --> 00:06:23,599
+desse sistema seja produzido Então ela
+
+140
+00:06:20,800 --> 00:06:27,120
+estabelece também processos e políticas
+
+141
+00:06:23,599 --> 00:06:30,720
+ou regras que sobre as quais o sistema
+
+142
+00:06:27,120 --> 00:06:33,800
+será utilizado e todos os requisitos de
+
+143
+00:06:30,720 --> 00:06:35,759
+alto nível considerando a perspectiva da
+
+144
+00:06:33,800 --> 00:06:38,400
+parte interessada ou das partes
+
+145
+00:06:35,759 --> 00:06:42,240
+interessadas incluindo as necessidades
+
+146
+00:06:38,400 --> 00:06:44,759
+dos usuários finais dos operadores e dos
+
+147
+00:06:42,240 --> 00:06:47,599
+mantenedores do sistema Lembrando que
+
+148
+00:06:44,759 --> 00:06:49,319
+parte interessada é qualquer pessoa que
+
+149
+00:06:47,599 --> 00:06:51,280
+tem interesse no desenvolvimento do
+
+150
+00:06:49,319 --> 00:06:55,120
+sistema influenciará o seu
+
+151
+00:06:51,280 --> 00:06:57,520
+desenvolvimento ou será afetada por ele
+
+152
+00:06:55,120 --> 00:06:59,759
+ã também é importante lembrar que
+
+153
+00:06:57,520 --> 00:07:02,400
+mantenedor são profissionais que que
+
+154
+00:06:59,759 --> 00:07:05,039
+modificam Ah o
+
+155
+00:07:02,400 --> 00:07:06,560
+projeto ou mesmo que o evoluem
+
+156
+00:07:05,039 --> 00:07:08,440
+produzindo novas
+
+157
+00:07:06,560 --> 00:07:11,080
+versões
+
+158
+00:07:08,440 --> 00:07:12,879
+Ah então a especificação de requisitos
+
+159
+00:07:11,080 --> 00:07:15,440
+de negócio ela descreve como a
+
+160
+00:07:12,879 --> 00:07:18,240
+organização irá investir em um novo
+
+161
+00:07:15,440 --> 00:07:21,319
+negócio em um novo nicho de mercado ou
+
+162
+00:07:18,240 --> 00:07:24,319
+mudará o seu negócio atual
+
+163
+00:07:21,319 --> 00:07:26,479
+ã quando é necessário se adaptar a um
+
+164
+00:07:24,319 --> 00:07:28,759
+novo ambiente de negócio questões de
+
+165
+00:07:26,479 --> 00:07:33,599
+competitividade por questões de mercado
+
+166
+00:07:28,759 --> 00:07:36,879
+e também Ah esse documento ele descreve
+
+167
+00:07:33,599 --> 00:07:40,520
+como o software será utilizado de forma
+
+168
+00:07:36,879 --> 00:07:44,039
+a contribuir para o negócio em
+
+169
+00:07:40,520 --> 00:07:47,319
+questão essa descrição ela deve incluir
+
+170
+00:07:44,039 --> 00:07:49,680
+a nível organizacional uma descrição do
+
+171
+00:07:47,319 --> 00:07:52,080
+ambiente organizacional pode-se utilizar
+
+172
+00:07:49,680 --> 00:07:54,759
+organogramas por exemplo metas e
+
+173
+00:07:52,080 --> 00:07:58,400
+objetivos que se pretende atingir o
+
+174
+00:07:54,759 --> 00:08:01,280
+modelo de negócios que o sistema estará
+
+175
+00:07:58,400 --> 00:08:03,520
+inserido e o ambiente de informação em
+
+176
+00:08:01,280 --> 00:08:06,520
+que ele será
+
+177
+00:08:03,520 --> 00:08:08,919
+implantado já a nível
+
+178
+00:08:06,520 --> 00:08:11,599
+operacional então é preciso incluir o
+
+179
+00:08:08,919 --> 00:08:14,800
+modelo de operação de negócio modos de
+
+180
+00:08:11,599 --> 00:08:17,120
+operação de negócio qualidade esperada
+
+181
+00:08:14,800 --> 00:08:20,080
+operacional de negócio formação
+
+182
+00:08:17,120 --> 00:08:22,840
+organizacional e o conceito do sistema
+
+183
+00:08:20,080 --> 00:08:25,479
+proposto uma definição Geral do sistema
+
+184
+00:08:22,840 --> 00:08:25,479
+proposto
+
+185
+00:08:25,680 --> 00:08:33,039
+ã Aqui nós temos uma figura que foi
+
+186
+00:08:29,599 --> 00:08:35,519
+tirada do padrão E3 é que descreve os
+
+187
+00:08:33,039 --> 00:08:37,800
+tópicos ou temas cobertos pela
+
+188
+00:08:35,519 --> 00:08:40,800
+especificação de requisitos de negócio
+
+189
+00:08:37,800 --> 00:08:44,279
+então nós temos uma introdução ou visão
+
+190
+00:08:40,800 --> 00:08:47,440
+geral que se divide em propósito de
+
+191
+00:08:44,279 --> 00:08:50,440
+negócio escopo de negócio visão Geral de
+
+192
+00:08:47,440 --> 00:08:54,800
+negócio definições e principais
+
+193
+00:08:50,440 --> 00:08:58,120
+eh partes partes interessadas Ah o
+
+194
+00:08:54,800 --> 00:09:00,200
+segundo tópico se refere cobre as
+
+195
+00:08:58,120 --> 00:09:01,839
+referências que já foram escritas que é
+
+196
+00:09:00,200 --> 00:09:05,440
+uma característica geral de todas as
+
+197
+00:09:01,839 --> 00:09:07,160
+especificações o terceiro trópico ele
+
+198
+00:09:05,440 --> 00:09:09,360
+contém os requisitos de gerenciamento de
+
+199
+00:09:07,160 --> 00:09:12,920
+negócios que se dividem em ambiente de
+
+200
+00:09:09,360 --> 00:09:15,240
+negócio eh missão metas e objetivos
+
+201
+00:09:12,920 --> 00:09:18,519
+modelo de negócio e ambiente de
+
+202
+00:09:15,240 --> 00:09:20,279
+informação o quarto tópico cobre eh
+
+203
+00:09:18,519 --> 00:09:23,399
+requisitos operacionais de negócio que
+
+204
+00:09:20,279 --> 00:09:25,920
+se dividem em processos eh de negócios
+
+205
+00:09:23,399 --> 00:09:28,760
+eh políticas e regras operacionais de
+
+206
+00:09:25,920 --> 00:09:31,839
+negócio eh restrições operacionais de
+
+207
+00:09:28,760 --> 00:09:33,920
+negócio eh modos operacionais de negócio
+
+208
+00:09:31,839 --> 00:09:38,560
+qualidade operacional de negócio
+
+209
+00:09:33,920 --> 00:09:41,560
+estrutura de negócio o que item contém
+
+210
+00:09:38,560 --> 00:09:44,480
+eh conceitos operacionais preliminares
+
+211
+00:09:41,560 --> 00:09:46,360
+do sistema proposto que se dividem em
+
+212
+00:09:44,480 --> 00:09:48,160
+conceito operacional preliminar e
+
+213
+00:09:46,360 --> 00:09:52,040
+cenários operacionais
+
+214
+00:09:48,160 --> 00:09:54,720
+preliminares o sexto item contém eh
+
+215
+00:09:52,040 --> 00:09:57,480
+outros conceitos de ciclo de vida
+
+216
+00:09:54,720 --> 00:09:59,720
+preliminares que se divide em conceito
+
+217
+00:09:57,480 --> 00:10:01,519
+de aquisição preliminar
+
+218
+00:09:59,720 --> 00:10:03,760
+implantação preliminar conceito de
+
+219
+00:10:01,519 --> 00:10:06,760
+suporte preliminar e conceito de
+
+220
+00:10:03,760 --> 00:10:11,399
+inativação preliminar depois nós temos
+
+221
+00:10:06,760 --> 00:10:14,279
+as restrições de projeto e o ap o apnd
+
+222
+00:10:11,399 --> 00:10:16,200
+contendo acrônimos e abreviações que já
+
+223
+00:10:14,279 --> 00:10:18,519
+foram
+
+224
+00:10:16,200 --> 00:10:20,640
+explicadas então a visão geral ou
+
+225
+00:10:18,519 --> 00:10:23,480
+introdução ela define o conteúdo
+
+226
+00:10:20,640 --> 00:10:25,480
+normativo da especificação considerando
+
+227
+00:10:23,480 --> 00:10:28,320
+as políticas de projeto com relação à
+
+228
+00:10:25,480 --> 00:10:31,279
+especificação de requisitos de
+
+229
+00:10:28,320 --> 00:10:33,920
+negócio propósito do negócio o nome já
+
+230
+00:10:31,279 --> 00:10:37,399
+diz descreve a um nível
+
+231
+00:10:33,920 --> 00:10:40,480
+organizacional qual a razão e quais os
+
+232
+00:10:37,399 --> 00:10:43,000
+os antecedentes ã por meio dos quais a
+
+233
+00:10:40,480 --> 00:10:45,639
+organização está buscando novos negócios
+
+234
+00:10:43,000 --> 00:10:47,200
+ou mudando o negócio atual para se
+
+235
+00:10:45,639 --> 00:10:50,079
+adequar a um novo ambiente de
+
+236
+00:10:47,200 --> 00:10:52,120
+gerenciamento Ah esse item ele deve
+
+237
+00:10:50,079 --> 00:10:55,800
+também descrever como o sistema proposto
+
+238
+00:10:52,120 --> 00:10:58,480
+irá contribuir para os objetivos de
+
+239
+00:10:55,800 --> 00:11:01,160
+negócio o escopo do negócio ele
+
+240
+00:10:58,480 --> 00:11:04,839
+estabelece o domínio do negócio
+
+241
+00:11:01,160 --> 00:11:06,720
+Ah que está sendo considerado ah por
+
+242
+00:11:04,839 --> 00:11:09,519
+meio da Identificação do domínio do
+
+243
+00:11:06,720 --> 00:11:11,600
+negócio pelo seu nome a definição da
+
+244
+00:11:09,519 --> 00:11:13,600
+faixa de atividade de negócio e a
+
+245
+00:11:11,600 --> 00:11:17,320
+descrição do escopo do sistema a ser
+
+246
+00:11:13,600 --> 00:11:17,320
+desenvolvido ou evoluído
+
+247
+00:11:17,839 --> 00:11:24,320
+Ah já o item definição da faixa de
+
+248
+00:11:20,680 --> 00:11:27,240
+atividade de negócio o escopo ele pode
+
+249
+00:11:24,320 --> 00:11:30,120
+ser definido em termos de divisões na
+
+250
+00:11:27,240 --> 00:11:31,839
+organização e Entidade externas que
+
+251
+00:11:30,120 --> 00:11:34,440
+estão relacionadas diretamente às
+
+252
+00:11:31,839 --> 00:11:34,440
+atividades
+
+253
+00:11:34,680 --> 00:11:41,360
+negócio a descrição do escopo do sistema
+
+254
+00:11:38,440 --> 00:11:43,880
+em questão que vai ser desenvolvido ou
+
+255
+00:11:41,360 --> 00:11:45,639
+vai ser atualizado ou
+
+256
+00:11:43,880 --> 00:11:48,519
+evoluído
+
+257
+00:11:45,639 --> 00:11:50,440
+inclui suposições sobre quais atividades
+
+258
+00:11:48,519 --> 00:11:53,440
+negócios são serão suportadas pelo
+
+259
+00:11:50,440 --> 00:11:53,440
+sistema
+
+260
+00:12:00,480 --> 00:12:07,800
+a visão Geral do negócio ela descreve as
+
+261
+00:12:04,279 --> 00:12:10,040
+principais divisões internas
+
+262
+00:12:07,800 --> 00:12:14,240
+eh do
+
+263
+00:12:10,040 --> 00:12:16,440
+sistema aliás do negócio da
+
+264
+00:12:14,240 --> 00:12:19,040
+organização que serão afetadas ou
+
+265
+00:12:16,440 --> 00:12:21,320
+utilizarão o sistema e as entidades
+
+266
+00:12:19,040 --> 00:12:23,199
+externas relacionadas ao domínio do
+
+267
+00:12:21,320 --> 00:12:26,720
+negócio e como elas estão
+
+268
+00:12:23,199 --> 00:12:30,399
+interrelacionadas entre si deve-se ou
+
+269
+00:12:26,720 --> 00:12:33,720
+pode--se usar diagramas para isso
+
+270
+00:12:30,399 --> 00:12:36,600
+como por exemplo organogramas
+
+271
+00:12:33,720 --> 00:12:38,760
+ah as principais partes interessadas
+
+272
+00:12:36,600 --> 00:12:40,839
+contém a lista das principais partes
+
+273
+00:12:38,760 --> 00:12:42,920
+interessadas ou eventualmente das
+
+274
+00:12:40,839 --> 00:12:46,079
+categorias de partes interessadas
+
+275
+00:12:42,920 --> 00:12:49,000
+eh e descreve Como Elas irão influenciar
+
+276
+00:12:46,079 --> 00:12:52,079
+a organização e o negócio ou como elas
+
+277
+00:12:49,000 --> 00:12:54,480
+estão relacionadas como elas influenciam
+
+278
+00:12:52,079 --> 00:12:57,839
+Como Elas serão afetadas eh pelo
+
+279
+00:12:54,480 --> 00:12:57,839
+desenvolvimento e operação do
+
+280
+00:12:58,120 --> 00:13:02,440
+sistema com relação ao ambiente de
+
+281
+00:13:00,000 --> 00:13:04,320
+negócio ele define fatores ambientais
+
+282
+00:13:02,440 --> 00:13:07,279
+externos e internos que precisam ser
+
+283
+00:13:04,320 --> 00:13:09,320
+levados em consideração para compreender
+
+284
+00:13:07,279 --> 00:13:11,040
+o negócio corretamente e para
+
+285
+00:13:09,320 --> 00:13:13,880
+identificar os requisitos das partes
+
+286
+00:13:11,040 --> 00:13:16,279
+interessadas eh relativos ao sistema que
+
+287
+00:13:13,880 --> 00:13:19,519
+será desenvolvido ou
+
+288
+00:13:16,279 --> 00:13:22,360
+evoluído ainda falando sobre ambiente e
+
+289
+00:13:19,519 --> 00:13:26,079
+negócio os fatores ambientais eles devem
+
+290
+00:13:22,360 --> 00:13:28,519
+também incluir H eventuais influências
+
+291
+00:13:26,079 --> 00:13:31,279
+externas para o negócio e para o sistema
+
+292
+00:13:28,519 --> 00:13:33,040
+com por exemplo tendências de mercado
+
+293
+00:13:31,279 --> 00:13:37,199
+leis e regulamentações
+
+294
+00:13:33,040 --> 00:13:37,199
+responsabilidades sociais e bases
+
+295
+00:13:37,639 --> 00:13:42,680
+tecnológicas missão metas e objetivos
+
+296
+00:13:40,680 --> 00:13:45,160
+esse item descreve os resultados de
+
+297
+00:13:42,680 --> 00:13:49,560
+negócio esperados
+
+298
+00:13:45,160 --> 00:13:52,759
+a a partir da implantação do sistema
+
+299
+00:13:49,560 --> 00:13:54,880
+Ah o modelo de negócio descreve os
+
+300
+00:13:52,759 --> 00:13:57,600
+métodos através dos quais se espera
+
+301
+00:13:54,880 --> 00:14:00,320
+atingir a missão de
+
+302
+00:13:57,600 --> 00:14:02,800
+negócio o o ambiente de informação
+
+303
+00:14:00,320 --> 00:14:06,079
+descreve a estratégia geral para as
+
+304
+00:14:02,800 --> 00:14:08,800
+definições a nível organizacional sobre
+
+305
+00:14:06,079 --> 00:14:10,279
+bases comuns para múltiplos sistemas de
+
+306
+00:14:08,800 --> 00:14:14,199
+informação
+
+307
+00:14:10,279 --> 00:14:17,680
+ã Quando existirem vários sistemas de
+
+308
+00:14:14,199 --> 00:14:20,040
+informação ela precisa incluir Então os
+
+309
+00:14:17,680 --> 00:14:22,440
+itens relativos ao portfólio de projeto
+
+310
+00:14:20,040 --> 00:14:24,920
+ao plano de sistema de longo prazo aliás
+
+311
+00:14:22,440 --> 00:14:26,399
+de longo termo e a configuração de banco
+
+312
+00:14:24,920 --> 00:14:29,240
+de dados vamos falar um pouquinho sobre
+
+313
+00:14:26,399 --> 00:14:30,519
+cada um deles com relação ao portfólio
+
+314
+00:14:29,240 --> 00:14:34,320
+de projeto
+
+315
+00:14:30,519 --> 00:14:36,639
+eh quando existem vários projetos de
+
+316
+00:14:34,320 --> 00:14:40,600
+sistema que buscam o mesmo objetivo de
+
+317
+00:14:36,639 --> 00:14:42,600
+negócio como por exemplo numa SP numa
+
+318
+00:14:40,600 --> 00:14:44,920
+linha de produtos de software Numa
+
+319
+00:14:42,600 --> 00:14:48,399
+família de softwares com semelhanças
+
+320
+00:14:44,920 --> 00:14:49,720
+entre si como sistemas para eh
+
+321
+00:14:48,399 --> 00:14:53,120
+relacionados
+
+322
+00:14:49,720 --> 00:14:55,680
+a a contabilidade contas a pagar e
+
+323
+00:14:53,120 --> 00:14:58,040
+estoque folha de pagamento que são todos
+
+324
+00:14:55,680 --> 00:15:01,480
+softwares relativamente
+
+325
+00:14:58,040 --> 00:15:03,279
+relacionados então é necessário definir
+
+326
+00:15:01,480 --> 00:15:06,160
+por meio da estratégia de gerenciamento
+
+327
+00:15:03,279 --> 00:15:08,399
+de portfólio a prioridade a posição
+
+328
+00:15:06,160 --> 00:15:11,199
+relativa de cada projeto e possíveis
+
+329
+00:15:08,399 --> 00:15:13,560
+restrições aplicadas a ele
+
+330
+00:15:11,199 --> 00:15:14,600
+ah com relação ao ambiente de
+
+331
+00:15:13,560 --> 00:15:17,440
+informações
+
+332
+00:15:14,600 --> 00:15:20,639
+Ah é produzido um plano de sistema de
+
+333
+00:15:17,440 --> 00:15:23,079
+termo longo ou de longo termo quando a
+
+334
+00:15:20,639 --> 00:15:26,440
+infraestrutura ou arquitetura de sistema
+
+335
+00:15:23,079 --> 00:15:29,160
+comum tivesse sido decidida ou planejada
+
+336
+00:15:26,440 --> 00:15:31,240
+ã essa infraestrutura ela deve ser
+
+337
+00:15:29,160 --> 00:15:33,639
+descrita como restrições sobre possíveis
+
+338
+00:15:31,240 --> 00:15:36,399
+decisões de
+
+339
+00:15:33,639 --> 00:15:40,519
+projeto ainda com relação à configuração
+
+340
+00:15:36,399 --> 00:15:42,800
+de banco de dados eh é necessário eh
+
+341
+00:15:40,519 --> 00:15:45,680
+especificar um plano de configuração de
+
+342
+00:15:42,800 --> 00:15:48,519
+banco de dados a nível de organização e
+
+343
+00:15:45,680 --> 00:15:50,839
+possíveis restrições que cubram
+
+344
+00:15:48,519 --> 00:15:53,800
+disponibilidade e acessibilidade de
+
+345
+00:15:50,839 --> 00:15:56,560
+dados globais da organização
+
+346
+00:15:53,800 --> 00:15:59,720
+eh falando sobre processo de
+
+347
+00:15:56,560 --> 00:16:03,120
+negócio esse item descreve procedimentos
+
+348
+00:15:59,720 --> 00:16:05,600
+de atividades de negócio eh pode cobrir
+
+349
+00:16:03,120 --> 00:16:09,319
+também possíveis interfaces de sistema
+
+350
+00:16:05,600 --> 00:16:11,800
+dentro dos processos eh o objetivo desse
+
+351
+00:16:09,319 --> 00:16:13,720
+item é demonstrar como e Em qual
+
+352
+00:16:11,800 --> 00:16:17,120
+contexto o sistema irá suportar as
+
+353
+00:16:13,720 --> 00:16:19,759
+atividades de negócio eh a descrição
+
+354
+00:16:17,120 --> 00:16:22,199
+individual de cada processo de negócio
+
+355
+00:16:19,759 --> 00:16:25,800
+eh poderia ser
+
+356
+00:16:22,199 --> 00:16:28,199
+eh representada por meio de um diagrama
+
+357
+00:16:25,800 --> 00:16:31,160
+que contivesse uma sequência de
+
+358
+00:16:28,199 --> 00:16:34,199
+atividades então isso poderia ser feito
+
+359
+00:16:31,160 --> 00:16:35,880
+por um diagrama BPMN ou um diagrama de
+
+360
+00:16:34,199 --> 00:16:37,880
+atividade umr por
+
+361
+00:16:35,880 --> 00:16:40,519
+exemplo
+
+362
+00:16:37,880 --> 00:16:43,680
+ah com relação às políticas e regras
+
+363
+00:16:40,519 --> 00:16:45,600
+operacionais de negócio então Eh devem
+
+364
+00:16:43,680 --> 00:16:47,440
+ser descritas proposições lógicas que
+
+365
+00:16:45,600 --> 00:16:50,399
+são aplicadas na condição dos processos
+
+366
+00:16:47,440 --> 00:16:52,920
+negócio como por exemplo condições para
+
+367
+00:16:50,399 --> 00:16:55,319
+iniciar dividir e terminar a sequência
+
+368
+00:16:52,920 --> 00:16:58,120
+de atividad de negócio em cada processo
+
+369
+00:16:55,319 --> 00:17:00,560
+de negócio critérios para julgamento nos
+
+370
+00:16:58,120 --> 00:17:03,399
+processos de negó negócio fórmulas para
+
+371
+00:17:00,560 --> 00:17:04,799
+avaliar uma quantidade eh que
+
+372
+00:17:03,399 --> 00:17:06,400
+provavelmente será enfocada em
+
+373
+00:17:04,799 --> 00:17:09,839
+requisitos funcionais em outras
+
+374
+00:17:06,400 --> 00:17:12,360
+especificações que nós iramos iremos
+
+375
+00:17:09,839 --> 00:17:14,160
+estudar ainda falando sobre políticas e
+
+376
+00:17:12,360 --> 00:17:16,120
+regras operacionais de negócio as
+
+377
+00:17:14,160 --> 00:17:18,520
+políticas e regras elas precisaram ser
+
+378
+00:17:16,120 --> 00:17:20,600
+nomeadas e numeradas de forma única de
+
+379
+00:17:18,520 --> 00:17:22,520
+forma que elas possam ser identificadas
+
+380
+00:17:20,600 --> 00:17:25,760
+e precisarão ser referenciadas na
+
+381
+00:17:22,520 --> 00:17:27,839
+descrição dos processos de negócio
+
+382
+00:17:25,760 --> 00:17:29,679
+Ah com relação às restrições
+
+383
+00:17:27,839 --> 00:17:32,400
+operacionais de negócio descreve
+
+384
+00:17:29,679 --> 00:17:35,559
+condições a serem impostas na condução
+
+385
+00:17:32,400 --> 00:17:37,400
+dos processos negócio sobre por exemplo
+
+386
+00:17:35,559 --> 00:17:41,000
+uma restrição de
+
+387
+00:17:37,400 --> 00:17:42,640
+desempenho que Estabeleça um determinado
+
+388
+00:17:41,000 --> 00:17:44,480
+tempo para que um processo seja
+
+389
+00:17:42,640 --> 00:17:47,559
+determinado um tempo máximo para que um
+
+390
+00:17:44,480 --> 00:17:49,760
+processo se concluído ou um requisito de
+
+391
+00:17:47,559 --> 00:17:51,360
+gerenciamento que Estabeleça que toda
+
+392
+00:17:49,760 --> 00:17:54,559
+que toda ocorrência de um processo
+
+393
+00:17:51,360 --> 00:17:54,559
+precisa ser monitorada e
+
+394
+00:17:56,320 --> 00:18:00,919
+registrada falando sobre os modos
+
+395
+00:17:58,400 --> 00:18:03,919
+operacionais de negócio esse tema ele
+
+396
+00:18:00,919 --> 00:18:06,440
+descreve métodos que permitam conduzir a
+
+397
+00:18:03,919 --> 00:18:10,400
+operação de negócio em situações
+
+398
+00:18:06,440 --> 00:18:14,159
+instáveis em estado estados instáveis eh
+
+399
+00:18:10,400 --> 00:18:16,080
+como por exemplo em situações em que eh
+
+400
+00:18:14,159 --> 00:18:20,000
+uma operação de negócio
+
+401
+00:18:16,080 --> 00:18:23,919
+esteja muito extremamente solicitada
+
+402
+00:18:20,000 --> 00:18:27,039
+Porque estão ocorrendo uma um conjunto
+
+403
+00:18:23,919 --> 00:18:29,720
+de eventos intensos
+
+404
+00:18:27,039 --> 00:18:32,400
+e fora do normal
+
+405
+00:18:29,720 --> 00:18:35,120
+Ah então o Estado instável de operação
+
+406
+00:18:32,400 --> 00:18:37,799
+de negócios inclui um modo de operação
+
+407
+00:18:35,120 --> 00:18:40,679
+manual que precisará ser ativado se o
+
+408
+00:18:37,799 --> 00:18:43,360
+sistema se tornar indisponível porque
+
+409
+00:18:40,679 --> 00:18:47,080
+alguma alguma ocorrência Inesperada como
+
+410
+00:18:43,360 --> 00:18:49,360
+um acidente um desastre natural algo
+
+411
+00:18:47,080 --> 00:18:52,960
+nesse sentido
+
+412
+00:18:49,360 --> 00:18:55,200
+ocorrer com relação ao item de qualidade
+
+413
+00:18:52,960 --> 00:18:57,559
+operacional de negócio ele estabelece
+
+414
+00:18:55,200 --> 00:18:59,600
+qual é o nível de qualidade necessário
+
+415
+00:18:57,559 --> 00:19:01,440
+para operação do negócio
+
+416
+00:18:59,600 --> 00:19:04,480
+como por exemplo
+
+417
+00:19:01,440 --> 00:19:07,159
+ã que o desempenho possua maior
+
+418
+00:19:04,480 --> 00:19:08,320
+prioridade que a confiabilidade
+
+419
+00:19:07,159 --> 00:19:09,679
+lembrando que desempenho e
+
+420
+00:19:08,320 --> 00:19:10,720
+confiabilidade são requisitos não
+
+421
+00:19:09,679 --> 00:19:15,320
+funcionais
+
+422
+00:19:10,720 --> 00:19:17,240
+ã ou requisitos de qualidade e que
+
+423
+00:19:15,320 --> 00:19:19,360
+desempenho leva em consideração o tempo
+
+424
+00:19:17,240 --> 00:19:21,760
+de resposta do sistema e confiabilidade
+
+425
+00:19:19,360 --> 00:19:23,520
+leva em consideração a capacidade do
+
+426
+00:19:21,760 --> 00:19:26,880
+sistema a seguir funcionando mesmo que
+
+427
+00:19:23,520 --> 00:19:28,919
+algum erro ocorra então ah o nível de
+
+428
+00:19:26,880 --> 00:19:30,600
+qualidade pode estabelecer qual qual
+
+429
+00:19:28,919 --> 00:19:32,559
+requisito não funcional qual requisito
+
+430
+00:19:30,600 --> 00:19:34,799
+de qualidade é considerado mais
+
+431
+00:19:32,559 --> 00:19:37,480
+importante com maior prioridade
+
+432
+00:19:34,799 --> 00:19:41,919
+Ah esse item também inclui questões
+
+433
+00:19:37,480 --> 00:19:45,200
+sobre usabilidade e qualidade de uso
+
+434
+00:19:41,919 --> 00:19:47,720
+ã que cobrirá questões como efetividade
+
+435
+00:19:45,200 --> 00:19:51,200
+eficiência satisfação e utilização sem
+
+436
+00:19:47,720 --> 00:19:53,919
+risco então ah usabilidade e qualidade e
+
+437
+00:19:51,200 --> 00:19:57,000
+uso leva em consideração quão fácil é
+
+438
+00:19:53,919 --> 00:19:59,200
+utilizar o sistema pelos usuários
+
+439
+00:19:57,000 --> 00:20:02,400
+levando em consideração intu idade
+
+440
+00:19:59,200 --> 00:20:05,880
+facilidade de aprendizado satisfação em
+
+441
+00:20:02,400 --> 00:20:09,080
+utilizar eh o
+
+442
+00:20:05,880 --> 00:20:11,880
+software estrutura de negócio o nome já
+
+443
+00:20:09,080 --> 00:20:13,880
+diz esse item descreve as estruturas no
+
+444
+00:20:11,880 --> 00:20:16,679
+do negócio relevantes para o sistema
+
+445
+00:20:13,880 --> 00:20:20,200
+como por exemplo estrutura
+
+446
+00:20:16,679 --> 00:20:22,679
+organizacional como a organização está
+
+447
+00:20:20,200 --> 00:20:25,039
+dividida em departamentos
+
+448
+00:20:22,679 --> 00:20:27,880
+setores estrutura de papéis e
+
+449
+00:20:25,039 --> 00:20:31,080
+responsabilidades ã Quem é responsável
+
+450
+00:20:27,880 --> 00:20:34,520
+pelo que que funções ele tem
+
+451
+00:20:31,080 --> 00:20:38,039
+eh em cada departamento e cada setor
+
+452
+00:20:34,520 --> 00:20:40,720
+estruturas geográficas onde Ah a
+
+453
+00:20:38,039 --> 00:20:43,760
+organização está localizada possíveis
+
+454
+00:20:40,720 --> 00:20:47,159
+filiais que irão também utilizar o
+
+455
+00:20:43,760 --> 00:20:49,919
+software ou empresas parceiras ah e
+
+456
+00:20:47,159 --> 00:20:52,720
+também estruturas de compartilhamento de
+
+457
+00:20:49,919 --> 00:20:54,720
+recurso pode ser também necessário
+
+458
+00:20:52,720 --> 00:20:56,880
+alinhar as funcionalidades do sistema
+
+459
+00:20:54,720 --> 00:20:59,960
+que está sendo especificado a essas
+
+460
+00:20:56,880 --> 00:21:01,320
+estruturas e também suportar mudanças
+
+461
+00:20:59,960 --> 00:21:04,760
+estruturais
+
+462
+00:21:01,320 --> 00:21:07,720
+futuras a especificação deve conter
+
+463
+00:21:04,760 --> 00:21:10,360
+informações sobre possíveis mudanças
+
+464
+00:21:07,720 --> 00:21:13,200
+estruturais que poderão ocorrer na
+
+465
+00:21:10,360 --> 00:21:16,279
+organização com relação aos conceitos
+
+466
+00:21:13,200 --> 00:21:17,720
+operacionais de alto nível nesse item
+
+467
+00:21:16,279 --> 00:21:21,640
+são descritos
+
+468
+00:21:17,720 --> 00:21:24,240
+Ah é descrito o sistema proposto em Alto
+
+469
+00:21:21,640 --> 00:21:26,840
+Nível determinando as características
+
+470
+00:21:24,240 --> 00:21:30,159
+operacionais que precisam ser fornecidas
+
+471
+00:21:26,840 --> 00:21:32,600
+Mas sem especificar de projeto isso não
+
+472
+00:21:30,159 --> 00:21:35,000
+é função da especificação de
+
+473
+00:21:32,600 --> 00:21:37,400
+requisitos ainda falando sobre conceito
+
+474
+00:21:35,000 --> 00:21:39,880
+operacional de alto nível devem ser
+
+475
+00:21:37,400 --> 00:21:42,159
+incluídas outras informações como
+
+476
+00:21:39,880 --> 00:21:44,840
+políticas e restrições operacionais
+
+477
+00:21:42,159 --> 00:21:47,000
+descrição do sistema proposto modos de
+
+478
+00:21:44,840 --> 00:21:49,120
+operação do sistema categorias de
+
+479
+00:21:47,000 --> 00:21:52,480
+usuário e possivelmente outro pessoal
+
+480
+00:21:49,120 --> 00:21:52,480
+envolvido e ambiente de
+
+481
+00:21:52,760 --> 00:21:57,640
+apoio com relação a cenários
+
+482
+00:21:54,880 --> 00:22:01,640
+operacionais de alto nível basicamente
+
+483
+00:21:57,640 --> 00:22:04,520
+produz cenários ou exemplos de como os
+
+484
+00:22:01,640 --> 00:22:07,120
+usuários ou operadores ou mantenedores
+
+485
+00:22:04,520 --> 00:22:09,600
+irão utilizar o sistema irão interagir
+
+486
+00:22:07,120 --> 00:22:11,880
+com o sistema em contextos de uso
+
+487
+00:22:09,600 --> 00:22:14,279
+considerados importantes e que
+
+488
+00:22:11,880 --> 00:22:15,760
+precisarão ser representados então o
+
+489
+00:22:14,279 --> 00:22:17,919
+cenários de alto nível eles são
+
+490
+00:22:15,760 --> 00:22:19,600
+descritos Para uma determinada atividade
+
+491
+00:22:17,919 --> 00:22:21,440
+ou para um conjunto de atividades de
+
+492
+00:22:19,600 --> 00:22:24,120
+processo de negócio que deverão ser
+
+493
+00:22:21,440 --> 00:22:26,080
+suportados pelo sistema os cenários Eles
+
+494
+00:22:24,120 --> 00:22:27,880
+também precisam ser nomeados e numerados
+
+495
+00:22:26,080 --> 00:22:30,600
+de forma única para que possa ser
+
+496
+00:22:27,880 --> 00:22:34,279
+identificado e devem ser referenciados
+
+497
+00:22:30,600 --> 00:22:37,440
+na descrição dos processos de negócio
+
+498
+00:22:34,279 --> 00:22:39,960
+Ah possíveis outros conceitos de ciclo
+
+499
+00:22:37,440 --> 00:22:41,679
+de vida de alto nível podem descrever
+
+500
+00:22:39,960 --> 00:22:45,039
+como o
+
+501
+00:22:41,679 --> 00:22:48,480
+sistema será adquirido implantado
+
+502
+00:22:45,039 --> 00:22:53,880
+suportado e colocado em inativação Em
+
+503
+00:22:48,480 --> 00:22:56,440
+que situações ele poderá ser abandonado
+
+504
+00:22:53,880 --> 00:22:58,480
+substituido restrições de projeto
+
+505
+00:22:56,440 --> 00:23:01,120
+descreve restrições para execução do
+
+506
+00:22:58,480 --> 00:23:03,919
+projeto levando como por exemplo ah
+
+507
+00:23:01,120 --> 00:23:05,840
+orçamento
+
+508
+00:23:03,919 --> 00:23:08,320
+cronograma
+
+509
+00:23:05,840 --> 00:23:10,679
+e agora nós vamos falar sobre a
+
+510
+00:23:08,320 --> 00:23:12,840
+especificação de requisitos das partes
+
+511
+00:23:10,679 --> 00:23:14,279
+interessadas então com relação ao
+
+512
+00:23:12,840 --> 00:23:17,000
+contexto negócio
+
+513
+00:23:14,279 --> 00:23:19,520
+eh muitas das informações que são
+
+514
+00:23:17,000 --> 00:23:22,480
+descritas nessa especificação elas
+
+515
+00:23:19,520 --> 00:23:24,880
+também são eh também foram descritas na
+
+516
+00:23:22,480 --> 00:23:27,440
+especificação de requisitos de negócio
+
+517
+00:23:24,880 --> 00:23:30,000
+mas elas se diferenciam por descrever
+
+518
+00:23:27,440 --> 00:23:32,679
+como organização irá utilizar o sistema
+
+519
+00:23:30,000 --> 00:23:35,840
+de maneira Ah que possa contribuir para
+
+520
+00:23:32,679 --> 00:23:37,880
+o negócio eh então alguns itens são
+
+521
+00:23:35,840 --> 00:23:39,799
+exatamente iguais então não serão
+
+522
+00:23:37,880 --> 00:23:42,320
+descritos novamente outros são
+
+523
+00:23:39,799 --> 00:23:45,200
+semelhantes mas possuem ah algumas
+
+524
+00:23:42,320 --> 00:23:48,760
+diferenças vamos falar sobre
+
+525
+00:23:45,200 --> 00:23:51,200
+eles então Aqui nós temos outra figura
+
+526
+00:23:48,760 --> 00:23:52,720
+representando os itens cobertos pela
+
+527
+00:23:51,200 --> 00:23:55,919
+especificação de requisitos das partes
+
+528
+00:23:52,720 --> 00:23:57,919
+interessadas então ele contém uma
+
+529
+00:23:55,919 --> 00:24:01,000
+introdução o primeiro item é a
+
+530
+00:23:57,919 --> 00:24:03,400
+introdução ou visão geral eh Aliás ele
+
+531
+00:24:01,000 --> 00:24:05,080
+cobre a visão geral eh então a
+
+532
+00:24:03,400 --> 00:24:07,000
+introdução é dividida em propósito da
+
+533
+00:24:05,080 --> 00:24:09,600
+parte interessada escopo da parte
+
+534
+00:24:07,000 --> 00:24:11,960
+interessada visão geral definições e
+
+535
+00:24:09,600 --> 00:24:14,080
+partes interessadas o segundo item são
+
+536
+00:24:11,960 --> 00:24:15,520
+as referências que é uma característica
+
+537
+00:24:14,080 --> 00:24:17,400
+geral de todas as especificações já
+
+538
+00:24:15,520 --> 00:24:19,279
+foram descritas no início dessa
+
+539
+00:24:17,400 --> 00:24:21,000
+apresentação depois nós temos os
+
+540
+00:24:19,279 --> 00:24:23,120
+requisitos de gerenciamento de negócios
+
+541
+00:24:21,000 --> 00:24:23,919
+que contém o ambiente de negócio a
+
+542
+00:24:23,120 --> 00:24:27,799
+missão
+
+543
+00:24:23,919 --> 00:24:31,760
+ã metas e objetivos o modelo de negócio
+
+544
+00:24:27,799 --> 00:24:33,840
+o ambiente de informação o quarto item
+
+545
+00:24:31,760 --> 00:24:36,640
+contém os requisitos operacionais de
+
+546
+00:24:33,840 --> 00:24:39,679
+sistema que se subdividem em processo de
+
+547
+00:24:36,640 --> 00:24:41,880
+sistema políticas e regras operacionais
+
+548
+00:24:39,679 --> 00:24:45,159
+de sistema restrições operacionais de
+
+549
+00:24:41,880 --> 00:24:47,960
+sistema modos e estados operacionais de
+
+550
+00:24:45,159 --> 00:24:49,080
+sistema depois nós temos os requisitos
+
+551
+00:24:47,960 --> 00:24:52,520
+de usuário
+
+552
+00:24:49,080 --> 00:24:54,600
+eh em seguida nós temos os conceitos de
+
+553
+00:24:52,520 --> 00:24:57,080
+ciclo de vida detalhados do sistema
+
+554
+00:24:54,600 --> 00:25:00,200
+proposto que se dividem em conceito
+
+555
+00:24:57,080 --> 00:25:02,679
+operacional cen opcionais conceito de
+
+556
+00:25:00,200 --> 00:25:05,039
+aquisição conceito de implantação
+
+557
+00:25:02,679 --> 00:25:07,399
+conceito de suporte e conceito de
+
+558
+00:25:05,039 --> 00:25:09,320
+inativação depois nós temos as
+
+559
+00:25:07,399 --> 00:25:11,080
+restrições de projeto e Finalmente nós
+
+560
+00:25:09,320 --> 00:25:13,640
+temos o apêndice com acrônimos E
+
+561
+00:25:11,080 --> 00:25:16,240
+abreviaturas então a
+
+562
+00:25:13,640 --> 00:25:19,880
+introdução define o conteúdo normativo
+
+563
+00:25:16,240 --> 00:25:19,880
+da especificação de requisitos da parte
+
+564
+00:25:20,480 --> 00:25:26,200
+interessada e nós vamos falar do seus
+
+565
+00:25:23,720 --> 00:25:28,799
+subitens com relação ao propósito da
+
+566
+00:25:26,200 --> 00:25:31,880
+parte interessada ele é idêntico ao
+
+567
+00:25:28,799 --> 00:25:34,039
+propósito do negócio mas pode-se
+
+568
+00:25:31,880 --> 00:25:36,360
+adicionar Se isso for considerado
+
+569
+00:25:34,039 --> 00:25:40,000
+necessário o propósito de cada parte
+
+570
+00:25:36,360 --> 00:25:40,000
+interessada com relação ao
+
+571
+00:25:42,000 --> 00:25:47,000
+sistema com relação ao escopo da parte
+
+572
+00:25:44,640 --> 00:25:48,120
+interessada também é idêntico ao escopo
+
+573
+00:25:47,000 --> 00:25:51,559
+da do
+
+574
+00:25:48,120 --> 00:25:54,720
+negócio todavia pode se adicionar Se
+
+575
+00:25:51,559 --> 00:25:57,320
+isso for considerado necessário o escopo
+
+576
+00:25:54,720 --> 00:26:00,120
+ou ou seja os objetivos interesses de
+
+577
+00:25:57,320 --> 00:26:02,799
+cada parte Inter com relação ao sistema
+
+578
+00:26:00,120 --> 00:26:04,799
+e quais recursos e a essa parte
+
+579
+00:26:02,799 --> 00:26:08,279
+interessada terá
+
+580
+00:26:04,799 --> 00:26:10,919
+acesso a visão geral descreve as
+
+581
+00:26:08,279 --> 00:26:12,880
+divisões internas principais e
+
+582
+00:26:10,919 --> 00:26:15,200
+principais entidades externas do domínio
+
+583
+00:26:12,880 --> 00:26:16,520
+do negócio em questão e como elas estão
+
+584
+00:26:15,200 --> 00:26:18,120
+interrelacionadas como elas se
+
+585
+00:26:16,520 --> 00:26:20,960
+relacionam entre
+
+586
+00:26:18,120 --> 00:26:24,039
+si e recomenda-se que isso seja
+
+587
+00:26:20,960 --> 00:26:27,399
+representado por meio de
+
+588
+00:26:24,039 --> 00:26:30,080
+diagramas já as partes interessadas são
+
+589
+00:26:27,399 --> 00:26:32,240
+uma lista item contém uma lista das
+
+590
+00:26:30,080 --> 00:26:35,000
+partes interessadas ou das categorias de
+
+591
+00:26:32,240 --> 00:26:37,559
+partes interessadas que estão
+
+592
+00:26:35,000 --> 00:26:39,559
+interessadas serão afetados pelo sistema
+
+593
+00:26:37,559 --> 00:26:43,760
+e descreve como elas estão relacionadas
+
+594
+00:26:39,559 --> 00:26:46,279
+ao desenvolvimento ou operação do
+
+595
+00:26:43,760 --> 00:26:48,880
+sistema os requisitos de gerenciamento
+
+596
+00:26:46,279 --> 00:26:51,080
+de negócios abrangem ambiente de negócio
+
+597
+00:26:48,880 --> 00:26:53,600
+missão metas e objetivos modelo de
+
+598
+00:26:51,080 --> 00:26:55,159
+negócio e ambiente de informação eles
+
+599
+00:26:53,600 --> 00:26:56,520
+são idênticos à especificação de
+
+600
+00:26:55,159 --> 00:27:00,080
+requisitos de negócio então nós não
+
+601
+00:26:56,520 --> 00:27:03,159
+falaremos deles novamente
+
+602
+00:27:00,080 --> 00:27:07,159
+com relação aos processos de sistema eh
+
+603
+00:27:03,159 --> 00:27:09,399
+esse item ele descreve de que forma e Em
+
+604
+00:27:07,159 --> 00:27:12,320
+qual contexto o sistema suportará as
+
+605
+00:27:09,399 --> 00:27:15,760
+atividades de negócio ã em geral
+
+606
+00:27:12,320 --> 00:27:17,559
+processo de de sistema surgem H da
+
+607
+00:27:15,760 --> 00:27:22,039
+estrutura ordenada dos processos de
+
+608
+00:27:17,559 --> 00:27:24,640
+negócio quando eles são divididos e
+
+609
+00:27:22,039 --> 00:27:26,399
+classificados e cada processo cada
+
+610
+00:27:24,640 --> 00:27:29,480
+processo de sistema ele precisa ser
+
+611
+00:27:26,399 --> 00:27:31,640
+nomeado e numerado de maneira única na
+
+612
+00:27:29,480 --> 00:27:34,840
+estrutura de maneira que ele possa ser
+
+613
+00:27:31,640 --> 00:27:36,840
+identificado a a descrição individual de
+
+614
+00:27:34,840 --> 00:27:39,399
+cada processo de sistema precisa ser
+
+615
+00:27:36,840 --> 00:27:42,159
+feita por meio de um diagrama contendo
+
+616
+00:27:39,399 --> 00:27:44,399
+uma sequência de atividades isso pode
+
+617
+00:27:42,159 --> 00:27:47,080
+ser feito então por meio de um diagrama
+
+618
+00:27:44,399 --> 00:27:50,159
+de atividades uml por exemplo ou um
+
+619
+00:27:47,080 --> 00:27:53,039
+diagrama BPMN
+
+620
+00:27:50,159 --> 00:27:55,279
+ah com relação ao item políticas e
+
+621
+00:27:53,039 --> 00:27:59,039
+regras operacionais do sistema
+
+622
+00:27:55,279 --> 00:28:02,600
+Ah esse item descreve como as políticas
+
+623
+00:27:59,039 --> 00:28:04,640
+e regras operacionais de negócio H serão
+
+624
+00:28:02,600 --> 00:28:07,159
+enfocadas nos requisitos funcionais
+
+625
+00:28:04,640 --> 00:28:08,919
+descritos na especificação de requisitos
+
+626
+00:28:07,159 --> 00:28:11,240
+de sistema e na especificação de
+
+627
+00:28:08,919 --> 00:28:15,880
+requisitos de software que nós iremos
+
+628
+00:28:11,240 --> 00:28:19,000
+ver nessa apresentação ah essas
+
+629
+00:28:15,880 --> 00:28:21,039
+Eh esses esses requisitos funcionais
+
+630
+00:28:19,000 --> 00:28:23,559
+eles devem ser nomeados e numerados de
+
+631
+00:28:21,039 --> 00:28:25,399
+maneira única como sempre para ser
+
+632
+00:28:23,559 --> 00:28:27,440
+identificados e precisam ser
+
+633
+00:28:25,399 --> 00:28:30,120
+referenciados na descrição dos processos
+
+634
+00:28:27,440 --> 00:28:30,120
+de negócio
+
+635
+00:28:30,519 --> 00:28:35,200
+com relação ao item restrições
+
+636
+00:28:32,559 --> 00:28:38,159
+operacionais descrevem as condições do
+
+637
+00:28:35,200 --> 00:28:41,360
+sistema h e os requisitos funcionais que
+
+638
+00:28:38,159 --> 00:28:43,519
+devem ser impostos ao sistema a durante
+
+639
+00:28:41,360 --> 00:28:46,360
+a condução do processo negócio as
+
+640
+00:28:43,519 --> 00:28:49,320
+condições podem resultar por exemplo em
+
+641
+00:28:46,360 --> 00:28:51,640
+um requisito de desempenho eh na
+
+642
+00:28:49,320 --> 00:28:53,720
+especificação de requisito de sistema ou
+
+643
+00:28:51,640 --> 00:28:56,640
+um requisito de confiabilidade ou de
+
+644
+00:28:53,720 --> 00:29:01,159
+escalabilidade ou de manutenibilidade ou
+
+645
+00:28:56,640 --> 00:29:04,080
+de usabilidade ou de proteção e assim
+
+646
+00:29:01,159 --> 00:29:07,080
+vai modos e estados operacionais do
+
+647
+00:29:04,080 --> 00:29:09,200
+sistema esse item como o nome disz
+
+648
+00:29:07,080 --> 00:29:11,559
+descreve os modos e estados operacionais
+
+649
+00:29:09,200 --> 00:29:14,880
+que são necessários para suportar as
+
+650
+00:29:11,559 --> 00:29:17,799
+operações do sistema já o item qualidade
+
+651
+00:29:14,880 --> 00:29:20,799
+operacional do sistema define o nível de
+
+652
+00:29:17,799 --> 00:29:23,600
+qualidade que é exigido para a operação
+
+653
+00:29:20,799 --> 00:29:25,159
+do sistema isso leva em consideração
+
+654
+00:29:23,600 --> 00:29:26,880
+vários possíveis requisitos não
+
+655
+00:29:25,159 --> 00:29:28,799
+funcionais como desempenho
+
+656
+00:29:26,880 --> 00:29:31,279
+compatibilidade com fiabilidade
+
+657
+00:29:28,799 --> 00:29:34,279
+segurança manutenibilidade e
+
+658
+00:29:31,279 --> 00:29:34,279
+portabilidade
+
+659
+00:29:35,080 --> 00:29:42,399
+ah com relação aos requisitos de usuário
+
+660
+00:29:37,880 --> 00:29:46,080
+Então nesse item H os requisitos que são
+
+661
+00:29:42,399 --> 00:29:49,559
+a base para o projeto e avaliação de se
+
+662
+00:29:46,080 --> 00:29:52,159
+o sistema pode ser aceito eh São
+
+663
+00:29:49,559 --> 00:29:54,760
+identificados
+
+664
+00:29:52,159 --> 00:29:56,720
+eh descrevem
+
+665
+00:29:54,760 --> 00:29:59,240
+ã
+
+666
+00:29:56,720 --> 00:30:00,919
+as esse esse esse item descreve os
+
+667
+00:29:59,240 --> 00:30:04,000
+requisitos que irão fornecer a base para
+
+668
+00:30:00,919 --> 00:30:08,000
+o projeto e que servirão de base para a
+
+669
+00:30:04,000 --> 00:30:08,000
+avaliação se o sistema pode ser aceito
+
+670
+00:30:08,840 --> 00:30:13,559
+ah requisitos de usuário eles podem
+
+671
+00:30:11,360 --> 00:30:15,720
+incluir requisitos para qualidade
+
+672
+00:30:13,559 --> 00:30:19,440
+relacionada ao uso Isso inclui
+
+673
+00:30:15,720 --> 00:30:21,559
+obviamente o requisito não funcional de
+
+674
+00:30:19,440 --> 00:30:24,080
+usabilidade especifica os requisitos
+
+675
+00:30:21,559 --> 00:30:26,159
+pretendidos e Associados a critérios de
+
+676
+00:30:24,080 --> 00:30:29,720
+qualidade
+
+677
+00:30:26,159 --> 00:30:33,240
+ã também em incluem requisitos de
+
+678
+00:30:29,720 --> 00:30:36,039
+interação de usuário sistema ah
+
+679
+00:30:33,240 --> 00:30:38,880
+especificam a interação necessária para
+
+680
+00:30:36,039 --> 00:30:41,360
+se atingir os resultados pretendidos e
+
+681
+00:30:38,880 --> 00:30:44,240
+também quaisquer restrições que possam
+
+682
+00:30:41,360 --> 00:30:47,000
+limitar a liberdade de projeto e
+
+683
+00:30:44,240 --> 00:30:50,039
+implementação de soluções que possam
+
+684
+00:30:47,000 --> 00:30:52,840
+satisfazer os requisitos de usuário
+
+685
+00:30:50,039 --> 00:30:54,960
+ah os requisitos de usuário eles podem
+
+686
+00:30:52,840 --> 00:30:58,039
+ser utilizados como base para os
+
+687
+00:30:54,960 --> 00:31:00,760
+cenários operacionais
+
+688
+00:30:58,039 --> 00:31:02,880
+que irão ajudar a determinar como
+
+689
+00:31:00,760 --> 00:31:06,159
+atender a esses requisitos
+
+690
+00:31:02,880 --> 00:31:08,720
+Ah o contexto de uso especificado para
+
+691
+00:31:06,159 --> 00:31:10,279
+um projeto ele precisa ser especificado
+
+692
+00:31:08,720 --> 00:31:12,240
+como parte da especificação de
+
+693
+00:31:10,279 --> 00:31:15,600
+requisitos de usuário de maneira a
+
+694
+00:31:12,240 --> 00:31:18,320
+identificar as condições ah por meio das
+
+695
+00:31:15,600 --> 00:31:20,919
+quais os requisitos se aplicam e
+
+696
+00:31:18,320 --> 00:31:23,360
+requisitos de usabilidade e objetivos
+
+697
+00:31:20,919 --> 00:31:27,440
+para o sistema irão incluir também
+
+698
+00:31:23,360 --> 00:31:31,159
+critérios mensuráveis eh que permitam eh
+
+699
+00:31:27,440 --> 00:31:33,240
+a avaliar a efetividade a eficiência a
+
+700
+00:31:31,159 --> 00:31:37,320
+satisfação em contexto e a satisfação em
+
+701
+00:31:33,240 --> 00:31:40,440
+contextos específicos de uso H pelos
+
+702
+00:31:37,320 --> 00:31:43,159
+usuários já com relação ao item conceito
+
+703
+00:31:40,440 --> 00:31:45,960
+operacional descreve em alto nível o
+
+704
+00:31:43,159 --> 00:31:48,399
+sistema proposto ã indicando as
+
+705
+00:31:45,960 --> 00:31:51,080
+características operacionais que devem
+
+706
+00:31:48,399 --> 00:31:52,760
+ser fornecidas Mas sem especificar
+
+707
+00:31:51,080 --> 00:31:55,200
+detalhes de
+
+708
+00:31:52,760 --> 00:31:58,519
+projeto ainda com relação ao conceito
+
+709
+00:31:55,200 --> 00:32:00,519
+operacional ã podes também incluir
+
+710
+00:31:58,519 --> 00:32:02,639
+informações como políticas e restrições
+
+711
+00:32:00,519 --> 00:32:05,399
+operacionais descrição do sistema
+
+712
+00:32:02,639 --> 00:32:08,120
+proposto modos de operação do sistema
+
+713
+00:32:05,399 --> 00:32:10,039
+categorias de usuários e possíveis
+
+714
+00:32:08,120 --> 00:32:12,559
+outras pessoas envolvidas e o ambiente
+
+715
+00:32:10,039 --> 00:32:12,559
+de suporte
+
+716
+00:32:16,120 --> 00:32:23,679
+ah com relação aos cenários operacionais
+
+717
+00:32:20,960 --> 00:32:27,039
+esse item descreve exemplos de como os
+
+718
+00:32:23,679 --> 00:32:30,880
+usuários os operadores e os mantenedores
+
+719
+00:32:27,039 --> 00:32:33,320
+irão Inter agir com o sistema Então os
+
+720
+00:32:30,880 --> 00:32:34,840
+cenários descrevem uma ou mais
+
+721
+00:32:33,320 --> 00:32:37,480
+atividades de processo negócio
+
+722
+00:32:34,840 --> 00:32:39,519
+suportados pelo sistema cada cenário
+
+723
+00:32:37,480 --> 00:32:42,679
+precisa ser nomeado e numerado de forma
+
+724
+00:32:39,519 --> 00:32:44,799
+única para poder ser identificado e ele
+
+725
+00:32:42,679 --> 00:32:47,200
+deve ser referenciado na descrição dos
+
+726
+00:32:44,799 --> 00:32:50,120
+processos de
+
+727
+00:32:47,200 --> 00:32:53,799
+negócio outros conceitos detalhados de
+
+728
+00:32:50,120 --> 00:32:56,679
+sistemas propostos cobrem ou descrevem o
+
+729
+00:32:53,799 --> 00:32:58,519
+conteúdo detalhado dos conceitos para
+
+730
+00:32:56,679 --> 00:33:02,480
+adquirir
+
+731
+00:32:58,519 --> 00:33:04,120
+implantar suportar e desativar software
+
+732
+00:33:02,480 --> 00:33:07,679
+e também
+
+733
+00:33:04,120 --> 00:33:09,039
+eh contém restrições de projeto se for
+
+734
+00:33:07,679 --> 00:33:11,639
+necessário
+
+735
+00:33:09,039 --> 00:33:14,320
+ã deve-se descrever as possíveis
+
+736
+00:33:11,639 --> 00:33:17,519
+restrições para concluir o projeto H
+
+737
+00:33:14,320 --> 00:33:20,120
+considerando orçamento e
+
+738
+00:33:17,519 --> 00:33:22,600
+cronograma e agora nós vamos falar sobre
+
+739
+00:33:20,120 --> 00:33:24,159
+a especificação de requisitos de sistema
+
+740
+00:33:22,600 --> 00:33:28,320
+a terceira
+
+741
+00:33:24,159 --> 00:33:30,720
+ah divisão de especificação desse padrão
+
+742
+00:33:28,320 --> 00:33:33,600
+Então à nossa direita nós temos uma
+
+743
+00:33:30,720 --> 00:33:36,200
+figura que foi retirada do padrão i3e
+
+744
+00:33:33,600 --> 00:33:39,320
+contendo cada um dos itens que vão que
+
+745
+00:33:36,200 --> 00:33:42,840
+são suportados por essa especificação
+
+746
+00:33:39,320 --> 00:33:45,240
+então o primeiro item é a introdução ou
+
+747
+00:33:42,840 --> 00:33:48,320
+visão geral que se subdivide em
+
+748
+00:33:45,240 --> 00:33:50,120
+propósito do sistema escopo do sistema
+
+749
+00:33:48,320 --> 00:33:52,760
+visão Geral do sistema dividido em
+
+750
+00:33:50,120 --> 00:33:56,559
+contexto do sistema e funções do sistema
+
+751
+00:33:52,760 --> 00:33:57,919
+e características usuário e ainda contém
+
+752
+00:33:56,559 --> 00:34:02,240
+definições
+
+753
+00:33:57,919 --> 00:34:05,200
+e basicamente glossário depois nós temos
+
+754
+00:34:02,240 --> 00:34:08,560
+referências que é uma característica
+
+755
+00:34:05,200 --> 00:34:11,440
+geral de todas as especificações já foi
+
+756
+00:34:08,560 --> 00:34:13,119
+descrita no início dessa apresentação e
+
+757
+00:34:11,440 --> 00:34:15,879
+depois nós temos os requisitos de
+
+758
+00:34:13,119 --> 00:34:18,599
+sistema que se dividem em requisitos
+
+759
+00:34:15,879 --> 00:34:21,320
+funcionais requisitos de usabilidade
+
+760
+00:34:18,599 --> 00:34:23,320
+requisitos de desempenho requisitos de
+
+761
+00:34:21,320 --> 00:34:26,440
+interface requisitos de interface
+
+762
+00:34:23,320 --> 00:34:28,320
+externa requisitos de interface interna
+
+763
+00:34:26,440 --> 00:34:30,560
+operações de sistema
+
+764
+00:34:28,320 --> 00:34:33,280
+modos e estados do sistema
+
+765
+00:34:30,560 --> 00:34:36,280
+características físicas condições
+
+766
+00:34:33,280 --> 00:34:37,639
+ambientais requisitos de segurança
+
+767
+00:34:36,280 --> 00:34:40,359
+requisitos de gerenciamento de
+
+768
+00:34:37,639 --> 00:34:41,480
+informação requisitos de política e
+
+769
+00:34:40,359 --> 00:34:45,359
+regulação
+
+770
+00:34:41,480 --> 00:34:48,480
+ah requisitos de
+
+771
+00:34:45,359 --> 00:34:53,320
+eh sustentabilidade do ciclo de vida do
+
+772
+00:34:48,480 --> 00:34:58,000
+sistema e requisitos de empacotamento
+
+773
+00:34:53,320 --> 00:35:01,440
+manutenção aliás eh manuseamento eh
+
+774
+00:34:58,000 --> 00:35:05,079
+envio e transporte então ele cobre até
+
+775
+00:35:01,440 --> 00:35:10,760
+mesmo itens relativos a impacto do do
+
+776
+00:35:05,079 --> 00:35:14,400
+software eh em seus repositórios físicos
+
+777
+00:35:10,760 --> 00:35:18,280
+para entrega para o cliente incluindo
+
+778
+00:35:14,400 --> 00:35:20,680
+seus manuais e outros itens de apoio nós
+
+779
+00:35:18,280 --> 00:35:23,359
+temos também Um item que cobre a
+
+780
+00:35:20,680 --> 00:35:24,640
+verificação e um outro item que cobre os
+
+781
+00:35:23,359 --> 00:35:28,720
+apendices
+
+782
+00:35:24,640 --> 00:35:31,480
+que se refere a
+
+783
+00:35:28,720 --> 00:35:34,240
+suposições e dependências e acrônimos e
+
+784
+00:35:31,480 --> 00:35:37,320
+abreviações Lembrando que alguns desses
+
+785
+00:35:34,240 --> 00:35:39,800
+itens são Gerais e já foram ou seja são
+
+786
+00:35:37,320 --> 00:35:41,680
+suportados por todas as especificações e
+
+787
+00:35:39,800 --> 00:35:43,760
+já foram descritos no início da
+
+788
+00:35:41,680 --> 00:35:45,240
+apresentação não precisam não precisarão
+
+789
+00:35:43,760 --> 00:35:47,920
+ser falados novamente
+
+790
+00:35:45,240 --> 00:35:50,839
+ah então com relação ao item introdução
+
+791
+00:35:47,920 --> 00:35:54,000
+ou visão geral então nessa
+
+792
+00:35:50,839 --> 00:35:56,800
+sessão nesse item se define o conteúdo
+
+793
+00:35:54,000 --> 00:35:59,400
+normativo dessa de uma especificação de
+
+794
+00:35:56,800 --> 00:36:01,520
+requisitos dess sistema e o propósito do
+
+795
+00:35:59,400 --> 00:36:03,680
+sistema estabelece Quais foram as razões
+
+796
+00:36:01,520 --> 00:36:06,920
+pelas quais o sistema será desenvolvido
+
+797
+00:36:03,680 --> 00:36:10,720
+ou modificado ou por uma nova versão
+
+798
+00:36:06,920 --> 00:36:10,720
+desse sistema deverá ser produzida
+
+799
+00:36:11,480 --> 00:36:19,560
+ã então com relação ao escopo do sistema
+
+800
+00:36:15,720 --> 00:36:22,599
+ah define o escopo do sistema que está
+
+801
+00:36:19,560 --> 00:36:24,560
+sendo especificado
+
+802
+00:36:22,599 --> 00:36:28,160
+eh
+
+803
+00:36:24,560 --> 00:36:30,720
+considerando ou por meio da ID ação do
+
+804
+00:36:28,160 --> 00:36:32,880
+nome do sistema a ser desenvolvido Ah
+
+805
+00:36:30,720 --> 00:36:34,960
+referenciando e declarando os resultados
+
+806
+00:36:32,880 --> 00:36:37,560
+da análise de necessidades que foram
+
+807
+00:36:34,960 --> 00:36:40,240
+desenvolvidas anteriormente por meio de
+
+808
+00:36:37,560 --> 00:36:44,520
+uma breve expressão dos problemas do
+
+809
+00:36:40,240 --> 00:36:47,440
+usuário breve mais clara e explica o que
+
+810
+00:36:44,520 --> 00:36:50,079
+o sistema irá e não irá fazer para
+
+811
+00:36:47,440 --> 00:36:52,720
+satisfazer essas necessidades o não irá
+
+812
+00:36:50,079 --> 00:36:54,920
+fazer é importante para o escopo do
+
+813
+00:36:52,720 --> 00:36:57,920
+sistema é importante determinar o que
+
+814
+00:36:54,920 --> 00:37:00,480
+não faz parte do escopo do sistema para
+
+815
+00:36:57,920 --> 00:37:03,040
+já deixar claro para as partes
+
+816
+00:37:00,480 --> 00:37:05,720
+interessadas o que o sistema realmente
+
+817
+00:37:03,040 --> 00:37:07,560
+suportará e o que não será feito porque
+
+818
+00:37:05,720 --> 00:37:10,240
+não faz parte do escopo do
+
+819
+00:37:07,560 --> 00:37:12,040
+software então às vezes os clientes as
+
+820
+00:37:10,240 --> 00:37:14,160
+partes interessadas pedem coisas que na
+
+821
+00:37:12,040 --> 00:37:16,119
+verdade pertencem a um outro software um
+
+822
+00:37:14,160 --> 00:37:17,560
+outro sistema que poderia ser até
+
+823
+00:37:16,119 --> 00:37:19,119
+integrado ao sistema que está sendo
+
+824
+00:37:17,560 --> 00:37:21,920
+trabalhado atualmente mas que não faz
+
+825
+00:37:19,119 --> 00:37:24,160
+parte do escopo do sistema em questão
+
+826
+00:37:21,920 --> 00:37:25,800
+Isso deve ser deixado Claro para os
+
+827
+00:37:24,160 --> 00:37:29,359
+clientes e partes interessados para não
+
+828
+00:37:25,800 --> 00:37:32,359
+gerar falsas expectativas
+
+829
+00:37:29,359 --> 00:37:36,040
+ainda eh considera também
+
+830
+00:37:32,359 --> 00:37:38,520
+a a descrição da aplicação do sistema
+
+831
+00:37:36,040 --> 00:37:42,400
+que está sendo sendo especificada então
+
+832
+00:37:38,520 --> 00:37:44,680
+el ela descreve os benefícios as metas e
+
+833
+00:37:42,400 --> 00:37:47,680
+objetivos de alto nível relevantes da
+
+834
+00:37:44,680 --> 00:37:49,920
+forma mais precisa
+
+835
+00:37:47,680 --> 00:37:51,599
+possível depois nós temos o item
+
+836
+00:37:49,920 --> 00:37:53,599
+referente às funções do sistema que
+
+837
+00:37:51,599 --> 00:37:57,800
+descreve as principais capacidades
+
+838
+00:37:53,599 --> 00:37:59,680
+condições e restrições do sistema
+
+839
+00:37:57,800 --> 00:38:02,200
+depois nós temos o item referente às
+
+840
+00:37:59,680 --> 00:38:04,960
+características de usuário identifica
+
+841
+00:38:02,200 --> 00:38:07,560
+cada tipo de usuário ou às vezes cada
+
+842
+00:38:04,960 --> 00:38:10,800
+tipo de categoria de usuário ou operador
+
+843
+00:38:07,560 --> 00:38:15,280
+ou mantenedor do sistema
+
+844
+00:38:10,800 --> 00:38:17,280
+ah detalhando a função onde o usuário
+
+845
+00:38:15,280 --> 00:38:20,400
+está localizado Que tipo de dispositivos
+
+846
+00:38:17,280 --> 00:38:23,839
+ele utiliza também ele contém o número
+
+847
+00:38:20,400 --> 00:38:26,240
+de cada grupo de usuários a natureza de
+
+848
+00:38:23,839 --> 00:38:29,359
+seu uso do sistema as suas
+
+849
+00:38:26,240 --> 00:38:32,400
+características e capacidades que eles
+
+850
+00:38:29,359 --> 00:38:33,440
+podem fazer no sistema já o item de
+
+851
+00:38:32,400 --> 00:38:35,920
+requisitos
+
+852
+00:38:33,440 --> 00:38:37,599
+funcionais apresenta os requisitos
+
+853
+00:38:35,920 --> 00:38:39,599
+funcionais que são aplicáveis à operação
+
+854
+00:38:37,599 --> 00:38:42,599
+do sistema Lembrando que o requisito
+
+855
+00:38:39,599 --> 00:38:45,560
+funcional é qualquer função que o
+
+856
+00:38:42,599 --> 00:38:47,720
+sistema deve suportar e que foi
+
+857
+00:38:45,560 --> 00:38:49,839
+declarada explicitamente na
+
+858
+00:38:47,720 --> 00:38:52,359
+especificação de
+
+859
+00:38:49,839 --> 00:38:54,319
+requisitos nós temos também o item
+
+860
+00:38:52,359 --> 00:38:56,040
+referente aos requisitos de usabilidade
+
+861
+00:38:54,319 --> 00:38:58,680
+Lembrando que usabilidade é um requisito
+
+862
+00:38:56,040 --> 00:39:01,079
+não funcional que estabelece quão Fácil
+
+863
+00:38:58,680 --> 00:39:06,760
+de usar entender
+
+864
+00:39:01,079 --> 00:39:08,839
+ah de de utilizar é o software então Eh
+
+865
+00:39:06,760 --> 00:39:10,800
+esse item define requisitos e objetivos
+
+866
+00:39:08,839 --> 00:39:14,079
+de usabilidade e qualidade de uso para o
+
+867
+00:39:10,800 --> 00:39:16,680
+sistema que incluem medidas de eficácia
+
+868
+00:39:14,079 --> 00:39:19,280
+medidas de eficiência critérios de
+
+869
+00:39:16,680 --> 00:39:22,920
+satisfação e prevenções de danos
+
+870
+00:39:19,280 --> 00:39:25,599
+mensuráveis que podem surgir ã Em
+
+871
+00:39:22,920 --> 00:39:27,920
+algumas situações específicas de
+
+872
+00:39:25,599 --> 00:39:29,720
+uso nós temos os requisitos de
+
+873
+00:39:27,920 --> 00:39:31,680
+desempenho Lembrando que desempenho leva
+
+874
+00:39:29,720 --> 00:39:34,599
+em consideração o tempo de resposta do
+
+875
+00:39:31,680 --> 00:39:37,079
+sistema então define as condições de
+
+876
+00:39:34,599 --> 00:39:39,760
+desempenho críticas as suas capacidades
+
+877
+00:39:37,079 --> 00:39:42,200
+associadas E inclui considerações como
+
+878
+00:39:39,760 --> 00:39:45,480
+por exemplo as ações ou mudanças
+
+879
+00:39:42,200 --> 00:39:47,240
+dinâmicas que podem ocorrer ã requisitos
+
+880
+00:39:45,480 --> 00:39:49,640
+de desempenho para as fases e modos
+
+881
+00:39:47,240 --> 00:39:52,319
+operacionais aqui não é um erro eu pulei
+
+882
+00:39:49,640 --> 00:39:55,440
+do item a pro item c Por uma questão de
+
+883
+00:39:52,319 --> 00:39:57,040
+espaço ã o item C cabia nessa lâmina
+
+884
+00:39:55,440 --> 00:39:58,480
+enquanto que o item B é bem mais extenso
+
+885
+00:39:57,040 --> 00:40:01,960
+e precisa de uma lâmina particular para
+
+886
+00:39:58,480 --> 00:40:03,880
+ele Ah então e os requisitos de
+
+887
+00:40:01,960 --> 00:40:06,079
+desempenho com relação ao item B
+
+888
+00:40:03,880 --> 00:40:09,200
+suportam critérios quantitativos que
+
+889
+00:40:06,079 --> 00:40:11,400
+abrangem capacidades de resistência dos
+
+890
+00:40:09,200 --> 00:40:13,400
+equipamentos necessários às necessidades
+
+891
+00:40:11,400 --> 00:40:16,040
+do usuários sobre condições ambientais e
+
+892
+00:40:13,400 --> 00:40:19,920
+outras condições estipuladas Isso inclui
+
+893
+00:40:16,040 --> 00:40:21,400
+a expectativa de vida Total mínima dos
+
+894
+00:40:19,920 --> 00:40:24,280
+equipamentos
+
+895
+00:40:21,400 --> 00:40:27,560
+físicos também indica a duração
+
+896
+00:40:24,280 --> 00:40:30,200
+necessária de Cada sessão operacional e
+
+897
+00:40:27,560 --> 00:40:32,800
+a taxa de de utilização
+
+898
+00:40:30,200 --> 00:40:34,680
+prevista com relação aos requisitos de
+
+899
+00:40:32,800 --> 00:40:36,480
+interface de sistema especifica
+
+900
+00:40:34,680 --> 00:40:40,240
+requisitos para interface entre
+
+901
+00:40:36,480 --> 00:40:42,720
+elementos do sistema que pode ser eh
+
+902
+00:40:40,240 --> 00:40:46,640
+softwares integrados por exemplo
+
+903
+00:40:42,720 --> 00:40:48,760
+ã aliás sof que pode que podem ser os
+
+904
+00:40:46,640 --> 00:40:50,440
+diversos módulos do sistema e que
+
+905
+00:40:48,760 --> 00:40:52,880
+incluem também as interfaces com os
+
+906
+00:40:50,440 --> 00:40:54,400
+elementos humanos e também especifica os
+
+907
+00:40:52,880 --> 00:40:56,319
+requisitos de interface com entidades
+
+908
+00:40:54,400 --> 00:40:58,520
+externas que incluem interface com
+
+909
+00:40:56,319 --> 00:41:01,920
+outros sistemas aqui e sim integração
+
+910
+00:40:58,520 --> 00:41:06,160
+com outros softwares
+
+911
+00:41:01,920 --> 00:41:07,960
+Ah ainda esse item ele define quaisquer
+
+912
+00:41:06,160 --> 00:41:10,640
+interdependências ou possíveis
+
+913
+00:41:07,960 --> 00:41:13,640
+restrições que estão associadas com as
+
+914
+00:41:10,640 --> 00:41:16,720
+interfaces então por exemplo Protocolos
+
+915
+00:41:13,640 --> 00:41:19,480
+de comunicação possíveis dispositivos
+
+916
+00:41:16,720 --> 00:41:21,160
+especiais padrões de formatos físicos
+
+917
+00:41:19,480 --> 00:41:23,480
+fixos Se isso for
+
+918
+00:41:21,160 --> 00:41:25,599
+necessário cada interface pode
+
+919
+00:41:23,480 --> 00:41:28,079
+representar um fluxo bidirecional de
+
+920
+00:41:25,599 --> 00:41:30,920
+informação Ou seja a ação vai nos dois
+
+921
+00:41:28,079 --> 00:41:34,720
+sentidos da interface
+
+922
+00:41:30,920 --> 00:41:36,839
+ã com relação às operações do sistema
+
+923
+00:41:34,720 --> 00:41:39,079
+ela cobre requisitos de integração
+
+924
+00:41:36,839 --> 00:41:40,960
+humano sistema requisitos de
+
+925
+00:41:39,079 --> 00:41:42,920
+manutenibilidade requisitos de
+
+926
+00:41:40,960 --> 00:41:45,200
+confiabilidade e outros requisitos de
+
+927
+00:41:42,920 --> 00:41:46,160
+qualidade iros falar um pouco sobre cada
+
+928
+00:41:45,200 --> 00:41:48,480
+um
+
+929
+00:41:46,160 --> 00:41:51,400
+deles com relação aos requisitos de
+
+930
+00:41:48,480 --> 00:41:51,400
+integração humano
+
+931
+00:41:52,599 --> 00:42:01,920
+sistema Então esse item refer documentos
+
+932
+00:41:57,319 --> 00:42:01,920
+aplicáveis e especifica
+

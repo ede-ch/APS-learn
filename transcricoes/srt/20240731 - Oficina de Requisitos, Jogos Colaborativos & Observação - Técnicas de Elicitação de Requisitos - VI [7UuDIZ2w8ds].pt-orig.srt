@@ -1,0 +1,1472 @@
+1
+00:00:01,000 --> 00:00:04,920
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,840 --> 00:00:06,680
+de software com ênfase um oml Eu sou
+
+3
+00:00:04,920 --> 00:00:08,240
+professor Jenes getts e eu já atuo na
+
+4
+00:00:06,680 --> 00:00:10,200
+área de modelagem de software a vários
+
+5
+00:00:08,240 --> 00:00:11,679
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,200 --> 00:00:13,160
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,679 --> 00:00:14,759
+diversas palestras e cursos técnicos
+
+8
+00:00:13,160 --> 00:00:17,760
+sobre modelagem de software utilizando a
+
+9
+00:00:14,759 --> 00:00:19,880
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,760 --> 00:00:22,279
+continuidade ao tema sobre elicitação de
+
+11
+00:00:19,880 --> 00:00:25,400
+requisitos dessa vez abordando as
+
+12
+00:00:22,279 --> 00:00:28,320
+técnicas de oficina de requisitos jogos
+
+13
+00:00:25,400 --> 00:00:30,960
+colaborativos observação e análise de
+
+14
+00:00:28,320 --> 00:00:33,240
+protocolo então Então vamos iniciar a
+
+15
+00:00:30,960 --> 00:00:33,240
+nossa
+
+16
+00:00:37,000 --> 00:00:42,440
+aula então vamos começar falando sobre
+
+17
+00:00:39,280 --> 00:00:46,360
+oficina de requisitos ou workshops
+
+18
+00:00:42,440 --> 00:00:50,079
+requirements então essa técnica ela é
+
+19
+00:00:46,360 --> 00:00:52,559
+composta por um conjunto de vários
+
+20
+00:00:50,079 --> 00:00:54,680
+encontros que são conduzidos pelas
+
+21
+00:00:52,559 --> 00:00:57,559
+partes interessadas com objetivo de
+
+22
+00:00:54,680 --> 00:01:01,160
+elicitar os requisitos relacionados ao
+
+23
+00:00:57,559 --> 00:01:03,039
+produto que deve ser desenvolvido ah
+
+24
+00:01:01,160 --> 00:01:05,920
+essa técnica ela costuma produzir um
+
+25
+00:01:03,039 --> 00:01:08,320
+conjunto mais completo de requisitos
+
+26
+00:01:05,920 --> 00:01:09,920
+comparado com técnicas com outras
+
+27
+00:01:08,320 --> 00:01:14,479
+técnicas
+
+28
+00:01:09,920 --> 00:01:16,240
+eh de grupo como tempestade cerebral e
+
+29
+00:01:14,479 --> 00:01:19,360
+trabalho em
+
+30
+00:01:16,240 --> 00:01:21,560
+grupo que foram vistas na no vídeo
+
+31
+00:01:19,360 --> 00:01:25,159
+anterior
+
+32
+00:01:21,560 --> 00:01:27,640
+ã ela é bastante semelhante aos grupos
+
+33
+00:01:25,159 --> 00:01:31,600
+aos grupos focais a técnica de grupo
+
+34
+00:01:27,640 --> 00:01:34,280
+focal mas ela el não se limita a
+
+35
+00:01:31,600 --> 00:01:38,000
+registrar ideias ou impressões
+
+36
+00:01:34,280 --> 00:01:40,920
+ela faz o registro efetivo de
+
+37
+00:01:38,000 --> 00:01:44,320
+requisitos ela normalmente ocupa o
+
+38
+00:01:40,920 --> 00:01:47,320
+período curto porém muito intenso de
+
+39
+00:01:44,320 --> 00:01:50,200
+trabalho e costuma ser altamente
+
+40
+00:01:47,320 --> 00:01:50,200
+produtiva e
+
+41
+00:01:51,719 --> 00:01:57,840
+focada pode haver muito múltiplas
+
+42
+00:01:54,560 --> 00:02:00,479
+sessões em uma oficina em geral elas
+
+43
+00:01:57,840 --> 00:02:03,880
+ocupam entre uma
+
+44
+00:02:00,479 --> 00:02:05,600
+E H um mês mas não quer dizer que
+
+45
+00:02:03,880 --> 00:02:09,879
+durante todos os dias da semana ou todos
+
+46
+00:02:05,600 --> 00:02:13,360
+os dias do mês haverão sessões serão
+
+47
+00:02:09,879 --> 00:02:17,000
+algumas sessões ocupando alguns poucos
+
+48
+00:02:13,360 --> 00:02:20,640
+dias é preciso ao aplicar essa técnica
+
+49
+00:02:17,000 --> 00:02:23,640
+estipular previamente como os requisitos
+
+50
+00:02:20,640 --> 00:02:26,160
+serão registrados qual formato vai ser
+
+51
+00:02:23,640 --> 00:02:28,360
+utilizado para registrar esses
+
+52
+00:02:26,160 --> 00:02:31,840
+requisitos provavelmente para
+
+53
+00:02:28,360 --> 00:02:31,840
+especificá-los também
+
+54
+00:02:32,519 --> 00:02:37,160
+eh é preciso que haja um facilitador um
+
+55
+00:02:35,800 --> 00:02:42,519
+facilitador
+
+56
+00:02:37,160 --> 00:02:46,879
+é uma pessoa experiente nesse tipo de
+
+57
+00:02:42,519 --> 00:02:53,120
+eh técnica de levantamento de requisitos
+
+58
+00:02:46,879 --> 00:02:55,120
+eh e ela deve entre outras eh tarefas
+
+59
+00:02:53,120 --> 00:02:58,560
+coordenar as sessões
+
+60
+00:02:55,120 --> 00:02:59,879
+e evitar ou resolver conflitos de
+
+61
+00:02:58,560 --> 00:03:01,920
+opiniões
+
+62
+00:02:59,879 --> 00:03:05,920
+então o objetivo disso é estabelecer um
+
+63
+00:03:01,920 --> 00:03:08,200
+conjunto estável de requisitos Então faz
+
+64
+00:03:05,920 --> 00:03:11,360
+parte das funções do facilitador evitar
+
+65
+00:03:08,200 --> 00:03:14,640
+que hajam conflitos entre as partes
+
+66
+00:03:11,360 --> 00:03:16,200
+interessadas nem sempre isso é fácil Nós
+
+67
+00:03:14,640 --> 00:03:18,360
+ainda vamos falar sobre negociação de
+
+68
+00:03:16,200 --> 00:03:21,360
+requisitos que pode ser um pouco mais
+
+69
+00:03:18,360 --> 00:03:24,239
+complexo eventualmente pode existir um
+
+70
+00:03:21,360 --> 00:03:26,640
+secretário que tem a função de registrar
+
+71
+00:03:24,239 --> 00:03:30,200
+as decisões tomadas e os requisitos que
+
+72
+00:03:26,640 --> 00:03:32,200
+foram elicitados e também para controlar
+
+73
+00:03:30,200 --> 00:03:34,200
+o tempo da
+
+74
+00:03:32,200 --> 00:03:37,840
+sessão
+
+75
+00:03:34,200 --> 00:03:38,840
+Ah uma oficina de requisitos ela contém
+
+76
+00:03:37,840 --> 00:03:42,120
+um
+
+77
+00:03:38,840 --> 00:03:43,640
+grupo menor de partes interessadas não
+
+78
+00:03:42,120 --> 00:03:47,360
+são todas as partes interessadas que
+
+79
+00:03:43,640 --> 00:03:49,239
+irão participar da oficina então é parte
+
+80
+00:03:47,360 --> 00:03:52,799
+dos objetivos de uma oficina de
+
+81
+00:03:49,239 --> 00:03:55,239
+requisitos também identificar receber
+
+82
+00:03:52,799 --> 00:03:59,079
+sugestões de outras partes interessadas
+
+83
+00:03:55,239 --> 00:04:02,680
+que possam colaborar que possam ajudar
+
+84
+00:03:59,079 --> 00:04:02,680
+na citação de novos
+
+85
+00:04:04,319 --> 00:04:08,799
+requisitos no momento que os requisitos
+
+86
+00:04:06,760 --> 00:04:12,760
+forem elicitados
+
+87
+00:04:08,799 --> 00:04:15,360
+e antes que eles sejam aprovados eles
+
+88
+00:04:12,760 --> 00:04:17,880
+precisam ser considerados pelo grupo
+
+89
+00:04:15,360 --> 00:04:21,560
+discutidos e compreendidos por todos
+
+90
+00:04:17,880 --> 00:04:24,040
+para só então ser serem aprovados ou
+
+91
+00:04:21,560 --> 00:04:24,040
+eventualmente
+
+92
+00:04:24,520 --> 00:04:30,320
+recusados Em geral os requisitos que são
+
+93
+00:04:27,720 --> 00:04:31,840
+produzidos a partir dessas técnicas eles
+
+94
+00:04:30,320 --> 00:04:34,840
+costumam ser
+
+95
+00:04:31,840 --> 00:04:38,240
+significativos sólidos e serem menos
+
+96
+00:04:34,840 --> 00:04:43,360
+terem uma tendência menor a sofrerem
+
+97
+00:04:38,240 --> 00:04:46,320
+mudanças essa técnica ela é mais voltada
+
+98
+00:04:43,360 --> 00:04:49,320
+para identificar requisitos relacionados
+
+99
+00:04:46,320 --> 00:04:52,360
+a problemas complexos e grandes uma vez
+
+100
+00:04:49,320 --> 00:04:54,840
+que ela costuma ser cara e envolver
+
+101
+00:04:52,360 --> 00:04:57,320
+partes interessadas diversas e muitas
+
+102
+00:04:54,840 --> 00:04:59,160
+dessas partes interessadas são usuários
+
+103
+00:04:57,320 --> 00:05:00,160
+Chaves que são muito importantes para a
+
+104
+00:04:59,160 --> 00:05:03,680
+empresa
+
+105
+00:05:00,160 --> 00:05:06,639
+Então ela é útil quando o sistema o
+
+106
+00:05:03,680 --> 00:05:09,000
+software ser desenvolvido ele é complexo
+
+107
+00:05:06,639 --> 00:05:13,560
+vai demandar bastante tempo e
+
+108
+00:05:09,000 --> 00:05:15,120
+esforço agora a a elicitação dos
+
+109
+00:05:13,560 --> 00:05:17,280
+requisitos Por meio dessa técnica pode
+
+110
+00:05:15,120 --> 00:05:20,440
+ser um pouco lenta pode ser necessárias
+
+111
+00:05:17,280 --> 00:05:23,360
+várias sessões de requisitos e portanto
+
+112
+00:05:20,440 --> 00:05:25,759
+essa técnica ela é bastante cara por quê
+
+113
+00:05:23,360 --> 00:05:27,919
+Porque como eu falei já ela envolve
+
+114
+00:05:25,759 --> 00:05:30,560
+partes interessadas que são importantes
+
+115
+00:05:27,919 --> 00:05:33,160
+para a empresa que possui bastante
+
+116
+00:05:30,560 --> 00:05:34,840
+conhecimento E são muitas vezes
+
+117
+00:05:33,160 --> 00:05:37,680
+imprescindíveis para determinados
+
+118
+00:05:34,840 --> 00:05:39,360
+setores da empresa então alocar esse
+
+119
+00:05:37,680 --> 00:05:41,240
+tipo de parte interessada para
+
+120
+00:05:39,360 --> 00:05:44,880
+participar de uma oficina de requisitos
+
+121
+00:05:41,240 --> 00:05:47,280
+torna a técnica muito cara Além disso
+
+122
+00:05:44,880 --> 00:05:50,479
+ela demanda mais tempo que outras
+
+123
+00:05:47,280 --> 00:05:53,360
+técnicas de licitação já estudadas dessa
+
+124
+00:05:50,479 --> 00:05:54,400
+forma el ela não é adequada para
+
+125
+00:05:53,360 --> 00:05:58,160
+projetos
+
+126
+00:05:54,400 --> 00:06:00,680
+pequenos o o essa técnica ela não se
+
+127
+00:05:58,160 --> 00:06:02,319
+paga ela não se justifica quando os
+
+128
+00:06:00,680 --> 00:06:05,120
+projetos são pequenos é necessário que o
+
+129
+00:06:02,319 --> 00:06:07,759
+projeto seja grande e
+
+130
+00:06:05,120 --> 00:06:10,520
+complexo bom vou falar rapidamente sobre
+
+131
+00:06:07,759 --> 00:06:14,039
+jogos colaborativos Então essa também é
+
+132
+00:06:10,520 --> 00:06:16,160
+uma técnica de grupo ela reúne pessoas
+
+133
+00:06:14,039 --> 00:06:18,960
+com perspectivas diferentes para
+
+134
+00:06:16,160 --> 00:06:22,720
+discutir um determinado tópico
+
+135
+00:06:18,960 --> 00:06:25,759
+ã basicamente O objetivo dessa técnica é
+
+136
+00:06:22,720 --> 00:06:28,360
+compreender melhor o problema através do
+
+137
+00:06:25,759 --> 00:06:31,240
+compartilhamento dos dos conhecimentos
+
+138
+00:06:28,360 --> 00:06:34,120
+das diversas partes interessadas ah por
+
+139
+00:06:31,240 --> 00:06:37,560
+meio das múltiplas visões que partes
+
+140
+00:06:34,120 --> 00:06:37,560
+interessadas diferentes irão
+
+141
+00:06:37,639 --> 00:06:42,479
+fornecer ela estimula os participantes A
+
+142
+00:06:40,599 --> 00:06:45,039
+trabalharem juntos para compreender o
+
+143
+00:06:42,479 --> 00:06:46,440
+problema e para conceber possíveis
+
+144
+00:06:45,039 --> 00:06:50,039
+soluções para
+
+145
+00:06:46,440 --> 00:06:53,479
+ele e como o nome já diz essa técnica é
+
+146
+00:06:50,039 --> 00:06:53,479
+aplicada na forma de um
+
+147
+00:06:54,240 --> 00:07:00,039
+jogo deve haver um facilitador neutro
+
+148
+00:06:57,680 --> 00:07:02,120
+que explica as regras do jogo
+
+149
+00:07:00,039 --> 00:07:06,080
+Mantenha o jogo em movimento e Garanta
+
+150
+00:07:02,120 --> 00:07:09,120
+que todos participem e colaborem entre
+
+151
+00:07:06,080 --> 00:07:11,599
+si bom vou falar um pouco sobre outra
+
+152
+00:07:09,120 --> 00:07:14,039
+técnica que é a observação ou análise
+
+153
+00:07:11,599 --> 00:07:16,479
+social como o nome já diz essa técnica
+
+154
+00:07:14,039 --> 00:07:18,919
+se baseia em observar o ambiente de
+
+155
+00:07:16,479 --> 00:07:21,080
+trabalho observar as partes interessadas
+
+156
+00:07:18,919 --> 00:07:22,840
+trabalhando nos seus setores ou
+
+157
+00:07:21,080 --> 00:07:25,080
+departamentos
+
+158
+00:07:22,840 --> 00:07:27,800
+então ela busca levantar esses
+
+159
+00:07:25,080 --> 00:07:30,520
+requisitos Por meio dessa observação
+
+160
+00:07:27,800 --> 00:07:34,039
+observou pela observação dos usuários
+
+161
+00:07:30,520 --> 00:07:37,039
+trabalhando em seu ambiente normal então
+
+162
+00:07:34,039 --> 00:07:39,360
+ela deve ser aplicada ou pode ser
+
+163
+00:07:37,039 --> 00:07:42,039
+aplicada quando existe um determinado
+
+164
+00:07:39,360 --> 00:07:45,360
+processo que poderá ser alterado
+
+165
+00:07:42,039 --> 00:07:48,039
+melhorado ou automatizado ou mesmo
+
+166
+00:07:45,360 --> 00:07:50,599
+quando existe um software já um pouco
+
+167
+00:07:48,039 --> 00:07:53,159
+antigo que irá ganhar uma nova versão ou
+
+168
+00:07:50,599 --> 00:07:55,800
+será substituído em situações por
+
+169
+00:07:53,159 --> 00:07:57,360
+exemplo que tem um software legado por
+
+170
+00:07:55,800 --> 00:08:00,000
+exemplo um software que já existe há
+
+171
+00:07:57,360 --> 00:08:01,759
+bastante tempo na empresa e que e muitas
+
+172
+00:08:00,000 --> 00:08:04,080
+vezes os desenvolvedores já não
+
+173
+00:08:01,759 --> 00:08:06,479
+trabalham mais na empresa e ele possui
+
+174
+00:08:04,080 --> 00:08:08,360
+pouca ou nenhuma
+
+175
+00:08:06,479 --> 00:08:12,039
+documentação
+
+176
+00:08:08,360 --> 00:08:15,120
+Ah bom então nessa técnica de observação
+
+177
+00:08:12,039 --> 00:08:19,560
+o engenheiro de requisitos ele vai ao
+
+178
+00:08:15,120 --> 00:08:23,680
+local de trabalho no onde onde os
+
+179
+00:08:19,560 --> 00:08:26,800
+funcionários eh desempenham suas funções
+
+180
+00:08:23,680 --> 00:08:29,720
+que é o ambiente em que o software será
+
+181
+00:08:26,800 --> 00:08:31,479
+implantado normalmente essa técnica ela
+
+182
+00:08:29,720 --> 00:08:34,159
+é utilizada em conjunto com outras
+
+183
+00:08:31,479 --> 00:08:36,399
+técnicas como por exemplo entrevistas ou
+
+184
+00:08:34,159 --> 00:08:38,839
+análise de tarefas e serve entre outras
+
+185
+00:08:36,399 --> 00:08:42,240
+coisas para validar os requisitos que
+
+186
+00:08:38,839 --> 00:08:45,480
+foram levantados por essas técnicas essa
+
+187
+00:08:42,240 --> 00:08:48,800
+técnica é particularmente útil quando os
+
+188
+00:08:45,480 --> 00:08:53,760
+usuários Eles não têm facilidade em
+
+189
+00:08:48,800 --> 00:08:56,720
+explicar o que fazem ou por fazem dessa
+
+190
+00:08:53,760 --> 00:08:58,959
+forma então observação pode ser útil
+
+191
+00:08:56,720 --> 00:09:01,320
+para compreender o porquê de certas
+
+192
+00:08:58,959 --> 00:09:04,839
+coisas serem feitas ou até mesmo como
+
+193
+00:09:01,320 --> 00:09:06,720
+são feitas e até mesmo para determinar
+
+194
+00:09:04,839 --> 00:09:10,120
+se o que os
+
+195
+00:09:06,720 --> 00:09:12,640
+eh usuários disseram que faziam é
+
+196
+00:09:10,120 --> 00:09:14,560
+verdadeiro se eles realmente procedem
+
+197
+00:09:12,640 --> 00:09:17,399
+dessa maneira da maneira que eles dizem
+
+198
+00:09:14,560 --> 00:09:17,399
+que fazem
+
+199
+00:09:17,800 --> 00:09:22,399
+ã Então essa técnica se baseia em
+
+200
+00:09:20,600 --> 00:09:25,160
+observar como as pessoas trabalham
+
+201
+00:09:22,399 --> 00:09:26,880
+realmente em um determinado setor em
+
+202
+00:09:25,160 --> 00:09:30,640
+determinado processo
+
+203
+00:09:26,880 --> 00:09:33,160
+eh pode acontecer do ento dos usuários
+
+204
+00:09:30,640 --> 00:09:35,920
+ser diferente do que eles escreveram ou
+
+205
+00:09:33,160 --> 00:09:40,320
+do que ou da forma como eles deveriam se
+
+206
+00:09:35,920 --> 00:09:42,079
+comportar então Eh quando respondendo a
+
+207
+00:09:40,320 --> 00:09:44,519
+outras técnicas de licitação de
+
+208
+00:09:42,079 --> 00:09:46,720
+requisitos algumas partes interessadas
+
+209
+00:09:44,519 --> 00:09:49,360
+elas podem dizer que se comportam de uma
+
+210
+00:09:46,720 --> 00:09:52,360
+de uma determinada maneira que
+
+211
+00:09:49,360 --> 00:09:53,399
+a havia sido estabelecido que está na
+
+212
+00:09:52,360 --> 00:09:57,600
+Norma da
+
+213
+00:09:53,399 --> 00:10:03,200
+empresa às vezes por medo de serem
+
+214
+00:09:57,600 --> 00:10:05,519
+eh julgado ou punidos mas que na prática
+
+215
+00:10:03,200 --> 00:10:09,720
+real elas trabalham de maneira diferente
+
+216
+00:10:05,519 --> 00:10:13,040
+porque algumas regras algumas normas são
+
+217
+00:10:09,720 --> 00:10:15,720
+impraticáveis numa situação eh de
+
+218
+00:10:13,040 --> 00:10:18,800
+ambiente de trabalho real por
+
+219
+00:10:15,720 --> 00:10:21,440
+exemplo então
+
+220
+00:10:18,800 --> 00:10:23,760
+Eh no momento que se aplica a técnica de
+
+221
+00:10:21,440 --> 00:10:26,640
+observação os requisitos que são
+
+222
+00:10:23,760 --> 00:10:29,480
+descobertos por ela costumam ser
+
+223
+00:10:26,640 --> 00:10:32,200
+autênticos porque eles foram observados
+
+224
+00:10:29,480 --> 00:10:34,640
+pelo engenheiro no local de trabalho no
+
+225
+00:10:32,200 --> 00:10:37,680
+ambiente real de trabalho então se tem
+
+226
+00:10:34,640 --> 00:10:39,639
+certeza é assim que eles procedem e essa
+
+227
+00:10:37,680 --> 00:10:42,320
+técnica Como já falei antes ela é útil
+
+228
+00:10:39,639 --> 00:10:44,560
+para validar e verificar os requisitos
+
+229
+00:10:42,320 --> 00:10:47,720
+que haviam sido obtidos por meio de
+
+230
+00:10:44,560 --> 00:10:51,639
+outras técnicas como entrevistas
+
+231
+00:10:47,720 --> 00:10:51,639
+questionários pesquisas e
+
+232
+00:10:51,800 --> 00:10:57,920
+outras bom com relação ao local de
+
+233
+00:10:54,959 --> 00:11:02,920
+observação ele pode ser por demonstração
+
+234
+00:10:57,920 --> 00:11:06,240
+ou por textual por demonstração então
+
+235
+00:11:02,920 --> 00:11:08,760
+ah alguns funcionários fazem uma
+
+236
+00:11:06,240 --> 00:11:10,959
+demonstração de como eles trabalham eh
+
+237
+00:11:08,760 --> 00:11:14,800
+em um momento
+
+238
+00:11:10,959 --> 00:11:18,920
+eh diferente do normal do do seu horário
+
+239
+00:11:14,800 --> 00:11:21,360
+de trabalho ã de uma forma mais eh de
+
+240
+00:11:18,920 --> 00:11:24,120
+uma demonstração mais uma uma oferecendo
+
+241
+00:11:21,360 --> 00:11:26,320
+uma demonstração mais reservada que não
+
+242
+00:11:24,120 --> 00:11:29,600
+necessariamente será realmente a forma
+
+243
+00:11:26,320 --> 00:11:32,160
+real que eles trabalham e existe a a
+
+244
+00:11:29,600 --> 00:11:34,399
+observação contextual em que O
+
+245
+00:11:32,160 --> 00:11:37,440
+Observador realmente vai ao local de
+
+246
+00:11:34,399 --> 00:11:39,880
+trabalho em que ocorrem as atividades e
+
+247
+00:11:37,440 --> 00:11:43,279
+ver realmente como Essas atividades são
+
+248
+00:11:39,880 --> 00:11:44,920
+realizadas Então essa é a forma mais
+
+249
+00:11:43,279 --> 00:11:47,560
+eh
+
+250
+00:11:44,920 --> 00:11:49,920
+fidedigna dessa
+
+251
+00:11:47,560 --> 00:11:52,200
+técnica bom vou falar um pouquinho sobre
+
+252
+00:11:49,920 --> 00:11:54,079
+os tipos de observador basicamente O
+
+253
+00:11:52,200 --> 00:11:56,360
+Observador ele pode ser invisível
+
+254
+00:11:54,079 --> 00:11:58,360
+visível participativo e agir como
+
+255
+00:11:56,360 --> 00:12:00,839
+aprendiz temporário vamos falar um
+
+256
+00:11:58,360 --> 00:12:04,959
+pouquinho sobre cada um
+
+257
+00:12:00,839 --> 00:12:09,959
+deles então O Observador invisível ou
+
+258
+00:12:04,959 --> 00:12:12,240
+sombra ele acompanha observa o trabalho
+
+259
+00:12:09,959 --> 00:12:14,160
+das partes interessadas mas não
+
+260
+00:12:12,240 --> 00:12:17,480
+interfere nesse trabalho e nem faz
+
+261
+00:12:14,160 --> 00:12:19,880
+perguntas apenas observa então O
+
+262
+00:12:17,480 --> 00:12:24,079
+Observador ele pode medir registrar o
+
+263
+00:12:19,880 --> 00:12:27,040
+que bem entender mas ele não interfere
+
+264
+00:12:24,079 --> 00:12:28,160
+Não atrapalha não faz perguntas para as
+
+265
+00:12:27,040 --> 00:12:31,320
+partes
+
+266
+00:12:28,160 --> 00:12:33,240
+interessadas depois que a observação for
+
+267
+00:12:31,320 --> 00:12:36,240
+finalizada Então ele pode fazer
+
+268
+00:12:33,240 --> 00:12:36,240
+perguntas à partes
+
+269
+00:12:36,320 --> 00:12:42,519
+interessadas e existe O Observador
+
+270
+00:12:38,880 --> 00:12:44,800
+visível que ele acompanha as partes
+
+271
+00:12:42,519 --> 00:12:49,600
+interessadas e pode inclusive dialogar
+
+272
+00:12:44,800 --> 00:12:51,680
+com elas fazer perguntas tirar dúvidas e
+
+273
+00:12:49,600 --> 00:12:54,560
+mesmo que isso venha a interferir na
+
+274
+00:12:51,680 --> 00:12:54,560
+atividade das partes
+
+275
+00:12:54,760 --> 00:13:00,079
+interessadas e nós temos O Observador
+
+276
+00:12:57,360 --> 00:13:02,079
+participativo que além de acompanhar as
+
+277
+00:13:00,079 --> 00:13:05,839
+partes interessadas ele pode participar
+
+278
+00:13:02,079 --> 00:13:08,279
+da atividade auxiliar a na atividade e
+
+279
+00:13:05,839 --> 00:13:09,519
+assim obter uma certa experiência
+
+280
+00:13:08,279 --> 00:13:12,720
+prática
+
+281
+00:13:09,519 --> 00:13:15,720
+eh no caso esse tipo de observador deve
+
+282
+00:13:12,720 --> 00:13:18,440
+ser aplicado para atividades não
+
+283
+00:13:15,720 --> 00:13:20,920
+especializadas que não afetem
+
+284
+00:13:18,440 --> 00:13:23,160
+negativamente o negócio da empresa pode
+
+285
+00:13:20,920 --> 00:13:25,360
+ser perigoso Um observador participativo
+
+286
+00:13:23,160 --> 00:13:29,680
+cometer erros já que ele não tem
+
+287
+00:13:25,360 --> 00:13:32,160
+experiência sobre a atividade
+
+288
+00:13:29,680 --> 00:13:35,680
+e nós temos o aprendiz temporário que
+
+289
+00:13:32,160 --> 00:13:38,519
+ele realmente trabalha nas atividades
+
+290
+00:13:35,680 --> 00:13:42,519
+que ele tá tentando levantar requisitos
+
+291
+00:13:38,519 --> 00:13:45,079
+então ele é um observador visível ou
+
+292
+00:13:42,519 --> 00:13:48,399
+participativo mas que realmente se
+
+293
+00:13:45,079 --> 00:13:50,519
+envolve nas atividades então a parte
+
+294
+00:13:48,399 --> 00:13:52,639
+interessada ela não só responde a
+
+295
+00:13:50,519 --> 00:13:55,600
+perguntas como ensina O Observador a
+
+296
+00:13:52,639 --> 00:13:57,480
+realizar determinadas atividades então
+
+297
+00:13:55,600 --> 00:14:02,440
+há um compartilhamento de conhecimento
+
+298
+00:13:57,480 --> 00:14:02,440
+maior de uma forma mais mais simples e
+
+299
+00:14:02,560 --> 00:14:07,639
+natural bom fala um pouquinho sobre o
+
+300
+00:14:05,440 --> 00:14:10,000
+processo de observação então O
+
+301
+00:14:07,639 --> 00:14:12,240
+Observador ele precisa ser aceito pelas
+
+302
+00:14:10,000 --> 00:14:14,440
+partes interessadas sobre estudo elas
+
+303
+00:14:12,240 --> 00:14:17,079
+devem aceitar que eles que ele as
+
+304
+00:14:14,440 --> 00:14:19,880
+Observe porque senão elas podem ter um
+
+305
+00:14:17,079 --> 00:14:21,560
+comportamento que não Gere requisitos
+
+306
+00:14:19,880 --> 00:14:25,160
+efetivos pode ser um pode ter um
+
+307
+00:14:21,560 --> 00:14:29,519
+comportamento fácil só para eh aparentar
+
+308
+00:14:25,160 --> 00:14:31,399
+estar fazendo Como manda o protocolo ã
+
+309
+00:14:29,519 --> 00:14:35,279
+e as pessoas que no momento que
+
+310
+00:14:31,399 --> 00:14:36,959
+aceitarem que ser observadas elas devem
+
+311
+00:14:35,279 --> 00:14:39,880
+realizar suas atividades de maneira
+
+312
+00:14:36,959 --> 00:14:42,800
+normal sem como se O Observador não
+
+313
+00:14:39,880 --> 00:14:42,800
+estivesse
+
+314
+00:14:43,120 --> 00:14:48,399
+presente deve-se considerar como as
+
+315
+00:14:46,079 --> 00:14:50,680
+perguntas serão Preparadas como serão
+
+316
+00:14:48,399 --> 00:14:53,120
+feitos os questionários ou entrevistas e
+
+317
+00:14:50,680 --> 00:14:54,279
+como elas deverão ser apresentadas ao
+
+318
+00:14:53,120 --> 00:14:56,680
+usuário
+
+319
+00:14:54,279 --> 00:14:59,040
+observado alguns usuários podem não
+
+320
+00:14:56,680 --> 00:15:01,560
+gostar de ser observados nem de serem
+
+321
+00:14:59,040 --> 00:15:01,560
+questionados
+
+322
+00:15:01,839 --> 00:15:08,079
+ah pode--se eventualmente incluir
+
+323
+00:15:04,800 --> 00:15:10,040
+lembretes para usuário que por exemplo
+
+324
+00:15:08,079 --> 00:15:13,199
+que eles pensem em voz alta enquanto
+
+325
+00:15:10,040 --> 00:15:15,880
+realizam uma determinada atividade nesse
+
+326
+00:15:13,199 --> 00:15:17,720
+caso a observação el ela já se torna uma
+
+327
+00:15:15,880 --> 00:15:19,360
+análise de protocolo como a gente vai
+
+328
+00:15:17,720 --> 00:15:22,560
+estudar daqui a
+
+329
+00:15:19,360 --> 00:15:25,880
+pouquinho e deve-se garantir que o
+
+330
+00:15:22,560 --> 00:15:28,959
+usuário observado eh deve ser garantir
+
+331
+00:15:25,880 --> 00:15:30,360
+aliás ao usuário observado que a forma
+
+332
+00:15:28,959 --> 00:15:33,160
+Como ele trabalha não está sendo
+
+333
+00:15:30,360 --> 00:15:36,600
+questionado ele não está sendo julgado
+
+334
+00:15:33,160 --> 00:15:38,440
+também deve-se eh negociar de que
+
+335
+00:15:36,600 --> 00:15:41,079
+maneira
+
+336
+00:15:38,440 --> 00:15:44,759
+a o trabalho do
+
+337
+00:15:41,079 --> 00:15:47,279
+usuário será registrado alguns usuários
+
+338
+00:15:44,759 --> 00:15:50,079
+podem não aceitar serem filmados ou
+
+339
+00:15:47,279 --> 00:15:52,920
+terem sua voz gravada por exemplo então
+
+340
+00:15:50,079 --> 00:15:56,240
+é preciso eh que haja concordância do
+
+341
+00:15:52,920 --> 00:15:59,040
+usuário para esse tipo de registro
+
+342
+00:15:56,240 --> 00:16:01,560
+ã e agora vou falar brevemente sobre a
+
+343
+00:15:59,040 --> 00:16:05,399
+análise de protocolo que é também uma
+
+344
+00:16:01,560 --> 00:16:07,160
+técnica de observação mas na qual a as
+
+345
+00:16:05,399 --> 00:16:09,519
+partes interessadas que estão sendo
+
+346
+00:16:07,160 --> 00:16:13,480
+observadas quando Estão realizando uma
+
+347
+00:16:09,519 --> 00:16:17,399
+determinada tarefa falam alto e explicam
+
+348
+00:16:13,480 --> 00:16:21,639
+Porque estão Estão realizando as ações
+
+349
+00:16:17,399 --> 00:16:21,639
+eh que realizam durante uma
+
+350
+00:16:21,959 --> 00:16:27,800
+atividade Então esse tipo de técnica ela
+
+351
+00:16:26,120 --> 00:16:30,199
+facilita a identificação dos problemas
+
+352
+00:16:27,800 --> 00:16:32,600
+de interação no sistemas que já existem
+
+353
+00:16:30,199 --> 00:16:34,600
+na empresa e fornece uma compreensão
+
+354
+00:16:32,600 --> 00:16:37,560
+melhor do contexto e do fluxo de
+
+355
+00:16:34,600 --> 00:16:40,120
+trabalho então além de serem observados
+
+356
+00:16:37,560 --> 00:16:44,240
+os as partes interessadas explicam o
+
+357
+00:16:40,120 --> 00:16:47,240
+porquê que elas executam determinadas
+
+358
+00:16:44,240 --> 00:16:49,600
+ações e nós terminamos mais essa aula
+
+359
+00:16:47,240 --> 00:16:53,199
+sobre técnicas de licitação de
+
+360
+00:16:49,600 --> 00:16:56,440
+requisitos eu espero que essa aula tenha
+
+361
+00:16:53,199 --> 00:17:00,000
+sido considerada adequada que ela tenha
+
+362
+00:16:56,440 --> 00:17:02,199
+sido útil ah eu peço para quem ainda não
+
+363
+00:17:00,000 --> 00:17:04,400
+está inscrito que se inscreva no canal e
+
+364
+00:17:02,199 --> 00:17:06,120
+se vocês conhecem alguém que se
+
+365
+00:17:04,400 --> 00:17:10,000
+interessa por esse conteúdo peço que
+
+366
+00:17:06,120 --> 00:17:11,720
+compartilhe com essas pessoas agradeço a
+
+367
+00:17:10,000 --> 00:17:15,120
+atenção de todos nós nos vemos nas
+
+368
+00:17:11,720 --> 00:17:15,120
+próximas aulas
+

@@ -1,0 +1,1356 @@
+1
+00:00:05,839 --> 00:00:10,040
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,879 --> 00:00:11,960
+de software com ênfase ml Eu sou
+
+3
+00:00:10,040 --> 00:00:13,599
+professor J Denis GES e eu já atuo na
+
+4
+00:00:11,960 --> 00:00:15,599
+área de modelagem de software há vários
+
+5
+00:00:13,599 --> 00:00:17,640
+anos eu tenho quatro livros publicados
+
+6
+00:00:15,599 --> 00:00:19,640
+sobre o assunto e eu já ministrei
+
+7
+00:00:17,640 --> 00:00:21,400
+diversas palestras e cursos técnicos
+
+8
+00:00:19,640 --> 00:00:23,960
+sobre modelagem de software utilizando a
+
+9
+00:00:21,400 --> 00:00:25,880
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:23,960 --> 00:00:27,920
+iniciar a tratar sobre o diagrama de
+
+11
+00:00:25,880 --> 00:00:30,679
+atividades que é um dos diagramas de
+
+12
+00:00:27,920 --> 00:00:33,360
+mais baixo nível da uml me permite
+
+13
+00:00:30,679 --> 00:00:36,320
+representar modelos de fluxo de controle
+
+14
+00:00:33,360 --> 00:00:38,520
+e de dados e também modelos que
+
+15
+00:00:36,320 --> 00:00:41,160
+representam partes de sistemas de
+
+16
+00:00:38,520 --> 00:00:44,239
+informação e também modelos de negócio
+
+17
+00:00:41,160 --> 00:00:48,199
+como nós vamos ver ao longo deste vídeo
+
+18
+00:00:44,239 --> 00:00:48,199
+Então vamos dar início ao nosso
+
+19
+00:00:48,559 --> 00:00:53,199
+conteúdo então eu gosto sempre de fazer
+
+20
+00:00:50,879 --> 00:00:56,039
+uma pequena propaganda o meu primeiro
+
+21
+00:00:53,199 --> 00:00:59,320
+livro foi umr uma abordagem prática que
+
+22
+00:00:56,039 --> 00:01:02,879
+na época tratava da umr 1.5 mas já
+
+23
+00:00:59,320 --> 00:01:05,320
+abordava a ml2 depois eu lancei o livro
+
+24
+00:01:02,879 --> 00:01:08,600
+O ml2 Guia de consulta rápida que era
+
+25
+00:01:05,320 --> 00:01:11,360
+exclusivo sobre a ml2 depois eu lancei o
+
+26
+00:01:08,600 --> 00:01:12,720
+MR2 guia prático e finalmente eu lancei
+
+27
+00:01:11,360 --> 00:01:14,799
+o meu livro mais completo mais
+
+28
+00:01:12,720 --> 00:01:16,360
+atualizado que é o MR2 uma abordagem
+
+29
+00:01:14,799 --> 00:01:20,280
+prática que se encontra na terceira
+
+30
+00:01:16,360 --> 00:01:22,119
+Edição Mas vamos dar início ao conteúdo
+
+31
+00:01:20,280 --> 00:01:24,320
+então o diagrama de atividades como eu
+
+32
+00:01:22,119 --> 00:01:28,119
+já falei é o diagrama de mais baixo
+
+33
+00:01:24,320 --> 00:01:31,079
+nível da umr e de diagramas de atividade
+
+34
+00:01:28,119 --> 00:01:33,720
+eh essencialmente contém modelos de
+
+35
+00:01:31,079 --> 00:01:36,119
+fluxo de controle e de dados mas eles
+
+36
+00:01:33,720 --> 00:01:39,079
+suportam outros fluxos também Em algumas
+
+37
+00:01:36,119 --> 00:01:41,759
+situações como fluxos de objeto e fluxo
+
+38
+00:01:39,079 --> 00:01:43,600
+de de exceção que serão estudados ao
+
+39
+00:01:41,759 --> 00:01:47,320
+longo dess dessas
+
+40
+00:01:43,600 --> 00:01:49,719
+aulas Então esse diagrama ele apresenta
+
+41
+00:01:47,320 --> 00:01:52,759
+muitas semelhantes muitas semelhanças
+
+42
+00:01:49,719 --> 00:01:54,640
+com os antigos eh fluxogramas que eram
+
+43
+00:01:52,759 --> 00:01:57,439
+utilizados para desenvolver a lógica de
+
+44
+00:01:54,640 --> 00:01:57,439
+programação
+
+45
+00:01:57,680 --> 00:02:03,479
+ã Então como eu falei anteriormente o
+
+46
+00:02:01,000 --> 00:02:06,759
+diagrama de atividades ele é utilizado
+
+47
+00:02:03,479 --> 00:02:08,679
+para modelar atividades o nome já diz
+
+48
+00:02:06,759 --> 00:02:11,360
+Essas atividades podem descrever
+
+49
+00:02:08,679 --> 00:02:13,680
+computação procedural modelagem de
+
+50
+00:02:11,360 --> 00:02:15,360
+sistemas de informação e modelagem
+
+51
+00:02:13,680 --> 00:02:17,959
+organizacional para engenharia de
+
+52
+00:02:15,360 --> 00:02:20,800
+processo de negócio e fluxo de trabalho
+
+53
+00:02:17,959 --> 00:02:24,599
+vamos explicar cada um
+
+54
+00:02:20,800 --> 00:02:26,959
+deles então computação procedural é o
+
+55
+00:02:24,599 --> 00:02:29,360
+tipo de modelo representado pelo
+
+56
+00:02:26,959 --> 00:02:30,360
+diagrama de atividades de mais baixo
+
+57
+00:02:29,360 --> 00:02:33,640
+nível
+
+58
+00:02:30,360 --> 00:02:37,920
+basicamente ele contém os
+
+59
+00:02:33,640 --> 00:02:41,440
+passos necessários para que uma operação
+
+60
+00:02:37,920 --> 00:02:44,720
+ou seja um método ou um algoritmo possa
+
+61
+00:02:41,440 --> 00:02:48,080
+ser concluído então Nessa situação
+
+62
+00:02:44,720 --> 00:02:51,319
+a um diagrama de atividades ele
+
+63
+00:02:48,080 --> 00:02:53,400
+representa uma sequência de condições
+
+64
+00:02:51,319 --> 00:02:57,360
+que permitem coordenar os comportamentos
+
+65
+00:02:53,400 --> 00:03:00,959
+de nível mais baixo da
+
+66
+00:02:57,360 --> 00:03:03,760
+uml mais detal com ní nível técnico mais
+
+67
+00:03:00,959 --> 00:03:07,640
+detalhado um nível bem passo a passo
+
+68
+00:03:03,760 --> 00:03:10,360
+como concluir uma operação ou um
+
+69
+00:03:07,640 --> 00:03:11,239
+algoritmo já na modelagem de sistemas de
+
+70
+00:03:10,360 --> 00:03:14,599
+informação
+
+71
+00:03:11,239 --> 00:03:16,680
+eh o nome já diz ele o diagrama de
+
+72
+00:03:14,599 --> 00:03:19,599
+atividades representa processos a nível
+
+73
+00:03:16,680 --> 00:03:23,239
+de sistema então o diagrama de atividade
+
+74
+00:03:19,599 --> 00:03:24,519
+ele pode demonstrar a a lógica de um
+
+75
+00:03:23,239 --> 00:03:27,760
+caso de uso
+
+76
+00:03:24,519 --> 00:03:31,879
+Ah ele pode detalhar melhor as etapas de
+
+77
+00:03:27,760 --> 00:03:34,760
+um caso de uso isso é é útil para ajudar
+
+78
+00:03:31,879 --> 00:03:38,280
+a compreender a complexidade real desse
+
+79
+00:03:34,760 --> 00:03:42,720
+caso de uso ou para validar a definição
+
+80
+00:03:38,280 --> 00:03:45,519
+eh estabelecida durante o A modelagem de
+
+81
+00:03:42,720 --> 00:03:45,519
+casos de uso anterior
+
+82
+00:03:46,080 --> 00:03:53,400
+Ah e também no caso da modelagem
+
+83
+00:03:50,280 --> 00:03:56,239
+organizacional que representa processo
+
+84
+00:03:53,400 --> 00:03:59,200
+de negócio e fluxo de trabalho já é o
+
+85
+00:03:56,239 --> 00:04:01,400
+diagram de atividade já representam eh
+
+86
+00:03:59,200 --> 00:04:04,239
+processo um nível um pouco mais alto
+
+87
+00:04:01,400 --> 00:04:08,159
+eles definem as etapas necessárias para
+
+88
+00:04:04,239 --> 00:04:08,159
+que um processo seja executado
+
+89
+00:04:08,239 --> 00:04:13,560
+e nesse caso o diagrama de atividades
+
+90
+00:04:11,000 --> 00:04:16,680
+ele como eu falei eh representa um
+
+91
+00:04:13,560 --> 00:04:20,519
+processo de um nível mais alto e com
+
+92
+00:04:16,680 --> 00:04:23,840
+detalhamento não Tão Profundo
+
+93
+00:04:20,519 --> 00:04:25,880
+ã um diagrama de atividades que
+
+94
+00:04:23,840 --> 00:04:29,720
+representa um fluxo de trabalho pode
+
+95
+00:04:25,880 --> 00:04:32,520
+representar o conjunto de setores porque
+
+96
+00:04:29,720 --> 00:04:36,080
+passa uma informação durante um
+
+97
+00:04:32,520 --> 00:04:39,560
+determinado processo por exemplo
+
+98
+00:04:36,080 --> 00:04:41,800
+ah na verdade A modelagem de
+
+99
+00:04:39,560 --> 00:04:45,080
+negócio em alguns processos de
+
+100
+00:04:41,800 --> 00:04:49,160
+desenvolvimento como no caso do Rational
+
+101
+00:04:45,080 --> 00:04:51,360
+unified process ou processo Unificado o
+
+102
+00:04:49,160 --> 00:04:55,360
+diagrama de atividades ele pode utilizar
+
+103
+00:04:51,360 --> 00:04:58,039
+pode ser aplicado antes mesmo de se
+
+104
+00:04:55,360 --> 00:05:02,039
+identificar os casos de uso ele serve
+
+105
+00:04:58,039 --> 00:05:04,039
+justamente para ajudar a identificar
+
+106
+00:05:02,039 --> 00:05:07,160
+Quais são os casos de uso necessários a
+
+107
+00:05:04,039 --> 00:05:09,120
+um determinado sistema Então existe uma
+
+108
+00:05:07,160 --> 00:05:11,160
+disciplina exclusiva para isso no
+
+109
+00:05:09,120 --> 00:05:14,560
+processo Unificado que é justamente A
+
+110
+00:05:11,160 --> 00:05:16,479
+modelagem de negócios e durante a
+
+111
+00:05:14,560 --> 00:05:19,319
+modelagem de negócios os diagramas de
+
+112
+00:05:16,479 --> 00:05:21,240
+atividade eles são utilizados para
+
+113
+00:05:19,319 --> 00:05:24,120
+representar os Flux os fluxos de
+
+114
+00:05:21,240 --> 00:05:27,800
+trabalho dos setores
+
+115
+00:05:24,120 --> 00:05:30,880
+H ou por onde o software será
+
+116
+00:05:27,800 --> 00:05:33,400
+eh executado por onde a
+
+117
+00:05:30,880 --> 00:05:36,440
+informação de um determinado
+
+118
+00:05:33,400 --> 00:05:39,840
+processo irá passar e ser transformada
+
+119
+00:05:36,440 --> 00:05:42,639
+ah e também para representar os fluxos
+
+120
+00:05:39,840 --> 00:05:44,680
+de trabalho gerais do próprio
+
+121
+00:05:42,639 --> 00:05:47,639
+sistema então como eu falei
+
+122
+00:05:44,680 --> 00:05:51,280
+anteriormente os modelos de negócio eles
+
+123
+00:05:47,639 --> 00:05:53,680
+podem ajudar a identificar muitos dos
+
+124
+00:05:51,280 --> 00:05:56,479
+casos de uso que são necessários ao
+
+125
+00:05:53,680 --> 00:05:58,400
+software que está para ser
+
+126
+00:05:56,479 --> 00:06:02,039
+desenvolvido bom eu vou falar um
+
+127
+00:05:58,400 --> 00:06:04,800
+pouquinho sobre idade
+
+128
+00:06:02,039 --> 00:06:07,440
+normalmente mas não Obrigatoriamente um
+
+129
+00:06:04,800 --> 00:06:10,120
+diagrama de atividade contém uma única
+
+130
+00:06:07,440 --> 00:06:12,000
+atividade porém ele pode conter mais de
+
+131
+00:06:10,120 --> 00:06:16,319
+uma
+
+132
+00:06:12,000 --> 00:06:19,599
+ã Se isso for considerado necessário
+
+133
+00:06:16,319 --> 00:06:22,880
+Ah uma atividade ela vai conter um
+
+134
+00:06:19,599 --> 00:06:25,120
+conjunto de ações que são os passos que
+
+135
+00:06:22,880 --> 00:06:28,160
+são executados durante aela
+
+136
+00:06:25,120 --> 00:06:32,160
+atividade mas essas ações nem sempre vão
+
+137
+00:06:28,160 --> 00:06:35,319
+estar explícitas em alguns casos eh a
+
+138
+00:06:32,160 --> 00:06:38,360
+atividade ela é apenas referenciada e as
+
+139
+00:06:35,319 --> 00:06:41,360
+suas e suas ações elas estão suprimidas
+
+140
+00:06:38,360 --> 00:06:44,560
+no caso eh em situações que o diagrama
+
+141
+00:06:41,360 --> 00:06:44,560
+está muito grande por exemplo
+
+142
+00:06:45,000 --> 00:06:50,680
+ã então uma atividade ela especifica a
+
+143
+00:06:48,960 --> 00:06:52,000
+coordenação de execuções de
+
+144
+00:06:50,680 --> 00:06:54,919
+comportamentos
+
+145
+00:06:52,000 --> 00:06:58,280
+subordinados por meio de um modelo de
+
+146
+00:06:54,919 --> 00:07:00,840
+fluxo de controle de dados então Eh
+
+147
+00:06:58,280 --> 00:07:04,199
+esses comportamentos eles podem ser
+
+148
+00:07:00,840 --> 00:07:07,639
+iniciados devido a outros comportamentos
+
+149
+00:07:04,199 --> 00:07:10,840
+do modelo terminarem a sua execução e
+
+150
+00:07:07,639 --> 00:07:13,199
+por objetos e ou dados se tornarem
+
+151
+00:07:10,840 --> 00:07:16,960
+disponíveis e pela ocorrência de eventos
+
+152
+00:07:13,199 --> 00:07:16,960
+externos entre outras
+
+153
+00:07:17,240 --> 00:07:21,960
+possibilidades uma atividade na uml é
+
+154
+00:07:20,280 --> 00:07:23,960
+representada por um retângulo com as
+
+155
+00:07:21,960 --> 00:07:26,599
+bordas redondas como nós podemos ver
+
+156
+00:07:23,960 --> 00:07:29,919
+nesse exemplo
+
+157
+00:07:26,599 --> 00:07:32,520
+Ah uma atividade ela pode eventualmente
+
+158
+00:07:29,919 --> 00:07:34,560
+possuir pré e pós condições eu
+
+159
+00:07:32,520 --> 00:07:36,360
+pessoalmente não utilizo muito isso mas
+
+160
+00:07:34,560 --> 00:07:38,240
+existe essa possibilidade então Aqui nós
+
+161
+00:07:36,360 --> 00:07:40,479
+temos o exemplo aqui nós temos a
+
+162
+00:07:38,240 --> 00:07:42,440
+atividade Abrir conta comum que tem como
+
+163
+00:07:40,479 --> 00:07:44,440
+pré-condição que para abrir uma conta
+
+164
+00:07:42,440 --> 00:07:46,120
+corrente é preciso ser maior de idade e
+
+165
+00:07:44,440 --> 00:07:48,400
+uma pós-condição que é necessário
+
+166
+00:07:46,120 --> 00:07:50,759
+realizar o depósito inicial na verdade
+
+167
+00:07:48,400 --> 00:07:53,520
+essas pré e pós condições são idênticas
+
+168
+00:07:50,759 --> 00:07:55,759
+às representadas na documentação do caso
+
+169
+00:07:53,520 --> 00:07:57,440
+de uso do processo de abertura de conta
+
+170
+00:07:55,759 --> 00:08:00,000
+comum definido nos vídeos sobre o
+
+171
+00:07:57,440 --> 00:08:03,400
+diagrama de caso de uso mas Aqui também
+
+172
+00:08:00,000 --> 00:08:05,720
+está contido nessa atividade
+
+173
+00:08:03,400 --> 00:08:08,360
+Ah eu vou falar um pouquinho sobre nós
+
+174
+00:08:05,720 --> 00:08:11,080
+de ação os nós de ação são os elementos
+
+175
+00:08:08,360 --> 00:08:13,800
+básicos de uma atividade basicamente um
+
+176
+00:08:11,080 --> 00:08:17,000
+nó de ação representa um passo que deve
+
+177
+00:08:13,800 --> 00:08:20,360
+ser executado durante uma atividade
+
+178
+00:08:17,000 --> 00:08:22,599
+ã e o nó de ação ele é atômico Isso
+
+179
+00:08:20,360 --> 00:08:25,120
+significa que ele não pode ser
+
+180
+00:08:22,599 --> 00:08:27,400
+dividido o nó de ação ele possui um
+
+181
+00:08:25,120 --> 00:08:29,800
+símbolo semelhante à atividade ou seja
+
+182
+00:08:27,400 --> 00:08:33,519
+um retângulo com as bordas arredondadas
+
+183
+00:08:29,800 --> 00:08:37,800
+só que ele é bem menor que a atividade
+
+184
+00:08:33,519 --> 00:08:41,399
+ã as atividades elas podem conter ações
+
+185
+00:08:37,800 --> 00:08:44,600
+de diversos tipos a mais comum é o passo
+
+186
+00:08:41,399 --> 00:08:48,160
+básico ã quando se está modelando um
+
+187
+00:08:44,600 --> 00:08:49,519
+algoritmo ou um método mas eventualmente
+
+188
+00:08:48,160 --> 00:08:51,000
+elas podem ser utilizadas para
+
+189
+00:08:49,519 --> 00:08:54,000
+representar ocorrências de funções
+
+190
+00:08:51,000 --> 00:08:56,320
+primitivas como a execução de uma função
+
+191
+00:08:54,000 --> 00:09:00,240
+aritmética elas podem ser utilizadas
+
+192
+00:08:56,320 --> 00:09:02,880
+também para invocar o comportamento ã de
+
+193
+00:09:00,240 --> 00:09:06,160
+outras atividades
+
+194
+00:09:02,880 --> 00:09:10,160
+ah eventualmente um um nó de ação pode
+
+195
+00:09:06,160 --> 00:09:12,000
+invocar um método por exemplo Ah um nó
+
+196
+00:09:10,160 --> 00:09:15,640
+de ação ele pode representar uma ação de
+
+197
+00:09:12,000 --> 00:09:18,240
+comunicação como envio ou recebimento de
+
+198
+00:09:15,640 --> 00:09:22,519
+sinais e podem também representar a
+
+199
+00:09:18,240 --> 00:09:24,320
+manipulação de objetos como a leitura a
+
+200
+00:09:22,519 --> 00:09:26,800
+gravação de atributos a instanciação de
+
+201
+00:09:24,320 --> 00:09:28,480
+um novo objeto a destruição de um objeto
+
+202
+00:09:26,800 --> 00:09:30,399
+isso é feito por meio de fluxos de
+
+203
+00:09:28,480 --> 00:09:32,000
+objetos que será ensinado em outros
+
+204
+00:09:30,399 --> 00:09:34,200
+vídeos
+
+205
+00:09:32,000 --> 00:09:36,120
+Ah eu vou falar um pouquinho sobre o
+
+206
+00:09:34,200 --> 00:09:39,200
+fluxo de controle essencialmente um
+
+207
+00:09:36,120 --> 00:09:42,519
+fluxo de controle ele é um conector que
+
+208
+00:09:39,200 --> 00:09:44,360
+vai ligar dois nós de ação esse conector
+
+209
+00:09:42,519 --> 00:09:47,480
+ele envia sinais de controle que são
+
+210
+00:09:44,360 --> 00:09:49,399
+chamados de tokens de um nó para o outro
+
+211
+00:09:47,480 --> 00:09:52,360
+então Aqui nós temos um conector que
+
+212
+00:09:49,399 --> 00:09:55,120
+liga as ações receber número da conta e
+
+213
+00:09:52,360 --> 00:09:57,480
+consultar conta então aqui o fluxo de
+
+214
+00:09:55,120 --> 00:10:00,839
+controle ele é representado por uma seta
+
+215
+00:09:57,480 --> 00:10:03,920
+que aponta do nó anterior e atinge o
+
+216
+00:10:00,839 --> 00:10:03,920
+novo nó
+
+217
+00:10:04,040 --> 00:10:11,279
+Ah então um sinal no diagrama de de
+
+218
+00:10:08,560 --> 00:10:14,959
+atividades também conhecido como token
+
+219
+00:10:11,279 --> 00:10:17,800
+ele é ele pode conter valores de
+
+220
+00:10:14,959 --> 00:10:21,920
+controle valores de objetos e valores de
+
+221
+00:10:17,800 --> 00:10:25,279
+dados esses dois últimos valores eles só
+
+222
+00:10:21,920 --> 00:10:27,680
+são transmitidos quando se utiliza fluxo
+
+223
+00:10:25,279 --> 00:10:30,320
+de objetos como eu falei isso vai ser
+
+224
+00:10:27,680 --> 00:10:33,120
+vai ser ensinado nas próximas aulas
+
+225
+00:10:30,320 --> 00:10:35,720
+Ah e um fluxo de controle ele pode
+
+226
+00:10:33,120 --> 00:10:38,959
+conter também uma descrição que facilita
+
+227
+00:10:35,720 --> 00:10:41,200
+a compreensão daquele daquele fluxo Isso
+
+228
+00:10:38,959 --> 00:10:43,720
+é opcional Eu não costumo utilizar com
+
+229
+00:10:41,200 --> 00:10:45,360
+muita frequência uma condição de guarda
+
+230
+00:10:43,720 --> 00:10:49,079
+que estabelece como o nome já diz a
+
+231
+00:10:45,360 --> 00:10:51,440
+condição para que algo ocorra isso é
+
+232
+00:10:49,079 --> 00:10:54,079
+mais utilizado quando se utilizam nós de
+
+233
+00:10:51,440 --> 00:10:55,959
+decisão uma condição de guarda Como já
+
+234
+00:10:54,079 --> 00:10:58,440
+foi visto anteriormente é um texto entre
+
+235
+00:10:55,959 --> 00:11:00,639
+colchetes que estabelece uma condição e
+
+236
+00:10:58,440 --> 00:11:02,680
+uma ou mais mais restrições como por
+
+237
+00:11:00,639 --> 00:11:05,000
+exemplo a quantidade máxima de sinais
+
+238
+00:11:02,680 --> 00:11:09,320
+que pode ser transmitido veremos esse
+
+239
+00:11:05,000 --> 00:11:09,320
+tipo de exemplo em outros vídeos
+
+240
+00:11:09,880 --> 00:11:15,800
+Ah um outro tipo de componente do
+
+241
+00:11:13,000 --> 00:11:19,240
+diagrama de atividades é o nó Inicial o
+
+242
+00:11:15,800 --> 00:11:21,560
+nó Inicial ele pertence ao grupo de nós
+
+243
+00:11:19,240 --> 00:11:24,600
+de controle que servem para controlar o
+
+244
+00:11:21,560 --> 00:11:27,519
+fluxo da atividade e ele basicamente ele
+
+245
+00:11:24,600 --> 00:11:29,440
+determina o início do fluxo então ele
+
+246
+00:11:27,519 --> 00:11:32,800
+determina que a partir daquele momento a
+
+247
+00:11:29,440 --> 00:11:34,839
+atividade eh começou a ser executada
+
+248
+00:11:32,800 --> 00:11:37,040
+então o nó Inicial era representado por
+
+249
+00:11:34,839 --> 00:11:39,639
+um círculo preenchido então Aqui nós
+
+250
+00:11:37,040 --> 00:11:43,160
+temos um círculo preenchido que indica o
+
+251
+00:11:39,639 --> 00:11:46,320
+início da atividade e um fluxo de
+
+252
+00:11:43,160 --> 00:11:47,920
+controle que atinge o primeiro nó dessa
+
+253
+00:11:46,320 --> 00:11:49,480
+atividade o primeiro nó de ação dessa
+
+254
+00:11:47,920 --> 00:11:51,800
+atividade que é o recebimento que
+
+255
+00:11:49,480 --> 00:11:55,079
+representa o recebimento do número da
+
+256
+00:11:51,800 --> 00:11:58,200
+conta bom e nós temos o node final de
+
+257
+00:11:55,079 --> 00:12:00,560
+atividade que identifica que a atividade
+
+258
+00:11:58,200 --> 00:12:03,320
+foi concluída e ele é representado por
+
+259
+00:12:00,560 --> 00:12:05,079
+um círculo vazio contendo um círculo
+
+260
+00:12:03,320 --> 00:12:08,279
+preenchido dentro
+
+261
+00:12:05,079 --> 00:12:12,800
+dele então depois da ação de apresentar
+
+262
+00:12:08,279 --> 00:12:16,480
+o saldo há um fluxo de controle que eh
+
+263
+00:12:12,800 --> 00:12:18,920
+indica o final da atividade a partir
+
+264
+00:12:16,480 --> 00:12:21,600
+desse momento a atividade é
+
+265
+00:12:18,920 --> 00:12:24,040
+encerrada nós temos também um outro nó
+
+266
+00:12:21,600 --> 00:12:24,959
+de controle que é o nó de decisão ou nó
+
+267
+00:12:24,040 --> 00:12:28,560
+de união
+
+268
+00:12:24,959 --> 00:12:30,720
+Ah normalmente esse nó de decisão ele é
+
+269
+00:12:28,560 --> 00:12:33,240
+acompanhado de condições de guarda ou
+
+270
+00:12:30,720 --> 00:12:36,199
+seja um texto entre colchetes ah
+
+271
+00:12:33,240 --> 00:12:39,600
+basicamente ele representa quando
+
+272
+00:12:36,199 --> 00:12:41,360
+Ah é necessário escolher entre seguir um
+
+273
+00:12:39,600 --> 00:12:44,880
+fluxo
+
+274
+00:12:41,360 --> 00:12:48,600
+ah em detrimento de outros fluxos
+
+275
+00:12:44,880 --> 00:12:50,360
+possíveis então ele representa um teste
+
+276
+00:12:48,600 --> 00:12:53,199
+representa uma situação em que eu tenho
+
+277
+00:12:50,360 --> 00:12:56,240
+que eu tenho que decidir a partir da dos
+
+278
+00:12:53,199 --> 00:12:59,360
+valores eh possuídos das condições
+
+279
+00:12:56,240 --> 00:13:01,560
+atuais qual fluxo eu devo seguir
+
+280
+00:12:59,360 --> 00:13:03,600
+eventualmente o nó de decisão ele pode
+
+281
+00:13:01,560 --> 00:13:05,800
+ser utilizado para unir um fluxo que foi
+
+282
+00:13:03,600 --> 00:13:08,680
+dividido anteriormente então nessa
+
+283
+00:13:05,800 --> 00:13:11,160
+situação ele se chama nó de
+
+284
+00:13:08,680 --> 00:13:14,440
+União então Aqui nós temos o exemplo de
+
+285
+00:13:11,160 --> 00:13:18,199
+nó de decisão que é representado por um
+
+286
+00:13:14,440 --> 00:13:21,480
+por um losângulo então depois que a ação
+
+287
+00:13:18,199 --> 00:13:23,160
+consultar conta é executada é disparar o
+
+288
+00:13:21,480 --> 00:13:27,120
+fluxo de controle atinge sinal de
+
+289
+00:13:23,160 --> 00:13:30,120
+decisão onde se decide se o processo
+
+290
+00:13:27,120 --> 00:13:32,720
+será encerrado caso a a conta seja
+
+291
+00:13:30,120 --> 00:13:34,120
+inválida que é representada a condição
+
+292
+00:13:32,720 --> 00:13:36,320
+representada por um texto ent tri
+
+293
+00:13:34,120 --> 00:13:39,360
+colchetes ou seja uma condição de guarda
+
+294
+00:13:36,320 --> 00:13:42,720
+Então se essa conta não existir então a
+
+295
+00:13:39,360 --> 00:13:45,279
+atividade é encerrada o fluxo de de
+
+296
+00:13:42,720 --> 00:13:49,160
+controle atinge um node final de
+
+297
+00:13:45,279 --> 00:13:52,079
+atividade ou então se a conta for vada
+
+298
+00:13:49,160 --> 00:13:54,120
+passa-se a ação de receber a
+
+299
+00:13:52,079 --> 00:13:56,160
+senha então isso aqui é um exemplo
+
+300
+00:13:54,120 --> 00:13:59,120
+simples de nó de
+
+301
+00:13:56,160 --> 00:14:01,120
+decisão e Aqui nós temos um exemplo
+
+302
+00:13:59,120 --> 00:14:03,160
+simples de diagrama de atividade que
+
+303
+00:14:01,120 --> 00:14:05,600
+representa a atividade de emissão de
+
+304
+00:14:03,160 --> 00:14:08,040
+saldo do Sistema de Controle bancário
+
+305
+00:14:05,600 --> 00:14:12,959
+que nós estamos modelando ao longo
+
+306
+00:14:08,040 --> 00:14:15,600
+dessas aulas então o processo se inicia
+
+307
+00:14:12,959 --> 00:14:18,560
+com o recebimento do número da
+
+308
+00:14:15,600 --> 00:14:22,399
+conta depois se passa para a ação de
+
+309
+00:14:18,560 --> 00:14:25,040
+consultar conta em seguida Como já foi
+
+310
+00:14:22,399 --> 00:14:27,160
+explicado anteriormente se decide se o
+
+311
+00:14:25,040 --> 00:14:29,800
+processo vai ser encerrado caso a conta
+
+312
+00:14:27,160 --> 00:14:33,279
+seja inválida ou se se a conta for
+
+313
+00:14:29,800 --> 00:14:36,480
+válida se recebe a senha depois se
+
+314
+00:14:33,279 --> 00:14:39,800
+valida a senha se passa a um novo nó de
+
+315
+00:14:36,480 --> 00:14:42,480
+decisão onde se decide se o processo
+
+316
+00:14:39,800 --> 00:14:46,279
+será encerrado caso a conta a senha seja
+
+317
+00:14:42,480 --> 00:14:48,240
+inválida ou se caso a senha seja válida
+
+318
+00:14:46,279 --> 00:14:51,600
+quando como demonstra a condição de
+
+319
+00:14:48,240 --> 00:14:56,240
+guarda se vai consultar o saldo da conta
+
+320
+00:14:51,600 --> 00:15:00,040
+e o saldo da conta será apresentado ao
+
+321
+00:14:56,240 --> 00:15:03,279
+cliente e depois disso a ade será
+
+322
+00:15:00,040 --> 00:15:06,759
+encerrada Este é um exemplo bem simples
+
+323
+00:15:03,279 --> 00:15:10,560
+de diagrama de atividades nós
+
+324
+00:15:06,759 --> 00:15:13,920
+vamos melhorá-lo nos vídeos seguintes
+
+325
+00:15:10,560 --> 00:15:16,040
+mas esse serve de exemplo básico de um
+
+326
+00:15:13,920 --> 00:15:19,160
+diagrama de
+
+327
+00:15:16,040 --> 00:15:20,800
+atividade então nós nós concluímos a
+
+328
+00:15:19,160 --> 00:15:24,279
+primeira aula sobre o diagrama de
+
+329
+00:15:20,800 --> 00:15:26,199
+atividade eu espero que essa aula tenha
+
+330
+00:15:24,279 --> 00:15:30,160
+sido útil para
+
+331
+00:15:26,199 --> 00:15:33,199
+vocês e se esse vídeo for foi
+
+332
+00:15:30,160 --> 00:15:36,680
+considerado válido foi considerado útil
+
+333
+00:15:33,199 --> 00:15:39,639
+eu peço que vocês deem um like para esse
+
+334
+00:15:36,680 --> 00:15:41,959
+vídeo que compartilhem com outras
+
+335
+00:15:39,639 --> 00:15:43,639
+pessoas interessadas sobre o assunto e
+
+336
+00:15:41,959 --> 00:15:46,120
+se vocês ainda não estão inscritos que
+
+337
+00:15:43,639 --> 00:15:50,279
+se inscrevam no canal obrigado pela
+
+338
+00:15:46,120 --> 00:15:50,279
+atenção nós nos vemos nos vídeos
+
+339
+00:15:53,240 --> 00:15:56,240
+seguintes
+

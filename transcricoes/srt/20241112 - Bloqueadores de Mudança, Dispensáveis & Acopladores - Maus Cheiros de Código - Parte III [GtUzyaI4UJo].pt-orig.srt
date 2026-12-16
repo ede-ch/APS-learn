@@ -1,0 +1,2424 @@
+1
+00:00:01,800 --> 00:00:06,640
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:04,120 --> 00:00:08,639
+de software com ênfase uml eu sou o
+
+3
+00:00:06,640 --> 00:00:10,320
+professor Janes getes e eu já atuo na
+
+4
+00:00:08,639 --> 00:00:12,280
+área de modelagem de software há vários
+
+5
+00:00:10,320 --> 00:00:13,679
+anos eu tenho quatro livros publicados
+
+6
+00:00:12,280 --> 00:00:15,160
+sobre o assunto e eu já ministrei
+
+7
+00:00:13,679 --> 00:00:16,760
+diversas palestras e cursos técnicos
+
+8
+00:00:15,160 --> 00:00:19,439
+sobre modelagem de software utilizando
+
+9
+00:00:16,760 --> 00:00:21,880
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:19,439 --> 00:00:25,000
+concluir o tema sobre maus cheiros de
+
+11
+00:00:21,880 --> 00:00:27,640
+código maus cheiros de código são
+
+12
+00:00:25,000 --> 00:00:30,880
+características do software que
+
+13
+00:00:27,640 --> 00:00:33,160
+identificam más práticas de programação
+
+14
+00:00:30,880 --> 00:00:35,000
+programação pobre programação mais
+
+15
+00:00:33,160 --> 00:00:37,079
+estruturada
+
+16
+00:00:35,000 --> 00:00:41,239
+eh
+
+17
+00:00:37,079 --> 00:00:43,879
+codificação mal feita que pode levar a
+
+18
+00:00:41,239 --> 00:00:45,559
+dificuldades de manutenção ou ao
+
+19
+00:00:43,879 --> 00:00:48,559
+surgimento de erros
+
+20
+00:00:45,559 --> 00:00:51,239
+futuros então na aula de hoje nós vamos
+
+21
+00:00:48,559 --> 00:00:54,760
+falar sobre bloqueadores de mudanças
+
+22
+00:00:51,239 --> 00:00:57,519
+dispensáveis e acopladores que são as
+
+23
+00:00:54,760 --> 00:01:01,239
+três as três características as três
+
+24
+00:00:57,519 --> 00:01:05,719
+categorias restantes do os ma cheiros de
+
+25
+00:01:01,239 --> 00:01:05,719
+código então vamos iniciar a nossa
+
+26
+00:01:05,840 --> 00:01:10,640
+aula bom como eu falei essa vai ser a
+
+27
+00:01:08,840 --> 00:01:13,680
+terceira e última aula sobre ma cheiros
+
+28
+00:01:10,640 --> 00:01:16,720
+de código e eu vou abordar as categorias
+
+29
+00:01:13,680 --> 00:01:20,840
+bloqueadores de mudanças dispensáveis e
+
+30
+00:01:16,720 --> 00:01:23,280
+acopladores esse é um tema dentro do da
+
+31
+00:01:20,840 --> 00:01:26,960
+área maior de verificação e validação de
+
+32
+00:01:23,280 --> 00:01:30,240
+software que são esse tipo de problema
+
+33
+00:01:26,960 --> 00:01:32,759
+esse tipo de má prática é o uma das
+
+34
+00:01:30,240 --> 00:01:35,320
+características que são buscadas por
+
+35
+00:01:32,759 --> 00:01:40,439
+técnicas de inspeção de código se busca
+
+36
+00:01:35,320 --> 00:01:42,640
+identificar para posterior ã
+
+37
+00:01:40,439 --> 00:01:45,320
+remoção Então vamos começar falando
+
+38
+00:01:42,640 --> 00:01:48,880
+sobre os bloqueadores de mudança ou em
+
+39
+00:01:45,320 --> 00:01:50,680
+seu termo em inglês os Change prevent na
+
+40
+00:01:48,880 --> 00:01:52,960
+verdade a tradução literal seria
+
+41
+00:01:50,680 --> 00:01:57,399
+impedidores de mudança mas bloqueadores
+
+42
+00:01:52,960 --> 00:01:58,280
+de mudança é é um termo mais H correto
+
+43
+00:01:57,399 --> 00:02:00,920
+Na minha
+
+44
+00:01:58,280 --> 00:02:03,280
+opinião então
+
+45
+00:02:00,920 --> 00:02:08,360
+essa categoria de ma cheiros ela
+
+46
+00:02:03,280 --> 00:02:11,840
+identifica situações em Que mudanças no
+
+47
+00:02:08,360 --> 00:02:15,080
+código se tornam muito difíceis ou
+
+48
+00:02:11,840 --> 00:02:18,640
+arriscadas porque a estrutura escolhida
+
+49
+00:02:15,080 --> 00:02:21,959
+ou a organização adotada na
+
+50
+00:02:18,640 --> 00:02:25,879
+codificação foi mal mal escolhida mal
+
+51
+00:02:21,959 --> 00:02:29,879
+estruturada mal desenvolvida mal
+
+52
+00:02:25,879 --> 00:02:32,160
+feita e assim quando se quer fazer
+
+53
+00:02:29,879 --> 00:02:35,239
+qualquer alteração ou
+
+54
+00:02:32,160 --> 00:02:38,160
+mudança Qualquer mudança num num trecho
+
+55
+00:02:35,239 --> 00:02:40,560
+de código provavelmente vai implicar que
+
+56
+00:02:38,160 --> 00:02:43,680
+outros trechos precisam ser alterados
+
+57
+00:02:40,560 --> 00:02:47,120
+também isso torna muito mais complexa e
+
+58
+00:02:43,680 --> 00:02:49,680
+cara a manutenção e evolução do código é
+
+59
+00:02:47,120 --> 00:02:54,840
+importante lembrar que manutenção e
+
+60
+00:02:49,680 --> 00:02:58,360
+evolução de código é uma realidade
+
+61
+00:02:54,840 --> 00:03:00,080
+a o software Muito provavelmente sofrerá
+
+62
+00:02:58,360 --> 00:03:03,599
+manutenções
+
+63
+00:03:00,080 --> 00:03:05,959
+sofrerá evoluções por mais bem feito que
+
+64
+00:03:03,599 --> 00:03:08,360
+ele tenha sido por melhor que a
+
+65
+00:03:05,959 --> 00:03:10,599
+engenharia de requisito tenha sido feita
+
+66
+00:03:08,360 --> 00:03:13,200
+por melhor projetado que o software
+
+67
+00:03:10,599 --> 00:03:17,480
+tenha sido por mais bem codificado que
+
+68
+00:03:13,200 --> 00:03:20,159
+ele tenha sido por mais bem testado que
+
+69
+00:03:17,480 --> 00:03:22,200
+o software tenha sido ele muito
+
+70
+00:03:20,159 --> 00:03:26,680
+provavelmente sofrerá manutenções e
+
+71
+00:03:22,200 --> 00:03:30,799
+evoluções por quê Porque o os softwares
+
+72
+00:03:26,680 --> 00:03:33,120
+eles eh são voltados para
+
+73
+00:03:30,799 --> 00:03:36,680
+ã ambientes
+
+74
+00:03:33,120 --> 00:03:40,000
+dinâmicos que sofrem constantes mudanças
+
+75
+00:03:36,680 --> 00:03:42,640
+e Como as empresas precisam eh se apoiar
+
+76
+00:03:40,000 --> 00:03:44,840
+em software no momento que elas querem
+
+77
+00:03:42,640 --> 00:03:47,360
+ser competitivas
+
+78
+00:03:44,840 --> 00:03:50,120
+e conseguir continuar atuantes no
+
+79
+00:03:47,360 --> 00:03:53,159
+mercado elas precisam que o software
+
+80
+00:03:50,120 --> 00:03:56,319
+acompanhe essas esse dinamismo essa
+
+81
+00:03:53,159 --> 00:03:58,360
+essas mudanças então o software irá
+
+82
+00:03:56,319 --> 00:04:00,480
+sofrer manutenção o software
+
+83
+00:03:58,360 --> 00:04:03,439
+provavelmente terá muitas versões então
+
+84
+00:04:00,480 --> 00:04:05,640
+ele irá sofrer evoluções se um software
+
+85
+00:04:03,439 --> 00:04:07,959
+não sofre manutenção não sofre evoluções
+
+86
+00:04:05,640 --> 00:04:10,959
+é provável que ele esteja sendo muito
+
+87
+00:04:07,959 --> 00:04:13,760
+pouco utilizado então a manutenção é uma
+
+88
+00:04:10,959 --> 00:04:16,880
+realidade muitas vezes ela corresponde a
+
+89
+00:04:13,760 --> 00:04:19,440
+uma parcela substancial do valor total
+
+90
+00:04:16,880 --> 00:04:22,440
+de desenvolvimento de um software
+
+91
+00:04:19,440 --> 00:04:25,160
+então estruturar o código de tal forma
+
+92
+00:04:22,440 --> 00:04:30,639
+que ele seja fácil de manter
+
+93
+00:04:25,160 --> 00:04:34,039
+é uma alternativa uma
+
+94
+00:04:30,639 --> 00:04:37,160
+estratégia muito recomendada no momento
+
+95
+00:04:34,039 --> 00:04:40,360
+em que se prevê que ele sofrerá
+
+96
+00:04:37,160 --> 00:04:43,759
+mudanças bom então esse tipo de ma
+
+97
+00:04:40,360 --> 00:04:46,440
+cheiros pode caracterizar um um problema
+
+98
+00:04:43,759 --> 00:04:49,160
+grave no momento que se queira evoluir
+
+99
+00:04:46,440 --> 00:04:50,800
+ou modificar o software
+
+100
+00:04:49,160 --> 00:04:53,360
+ã
+
+101
+00:04:50,800 --> 00:04:56,440
+Então para que eu consiga manter ou
+
+102
+00:04:53,360 --> 00:04:59,280
+evoluir no software é necessário que o
+
+103
+00:04:56,440 --> 00:05:03,160
+software ele seja flexível o código no
+
+104
+00:04:59,280 --> 00:05:07,360
+caso ou seja flexível e capaz de ser
+
+105
+00:05:03,160 --> 00:05:09,440
+adaptado facilmente então o os mau
+
+106
+00:05:07,360 --> 00:05:12,120
+cheiros da categoria de bloqueadores de
+
+107
+00:05:09,440 --> 00:05:14,360
+mudança eles são o oposto disso eles são
+
+108
+00:05:12,120 --> 00:05:16,680
+o extremo oposto desse ideal eles
+
+109
+00:05:14,360 --> 00:05:18,720
+prejudicam muito a manutenção e evolução
+
+110
+00:05:16,680 --> 00:05:22,759
+do software
+
+111
+00:05:18,720 --> 00:05:26,479
+Ah e na verdade no momento que um
+
+112
+00:05:22,759 --> 00:05:30,000
+software ele é difícil de manter isso é
+
+113
+00:05:26,479 --> 00:05:33,000
+uma das principais
+
+114
+00:05:30,000 --> 00:05:34,800
+características que fazem com que o
+
+115
+00:05:33,000 --> 00:05:37,960
+software ele se
+
+116
+00:05:34,800 --> 00:05:40,440
+torne obsoleto no momento que um
+
+117
+00:05:37,960 --> 00:05:41,919
+software ele é difícil de manter a
+
+118
+00:05:40,440 --> 00:05:45,160
+possibilidade que ele venha a ser
+
+119
+00:05:41,919 --> 00:05:45,160
+descartado é muito
+
+120
+00:05:45,360 --> 00:05:50,120
+alta bom então a falar sobre
+
+121
+00:05:48,600 --> 00:05:51,720
+características dos bloqueadores de
+
+122
+00:05:50,120 --> 00:05:54,759
+mudanças
+
+123
+00:05:51,720 --> 00:05:57,479
+ã nas situações em que esse tipo de
+
+124
+00:05:54,759 --> 00:06:00,000
+macheiro ocorre o código ele costuma ser
+
+125
+00:05:57,479 --> 00:06:03,039
+tão rígido que quaisquer pequen pequenas
+
+126
+00:06:00,000 --> 00:06:06,800
+alterações exige modificações em vários
+
+127
+00:06:03,039 --> 00:06:09,120
+trechos do software isso acontece por
+
+128
+00:06:06,800 --> 00:06:11,880
+exemplo quando uma classe tem muitas
+
+129
+00:06:09,120 --> 00:06:14,440
+responsabilidades quando ela viola o
+
+130
+00:06:11,880 --> 00:06:17,280
+princípio da responsabilidade única ou
+
+131
+00:06:14,440 --> 00:06:19,880
+quando a forte acoplamento entre os
+
+132
+00:06:17,280 --> 00:06:22,400
+componentes existe muita dependência
+
+133
+00:06:19,880 --> 00:06:22,400
+entre os
+
+134
+00:06:22,599 --> 00:06:28,520
+componentes ah exemplos comuns classes
+
+135
+00:06:26,000 --> 00:06:31,880
+com muitas responsabilidades uma classe
+
+136
+00:06:28,520 --> 00:06:33,759
+ela pode ter que por exemplo uma classe
+
+137
+00:06:31,880 --> 00:06:36,880
+pode ter que gerenciar tanto a lógica de
+
+138
+00:06:33,759 --> 00:06:40,400
+negócios quanto a lógica de apresentação
+
+139
+00:06:36,880 --> 00:06:41,880
+então H isso normalmente é uma
+
+140
+00:06:40,400 --> 00:06:43,120
+característica de um bloqueador de
+
+141
+00:06:41,880 --> 00:06:45,800
+mudança
+
+142
+00:06:43,120 --> 00:06:48,400
+ã porque se eu tiver que fazer alguma
+
+143
+00:06:45,800 --> 00:06:50,199
+alteração em um trecho de código isso
+
+144
+00:06:48,400 --> 00:06:53,319
+provavelmente vai exigir que eu faça
+
+145
+00:06:50,199 --> 00:06:55,039
+alterações em outros trechos Além disso
+
+146
+00:06:53,319 --> 00:06:57,599
+isso também caracteriza uma arquitetura
+
+147
+00:06:55,039 --> 00:07:00,479
+mal estruturada por exemplo não foi
+
+148
+00:06:57,599 --> 00:07:02,440
+aplicada uma arquitetura mvc por exemplo
+
+149
+00:07:00,479 --> 00:07:05,120
+ou outra arquitetura equivalente que
+
+150
+00:07:02,440 --> 00:07:07,400
+pudesse isolar a lógica de negócios da
+
+151
+00:07:05,120 --> 00:07:09,360
+lógica de
+
+152
+00:07:07,400 --> 00:07:12,960
+apresentação então isso também
+
+153
+00:07:09,360 --> 00:07:16,759
+caracteriza uma programação pobre
+
+154
+00:07:12,960 --> 00:07:19,599
+ã um outro exemplo de bloqueadores de
+
+155
+00:07:16,759 --> 00:07:22,639
+mudança que também
+
+156
+00:07:19,599 --> 00:07:25,400
+se se insere em outras categorias de ma
+
+157
+00:07:22,639 --> 00:07:27,479
+cheiros é o código duplicado códigos
+
+158
+00:07:25,400 --> 00:07:30,039
+duplicados são uma péssima escolha uma
+
+159
+00:07:27,479 --> 00:07:32,000
+péssima abordagem então então no momento
+
+160
+00:07:30,039 --> 00:07:34,120
+que eu tenho instruções conjuntos de
+
+161
+00:07:32,000 --> 00:07:36,479
+instruções que se repetem que foram
+
+162
+00:07:34,120 --> 00:07:40,560
+implementadas em vários lugares do meu
+
+163
+00:07:36,479 --> 00:07:43,560
+código isso prejudica muito a manutenção
+
+164
+00:07:40,560 --> 00:07:44,599
+consistente do meu código por quê Porque
+
+165
+00:07:43,560 --> 00:07:46,960
+sempre que eu tiver que fazer uma
+
+166
+00:07:44,599 --> 00:07:48,080
+alteração nesse trecho específico eu vou
+
+167
+00:07:46,960 --> 00:07:51,479
+ter que procurar por todas as
+
+168
+00:07:48,080 --> 00:07:53,520
+ocorrências desse trecho e alterar uma
+
+169
+00:07:51,479 --> 00:07:56,960
+por uma e se eu esquecer de alterar uma
+
+170
+00:07:53,520 --> 00:07:58,800
+delas Ah o meu código fica
+
+171
+00:07:56,960 --> 00:08:01,159
+inconsistente Então isso é uma
+
+172
+00:07:58,800 --> 00:08:03,599
+dificuldade uma é um é um prejudicial
+
+173
+00:08:01,159 --> 00:08:06,479
+para manutenção além do que deixa o meu
+
+174
+00:08:03,599 --> 00:08:09,919
+código maior e mais difícil de
+
+175
+00:08:06,479 --> 00:08:11,840
+entender ah então vou começar a falar
+
+176
+00:08:09,919 --> 00:08:15,560
+sobre alguns exemplos de bloqueadores de
+
+177
+00:08:11,840 --> 00:08:21,000
+mudança alguns tipos de eh ma cheiros
+
+178
+00:08:15,560 --> 00:08:23,520
+que são inseridos são H colocados dentro
+
+179
+00:08:21,000 --> 00:08:26,360
+da categoria de bloqueadores de mudança
+
+180
+00:08:23,520 --> 00:08:30,960
+um deles é o ma cheiro de mudança
+
+181
+00:08:26,360 --> 00:08:33,120
+divergente ou divergent Change eh ele
+
+182
+00:08:30,960 --> 00:08:36,959
+ocorre em situações em que
+
+183
+00:08:33,120 --> 00:08:39,640
+eh uma única classe quando for precisar
+
+184
+00:08:36,959 --> 00:08:43,560
+ser alterada
+
+185
+00:08:39,640 --> 00:08:46,800
+ela pode ser alterada Por muitas razões
+
+186
+00:08:43,560 --> 00:08:49,440
+diferentes então muitas vezes
+
+187
+00:08:46,800 --> 00:08:52,399
+Ah quando for for necessário fazer
+
+188
+00:08:49,440 --> 00:08:54,360
+manutenção nessa classe é é preciso
+
+189
+00:08:52,399 --> 00:08:56,800
+fazer diversas
+
+190
+00:08:54,360 --> 00:09:01,079
+mudanças naquela mesma classe
+
+191
+00:08:56,800 --> 00:09:01,079
+Ah isso provavelmente
+
+192
+00:09:01,240 --> 00:09:08,560
+destaca identifica indica que a classe
+
+193
+00:09:05,240 --> 00:09:11,360
+em questão ela está Ela ela está
+
+194
+00:09:08,560 --> 00:09:14,000
+cobrindo ela está suportando muitas
+
+195
+00:09:11,360 --> 00:09:17,040
+responsabilidades diferentes o que viola
+
+196
+00:09:14,000 --> 00:09:20,320
+o princípio da responsabilidade
+
+197
+00:09:17,040 --> 00:09:24,720
+única bom então razões para o problema
+
+198
+00:09:20,320 --> 00:09:25,959
+então isso ocorre muitas vezes devido à
+
+199
+00:09:24,720 --> 00:09:29,360
+programação
+
+200
+00:09:25,959 --> 00:09:31,800
+copiada ou a estrutura de programação
+
+201
+00:09:29,360 --> 00:09:35,440
+própr incluindo
+
+202
+00:09:31,800 --> 00:09:39,360
+a Possivelmente uma arquitetura mal
+
+203
+00:09:35,440 --> 00:09:41,800
+Projetada mal codificada ou mesmo a uma
+
+204
+00:09:39,360 --> 00:09:43,160
+arquitetura de software inadequada para
+
+205
+00:09:41,800 --> 00:09:46,720
+o problema
+
+206
+00:09:43,160 --> 00:09:49,399
+ah às vezes isso pode ter sido uma
+
+207
+00:09:46,720 --> 00:09:51,440
+escolha de arquitetura pode ter sido
+
+208
+00:09:49,399 --> 00:09:52,839
+escolhido uma arquitetura difícil de
+
+209
+00:09:51,440 --> 00:09:55,120
+manter
+
+210
+00:09:52,839 --> 00:09:58,279
+para satisfazer um requisito não
+
+211
+00:09:55,120 --> 00:09:59,360
+funcional de desempenho em detrimento do
+
+212
+00:09:58,279 --> 00:10:03,640
+requisito não funcional de
+
+213
+00:09:59,360 --> 00:10:03,640
+manutenibilidade pode ser uma
+
+214
+00:10:04,079 --> 00:10:09,880
+possibilidade e como se trata esse mau
+
+215
+00:10:06,880 --> 00:10:13,160
+cheiro bom podemos tratar por meio de
+
+216
+00:10:09,880 --> 00:10:15,360
+refatoração então classes com múltiplas
+
+217
+00:10:13,160 --> 00:10:17,680
+de responsabilidades elas devem ser
+
+218
+00:10:15,360 --> 00:10:20,680
+divididas em várias classes cada uma
+
+219
+00:10:17,680 --> 00:10:22,959
+delas com responsabilidades únicas então
+
+220
+00:10:20,680 --> 00:10:25,839
+eu vou estar obedecendo ao princípio da
+
+221
+00:10:22,959 --> 00:10:28,320
+responsabilidade única o single
+
+222
+00:10:25,839 --> 00:10:31,680
+responsability eh
+
+223
+00:10:28,320 --> 00:10:34,200
+principal h eu também tenho que buscar
+
+224
+00:10:31,680 --> 00:10:36,600
+por código duplicado e eliminar essas
+
+225
+00:10:34,200 --> 00:10:39,200
+duplicações Ou pelo menos reduzir elas
+
+226
+00:10:36,600 --> 00:10:43,480
+ao máximo possível eu devo tentar por
+
+227
+00:10:39,200 --> 00:10:44,720
+exemplo concentrar a lógica comum em uma
+
+228
+00:10:43,480 --> 00:10:47,760
+superclasse
+
+229
+00:10:44,720 --> 00:10:52,279
+eh assim eu vou reduzir o risco de
+
+230
+00:10:47,760 --> 00:10:55,639
+possíveis inconsistências durante as
+
+231
+00:10:52,279 --> 00:10:58,680
+manutenções Ah uma outra forma de tratar
+
+232
+00:10:55,639 --> 00:11:01,720
+esse problema é por meio da aplicação de
+
+233
+00:10:58,680 --> 00:11:05,200
+padrões projeto Como por exemplo o
+
+234
+00:11:01,720 --> 00:11:08,560
+strategy o decorator ou o observer que
+
+235
+00:11:05,200 --> 00:11:11,600
+eles ajudam a desacoplar comportamentos
+
+236
+00:11:08,560 --> 00:11:14,600
+isso permite ah alterar partes do
+
+237
+00:11:11,600 --> 00:11:18,079
+software sem que será necessário afetar
+
+238
+00:11:14,600 --> 00:11:20,279
+ou alterar outras partes então isso
+
+239
+00:11:18,079 --> 00:11:22,639
+evita efeitos colaterais de manutenção
+
+240
+00:11:20,279 --> 00:11:25,920
+também ou seja que
+
+241
+00:11:22,639 --> 00:11:27,839
+ah ao dar uma manutenção outra parte do
+
+242
+00:11:25,920 --> 00:11:30,680
+software que estáa funcionando passa a
+
+243
+00:11:27,839 --> 00:11:32,880
+apresentar erros
+
+244
+00:11:30,680 --> 00:11:36,680
+e existe o terceiro tratamento que é
+
+245
+00:11:32,880 --> 00:11:39,360
+mais radical tá que deve ser evitado mas
+
+246
+00:11:36,680 --> 00:11:42,399
+em último caso às vezes é necessário que
+
+247
+00:11:39,360 --> 00:11:45,600
+é a escolha de arquiteturas mais
+
+248
+00:11:42,399 --> 00:11:49,040
+flexíveis a manutenções ou evoluções
+
+249
+00:11:45,600 --> 00:11:52,120
+Então seria substituir a arquitetura do
+
+250
+00:11:49,040 --> 00:11:54,440
+código só que isso é muito caro e
+
+251
+00:11:52,120 --> 00:11:56,160
+bastante trabalhoso bastante difícil
+
+252
+00:11:54,440 --> 00:11:57,839
+porque muito do código vai ter que ser
+
+253
+00:11:56,160 --> 00:12:00,360
+reescrito
+
+254
+00:11:57,839 --> 00:12:02,920
+Ah então Então essa é uma alternativa
+
+255
+00:12:00,360 --> 00:12:06,519
+que só pode ser escolhida em último caso
+
+256
+00:12:02,920 --> 00:12:09,639
+ah na verdade a escolha da arquitetura
+
+257
+00:12:06,519 --> 00:12:12,880
+ela precisa ser feita de maneira muito
+
+258
+00:12:09,639 --> 00:12:14,560
+séria Muito criteriosa Antes da
+
+259
+00:12:12,880 --> 00:12:18,800
+codificação ser
+
+260
+00:12:14,560 --> 00:12:20,240
+ã ser iniciada isso é isso deve ser
+
+261
+00:12:18,800 --> 00:12:22,240
+feito durante a fase de projeto
+
+262
+00:12:20,240 --> 00:12:24,760
+arquitetural antes de se codificar
+
+263
+00:12:22,240 --> 00:12:27,279
+qualquer coisa porque a mudança na
+
+264
+00:12:24,760 --> 00:12:29,360
+arquitetura pode causar grandes
+
+265
+00:12:27,279 --> 00:12:31,399
+prejuízos no projeto porque eu preciso
+
+266
+00:12:29,360 --> 00:12:36,360
+reestruturar muito do meu
+
+267
+00:12:31,399 --> 00:12:39,279
+código bom vamos continuar Ah e qual é a
+
+268
+00:12:36,360 --> 00:12:40,240
+recompensa por eh corrigir esse ma
+
+269
+00:12:39,279 --> 00:12:44,240
+cheiro
+
+270
+00:12:40,240 --> 00:12:47,040
+a a organização do código melhora a
+
+271
+00:12:44,240 --> 00:12:48,800
+duplicação de código ela é eliminada a
+
+272
+00:12:47,040 --> 00:12:52,880
+manutenção e evolução se tornam mais
+
+273
+00:12:48,800 --> 00:12:55,440
+fácil mais fáceis e há o menor risco de
+
+274
+00:12:52,880 --> 00:12:57,880
+manutenções causar efeitos colaterais ou
+
+275
+00:12:55,440 --> 00:13:00,199
+seja como eu falei anteriormente quando
+
+276
+00:12:57,880 --> 00:13:03,240
+eu faço uma manutenção num módulo num
+
+277
+00:13:00,199 --> 00:13:04,800
+componente numa classe outros módulos
+
+278
+00:13:03,240 --> 00:13:06,399
+componentes ou classes deixam de
+
+279
+00:13:04,800 --> 00:13:11,279
+funcionar
+
+280
+00:13:06,399 --> 00:13:15,199
+e e isso é possível esse e evitar esse
+
+281
+00:13:11,279 --> 00:13:18,199
+tipo de efeito colateral é possível após
+
+282
+00:13:15,199 --> 00:13:20,000
+a correção desse mau cheiro porque passa
+
+283
+00:13:18,199 --> 00:13:22,399
+a haver menos dependências entre os
+
+284
+00:13:20,000 --> 00:13:26,199
+componentes do
+
+285
+00:13:22,399 --> 00:13:28,160
+softw Ah vou falar um pouquinho sobre um
+
+286
+00:13:26,199 --> 00:13:31,199
+outro ma cheiro de código que é o
+
+287
+00:13:28,160 --> 00:13:32,160
+chamado cirurg da espingarda ou Shotgun
+
+288
+00:13:31,199 --> 00:13:37,120
+surgery
+
+289
+00:13:32,160 --> 00:13:39,160
+Ah ela ocorre em situações que quando é
+
+290
+00:13:37,120 --> 00:13:41,959
+necessário fazer uma pequena mudança em
+
+291
+00:13:39,160 --> 00:13:44,240
+um requisito isso vai acarretar muitas
+
+292
+00:13:41,959 --> 00:13:47,560
+mudanças em vários outros locais do
+
+293
+00:13:44,240 --> 00:13:49,760
+código Então sempre que eu precisar
+
+294
+00:13:47,560 --> 00:13:51,720
+fazer alguma manutenção eu vou precisar
+
+295
+00:13:49,760 --> 00:13:53,920
+fazer pequenas mudanças em várias
+
+296
+00:13:51,720 --> 00:13:56,680
+classes diferentes ou em vários trechos
+
+297
+00:13:53,920 --> 00:13:59,560
+do código diferentes e novamente esse
+
+298
+00:13:56,680 --> 00:14:03,079
+tipo de macheiro ele torna a a
+
+299
+00:13:59,560 --> 00:14:06,560
+manutenção complexa e também propensa a
+
+300
+00:14:03,079 --> 00:14:06,560
+erros e a efeitos
+
+301
+00:14:06,759 --> 00:14:12,600
+colaterais razões
+
+302
+00:14:10,120 --> 00:14:15,399
+então uma única
+
+303
+00:14:12,600 --> 00:14:17,000
+responsabilidade ela foi dividida entre
+
+304
+00:14:15,399 --> 00:14:20,560
+um grande número de
+
+305
+00:14:17,000 --> 00:14:22,440
+classes Qual é o tratamento eu devo
+
+306
+00:14:20,560 --> 00:14:25,839
+pegar essa
+
+307
+00:14:22,440 --> 00:14:29,680
+responsabilidade e mover esse
+
+308
+00:14:25,839 --> 00:14:31,959
+comportamento transferindo métodos
+
+309
+00:14:29,680 --> 00:14:35,160
+para uma classe única Possivelmente
+
+310
+00:14:31,959 --> 00:14:38,079
+unindo mais de um método
+
+311
+00:14:35,160 --> 00:14:40,079
+e se não houver uma classe adequada para
+
+312
+00:14:38,079 --> 00:14:41,320
+isso então é necessário criar uma classe
+
+313
+00:14:40,079 --> 00:14:44,000
+nova
+
+314
+00:14:41,320 --> 00:14:45,800
+ah vejam bem o princípio da
+
+315
+00:14:44,000 --> 00:14:48,279
+responsabilidade única não vai ser
+
+316
+00:14:45,800 --> 00:14:51,240
+sacrificado aqui porque se trata de uma
+
+317
+00:14:48,279 --> 00:14:54,279
+única responsabilidade dividida Entre
+
+318
+00:14:51,240 --> 00:14:58,040
+várias classes o que não deveria ter
+
+319
+00:14:54,279 --> 00:15:00,279
+acontecido Qual a recompensa melhora a
+
+320
+00:14:58,040 --> 00:15:04,000
+organização do código menor duplicação
+
+321
+00:15:00,279 --> 00:15:04,000
+de código maior facilidade de
+
+322
+00:15:04,759 --> 00:15:10,480
+manutenção vamos falar sobre um outro
+
+323
+00:15:07,000 --> 00:15:12,759
+bloqueador de mudança é o bloqueador e
+
+324
+00:15:10,480 --> 00:15:17,680
+hierarquias paralelas de herança ou
+
+325
+00:15:12,759 --> 00:15:20,519
+paralel inheritance hierarchies então ã
+
+326
+00:15:17,680 --> 00:15:25,040
+esse esse ma cheiro ele se caracteriza
+
+327
+00:15:20,519 --> 00:15:27,440
+por eh cenários situações em que quando
+
+328
+00:15:25,040 --> 00:15:30,800
+se faz uma alteração em uma classe é
+
+329
+00:15:27,440 --> 00:15:33,160
+necessário h fazer alterações em uma
+
+330
+00:15:30,800 --> 00:15:37,240
+hierarquia de classe paralela
+
+331
+00:15:33,160 --> 00:15:39,519
+Ah isso resulta em código altamente
+
+332
+00:15:37,240 --> 00:15:42,079
+acoplado e às vezes
+
+333
+00:15:39,519 --> 00:15:44,759
+duplicado Quais são os sinais e sintomas
+
+334
+00:15:42,079 --> 00:15:48,040
+para desse mau cheiro sempre que se cria
+
+335
+00:15:44,759 --> 00:15:50,560
+uma subclasse para uma classe eu preciso
+
+336
+00:15:48,040 --> 00:15:53,440
+criar outra subclasse correspondente em
+
+337
+00:15:50,560 --> 00:15:56,360
+outra hierarquia
+
+338
+00:15:53,440 --> 00:15:59,000
+relacionada razões para problema
+
+339
+00:15:56,360 --> 00:16:00,240
+ah quando a hierarquia de classes
+
+340
+00:15:59,000 --> 00:16:03,040
+permanecia
+
+341
+00:16:00,240 --> 00:16:05,199
+pequena não ela não causava esse
+
+342
+00:16:03,040 --> 00:16:07,920
+problema não era grave não não não eram
+
+343
+00:16:05,199 --> 00:16:10,440
+causados graves problemas era possível
+
+344
+00:16:07,920 --> 00:16:13,199
+conviver com isso mas à medida que novas
+
+345
+00:16:10,440 --> 00:16:15,480
+classes elas vão sendo adicionadas a
+
+346
+00:16:13,199 --> 00:16:18,319
+interdependência ent e entre as
+
+347
+00:16:15,480 --> 00:16:21,199
+hierarquias ã faz com que as alterações
+
+348
+00:16:18,319 --> 00:16:23,279
+sejam cada vez mais difíceis de e
+
+349
+00:16:21,199 --> 00:16:26,480
+complexas mais difíceis de gerenciar e
+
+350
+00:16:23,279 --> 00:16:29,480
+cada vez mais complexas de realizar
+
+351
+00:16:26,480 --> 00:16:32,519
+ã Qual é o tratamento quando existem
+
+352
+00:16:29,480 --> 00:16:35,519
+duas hierarquias de herança paralelas e
+
+353
+00:16:32,519 --> 00:16:37,519
+elas possuem ah funcionalidades ou
+
+354
+00:16:35,519 --> 00:16:40,560
+atributos
+
+355
+00:16:37,519 --> 00:16:42,560
+semelhantes então deve-se integrar essas
+
+356
+00:16:40,560 --> 00:16:46,000
+funcionalidades de tal forma que não
+
+357
+00:16:42,560 --> 00:16:48,759
+seja necessário manter duas hierarquias
+
+358
+00:16:46,000 --> 00:16:51,800
+separadas por exemplo pode se mover a
+
+359
+00:16:48,759 --> 00:16:54,759
+lógica comum de dessas hierarquias para
+
+360
+00:16:51,800 --> 00:16:59,040
+uma hierarquia ou classe centralizada
+
+361
+00:16:54,759 --> 00:17:00,920
+então o Ah vai se eliminar a necessidade
+
+362
+00:16:59,040 --> 00:17:04,880
+de duas hierarquias
+
+363
+00:17:00,920 --> 00:17:07,079
+separadas Qual a recompensa se reduz a
+
+364
+00:17:04,880 --> 00:17:09,439
+duplicação de código se melhora a
+
+365
+00:17:07,079 --> 00:17:14,240
+organização do código e se produz um
+
+366
+00:17:09,439 --> 00:17:17,480
+código mais coeso e fácil de manter e
+
+367
+00:17:14,240 --> 00:17:21,600
+evoluir vamos falar sobre dispensáveis
+
+368
+00:17:17,480 --> 00:17:23,959
+dispensáveis São trechos de código
+
+369
+00:17:21,600 --> 00:17:28,559
+classes
+
+370
+00:17:23,959 --> 00:17:29,400
+métodos algoritmos rotinas que e até
+
+371
+00:17:28,559 --> 00:17:34,320
+mesmo
+
+372
+00:17:29,400 --> 00:17:36,679
+comentários que na verdade eles são
+
+373
+00:17:34,320 --> 00:17:39,720
+desnecessários não acrescentam mais nada
+
+374
+00:17:36,679 --> 00:17:42,600
+nesse momento são inúteis e se forem
+
+375
+00:17:39,720 --> 00:17:46,000
+retirados isso irá tornar o código mais
+
+376
+00:17:42,600 --> 00:17:48,200
+limpo mais fácil de compreender mais
+
+377
+00:17:46,000 --> 00:17:50,240
+eficiente vamos falar um pouquinho sobre
+
+378
+00:17:48,200 --> 00:17:53,360
+os dispensáveis
+
+379
+00:17:50,240 --> 00:17:56,320
+então nós temos o macheiro de
+
+380
+00:17:53,360 --> 00:17:59,400
+comentários excessivos comentários são
+
+381
+00:17:56,320 --> 00:18:01,440
+importantes quando eles ajudam a o
+
+382
+00:17:59,400 --> 00:18:04,120
+funcionamento de um método de uma
+
+383
+00:18:01,440 --> 00:18:06,159
+classe embora há quem diga que se o
+
+384
+00:18:04,120 --> 00:18:07,880
+método precisa ser explicado isso possa
+
+385
+00:18:06,159 --> 00:18:11,039
+ser também o mau cheiro eu acho isso um
+
+386
+00:18:07,880 --> 00:18:13,240
+pouco de exagero mas eu considero que
+
+387
+00:18:11,039 --> 00:18:15,360
+comentários são são úteis Desde que não
+
+388
+00:18:13,240 --> 00:18:18,000
+sejam
+
+389
+00:18:15,360 --> 00:18:20,720
+feitos de um em excesso de uma
+
+390
+00:18:18,000 --> 00:18:23,880
+quantidade excessiva então quando o
+
+391
+00:18:20,720 --> 00:18:29,000
+método uma classe ela contém muitos
+
+392
+00:18:23,880 --> 00:18:30,760
+comentários explicativos ah
+
+393
+00:18:29,000 --> 00:18:31,720
+em muitas situações esses comentários
+
+394
+00:18:30,760 --> 00:18:35,080
+eles são
+
+395
+00:18:31,720 --> 00:18:37,200
+desnecessários ou são exagerados ou até
+
+396
+00:18:35,080 --> 00:18:38,840
+mesmo eles são contraproducentes uma vez
+
+397
+00:18:37,200 --> 00:18:40,720
+que o programador ele tem que perder
+
+398
+00:18:38,840 --> 00:18:42,960
+muito tempo tentando entender os
+
+399
+00:18:40,720 --> 00:18:45,159
+comentários na verdade eles dão mais
+
+400
+00:18:42,960 --> 00:18:47,960
+trabalho do que ajudariam
+
+401
+00:18:45,159 --> 00:18:50,080
+então nessas situações esses comentários
+
+402
+00:18:47,960 --> 00:18:53,520
+eles precisam ser eliminados Ou pelo
+
+403
+00:18:50,080 --> 00:18:56,520
+menos resumidos Então se mantém apenas o
+
+404
+00:18:53,520 --> 00:19:00,640
+que realmente agrega compreensão ao
+
+405
+00:18:56,520 --> 00:19:04,080
+código somente os comentários
+
+406
+00:19:00,640 --> 00:19:06,400
+úteis um outro dispensável que na
+
+407
+00:19:04,080 --> 00:19:09,039
+verdade como vocês já viram nessa em
+
+408
+00:19:06,400 --> 00:19:10,880
+outras aulas pode ser também pode se
+
+409
+00:19:09,039 --> 00:19:13,280
+inserir também em outras categorias de
+
+410
+00:19:10,880 --> 00:19:16,080
+de mau cheiro é quando há código
+
+411
+00:19:13,280 --> 00:19:19,360
+duplicado ou código muito semelhante
+
+412
+00:19:16,080 --> 00:19:22,960
+então quando dois ou mais trechos de
+
+413
+00:19:19,360 --> 00:19:25,840
+código eles estão duplicados ou eles são
+
+414
+00:19:22,960 --> 00:19:29,960
+muito semelhantes então é recomendável
+
+415
+00:19:25,840 --> 00:19:31,919
+que se una esses trechos repetidos ou
+
+416
+00:19:29,960 --> 00:19:35,159
+muito semelhantes em uma única
+
+417
+00:19:31,919 --> 00:19:38,640
+ocorrência e um método por exemplo e que
+
+418
+00:19:35,159 --> 00:19:40,880
+se faça referência a esse método a essa
+
+419
+00:19:38,640 --> 00:19:43,039
+ocorrência sempre que for necessário
+
+420
+00:19:40,880 --> 00:19:46,880
+isso vai reduzir a duplicação e Vai
+
+421
+00:19:43,039 --> 00:19:49,880
+facilitar a manutenção do código
+
+422
+00:19:46,880 --> 00:19:53,200
+Ah um outro dispensável é a classe
+
+423
+00:19:49,880 --> 00:19:56,200
+preguiçosa é uma classe que faz muito
+
+424
+00:19:53,200 --> 00:20:00,400
+pouco ou quase nada que ela tem muitos
+
+425
+00:19:56,200 --> 00:20:00,400
+Pou muitas poucas responsabilidades
+
+426
+00:20:00,559 --> 00:20:05,280
+qual é o problema desse
+
+427
+00:20:02,280 --> 00:20:08,679
+Mairo Bom primeiramente quando se
+
+428
+00:20:05,280 --> 00:20:11,400
+precisa compreender e alterar uma classe
+
+429
+00:20:08,679 --> 00:20:15,280
+isso irá consumir tempo e recursos vai
+
+430
+00:20:11,400 --> 00:20:17,080
+exigir um esforço do programador então
+
+431
+00:20:15,280 --> 00:20:19,840
+cada classe ela precisa ter uma
+
+432
+00:20:17,080 --> 00:20:22,559
+responsabilidade Clara e significativa
+
+433
+00:20:19,840 --> 00:20:25,280
+de forma a justificar a sua
+
+434
+00:20:22,559 --> 00:20:29,320
+existência se a classe em questão ela
+
+435
+00:20:25,280 --> 00:20:31,320
+tem uma responsabilidade muito limitada
+
+436
+00:20:29,320 --> 00:20:33,760
+ela é
+
+437
+00:20:31,320 --> 00:20:36,760
+redundante existem outras classes que
+
+438
+00:20:33,760 --> 00:20:39,520
+fazem algo semelhante ou ela poderia ser
+
+439
+00:20:36,760 --> 00:20:43,520
+incorporada de maneira fácil a outra
+
+440
+00:20:39,520 --> 00:20:47,200
+classe sem prejuízo a coesão Então essa
+
+441
+00:20:43,520 --> 00:20:49,480
+classe ela precisa ser removida isso irá
+
+442
+00:20:47,200 --> 00:20:51,760
+reduzir o custo de compreensão do do
+
+443
+00:20:49,480 --> 00:20:54,320
+código e Por conseguinte de sua
+
+444
+00:20:51,760 --> 00:20:59,200
+manutenção e não irá comprometer o
+
+445
+00:20:54,320 --> 00:20:59,200
+princípio da responsabilidade única ã
+
+446
+00:20:59,320 --> 00:21:06,960
+nós temos também o dispensável chamado
+
+447
+00:21:03,720 --> 00:21:10,200
+código morto que como o nome já diz se
+
+448
+00:21:06,960 --> 00:21:14,000
+refere a variáveis atributos parâmetros
+
+449
+00:21:10,200 --> 00:21:16,960
+Campos métodos classes que não estão
+
+450
+00:21:14,000 --> 00:21:18,640
+mais sendo utilizados deixaram de ser
+
+451
+00:21:16,960 --> 00:21:21,640
+justificados simplesmente não estão
+
+452
+00:21:18,640 --> 00:21:23,799
+sendo mais usados ah e não tem mais
+
+453
+00:21:21,640 --> 00:21:26,400
+função no sistema então eles devem ser
+
+454
+00:21:23,799 --> 00:21:29,080
+eliminados devem ser
+
+455
+00:21:26,400 --> 00:21:31,279
+removidos um outro dispens
+
+456
+00:21:29,080 --> 00:21:34,320
+é a generalidade
+
+457
+00:21:31,279 --> 00:21:37,679
+especulativa que ocorre quando o
+
+458
+00:21:34,320 --> 00:21:41,159
+desenvolvedor resolve fazer trabalho
+
+459
+00:21:37,679 --> 00:21:44,000
+extra que ele acredita que vai ser útil
+
+460
+00:21:41,159 --> 00:21:47,640
+no futuro mas que muitas vezes não não é
+
+461
+00:21:44,000 --> 00:21:51,559
+na verdade ele viola o princípio Y
+
+462
+00:21:47,640 --> 00:21:52,960
+agne que basicamente é abreviatura de
+
+463
+00:21:51,559 --> 00:21:56,200
+you are
+
+464
+00:21:52,960 --> 00:21:59,480
+not to need it
+
+465
+00:21:56,200 --> 00:22:02,720
+eh você não irá precisar disso
+
+466
+00:21:59,480 --> 00:22:05,440
+então um princípio ágil diz que só
+
+467
+00:22:02,720 --> 00:22:09,360
+deve-se desenvolver o estritamente
+
+468
+00:22:05,440 --> 00:22:12,080
+necessário no momento existe até uma
+
+469
+00:22:09,360 --> 00:22:16,360
+recomendação que se deve evoluir a arte
+
+470
+00:22:12,080 --> 00:22:18,720
+de não executar trabalho então com
+
+471
+00:22:16,360 --> 00:22:21,159
+princípio ágil só se desenvolve o que é
+
+472
+00:22:18,720 --> 00:22:23,320
+realmente necessário para o momento se
+
+473
+00:22:21,159 --> 00:22:25,520
+for necessário no futuro se fazem
+
+474
+00:22:23,320 --> 00:22:27,320
+mudanças se desenvolve algo mais não se
+
+475
+00:22:25,520 --> 00:22:29,679
+desenvolve nada além do necessário no
+
+476
+00:22:27,320 --> 00:22:31,400
+momento então generalidades
+
+477
+00:22:29,679 --> 00:22:34,760
+especulativas
+
+478
+00:22:31,400 --> 00:22:37,520
+eh devem ser removidas para que o código
+
+479
+00:22:34,760 --> 00:22:39,520
+permaneça simples enxuto fácil de
+
+480
+00:22:37,520 --> 00:22:43,799
+entender
+
+481
+00:22:39,520 --> 00:22:46,880
+Ah e nós temos as classes de dados que é
+
+482
+00:22:43,799 --> 00:22:51,360
+um erro que ocorre muito frequentemente
+
+483
+00:22:46,880 --> 00:22:53,440
+muita gente eh aplica classe de dados eh
+
+484
+00:22:51,360 --> 00:22:56,279
+por exemplo na arquitetura mvc de forma
+
+485
+00:22:53,440 --> 00:22:59,400
+errada Essas são as chamadas classes
+
+486
+00:22:56,279 --> 00:23:03,240
+anêmicas basicamente é elas são classes
+
+487
+00:22:59,400 --> 00:23:06,000
+que contém apenas atributos e os métodos
+
+488
+00:23:03,240 --> 00:23:08,559
+para acessá-los ou seja basicamente ela
+
+489
+00:23:06,000 --> 00:23:11,919
+vai se conter somente getters e sets e
+
+490
+00:23:08,559 --> 00:23:15,080
+nada da lógica do software
+
+491
+00:23:11,919 --> 00:23:17,279
+Então essas classes elas são apenas
+
+492
+00:23:15,080 --> 00:23:20,279
+contêiners de dados que vão ser
+
+493
+00:23:17,279 --> 00:23:22,480
+utilizados por outras classes e não
+
+494
+00:23:20,279 --> 00:23:24,919
+possuem qualquer outra
+
+495
+00:23:22,480 --> 00:23:27,200
+funcionalidade e não podem não são não
+
+496
+00:23:24,919 --> 00:23:28,679
+são capazes nem mesmo de operar eh de
+
+497
+00:23:27,200 --> 00:23:32,039
+maneira independente sobre se os
+
+498
+00:23:28,679 --> 00:23:32,039
+próprios dados sobre seus próprios
+
+499
+00:23:32,159 --> 00:23:38,440
+atributos Então esse tipo de classe Ela
+
+500
+00:23:35,400 --> 00:23:41,799
+é conhecida como classe anêmica
+
+501
+00:23:38,440 --> 00:23:45,600
+Ahã porque é uma classe muito fraca ela
+
+502
+00:23:41,799 --> 00:23:47,480
+carece de coesão ela indica muitas vezes
+
+503
+00:23:45,600 --> 00:23:49,880
+que a lógica de negócio ela está
+
+504
+00:23:47,480 --> 00:23:53,880
+dispersa entre outros trechos do
+
+505
+00:23:49,880 --> 00:23:56,919
+software em outras classes e em muitos
+
+506
+00:23:53,880 --> 00:23:59,320
+casos é muito recomendável que essa
+
+507
+00:23:56,919 --> 00:24:02,799
+classe seja incorporada
+
+508
+00:23:59,320 --> 00:24:04,919
+em classes que também contenham lógica a
+
+509
+00:24:02,799 --> 00:24:07,559
+lógica relevante a lógica necessária
+
+510
+00:24:04,919 --> 00:24:10,120
+para manipular esses dados manipular
+
+511
+00:24:07,559 --> 00:24:13,400
+esses atributos isso irá aumentar a
+
+512
+00:24:10,120 --> 00:24:15,960
+coesão e vai promover o
+
+513
+00:24:13,400 --> 00:24:19,159
+encapsulamento
+
+514
+00:24:15,960 --> 00:24:22,919
+Ah agora nós vamos falar sobre a última
+
+515
+00:24:19,159 --> 00:24:26,559
+categoria que é de acopladores ou coers
+
+516
+00:24:22,919 --> 00:24:29,919
+Ah esse tipo de ma cheiro os ma cheiros
+
+517
+00:24:26,559 --> 00:24:32,799
+dessa categoria ele se iam por haver um
+
+518
+00:24:29,919 --> 00:24:35,480
+acoplamento excessivo entre as classes
+
+519
+00:24:32,799 --> 00:24:36,200
+isso torna o software rígido e difícil
+
+520
+00:24:35,480 --> 00:24:40,520
+de
+
+521
+00:24:36,200 --> 00:24:43,080
+manter elas também eh indicam situações
+
+522
+00:24:40,520 --> 00:24:46,080
+em que o o acoplamento ele foi
+
+523
+00:24:43,080 --> 00:24:48,360
+substituído por delegações de forma
+
+524
+00:24:46,080 --> 00:24:51,520
+excessiva isso cria dependências
+
+525
+00:24:48,360 --> 00:24:53,840
+indiretas que aumentam a complexidade e
+
+526
+00:24:51,520 --> 00:24:57,080
+dificultam a manutenção
+
+527
+00:24:53,840 --> 00:25:00,399
+Ah então esse tipo de mau cheiro ele
+
+528
+00:24:57,080 --> 00:25:02,760
+prejudica a modularidade e dificulta a
+
+529
+00:25:00,399 --> 00:25:05,360
+reutilização e a interdependência entre
+
+530
+00:25:02,760 --> 00:25:07,720
+classes então vocês vão perceber que a
+
+531
+00:25:05,360 --> 00:25:10,679
+maioria desses mairos Inclusive das
+
+532
+00:25:07,720 --> 00:25:15,120
+outras aulas eles estão muito voltados
+
+533
+00:25:10,679 --> 00:25:16,919
+para a questão de manutenção para vocês
+
+534
+00:25:15,120 --> 00:25:19,520
+perceberem a importância que a
+
+535
+00:25:16,919 --> 00:25:24,440
+manutenção tem para a engenharia de
+
+536
+00:25:19,520 --> 00:25:28,559
+software para AOL para permitir
+
+537
+00:25:24,440 --> 00:25:30,279
+ah a facilidade de evoluir o software
+
+538
+00:25:28,559 --> 00:25:32,520
+porque isso como eu falei é uma
+
+539
+00:25:30,279 --> 00:25:35,480
+realidade que Muito provavelmente
+
+540
+00:25:32,520 --> 00:25:37,320
+ocorrerá comos softwares Ah que vocês
+
+541
+00:25:35,480 --> 00:25:39,320
+desenvolverem então é importante
+
+542
+00:25:37,320 --> 00:25:41,640
+estruturar o software de maneira que ele
+
+543
+00:25:39,320 --> 00:25:44,440
+seja fácil de manter e evitar esse tipo
+
+544
+00:25:41,640 --> 00:25:47,640
+de má prática de
+
+545
+00:25:44,440 --> 00:25:51,120
+programação bom então vamos falar sobre
+
+546
+00:25:47,640 --> 00:25:54,960
+alguns tipos de acopladores então nós
+
+547
+00:25:51,120 --> 00:25:59,080
+temos o mau cheiro inveja de recurso ou
+
+548
+00:25:54,960 --> 00:26:02,679
+feature Envy Ah ele ocorre
+
+549
+00:25:59,080 --> 00:26:05,559
+quando um método ele demonstra inveja
+
+550
+00:26:02,679 --> 00:26:09,080
+dos recursos de outro isso ocorre quando
+
+551
+00:26:05,559 --> 00:26:11,760
+ele acessa dados de outros objetos mais
+
+552
+00:26:09,080 --> 00:26:15,440
+do que os dados da sua própria classe
+
+553
+00:26:11,760 --> 00:26:17,799
+isso muitas vezes pode indicar que o
+
+554
+00:26:15,440 --> 00:26:20,760
+método em questão Na verdade ele Deva
+
+555
+00:26:17,799 --> 00:26:20,760
+pertencer a outra
+
+556
+00:26:21,640 --> 00:26:28,399
+classe um outro acoplador é o de
+
+557
+00:26:24,919 --> 00:26:30,960
+intimidade inapropriada ele ocorre
+
+558
+00:26:28,399 --> 00:26:33,200
+quando uma classe ela acessa diretamente
+
+559
+00:26:30,960 --> 00:26:35,720
+métodos ou Campos internos de outra
+
+560
+00:26:33,200 --> 00:26:38,320
+classe O que é um erro grave isso
+
+561
+00:26:35,720 --> 00:26:40,640
+infringe o princípio de encapsulamento
+
+562
+00:26:38,320 --> 00:26:43,200
+Ah então esse tipo de acoplamento
+
+563
+00:26:40,640 --> 00:26:47,320
+excessivo ele torna o código menos
+
+564
+00:26:43,200 --> 00:26:50,279
+modular e muito mais difícil de
+
+565
+00:26:47,320 --> 00:26:52,279
+manter e nós temos também o acoplador
+
+566
+00:26:50,279 --> 00:26:54,919
+chamado cadeias de
+
+567
+00:26:52,279 --> 00:26:57,279
+mensagens que ele ocorre quando um
+
+568
+00:26:54,919 --> 00:27:00,159
+objeto ele faz uma série de chamadas
+
+569
+00:26:57,279 --> 00:27:04,799
+encade em uma sequência de outros
+
+570
+00:27:00,159 --> 00:27:08,480
+objetos por exemplo a p getb p get c p
+
+571
+00:27:04,799 --> 00:27:12,279
+getd nessa situação o objeto a ele vai
+
+572
+00:27:08,480 --> 00:27:15,640
+chamar o método get B para acessar B que
+
+573
+00:27:12,279 --> 00:27:18,159
+irá chamar o método get C para acessar C
+
+574
+00:27:15,640 --> 00:27:20,480
+que por sua vez irá chamar o método get
+
+575
+00:27:18,159 --> 00:27:22,640
+D para acessar d e assim
+
+576
+00:27:20,480 --> 00:27:25,799
+sucessivamente então isso cria um
+
+577
+00:27:22,640 --> 00:27:28,159
+acoplamento excessivo por quê Porque a
+
+578
+00:27:25,799 --> 00:27:31,279
+precisa conhecer a estrutura interna de
+
+579
+00:27:28,159 --> 00:27:34,120
+B de c e de D isso irá dificultar a
+
+580
+00:27:31,279 --> 00:27:37,720
+manutenção e a compreensão do
+
+581
+00:27:34,120 --> 00:27:41,600
+código e nós temos ainda um outro
+
+582
+00:27:37,720 --> 00:27:43,360
+Ah acoplador que é o homem no meio Man
+
+583
+00:27:41,600 --> 00:27:47,200
+Middle
+
+584
+00:27:43,360 --> 00:27:50,640
+ah middleman na verdade esse problema
+
+585
+00:27:47,200 --> 00:27:53,360
+ele ocorre quando uma classe ela serve
+
+586
+00:27:50,640 --> 00:27:58,440
+somente como intermediária ela tem pouca
+
+587
+00:27:53,360 --> 00:28:00,039
+ou ou nada ou nenhuma responsabilidade
+
+588
+00:27:58,440 --> 00:28:01,919
+praticamente todas as responsabilidades
+
+589
+00:28:00,039 --> 00:28:04,559
+elas são delegadas para outra
+
+590
+00:28:01,919 --> 00:28:07,640
+classe então no momento que essa classe
+
+591
+00:28:04,559 --> 00:28:09,080
+intermediária ela realiza pouca ou
+
+592
+00:28:07,640 --> 00:28:12,760
+nenhuma
+
+593
+00:28:09,080 --> 00:28:16,559
+ã nenhum comportamento próprio Então ela
+
+594
+00:28:12,760 --> 00:28:20,200
+se torna ou se e se torna redundante
+
+595
+00:28:16,559 --> 00:28:25,039
+então isso caracteriza que ela precisa
+
+596
+00:28:20,200 --> 00:28:28,320
+ser ah excluída ela precisa ser removida
+
+597
+00:28:25,039 --> 00:28:32,200
+Ah e é isso nós concluímos
+
+598
+00:28:28,320 --> 00:28:34,039
+esta aula sobre maus cheiros de código
+
+599
+00:28:32,200 --> 00:28:36,320
+essa última aula sobre maus cheiros de
+
+600
+00:28:34,039 --> 00:28:37,679
+código eu espero que vocês tenham gostar
+
+601
+00:28:36,320 --> 00:28:39,880
+dessa aula Espero que ela tenha sido
+
+602
+00:28:37,679 --> 00:28:41,799
+útil se vocês gostaram dessa aula eu
+
+603
+00:28:39,880 --> 00:28:44,519
+peço que vocês curtam o vídeo
+
+604
+00:28:41,799 --> 00:28:47,279
+compartilhe com quem possa ter interesse
+
+605
+00:28:44,519 --> 00:28:51,000
+e nós nos vemos nas próximas aulas
+
+606
+00:28:47,279 --> 00:28:51,000
+obrigado pela atenção
+

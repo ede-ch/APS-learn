@@ -1,0 +1,1968 @@
+1
+00:00:01,319 --> 00:00:05,279
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,159 --> 00:00:07,080
+de software com ênfase uml Eu sou
+
+3
+00:00:05,279 --> 00:00:08,639
+professor jilian gedes e eu já atuo na
+
+4
+00:00:07,080 --> 00:00:10,599
+área de modelagem de software há vários
+
+5
+00:00:08,639 --> 00:00:12,000
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,599 --> 00:00:13,759
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,000 --> 00:00:16,160
+diversas palestras e cursos técnicos ou
+
+8
+00:00:13,759 --> 00:00:19,279
+modelagem utilizando a linguagem uml na
+
+9
+00:00:16,160 --> 00:00:21,519
+aula de hoje eu pretendo continuar o
+
+10
+00:00:19,279 --> 00:00:24,080
+tema sobre arquiteturas de software
+
+11
+00:00:21,519 --> 00:00:25,800
+dessa vez enfocando alguns conceitos
+
+12
+00:00:24,080 --> 00:00:28,119
+básicos sobre projeto
+
+13
+00:00:25,800 --> 00:00:31,119
+arquitetural Então vamos iniciar a nossa
+
+14
+00:00:28,119 --> 00:00:31,119
+aula
+
+15
+00:00:31,800 --> 00:00:36,719
+retomando alguns conceitos básicos uma
+
+16
+00:00:34,200 --> 00:00:39,600
+arquitetura ela é uma estrutura de
+
+17
+00:00:36,719 --> 00:00:42,840
+software que determina como o sistema
+
+18
+00:00:39,600 --> 00:00:46,239
+será dividido logicamente e Quais
+
+19
+00:00:42,840 --> 00:00:48,320
+componentes estarão estruturados estarão
+
+20
+00:00:46,239 --> 00:00:51,000
+localizados em cada uma dessas divisões
+
+21
+00:00:48,320 --> 00:00:52,320
+uma boa arquitetura de software ela
+
+22
+00:00:51,000 --> 00:00:57,079
+orienta como o software será
+
+23
+00:00:52,320 --> 00:00:57,079
+desenvolvido implantado mantido e
+
+24
+00:00:57,719 --> 00:01:01,960
+evoluído falar um pouquinho sobre
+
+25
+00:01:00,039 --> 00:01:04,360
+componentes os componentes eles
+
+26
+00:01:01,960 --> 00:01:07,560
+implementam os requisitos funcionais do
+
+27
+00:01:04,360 --> 00:01:09,640
+sistema requisitos funcionais são as
+
+28
+00:01:07,560 --> 00:01:14,000
+funcionalidades que o software deverá
+
+29
+00:01:09,640 --> 00:01:16,799
+suportar ou seja funções e serviços que
+
+30
+00:01:14,000 --> 00:01:20,200
+o software deve oferecer ao seus
+
+31
+00:01:16,799 --> 00:01:23,280
+usuários Então os componentes eles
+
+32
+00:01:20,200 --> 00:01:27,119
+encapsulam classes e outros componentes
+
+33
+00:01:23,280 --> 00:01:30,479
+que irão implementar esses requisitos
+
+34
+00:01:27,119 --> 00:01:33,960
+funcionais já a arquitetura do sistema
+
+35
+00:01:30,479 --> 00:01:36,119
+ela é projetada de tal maneira que ela
+
+36
+00:01:33,960 --> 00:01:38,320
+suporte os requisitos não funcionais do
+
+37
+00:01:36,119 --> 00:01:40,680
+software requisitos não funcionais são
+
+38
+00:01:38,320 --> 00:01:45,399
+características gerais do sistema que
+
+39
+00:01:40,680 --> 00:01:48,119
+devem ser suportadas como desempenho
+
+40
+00:01:45,399 --> 00:01:51,000
+usabilidade confiabilidade
+
+41
+00:01:48,119 --> 00:01:56,360
+escalabilidade manutenibilidade
+
+42
+00:01:51,000 --> 00:01:59,039
+proteção segurança portabilidade entre
+
+43
+00:01:56,360 --> 00:02:01,360
+outros a arquitetura obviamente ela é
+
+44
+00:01:59,039 --> 00:02:03,640
+projetada também para para satisfazer os
+
+45
+00:02:01,360 --> 00:02:05,920
+requisitos funcionais mas os requisitos
+
+46
+00:02:03,640 --> 00:02:08,759
+não funcionais são os que têm uma
+
+47
+00:02:05,920 --> 00:02:11,160
+influência maior sobre que padrão deverá
+
+48
+00:02:08,759 --> 00:02:12,800
+ser adotado de que maneira a arquitetura
+
+49
+00:02:11,160 --> 00:02:15,280
+deverá ser
+
+50
+00:02:12,800 --> 00:02:16,680
+estruturada além disso a arquitetura ela
+
+51
+00:02:15,280 --> 00:02:19,840
+estabelece como os componentes estão
+
+52
+00:02:16,680 --> 00:02:23,120
+organizados em módulos ou camadas por
+
+53
+00:02:19,840 --> 00:02:25,480
+exemplo dependendo da arquitetura eh
+
+54
+00:02:23,120 --> 00:02:31,120
+utilizada e determina como esses
+
+55
+00:02:25,480 --> 00:02:31,120
+componentes e esses módulos se comunicam
+
+56
+00:02:31,640 --> 00:02:37,400
+a escolha da arquitetura irá forte irá
+
+57
+00:02:34,200 --> 00:02:40,400
+afetar fortemente características como
+
+58
+00:02:37,400 --> 00:02:42,840
+desempenho do software a sua robustez a
+
+59
+00:02:40,400 --> 00:02:46,480
+sua capacidade de distribuição a sua
+
+60
+00:02:42,840 --> 00:02:50,040
+capacidade de manutenção de evolução a
+
+61
+00:02:46,480 --> 00:02:53,120
+sua capacidade de escalabilidade entre
+
+62
+00:02:50,040 --> 00:02:55,360
+diversos outros atributos de qualidade
+
+63
+00:02:53,120 --> 00:02:57,720
+então é preciso identificar quão
+
+64
+00:02:55,360 --> 00:03:00,560
+complexa deve ser uma arquitetura para
+
+65
+00:02:57,720 --> 00:03:02,760
+determinar como atender ao os requisitos
+
+66
+00:03:00,560 --> 00:03:02,760
+não
+
+67
+00:03:02,799 --> 00:03:08,840
+funcionais de acordo com suvel existem
+
+68
+00:03:05,920 --> 00:03:10,760
+três vantagens principais em projetar e
+
+69
+00:03:08,840 --> 00:03:14,239
+documentar a arquitetura do
+
+70
+00:03:10,760 --> 00:03:15,920
+software o summerville e foi uma das
+
+71
+00:03:14,239 --> 00:03:18,519
+principais fontes utilizadas para
+
+72
+00:03:15,920 --> 00:03:22,040
+produzir esse material
+
+73
+00:03:18,519 --> 00:03:25,000
+ah as três vantagens são comunicação com
+
+74
+00:03:22,040 --> 00:03:27,159
+os interessados análise de sistema e
+
+75
+00:03:25,000 --> 00:03:29,760
+reuso em larga
+
+76
+00:03:27,159 --> 00:03:31,720
+escala com relação à comunicação com os
+
+77
+00:03:29,760 --> 00:03:34,480
+interessados interessados são todas as
+
+78
+00:03:31,720 --> 00:03:37,879
+pessoas que T interesse no software e ou
+
+79
+00:03:34,480 --> 00:03:39,920
+serão afetadas por ele bom a arquitetura
+
+80
+00:03:37,879 --> 00:03:42,239
+ela é uma apresentação de alto nível do
+
+81
+00:03:39,920 --> 00:03:45,080
+sistema dessa forma ela pode ser
+
+82
+00:03:42,239 --> 00:03:48,680
+utilizada como uma maneira de discutir
+
+83
+00:03:45,080 --> 00:03:52,159
+com os interessados a respeito de como o
+
+84
+00:03:48,680 --> 00:03:54,280
+a solução como o software deverá ser
+
+85
+00:03:52,159 --> 00:03:55,920
+estruturado obviamente esses
+
+86
+00:03:54,280 --> 00:03:58,040
+interessados devem ter algum
+
+87
+00:03:55,920 --> 00:04:03,280
+conhecimento técnico
+
+88
+00:03:58,040 --> 00:04:05,439
+para compreender eh alguns conceitos da
+
+89
+00:04:03,280 --> 00:04:07,760
+arquitetura com relação à análise
+
+90
+00:04:05,439 --> 00:04:10,159
+sistema análise sistema é uma das fases
+
+91
+00:04:07,760 --> 00:04:13,519
+da engenharia de requisitos A análise
+
+92
+00:04:10,159 --> 00:04:16,079
+sistema ela permite tornar explícita a
+
+93
+00:04:13,519 --> 00:04:19,720
+arquitetura do sistema já em um estádio
+
+94
+00:04:16,079 --> 00:04:22,360
+Inicial aliás é importante destacar que
+
+95
+00:04:19,720 --> 00:04:25,479
+a engenharia de requisitos ela tem como
+
+96
+00:04:22,360 --> 00:04:28,919
+saída a sugestão de uma arquitetura
+
+97
+00:04:25,479 --> 00:04:31,320
+geral e abstrata e essa saída seria uma
+
+98
+00:04:28,919 --> 00:04:33,680
+entrada para o o projeto do software
+
+99
+00:04:31,320 --> 00:04:36,400
+onde a arquitetura seria consolidada
+
+100
+00:04:33,680 --> 00:04:38,520
+então o desenvolvimento da arquitetura é
+
+101
+00:04:36,400 --> 00:04:41,639
+uma fase intermediária entre as fases de
+
+102
+00:04:38,520 --> 00:04:45,160
+engenharia de requisitos e de projeto
+
+103
+00:04:41,639 --> 00:04:48,680
+bom mas analisar uma arquitetura do
+
+104
+00:04:45,160 --> 00:04:51,039
+sistema Exige uma que o sistema seja
+
+105
+00:04:48,680 --> 00:04:53,520
+analisado de forma mais profunda
+
+106
+00:04:51,039 --> 00:04:55,120
+eh principalmente levando em
+
+107
+00:04:53,520 --> 00:04:57,800
+consideração os requisitos não
+
+108
+00:04:55,120 --> 00:04:57,800
+funcionais do
+
+109
+00:04:57,919 --> 00:05:03,639
+software então
+
+110
+00:05:00,240 --> 00:05:07,199
+ah produzir uma sugestão de arquitetura
+
+111
+00:05:03,639 --> 00:05:10,400
+já durante a análise de sistema
+
+112
+00:05:07,199 --> 00:05:13,080
+ã é importante porque as decisões de
+
+113
+00:05:10,400 --> 00:05:16,680
+projeto de arquitetura costumam ter um
+
+114
+00:05:13,080 --> 00:05:20,600
+efeito profundo se o software irá
+
+115
+00:05:16,680 --> 00:05:22,960
+atender ou não a requisitos críticos
+
+116
+00:05:20,600 --> 00:05:25,360
+tais como desempenho confiabilidade
+
+117
+00:05:22,960 --> 00:05:27,400
+manutenibilidade escalabilidade e outros
+
+118
+00:05:25,360 --> 00:05:30,120
+requisitos não
+
+119
+00:05:27,400 --> 00:05:31,080
+funcionais com relação ao Rio uso em
+
+120
+00:05:30,120 --> 00:05:33,479
+larga
+
+121
+00:05:31,080 --> 00:05:37,039
+escala bom uma vez que
+
+122
+00:05:33,479 --> 00:05:39,880
+ã uma arquitetura ela é uma descrição
+
+123
+00:05:37,039 --> 00:05:42,319
+compacta e gerenciável de como o sistema
+
+124
+00:05:39,880 --> 00:05:44,680
+está organizado e como os módulos e
+
+125
+00:05:42,319 --> 00:05:49,720
+componentes operam e se comunicam entre
+
+126
+00:05:44,680 --> 00:05:53,680
+si eh essa arquitetura um padrão de
+
+127
+00:05:49,720 --> 00:05:57,160
+arquitetura costuma ser eh reutilizado
+
+128
+00:05:53,680 --> 00:05:59,280
+aplicado em situações semelhantes e isso
+
+129
+00:05:57,160 --> 00:06:02,199
+permite apoiar o reuso de software em
+
+130
+00:05:59,280 --> 00:06:04,720
+termos de reutilizar componentes
+
+131
+00:06:02,199 --> 00:06:07,120
+reutilizar módulos e obviamente
+
+132
+00:06:04,720 --> 00:06:09,440
+reutilizar padrões arquiteturais que se
+
+133
+00:06:07,120 --> 00:06:12,919
+comprovaram ser bem-sucedidos para
+
+134
+00:06:09,440 --> 00:06:12,919
+determinadas situações
+
+135
+00:06:13,880 --> 00:06:19,240
+eh falar um pouco sobre decisões de
+
+136
+00:06:16,440 --> 00:06:21,280
+projeto de arquitetura bom o projeto de
+
+137
+00:06:19,240 --> 00:06:23,759
+arquitetura ele é um processo
+
+138
+00:06:21,280 --> 00:06:26,520
+criativo durante esse processo é
+
+139
+00:06:23,759 --> 00:06:29,039
+definida uma estrutura e uma forma de
+
+140
+00:06:26,520 --> 00:06:30,759
+organização para o software o objetivo
+
+141
+00:06:29,039 --> 00:06:32,599
+disso é satisfazer os requisitos
+
+142
+00:06:30,759 --> 00:06:34,960
+funcionais e principalmente aos
+
+143
+00:06:32,599 --> 00:06:38,199
+requisitos não funcionais do
+
+144
+00:06:34,960 --> 00:06:40,680
+software então para isso é preciso tomar
+
+145
+00:06:38,199 --> 00:06:43,080
+uma série de decisões estruturais E
+
+146
+00:06:40,680 --> 00:06:46,000
+essas decisões irão afetar o software e
+
+147
+00:06:43,080 --> 00:06:46,000
+o seu processo de
+
+148
+00:06:46,080 --> 00:06:50,479
+desenvolvimento então o projeto de
+
+149
+00:06:48,240 --> 00:06:54,160
+arquitetura irá depender do tipo de
+
+150
+00:06:50,479 --> 00:06:56,639
+sistema a ser desenvolvido da formação e
+
+151
+00:06:54,160 --> 00:06:58,479
+experiência do arquiteto dos requisitos
+
+152
+00:06:56,639 --> 00:07:01,599
+específicos para o sistema Como já foi
+
+153
+00:06:58,479 --> 00:07:03,199
+falado os principalmente os requisitos
+
+154
+00:07:01,599 --> 00:07:05,759
+não
+
+155
+00:07:03,199 --> 00:07:08,680
+funcionais então de acordo com o tipo de
+
+156
+00:07:05,759 --> 00:07:10,879
+sistema a ser desenvolvido se pode
+
+157
+00:07:08,680 --> 00:07:14,520
+determinar Qual o padrão de arquitetura
+
+158
+00:07:10,879 --> 00:07:16,120
+mais adequado para aquele sistema ou se
+
+159
+00:07:14,520 --> 00:07:18,960
+é necessário criar uma arquitetura
+
+160
+00:07:16,120 --> 00:07:21,039
+totalmente nova Como já foi falado se
+
+161
+00:07:18,960 --> 00:07:24,479
+existe um padrão de arquitetura que pode
+
+162
+00:07:21,039 --> 00:07:28,599
+ser utilizado para o software isso
+
+163
+00:07:24,479 --> 00:07:31,599
+diminui o custo a complexidade e o risco
+
+164
+00:07:28,599 --> 00:07:32,879
+de desenvolver o software já se é
+
+165
+00:07:31,599 --> 00:07:36,520
+necessário criar uma arquitetura
+
+166
+00:07:32,879 --> 00:07:39,000
+totalmente nova o custo é muito maior e
+
+167
+00:07:36,520 --> 00:07:40,319
+o risco e a complexidade obviamente são
+
+168
+00:07:39,000 --> 00:07:44,080
+maiores
+
+169
+00:07:40,319 --> 00:07:47,360
+também bom
+
+170
+00:07:44,080 --> 00:07:50,800
+eh de acordo com summerville
+
+171
+00:07:47,360 --> 00:07:52,960
+eh devem se considerar nove questões
+
+172
+00:07:50,800 --> 00:07:56,840
+fundamentais para
+
+173
+00:07:52,960 --> 00:07:59,520
+a a escolha da arquitetura primeira
+
+174
+00:07:56,840 --> 00:08:00,960
+pergunta existe uma arquitetura genérica
+
+175
+00:07:59,520 --> 00:08:03,360
+que pode atuar como modelo para o
+
+176
+00:08:00,960 --> 00:08:05,720
+sistema se existe uma arquitetura que
+
+177
+00:08:03,360 --> 00:08:09,120
+pode ser a base para o modelo que ela
+
+178
+00:08:05,720 --> 00:08:11,039
+pode ser aproveitada adaptada para
+
+179
+00:08:09,120 --> 00:08:13,080
+desenvolver o software isso é bastante
+
+180
+00:08:11,039 --> 00:08:15,759
+útil como eu falei diminui o custo
+
+181
+00:08:13,080 --> 00:08:17,080
+diminui o risco diminui a complexidade
+
+182
+00:08:15,759 --> 00:08:18,599
+uma outra pergunta que deve ser
+
+183
+00:08:17,080 --> 00:08:22,599
+considerada como o sistema será
+
+184
+00:08:18,599 --> 00:08:26,479
+distribuído ele é voltado para uma
+
+185
+00:08:22,599 --> 00:08:28,240
+máquina individual ou ela pretende ser
+
+186
+00:08:26,479 --> 00:08:30,639
+ou ele pretende ser distribuído entre
+
+187
+00:08:28,240 --> 00:08:32,719
+vários servidores
+
+188
+00:08:30,639 --> 00:08:35,919
+isso influencia bastante o tipo de
+
+189
+00:08:32,719 --> 00:08:35,919
+arquitetura que deverá ser
+
+190
+00:08:36,599 --> 00:08:41,959
+escolhido a questão três é bastante
+
+191
+00:08:39,760 --> 00:08:43,640
+associada com a primeira questão ela
+
+192
+00:08:41,959 --> 00:08:46,519
+pergunta que padrões ou estilos de
+
+193
+00:08:43,640 --> 00:08:48,399
+arquitetura podem ser usados ah
+
+194
+00:08:46,519 --> 00:08:51,680
+atualmente existem vários padrões de
+
+195
+00:08:48,399 --> 00:08:54,560
+arquitetura um padrão de arquitetura é a
+
+196
+00:08:51,680 --> 00:08:57,360
+documentação de uma solução de
+
+197
+00:08:54,560 --> 00:09:00,240
+arquitetura que se mostrou adequada para
+
+198
+00:08:57,360 --> 00:09:02,880
+solucionar um determinado problema e que
+
+199
+00:09:00,240 --> 00:09:05,760
+portanto pode ser reaproveitada
+
+200
+00:09:02,880 --> 00:09:07,959
+reutilizada em situações
+
+201
+00:09:05,760 --> 00:09:11,279
+semelhantes existem vários padrões de
+
+202
+00:09:07,959 --> 00:09:14,079
+arquitetura como mvc Arquitetura em
+
+203
+00:09:11,279 --> 00:09:17,079
+camadas arquitetura de microsserviços
+
+204
+00:09:14,079 --> 00:09:19,040
+soa Clean arquitect arquitetura cliente
+
+205
+00:09:17,079 --> 00:09:21,959
+servidor entre diversos
+
+206
+00:09:19,040 --> 00:09:24,920
+outros cada uma delas tem pontos fortes
+
+207
+00:09:21,959 --> 00:09:28,240
+e fracos e são mais adequadas ou não
+
+208
+00:09:24,920 --> 00:09:30,440
+para determinadas situações então é
+
+209
+00:09:28,240 --> 00:09:33,000
+função do arquiteto s saber que padrões
+
+210
+00:09:30,440 --> 00:09:34,839
+existem quais são a sua Quais são as
+
+211
+00:09:33,000 --> 00:09:37,480
+vantagens e desvantagens de aplicar o
+
+212
+00:09:34,839 --> 00:09:40,760
+determinado padrão se eu posso aplicar
+
+213
+00:09:37,480 --> 00:09:42,079
+um padrão para desenvolver a arquitetura
+
+214
+00:09:40,760 --> 00:09:44,480
+do meu software como eu falei
+
+215
+00:09:42,079 --> 00:09:47,440
+anteriormente eu tenho uma economia de
+
+216
+00:09:44,480 --> 00:09:50,640
+custo uma economia de tempo os meus
+
+217
+00:09:47,440 --> 00:09:53,120
+riscos e a complexidade do meu software
+
+218
+00:09:50,640 --> 00:09:55,000
+diminuem quarta pergunta qual será a
+
+219
+00:09:53,120 --> 00:09:56,000
+abordagem fundamental para se estruturar
+
+220
+00:09:55,000 --> 00:09:58,440
+o
+
+221
+00:09:56,000 --> 00:10:00,360
+sistema cinco como os componentes
+
+222
+00:09:58,440 --> 00:10:02,399
+estruturais do sistema serão decompostos
+
+223
+00:10:00,360 --> 00:10:04,920
+e
+
+224
+00:10:02,399 --> 00:10:06,959
+subcomponentes seis que estratégia será
+
+225
+00:10:04,920 --> 00:10:09,200
+usada para controlar o funcionamento dos
+
+226
+00:10:06,959 --> 00:10:13,120
+componentes do
+
+227
+00:10:09,200 --> 00:10:14,839
+sistema sete qual a melhor organização
+
+228
+00:10:13,120 --> 00:10:17,399
+de arquitetura para satisfazer os
+
+229
+00:10:14,839 --> 00:10:19,760
+requisitos não funcionais do sistema
+
+230
+00:10:17,399 --> 00:10:21,959
+como o sistema deve ser estruturado para
+
+231
+00:10:19,760 --> 00:10:24,600
+satisfazer aos requisitos não funcionais
+
+232
+00:10:21,959 --> 00:10:26,440
+aos atributos de qualidade isso vai
+
+233
+00:10:24,600 --> 00:10:29,880
+depender de quais os requisitos não
+
+234
+00:10:26,440 --> 00:10:32,320
+funcionais considerados mais importantes
+
+235
+00:10:29,880 --> 00:10:35,040
+Como projeto de arquitetura será
+
+236
+00:10:32,320 --> 00:10:37,720
+avaliado como a arquitetura do sistema
+
+237
+00:10:35,040 --> 00:10:41,240
+deve ser documentada Essas são questões
+
+238
+00:10:37,720 --> 00:10:44,399
+que o iville recomenda para as decisões
+
+239
+00:10:41,240 --> 00:10:48,800
+de projeto de arquitetura
+
+240
+00:10:44,399 --> 00:10:51,480
+ah com relação a sistemas que são
+
+241
+00:10:48,800 --> 00:10:52,639
+voltados para computadores pessoais para
+
+242
+00:10:51,480 --> 00:10:55,680
+aplicativos de
+
+243
+00:10:52,639 --> 00:10:59,279
+celular são para sistemas
+
+244
+00:10:55,680 --> 00:11:02,120
+embarcados Então não é necessário
+
+245
+00:10:59,279 --> 00:11:06,079
+projetar uma arquitetura distribuída
+
+246
+00:11:02,120 --> 00:11:09,200
+agora ã se se trata de um sistema de
+
+247
+00:11:06,079 --> 00:11:11,200
+grande porte então provavelmente ele
+
+248
+00:11:09,200 --> 00:11:13,839
+será distribuído entre diversos
+
+249
+00:11:11,200 --> 00:11:15,800
+servidores Possivelmente localizados
+
+250
+00:11:13,839 --> 00:11:18,200
+geograficamente de distante
+
+251
+00:11:15,800 --> 00:11:22,440
+geograficamente
+
+252
+00:11:18,200 --> 00:11:25,040
+Ah então a escolha de como será a
+
+253
+00:11:22,440 --> 00:11:28,240
+arquitetura de distribuição irá afetar o
+
+254
+00:11:25,040 --> 00:11:30,480
+desempenho e a confiabilidade do
+
+255
+00:11:28,240 --> 00:11:33,360
+sistema
+
+256
+00:11:30,480 --> 00:11:35,160
+eh como já foi falado a arquitetura do
+
+257
+00:11:33,360 --> 00:11:37,639
+sistema de software ela pode se basear
+
+258
+00:11:35,160 --> 00:11:39,839
+em um determinado padrão de arquitetura
+
+259
+00:11:37,639 --> 00:11:42,560
+esse padrão de arquitetura descreve uma
+
+260
+00:11:39,839 --> 00:11:44,440
+forma de organizar o sistema Como já foi
+
+261
+00:11:42,560 --> 00:11:46,720
+falado os padrões de arquitetura eles
+
+262
+00:11:44,440 --> 00:11:49,519
+capturam a essência de uma arquitetura
+
+263
+00:11:46,720 --> 00:11:52,720
+que já foi utilizada anteriormente com
+
+264
+00:11:49,519 --> 00:11:55,240
+sucesso eh no desenvolvimento de vários
+
+265
+00:11:52,720 --> 00:11:57,360
+outros sistemas em situações semelhantes
+
+266
+00:11:55,240 --> 00:12:01,560
+ao projeto
+
+267
+00:11:57,360 --> 00:12:04,000
+atual a Ah então para tomar as decisões
+
+268
+00:12:01,560 --> 00:12:06,519
+sobre a arquitetura do sistema é preciso
+
+269
+00:12:04,000 --> 00:12:09,320
+ter conhecimento sobre quais padrões
+
+270
+00:12:06,519 --> 00:12:12,000
+arquiteturais existem atualmente Em que
+
+271
+00:12:09,320 --> 00:12:14,199
+situações eles podem ser utilizados e
+
+272
+00:12:12,000 --> 00:12:16,519
+quais são seus pontos fortes e
+
+273
+00:12:14,199 --> 00:12:19,560
+fracos
+
+274
+00:12:16,519 --> 00:12:21,040
+ah obviamente Como já foi falado os
+
+275
+00:12:19,560 --> 00:12:23,000
+requisitos estão funcionais eles
+
+276
+00:12:21,040 --> 00:12:25,720
+precisam ser considerados quando se
+
+277
+00:12:23,000 --> 00:12:28,040
+projeta a arquitetura do sistema eles
+
+278
+00:12:25,720 --> 00:12:30,839
+afetam fortemente a escolha da
+
+279
+00:12:28,040 --> 00:12:34,000
+arquitetura então
+
+280
+00:12:30,839 --> 00:12:38,000
+a deve-se considerar os requisitos não
+
+281
+00:12:34,000 --> 00:12:40,519
+funcionais para que a arquitetura possa
+
+282
+00:12:38,000 --> 00:12:42,199
+atendê-los Então os requisitos não
+
+283
+00:12:40,519 --> 00:12:44,160
+funcionais eles influenciam fortemente
+
+284
+00:12:42,199 --> 00:12:47,079
+os atributos de qualidade de um
+
+285
+00:12:44,160 --> 00:12:48,839
+software eh alguns atributos de
+
+286
+00:12:47,079 --> 00:12:50,880
+qualidade Como já foi falado são
+
+287
+00:12:48,839 --> 00:12:54,320
+desempenho proteção segurança
+
+288
+00:12:50,880 --> 00:12:57,160
+confiabilidade e manutenibilidade
+
+289
+00:12:54,320 --> 00:13:00,120
+desempenho desrespeito ao tempo de
+
+290
+00:12:57,160 --> 00:13:02,079
+resposta do software tempo esperado o
+
+291
+00:13:00,120 --> 00:13:06,040
+tempo de resposta esperado pelo software
+
+292
+00:13:02,079 --> 00:13:08,399
+proteção ã leva em consideração impedir
+
+293
+00:13:06,040 --> 00:13:10,199
+que pessoas não autorizadas roubem
+
+294
+00:13:08,399 --> 00:13:13,440
+informações tenham acesso a informações
+
+295
+00:13:10,199 --> 00:13:17,760
+ou mesmo queer destruam segurança leve
+
+296
+00:13:13,440 --> 00:13:20,040
+em consideração eh tentar impedir que eh
+
+297
+00:13:17,760 --> 00:13:23,320
+acidentes não intencionais aconteçam
+
+298
+00:13:20,040 --> 00:13:26,440
+confiabilidade é a garantia de que o
+
+299
+00:13:23,320 --> 00:13:29,519
+software eh permanecerá funcionando
+
+300
+00:13:26,440 --> 00:13:32,399
+mesmo que algum erro aconteça ou que que
+
+301
+00:13:29,519 --> 00:13:35,000
+novos hardwares ou manutenções sejam Ah
+
+302
+00:13:32,399 --> 00:13:37,160
+e executadas sobre o sistema
+
+303
+00:13:35,000 --> 00:13:40,120
+manutenibilidade a capacidade que eu
+
+304
+00:13:37,160 --> 00:13:43,720
+tenho de manter e evoluir o meu software
+
+305
+00:13:40,120 --> 00:13:43,720
+existem outros atributos de
+
+306
+00:13:43,800 --> 00:13:50,440
+qualidade se o desempenho for um
+
+307
+00:13:47,560 --> 00:13:52,600
+atributo de qualidade crítico então a
+
+308
+00:13:50,440 --> 00:13:55,720
+arquitetura ela precisa
+
+309
+00:13:52,600 --> 00:13:58,160
+eh estruturar os seus componentes com
+
+310
+00:13:55,720 --> 00:14:00,480
+uma granularidade mais grossa Isso
+
+311
+00:13:58,160 --> 00:14:02,880
+significa que existirão poucos
+
+312
+00:14:00,480 --> 00:14:05,040
+componentes e que eles implementarão
+
+313
+00:14:02,880 --> 00:14:07,800
+muitas funcionalidades possuirão muitos
+
+314
+00:14:05,040 --> 00:14:09,480
+métodos e terão pouca comunicação entre
+
+315
+00:14:07,800 --> 00:14:12,639
+si
+
+316
+00:14:09,480 --> 00:14:14,639
+Então as operações mais importantes
+
+317
+00:14:12,639 --> 00:14:16,639
+devem estar contidas dentro de um número
+
+318
+00:14:14,639 --> 00:14:18,040
+de componentes pequenos esses
+
+319
+00:14:16,639 --> 00:14:20,040
+componentes deve estar devem
+
+320
+00:14:18,040 --> 00:14:22,440
+preferencialmente estar instalados em um
+
+321
+00:14:20,040 --> 00:14:24,560
+mesmo servidor e não distribuídos pela
+
+322
+00:14:22,440 --> 00:14:27,759
+rede
+
+323
+00:14:24,560 --> 00:14:29,680
+ã esses componentes em geral São
+
+324
+00:14:27,759 --> 00:14:31,800
+relativamente grandes
+
+325
+00:14:29,680 --> 00:14:35,000
+não devem ser pequenos e de baixa
+
+326
+00:14:31,800 --> 00:14:37,639
+granularidade baixa granularidade se
+
+327
+00:14:35,000 --> 00:14:40,320
+significaria que haveria muitos
+
+328
+00:14:37,639 --> 00:14:42,160
+componentes com pouca com poucas
+
+329
+00:14:40,320 --> 00:14:44,079
+funcionalidades cada um implementaria
+
+330
+00:14:42,160 --> 00:14:46,440
+poucas funcionalidades e haveria muita
+
+331
+00:14:44,079 --> 00:14:47,959
+comunicação e solicitação de serviços
+
+332
+00:14:46,440 --> 00:14:51,320
+entre eles
+
+333
+00:14:47,959 --> 00:14:53,279
+Ah então no com relação ao desempenho se
+
+334
+00:14:51,320 --> 00:14:57,000
+espera que seja
+
+335
+00:14:53,279 --> 00:15:00,800
+H que se que que seja escolhido oposto
+
+336
+00:14:57,000 --> 00:15:05,199
+muitos poucos componentes com eh muitas
+
+337
+00:15:00,800 --> 00:15:05,199
+funcionalidades e com pouca comunicação
+
+338
+00:15:06,040 --> 00:15:11,920
+eh eventualmente pode-se considerar que
+
+339
+00:15:09,560 --> 00:15:14,079
+o sistema seja organizado
+
+340
+00:15:11,920 --> 00:15:15,880
+eh aliás pode se considerar a
+
+341
+00:15:14,079 --> 00:15:18,959
+organização do sistema em tempo de
+
+342
+00:15:15,880 --> 00:15:23,240
+execução Ah isso permite que o sistema
+
+343
+00:15:18,959 --> 00:15:24,519
+ele seja replicado espelhado e executado
+
+344
+00:15:23,240 --> 00:15:27,959
+em diversos
+
+345
+00:15:24,519 --> 00:15:31,560
+servidores uma outra alternativa é se
+
+346
+00:15:27,959 --> 00:15:34,199
+pensarem uma arqu ura baseada em
+
+347
+00:15:31,560 --> 00:15:34,199
+hardware
+
+348
+00:15:34,279 --> 00:15:39,360
+multiprocessado com relação à proteção
+
+349
+00:15:37,040 --> 00:15:41,680
+se a proteção ela for um atributo de
+
+350
+00:15:39,360 --> 00:15:44,160
+qualidade crítico então
+
+351
+00:15:41,680 --> 00:15:47,480
+Eh deve-se utilizar uma estrutura em
+
+352
+00:15:44,160 --> 00:15:49,519
+camadas para arquitetura então um seguir
+
+353
+00:15:47,480 --> 00:15:53,199
+o padrão por exemplo
+
+354
+00:15:49,519 --> 00:15:56,680
+de Arquitetura em camadas pode ser útil
+
+355
+00:15:53,199 --> 00:15:59,440
+para esse tipo de atributo no momento em
+
+356
+00:15:56,680 --> 00:16:01,800
+que os ativos mais críticos podem estar
+
+357
+00:15:59,440 --> 00:16:06,440
+localizados nas camadas mais internas e
+
+358
+00:16:01,800 --> 00:16:10,759
+eu posso H estabelecer um alto nível de
+
+359
+00:16:06,440 --> 00:16:12,639
+de validação para garantir que pessoas
+
+360
+00:16:10,759 --> 00:16:13,959
+não autorizadas não tenham acesso a
+
+361
+00:16:12,639 --> 00:16:19,000
+esses
+
+362
+00:16:13,959 --> 00:16:24,120
+eh ativos mais importantes então
+
+363
+00:16:19,000 --> 00:16:26,720
+Eh utilizar essa abordagem eh resolve
+
+364
+00:16:24,120 --> 00:16:31,839
+satisfaz o atributo de qualidade e
+
+365
+00:16:26,720 --> 00:16:36,120
+proteção porém pode deixar o atributo
+
+366
+00:16:31,839 --> 00:16:38,480
+ã de desempenho menos atendido uma vez
+
+367
+00:16:36,120 --> 00:16:41,440
+que Em algumas situações Vai ser
+
+368
+00:16:38,480 --> 00:16:44,399
+necessário passar por muitas camadas
+
+369
+00:16:41,440 --> 00:16:46,120
+para ter acesso a determinados recursos
+
+370
+00:16:44,399 --> 00:16:47,480
+e isso pode deixar o sistema um pouco
+
+371
+00:16:46,120 --> 00:16:50,959
+mais
+
+372
+00:16:47,480 --> 00:16:53,839
+lento com relação à segurança se esta
+
+373
+00:16:50,959 --> 00:16:56,560
+for um atributo de qualidade crítico
+
+374
+00:16:53,839 --> 00:16:59,600
+então ela deve ser Concebida de maneira
+
+375
+00:16:56,560 --> 00:17:01,880
+que as operações de segurança
+
+376
+00:16:59,600 --> 00:17:04,480
+estejam concentradas em um pequeno
+
+377
+00:17:01,880 --> 00:17:07,039
+número de componentes com objetivo de
+
+378
+00:17:04,480 --> 00:17:10,280
+reduzir custos e problemas de validação
+
+379
+00:17:07,039 --> 00:17:12,480
+de segurança Lembrando que segurança na
+
+380
+00:17:10,280 --> 00:17:14,679
+engenharia de software leva em
+
+381
+00:17:12,480 --> 00:17:16,000
+consideração impedir que acidentes não
+
+382
+00:17:14,679 --> 00:17:17,679
+intencionais
+
+383
+00:17:16,000 --> 00:17:21,199
+ocorram
+
+384
+00:17:17,679 --> 00:17:24,520
+então quando esse atributo é crítico
+
+385
+00:17:21,199 --> 00:17:27,079
+deve-se fornecer sistemas de proteção
+
+386
+00:17:24,520 --> 00:17:29,840
+que permitam desligar o sistema de
+
+387
+00:17:27,079 --> 00:17:31,320
+maneira segura quando houver
+
+388
+00:17:29,840 --> 00:17:33,720
+e os componentes de segurança eles
+
+389
+00:17:31,320 --> 00:17:35,960
+precisam implementar medidas para
+
+390
+00:17:33,720 --> 00:17:39,559
+diminuir a possibilidade de riscos de
+
+391
+00:17:35,960 --> 00:17:45,280
+segurança e planos de contingência para
+
+392
+00:17:39,559 --> 00:17:48,760
+diminuir ou evitar o impacto
+
+393
+00:17:45,280 --> 00:17:52,600
+caso problemas
+
+394
+00:17:48,760 --> 00:17:54,960
+ocorram já com relação ao atributo de
+
+395
+00:17:52,600 --> 00:17:57,120
+confiabilidade ou disponibilidade se
+
+396
+00:17:54,960 --> 00:17:59,840
+este for crítico a arquitetura ela
+
+397
+00:17:57,120 --> 00:18:03,200
+precisa ser Projetada para incluir
+
+398
+00:17:59,840 --> 00:18:06,799
+componentes redundantes espelhados e
+
+399
+00:18:03,200 --> 00:18:09,600
+deve haver uma forte política de eh
+
+400
+00:18:06,799 --> 00:18:09,600
+cópias de segurança
+
+401
+00:18:10,039 --> 00:18:17,280
+ã no caso se esse atributo for crítico é
+
+402
+00:18:14,360 --> 00:18:21,400
+preciso o sistema deve deve-se permitir
+
+403
+00:18:17,280 --> 00:18:23,480
+que o sistema consiga ser atualizado ou
+
+404
+00:18:21,400 --> 00:18:25,520
+substituído que seus componentes
+
+405
+00:18:23,480 --> 00:18:29,159
+consigam ser atualizados ou substituídos
+
+406
+00:18:25,520 --> 00:18:31,520
+eh sem que o software pare e de maneira
+
+407
+00:18:29,159 --> 00:18:34,240
+transparente para os usuários eles não
+
+408
+00:18:31,520 --> 00:18:36,480
+podem perceber que os componentes estão
+
+409
+00:18:34,240 --> 00:18:38,880
+sendo atualizados e também se houver
+
+410
+00:18:36,480 --> 00:18:41,000
+alguma falha que essa falha seja
+
+411
+00:18:38,880 --> 00:18:43,159
+transparente o sistema deve continuar
+
+412
+00:18:41,000 --> 00:18:44,919
+funcionando da mesma maneira sem que o
+
+413
+00:18:43,159 --> 00:18:48,080
+usuário perceba
+
+414
+00:18:44,919 --> 00:18:50,320
+a que algum serviço se tornou
+
+415
+00:18:48,080 --> 00:18:53,799
+indisponível por isso a importância de
+
+416
+00:18:50,320 --> 00:18:56,039
+replicação redundância espelhamento de
+
+417
+00:18:53,799 --> 00:18:57,799
+recursos entre os
+
+418
+00:18:56,039 --> 00:18:59,960
+servidores com relação à
+
+419
+00:18:57,799 --> 00:19:01,679
+manutenibilidade
+
+420
+00:18:59,960 --> 00:19:02,640
+manutenibilidade desz respeito à
+
+421
+00:19:01,679 --> 00:19:06,400
+capacidade
+
+422
+00:19:02,640 --> 00:19:08,720
+de alterar e evoluir o software se este
+
+423
+00:19:06,400 --> 00:19:10,760
+for um atributo de qualidade crítico
+
+424
+00:19:08,720 --> 00:19:12,880
+então a arquitetura precisa ser
+
+425
+00:19:10,760 --> 00:19:16,400
+Projetada A partir de componentes
+
+426
+00:19:12,880 --> 00:19:18,559
+autocontidos com baixa granularidade e
+
+427
+00:19:16,400 --> 00:19:20,600
+que podem ser alterados de maneira
+
+428
+00:19:18,559 --> 00:19:23,320
+rápida e segura sem causar
+
+429
+00:19:20,600 --> 00:19:25,799
+contraindicações de manutenção ou seja
+
+430
+00:19:23,320 --> 00:19:27,720
+que se algo está funcionando antes que
+
+431
+00:19:25,799 --> 00:19:30,720
+deixe de funcionar depois de uma
+
+432
+00:19:27,720 --> 00:19:33,360
+manutenção
+
+433
+00:19:30,720 --> 00:19:35,960
+Ahã então nessa
+
+434
+00:19:33,360 --> 00:19:38,640
+situação os produtores de dados eles
+
+435
+00:19:35,960 --> 00:19:41,280
+precisam ser separados dos consumidores
+
+436
+00:19:38,640 --> 00:19:44,360
+então não são recomendadas estruturas de
+
+437
+00:19:41,280 --> 00:19:46,640
+dados compartilhadas então arquiteturas
+
+438
+00:19:44,360 --> 00:19:48,600
+como arquitetura de repositório não é
+
+439
+00:19:46,640 --> 00:19:50,480
+uma não é uma boa alternativa para
+
+440
+00:19:48,600 --> 00:19:52,080
+situação
+
+441
+00:19:50,480 --> 00:19:55,039
+ã
+
+442
+00:19:52,080 --> 00:19:57,240
+então não utilizar estruturas de dados
+
+443
+00:19:55,039 --> 00:20:00,840
+compartilhadas permite que a manutenção
+
+444
+00:19:57,240 --> 00:20:04,360
+do software seja mais rápida e mais
+
+445
+00:20:00,840 --> 00:20:06,840
+simples agora existe um certo conflito
+
+446
+00:20:04,360 --> 00:20:09,520
+entre atender aos requisitos não
+
+447
+00:20:06,840 --> 00:20:12,760
+funcionais aos atributos de qualidade
+
+448
+00:20:09,520 --> 00:20:14,679
+ã em geral não é possível atender
+
+449
+00:20:12,760 --> 00:20:18,039
+totalmente a todos os requisitos não
+
+450
+00:20:14,679 --> 00:20:20,559
+funcionais é preciso Identificar qual
+
+451
+00:20:18,039 --> 00:20:22,039
+quais os requisitos mais importantes
+
+452
+00:20:20,559 --> 00:20:23,960
+realmente os requisitos mais críticos
+
+453
+00:20:22,039 --> 00:20:26,559
+porque muitas vezes atender um requisito
+
+454
+00:20:23,960 --> 00:20:27,919
+não funcional Ah faz com que outro
+
+455
+00:20:26,559 --> 00:20:29,679
+requisito não funcional possa ser
+
+456
+00:20:27,919 --> 00:20:32,039
+sacrificado
+
+457
+00:20:29,679 --> 00:20:34,840
+então por exemplo em se tratando do
+
+458
+00:20:32,039 --> 00:20:37,880
+requisito não funcional de proteção ele
+
+459
+00:20:34,840 --> 00:20:41,159
+pode afetar o desempenho em situações em
+
+460
+00:20:37,880 --> 00:20:43,240
+que há muitas camadas de proteção para
+
+461
+00:20:41,159 --> 00:20:45,080
+acessar determinados recursos Então
+
+462
+00:20:43,240 --> 00:20:45,919
+essas situações podem deixar o sistema
+
+463
+00:20:45,080 --> 00:20:48,480
+mais
+
+464
+00:20:45,919 --> 00:20:53,520
+lento uma outra situação
+
+465
+00:20:48,480 --> 00:20:53,520
+é com relação à manutenibilidade
+
+466
+00:20:53,760 --> 00:20:59,520
+se eu uso componentes de grande porte
+
+467
+00:20:57,080 --> 00:21:01,919
+então isso costuma melhorar o desempenho
+
+468
+00:20:59,520 --> 00:21:04,799
+do meu software em compensação isso
+
+469
+00:21:01,919 --> 00:21:07,679
+torna a manutenção do software difícil
+
+470
+00:21:04,799 --> 00:21:09,400
+já seu trabalho com componentes de
+
+471
+00:21:07,679 --> 00:21:11,320
+componentes pequenos e de baixa
+
+472
+00:21:09,400 --> 00:21:13,520
+granularidade isso melhora a
+
+473
+00:21:11,320 --> 00:21:16,000
+manutenibilidade Mas pode deixar o
+
+474
+00:21:13,520 --> 00:21:18,720
+sistema mais
+
+475
+00:21:16,000 --> 00:21:22,000
+lento dessa forma eu tenho que sempre
+
+476
+00:21:18,720 --> 00:21:24,640
+levar em consideração Qual o atributo de
+
+477
+00:21:22,000 --> 00:21:26,760
+qualidade realmente mais importante e
+
+478
+00:21:24,640 --> 00:21:29,440
+projetar a arquitetura para atendê-lo
+
+479
+00:21:26,760 --> 00:21:32,000
+eventualmente tendo que sacrificar
+
+480
+00:21:29,440 --> 00:21:34,440
+ou não atender completamente um outro
+
+481
+00:21:32,000 --> 00:21:36,279
+requisito não funcional Mas então nós
+
+482
+00:21:34,440 --> 00:21:38,679
+concluímos mais essa aula eu espero que
+
+483
+00:21:36,279 --> 00:21:40,480
+ela tenha sido útil para vocês se vocês
+
+484
+00:21:38,679 --> 00:21:42,240
+gostaram desse vídeo peço que vocês
+
+485
+00:21:40,480 --> 00:21:43,760
+compartilhem com quem possa se
+
+486
+00:21:42,240 --> 00:21:48,120
+interessar
+
+487
+00:21:43,760 --> 00:21:50,559
+ã se o vídeo Foi útil para vocês então
+
+488
+00:21:48,120 --> 00:21:53,240
+eu peço que vocês curtam esse vídeo se
+
+489
+00:21:50,559 --> 00:21:55,400
+ainda não estão inscritos eu peço que se
+
+490
+00:21:53,240 --> 00:21:57,520
+inscrevam nesse canal obrigado pela
+
+491
+00:21:55,400 --> 00:22:01,320
+atenção nós nos vemos nos próximos
+
+492
+00:21:57,520 --> 00:22:01,320
+vídeos l
+

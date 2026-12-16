@@ -1,0 +1,1360 @@
+1
+00:00:01,680 --> 00:00:05,520
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,480 --> 00:00:07,240
+de software com ênfase O IML Eu sou
+
+3
+00:00:05,520 --> 00:00:08,760
+professor J Denis GES e eu já atu na
+
+4
+00:00:07,240 --> 00:00:10,679
+área de modelagem de software há vários
+
+5
+00:00:08,760 --> 00:00:12,120
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,679 --> 00:00:13,799
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,120 --> 00:00:15,280
+diversas palestras e cursos técnicos com
+
+8
+00:00:13,799 --> 00:00:18,720
+modelagem de software utilizando a
+
+9
+00:00:15,280 --> 00:00:20,439
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:18,720 --> 00:00:22,279
+finalizar o conteúdo a respeito do
+
+11
+00:00:20,439 --> 00:00:25,640
+diagrama de máquina de status
+
+12
+00:00:22,279 --> 00:00:29,400
+apresentando alguns mecanismos finais
+
+13
+00:00:25,640 --> 00:00:34,000
+sobre esse diagrama e diversos exemplos
+
+14
+00:00:29,400 --> 00:00:34,000
+práticos Então vamos iniciar a nossa
+
+15
+00:00:36,960 --> 00:00:42,160
+aula bom como eu falei essa é a quarta
+
+16
+00:00:40,160 --> 00:00:44,000
+aula sobre o diagrama de macr estados
+
+17
+00:00:42,160 --> 00:00:46,600
+provavelmente a última e eu irei
+
+18
+00:00:44,000 --> 00:00:48,920
+apresentar diversos exemplos práticos eh
+
+19
+00:00:46,600 --> 00:00:50,600
+a respeito da aplicação do diagrama de
+
+20
+00:00:48,920 --> 00:00:52,559
+máquina de estado sobre o sistema de
+
+21
+00:00:50,600 --> 00:00:55,559
+controle bancário que eu tenho utilizado
+
+22
+00:00:52,559 --> 00:00:58,160
+como exemplos ao longo do meu
+
+23
+00:00:55,559 --> 00:01:00,199
+vídeo bom eu gosto sempre de fazer uma
+
+24
+00:00:58,160 --> 00:01:02,160
+pequena propaganda eu já publiquei quro
+
+25
+00:01:00,199 --> 00:01:04,519
+livros sobre o ML o meu primeiro livro
+
+26
+00:01:02,160 --> 00:01:08,159
+foi o ML uma portagem prática que na
+
+27
+00:01:04,519 --> 00:01:10,880
+época tratava da sobre o ML 1.5 mas já
+
+28
+00:01:08,159 --> 00:01:13,600
+abordava a ml2 no final do
+
+29
+00:01:10,880 --> 00:01:15,640
+livro depois eu lancei um livro
+
+30
+00:01:13,600 --> 00:01:18,040
+exclusivamente sobre a ml2 que foi o
+
+31
+00:01:15,640 --> 00:01:20,159
+guia de consulta rápida Poucos Anos
+
+32
+00:01:18,040 --> 00:01:22,280
+depois eu transformei esse guia num
+
+33
+00:01:20,159 --> 00:01:24,880
+livro mais completo que foi o m2 guia
+
+34
+00:01:22,280 --> 00:01:27,320
+prático e depois eu lancei o meu livro
+
+35
+00:01:24,880 --> 00:01:29,200
+mais completo mais atualizado que é o m2
+
+36
+00:01:27,320 --> 00:01:30,600
+uma abordagem prática que se encontra na
+
+37
+00:01:29,200 --> 00:01:33,439
+terceira Edição
+
+38
+00:01:30,600 --> 00:01:37,479
+Mas vamos ao conteúdo
+
+39
+00:01:33,439 --> 00:01:38,960
+bom eu vou concluir os componentes do
+
+40
+00:01:37,479 --> 00:01:41,320
+diagrama de máquina de estados falando
+
+41
+00:01:38,960 --> 00:01:43,640
+sobre pseu estado de junção em seguida
+
+42
+00:01:41,320 --> 00:01:44,799
+eu vou apresentar um exemplo prático
+
+43
+00:01:43,640 --> 00:01:47,799
+referente ao sistema de controle
+
+44
+00:01:44,799 --> 00:01:50,719
+bancário que utilizará esse mecanismo
+
+45
+00:01:47,799 --> 00:01:53,079
+esse pseudo estado bom então basicamente
+
+46
+00:01:50,719 --> 00:01:56,079
+o pseudo estado de junção ele é
+
+47
+00:01:53,079 --> 00:01:58,840
+utilizado para representar uma situação
+
+48
+00:01:56,079 --> 00:02:02,719
+em que diversos
+
+49
+00:01:58,840 --> 00:02:06,920
+caminhos ionais complexos podem dividir
+
+50
+00:02:02,719 --> 00:02:09,920
+o fluxo e ele também é utilizado como o
+
+51
+00:02:06,920 --> 00:02:13,680
+nome dele diz pseud estado de junção
+
+52
+00:02:09,920 --> 00:02:15,000
+para unir diversos fluxos que foram
+
+53
+00:02:13,680 --> 00:02:17,599
+divididos
+
+54
+00:02:15,000 --> 00:02:20,160
+anteriormente muitas vezes esse P estado
+
+55
+00:02:17,599 --> 00:02:21,959
+de escolha aliás P estado de junção ele
+
+56
+00:02:20,160 --> 00:02:24,160
+precisa utilizar condições de guarda
+
+57
+00:02:21,959 --> 00:02:26,080
+como apoio condições de guarda como o
+
+58
+00:02:24,160 --> 00:02:28,000
+nome já diz são textos entre colchetes
+
+59
+00:02:26,080 --> 00:02:31,720
+que determinam uma condição para que um
+
+60
+00:02:28,000 --> 00:02:34,200
+fluxo seja seguido em de
+
+61
+00:02:31,720 --> 00:02:36,959
+outros bom Aqui nós temos então um
+
+62
+00:02:34,200 --> 00:02:40,560
+exemplo de uso do pseudo de estado de
+
+63
+00:02:36,959 --> 00:02:42,280
+junção juntamente com um exemplo de
+
+64
+00:02:40,560 --> 00:02:44,680
+aplicação do diagrama de máquina de
+
+65
+00:02:42,280 --> 00:02:46,400
+status referente ao processo de abertura
+
+66
+00:02:44,680 --> 00:02:49,920
+de conta comum do Sistema de Controle
+
+67
+00:02:46,400 --> 00:02:52,239
+bancário bom então esse diagrama se
+
+68
+00:02:49,920 --> 00:02:55,280
+inicia com o pseudo estado Inicial que é
+
+69
+00:02:52,239 --> 00:02:57,879
+esse círculo preenchido onde gerado uma
+
+70
+00:02:55,280 --> 00:03:01,599
+transição que representa a solicitação
+
+71
+00:02:57,879 --> 00:03:03,319
+de abertura de uma conta ah então essa
+
+72
+00:03:01,599 --> 00:03:06,360
+solicitação ela gera o estado
+
+73
+00:03:03,319 --> 00:03:09,159
+consultando pessoa onde é consultado o
+
+74
+00:03:06,360 --> 00:03:11,959
+CPF da pessoa que deseja Abrir aquela
+
+75
+00:03:09,159 --> 00:03:15,360
+conta como demonstra a atividade interna
+
+76
+00:03:11,959 --> 00:03:18,000
+do tipo do eh atividades internas
+
+77
+00:03:15,360 --> 00:03:19,760
+representam o nome já diz as atividades
+
+78
+00:03:18,000 --> 00:03:23,080
+que são executadas quando
+
+79
+00:03:19,760 --> 00:03:26,080
+eh se encontra em um determinado estado
+
+80
+00:03:23,080 --> 00:03:28,120
+existe atividades do tipo do entry e
+
+81
+00:03:26,080 --> 00:03:30,080
+Exit isso já foi explicado em outros
+
+82
+00:03:28,120 --> 00:03:32,319
+vídeos
+
+83
+00:03:30,080 --> 00:03:35,280
+ainda eu poderia ter colocado um estado
+
+84
+00:03:32,319 --> 00:03:37,959
+anterior solicitando eh que fosse
+
+85
+00:03:35,280 --> 00:03:42,319
+informado o CPF da pessoa que deseja
+
+86
+00:03:37,959 --> 00:03:46,159
+Abrir eu já meio que pulei uma etapa mas
+
+87
+00:03:42,319 --> 00:03:48,879
+para deixar o exemplo mais enxuto bom
+
+88
+00:03:46,159 --> 00:03:52,280
+depois de consultar a pessoa é gerada
+
+89
+00:03:48,879 --> 00:03:56,360
+uma transição para um pseudo estado de
+
+90
+00:03:52,280 --> 00:03:58,959
+escolha que é este losângulo que faz um
+
+91
+00:03:56,360 --> 00:04:00,360
+teste se for necessário como demonstra a
+
+92
+00:03:58,959 --> 00:04:03,760
+condição de guarda é gerada uma
+
+93
+00:04:00,360 --> 00:04:03,760
+transição por uma
+
+94
+00:04:03,879 --> 00:04:11,040
+Ah uma máquina de substratos uma máquina
+
+95
+00:04:08,200 --> 00:04:13,280
+de substat é como se fosse um estado
+
+96
+00:04:11,040 --> 00:04:16,040
+composto mas que não revela os seus
+
+97
+00:04:13,280 --> 00:04:18,400
+estados internos ela faz referência a um
+
+98
+00:04:16,040 --> 00:04:21,280
+processo que está detalhado em um outro
+
+99
+00:04:18,400 --> 00:04:23,759
+diagrama então eu tenho que consultar um
+
+100
+00:04:21,280 --> 00:04:25,120
+diagrama que tem o mesmo nome que essa
+
+101
+00:04:23,759 --> 00:04:28,720
+máquina de
+
+102
+00:04:25,120 --> 00:04:31,320
+substratos isso me permite reaproveitar
+
+103
+00:04:28,720 --> 00:04:33,880
+modelos já criados anteriormente deixar
+
+104
+00:04:31,320 --> 00:04:35,960
+os meus diagramas mais enxutos além de
+
+105
+00:04:33,880 --> 00:04:41,680
+que me auxilia na manutenção
+
+106
+00:04:35,960 --> 00:04:43,320
+ã Futura do meu projeto bom após eh Se
+
+107
+00:04:41,680 --> 00:04:45,440
+necessário no caso quer dizer que se é
+
+108
+00:04:43,320 --> 00:04:48,720
+necessário cadastrar um cliente
+
+109
+00:04:45,440 --> 00:04:52,160
+H novo ou se é necessário atualizar o
+
+110
+00:04:48,720 --> 00:04:54,720
+seu cadastro então se for necessário eu
+
+111
+00:04:52,160 --> 00:04:56,440
+faço referência ao processo de gerenciar
+
+112
+00:04:54,720 --> 00:04:58,759
+clientes e depois o retoro ao fluxo
+
+113
+00:04:56,440 --> 00:05:01,160
+normal caso contrário se for não se não
+
+114
+00:04:58,759 --> 00:05:02,479
+for necessário eu retornarei ao fluxo
+
+115
+00:05:01,160 --> 00:05:05,199
+normal novamente
+
+116
+00:05:02,479 --> 00:05:07,039
+ah bom mas acontece como o fluxo foi
+
+117
+00:05:05,199 --> 00:05:09,520
+dividido eu preciso de um pseud estado
+
+118
+00:05:07,039 --> 00:05:11,160
+de junção para unir o fluxo dividido o
+
+119
+00:05:09,520 --> 00:05:13,880
+pseudo estado de junção ele tem o mesmo
+
+120
+00:05:11,160 --> 00:05:15,919
+símbolo do pseud Estado Inicial Não vejo
+
+121
+00:05:13,880 --> 00:05:18,039
+diferença entre os dois mas como ele
+
+122
+00:05:15,919 --> 00:05:20,919
+está no meio do diagrama ele exerce a
+
+123
+00:05:18,039 --> 00:05:23,199
+função de unir o fluxo que foi dividido
+
+124
+00:05:20,919 --> 00:05:26,039
+anteriormente a partir desse pseud
+
+125
+00:05:23,199 --> 00:05:30,240
+estado de junção é gerada uma transição
+
+126
+00:05:26,039 --> 00:05:34,720
+uma transição representa um evento né ã
+
+127
+00:05:30,240 --> 00:05:36,840
+em que é solicitada a abertura da conta
+
+128
+00:05:34,720 --> 00:05:40,120
+então se passa o estado abrindo conta
+
+129
+00:05:36,840 --> 00:05:42,639
+onde executado o método Abrir conta como
+
+130
+00:05:40,120 --> 00:05:46,120
+representa atividade interna do tipo Du
+
+131
+00:05:42,639 --> 00:05:50,240
+após a conta ser aberta eh é gerado uma
+
+132
+00:05:46,120 --> 00:05:52,639
+transição contendo Ah o valor para
+
+133
+00:05:50,240 --> 00:05:54,759
+depósito por quê Porque existe uma regra
+
+134
+00:05:52,639 --> 00:05:56,919
+de negócio nesse Sistema de Controle
+
+135
+00:05:54,759 --> 00:05:58,800
+bancário que determina que ao abrir uma
+
+136
+00:05:56,919 --> 00:06:01,800
+conta é necessário depositar algum
+
+137
+00:05:58,800 --> 00:06:04,160
+dinheiro então é gerado uma transição
+
+138
+00:06:01,800 --> 00:06:05,639
+para uma outra máquina de substratos eu
+
+139
+00:06:04,160 --> 00:06:08,840
+sei que é uma máquina de substratos
+
+140
+00:06:05,639 --> 00:06:11,080
+porque no canto inferior esquerdo ã
+
+141
+00:06:08,840 --> 00:06:14,639
+Aliás o canto inferior direito tem um
+
+142
+00:06:11,080 --> 00:06:17,720
+símbolo de duas de dois estados
+
+143
+00:06:14,639 --> 00:06:19,240
+internos então isso aqui é uma máquina
+
+144
+00:06:17,720 --> 00:06:22,599
+de substat que faz referência ao
+
+145
+00:06:19,240 --> 00:06:25,440
+processo de realizar depósito então
+
+146
+00:06:22,599 --> 00:06:27,000
+ã para eu ter acesso a esse processo se
+
+147
+00:06:25,440 --> 00:06:28,400
+eu quiser ver os detalhes desse processo
+
+148
+00:06:27,000 --> 00:06:31,199
+eu tenho que procurar um diagrama com
+
+149
+00:06:28,400 --> 00:06:33,680
+esse nome então após essa máquina de
+
+150
+00:06:31,199 --> 00:06:35,800
+subestado ser executada é gerada uma
+
+151
+00:06:33,680 --> 00:06:38,440
+transição para um Estado final que
+
+152
+00:06:35,800 --> 00:06:40,880
+determina o fim desse
+
+153
+00:06:38,440 --> 00:06:42,319
+diagrama Aqui nós temos um outro exemplo
+
+154
+00:06:40,880 --> 00:06:43,880
+de minha de diagrama de máquina de
+
+155
+00:06:42,319 --> 00:06:46,240
+estatos referente ao processo de emissão
+
+156
+00:06:43,880 --> 00:06:48,400
+de estrato então o processo se inicia
+
+157
+00:06:46,240 --> 00:06:50,319
+com uma transição que representa a
+
+158
+00:06:48,400 --> 00:06:55,120
+informação do número da conta a partir
+
+159
+00:06:50,319 --> 00:06:59,000
+da qual deve-se gerar o extrato então se
+
+160
+00:06:55,120 --> 00:07:01,560
+a passa o estado consultando conta onde
+
+161
+00:06:59,000 --> 00:07:04,680
+executado do método consultar
+
+162
+00:07:01,560 --> 00:07:07,440
+conta se a conta for válida é gerada uma
+
+163
+00:07:04,680 --> 00:07:09,840
+transição para o estado recebendo senha
+
+164
+00:07:07,440 --> 00:07:14,319
+após a senha ser recebida é gerado um
+
+165
+00:07:09,840 --> 00:07:16,599
+estado onde será a senha será validada o
+
+166
+00:07:14,319 --> 00:07:18,800
+estado é chamado validando senia onde
+
+167
+00:07:16,599 --> 00:07:20,280
+executado o método validar senia como
+
+168
+00:07:18,800 --> 00:07:24,000
+como representa atividade interna do
+
+169
+00:07:20,280 --> 00:07:27,720
+tipo Du após isso é gerado uma transição
+
+170
+00:07:24,000 --> 00:07:29,800
+ã informando que a senha está correta
+
+171
+00:07:27,720 --> 00:07:32,599
+então se gera um estado receber dendo
+
+172
+00:07:29,800 --> 00:07:35,360
+períodos é um estado em que fica se
+
+173
+00:07:32,599 --> 00:07:37,520
+aguardando que o usuário informe os
+
+174
+00:07:35,360 --> 00:07:39,280
+períodos do extrato quando os períodos
+
+175
+00:07:37,520 --> 00:07:42,199
+foram recebidos é gerado uma transição
+
+176
+00:07:39,280 --> 00:07:45,879
+para um Estado composto chamado emitindo
+
+177
+00:07:42,199 --> 00:07:48,280
+extrato ele tem dois substat O primeiro
+
+178
+00:07:45,879 --> 00:07:50,759
+é o estado iniciando extrato onde é
+
+179
+00:07:48,280 --> 00:07:54,199
+executado o método emitir extrato
+
+180
+00:07:50,759 --> 00:07:56,479
+eh após isso é gerada uma transição
+
+181
+00:07:54,199 --> 00:07:59,000
+informando que o extrato foi iniciado
+
+182
+00:07:56,479 --> 00:08:01,960
+acontece que para emitir o extrato eu
+
+183
+00:07:59,000 --> 00:08:03,879
+tenho que consultar todos os movimentos
+
+184
+00:08:01,960 --> 00:08:07,599
+referentes àquele período da conta
+
+185
+00:08:03,879 --> 00:08:09,680
+informada então eu passo ao estado Ger
+
+186
+00:08:07,599 --> 00:08:11,759
+consultando movimento eu vou consultar o
+
+187
+00:08:09,680 --> 00:08:14,000
+primeiro movimento daquele do período
+
+188
+00:08:11,759 --> 00:08:15,639
+informado executado o método consultar
+
+189
+00:08:14,000 --> 00:08:18,800
+movimento como representa atividade
+
+190
+00:08:15,639 --> 00:08:21,479
+interna do tipo Du Mas aqui é gerado uma
+
+191
+00:08:18,800 --> 00:08:23,319
+autot transição por quê porque pode
+
+192
+00:08:21,479 --> 00:08:26,159
+haver muitos movimentos no período
+
+193
+00:08:23,319 --> 00:08:28,199
+informado então aqui é gerado uma autot
+
+194
+00:08:26,159 --> 00:08:30,159
+transição apoiada por uma condição de
+
+195
+00:08:28,199 --> 00:08:31,919
+guarda uma transição uma a transição uma
+
+196
+00:08:30,159 --> 00:08:34,360
+transição que sai do estado e volta para
+
+197
+00:08:31,919 --> 00:08:36,680
+o mesmo Estado então a condição é se
+
+198
+00:08:34,360 --> 00:08:40,279
+ainda houverem movimentos dentro do
+
+199
+00:08:36,680 --> 00:08:43,640
+período então eu volto para o estado
+
+200
+00:08:40,279 --> 00:08:46,519
+consultando conta e eu fico nessa autot
+
+201
+00:08:43,640 --> 00:08:48,760
+transição enquanto houverem movimentos
+
+202
+00:08:46,519 --> 00:08:51,200
+no período informado Quando não houverem
+
+203
+00:08:48,760 --> 00:08:54,959
+mais movimentos naquele período esse
+
+204
+00:08:51,200 --> 00:08:56,519
+estado composto encerrado e também a o
+
+205
+00:08:54,959 --> 00:08:59,800
+diagrama como um todo a máquina de
+
+206
+00:08:56,519 --> 00:09:02,160
+estados como um todo aqui no nós temos
+
+207
+00:08:59,800 --> 00:09:05,360
+um outro exemplo que enoca enfoca o
+
+208
+00:09:02,160 --> 00:09:07,440
+processo de realizar depósito Ah ele se
+
+209
+00:09:05,360 --> 00:09:08,320
+inicia com a transição de número de
+
+210
+00:09:07,440 --> 00:09:10,800
+conta
+
+211
+00:09:08,320 --> 00:09:13,680
+informado novamente é gerado o estado
+
+212
+00:09:10,800 --> 00:09:15,480
+consultando conta e é executado o método
+
+213
+00:09:13,680 --> 00:09:18,440
+consultar conta como demonstra atividade
+
+214
+00:09:15,480 --> 00:09:20,600
+interna do tipo Du se a conta for válida
+
+215
+00:09:18,440 --> 00:09:23,839
+é gerada uma transição para o estado
+
+216
+00:09:20,600 --> 00:09:26,440
+recebendo valor onde o usuário irá
+
+217
+00:09:23,839 --> 00:09:28,839
+informar o valor que deseja
+
+218
+00:09:26,440 --> 00:09:30,440
+depositar quando o valor for informado é
+
+219
+00:09:28,839 --> 00:09:32,160
+gerado uma a transição para o estado
+
+220
+00:09:30,440 --> 00:09:34,120
+depositando valor onde executado o
+
+221
+00:09:32,160 --> 00:09:39,000
+método depositar valor como demonstra
+
+222
+00:09:34,120 --> 00:09:42,000
+atividade intera do E no momento que o
+
+223
+00:09:39,000 --> 00:09:45,560
+depósito for realizado vai se gerar uma
+
+224
+00:09:42,000 --> 00:09:48,680
+transição contendo saldo atualizado E aí
+
+225
+00:09:45,560 --> 00:09:50,839
+é chamado uma máquina de substat
+
+226
+00:09:48,680 --> 00:09:52,680
+registrar eh denominada registrar
+
+227
+00:09:50,839 --> 00:09:55,240
+movimento que faz referência ao processo
+
+228
+00:09:52,680 --> 00:09:58,399
+de registrar movimento e após o
+
+229
+00:09:55,240 --> 00:10:01,040
+movimento ser registrado o a máquina de
+
+230
+00:09:58,399 --> 00:10:02,839
+estados é encerrada é necessário Chamar
+
+231
+00:10:01,040 --> 00:10:04,680
+esse processo de registrar movimento
+
+232
+00:10:02,839 --> 00:10:06,959
+porque sempre que eu depositar ou sacar
+
+233
+00:10:04,680 --> 00:10:10,279
+um valor o movimento da conta precisa
+
+234
+00:10:06,959 --> 00:10:13,079
+ser eh registrado Por uma questão de
+
+235
+00:10:10,279 --> 00:10:15,680
+histórico da conta
+
+236
+00:10:13,079 --> 00:10:17,040
+ã aqui eu tenho um outro diagrama de
+
+237
+00:10:15,680 --> 00:10:19,560
+máquina de estatus que se refere ao
+
+238
+00:10:17,040 --> 00:10:22,079
+processo de realizar saque Então esse
+
+239
+00:10:19,560 --> 00:10:24,320
+processo inicia novamente com uma
+
+240
+00:10:22,079 --> 00:10:26,800
+transição identificando o evento em que
+
+241
+00:10:24,320 --> 00:10:29,600
+o número da conta foi informado se gera
+
+242
+00:10:26,800 --> 00:10:32,640
+o estado consultando conta no momento
+
+243
+00:10:29,600 --> 00:10:35,000
+que a conta for válida é gerada uma
+
+244
+00:10:32,640 --> 00:10:36,560
+transição para o estado recebendo senha
+
+245
+00:10:35,000 --> 00:10:38,600
+Então esse aqui é um estado de espera
+
+246
+00:10:36,560 --> 00:10:41,320
+ele fica guardando que o usuário digite
+
+247
+00:10:38,600 --> 00:10:42,680
+uma senha quando a senha for informada é
+
+248
+00:10:41,320 --> 00:10:44,760
+gerada uma transição para o estado
+
+249
+00:10:42,680 --> 00:10:45,560
+validando senha onde a senha informada
+
+250
+00:10:44,760 --> 00:10:48,000
+será
+
+251
+00:10:45,560 --> 00:10:50,279
+validada como Demonstra o método validar
+
+252
+00:10:48,000 --> 00:10:51,160
+senha executado pela atividade interna
+
+253
+00:10:50,279 --> 00:10:54,279
+do tipo
+
+254
+00:10:51,160 --> 00:10:56,320
+Du se a senha for correta é gerada uma
+
+255
+00:10:54,279 --> 00:10:59,079
+transição para o estado recebendo valor
+
+256
+00:10:56,320 --> 00:11:01,959
+que é um estado que fica aguardando que
+
+257
+00:10:59,079 --> 00:11:03,320
+o usuário digite um valor e no momento
+
+258
+00:11:01,959 --> 00:11:05,839
+que o valor for informado o valor
+
+259
+00:11:03,320 --> 00:11:08,399
+referente ao que a Ao que se deseja
+
+260
+00:11:05,839 --> 00:11:10,880
+sacar se passa ao estado sacando o valor
+
+261
+00:11:08,399 --> 00:11:13,320
+onde executado o método sacar valor com
+
+262
+00:11:10,880 --> 00:11:16,560
+demonstra atividade interna do tipo Du
+
+263
+00:11:13,320 --> 00:11:19,000
+no momento que a após o saque o saldo
+
+264
+00:11:16,560 --> 00:11:20,959
+for atualizado é gerada uma transição
+
+265
+00:11:19,000 --> 00:11:23,040
+para uma máquina de estados novamente
+
+266
+00:11:20,959 --> 00:11:24,639
+uma máquina de Sub estados aliás que
+
+267
+00:11:23,040 --> 00:11:26,880
+novamente faz referência ao processo de
+
+268
+00:11:24,639 --> 00:11:29,399
+registrar movimento porque como eu falei
+
+269
+00:11:26,880 --> 00:11:31,279
+sempre que o depositar ou sacar o valor
+
+270
+00:11:29,399 --> 00:11:34,200
+é necessário registrar aquele movimento
+
+271
+00:11:31,279 --> 00:11:36,360
+específico e após isso se encerra a
+
+272
+00:11:34,200 --> 00:11:38,560
+máquina de
+
+273
+00:11:36,360 --> 00:11:40,079
+Estados e Aqui nós temos mais uma
+
+274
+00:11:38,560 --> 00:11:44,040
+máquina de estados referente ao processo
+
+275
+00:11:40,079 --> 00:11:47,000
+de encerrar conta onde eh o processo
+
+276
+00:11:44,040 --> 00:11:48,959
+inicia com a transição informando o
+
+277
+00:11:47,000 --> 00:11:50,920
+evento de solicitação de cerramento de
+
+278
+00:11:48,959 --> 00:11:53,639
+conta então
+
+279
+00:11:50,920 --> 00:11:55,959
+Eh se faz referência ao processo de
+
+280
+00:11:53,639 --> 00:11:58,760
+emissão de saldo como demonstra essa
+
+281
+00:11:55,959 --> 00:12:00,399
+máquina de substat por quê Porque antes
+
+282
+00:11:58,760 --> 00:12:03,120
+de encerrar a conta eu preciso saber
+
+283
+00:12:00,399 --> 00:12:05,399
+quanto eu tenho no saldo da conta porque
+
+284
+00:12:03,120 --> 00:12:08,680
+a conta só pode ser encerrada se o saldo
+
+285
+00:12:05,399 --> 00:12:11,680
+estiver Zerado e após
+
+286
+00:12:08,680 --> 00:12:14,800
+ã executar o processo de emissão de
+
+287
+00:12:11,680 --> 00:12:19,959
+saldo o se gera uma transição para um
+
+288
+00:12:14,800 --> 00:12:22,839
+pseudo estado de decisão onde
+
+289
+00:12:19,959 --> 00:12:24,519
+eh eu posso escolher entre dois fluxos
+
+290
+00:12:22,839 --> 00:12:27,440
+possíveis como demonstra as condições de
+
+291
+00:12:24,519 --> 00:12:29,839
+guarda que os que os apoiam se o saldo
+
+292
+00:12:27,440 --> 00:12:32,680
+for positivo então eu faço referência ao
+
+293
+00:12:29,839 --> 00:12:35,720
+processo de realizar saque que é
+
+294
+00:12:32,680 --> 00:12:38,480
+representado por esta máquina de substat
+
+295
+00:12:35,720 --> 00:12:40,000
+se o saldo for negativo eu faço
+
+296
+00:12:38,480 --> 00:12:42,160
+referência ao processo de realizar
+
+297
+00:12:40,000 --> 00:12:43,360
+depósito como demonstra é a segunda
+
+298
+00:12:42,160 --> 00:12:45,079
+máquina de
+
+299
+00:12:43,360 --> 00:12:47,800
+substratos
+
+300
+00:12:45,079 --> 00:12:50,079
+Então dependendo se o saldo for positivo
+
+301
+00:12:47,800 --> 00:12:52,360
+ou saldo negativo eu invoco processo de
+
+302
+00:12:50,079 --> 00:12:56,680
+realizar saque ou processo e realizar
+
+303
+00:12:52,360 --> 00:12:59,720
+depósito o fluxo dividido pelo pseudo no
+
+304
+00:12:56,680 --> 00:13:02,440
+de decisão ele é unido pel por pelo
+
+305
+00:12:59,720 --> 00:13:06,800
+pseudo eh estado de
+
+306
+00:13:02,440 --> 00:13:09,480
+junção e após isso eu atinjo um pseudo
+
+307
+00:13:06,800 --> 00:13:11,639
+estado decisão novamente se gera uma
+
+308
+00:13:09,480 --> 00:13:13,839
+transição para um do Estado de decisão
+
+309
+00:13:11,639 --> 00:13:16,440
+onde se verifica se é necessário
+
+310
+00:13:13,839 --> 00:13:18,120
+atualizar o cadastro do cliente Porque
+
+311
+00:13:16,440 --> 00:13:21,199
+se o cliente tiver apenas uma conta ele
+
+312
+00:13:18,120 --> 00:13:22,920
+deve ser marcado como Inativo então se
+
+313
+00:13:21,199 --> 00:13:24,480
+for necessário eu faço referência ao
+
+314
+00:13:22,920 --> 00:13:26,560
+processo de gerenciar clientes para
+
+315
+00:13:24,480 --> 00:13:29,720
+alterar o cadastro cliente como
+
+316
+00:13:26,560 --> 00:13:31,519
+demonstra essa máquina de substat
+
+317
+00:13:29,720 --> 00:13:33,920
+se não for necessário o fluxo segue
+
+318
+00:13:31,519 --> 00:13:36,240
+normal e de qualquer forma após se for
+
+319
+00:13:33,920 --> 00:13:38,079
+necessário atualizar o cadastro cliente
+
+320
+00:13:36,240 --> 00:13:40,320
+deve-se depois disso voltar a fluxo
+
+321
+00:13:38,079 --> 00:13:42,720
+normal então novamente uso o pseudo
+
+322
+00:13:40,320 --> 00:13:45,199
+estado de junção para unir os fluxos que
+
+323
+00:13:42,720 --> 00:13:47,560
+foram divididos a partir daí é gerado
+
+324
+00:13:45,199 --> 00:13:50,240
+uma transição para encerrar a conta
+
+325
+00:13:47,560 --> 00:13:52,800
+então se executa o estado encerrando
+
+326
+00:13:50,240 --> 00:13:54,680
+conta onde é disparado o método encerrar
+
+327
+00:13:52,800 --> 00:13:57,240
+conta como demonstra atividade interna
+
+328
+00:13:54,680 --> 00:14:01,680
+do tipo do e finalmente se gera uma
+
+329
+00:13:57,240 --> 00:14:04,040
+transição para o estado final que
+
+330
+00:14:01,680 --> 00:14:07,199
+encerra esse
+
+331
+00:14:04,040 --> 00:14:10,800
+diagrama e nós terminamos mais essa aula
+
+332
+00:14:07,199 --> 00:14:15,000
+sobre o diagrama de máquina de status eu
+
+333
+00:14:10,800 --> 00:14:17,680
+espero que ela tenha sido útil para
+
+334
+00:14:15,000 --> 00:14:21,079
+vocês se vocês gostaram desse vídeo eu
+
+335
+00:14:17,680 --> 00:14:23,079
+peço que vocês curtam esse vídeo
+
+336
+00:14:21,079 --> 00:14:24,720
+compartilhem com quem possa interessar
+
+337
+00:14:23,079 --> 00:14:26,959
+pelo conteúdo e se ainda não estão
+
+338
+00:14:24,720 --> 00:14:29,880
+inscritos no canal eu peço que se se
+
+339
+00:14:26,959 --> 00:14:33,800
+inscrevam obrigado pela atenção nós nos
+
+340
+00:14:29,880 --> 00:14:33,800
+vemos nas próximas aulas
+

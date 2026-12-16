@@ -1,0 +1,1536 @@
+1
+00:00:01,199 --> 00:00:05,080
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,000 --> 00:00:06,839
+de software com ênfase um ml eu sou o
+
+3
+00:00:05,080 --> 00:00:08,320
+professor gilian Gets e eu já atuo na
+
+4
+00:00:06,839 --> 00:00:10,280
+área de modelagem de software há vários
+
+5
+00:00:08,320 --> 00:00:11,679
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,280 --> 00:00:13,160
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,679 --> 00:00:14,799
+diversas palestras e cursos técnicos
+
+8
+00:00:13,160 --> 00:00:18,039
+sobre modelagem de software utilizando a
+
+9
+00:00:14,799 --> 00:00:20,359
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:18,039 --> 00:00:22,560
+abordar a área de verificação e
+
+11
+00:00:20,359 --> 00:00:24,720
+validação de software que é uma área
+
+12
+00:00:22,560 --> 00:00:27,840
+essencial para garantir a qualidade de
+
+13
+00:00:24,720 --> 00:00:30,840
+um software Então vamos iniciar esse
+
+14
+00:00:27,840 --> 00:00:30,840
+conteúdo
+
+15
+00:00:33,600 --> 00:00:37,200
+então nessa Essa vai ser a primeira aula
+
+16
+00:00:35,440 --> 00:00:40,160
+sobre verificação e validação então eu
+
+17
+00:00:37,200 --> 00:00:42,879
+vou introduzir alguns conceitos básicos
+
+18
+00:00:40,160 --> 00:00:45,559
+sobre essa
+
+19
+00:00:42,879 --> 00:00:47,039
+área então vamos comear com uma
+
+20
+00:00:45,559 --> 00:00:50,320
+definição
+
+21
+00:00:47,039 --> 00:00:52,840
+básica O que é verificação e o que é
+
+22
+00:00:50,320 --> 00:00:56,000
+validação verificação ela tenta
+
+23
+00:00:52,840 --> 00:00:59,239
+responder a pergunta estamos construindo
+
+24
+00:00:56,000 --> 00:01:01,800
+o produto de maneira correta então a
+
+25
+00:00:59,239 --> 00:01:04,040
+verificação ela tenta determinar se o
+
+26
+00:01:01,800 --> 00:01:06,680
+software está de acordo com o que foi
+
+27
+00:01:04,040 --> 00:01:08,759
+solicitado e especificado tenta
+
+28
+00:01:06,680 --> 00:01:10,840
+determinar se está se construindo o
+
+29
+00:01:08,759 --> 00:01:14,920
+software de acordo com o que foi
+
+30
+00:01:10,840 --> 00:01:17,320
+planejado já a validação ela é bastante
+
+31
+00:01:14,920 --> 00:01:19,600
+mais complexa porque ela tenta responder
+
+32
+00:01:17,320 --> 00:01:23,200
+à pergunta se estamos construindo o
+
+33
+00:01:19,600 --> 00:01:26,720
+produto correto ela tenta determinar se
+
+34
+00:01:23,200 --> 00:01:29,960
+o software que está sob desenvolvimento
+
+35
+00:01:26,720 --> 00:01:31,240
+realmente irá atender às necessidades da
+
+36
+00:01:29,960 --> 00:01:33,759
+das partes
+
+37
+00:01:31,240 --> 00:01:36,960
+interessadas partes interessadas Como já
+
+38
+00:01:33,759 --> 00:01:39,320
+foi falado em outras aulas eh são todas
+
+39
+00:01:36,960 --> 00:01:41,880
+as pessoas que serão afetadas pelo
+
+40
+00:01:39,320 --> 00:01:43,759
+software de alguma maneira então a
+
+41
+00:01:41,880 --> 00:01:46,479
+validação é muito mais complexa muita
+
+42
+00:01:43,759 --> 00:01:48,920
+muito mais profunda e muitas vezes Ela
+
+43
+00:01:46,479 --> 00:01:51,600
+implica numa espécie de consultoria
+
+44
+00:01:48,920 --> 00:01:54,320
+porque eh muitas vezes as partes
+
+45
+00:01:51,600 --> 00:01:57,719
+interessadas elas não sabem se expressar
+
+46
+00:01:54,320 --> 00:02:00,240
+corretamente em termos de conseguir eh
+
+47
+00:01:57,719 --> 00:02:02,159
+passar para a equipe de desenvolvimento
+
+48
+00:02:00,240 --> 00:02:04,320
+o que elas desejam que o software faça o
+
+49
+00:02:02,159 --> 00:02:06,000
+que elas precisam que o software faça na
+
+50
+00:02:04,320 --> 00:02:08,360
+verdade muitas vezes elas não conseguem
+
+51
+00:02:06,000 --> 00:02:10,560
+conceber muitas das possibilidades que
+
+52
+00:02:08,360 --> 00:02:12,959
+um software poderia trazer para elas
+
+53
+00:02:10,560 --> 00:02:14,480
+Então faz parte da validação às vezes
+
+54
+00:02:12,959 --> 00:02:16,120
+sugerir muitas
+
+55
+00:02:14,480 --> 00:02:18,319
+ã
+
+56
+00:02:16,120 --> 00:02:21,200
+funcionalidades muitos
+
+57
+00:02:18,319 --> 00:02:23,319
+comportamentos sugerir que se modifique
+
+58
+00:02:21,200 --> 00:02:25,800
+a forma como a informação é tratada pela
+
+59
+00:02:23,319 --> 00:02:29,080
+empresa para que a empresa estor mais
+
+60
+00:02:25,800 --> 00:02:31,840
+competitiva então a validação é bastante
+
+61
+00:02:29,080 --> 00:02:31,840
+mais complexa
+
+62
+00:02:32,080 --> 00:02:36,920
+então a verificação ela tenta garantir
+
+63
+00:02:34,800 --> 00:02:39,480
+que o produto que está sendo
+
+64
+00:02:36,920 --> 00:02:41,000
+desenvolvido está de acordo com a
+
+65
+00:02:39,480 --> 00:02:42,280
+especificação de requisitos a
+
+66
+00:02:41,000 --> 00:02:44,680
+especificação de requisitos é um
+
+67
+00:02:42,280 --> 00:02:48,720
+documento ou conjunto de documentos que
+
+68
+00:02:44,680 --> 00:02:51,000
+contém o detalhamento dos requisitos das
+
+69
+00:02:48,720 --> 00:02:53,519
+funcionalidades que o software precisa
+
+70
+00:02:51,000 --> 00:02:57,480
+ser atendido precisa ser precisa atender
+
+71
+00:02:53,519 --> 00:02:59,959
+a partir da da elicitação e análise dos
+
+72
+00:02:57,480 --> 00:03:02,920
+requisitos
+
+73
+00:02:59,959 --> 00:03:05,799
+então a verificação ela tenta garantir
+
+74
+00:03:02,920 --> 00:03:09,799
+que o produto sob desenvolvimento Está
+
+75
+00:03:05,799 --> 00:03:11,560
+correto consistente completo com relação
+
+76
+00:03:09,799 --> 00:03:14,560
+à especificação de
+
+77
+00:03:11,560 --> 00:03:19,239
+requisitos em cada fase do ciclo de
+
+78
+00:03:14,560 --> 00:03:19,239
+desenvolvimento e também entre essas
+
+79
+00:03:19,400 --> 00:03:25,080
+fases já a validação ela tenta garantir
+
+80
+00:03:22,799 --> 00:03:26,959
+que o produto realmente satisfaz as
+
+81
+00:03:25,080 --> 00:03:32,080
+necessidades dos clientes
+
+82
+00:03:26,959 --> 00:03:35,080
+eh ele vai além da verificação se o
+
+83
+00:03:32,080 --> 00:03:37,519
+produto está de acordo com o que foi
+
+84
+00:03:35,080 --> 00:03:40,599
+especificado implica em uma análise
+
+85
+00:03:37,519 --> 00:03:42,560
+muito mais profunda dos requisitos e das
+
+86
+00:03:40,599 --> 00:03:47,799
+necessidades reais das partes
+
+87
+00:03:42,560 --> 00:03:49,879
+interessadas então muitas vezes ao Se
+
+88
+00:03:47,799 --> 00:03:54,040
+começar a projetar um
+
+89
+00:03:49,879 --> 00:03:55,280
+software ao se iniciar a a a desenvolver
+
+90
+00:03:54,040 --> 00:03:57,840
+a engenheria de requisitos de um
+
+91
+00:03:55,280 --> 00:04:01,120
+software é necessário surgir muitas
+
+92
+00:03:57,840 --> 00:04:04,319
+mudanças muitas alter as ao que foi
+
+93
+00:04:01,120 --> 00:04:07,959
+solicitado e isso precisa ser feito com
+
+94
+00:04:04,319 --> 00:04:10,159
+bastante tato e experiência Porque
+
+95
+00:04:07,959 --> 00:04:11,959
+dependendo da forma como foi falado as
+
+96
+00:04:10,159 --> 00:04:13,040
+partes interessadas podem não gostar das
+
+97
+00:04:11,959 --> 00:04:16,759
+sugestões
+
+98
+00:04:13,040 --> 00:04:18,959
+então é preciso falar com certo jeito
+
+99
+00:04:16,759 --> 00:04:22,199
+sugerir possibilidades que não haviam
+
+100
+00:04:18,959 --> 00:04:25,199
+sido aventadas sugerir possibilidades e
+
+101
+00:04:22,199 --> 00:04:27,680
+explicar por essas alternativas seri
+
+102
+00:04:25,199 --> 00:04:30,720
+melhor de forma a tornar a empresa mais
+
+103
+00:04:27,680 --> 00:04:34,440
+competitiva ou permitir que o desempenho
+
+104
+00:04:30,720 --> 00:04:36,960
+do software seja melhor ou que ah a
+
+105
+00:04:34,440 --> 00:04:40,120
+forma que os usuários utilizam o
+
+106
+00:04:36,960 --> 00:04:43,479
+software seja mais agradável ã seja mais
+
+107
+00:04:40,120 --> 00:04:46,400
+fácil seja mais intuitiva que facilitem
+
+108
+00:04:43,479 --> 00:04:51,280
+a vida dos usuários
+
+109
+00:04:46,400 --> 00:04:53,840
+finais bom então a validação ela tenta
+
+110
+00:04:51,280 --> 00:04:56,199
+demonstrar que o software realmente fará
+
+111
+00:04:53,840 --> 00:04:57,960
+o que as partes interessadas esperam e
+
+112
+00:04:56,199 --> 00:05:01,199
+precisam que ele
+
+113
+00:04:57,960 --> 00:05:03,240
+faça apesar de elas talvez não terem
+
+114
+00:05:01,199 --> 00:05:04,919
+conseguido expressar totalmente o que
+
+115
+00:05:03,240 --> 00:05:07,440
+elas esperam e
+
+116
+00:05:04,919 --> 00:05:10,199
+precisam então a validação ela é
+
+117
+00:05:07,440 --> 00:05:12,960
+essencial por as especificações e
+
+118
+00:05:10,199 --> 00:05:16,400
+requisitos às vezes não refletem
+
+119
+00:05:12,960 --> 00:05:19,120
+totalmente ou completamente os desejos e
+
+120
+00:05:16,400 --> 00:05:22,199
+as necessidades reais ou completas das
+
+121
+00:05:19,120 --> 00:05:24,479
+partes interessadas então a validação
+
+122
+00:05:22,199 --> 00:05:26,479
+não não se pode se ater simplesmente é o
+
+123
+00:05:24,479 --> 00:05:28,840
+que foi solicitado é preciso verificar
+
+124
+00:05:26,479 --> 00:05:30,759
+se o que foi solicitado é realmente o
+
+125
+00:05:28,840 --> 00:05:33,240
+que a empresa precisa é realmente o que
+
+126
+00:05:30,759 --> 00:05:34,770
+as partes interessadas precisa precisam
+
+127
+00:05:33,240 --> 00:05:37,360
+e fazer sugestões
+
+128
+00:05:34,770 --> 00:05:40,039
+[Música]
+
+129
+00:05:37,360 --> 00:05:42,120
+aqui nós vamos dar um exemplo prático de
+
+130
+00:05:40,039 --> 00:05:44,520
+verificação e validação é o primeiro
+
+131
+00:05:42,120 --> 00:05:47,680
+exemplo então aqui nós enfocamos uma
+
+132
+00:05:44,520 --> 00:05:50,479
+situação onde há Um fabricante de rolhas
+
+133
+00:05:47,680 --> 00:05:52,240
+para garrafas de vinho Então dependendo
+
+134
+00:05:50,479 --> 00:05:54,680
+do material que vai ser utilizado na
+
+135
+00:05:52,240 --> 00:05:57,520
+fabricação de uma rolha ele pode
+
+136
+00:05:54,680 --> 00:05:59,639
+influenciar no Gosto do Vinho então nós
+
+137
+00:05:57,520 --> 00:06:02,759
+temos um fabricante que ele fabrica
+
+138
+00:05:59,639 --> 00:06:04,919
+rolhas para garrafas de vinho então o
+
+139
+00:06:02,759 --> 00:06:08,440
+fabricante ele recebe uma solicitação de
+
+140
+00:06:04,919 --> 00:06:10,199
+rolhas de um determinado material com um
+
+141
+00:06:08,440 --> 00:06:12,960
+determinado diâmetro e com um
+
+142
+00:06:10,199 --> 00:06:15,319
+determinado comprimento o fabricante ele
+
+143
+00:06:12,960 --> 00:06:18,160
+irá produzir as rolhas no momento que
+
+144
+00:06:15,319 --> 00:06:21,440
+ele produzir essas rolhas ele irá testar
+
+145
+00:06:18,160 --> 00:06:25,199
+o material o diâmetro e o comprimento
+
+146
+00:06:21,440 --> 00:06:27,479
+ele vai verificar se o material das
+
+147
+00:06:25,199 --> 00:06:29,080
+rolhas é o que foi solicitado se as
+
+148
+00:06:27,479 --> 00:06:31,680
+rolhas possuem o diâmetro e o
+
+149
+00:06:29,080 --> 00:06:33,599
+comprimento que foi pedido Então nesse
+
+150
+00:06:31,680 --> 00:06:37,120
+momento ele fez uma verificação do que
+
+151
+00:06:33,599 --> 00:06:40,840
+foi produzido então ele Pode garantir o
+
+152
+00:06:37,120 --> 00:06:43,440
+meu produto atende ao que foi
+
+153
+00:06:40,840 --> 00:06:45,120
+solicitado
+
+154
+00:06:43,440 --> 00:06:48,919
+já
+
+155
+00:06:45,120 --> 00:06:52,680
+aliás no entanto verificar não significa
+
+156
+00:06:48,919 --> 00:06:56,039
+que o fabricante tenha certeza que o
+
+157
+00:06:52,680 --> 00:06:58,520
+produto dele satisfará o cliente Ele
+
+158
+00:06:56,039 --> 00:07:01,479
+apenas tem certeza que o produto dele
+
+159
+00:06:58,520 --> 00:07:05,639
+está de acordo com que foi
+
+160
+00:07:01,479 --> 00:07:08,319
+pedido para garantir que o produto dele
+
+161
+00:07:05,639 --> 00:07:11,280
+satisfaz o cliente ele precisaria pegar
+
+162
+00:07:08,319 --> 00:07:14,319
+algumas rolhas e fechar algumas garrafas
+
+163
+00:07:11,280 --> 00:07:16,479
+do cliente aí sim ele faria uma
+
+164
+00:07:14,319 --> 00:07:19,919
+validação do produto ele poderia ter
+
+165
+00:07:16,479 --> 00:07:22,720
+certeza que as rolhas deles funcionam
+
+166
+00:07:19,919 --> 00:07:24,960
+satisfazem as necessidades do cliente
+
+167
+00:07:22,720 --> 00:07:27,199
+mas ele não Pode garantir que elas estão
+
+168
+00:07:24,960 --> 00:07:29,039
+de acordo com o especificado verificação
+
+169
+00:07:27,199 --> 00:07:30,720
+é uma coisa validação é outra por isso é
+
+170
+00:07:29,039 --> 00:07:33,039
+preciso faz fazer as
+
+171
+00:07:30,720 --> 00:07:35,919
+duas
+
+172
+00:07:33,039 --> 00:07:38,879
+então Aqui nós temos um outro exemplo
+
+173
+00:07:35,919 --> 00:07:41,479
+Ah nós temos uma situação de um
+
+174
+00:07:38,879 --> 00:07:44,800
+departamento de trânsito que ele
+
+175
+00:07:41,479 --> 00:07:48,440
+autoriza pessoas A dirigirem veículos
+
+176
+00:07:44,800 --> 00:07:51,599
+para poder emitir essa autorização esse
+
+177
+00:07:48,440 --> 00:07:53,800
+departamento ele estabeleceu um padrão
+
+178
+00:07:51,599 --> 00:07:56,000
+de conhecimentos que os motoristas devem
+
+179
+00:07:53,800 --> 00:07:56,840
+possuir um conjunto de habilidades que
+
+180
+00:07:56,000 --> 00:08:00,840
+eles
+
+181
+00:07:56,840 --> 00:08:04,240
+devem possuir e e um conjunto de de
+
+182
+00:08:00,840 --> 00:08:07,560
+atitudes que eles devem ter quando
+
+183
+00:08:04,240 --> 00:08:10,319
+dirigindo no momento que um motorista
+
+184
+00:08:07,560 --> 00:08:12,319
+ele atender a esses requisitos ele será
+
+185
+00:08:10,319 --> 00:08:14,639
+autorizado a dirigir vai receber uma
+
+186
+00:08:12,319 --> 00:08:17,639
+carteira de
+
+187
+00:08:14,639 --> 00:08:20,199
+motorista então quando se aplicam os
+
+188
+00:08:17,639 --> 00:08:22,479
+testes teóricos e práticos a um
+
+189
+00:08:20,199 --> 00:08:24,520
+candidato a motorista nós estamos
+
+190
+00:08:22,479 --> 00:08:27,440
+verificando se o candidato possui o
+
+191
+00:08:24,520 --> 00:08:30,039
+conhecimento habilidades e atitudes
+
+192
+00:08:27,440 --> 00:08:33,800
+necessários para que ele possa receber
+
+193
+00:08:30,039 --> 00:08:36,880
+uma carteira de motorista agora eu não
+
+194
+00:08:33,800 --> 00:08:39,800
+tenho garantia que quando o c o
+
+195
+00:08:36,880 --> 00:08:43,719
+motorista realmente começar a dirigir na
+
+196
+00:08:39,800 --> 00:08:45,839
+no mundo real nas ruas e estradas se ele
+
+197
+00:08:43,719 --> 00:08:48,120
+realmente vai obedecer ao que lhe foi
+
+198
+00:08:45,839 --> 00:08:50,000
+ensinado somente quando nós observarmos
+
+199
+00:08:48,120 --> 00:08:53,720
+ele dirigindo no mundo real é que nós
+
+200
+00:08:50,000 --> 00:08:57,320
+estaremos validando a sua
+
+201
+00:08:53,720 --> 00:08:58,880
+competência então resumindo verificar é
+
+202
+00:08:57,320 --> 00:09:01,480
+determinar se o produto está de acordo
+
+203
+00:08:58,880 --> 00:09:03,360
+com o que foi foi pedido e planejado já
+
+204
+00:09:01,480 --> 00:09:07,040
+validar é determinar se o produto é
+
+205
+00:09:03,360 --> 00:09:11,200
+realmente adequado para o propósito
+
+206
+00:09:07,040 --> 00:09:14,240
+desejado validar é muito mais complexo a
+
+207
+00:09:11,200 --> 00:09:17,680
+validação exige um nível de de
+
+208
+00:09:14,240 --> 00:09:17,680
+dificuldade muito mais alto
+
+209
+00:09:18,399 --> 00:09:25,519
+Ah então o objetivo dos processos de
+
+210
+00:09:21,279 --> 00:09:29,399
+verificação e validação é determinar a
+
+211
+00:09:25,519 --> 00:09:32,920
+confiança de que o software está pronto
+
+212
+00:09:29,399 --> 00:09:33,880
+para ser utilizado dentro do nível de
+
+213
+00:09:32,920 --> 00:09:37,480
+exigência
+
+214
+00:09:33,880 --> 00:09:40,640
+ah esperado pelos usuários esperado
+
+215
+00:09:37,480 --> 00:09:43,279
+pelas instituições que controlam esse
+
+216
+00:09:40,640 --> 00:09:45,600
+software então um processo de
+
+217
+00:09:43,279 --> 00:09:47,800
+verificação e validação ele garante que
+
+218
+00:09:45,600 --> 00:09:50,279
+o sistema ele é bom o suficiente para o
+
+219
+00:09:47,800 --> 00:09:50,279
+que ele se
+
+220
+00:09:50,800 --> 00:09:56,720
+destina então de acordo com o
+
+221
+00:09:53,360 --> 00:09:59,600
+summerville o nível de confiança irá
+
+222
+00:09:56,720 --> 00:10:02,040
+depender de vários fatores entre eles do
+
+223
+00:09:59,600 --> 00:10:06,399
+propósito do software das expectativas
+
+224
+00:10:02,040 --> 00:10:06,399
+dos usuários e do atual ambiente de
+
+225
+00:10:06,440 --> 00:10:10,800
+Marketing com relação ao propósito do
+
+226
+00:10:08,640 --> 00:10:14,079
+software o software precisa ser
+
+227
+00:10:10,800 --> 00:10:16,839
+confiável no nível necessário então em
+
+228
+00:10:14,079 --> 00:10:19,560
+uma situação em que um software ele se
+
+229
+00:10:16,839 --> 00:10:23,120
+trata de um sistema crítico do qual
+
+230
+00:10:19,560 --> 00:10:25,320
+dependem vidas humanas do qual podem
+
+231
+00:10:23,120 --> 00:10:28,920
+causar acidentes
+
+232
+00:10:25,320 --> 00:10:31,480
+graves do qual pode haver uma grande
+
+233
+00:10:28,920 --> 00:10:32,920
+perda de Capital uma grande perda de
+
+234
+00:10:31,480 --> 00:10:35,839
+recursos ou uma grande perda de
+
+235
+00:10:32,920 --> 00:10:37,639
+informações importantes um software que
+
+236
+00:10:35,839 --> 00:10:39,639
+se destine a um controle de aeroporto a
+
+237
+00:10:37,639 --> 00:10:42,040
+um sistema militar a um órgão de
+
+238
+00:10:39,639 --> 00:10:44,360
+segurança do governo então o nível de
+
+239
+00:10:42,040 --> 00:10:48,000
+confiança precisa ser muito alto ISO
+
+240
+00:10:44,360 --> 00:10:52,399
+significa que a o software precisa ser
+
+241
+00:10:48,000 --> 00:10:56,639
+verificado validado e testado com muita
+
+242
+00:10:52,399 --> 00:10:59,800
+ênfase o mais exaustivamente possível já
+
+243
+00:10:56,639 --> 00:11:01,639
+se se tratar de um protótipo que e está
+
+244
+00:10:59,800 --> 00:11:03,839
+sendo desenvolvido para demonstrar as
+
+245
+00:11:01,639 --> 00:11:06,800
+ideias de Novos Produtos então o nível
+
+246
+00:11:03,839 --> 00:11:10,000
+de confiança naquele momento ainda não é
+
+247
+00:11:06,800 --> 00:11:13,040
+alto certo e também se o software não
+
+248
+00:11:10,000 --> 00:11:15,279
+tem esse nível de criticidade tão alta
+
+249
+00:11:13,040 --> 00:11:17,880
+então o nível de confiança não precisa
+
+250
+00:11:15,279 --> 00:11:21,399
+ser Tão Profundo Então depende do
+
+251
+00:11:17,880 --> 00:11:25,399
+propósito do software para garantir se
+
+252
+00:11:21,399 --> 00:11:26,880
+ele está adequado ou não Qual o nível de
+
+253
+00:11:25,399 --> 00:11:29,560
+verificação e validação que deve ser
+
+254
+00:11:26,880 --> 00:11:32,200
+aplicado a ele
+
+255
+00:11:29,560 --> 00:11:34,720
+Ah um outro item são as expectativas dos
+
+256
+00:11:32,200 --> 00:11:36,600
+usuários então devido às experiências
+
+257
+00:11:34,720 --> 00:11:39,839
+que os usuários já tiveram com softwares
+
+258
+00:11:36,600 --> 00:11:41,880
+anteriores existem empresas que já eh
+
+259
+00:11:39,839 --> 00:11:43,839
+possuem software Há muitas décadas então
+
+260
+00:11:41,880 --> 00:11:45,959
+usuários mais antigos podem ter tido
+
+261
+00:11:43,839 --> 00:11:48,880
+experiências com vários softwares ao
+
+262
+00:11:45,959 --> 00:11:51,200
+longo de sua carreira então elas podem
+
+263
+00:11:48,880 --> 00:11:52,680
+ter expectativas mais baixas a respeito
+
+264
+00:11:51,200 --> 00:11:54,120
+da qualidade do software de acordo com a
+
+265
+00:11:52,680 --> 00:11:56,040
+sua experiência já esperam que o
+
+266
+00:11:54,120 --> 00:11:58,079
+software apresente algumas falhas no
+
+267
+00:11:56,040 --> 00:12:00,600
+início então quando o novo o novo
+
+268
+00:11:58,079 --> 00:12:03,560
+software instalado os usuários podem
+
+269
+00:12:00,600 --> 00:12:05,639
+tolerar um certo grau de falhas desde
+
+270
+00:12:03,560 --> 00:12:07,880
+que os benefícios que o software traga
+
+271
+00:12:05,639 --> 00:12:10,399
+compensem os custos da recuperação
+
+272
+00:12:07,880 --> 00:12:12,279
+dessas falhas então espera-se que o
+
+273
+00:12:10,399 --> 00:12:14,399
+software se torne mais confiável nas
+
+274
+00:12:12,279 --> 00:12:16,680
+versões
+
+275
+00:12:14,399 --> 00:12:18,680
+seguintes já com relação ao ambiente
+
+276
+00:12:16,680 --> 00:12:20,519
+marketing o ambiente marketing ele leva
+
+277
+00:12:18,680 --> 00:12:22,680
+em conta vários fatores como os produtos
+
+278
+00:12:20,519 --> 00:12:25,480
+concorrentes o preço que os clientes
+
+279
+00:12:22,680 --> 00:12:26,600
+estão disposta a pagar os prazos para
+
+280
+00:12:25,480 --> 00:12:28,639
+entrega do
+
+281
+00:12:26,600 --> 00:12:32,839
+sistema vamos falar um pouquinho sobre
+
+282
+00:12:28,639 --> 00:12:34,800
+cada um esses itens então ah em um
+
+283
+00:12:32,839 --> 00:12:37,839
+ambiente competitivo
+
+284
+00:12:34,800 --> 00:12:39,639
+ah eventualmente uma empresa ela pode
+
+285
+00:12:37,839 --> 00:12:41,839
+lançar um produto antes que ele tenha
+
+286
+00:12:39,639 --> 00:12:42,880
+sido totalmente verificado validado e
+
+287
+00:12:41,839 --> 00:12:46,440
+testado
+
+288
+00:12:42,880 --> 00:12:48,839
+Ah isso pode ser necessário a empresa
+
+289
+00:12:46,440 --> 00:12:51,320
+pode considerar isso necessário uma vez
+
+290
+00:12:48,839 --> 00:12:53,399
+que existem outras empresas concorrentes
+
+291
+00:12:51,320 --> 00:12:55,480
+que estão para lançar produtos
+
+292
+00:12:53,399 --> 00:12:58,000
+semelhantes então elas podem lançar um
+
+293
+00:12:55,480 --> 00:13:00,959
+produto não tão bem testado a um preço
+
+294
+00:12:58,000 --> 00:13:02,600
+razoavelmente barato que compensaria o
+
+295
+00:13:00,959 --> 00:13:04,240
+seu baixo nível de confiabilidade os
+
+296
+00:13:02,600 --> 00:13:07,160
+usuários aceitariam esse baixo nível de
+
+297
+00:13:04,240 --> 00:13:10,240
+confiabilidade esperando que novas
+
+298
+00:13:07,160 --> 00:13:13,920
+versões fossem forem lançadas brevemente
+
+299
+00:13:10,240 --> 00:13:17,279
+para contornar esse problema então tem
+
+300
+00:13:13,920 --> 00:13:21,120
+muitas empresas que tem essa atitude
+
+301
+00:13:17,279 --> 00:13:21,120
+agressiva no mercado
+
+302
+00:13:21,399 --> 00:13:28,000
+ã Fala um pouquinho sobre inspeções ou
+
+303
+00:13:25,279 --> 00:13:31,000
+revisões por pares e comparar com testes
+
+304
+00:13:28,000 --> 00:13:34,959
+então inspeções elas são uma técnica
+
+305
+00:13:31,000 --> 00:13:37,880
+estática de examinar o produto sobre
+
+306
+00:13:34,959 --> 00:13:39,800
+desenvolvimento e inspeções diferentes
+
+307
+00:13:37,880 --> 00:13:41,079
+dos Testes elas podem ser utilizadas em
+
+308
+00:13:39,800 --> 00:13:42,880
+todos os estágios do ciclo de
+
+309
+00:13:41,079 --> 00:13:44,680
+desenvolvimento em todos os seus em
+
+310
+00:13:42,880 --> 00:13:47,160
+todos os artefatos produzidos por ele
+
+311
+00:13:44,680 --> 00:13:48,480
+artefato é qualquer produto é qualquer é
+
+312
+00:13:47,160 --> 00:13:50,759
+qualquer
+
+313
+00:13:48,480 --> 00:13:53,720
+ã resultado
+
+314
+00:13:50,759 --> 00:13:55,120
+qualquer tudo que for desenvolvido ao
+
+315
+00:13:53,720 --> 00:13:57,199
+longo do ciclo de desenvolvimento é
+
+316
+00:13:55,120 --> 00:14:00,920
+considerado artefato então o artefato
+
+317
+00:13:57,199 --> 00:14:04,000
+ele pode ser documento pode ser modelo
+
+318
+00:14:00,920 --> 00:14:07,040
+pode ser diagrama pode ser caso de teste
+
+319
+00:14:04,000 --> 00:14:09,680
+pode ser código entre outras
+
+320
+00:14:07,040 --> 00:14:11,959
+possibilidades Então as inspeções elas
+
+321
+00:14:09,680 --> 00:14:13,399
+podem ser aplicadas em todos os estádios
+
+322
+00:14:11,959 --> 00:14:15,800
+do ciclo de desenvolvimento e serem
+
+323
+00:14:13,399 --> 00:14:19,160
+aplicadas a qualquer artefato produzido
+
+324
+00:14:15,800 --> 00:14:22,199
+por um ciclo de desenvolvimento
+
+325
+00:14:19,160 --> 00:14:24,279
+Ah então como eu falei elas podem
+
+326
+00:14:22,199 --> 00:14:25,279
+analisar e verificar qualquer artefato
+
+327
+00:14:24,279 --> 00:14:27,399
+que pode ser um documento de
+
+328
+00:14:25,279 --> 00:14:30,000
+especificação de requisitos um modelo de
+
+329
+00:14:27,399 --> 00:14:31,920
+projeto um modelo arquitetural casos de
+
+330
+00:14:30,000 --> 00:14:34,880
+testes resultados desses testes e o
+
+331
+00:14:31,920 --> 00:14:37,480
+próprio código fonte
+
+332
+00:14:34,880 --> 00:14:40,519
+Ah já os testes software eles são
+
+333
+00:14:37,480 --> 00:14:43,560
+dinâmicos eles são aplicados ao código
+
+334
+00:14:40,519 --> 00:14:46,279
+propriamente dito em geral ao código
+
+335
+00:14:43,560 --> 00:14:49,120
+funcionando então eles executam o
+
+336
+00:14:46,279 --> 00:14:54,079
+software com dados de teste e tentam
+
+337
+00:14:49,120 --> 00:14:57,000
+determinar se as saídas os o o
+
+338
+00:14:54,079 --> 00:15:00,160
+comportamento demonstrado pelo software
+
+339
+00:14:57,000 --> 00:15:02,320
+ou parte dele Está correto Então se
+
+340
+00:15:00,160 --> 00:15:04,160
+analisam os resultados obtidos o
+
+341
+00:15:02,320 --> 00:15:07,079
+comportamento das funcionalidades o
+
+342
+00:15:04,160 --> 00:15:09,240
+desempenho ã dessas
+
+343
+00:15:07,079 --> 00:15:13,399
+funcionalidades
+
+344
+00:15:09,240 --> 00:15:15,680
+então testes eles são dinâmicos porque
+
+345
+00:15:13,399 --> 00:15:18,320
+eles trabalham normalmente com a
+
+346
+00:15:15,680 --> 00:15:20,079
+execução do software enquanto que
+
+347
+00:15:18,320 --> 00:15:23,160
+inspeções são estáticas porque elas
+
+348
+00:15:20,079 --> 00:15:25,880
+analisam o software sem precisar
+
+349
+00:15:23,160 --> 00:15:27,959
+executá-lo isso pode eh ter várias
+
+350
+00:15:25,880 --> 00:15:31,440
+vantagens em relação aos
+
+351
+00:15:27,959 --> 00:15:34,040
+testes porque um erro pode causar
+
+352
+00:15:31,440 --> 00:15:37,800
+diversos outros erros no código enquanto
+
+353
+00:15:34,040 --> 00:15:39,920
+que as inspeções elas identificam erros
+
+354
+00:15:37,800 --> 00:15:42,319
+e anomalias reais um teste ele pode
+
+355
+00:15:39,920 --> 00:15:45,839
+identificar um erro primário e depois
+
+356
+00:15:42,319 --> 00:15:48,319
+diversos erros que são h o resultado
+
+357
+00:15:45,839 --> 00:15:50,680
+desse erro original então não se tem
+
+358
+00:15:48,319 --> 00:15:53,440
+certeza que os vários daqueles erros
+
+359
+00:15:50,680 --> 00:15:55,360
+realmente eh são reais ou se são apenas
+
+360
+00:15:53,440 --> 00:15:59,000
+um
+
+361
+00:15:55,360 --> 00:16:00,240
+ã uma segund um segundo resultado de um
+
+362
+00:15:59,000 --> 00:16:03,519
+um determinado
+
+363
+00:16:00,240 --> 00:16:07,480
+erro do código
+
+364
+00:16:03,519 --> 00:16:09,959
+agora inspeções e testes elas não são
+
+365
+00:16:07,480 --> 00:16:13,120
+mutuamente exclusivas elas se
+
+366
+00:16:09,959 --> 00:16:15,440
+complementam deve-se usar inspeções e
+
+367
+00:16:13,120 --> 00:16:16,880
+deve-se usar testes na verdade existem
+
+368
+00:16:15,440 --> 00:16:18,519
+vários tipos de inspeções nós vamos
+
+369
+00:16:16,880 --> 00:16:19,600
+falar sobre algumas delas ao longo das
+
+370
+00:16:18,519 --> 00:16:23,279
+nossas
+
+371
+00:16:19,600 --> 00:16:25,519
+aulas então nós concluímos
+
+372
+00:16:23,279 --> 00:16:29,440
+essa primeira
+
+373
+00:16:25,519 --> 00:16:31,720
+parte sobre a área de verifica ção e
+
+374
+00:16:29,440 --> 00:16:34,759
+validação eu espero que vocês tenham
+
+375
+00:16:31,720 --> 00:16:37,720
+gostado dessa aula Se vocês consideraram
+
+376
+00:16:34,759 --> 00:16:41,040
+eh essa aula
+
+377
+00:16:37,720 --> 00:16:43,319
+ã razoável se vocês ao verificarem e
+
+378
+00:16:41,040 --> 00:16:45,399
+validarem esta aula consideraram ela
+
+379
+00:16:43,319 --> 00:16:47,720
+adequada ao propósito a qual ela se
+
+380
+00:16:45,399 --> 00:16:49,480
+destina eu peço que vocês curtam esse
+
+381
+00:16:47,720 --> 00:16:50,720
+vídeo compartilh com quem possa
+
+382
+00:16:49,480 --> 00:16:51,920
+interessar e se ainda não estão
+
+383
+00:16:50,720 --> 00:16:56,519
+inscritos no canal eu peço que se
+
+384
+00:16:51,920 --> 00:16:56,519
+inscrevam obrigado pela atenção
+

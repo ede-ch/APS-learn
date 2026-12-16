@@ -1,0 +1,4504 @@
+1
+00:00:00,840 --> 00:00:03,360
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:02,160 --> 00:00:05,520
+Engenharia de Software com ênfase em
+
+3
+00:00:03,360 --> 00:00:06,920
+UML. Eu sou o professor Gerenes Guetes e
+
+4
+00:00:05,520 --> 00:00:08,360
+eu já atuo na área de modelagem de
+
+5
+00:00:06,920 --> 00:00:09,800
+software há vários anos.
+
+6
+00:00:08,360 --> 00:00:11,640
+Eu tenho quatro livros publicados sobre
+
+7
+00:00:09,800 --> 00:00:13,040
+o assunto e eu já ministrei diversas
+
+8
+00:00:11,640 --> 00:00:14,480
+palestras e cursos técnicos sobre
+
+9
+00:00:13,040 --> 00:00:15,760
+modelagem de software utilizando a
+
+10
+00:00:14,480 --> 00:00:17,680
+linguagem UML.
+
+11
+00:00:15,760 --> 00:00:19,520
+Na aula de hoje, eu vou tratar sobre um
+
+12
+00:00:17,680 --> 00:00:20,720
+diagrama de componentes.
+
+13
+00:00:19,520 --> 00:00:22,800
+Um diagrama
+
+14
+00:00:20,720 --> 00:00:26,120
+muito utilizado em conjunto com o
+
+15
+00:00:22,800 --> 00:00:28,600
+diagrama de pacotes para detalhar as
+
+16
+00:00:26,120 --> 00:00:30,640
+arquiteturas de software,
+
+17
+00:00:28,600 --> 00:00:34,119
+entre outras coisas. Vamos
+
+18
+00:00:30,640 --> 00:00:34,119
+então iniciar a nossa aula.
+
+19
+00:00:37,800 --> 00:00:42,760
+Então, como eu falei, vamos iniciar a
+
+20
+00:00:40,080 --> 00:00:44,040
+aula sobre o diagrama de componentes.
+
+21
+00:00:42,760 --> 00:00:45,280
+Eu gosto sempre de fazer uma pequena
+
+22
+00:00:44,040 --> 00:00:46,920
+propaganda. Como eu falei, eu já
+
+23
+00:00:45,280 --> 00:00:48,160
+publiquei quatro livros sobre a
+
+24
+00:00:46,920 --> 00:00:49,680
+linguagem UML.
+
+25
+00:00:48,160 --> 00:00:51,720
+O meu primeiro livro foi UML uma
+
+26
+00:00:49,680 --> 00:00:53,640
+abordagem prática, que na época tratava
+
+27
+00:00:51,720 --> 00:00:56,440
+da UML 1.5,
+
+28
+00:00:53,640 --> 00:00:59,040
+mas que já abordava UML 2 no final do do
+
+29
+00:00:56,440 --> 00:01:01,080
+livro. Esse livro ele teve três edições
+
+30
+00:00:59,040 --> 00:01:03,040
+e várias reimpressões.
+
+31
+00:01:01,080 --> 00:01:04,960
+Depois eu lancei o meu livro UML 2 guia
+
+32
+00:01:03,040 --> 00:01:06,440
+de consulta rápida, que teve duas
+
+33
+00:01:04,960 --> 00:01:08,480
+edições.
+
+34
+00:01:06,440 --> 00:01:10,520
+Depois eu lancei o meu livro UML 2 guia
+
+35
+00:01:08,480 --> 00:01:12,160
+prático, que também teve duas edições e
+
+36
+00:01:10,520 --> 00:01:13,720
+várias reimpressões.
+
+37
+00:01:12,160 --> 00:01:15,920
+E finalmente eu lancei o meu livro mais
+
+38
+00:01:13,720 --> 00:01:17,360
+completo, que é o UML 2 uma abordagem
+
+39
+00:01:15,920 --> 00:01:19,720
+prática, que se encontra na terceira
+
+40
+00:01:17,360 --> 00:01:19,720
+edição.
+
+41
+00:01:20,200 --> 00:01:23,000
+Bom, vamos falar então sobre o diagrama
+
+42
+00:01:21,520 --> 00:01:25,080
+de componentes.
+
+43
+00:01:23,000 --> 00:01:26,800
+Então, o diagrama de componentes, ele
+
+44
+00:01:25,080 --> 00:01:29,120
+serve para identificar, como o nome já
+
+45
+00:01:26,800 --> 00:01:30,840
+diz, os componentes que compõem uma
+
+46
+00:01:29,120 --> 00:01:33,720
+versão do software.
+
+47
+00:01:30,840 --> 00:01:37,360
+Ele pode ser utilizado de duas maneiras.
+
+48
+00:01:33,720 --> 00:01:40,200
+Ele pode ser, ele pode representar
+
+49
+00:01:37,360 --> 00:01:42,400
+os arquivos necessários para gerar uma
+
+50
+00:01:40,200 --> 00:01:46,320
+versão específica do software,
+
+51
+00:01:42,400 --> 00:01:49,560
+ou ele pode, ah, representar os
+
+52
+00:01:46,320 --> 00:01:51,880
+componentes de uma versão executável de
+
+53
+00:01:49,560 --> 00:01:54,240
+um software, em termos de componentes
+
+54
+00:01:51,880 --> 00:01:56,960
+lógicos que compõem aquele software.
+
+55
+00:01:54,240 --> 00:01:58,600
+E ele pode ser utilizado em conjunto com
+
+56
+00:01:56,960 --> 00:02:00,600
+o diagrama de pacotes que já foi
+
+57
+00:01:58,600 --> 00:02:01,680
+apresentado em outra aula, como nós
+
+58
+00:02:00,600 --> 00:02:05,360
+vamos ver
+
+59
+00:02:01,680 --> 00:02:06,280
+ah, ao final desta apresentação.
+
+60
+00:02:05,360 --> 00:02:08,320
+Então,
+
+61
+00:02:06,280 --> 00:02:10,960
+ah, um diagrama de componentes, ele
+
+62
+00:02:08,320 --> 00:02:12,959
+identifica os componentes de um sistema
+
+63
+00:02:10,960 --> 00:02:15,600
+ou de um subsistema, ou de um pacote
+
+64
+00:02:12,959 --> 00:02:18,400
+específico, ou até mesmo os componentes
+
+65
+00:02:15,600 --> 00:02:21,640
+de um componente específico, que seriam
+
+66
+00:02:18,400 --> 00:02:21,640
+os seus subcomponentes.
+
+67
+00:02:21,760 --> 00:02:26,080
+Ele permite demonstrar como os
+
+68
+00:02:23,800 --> 00:02:26,840
+componentes eles estão relacionados
+
+69
+00:02:26,080 --> 00:02:29,200
+e
+
+70
+00:02:26,840 --> 00:02:33,360
+como eles dependem entre si, através de
+
+71
+00:02:29,200 --> 00:02:33,360
+interfaces fornecidas e requeridas.
+
+72
+00:02:34,760 --> 00:02:38,400
+Então, o diagrama de componentes, ele
+
+73
+00:02:36,320 --> 00:02:40,320
+pode ser muito útil no gerenciamento de
+
+74
+00:02:38,400 --> 00:02:43,600
+configurações e mudanças,
+
+75
+00:02:40,320 --> 00:02:47,400
+no sentido em que ele pode representar,
+
+76
+00:02:43,600 --> 00:02:49,080
+ah, o conjunto necessário de arquivos,
+
+77
+00:02:47,400 --> 00:02:50,640
+de componentes
+
+78
+00:02:49,080 --> 00:02:52,880
+que
+
+79
+00:02:50,640 --> 00:02:55,360
+são necessários para produzir uma versão
+
+80
+00:02:52,880 --> 00:02:57,160
+específica de um software.
+
+81
+00:02:55,360 --> 00:02:59,440
+Então, uma vez que muitas vezes um
+
+82
+00:02:57,160 --> 00:03:02,200
+software pode possuir muitas versões em
+
+83
+00:02:59,440 --> 00:03:04,440
+uso, ter um diagrama de componentes
+
+84
+00:03:02,200 --> 00:03:06,720
+explicita, explicitamente declarado
+
+85
+00:03:04,440 --> 00:03:09,320
+quais componentes devem ser utilizados
+
+86
+00:03:06,720 --> 00:03:12,239
+especificamente para uma versão,
+
+87
+00:03:09,320 --> 00:03:12,239
+pode ser muito útil.
+
+88
+00:03:13,760 --> 00:03:18,120
+Ele também é útil para reutilização de
+
+89
+00:03:15,640 --> 00:03:20,840
+código, já que ele permite identificar
+
+90
+00:03:18,120 --> 00:03:23,680
+quais componentes encapsulam
+
+91
+00:03:20,840 --> 00:03:25,000
+quais funcionalidades e como essas fun,
+
+92
+00:03:23,680 --> 00:03:26,600
+esses componentes podem ser
+
+93
+00:03:25,000 --> 00:03:28,360
+reaproveitados, se vale a pena
+
+94
+00:03:26,600 --> 00:03:30,360
+reaproveitá-lo.
+
+95
+00:03:28,360 --> 00:03:32,640
+Ele também permite representar os
+
+96
+00:03:30,360 --> 00:03:34,959
+componentes executáveis de uma versão
+
+97
+00:03:32,640 --> 00:03:37,519
+específica de um software,
+
+98
+00:03:34,959 --> 00:03:39,920
+que, em geral, se diferenciam entre cada
+
+99
+00:03:37,519 --> 00:03:39,920
+versão.
+
+100
+00:03:41,680 --> 00:03:46,440
+Ele também, ele permite, ah,
+
+101
+00:03:44,560 --> 00:03:48,280
+uma, um entendimento geral da estrutura
+
+102
+00:03:46,440 --> 00:03:50,680
+do software, já que ele apresenta uma
+
+103
+00:03:48,280 --> 00:03:53,120
+visão clara e concisa de de essa
+
+104
+00:03:50,680 --> 00:03:55,440
+estrutura está organizada,
+
+105
+00:03:53,120 --> 00:03:57,160
+ele pode melhorar a comunicação entre
+
+106
+00:03:55,440 --> 00:03:59,600
+equipe e as partes interessadas, os
+
+107
+00:03:57,160 --> 00:04:01,960
+stakeholders, já que permite que todos
+
+108
+00:03:59,600 --> 00:04:04,520
+tenham a mesma compreensão de como o
+
+109
+00:04:01,960 --> 00:04:08,120
+sistema estará estruturado.
+
+110
+00:04:04,520 --> 00:04:09,360
+E ele permite auxiliar a estabelecer
+
+111
+00:04:08,120 --> 00:04:13,080
+como os componentes devem ser
+
+112
+00:04:09,360 --> 00:04:13,080
+desenvolvidos e integrados.
+
+113
+00:04:13,400 --> 00:04:17,959
+Ainda, ele auxilia a manutenção e
+
+114
+00:04:16,239 --> 00:04:20,480
+atualização do software.
+
+115
+00:04:17,959 --> 00:04:23,240
+Ele ajuda a estimar o impacto de
+
+116
+00:04:20,480 --> 00:04:25,680
+mudanças dos nos componentes e na
+
+117
+00:04:23,240 --> 00:04:27,680
+reestruturação do software.
+
+118
+00:04:25,680 --> 00:04:30,400
+Ele ajuda a identificar potenciais
+
+119
+00:04:27,680 --> 00:04:32,000
+problemas de projeto e como melhorá-los,
+
+120
+00:04:30,400 --> 00:04:34,680
+como melhorar o projeto, como evitar
+
+121
+00:04:32,000 --> 00:04:34,680
+esses problemas.
+
+122
+00:04:34,760 --> 00:04:38,720
+Ah, como eu falei, ele também pode ser
+
+123
+00:04:37,320 --> 00:04:40,280
+utilizado em conjunto com outros
+
+124
+00:04:38,720 --> 00:04:42,200
+diagramas, como por exemplo o diagrama
+
+125
+00:04:40,280 --> 00:04:44,880
+de pacotes,
+
+126
+00:04:42,200 --> 00:04:46,880
+de forma a auxiliar na compreensão e
+
+127
+00:04:44,880 --> 00:04:48,880
+estruturação da arquitetura representada
+
+128
+00:04:46,880 --> 00:04:51,240
+pelo diagrama de de pacotes,
+
+129
+00:04:48,880 --> 00:04:53,960
+uma vez que ele permite identificar os
+
+130
+00:04:51,240 --> 00:04:55,680
+componentes contidos em cada módulo, em
+
+131
+00:04:53,960 --> 00:04:58,600
+cada divisão lógica
+
+132
+00:04:55,680 --> 00:05:01,640
+daquela arquitetura em questão.
+
+133
+00:04:58,600 --> 00:05:03,720
+E também ele permite, eh, determinar,
+
+134
+00:05:01,640 --> 00:05:06,800
+permite estabelecer a comunicação entre
+
+135
+00:05:03,720 --> 00:05:08,560
+os componentes em cada divisão e como os
+
+136
+00:05:06,800 --> 00:05:10,080
+componentes se comunicam entre as
+
+137
+00:05:08,560 --> 00:05:11,160
+divisões.
+
+138
+00:05:10,080 --> 00:05:13,600
+Entre as divisões lógicas da
+
+139
+00:05:11,160 --> 00:05:13,600
+arquitetura.
+
+140
+00:05:14,560 --> 00:05:18,320
+Então, ele é utilizado principalmente
+
+141
+00:05:16,960 --> 00:05:20,120
+durante o projeto arquitetural do
+
+142
+00:05:18,320 --> 00:05:21,760
+software, da mesma forma que o diagrama
+
+143
+00:05:20,120 --> 00:05:23,240
+de pacotes, para representar
+
+144
+00:05:21,760 --> 00:05:25,320
+arquiteturas.
+
+145
+00:05:23,240 --> 00:05:27,280
+Mas ele também é muito importante em
+
+146
+00:05:25,320 --> 00:05:29,880
+fases posteriores, como nas fases de
+
+147
+00:05:27,280 --> 00:05:32,080
+implantação, integração, manutenção e
+
+148
+00:05:29,880 --> 00:05:33,560
+evolução do software.
+
+149
+00:05:32,080 --> 00:05:35,400
+E também, como eu falei, para
+
+150
+00:05:33,560 --> 00:05:37,640
+representar o conjunto de componentes
+
+151
+00:05:35,400 --> 00:05:40,760
+necessários para gerar cada versão
+
+152
+00:05:37,640 --> 00:05:40,760
+específica do software.
+
+153
+00:05:41,040 --> 00:05:44,120
+Como eu falei, esse diagrama ele pode
+
+154
+00:05:42,320 --> 00:05:46,560
+ser utilizado de duas maneiras. Ele pode
+
+155
+00:05:44,120 --> 00:05:49,720
+representar os arquivos fonte ou os
+
+156
+00:05:46,560 --> 00:05:49,720
+arquivos executáveis.
+
+157
+00:05:49,760 --> 00:05:52,720
+Então,
+
+158
+00:05:50,800 --> 00:05:54,800
+vamos começar a falar sobre componentes.
+
+159
+00:05:52,720 --> 00:05:57,560
+Então, o componente, ele encapsula um
+
+160
+00:05:54,800 --> 00:05:59,240
+conjunto de funcionalidades
+
+161
+00:05:57,560 --> 00:06:01,880
+representadas
+
+162
+00:05:59,240 --> 00:06:03,760
+por, contidas em classes.
+
+163
+00:06:01,880 --> 00:06:07,040
+Então, ele pode, ele pode encapsular um
+
+164
+00:06:03,760 --> 00:06:08,360
+conjunto de classes e também, ah,
+
+165
+00:06:07,040 --> 00:06:10,600
+componentes internos, se isso for
+
+166
+00:06:08,360 --> 00:06:12,600
+considerado necessário.
+
+167
+00:06:10,600 --> 00:06:14,440
+Um componente, ele pode representar
+
+168
+00:06:12,600 --> 00:06:15,640
+tanto um componente lógico,
+
+169
+00:06:14,440 --> 00:06:17,520
+como, por exemplo, um componente de
+
+170
+00:06:15,640 --> 00:06:19,720
+negócio ou de processo, como um
+
+171
+00:06:17,520 --> 00:06:22,360
+componente físico, como um arquivo de
+
+172
+00:06:19,720 --> 00:06:23,800
+código fonte, um arquivo executável, um
+
+173
+00:06:22,360 --> 00:06:26,800
+arquivo auxiliar, como um arquivo de
+
+174
+00:06:23,800 --> 00:06:29,200
+configuração, um arquivo de ajuda, por
+
+175
+00:06:26,800 --> 00:06:29,200
+exemplo.
+
+176
+00:06:30,000 --> 00:06:34,600
+Cada componente, ele é uma unidade
+
+177
+00:06:31,600 --> 00:06:36,440
+autônoma dentro de um sistema ou
+
+178
+00:06:34,600 --> 00:06:39,760
+subsistema.
+
+179
+00:06:36,440 --> 00:06:42,160
+Ele pode conter uma ou mais interfaces
+
+180
+00:06:39,760 --> 00:06:45,280
+fornecidas e uma ou mais interfaces
+
+181
+00:06:42,160 --> 00:06:47,040
+requeridas, como nós vamos ver.
+
+182
+00:06:45,280 --> 00:06:49,919
+E os seus int, e os seus inte,
+
+183
+00:06:47,040 --> 00:06:53,640
+interiores, eles são ocultos, eles são
+
+184
+00:06:49,919 --> 00:06:57,360
+inacessíveis para elementos externos.
+
+185
+00:06:53,640 --> 00:07:00,560
+Eles só podem ser vistos, só podem ser,
+
+186
+00:06:57,360 --> 00:07:04,000
+ah, acessados através das interfaces,
+
+187
+00:07:00,560 --> 00:07:06,160
+ah, do, do próprio componente.
+
+188
+00:07:04,000 --> 00:07:07,600
+Um componente, ele é encapsulado
+
+189
+00:07:06,160 --> 00:07:09,960
+e as suas dependências, elas são
+
+190
+00:07:07,600 --> 00:07:11,360
+projetadas de tal maneira
+
+191
+00:07:09,960 --> 00:07:16,000
+que ele
+
+192
+00:07:11,360 --> 00:07:16,000
+seja o mais independente possível.
+
+193
+00:07:16,480 --> 00:07:20,320
+Então, o componente, ele é representado
+
+194
+00:07:18,240 --> 00:07:22,360
+por um retângulo
+
+195
+00:07:20,320 --> 00:07:24,520
+contendo dentro dele este símbolo aqui,
+
+196
+00:07:22,360 --> 00:07:26,360
+um retângulo com duas,
+
+197
+00:07:24,520 --> 00:07:29,080
+ah,
+
+198
+00:07:26,360 --> 00:07:31,800
+protuberâncias se sobressaindo do lado
+
+199
+00:07:29,080 --> 00:07:34,440
+esquerdo desse,
+
+200
+00:07:31,800 --> 00:07:37,280
+deste símbolo aqui. Esse era o símbolo
+
+201
+00:07:34,440 --> 00:07:40,919
+original do componente, mas, talvez
+
+202
+00:07:37,280 --> 00:07:42,560
+porque era complexo, ah, a representar
+
+203
+00:07:40,919 --> 00:07:44,400
+isso em ferramentas CASE, esses dois
+
+204
+00:07:42,560 --> 00:07:46,960
+retângulos, ah,
+
+205
+00:07:44,400 --> 00:07:49,040
+talvez atrapalhasse, eles mudaram o
+
+206
+00:07:46,960 --> 00:07:51,160
+desenho a partir do UML 2. Então isso
+
+207
+00:07:49,040 --> 00:07:54,080
+aqui é dessa forma que um componente é
+
+208
+00:07:51,160 --> 00:07:56,520
+representado na UML atualmente. Então
+
+209
+00:07:54,080 --> 00:07:58,680
+esse componente representa o componente
+
+210
+00:07:56,520 --> 00:07:59,840
+de gerir responsável pelo gerenciamento
+
+211
+00:07:58,680 --> 00:08:01,440
+de contas
+
+212
+00:07:59,840 --> 00:08:04,880
+do sistema de de controle bancário que
+
+213
+00:08:01,440 --> 00:08:04,880
+nós temos utilizado como exemplo.
+
+214
+00:08:05,320 --> 00:08:08,080
+Bom,
+
+215
+00:08:06,440 --> 00:08:10,440
+ah, componentes também podem receber
+
+216
+00:08:08,080 --> 00:08:13,440
+estereótipos, estereótipos, como já foi
+
+217
+00:08:10,440 --> 00:08:15,680
+explicado anteriormente, são maneiras de
+
+218
+00:08:13,440 --> 00:08:18,040
+atribuir funções extras, funções
+
+219
+00:08:15,680 --> 00:08:19,440
+especiais a determinados elementos da
+
+220
+00:08:18,040 --> 00:08:21,520
+UML.
+
+221
+00:08:19,440 --> 00:08:23,240
+Então,
+
+222
+00:08:21,520 --> 00:08:25,040
+eu tenho vários estereótipos que eu
+
+223
+00:08:23,240 --> 00:08:26,840
+posso aplicar aos meus componentes, como
+
+224
+00:08:25,040 --> 00:08:28,800
+executable para determinar que o
+
+225
+00:08:26,840 --> 00:08:30,160
+componente representa um
+
+226
+00:08:28,800 --> 00:08:31,600
+um módulo executável, um arquivo
+
+227
+00:08:30,160 --> 00:08:33,599
+executável,
+
+228
+00:08:31,600 --> 00:08:35,680
+library para determinar que o componente
+
+229
+00:08:33,599 --> 00:08:36,919
+representa uma biblioteca, table para
+
+230
+00:08:35,680 --> 00:08:38,200
+determinar que o componente representa
+
+231
+00:08:36,919 --> 00:08:40,360
+uma tabela
+
+232
+00:08:38,200 --> 00:08:42,479
+de um banco de dados, boundary para
+
+233
+00:08:40,360 --> 00:08:44,839
+representar que o componente é um
+
+234
+00:08:42,479 --> 00:08:46,600
+elemento de fronteira, que por meio do
+
+235
+00:08:44,839 --> 00:08:47,920
+qual os usuários interagem com o
+
+236
+00:08:46,600 --> 00:08:50,440
+sistema,
+
+237
+00:08:47,920 --> 00:08:52,520
+document para determinar que o
+
+238
+00:08:50,440 --> 00:08:53,960
+componente representa um documento, file
+
+239
+00:08:52,520 --> 00:08:56,800
+para determinar que o componente
+
+240
+00:08:53,960 --> 00:08:58,080
+representa um arquivo.
+
+241
+00:08:56,800 --> 00:08:59,440
+Aqui então nós temos exemplos de
+
+242
+00:08:58,080 --> 00:09:01,880
+estereótipos
+
+243
+00:08:59,440 --> 00:09:03,560
+aplicados aos meus componentes. Então
+
+244
+00:09:01,880 --> 00:09:04,960
+aqui eu tubo o componente interface
+
+245
+00:09:03,560 --> 00:09:06,920
+caixa caixa eletrônico recebeu o
+
+246
+00:09:04,960 --> 00:09:09,160
+estereótipo boundary, uma vez que é por
+
+247
+00:09:06,920 --> 00:09:10,360
+meio dele que os usuários interagem com
+
+248
+00:09:09,160 --> 00:09:11,760
+o sistema,
+
+249
+00:09:10,360 --> 00:09:13,600
+gerenciador de contas recebeu o
+
+250
+00:09:11,760 --> 00:09:16,720
+estereótipo executable,
+
+251
+00:09:13,600 --> 00:09:18,320
+ah, conta recebeu o estereótipo table
+
+252
+00:09:16,720 --> 00:09:21,440
+e o meu componente biblioteca recebeu o
+
+253
+00:09:18,320 --> 00:09:21,440
+estereótipo library.
+
+254
+00:09:21,680 --> 00:09:25,240
+Bom, vamos falar sobre interfaces
+
+255
+00:09:23,160 --> 00:09:27,200
+fornecidas e requeridas.
+
+256
+00:09:25,240 --> 00:09:29,280
+É, interfaces fornecidas e requeridas já
+
+257
+00:09:27,200 --> 00:09:31,800
+foram explicados, já foram explicadas
+
+258
+00:09:29,280 --> 00:09:33,320
+anteriormente em vídeo sobre o diagrama
+
+259
+00:09:31,800 --> 00:09:34,880
+de classes, mas vamos falar delas
+
+260
+00:09:33,320 --> 00:09:36,839
+novamente.
+
+261
+00:09:34,880 --> 00:09:38,560
+Os componentes eles se comunicam
+
+262
+00:09:36,839 --> 00:09:40,280
+principalmente por meio de interfaces
+
+263
+00:09:38,560 --> 00:09:42,000
+fornecidas e requeridas.
+
+264
+00:09:40,280 --> 00:09:44,920
+Uma interface requerida
+
+265
+00:09:42,000 --> 00:09:47,680
+é a forma como um componente solicita um
+
+266
+00:09:44,920 --> 00:09:50,200
+serviço, requer um serviço
+
+267
+00:09:47,680 --> 00:09:51,520
+que é oferecido, suportado por outro
+
+268
+00:09:50,200 --> 00:09:53,080
+componente.
+
+269
+00:09:51,520 --> 00:09:55,160
+Enquanto que uma interface fornecida
+
+270
+00:09:53,080 --> 00:09:58,440
+representa serviços que um componente
+
+271
+00:09:55,160 --> 00:10:01,840
+pode oferecer para outros componentes da
+
+272
+00:09:58,440 --> 00:10:01,840
+arquitetura do sistema.
+
+273
+00:10:02,480 --> 00:10:06,680
+Então, aqui nós temos o exemplo de
+
+274
+00:10:03,920 --> 00:10:09,160
+interfaces fornecidas e requeridas.
+
+275
+00:10:06,680 --> 00:10:10,560
+Ah, aqui eu tenho dois componentes
+
+276
+00:10:09,160 --> 00:10:12,720
+executáveis, como demonstra o
+
+277
+00:10:10,560 --> 00:10:14,480
+estereótipo executable. Um é o controle
+
+278
+00:10:12,720 --> 00:10:16,360
+e gerenciamento de contas e o outro é o
+
+279
+00:10:14,480 --> 00:10:18,320
+gerenciador contas.
+
+280
+00:10:16,360 --> 00:10:22,600
+Vocês vão perceber que controle e
+
+281
+00:10:18,320 --> 00:10:25,040
+gerenciamento de contas possui uma linha
+
+282
+00:10:22,600 --> 00:10:27,160
+com terminando em uma meia-lua,
+
+283
+00:10:25,040 --> 00:10:29,000
+enquanto que gerenciador contas
+
+284
+00:10:27,160 --> 00:10:30,560
+possui uma linha terminando em um
+
+285
+00:10:29,000 --> 00:10:32,960
+círculo.
+
+286
+00:10:30,560 --> 00:10:35,240
+Ah, esta linha terminando em uma
+
+287
+00:10:32,960 --> 00:10:36,360
+meia-lua representa uma interface
+
+288
+00:10:35,240 --> 00:10:37,720
+requerida.
+
+289
+00:10:36,360 --> 00:10:40,680
+Controle e gerenciador, gerenciamento de
+
+290
+00:10:37,720 --> 00:10:42,200
+contas está solicitando algo.
+
+291
+00:10:40,680 --> 00:10:44,680
+Enquanto que
+
+292
+00:10:42,200 --> 00:10:46,800
+ah, este círculo representa uma
+
+293
+00:10:44,680 --> 00:10:50,440
+interface fornecida. Significa que
+
+294
+00:10:46,800 --> 00:10:51,920
+gerenciador contas fornece um serviço
+
+295
+00:10:50,440 --> 00:10:53,760
+que é solicitado por controle e
+
+296
+00:10:51,920 --> 00:10:55,160
+gerenciamento de contas.
+
+297
+00:10:53,760 --> 00:10:57,000
+Esses quadrados aqui representam as
+
+298
+00:10:55,160 --> 00:11:01,000
+portas, são as portas de comunicação
+
+299
+00:10:57,000 --> 00:11:02,839
+lógica, ah, por meio das quais o o
+
+300
+00:11:01,000 --> 00:11:05,000
+componente se comunica com o ambiente
+
+301
+00:11:02,839 --> 00:11:07,240
+externo. Normalmente
+
+302
+00:11:05,000 --> 00:11:09,160
+através de uma interface fornecida, uma
+
+303
+00:11:07,240 --> 00:11:10,120
+interface requerida.
+
+304
+00:11:09,160 --> 00:11:11,720
+Então,
+
+305
+00:11:10,120 --> 00:11:14,440
+neste exemplo, controle e gerenciamento
+
+306
+00:11:11,720 --> 00:11:18,240
+de contas solicita algo para gerenciador
+
+307
+00:11:14,440 --> 00:11:19,839
+contas que fornece um serviço para ele.
+
+308
+00:11:18,240 --> 00:11:20,760
+Ok?
+
+309
+00:11:19,839 --> 00:11:23,240
+Bom,
+
+310
+00:11:20,760 --> 00:11:24,960
+as interfaces elas podem receber nomes,
+
+311
+00:11:23,240 --> 00:11:28,400
+elas podem ser nomeadas.
+
+312
+00:11:24,960 --> 00:11:30,200
+Aqui no caso, eu chamei a interface de i
+
+313
+00:11:28,400 --> 00:11:32,760
+operações conta.
+
+314
+00:11:30,200 --> 00:11:34,280
+Isso significa então que, é, por meio
+
+315
+00:11:32,760 --> 00:11:36,840
+dessa interface,
+
+316
+00:11:34,280 --> 00:11:38,520
+o gerenciador contas permite que sejam
+
+317
+00:11:36,840 --> 00:11:41,360
+sejam solicitadas determinadas
+
+318
+00:11:38,520 --> 00:11:42,880
+operações, como abrir ou encerrar uma
+
+319
+00:11:41,360 --> 00:11:45,680
+conta.
+
+320
+00:11:42,880 --> 00:11:47,080
+E essas operações serão solicitadas,
+
+321
+00:11:45,680 --> 00:11:50,080
+eventualmente, pelo controle
+
+322
+00:11:47,080 --> 00:11:50,080
+gerenciamento contas.
+
+323
+00:11:50,960 --> 00:11:55,160
+Classes e componentes internos.
+
+324
+00:11:53,120 --> 00:11:57,120
+Componentes, eles podem possuir classes
+
+325
+00:11:55,160 --> 00:11:59,800
+e componentes internos. Eles podem
+
+326
+00:11:57,120 --> 00:12:02,960
+encapsular uma ou mais classes ou,
+
+327
+00:11:59,800 --> 00:12:04,080
+eventualmente, um ou mais componentes.
+
+328
+00:12:02,960 --> 00:12:05,760
+Então,
+
+329
+00:12:04,080 --> 00:12:08,200
+se eu represento um componente sem
+
+330
+00:12:05,760 --> 00:12:10,400
+apresentar os seus elementos internos,
+
+331
+00:12:08,200 --> 00:12:12,440
+isso é chamado de visão de caixa preta.
+
+332
+00:12:10,400 --> 00:12:14,720
+Já se eu representar um componente com
+
+333
+00:12:12,440 --> 00:12:16,240
+os seus elementos internos, isso será
+
+334
+00:12:14,720 --> 00:12:18,560
+conhecido como uma visão de caixa
+
+335
+00:12:16,240 --> 00:12:20,160
+branca.
+
+336
+00:12:18,560 --> 00:12:21,920
+Então, aqui eu tenho o componente
+
+337
+00:12:20,160 --> 00:12:23,760
+gerenciador contas
+
+338
+00:12:21,920 --> 00:12:25,640
+com as suas
+
+339
+00:12:23,760 --> 00:12:28,080
+com as suas elementos internos, no caso,
+
+340
+00:12:25,640 --> 00:12:31,000
+classes internas. Aqui eu estou deixando
+
+341
+00:12:28,080 --> 00:12:33,280
+claro que gerenciador contas encapsula
+
+342
+00:12:31,000 --> 00:12:35,600
+as classes pessoa física, conta comum,
+
+343
+00:12:33,280 --> 00:12:38,080
+conta especial, pessoa jurídica, conta
+
+344
+00:12:35,600 --> 00:12:40,520
+poupança e movimento.
+
+345
+00:12:38,080 --> 00:12:42,720
+Então, ele encapsulando essas classes,
+
+346
+00:12:40,520 --> 00:12:45,360
+ele fornece as funcionalidades que elas
+
+347
+00:12:42,720 --> 00:12:45,360
+suportam.
+
+348
+00:12:45,440 --> 00:12:48,480
+Uma outra forma de representar isso é
+
+349
+00:12:47,000 --> 00:12:50,480
+por meio de dependências.
+
+350
+00:12:48,480 --> 00:12:52,200
+Então, aqui o mesmo exemplo, só que
+
+351
+00:12:50,480 --> 00:12:54,640
+dessa vez gerenciador contas está se
+
+352
+00:12:52,200 --> 00:12:57,560
+relacionando com as classes pessoa
+
+353
+00:12:54,640 --> 00:12:59,880
+física, pessoa jurídica, etc., por meio
+
+354
+00:12:57,560 --> 00:13:02,400
+de dependências. Nessa situação, isso
+
+355
+00:12:59,880 --> 00:13:05,680
+significa que o gerenciador contas
+
+356
+00:13:02,400 --> 00:13:07,680
+encapsula essas classes.
+
+357
+00:13:05,680 --> 00:13:09,560
+Isso também pode ser utilizado, por
+
+358
+00:13:07,680 --> 00:13:11,560
+exemplo, para representar as tabelas
+
+359
+00:13:09,560 --> 00:13:13,400
+contidas em um banco de dados.
+
+360
+00:13:11,560 --> 00:13:14,880
+Então, aqui eu tenho o componente que
+
+361
+00:13:13,400 --> 00:13:16,200
+recebeu o estereótipo file, já que ele é
+
+362
+00:13:14,880 --> 00:13:19,000
+um arquivo,
+
+363
+00:13:16,200 --> 00:13:20,920
+que representa o banco de dados do meu
+
+364
+00:13:19,000 --> 00:13:22,960
+sistema bancário. Lembrando que banco de
+
+365
+00:13:20,920 --> 00:13:24,600
+dados é diferente de sistema gerenciador
+
+366
+00:13:22,960 --> 00:13:27,280
+de banco de dados. O banco de dados é
+
+367
+00:13:24,600 --> 00:13:28,560
+essencialmente um repositório em disco,
+
+368
+00:13:27,280 --> 00:13:31,120
+enquanto que o sistema gerenciador de
+
+369
+00:13:28,560 --> 00:13:35,040
+banco de dados é um software que
+
+370
+00:13:31,120 --> 00:13:37,240
+gerencia diversos bancos de dados.
+
+371
+00:13:35,040 --> 00:13:39,880
+Mas então, vocês vão notar que existem
+
+372
+00:13:37,240 --> 00:13:41,760
+várias, ah, vários componentes com o
+
+373
+00:13:39,880 --> 00:13:43,600
+estereótipo table, ou seja, representam
+
+374
+00:13:41,760 --> 00:13:46,200
+tabelas relacionais.
+
+375
+00:13:43,600 --> 00:13:48,440
+Cada uma dessas tabelas foi mapeada a
+
+376
+00:13:46,200 --> 00:13:49,840
+partir das classes do sistema de
+
+377
+00:13:48,440 --> 00:13:51,800
+controle bancário que nós temos
+
+378
+00:13:49,840 --> 00:13:54,800
+utilizado como exemplo,
+
+379
+00:13:51,800 --> 00:13:57,200
+ah, nessas apresentações. O mapeamento
+
+380
+00:13:54,800 --> 00:13:58,200
+dessas classes já foi descrito em outras
+
+381
+00:13:57,200 --> 00:13:59,640
+aulas.
+
+382
+00:13:58,200 --> 00:14:01,240
+Mas basicamente,
+
+383
+00:13:59,640 --> 00:14:03,160
+por meio dessa dependência, eu estou
+
+384
+00:14:01,240 --> 00:14:04,560
+passando a informação que sistema
+
+385
+00:14:03,160 --> 00:14:08,320
+bancário BD
+
+386
+00:14:04,560 --> 00:14:10,000
+contém cada uma dessas tabelas.
+
+387
+00:14:08,320 --> 00:14:11,200
+Bom,
+
+388
+00:14:10,000 --> 00:14:13,200
+bom, eu já falei um pouquinho sobre
+
+389
+00:14:11,200 --> 00:14:15,760
+portas, mas vou detalhar.
+
+390
+00:14:13,200 --> 00:14:17,840
+Então, as portas são a forma de
+
+391
+00:14:15,760 --> 00:14:20,640
+comunicação entre os elementos internos
+
+392
+00:14:17,840 --> 00:14:22,960
+de componente com o ambiente externo.
+
+393
+00:14:20,640 --> 00:14:25,200
+É por meio delas que um componente ele
+
+394
+00:14:22,960 --> 00:14:26,880
+pode solicitar ou executar algum
+
+395
+00:14:25,200 --> 00:14:29,200
+serviço.
+
+396
+00:14:26,880 --> 00:14:30,720
+Tá, por meio delas e pelas interfaces.
+
+397
+00:14:29,200 --> 00:14:33,839
+Basicamente, então, as portas são a
+
+398
+00:14:30,720 --> 00:14:36,000
+forma de comunicação, ah, dos, dos
+
+399
+00:14:33,839 --> 00:14:37,760
+componentes.
+
+400
+00:14:36,000 --> 00:14:40,320
+Então, aqui eu tenho um componente que
+
+401
+00:14:37,760 --> 00:14:42,240
+representa uma placa-mãe.
+
+402
+00:14:40,320 --> 00:14:44,880
+Uma placa-mãe física.
+
+403
+00:14:42,240 --> 00:14:48,320
+É, ela tem duas portas de comunicação,
+
+404
+00:14:44,880 --> 00:14:50,160
+são esses quadradinhos aqui na borda do,
+
+405
+00:14:48,320 --> 00:14:52,280
+do componente.
+
+406
+00:14:50,160 --> 00:14:55,080
+Ah, ele tem uma interface fornecida que
+
+407
+00:14:52,280 --> 00:14:57,120
+é chamada de i teclado e uma interface
+
+408
+00:14:55,080 --> 00:14:58,880
+requerida que é chamada de monitor. Na
+
+409
+00:14:57,120 --> 00:15:02,040
+verdade, ele fornece um serviço para um
+
+410
+00:14:58,880 --> 00:15:03,560
+componente chamado teclado e solicita um
+
+411
+00:15:02,040 --> 00:15:04,760
+serviço para um componente chamado
+
+412
+00:15:03,560 --> 00:15:06,280
+monitor.
+
+413
+00:15:04,760 --> 00:15:08,280
+Basicamente, o que a placa-mãe faz? Ela
+
+414
+00:15:06,280 --> 00:15:10,839
+interpreta os, os eventos que ocorrem no
+
+415
+00:15:08,280 --> 00:15:12,839
+teclado e solicita que informações sejam
+
+416
+00:15:10,839 --> 00:15:13,960
+apresentadas no vídeo.
+
+417
+00:15:12,839 --> 00:15:16,480
+Ah,
+
+418
+00:15:13,960 --> 00:15:18,120
+acontece que internamente,
+
+419
+00:15:16,480 --> 00:15:21,120
+esse componente possui os componentes
+
+420
+00:15:18,120 --> 00:15:22,800
+processador, memória RAM e memória ROM.
+
+421
+00:15:21,120 --> 00:15:26,040
+Notem que o processador solicita
+
+422
+00:15:22,800 --> 00:15:29,000
+serviços à memória ROM e à memória RAM.
+
+423
+00:15:26,040 --> 00:15:31,080
+Ele possui uma interface requerida
+
+424
+00:15:29,000 --> 00:15:33,840
+com esses dois componentes que possuem,
+
+425
+00:15:31,080 --> 00:15:35,280
+por sua vez, interfaces fornecidas para
+
+426
+00:15:33,840 --> 00:15:37,760
+ele.
+
+427
+00:15:35,280 --> 00:15:40,160
+Ah, como o processador é quem realmente
+
+428
+00:15:37,760 --> 00:15:41,480
+executa as funções oferecidas pela
+
+429
+00:15:40,160 --> 00:15:45,760
+placa-mãe,
+
+430
+00:15:41,480 --> 00:15:48,160
+ah, a porta, ela delega ah
+
+431
+00:15:45,760 --> 00:15:51,320
+as solicitações
+
+432
+00:15:48,160 --> 00:15:52,320
+pedidas ao a interface fornecida de
+
+433
+00:15:51,320 --> 00:15:54,240
+teclado
+
+434
+00:15:52,320 --> 00:15:56,800
+para a interface fornecida do
+
+435
+00:15:54,240 --> 00:15:58,920
+processador pro pro propriamente dito.
+
+436
+00:15:56,800 --> 00:16:00,840
+E como é o processador que faz pedidos
+
+437
+00:15:58,920 --> 00:16:02,880
+ao monitor,
+
+438
+00:16:00,840 --> 00:16:04,880
+ele possui uma interface requerida,
+
+439
+00:16:02,880 --> 00:16:08,840
+cujas solicitações são delegadas para a
+
+440
+00:16:04,880 --> 00:16:11,200
+porta que as transmite para a interface
+
+441
+00:16:08,840 --> 00:16:13,720
+ah requerida externa
+
+442
+00:16:11,200 --> 00:16:13,720
+e monitor.
+
+443
+00:16:13,880 --> 00:16:16,400
+Bom, aqui eu tenho um exemplo de
+
+444
+00:16:14,880 --> 00:16:20,240
+diagrama de componentes.
+
+445
+00:16:16,400 --> 00:16:23,680
+Aqui eu estou representando ah
+
+446
+00:16:20,240 --> 00:16:25,880
+os componentes que compõem o meu sistema
+
+447
+00:16:23,680 --> 00:16:27,760
+de controle bancário, uma versão do meu
+
+448
+00:16:25,880 --> 00:16:29,280
+sistema de controle bancário.
+
+449
+00:16:27,760 --> 00:16:30,920
+Então, eu tenho dois componentes que
+
+450
+00:16:29,280 --> 00:16:33,680
+receberam o estereótipo boundary, ou
+
+451
+00:16:30,920 --> 00:16:35,839
+seja, eles são estereótipos por meio dos
+
+452
+00:16:33,680 --> 00:16:38,400
+quais ah os usuários interagem com o
+
+453
+00:16:35,839 --> 00:16:40,320
+sistema. Eu tenho o componente visão
+
+454
+00:16:38,400 --> 00:16:43,280
+autoatendimento e visão gerenciamento
+
+455
+00:16:40,320 --> 00:16:46,480
+contas. Eles encapsulam O primeiro
+
+456
+00:16:43,280 --> 00:16:48,760
+encapsula as classes necessárias para
+
+457
+00:16:46,480 --> 00:16:52,000
+que um usuário se autentique no sistema
+
+458
+00:16:48,760 --> 00:16:54,160
+ah e solicite a emissão de um saldo, de
+
+459
+00:16:52,000 --> 00:16:55,800
+um extrato, faça um saque ou um
+
+460
+00:16:54,160 --> 00:16:57,320
+depósito, por exemplo.
+
+461
+00:16:55,800 --> 00:16:59,960
+Enquanto que o segundo encapsula as
+
+462
+00:16:57,320 --> 00:17:04,240
+classes que permitam que uma conta seja
+
+463
+00:16:59,960 --> 00:17:06,720
+aberta ou encerrada, por exemplo.
+
+464
+00:17:04,240 --> 00:17:08,880
+Notem que eles têm
+
+465
+00:17:06,720 --> 00:17:10,920
+ah
+
+466
+00:17:08,880 --> 00:17:12,040
+uma interface requerida
+
+467
+00:17:10,920 --> 00:17:13,680
+com
+
+468
+00:17:12,040 --> 00:17:16,439
+um componente que eu chamei de gateway
+
+469
+00:17:13,680 --> 00:17:18,199
+de segurança, que é o responsável pela
+
+470
+00:17:16,439 --> 00:17:20,400
+segurança do sistema. Sistemas de
+
+471
+00:17:18,199 --> 00:17:23,319
+controle bancário precisam ter uma uma
+
+472
+00:17:20,400 --> 00:17:25,319
+ênfase muito forte em segurança. Então,
+
+473
+00:17:23,319 --> 00:17:27,439
+esse gateway, ele fornece um serviço
+
+474
+00:17:25,319 --> 00:17:29,400
+para esses dois componentes. Ele recebeu
+
+475
+00:17:27,439 --> 00:17:31,520
+o estereótipo system, uma vez que ele é
+
+476
+00:17:29,400 --> 00:17:34,160
+um software externo. Na verdade, ele não
+
+477
+00:17:31,520 --> 00:17:36,000
+faz parte do realmente do sistema de
+
+478
+00:17:34,160 --> 00:17:37,600
+controle bancário, mas ele, como ele é
+
+479
+00:17:36,000 --> 00:17:40,720
+muito necessário a esse sistema, eu
+
+480
+00:17:37,600 --> 00:17:44,080
+resolvi representá-lo também.
+
+481
+00:17:40,720 --> 00:17:46,960
+Então, ele impede que, ah, pessoas não
+
+482
+00:17:44,080 --> 00:17:50,200
+não autorizadas invadam o sistema, tenta
+
+483
+00:17:46,960 --> 00:17:51,960
+evitar que o sistema sofra ataques.
+
+484
+00:17:50,200 --> 00:17:54,400
+Ah, esse gateway de segurança, por sua
+
+485
+00:17:51,960 --> 00:17:59,400
+vez, ele possui interfaces requeridas
+
+486
+00:17:54,400 --> 00:18:01,200
+com ah duas dois componentes, ah,
+
+487
+00:17:59,400 --> 00:18:02,760
+controle que contém que encapsula as
+
+488
+00:18:01,200 --> 00:18:05,080
+classes controladoras do meu sistema de
+
+489
+00:18:02,760 --> 00:18:06,960
+controle bancário. Então, eu tenho
+
+490
+00:18:05,080 --> 00:18:08,920
+controle autoatendimento e controle
+
+491
+00:18:06,960 --> 00:18:10,640
+gerenciamento de contas. Então, controle
+
+492
+00:18:08,920 --> 00:18:14,080
+autoatendimento encapsula as classes de
+
+493
+00:18:10,640 --> 00:18:16,320
+controle que permitem, ah, interpretar
+
+494
+00:18:14,080 --> 00:18:18,560
+os eventos que ocorrem sobre as visões
+
+495
+00:18:16,320 --> 00:18:20,360
+de autoatendimento, por exemplo, pedidos
+
+496
+00:18:18,560 --> 00:18:21,800
+de solicitação de emissão de saldo.
+
+497
+00:18:20,360 --> 00:18:25,240
+Enquanto que o controle de gerenciamento
+
+498
+00:18:21,800 --> 00:18:27,280
+de contas, ele encapsula as classes que
+
+499
+00:18:25,240 --> 00:18:29,600
+controlam as visões de gerenciamento de
+
+500
+00:18:27,280 --> 00:18:31,760
+contas.
+
+501
+00:18:29,600 --> 00:18:33,320
+Eu também representei mais dois
+
+502
+00:18:31,760 --> 00:18:35,680
+componentes que são gerenciador de
+
+503
+00:18:33,320 --> 00:18:37,440
+autoatendimento e gerenciador de contas
+
+504
+00:18:35,680 --> 00:18:39,920
+que essencialmente encapsulam as classes
+
+505
+00:18:37,440 --> 00:18:41,880
+de entidade que são necessárias a esses
+
+506
+00:18:39,920 --> 00:18:43,320
+dois controladores.
+
+507
+00:18:41,880 --> 00:18:45,520
+Eu criei ainda um componente que eu
+
+508
+00:18:43,320 --> 00:18:46,840
+chamei de gerenciador persistência,
+
+509
+00:18:45,520 --> 00:18:48,360
+note que ele recebeu o estereótipo
+
+510
+00:18:46,840 --> 00:18:50,520
+persistent,
+
+511
+00:18:48,360 --> 00:18:54,400
+ah, que é responsável
+
+512
+00:18:50,520 --> 00:18:56,280
+pela persistência dos objetos, ah,
+
+513
+00:18:54,400 --> 00:18:59,360
+produzidos pelo gerenciador contas e
+
+514
+00:18:56,280 --> 00:19:01,000
+gerenciador autoatendimento.
+
+515
+00:18:59,360 --> 00:19:02,440
+E o gerenciador de persistência, por sua
+
+516
+00:19:01,000 --> 00:19:04,920
+vez, possui,
+
+517
+00:19:02,440 --> 00:19:05,840
+ah, uma interface requerida
+
+518
+00:19:04,920 --> 00:19:07,400
+com
+
+519
+00:19:05,840 --> 00:19:08,880
+um componente que eu chamei de SGBD,
+
+520
+00:19:07,400 --> 00:19:10,280
+abreviação de sistema gerenciador de
+
+521
+00:19:08,880 --> 00:19:12,400
+banco de dados. Ele recebeu o
+
+522
+00:19:10,280 --> 00:19:14,160
+estereótipo system, porque ele é, como o
+
+523
+00:19:12,400 --> 00:19:16,240
+nome já diz, um sistema, um sistema
+
+524
+00:19:14,160 --> 00:19:18,040
+externo a esse a esse
+
+525
+00:19:16,240 --> 00:19:20,320
+ao sistema de controle bancário, mas
+
+526
+00:19:18,040 --> 00:19:21,480
+que, porque por ser muito utilizado pelo
+
+527
+00:19:20,320 --> 00:19:23,640
+sistema,
+
+528
+00:19:21,480 --> 00:19:26,320
+eu achei válido representar como um
+
+529
+00:19:23,640 --> 00:19:27,280
+componente também.
+
+530
+00:19:26,320 --> 00:19:28,880
+Bom,
+
+531
+00:19:27,280 --> 00:19:31,560
+então aqui nós temos um exemplo de
+
+532
+00:19:28,880 --> 00:19:33,720
+diagrama de componentes.
+
+533
+00:19:31,560 --> 00:19:35,040
+Certo? Aqui,
+
+534
+00:19:33,720 --> 00:19:36,720
+voltando ainda,
+
+535
+00:19:35,040 --> 00:19:39,360
+hã,
+
+536
+00:19:36,720 --> 00:19:42,840
+aqui eu estou representando os módulos
+
+537
+00:19:39,360 --> 00:19:45,000
+executáveis de uma versão do meu sistema
+
+538
+00:19:42,840 --> 00:19:47,560
+de controle bancário. Eu poderia também
+
+539
+00:19:45,000 --> 00:19:49,960
+representar, hã, os componentes de
+
+540
+00:19:47,560 --> 00:19:51,800
+código fonte, se eu achasse necessário.
+
+541
+00:19:49,960 --> 00:19:54,120
+Seria um outro diagrama com uma outra
+
+542
+00:19:51,800 --> 00:19:54,120
+visão.
+
+543
+00:19:54,280 --> 00:20:00,520
+Hã, uma vez que os módulos executáveis
+
+544
+00:19:57,040 --> 00:20:04,800
+não necessariamente são equivalentes aos
+
+545
+00:20:00,520 --> 00:20:07,400
+aos módulos de código fonte e os seus,
+
+546
+00:20:04,800 --> 00:20:08,600
+hã, arquivos auxiliares.
+
+547
+00:20:07,400 --> 00:20:09,840
+Bom,
+
+548
+00:20:08,600 --> 00:20:12,720
+hã,
+
+549
+00:20:09,840 --> 00:20:15,120
+aqui eu tenho um exemplo de diagrama de
+
+550
+00:20:12,720 --> 00:20:16,440
+componentes inserido numa arquitetura
+
+551
+00:20:15,120 --> 00:20:18,280
+MVC.
+
+552
+00:20:16,440 --> 00:20:20,040
+Então, essa arquitetura, ela já foi
+
+553
+00:20:18,280 --> 00:20:21,120
+explicada na aula sobre o diagrama de
+
+554
+00:20:20,040 --> 00:20:22,800
+pacotes.
+
+555
+00:20:21,120 --> 00:20:24,520
+Mas basicamente, eu tenho um pacote
+
+556
+00:20:22,800 --> 00:20:26,000
+representando o módulo de visão, o
+
+557
+00:20:24,520 --> 00:20:27,320
+módulo um
+
+558
+00:20:26,000 --> 00:20:29,360
+um pacote representando o módulo de
+
+559
+00:20:27,320 --> 00:20:31,160
+controle e um pacote representando o
+
+560
+00:20:29,360 --> 00:20:33,600
+módulo de modelo, além de um pacote
+
+561
+00:20:31,160 --> 00:20:35,960
+extra representando o meu módulo de
+
+562
+00:20:33,600 --> 00:20:38,320
+persistência.
+
+563
+00:20:35,960 --> 00:20:40,480
+Lembrando que a arquitetura MVC, como já
+
+564
+00:20:38,320 --> 00:20:43,480
+foi explicada, ela é dividida em três
+
+565
+00:20:40,480 --> 00:20:46,160
+módulos lógicos, que são visão, controle
+
+566
+00:20:43,480 --> 00:20:47,640
+e modelo. Visão contém as classes
+
+567
+00:20:46,160 --> 00:20:49,920
+relacionadas
+
+568
+00:20:47,640 --> 00:20:51,880
+a
+
+569
+00:20:49,920 --> 00:20:53,440
+às visões que são oferecidas aos
+
+570
+00:20:51,880 --> 00:20:55,600
+usuários do sistema,
+
+571
+00:20:53,440 --> 00:20:56,840
+uma vez que os usuários podem acessar,
+
+572
+00:20:55,600 --> 00:20:58,480
+hã,
+
+573
+00:20:56,840 --> 00:21:00,560
+visualizar a mesma informação de
+
+574
+00:20:58,480 --> 00:21:03,280
+diversas maneiras.
+
+575
+00:21:00,560 --> 00:21:04,920
+Certo? Hã, então basicamente ele contém
+
+576
+00:21:03,280 --> 00:21:07,320
+as visões necessárias para que eles
+
+577
+00:21:04,920 --> 00:21:10,560
+acessem as funcionalidades do sistema e
+
+578
+00:21:07,320 --> 00:21:12,680
+possam verificar as suas informações de
+
+579
+00:21:10,560 --> 00:21:14,800
+das maneiras que forem julgadas, ah,
+
+580
+00:21:12,680 --> 00:21:15,760
+válidas.
+
+581
+00:21:14,800 --> 00:21:16,800
+Bom,
+
+582
+00:21:15,760 --> 00:21:18,800
+ah,
+
+583
+00:21:16,800 --> 00:21:20,760
+o módulo de controle contém as classes
+
+584
+00:21:18,800 --> 00:21:22,800
+que são responsáveis por, ah,
+
+585
+00:21:20,760 --> 00:21:24,000
+interpretar os eventos que ocorrem nas
+
+586
+00:21:22,800 --> 00:21:26,480
+visões.
+
+587
+00:21:24,000 --> 00:21:30,040
+E os módulos de modelo contém as classes
+
+588
+00:21:26,480 --> 00:21:33,600
+de entidade que contém, que que possuem
+
+589
+00:21:30,040 --> 00:21:35,480
+a lógica do negócio, ah, do sistema.
+
+590
+00:21:33,600 --> 00:21:37,560
+Então,
+
+591
+00:21:35,480 --> 00:21:40,080
+eu coloquei dentro do pacote visão
+
+592
+00:21:37,560 --> 00:21:42,480
+dois componentes, os mesmos visão
+
+593
+00:21:40,080 --> 00:21:44,480
+autoatendimento e visão gerenciamento de
+
+594
+00:21:42,480 --> 00:21:45,680
+contas, que foi representado no exemplo
+
+595
+00:21:44,480 --> 00:21:48,080
+anterior.
+
+596
+00:21:45,680 --> 00:21:50,760
+Eu coloquei o gateway de segurança fora
+
+597
+00:21:48,080 --> 00:21:53,400
+da arquitetura, uma vez que ele não faz
+
+598
+00:21:50,760 --> 00:21:55,760
+parte essencialmente dessa arquitetura,
+
+599
+00:21:53,400 --> 00:21:59,080
+ele é um elemento extra que foi colocado
+
+600
+00:21:55,760 --> 00:22:02,000
+para garantir a segurança do sistema.
+
+601
+00:21:59,080 --> 00:22:03,960
+Eu coloquei o controle autoatendimento e
+
+602
+00:22:02,000 --> 00:22:05,760
+controle gerenciamento de contas dentro
+
+603
+00:22:03,960 --> 00:22:08,040
+do pacote controle, já que eles
+
+604
+00:22:05,760 --> 00:22:09,400
+encapsulam as classes de controle.
+
+605
+00:22:08,040 --> 00:22:11,200
+E contei,
+
+606
+00:22:09,400 --> 00:22:13,440
+incluí gerenciamento, gerenciador
+
+607
+00:22:11,200 --> 00:22:15,120
+autoatendimento e gerenciador contas
+
+608
+00:22:13,440 --> 00:22:17,120
+dentro do pacote modelo.
+
+609
+00:22:15,120 --> 00:22:19,520
+Juntamente com o pacote repository, que
+
+610
+00:22:17,120 --> 00:22:22,120
+vai conter as classes de repositório
+
+611
+00:22:19,520 --> 00:22:25,280
+para gerenciar as coleções de objetos
+
+612
+00:22:22,120 --> 00:22:28,040
+gerados por esses dois componentes.
+
+613
+00:22:25,280 --> 00:22:30,160
+Ainda, tem um pacote extra representando
+
+614
+00:22:28,040 --> 00:22:32,000
+a persistência, ah,
+
+615
+00:22:30,160 --> 00:22:34,160
+o módulo de persistência,
+
+616
+00:22:32,000 --> 00:22:37,200
+que não faz parte da arquitetura MVC
+
+617
+00:22:34,160 --> 00:22:39,640
+clássica, mas que é útil, uma vez que os
+
+618
+00:22:37,200 --> 00:22:41,120
+objetos, eles precisam ser gravados em
+
+619
+00:22:39,640 --> 00:22:43,200
+disco.
+
+620
+00:22:41,120 --> 00:22:45,240
+Então, eu coloquei o componente
+
+621
+00:22:43,200 --> 00:22:47,000
+gerenciador de persistência dentro do
+
+622
+00:22:45,240 --> 00:22:49,640
+pacote persistência.
+
+623
+00:22:47,000 --> 00:22:51,600
+E ele tem um relacionamento com o
+
+624
+00:22:49,640 --> 00:22:53,360
+componente SGBD,
+
+625
+00:22:51,600 --> 00:22:56,000
+que tá externo, uma vez que ele não faz
+
+626
+00:22:53,360 --> 00:22:58,360
+parte realmente do sistema. É um é um
+
+627
+00:22:56,000 --> 00:23:01,040
+sistema externo com qual o sistema se
+
+628
+00:22:58,360 --> 00:23:03,400
+comunica para solicitar a persistência
+
+629
+00:23:01,040 --> 00:23:06,560
+dos objetos.
+
+630
+00:23:03,400 --> 00:23:08,400
+Mas eu acho útil apresentar tanto o
+
+631
+00:23:06,560 --> 00:23:11,680
+componente SGBD como o gateway de
+
+632
+00:23:08,400 --> 00:23:12,880
+segurança nesse diagrama, uma vez que
+
+633
+00:23:11,680 --> 00:23:15,720
+eles são muito importantes para o
+
+634
+00:23:12,880 --> 00:23:16,840
+funcionamento do sistema.
+
+635
+00:23:15,720 --> 00:23:19,160
+Bom,
+
+636
+00:23:16,840 --> 00:23:21,600
+aqui eu também tenho um outro diagrama
+
+637
+00:23:19,160 --> 00:23:23,480
+de componentes, desta dessa vez inserido
+
+638
+00:23:21,600 --> 00:23:25,800
+dentro de uma arquitetura em camadas,
+
+639
+00:23:23,480 --> 00:23:28,480
+que também já foi explicada numa aula
+
+640
+00:23:25,800 --> 00:23:29,960
+anterior em aulas anteriores.
+
+641
+00:23:28,480 --> 00:23:31,480
+Então,
+
+642
+00:23:29,960 --> 00:23:34,960
+seguindo a mesma lógica, eu tenho um
+
+643
+00:23:31,480 --> 00:23:36,920
+pacote representando cada camada do meu
+
+644
+00:23:34,960 --> 00:23:39,040
+sistema. Notem que eles receberam os
+
+645
+00:23:36,920 --> 00:23:41,680
+estereótipos layer para deixar claro que
+
+646
+00:23:39,040 --> 00:23:43,520
+eles representam camadas do meu sistema.
+
+647
+00:23:41,680 --> 00:23:46,200
+Então eu tenho um pacote com chamado
+
+648
+00:23:43,520 --> 00:23:49,160
+camada de apresentação, que contém os
+
+649
+00:23:46,200 --> 00:23:50,480
+meus componentes de visão,
+
+650
+00:23:49,160 --> 00:23:53,520
+uma vez que
+
+651
+00:23:50,480 --> 00:23:54,920
+é nessa camada que há a interação com os
+
+652
+00:23:53,520 --> 00:23:56,600
+usuários.
+
+653
+00:23:54,920 --> 00:23:59,160
+Agora eu deixei explícita uma camada de
+
+654
+00:23:56,600 --> 00:24:00,800
+proteção, onde eu coloquei o meu gateway
+
+655
+00:23:59,160 --> 00:24:02,720
+de segurança.
+
+656
+00:24:00,800 --> 00:24:04,200
+Eu criei uma camada de aplicação, onde
+
+657
+00:24:02,720 --> 00:24:05,880
+estão os meus controladores para
+
+658
+00:24:04,200 --> 00:24:07,640
+interpretar os eventos que ocorrem nas
+
+659
+00:24:05,880 --> 00:24:10,560
+visões.
+
+660
+00:24:07,640 --> 00:24:12,680
+E se for necessário disparar, ah,
+
+661
+00:24:10,560 --> 00:24:14,000
+solicitar a execução de métodos pelas
+
+662
+00:24:12,680 --> 00:24:17,000
+classes,
+
+663
+00:24:14,000 --> 00:24:18,040
+no caso, pelos controladores, ah,
+
+664
+00:24:17,000 --> 00:24:19,200
+pelos controladores não, pelos
+
+665
+00:24:18,040 --> 00:24:20,840
+gerenciadores de autoatendimento,
+
+666
+00:24:19,200 --> 00:24:23,000
+gerenciadores de conta, que encapsulam
+
+667
+00:24:20,840 --> 00:24:24,200
+as classes de entidade.
+
+668
+00:24:23,000 --> 00:24:26,000
+Ah,
+
+669
+00:24:24,200 --> 00:24:29,440
+eventualmente eles também vão solicitar
+
+670
+00:24:26,000 --> 00:24:31,840
+que as, ah, classes de visão apresentem
+
+671
+00:24:29,440 --> 00:24:35,600
+os resultados da
+
+672
+00:24:31,840 --> 00:24:36,880
+das execuções desses dois componentes.
+
+673
+00:24:35,600 --> 00:24:38,440
+Esses componentes eles estão na camada
+
+674
+00:24:36,880 --> 00:24:40,440
+domínio, já que eles encapsulam as
+
+675
+00:24:38,440 --> 00:24:41,840
+classes de entidade.
+
+676
+00:24:40,440 --> 00:24:43,920
+E nessa camada domínio também tem um
+
+677
+00:24:41,840 --> 00:24:45,960
+pacote interno representando, contendo
+
+678
+00:24:43,920 --> 00:24:48,000
+as classes de repositório.
+
+679
+00:24:45,960 --> 00:24:51,000
+Eu coloquei o gerenciador de
+
+680
+00:24:48,000 --> 00:24:52,840
+persistência na camada de persistência
+
+681
+00:24:51,000 --> 00:24:54,680
+e o sistema gerenciador de banco de
+
+682
+00:24:52,840 --> 00:24:56,720
+dados dentro da camada de banco de
+
+683
+00:24:54,680 --> 00:24:59,120
+dados. Poderia ter mais uma camada aqui
+
+684
+00:24:56,720 --> 00:25:00,840
+se eu julgasse necessário, para conter,
+
+685
+00:24:59,120 --> 00:25:03,880
+por exemplo, o sistema operacional, mas
+
+686
+00:25:00,840 --> 00:25:05,640
+não achei necessário detalhar tanto.
+
+687
+00:25:03,880 --> 00:25:08,160
+Esse tipo de arquitetura, ela é muito
+
+688
+00:25:05,640 --> 00:25:11,000
+útil quando se trata de segurança. Eu
+
+689
+00:25:08,160 --> 00:25:12,840
+poderia ter mais camadas de segurança
+
+690
+00:25:11,000 --> 00:25:14,280
+nessa arquitetura.
+
+691
+00:25:12,840 --> 00:25:16,560
+Então, para um sistema de controle
+
+692
+00:25:14,280 --> 00:25:18,200
+bancário, esse tipo de arquitetura pode
+
+693
+00:25:16,560 --> 00:25:20,120
+ser muito útil, já que eu posso criar
+
+694
+00:25:18,200 --> 00:25:22,520
+vários bolsões de segurança
+
+695
+00:25:20,120 --> 00:25:24,760
+representados por camadas.
+
+696
+00:25:22,520 --> 00:25:27,240
+Bom,
+
+697
+00:25:24,760 --> 00:25:29,600
+eh, aqui eu tenho
+
+698
+00:25:27,240 --> 00:25:31,280
+os mesmos componentes,
+
+699
+00:25:29,600 --> 00:25:33,680
+ou quase os mesmos componentes
+
+700
+00:25:31,280 --> 00:25:35,520
+distribuídos em uma arquitetura limpa,
+
+701
+00:25:33,680 --> 00:25:36,800
+que também já foi explicada em aulas
+
+702
+00:25:35,520 --> 00:25:39,720
+anteriores,
+
+703
+00:25:36,800 --> 00:25:41,400
+por exemplo, no, no, na aula sobre o
+
+704
+00:25:39,720 --> 00:25:43,120
+diagrama de pacotes.
+
+705
+00:25:41,400 --> 00:25:44,080
+Então, lembrando,
+
+706
+00:25:43,120 --> 00:25:46,960
+eh,
+
+707
+00:25:44,080 --> 00:25:49,240
+eu tenho basicamente quatro círculos,
+
+708
+00:25:46,960 --> 00:25:52,280
+onde o círculo mais interno contém a
+
+709
+00:25:49,240 --> 00:25:55,360
+lógica mais específica,
+
+710
+00:25:52,280 --> 00:25:57,760
+eh, e que sofre poucas mudanças, a
+
+711
+00:25:55,360 --> 00:25:59,960
+lógica essencial do sistema,
+
+712
+00:25:57,760 --> 00:26:01,480
+que é o círculo das entidades.
+
+713
+00:25:59,960 --> 00:26:04,400
+Depois eu tenho o círculo de caso de
+
+714
+00:26:01,480 --> 00:26:06,200
+uso, que também possui, ah, uma parte da
+
+715
+00:26:04,400 --> 00:26:09,800
+lógica do negócio, mas mais voltada para
+
+716
+00:26:06,200 --> 00:26:12,160
+aplicação. Ele contém as interações,
+
+717
+00:26:09,800 --> 00:26:13,440
+ah, entre os atores
+
+718
+00:26:12,160 --> 00:26:15,320
+e o,
+
+719
+00:26:13,440 --> 00:26:17,040
+e as respostas do sistema. Então, eles
+
+720
+00:26:15,320 --> 00:26:19,200
+representam as funcionalidades
+
+721
+00:26:17,040 --> 00:26:20,920
+propriamente ditas.
+
+722
+00:26:19,200 --> 00:26:22,080
+Eu tenho o círculo de adaptadores de
+
+723
+00:26:20,920 --> 00:26:24,120
+interface,
+
+724
+00:26:22,080 --> 00:26:27,280
+que basicamente tem como função
+
+725
+00:26:24,120 --> 00:26:28,680
+converter os dados externos, de maneira
+
+726
+00:26:27,280 --> 00:26:30,240
+que eles possam ser lidos pelos dados
+
+727
+00:26:28,680 --> 00:26:31,720
+internos.
+
+728
+00:26:30,240 --> 00:26:33,520
+E eu tenho o círculo de frameworks e
+
+729
+00:26:31,720 --> 00:26:37,520
+drives, que contém todas as tecnologias
+
+730
+00:26:33,520 --> 00:26:40,840
+utilizadas pelo sistema e que podem ser
+
+731
+00:26:37,520 --> 00:26:42,520
+modificadas, alteradas, sem prejuízo dos
+
+732
+00:26:40,840 --> 00:26:44,840
+círculos internos, já que os círculos
+
+733
+00:26:42,520 --> 00:26:46,800
+internos se con, se concentram na lógica
+
+734
+00:26:44,840 --> 00:26:48,720
+do negócio.
+
+735
+00:26:46,800 --> 00:26:52,840
+Então, aqui no círculo de frameworks e
+
+736
+00:26:48,720 --> 00:26:56,160
+drives, eu tenho, ah, por exemplo, ah,
+
+737
+00:26:52,840 --> 00:26:59,520
+os componentes que se preocupam com a
+
+738
+00:26:56,160 --> 00:27:01,760
+interação entre os usuários externos.
+
+739
+00:26:59,520 --> 00:27:03,520
+Tá? Aqui eu também vou ter, ah, o meu
+
+740
+00:27:01,760 --> 00:27:05,080
+gerenciador de persistência, vou ter o
+
+741
+00:27:03,520 --> 00:27:07,640
+meu sistema gerenciador de banco de
+
+742
+00:27:05,080 --> 00:27:09,960
+dados, vou ter frameworks e outras
+
+743
+00:27:07,640 --> 00:27:12,880
+tecnologias que eu achar válidas.
+
+744
+00:27:09,960 --> 00:27:14,440
+Certo? E assim, ah, nessa arquitetura os
+
+745
+00:27:12,880 --> 00:27:16,240
+elementos internos não tem que ter
+
+746
+00:27:14,440 --> 00:27:18,080
+conhecimento nenhum sobre os elementos
+
+747
+00:27:16,240 --> 00:27:21,240
+externos.
+
+748
+00:27:18,080 --> 00:27:23,480
+E o nível, ah, a dependência é sempre de
+
+749
+00:27:21,240 --> 00:27:25,760
+fora para dentro.
+
+750
+00:27:23,480 --> 00:27:27,680
+Então, ah,
+
+751
+00:27:25,760 --> 00:27:30,800
+as entidades não conhecem os casos de
+
+752
+00:27:27,680 --> 00:27:33,040
+uso, os casos de uso não conhecem, ah,
+
+753
+00:27:30,800 --> 00:27:35,040
+as controladoras e as controladoras elas
+
+754
+00:27:33,040 --> 00:27:37,360
+não conhecem os elementos externos. Elas
+
+755
+00:27:35,040 --> 00:27:39,360
+apenas são, ah, a função delas é apenas
+
+756
+00:27:37,360 --> 00:27:41,960
+fazer as conversões
+
+757
+00:27:39,360 --> 00:27:44,320
+e interpretações de eventos.
+
+758
+00:27:41,960 --> 00:27:47,120
+Então, no círculo de frameworks e drives
+
+759
+00:27:44,320 --> 00:27:48,520
+eu coloquei as classes para, de for,
+
+760
+00:27:47,120 --> 00:27:50,560
+for, representando os formulários de
+
+761
+00:27:48,520 --> 00:27:52,000
+autoatendimento e formulários de
+
+762
+00:27:50,560 --> 00:27:53,840
+gerenciamento de contas, além do meu
+
+763
+00:27:52,000 --> 00:27:56,160
+gerenciador de persistência. Podia ter
+
+764
+00:27:53,840 --> 00:27:58,320
+colocado aqui o SGPD também e mais
+
+765
+00:27:56,160 --> 00:27:59,760
+informações que eu achasse válido.
+
+766
+00:27:58,320 --> 00:28:01,680
+Ah,
+
+767
+00:27:59,760 --> 00:28:04,040
+no círculo de adaptadores de interface,
+
+768
+00:28:01,680 --> 00:28:05,920
+eu tenho as minhas visões e os meus
+
+769
+00:28:04,040 --> 00:28:07,760
+controladores.
+
+770
+00:28:05,920 --> 00:28:10,800
+Eles vão interpretar
+
+771
+00:28:07,760 --> 00:28:12,280
+os eventos que ocorrem nas interfaces
+
+772
+00:28:10,800 --> 00:28:13,880
+externas e fazer as conversões
+
+773
+00:28:12,280 --> 00:28:16,720
+necessárias.
+
+774
+00:28:13,880 --> 00:28:19,160
+No círculo de caso de uso, eu tenho a
+
+775
+00:28:16,720 --> 00:28:20,600
+lógica da aplicação
+
+776
+00:28:19,160 --> 00:28:22,080
+representada pelos componentes
+
+777
+00:28:20,600 --> 00:28:23,440
+gerenciador contas e gerenciador
+
+778
+00:28:22,080 --> 00:28:25,560
+autoatendimento.
+
+779
+00:28:23,440 --> 00:28:27,320
+E no círculo de entidades, eu tenho duas
+
+780
+00:28:25,560 --> 00:28:29,240
+classes que eu chamei de domínio contas
+
+781
+00:28:27,320 --> 00:28:32,200
+e domínio clientes, que elas encapsulam
+
+782
+00:28:29,240 --> 00:28:34,000
+as classes de entidade necessárias ao
+
+783
+00:28:32,200 --> 00:28:35,960
+gerenciador contas e ao gerenciador de
+
+784
+00:28:34,000 --> 00:28:39,160
+auto, autoatendimento, que elas vão,
+
+785
+00:28:35,960 --> 00:28:40,840
+eles vão solicitar a execução de métodos
+
+786
+00:28:39,160 --> 00:28:42,320
+nessas classes encapsuladas por esses
+
+787
+00:28:40,840 --> 00:28:44,520
+componentes.
+
+788
+00:28:42,320 --> 00:28:47,120
+Eu tenho também o pacote repository que
+
+789
+00:28:44,520 --> 00:28:48,840
+contém, ah,
+
+790
+00:28:47,120 --> 00:28:51,280
+que contém o componente gerenciador de
+
+791
+00:28:48,840 --> 00:28:53,400
+repositório que encapsula as minhas
+
+792
+00:28:51,280 --> 00:28:54,800
+classes repository para gerenciar as
+
+793
+00:28:53,400 --> 00:28:57,040
+coleções de objetos
+
+794
+00:28:54,800 --> 00:28:58,520
+e ele faz solicitações ao gerenciador de
+
+795
+00:28:57,040 --> 00:28:59,760
+persistência para que eles sejam
+
+796
+00:28:58,520 --> 00:29:02,320
+persistidos.
+
+797
+00:28:59,760 --> 00:29:04,200
+Mas os casos de uso não tem conhecimento
+
+798
+00:29:02,320 --> 00:29:06,840
+sobre o que ocorre no gerenciador de
+
+799
+00:29:04,200 --> 00:29:06,840
+persistência.
+
+800
+00:29:07,040 --> 00:29:11,560
+Bom,
+
+801
+00:29:08,160 --> 00:29:12,960
+ah, aqui eu tenho uma outra arquitetura,
+
+802
+00:29:11,560 --> 00:29:15,600
+eu tenho aqui os meus componentes
+
+803
+00:29:12,960 --> 00:29:17,360
+distribuídos numa arquitetura de
+
+804
+00:29:15,600 --> 00:29:18,920
+componentes distribuídos que também foi
+
+805
+00:29:17,360 --> 00:29:20,480
+explicada na aula sobre o diagrama de
+
+806
+00:29:18,920 --> 00:29:22,840
+pacotes.
+
+807
+00:29:20,480 --> 00:29:24,640
+Então, eu vou nessa arquitetura de
+
+808
+00:29:22,840 --> 00:29:25,880
+componentes distribuídos eu preciso de
+
+809
+00:29:24,640 --> 00:29:27,400
+um middleware
+
+810
+00:29:25,880 --> 00:29:29,240
+que eu chamei de, que eu representei
+
+811
+00:29:27,400 --> 00:29:32,720
+pelo pacote middleware de comunicação e
+
+812
+00:29:29,240 --> 00:29:34,360
+dentro dele eu inseri o componente
+
+813
+00:29:32,720 --> 00:29:36,240
+gateway de comunicação.
+
+814
+00:29:34,360 --> 00:29:39,320
+Ele faz todo
+
+815
+00:29:36,240 --> 00:29:41,880
+a, ele intermedia todas as solicitações
+
+816
+00:29:39,320 --> 00:29:43,320
+entre os outros pacotes.
+
+817
+00:29:41,880 --> 00:29:45,840
+Eu tenho um pacote contendo o módulo de
+
+818
+00:29:43,320 --> 00:29:47,920
+visão que normal, que novamente contém
+
+819
+00:29:45,840 --> 00:29:49,480
+as minhas, os meus componentes de visão,
+
+820
+00:29:47,920 --> 00:29:51,160
+os componentes que encapsulam as minhas
+
+821
+00:29:49,480 --> 00:29:53,600
+classes de visão.
+
+822
+00:29:51,160 --> 00:29:56,560
+Eu tenho um pacote que representa o
+
+823
+00:29:53,600 --> 00:30:00,200
+módulo de gerenciamento que contém os
+
+824
+00:29:56,560 --> 00:30:03,560
+meus, ah, componentes de controle e os
+
+825
+00:30:00,200 --> 00:30:06,200
+meus, ah, gerenciadores, ou seja, os
+
+826
+00:30:03,560 --> 00:30:07,920
+componentes que encapsulam as classes de
+
+827
+00:30:06,200 --> 00:30:10,880
+controle e os componentes que encapsulam
+
+828
+00:30:07,920 --> 00:30:10,880
+as classes de entidade.
+
+829
+00:30:11,840 --> 00:30:17,320
+E eu tenho o módulo de persistência que
+
+830
+00:30:14,240 --> 00:30:20,000
+contém o meu componente, ah, gerenciador
+
+831
+00:30:17,320 --> 00:30:22,920
+de persistência. Novamente, dentro do
+
+832
+00:30:20,000 --> 00:30:25,240
+pacote repositório que está contido no
+
+833
+00:30:22,920 --> 00:30:28,000
+módulo de gerenciamento, eu tenho o meu
+
+834
+00:30:25,240 --> 00:30:29,400
+gerenciador de repositórios.
+
+835
+00:30:28,000 --> 00:30:30,960
+Ele encapsula as minhas classes
+
+836
+00:30:29,400 --> 00:30:32,840
+repository neles.
+
+837
+00:30:30,960 --> 00:30:35,600
+E o gateway de comunicação ele é ele é
+
+838
+00:30:32,840 --> 00:30:38,440
+responsável por interpretar as
+
+839
+00:30:35,600 --> 00:30:41,200
+solicitações e repassar para os módulos,
+
+840
+00:30:38,440 --> 00:30:42,880
+ah, específicos.
+
+841
+00:30:41,200 --> 00:30:44,640
+Bom,
+
+842
+00:30:42,880 --> 00:30:46,520
+aqui eu tenho
+
+843
+00:30:44,640 --> 00:30:49,120
+um outro exemplo de diagrama de
+
+844
+00:30:46,520 --> 00:30:50,240
+componentes distribuído entre
+
+845
+00:30:49,120 --> 00:30:51,600
+dentro do diagrama de pacotes
+
+846
+00:30:50,240 --> 00:30:53,120
+representando uma arquitetura de
+
+847
+00:30:51,600 --> 00:30:55,160
+microserviços para um sistema de
+
+848
+00:30:53,120 --> 00:30:56,960
+visualização de vídeos.
+
+849
+00:30:55,160 --> 00:30:58,960
+Esse ah
+
+850
+00:30:56,960 --> 00:31:01,400
+diagrama ele também
+
+851
+00:30:58,960 --> 00:31:03,480
+já foi explicado no no vídeo sobre o
+
+852
+00:31:01,400 --> 00:31:05,040
+diagrama de pacotes, mas basicamente eu
+
+853
+00:31:03,480 --> 00:31:06,560
+tenho um pacote representando cada
+
+854
+00:31:05,040 --> 00:31:10,320
+microserviço
+
+855
+00:31:06,560 --> 00:31:12,760
+do do meu sistema, ou seja, nesse caso
+
+856
+00:31:10,320 --> 00:31:15,400
+eu tenho um pacote para representar o
+
+857
+00:31:12,760 --> 00:31:17,400
+serviço de adição de vídeos, outro para
+
+858
+00:31:15,400 --> 00:31:19,520
+representar o o serviço de visualização
+
+859
+00:31:17,400 --> 00:31:23,080
+de vídeos e mais um para representar o
+
+860
+00:31:19,520 --> 00:31:25,840
+serviço de pagamento das visualizações.
+
+861
+00:31:23,080 --> 00:31:27,680
+Cada um deles, cada microserviço contém
+
+862
+00:31:25,840 --> 00:31:31,160
+internamente uma
+
+863
+00:31:27,680 --> 00:31:33,160
+uma mini arquitetura em camadas
+
+864
+00:31:31,160 --> 00:31:34,560
+contendo um pacote de apresentação, um
+
+865
+00:31:33,160 --> 00:31:36,920
+pacote de controle, um pacote de
+
+866
+00:31:34,560 --> 00:31:39,080
+negócio, um pacote de persistência, além
+
+867
+00:31:36,920 --> 00:31:41,280
+de um banco de dados particular para
+
+868
+00:31:39,080 --> 00:31:43,920
+cada microserviço.
+
+869
+00:31:41,280 --> 00:31:46,040
+Eu tenho uma API Gateway que interpreta
+
+870
+00:31:43,920 --> 00:31:49,240
+as solicitações dos usuários
+
+871
+00:31:46,040 --> 00:31:52,320
+desktop e dos usuários mobile
+
+872
+00:31:49,240 --> 00:31:53,720
+e também as solicitações de
+
+873
+00:31:52,320 --> 00:31:56,440
+eh
+
+874
+00:31:53,720 --> 00:31:58,280
+de atualização do
+
+875
+00:31:56,440 --> 00:32:00,920
+dos bancos de dados, porque cada
+
+876
+00:31:58,280 --> 00:32:02,400
+componente tem cada
+
+877
+00:32:00,920 --> 00:32:04,600
+cada serviço tem seu próprio banco de
+
+878
+00:32:02,400 --> 00:32:06,320
+dados particular, cujas informações
+
+879
+00:32:04,600 --> 00:32:09,480
+podem ser redundantes, então
+
+880
+00:32:06,320 --> 00:32:11,600
+eventualmente eu tenho que ah ah
+
+881
+00:32:09,480 --> 00:32:13,880
+atualizar essas informações. Isso é
+
+882
+00:32:11,600 --> 00:32:15,440
+chamado de consistência eventual dentro
+
+883
+00:32:13,880 --> 00:32:17,080
+dessa arquitetura.
+
+884
+00:32:15,440 --> 00:32:19,960
+Então
+
+885
+00:32:17,080 --> 00:32:21,200
+dentro do serviço de adição de vídeo, eu
+
+886
+00:32:19,960 --> 00:32:23,320
+tenho
+
+887
+00:32:21,200 --> 00:32:26,240
+um componente que eu chamei de API
+
+888
+00:32:23,320 --> 00:32:28,840
+adição, que é responsável pelas pelas
+
+889
+00:32:26,240 --> 00:32:31,840
+interações do
+
+890
+00:32:28,840 --> 00:32:33,960
+dos usuários que solicitam o serviço.
+
+891
+00:32:31,840 --> 00:32:36,000
+Eu tenho uma
+
+892
+00:32:33,960 --> 00:32:38,240
+um componente que eu chamei de controle
+
+893
+00:32:36,000 --> 00:32:40,120
+adição, que é responsável que está
+
+894
+00:32:38,240 --> 00:32:42,320
+dentro da árvore do pacote de controle,
+
+895
+00:32:40,120 --> 00:32:43,920
+dentro da camada de controle, que é
+
+896
+00:32:42,320 --> 00:32:46,920
+responsável por interpretar os eventos
+
+897
+00:32:43,920 --> 00:32:49,480
+que ocorrem na API adição.
+
+898
+00:32:46,920 --> 00:32:52,200
+Eu tenho um
+
+899
+00:32:49,480 --> 00:32:54,040
+um componente representando o domínio da
+
+900
+00:32:52,200 --> 00:32:55,400
+adição, está dentro da camada de
+
+901
+00:32:54,040 --> 00:32:58,200
+negócio.
+
+902
+00:32:55,400 --> 00:33:00,720
+Ah, ele contém as classes de entidade
+
+903
+00:32:58,200 --> 00:33:02,400
+que são necessárias para o controle
+
+904
+00:33:00,720 --> 00:33:04,760
+adição.
+
+905
+00:33:02,400 --> 00:33:06,320
+E eu tenho um componente que eu que eu
+
+906
+00:33:04,760 --> 00:33:08,360
+chamei de persistência adição, que
+
+907
+00:33:06,320 --> 00:33:10,320
+contém a lógica, contém as classes DAO,
+
+908
+00:33:08,360 --> 00:33:13,760
+encapsula as classes DAO, que contém o
+
+909
+00:33:10,320 --> 00:33:15,160
+conhecimento para persistir os objetos
+
+910
+00:33:13,760 --> 00:33:19,160
+da
+
+911
+00:33:15,160 --> 00:33:20,880
+gerados pelo componente domínio adição.
+
+912
+00:33:19,160 --> 00:33:25,480
+E eu tenho o próprio banco de dados para
+
+913
+00:33:20,880 --> 00:33:25,480
+esse microserviço que contém, ah,
+
+914
+00:33:25,600 --> 00:33:28,480
+que
+
+915
+00:33:26,320 --> 00:33:31,720
+mapeia as tabelas,
+
+916
+00:33:28,480 --> 00:33:35,600
+ah, necessárias para
+
+917
+00:33:31,720 --> 00:33:37,480
+persistir a os objetos das classes
+
+918
+00:33:35,600 --> 00:33:41,000
+gerenciadas pelas classes DAO.
+
+919
+00:33:37,480 --> 00:33:41,680
+Isso se repete em visualização, vendas e
+
+920
+00:33:41,000 --> 00:33:42,800
+e
+
+921
+00:33:41,680 --> 00:33:45,520
+e
+
+922
+00:33:42,800 --> 00:33:47,120
+pagamento de visualizações.
+
+923
+00:33:45,520 --> 00:33:48,560
+Também cada um deles representado por um
+
+924
+00:33:47,120 --> 00:33:52,440
+pacote.
+
+925
+00:33:48,560 --> 00:33:54,720
+Dentro deles tem uma micro, ah,
+
+926
+00:33:52,440 --> 00:33:56,200
+arquitetura em camadas, cada uma repre
+
+927
+00:33:54,720 --> 00:33:57,440
+cada camada representada por um pacote,
+
+928
+00:33:56,200 --> 00:33:58,680
+cada uma delas,
+
+929
+00:33:57,440 --> 00:34:02,080
+ah,
+
+930
+00:33:58,680 --> 00:34:03,800
+contendo um componente, ah, específico
+
+931
+00:34:02,080 --> 00:34:05,480
+para aquele microserviço.
+
+932
+00:34:03,800 --> 00:34:07,400
+Então vou ter uma API de visualização,
+
+933
+00:34:05,480 --> 00:34:08,960
+uma API de pagamento, vou ter um
+
+934
+00:34:07,400 --> 00:34:10,800
+controle de visualização, controle de
+
+935
+00:34:08,960 --> 00:34:12,560
+pagamento e assim vai, domínio de
+
+936
+00:34:10,800 --> 00:34:13,720
+visualização, domínio de pagamento, na
+
+937
+00:34:12,560 --> 00:34:14,919
+mesma,
+
+938
+00:34:13,720 --> 00:34:18,040
+ah,
+
+939
+00:34:14,919 --> 00:34:19,960
+semelhante ao serviço de adição de
+
+940
+00:34:18,040 --> 00:34:22,040
+vídeos.
+
+941
+00:34:19,960 --> 00:34:24,080
+Cada um com seu próprio banco de dados,
+
+942
+00:34:22,040 --> 00:34:27,760
+que também foi apresentado como pacote,
+
+943
+00:34:24,080 --> 00:34:29,080
+cada um deles contém o banco específico
+
+944
+00:34:27,760 --> 00:34:32,080
+daquele,
+
+945
+00:34:29,080 --> 00:34:34,159
+ah, serviço.
+
+946
+00:34:32,080 --> 00:34:36,320
+Bom.
+
+947
+00:34:34,159 --> 00:34:38,600
+Então, nós aqui temos mais uma
+
+948
+00:34:36,320 --> 00:34:39,800
+arquitetura, nós temos os componentes
+
+949
+00:34:38,600 --> 00:34:41,600
+distribuídos em uma arquitetura
+
+950
+00:34:39,800 --> 00:34:43,399
+hexagonal, dessa vez um sistema de
+
+951
+00:34:41,600 --> 00:34:45,440
+bolsa, são os componentes relacionados a
+
+952
+00:34:43,399 --> 00:34:46,960
+um sistema de bolsa de valores.
+
+953
+00:34:45,440 --> 00:34:48,879
+A arquitetura hexagonal também já foi
+
+954
+00:34:46,960 --> 00:34:50,919
+explicada no vídeo sobre diagrama de
+
+955
+00:34:48,879 --> 00:34:52,800
+pacotes, mas agora nós estamos povoando
+
+956
+00:34:50,919 --> 00:34:54,560
+ela com componentes.
+
+957
+00:34:52,800 --> 00:34:56,720
+Então,
+
+958
+00:34:54,560 --> 00:34:59,760
+novamente, a arquitetura hexagonal, ela
+
+959
+00:34:56,720 --> 00:35:01,120
+é semelhante à arquitetura limpa.
+
+960
+00:34:59,760 --> 00:35:03,200
+Ela
+
+961
+00:35:01,120 --> 00:35:05,760
+é chamada de hexagonal porque o criador
+
+962
+00:35:03,200 --> 00:35:07,120
+dela representou como dois hexágonos, um
+
+963
+00:35:05,760 --> 00:35:08,920
+dentro do outro,
+
+964
+00:35:07,120 --> 00:35:11,080
+mas eu não tenho como representar isso
+
+965
+00:35:08,920 --> 00:35:13,280
+pelo hexágonos do diagrama de pacotes,
+
+966
+00:35:11,080 --> 00:35:15,200
+então representei como pacotes,
+
+967
+00:35:13,280 --> 00:35:16,600
+ah,
+
+968
+00:35:15,200 --> 00:35:18,120
+internos e externos.
+
+969
+00:35:16,600 --> 00:35:20,120
+Então aqui eu tenho pacote que
+
+970
+00:35:18,120 --> 00:35:22,640
+representa o hexágono interno, que eu
+
+971
+00:35:20,120 --> 00:35:25,920
+chamei, que é o pacote caso de uso, e
+
+972
+00:35:22,640 --> 00:35:28,840
+dentro dele tem o pacote de entidades.
+
+973
+00:35:25,920 --> 00:35:32,080
+Então as entidades, elas contêm a lógica
+
+974
+00:35:28,840 --> 00:35:33,360
+mais específica do
+
+975
+00:35:32,080 --> 00:35:35,000
+do sistema,
+
+976
+00:35:33,360 --> 00:35:37,040
+enquanto que os casos de uso, eles
+
+977
+00:35:35,000 --> 00:35:39,840
+contêm, ah,
+
+978
+00:35:37,040 --> 00:35:42,160
+o detalhamento de cada funcionalidade.
+
+979
+00:35:39,840 --> 00:35:44,480
+Ações do atores, ações do sistema,
+
+980
+00:35:42,160 --> 00:35:45,840
+alguma lógica do negócio também.
+
+981
+00:35:44,480 --> 00:35:47,000
+Ah,
+
+982
+00:35:45,840 --> 00:35:48,480
+então,
+
+983
+00:35:47,000 --> 00:35:50,640
+ah,
+
+984
+00:35:48,480 --> 00:35:52,800
+eu representei,
+
+985
+00:35:50,640 --> 00:35:54,240
+criei dois componentes
+
+986
+00:35:52,800 --> 00:35:56,160
+que eu chamei de caso de uso compra e
+
+987
+00:35:54,240 --> 00:35:58,160
+venda de ações e caso de uso
+
+988
+00:35:56,160 --> 00:35:59,960
+gerenciamento de contas. Então, o caso
+
+989
+00:35:58,160 --> 00:36:03,080
+de uso compra e venda de ações encapsula
+
+990
+00:35:59,960 --> 00:36:05,080
+as classes de caso de uso que contêm,
+
+991
+00:36:03,080 --> 00:36:06,360
+ah,
+
+992
+00:36:05,080 --> 00:36:07,960
+representam, que eu tenho, que
+
+993
+00:36:06,360 --> 00:36:10,240
+representam as funcionalidades para
+
+994
+00:36:07,960 --> 00:36:11,760
+comprar, vender ações,
+
+995
+00:36:10,240 --> 00:36:14,040
+eh,
+
+996
+00:36:11,760 --> 00:36:16,240
+visualizar dividendos, transferir
+
+997
+00:36:14,040 --> 00:36:18,040
+valores, etc.
+
+998
+00:36:16,240 --> 00:36:20,640
+Enquanto que gerenciamento contas
+
+999
+00:36:18,040 --> 00:36:22,800
+permite abrir uma conta, encerrar uma
+
+1000
+00:36:20,640 --> 00:36:23,920
+conta, depositar um valor, esse tipo de
+
+1001
+00:36:22,800 --> 00:36:26,520
+coisa.
+
+1002
+00:36:23,920 --> 00:36:28,200
+Já em entidades, eu tenho os componentes
+
+1003
+00:36:26,520 --> 00:36:30,000
+domínio gerenciamento de contas e
+
+1004
+00:36:28,200 --> 00:36:32,000
+domínio compra e vendas e compra e
+
+1005
+00:36:30,000 --> 00:36:33,720
+vendas ações.
+
+1006
+00:36:32,000 --> 00:36:36,440
+É, então, esses componentes eles
+
+1007
+00:36:33,720 --> 00:36:37,360
+encapsulam as classes de entidade
+
+1008
+00:36:36,440 --> 00:36:40,440
+que
+
+1009
+00:36:37,360 --> 00:36:41,960
+contém a lógica, contém os métodos, con,
+
+1010
+00:36:40,440 --> 00:36:45,280
+ah, para que
+
+1011
+00:36:41,960 --> 00:36:47,760
+seja possível, por exemplo, ah, abrir ou
+
+1012
+00:36:45,280 --> 00:36:49,920
+encerrar uma conta ou para comprar ou
+
+1013
+00:36:47,760 --> 00:36:53,280
+vender umas ações.
+
+1014
+00:36:49,920 --> 00:36:55,360
+Então, é, por isso, por esse motivo,
+
+1015
+00:36:53,280 --> 00:36:58,880
+caso de uso compra e compra e venda
+
+1016
+00:36:55,360 --> 00:37:00,560
+ações possui interface requerida com
+
+1017
+00:36:58,880 --> 00:37:02,440
+domínio compra e venda ações que possui
+
+1018
+00:37:00,560 --> 00:37:06,680
+uma interface fornecida, ela fornece
+
+1019
+00:37:02,440 --> 00:37:09,600
+serviço para, ah, esse, o, componente
+
+1020
+00:37:06,680 --> 00:37:10,560
+caso de uso compra e venda ações.
+
+1021
+00:37:09,600 --> 00:37:12,640
+Bom.
+
+1022
+00:37:10,560 --> 00:37:14,720
+Ah.
+
+1023
+00:37:12,640 --> 00:37:15,840
+Como já, opa, voltando ainda, não
+
+1024
+00:37:14,720 --> 00:37:18,080
+terminamos.
+
+1025
+00:37:15,840 --> 00:37:20,880
+Como já foi explicado, essa arquitetura
+
+1026
+00:37:18,080 --> 00:37:23,280
+hexagonal, ela interage com os elementos
+
+1027
+00:37:20,880 --> 00:37:25,600
+externos por meio de portas de entrada e
+
+1028
+00:37:23,280 --> 00:37:28,760
+portas de saída.
+
+1029
+00:37:25,600 --> 00:37:31,040
+E, por meio de adaptadores.
+
+1030
+00:37:28,760 --> 00:37:32,960
+Então, o elemento mais externo
+
+1031
+00:37:31,040 --> 00:37:35,480
+eu cha, foi representado pela, por um
+
+1032
+00:37:32,960 --> 00:37:37,400
+pacote chamado interface web que possui
+
+1033
+00:37:35,480 --> 00:37:39,600
+dois componentes
+
+1034
+00:37:37,400 --> 00:37:41,320
+do, com estereótipo boundary, ou seja,
+
+1035
+00:37:39,600 --> 00:37:42,240
+componentes de fronteira que interagem
+
+1036
+00:37:41,320 --> 00:37:44,120
+com
+
+1037
+00:37:42,240 --> 00:37:45,560
+os, os usuários externos que representam
+
+1038
+00:37:44,120 --> 00:37:47,080
+os formulários para gerenciamento de
+
+1039
+00:37:45,560 --> 00:37:49,480
+contas e os formulários para compra e
+
+1040
+00:37:47,080 --> 00:37:51,560
+venda de ações.
+
+1041
+00:37:49,480 --> 00:37:52,720
+Depois eu criei um pacote adaptador de
+
+1042
+00:37:51,560 --> 00:37:54,400
+entrada
+
+1043
+00:37:52,720 --> 00:37:55,920
+que faz as adaptações, que faz as
+
+1044
+00:37:54,400 --> 00:37:57,520
+adaptações e interpretação,
+
+1045
+00:37:55,920 --> 00:37:58,840
+interpretações dos eventos que ocorrem
+
+1046
+00:37:57,520 --> 00:38:01,400
+externamente.
+
+1047
+00:37:58,840 --> 00:38:03,440
+Dentro do adaptador de entrada
+
+1048
+00:38:01,400 --> 00:38:05,400
+eu coloquei os componentes visão
+
+1049
+00:38:03,440 --> 00:38:06,600
+gerenciamento contas, visão compra e
+
+1050
+00:38:05,400 --> 00:38:08,720
+venda ações
+
+1051
+00:38:06,600 --> 00:38:10,520
+controle gerenciamento contas e controle
+
+1052
+00:38:08,720 --> 00:38:13,360
+compra e venda ações
+
+1053
+00:38:10,520 --> 00:38:16,520
+que eles vão
+
+1054
+00:38:13,360 --> 00:38:19,320
+entender os eventos
+
+1055
+00:38:16,520 --> 00:38:22,160
+conter a lógica para interação com os
+
+1056
+00:38:19,320 --> 00:38:25,160
+usuários externos e vão interpretar
+
+1057
+00:38:22,160 --> 00:38:27,280
+esses eventos. Então eles encapsulam
+
+1058
+00:38:25,160 --> 00:38:29,480
+as classes de visão.
+
+1059
+00:38:27,280 --> 00:38:32,000
+Visão gerenciamento de contas contém as
+
+1060
+00:38:29,480 --> 00:38:33,560
+classes de visão necessárias para
+
+1061
+00:38:32,000 --> 00:38:35,200
+que sejam solicitados a abertura e o
+
+1062
+00:38:33,560 --> 00:38:37,000
+encerramento de contas. Enquanto que
+
+1063
+00:38:35,200 --> 00:38:39,520
+visão compra e venda de ações contém as
+
+1064
+00:38:37,000 --> 00:38:41,560
+classes necessárias para solicitação de
+
+1065
+00:38:39,520 --> 00:38:44,360
+compra, venda,
+
+1066
+00:38:41,560 --> 00:38:45,880
+ah, listagem de ações ofertadas, esse
+
+1067
+00:38:44,360 --> 00:38:47,080
+tipo de coisa.
+
+1068
+00:38:45,880 --> 00:38:48,720
+Enquanto que controle gerenciamento de
+
+1069
+00:38:47,080 --> 00:38:50,640
+contas e controle compra e venda de
+
+1070
+00:38:48,720 --> 00:38:52,280
+ações encapsula as classes de controle
+
+1071
+00:38:50,640 --> 00:38:54,560
+para interpretar os eventos que ocorrem
+
+1072
+00:38:52,280 --> 00:38:56,240
+nas visões.
+
+1073
+00:38:54,560 --> 00:38:58,560
+Porta de entrada
+
+1074
+00:38:56,240 --> 00:39:00,760
+é um pacote lógico. Representa
+
+1075
+00:38:58,560 --> 00:39:02,680
+simplesmente interfaces por meio das
+
+1076
+00:39:00,760 --> 00:39:06,680
+quais há comunicação com os casos de
+
+1077
+00:39:02,680 --> 00:39:08,760
+uso. Então não há componentes porque
+
+1078
+00:39:06,680 --> 00:39:10,080
+são somente interfaces lógicas
+
+1079
+00:39:08,760 --> 00:39:12,400
+propriamente ditas. Então por isso que o
+
+1080
+00:39:10,080 --> 00:39:14,560
+com que o pacote está representado
+
+1081
+00:39:12,400 --> 00:39:17,880
+vazio, entre aspas, só contendo as
+
+1082
+00:39:14,560 --> 00:39:20,000
+interfaces por meio das quais controle,
+
+1083
+00:39:17,880 --> 00:39:21,560
+ah, gerenciamento de contas solicita
+
+1084
+00:39:20,000 --> 00:39:22,440
+serviços a caso de uso gerenciamento de
+
+1085
+00:39:21,560 --> 00:39:25,160
+contas.
+
+1086
+00:39:22,440 --> 00:39:27,280
+Notem que controle tem uma interface
+
+1087
+00:39:25,160 --> 00:39:28,680
+requerida com com com caso de uso
+
+1088
+00:39:27,280 --> 00:39:30,960
+gerenciamento de contas e gerenciamento
+
+1089
+00:39:28,680 --> 00:39:32,880
+de contas tem uma interface fornecida
+
+1090
+00:39:30,960 --> 00:39:34,760
+com controle gerenciamento de contas. O
+
+1091
+00:39:32,880 --> 00:39:37,040
+mesmo ocorre entre controle compra e
+
+1092
+00:39:34,760 --> 00:39:38,240
+venda de ações e caso de uso compra e
+
+1093
+00:39:37,040 --> 00:39:40,560
+venda de ações.
+
+1094
+00:39:38,240 --> 00:39:42,600
+Então as interfaces
+
+1095
+00:39:40,560 --> 00:39:44,560
+não há com componente aqui porque não é
+
+1096
+00:39:42,600 --> 00:39:46,320
+necessário, porque
+
+1097
+00:39:44,560 --> 00:39:49,360
+porta de entrada contém somente
+
+1098
+00:39:46,320 --> 00:39:50,280
+interfaces realmente.
+
+1099
+00:39:49,360 --> 00:39:52,760
+Ah,
+
+1100
+00:39:50,280 --> 00:39:55,120
+porta de saída contém os repositórios
+
+1101
+00:39:52,760 --> 00:39:57,400
+por meio das quais o as coleções de
+
+1102
+00:39:55,120 --> 00:39:59,720
+objetos serão geridas. Ele encapsula
+
+1103
+00:39:57,400 --> 00:40:02,360
+todas as classes repositórios
+
+1104
+00:39:59,720 --> 00:40:05,360
+nesse componente repositórios.
+
+1105
+00:40:02,360 --> 00:40:06,680
+E adaptador de saída contém,
+
+1106
+00:40:05,360 --> 00:40:08,200
+ah, um componente que eu chamei de
+
+1107
+00:40:06,680 --> 00:40:10,640
+gerenciador de persistência que
+
+1108
+00:40:08,200 --> 00:40:13,160
+encapsula todas as classes DAL
+
+1109
+00:40:10,640 --> 00:40:15,840
+representados, ah, que responsáveis pela
+
+1110
+00:40:13,160 --> 00:40:17,280
+persistência dos objetos contidos nos
+
+1111
+00:40:15,840 --> 00:40:20,440
+nos repositórios.
+
+1112
+00:40:17,280 --> 00:40:22,760
+Finalmente, SGBD é um pacote extra,
+
+1113
+00:40:20,440 --> 00:40:24,560
+externo, que representa um sistema
+
+1114
+00:40:22,760 --> 00:40:28,080
+gerenciador de banco de dados que
+
+1115
+00:40:24,560 --> 00:40:29,280
+interage com, ah, esse sistema de bolsa
+
+1116
+00:40:28,080 --> 00:40:31,440
+de valores.
+
+1117
+00:40:29,280 --> 00:40:33,520
+Ele recebeu estereótipo system por ser
+
+1118
+00:40:31,440 --> 00:40:36,240
+um sistema, ah, um componente
+
+1119
+00:40:33,520 --> 00:40:36,240
+independente.
+
+1120
+00:40:36,360 --> 00:40:38,680
+Bom,
+
+1121
+00:40:37,120 --> 00:40:40,480
+então nós terminamos a nossa aula sobre
+
+1122
+00:40:38,680 --> 00:40:42,960
+diagrama de componentes. Espero que essa
+
+1123
+00:40:40,480 --> 00:40:45,120
+aula tenha sido considerada útil.
+
+1124
+00:40:42,960 --> 00:40:46,920
+Agradeço a atenção de todos e nós nos
+
+1125
+00:40:45,120 --> 00:40:49,720
+vemos nas próximas aulas.
+
+1126
+00:40:46,920 --> 00:40:49,720
+Obrigado a todos.
+

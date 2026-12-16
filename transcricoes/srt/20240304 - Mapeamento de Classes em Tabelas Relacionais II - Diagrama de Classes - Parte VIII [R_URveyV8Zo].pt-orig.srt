@@ -1,0 +1,2104 @@
+1
+00:00:00,000 --> 00:00:03,370
+[Música]
+
+2
+00:00:05,040 --> 00:00:09,000
+olá bem-vindos ao canal engenharia de
+
+3
+00:00:06,879 --> 00:00:11,160
+software com ênfase o ML Eu sou
+
+4
+00:00:09,000 --> 00:00:13,519
+professor de Denis gues eu já trabalho
+
+5
+00:00:11,160 --> 00:00:15,000
+na área de modelagem há vários anos eu
+
+6
+00:00:13,519 --> 00:00:16,359
+tenho quatro livos publicados sobre o
+
+7
+00:00:15,000 --> 00:00:17,800
+assunto e já ministrei diversas
+
+8
+00:00:16,359 --> 00:00:19,640
+palestras e cursos técnicos sobre
+
+9
+00:00:17,800 --> 00:00:23,000
+modelagem de software com
+
+10
+00:00:19,640 --> 00:00:27,320
+ML na aula de hoje eu pretendo dar
+
+11
+00:00:23,000 --> 00:00:30,720
+continuidade a como mapear
+
+12
+00:00:27,320 --> 00:00:34,239
+ah classes em tabelas relacionais
+
+13
+00:00:30,720 --> 00:00:38,719
+Neste vídeo eu vou
+
+14
+00:00:34,239 --> 00:00:40,920
+eh apresentar como fazer mapeamentos de
+
+15
+00:00:38,719 --> 00:00:43,640
+classes associativas
+
+16
+00:00:40,920 --> 00:00:46,199
+eh associações ternárias e
+
+17
+00:00:43,640 --> 00:00:49,440
+principalmente Vou me concentrar em
+
+18
+00:00:46,199 --> 00:00:52,000
+mapeamento de hierarquias de classes em
+
+19
+00:00:49,440 --> 00:00:54,120
+tabelas relacionais incluindo a
+
+20
+00:00:52,000 --> 00:00:58,800
+apresentação de um exemplo no final do
+
+21
+00:00:54,120 --> 00:00:58,800
+vídeo Então vamos iniciar o nosso
+
+22
+00:00:58,920 --> 00:01:01,920
+conteúdo
+
+23
+00:01:03,320 --> 00:01:07,759
+eu posso fazer uma pequena propaganda eu
+
+24
+00:01:05,960 --> 00:01:09,960
+já publiquei como eu falei quatro livros
+
+25
+00:01:07,759 --> 00:01:11,960
+sobre o assunto meu primeiro livro foi o
+
+26
+00:01:09,960 --> 00:01:15,040
+m uma abordagem prática que na época
+
+27
+00:01:11,960 --> 00:01:17,840
+tratava do M 1.5 mas já abordava o m2 no
+
+28
+00:01:15,040 --> 00:01:19,320
+final do livro depois eu lancei o MR2
+
+29
+00:01:17,840 --> 00:01:22,360
+guia de consulta rápida que era
+
+30
+00:01:19,320 --> 00:01:24,720
+exclusivo sobre o MR2 Poucos Anos depois
+
+31
+00:01:22,360 --> 00:01:27,240
+eu transformei esse guia NO2 guia
+
+32
+00:01:24,720 --> 00:01:29,000
+prático e depois eu lancei livro mais
+
+33
+00:01:27,240 --> 00:01:32,799
+completo que foi m2 uma abordagem
+
+34
+00:01:29,000 --> 00:01:36,280
+prática que na terceira Edição bom mas
+
+35
+00:01:32,799 --> 00:01:38,159
+vamos ao conteúdo Então como mapear
+
+36
+00:01:36,280 --> 00:01:40,000
+classes associativas ou classes
+
+37
+00:01:38,159 --> 00:01:43,399
+intermediárias em tabelas relacionais na
+
+38
+00:01:40,000 --> 00:01:48,240
+verdade é razoavelmente simples
+
+39
+00:01:43,399 --> 00:01:51,360
+ah Lembrando que classes associativas
+
+40
+00:01:48,240 --> 00:01:55,200
+são classes que ocorrem quando existe um
+
+41
+00:01:51,360 --> 00:01:58,840
+relacionamento entre duas classes nas
+
+42
+00:01:55,200 --> 00:02:02,439
+quais Um objeto está associado com outro
+
+43
+00:01:58,840 --> 00:02:05,719
+objeto e esta Associação gera eh possui
+
+44
+00:02:02,439 --> 00:02:08,479
+atributos próprios eh já uma classe
+
+45
+00:02:05,719 --> 00:02:12,959
+intermediária é uma classe que serve de
+
+46
+00:02:08,479 --> 00:02:15,519
+intermédio entre duas outras classes mas
+
+47
+00:02:12,959 --> 00:02:18,400
+que cujos objetos eles precisam imagar
+
+48
+00:02:15,519 --> 00:02:21,160
+de informações mas não existe essa regra
+
+49
+00:02:18,400 --> 00:02:22,879
+de que um objeto deve estar associado
+
+50
+00:02:21,160 --> 00:02:25,040
+com outro objeto e ter atributos
+
+51
+00:02:22,879 --> 00:02:28,280
+próprios relativos essa a essa
+
+52
+00:02:25,040 --> 00:02:30,879
+Associação bom quando existem classes
+
+53
+00:02:28,280 --> 00:02:34,160
+associativas ou classes Med diárias
+
+54
+00:02:30,879 --> 00:02:38,519
+então em geral se gera uma tabela para
+
+55
+00:02:34,160 --> 00:02:41,920
+essa classe associativa onde os seus
+
+56
+00:02:38,519 --> 00:02:45,000
+ã atributos vão ser mapeados em
+
+57
+00:02:41,920 --> 00:02:48,440
+colunas em seguida se cria uma chave
+
+58
+00:02:45,000 --> 00:02:52,239
+estrangeira para que essa tabela
+
+59
+00:02:48,440 --> 00:02:56,440
+intermediária possa se relacionar com as
+
+60
+00:02:52,239 --> 00:03:00,959
+tabelas que ela está associada
+
+61
+00:02:56,440 --> 00:03:04,640
+ã bom Lembrando que Como já foi visto na
+
+62
+00:03:00,959 --> 00:03:06,560
+aula anterior uma chave primária ela é
+
+63
+00:03:04,640 --> 00:03:09,280
+uma coluna o conjunto de colunas que
+
+64
+00:03:06,560 --> 00:03:11,640
+serve para identificar de forma única
+
+65
+00:03:09,280 --> 00:03:14,360
+uma determinada linha e uma tabela e uma
+
+66
+00:03:11,640 --> 00:03:16,799
+chave estrangeira é composta por uma
+
+67
+00:03:14,360 --> 00:03:17,959
+coluna ou conun de colunas que serve
+
+68
+00:03:16,799 --> 00:03:21,440
+para procurar
+
+69
+00:03:17,959 --> 00:03:23,120
+ah identificar outra linha diferente da
+
+70
+00:03:21,440 --> 00:03:25,239
+que está sendo consultada no momento
+
+71
+00:03:23,120 --> 00:03:28,000
+serve para buscar informações em outras
+
+72
+00:03:25,239 --> 00:03:30,200
+linhas Possivelmente de outras tabelas
+
+73
+00:03:28,000 --> 00:03:32,319
+Então se compara no normalmente se
+
+74
+00:03:30,200 --> 00:03:34,640
+compara o valor da chave estrangeira com
+
+75
+00:03:32,319 --> 00:03:36,840
+o valor da chave primária em outra
+
+76
+00:03:34,640 --> 00:03:39,159
+tabela bom
+
+77
+00:03:36,840 --> 00:03:42,080
+ah Aqui nós temos o exemplo de
+
+78
+00:03:39,159 --> 00:03:44,560
+mapeamento de classe associativa então
+
+79
+00:03:42,080 --> 00:03:46,959
+nós temos aqui na parte superior desta
+
+80
+00:03:44,560 --> 00:03:50,560
+figura um exemplo de classe associativa
+
+81
+00:03:46,959 --> 00:03:53,879
+para um sistema de Congresso científico
+
+82
+00:03:50,560 --> 00:03:57,040
+onde são aceitas diversas submissões de
+
+83
+00:03:53,879 --> 00:03:59,120
+ativos minicursos ou palestras e cada
+
+84
+00:03:57,040 --> 00:04:01,480
+submissão ela precisa ser avaliada por
+
+85
+00:03:59,120 --> 00:04:04,599
+mínimo no máximo três avaliadores um
+
+86
+00:04:01,480 --> 00:04:06,959
+avaliador pode avaliar no mínimo uma no
+
+87
+00:04:04,599 --> 00:04:09,040
+máximo muitas submissões como um
+
+88
+00:04:06,959 --> 00:04:11,959
+avaliador avaliando uma submissão
+
+89
+00:04:09,040 --> 00:04:13,920
+precisa atribuir notas a essa avaliação
+
+90
+00:04:11,959 --> 00:04:16,560
+Então se criou uma que tem vários
+
+91
+00:04:13,920 --> 00:04:22,639
+atributos como originalidade qualidade
+
+92
+00:04:16,560 --> 00:04:26,560
+clareza aderência da ao evento etc
+
+93
+00:04:22,639 --> 00:04:30,680
+bom eh ao fazer o mapeamento para o
+
+94
+00:04:26,560 --> 00:04:33,880
+modelo relacional a classe foiada numa
+
+95
+00:04:30,680 --> 00:04:36,120
+tabela de mesmo nome a classe União numa
+
+96
+00:04:33,880 --> 00:04:39,000
+tabela também de mesmo nome só foi
+
+97
+00:04:36,120 --> 00:04:40,680
+necessário ah criar uma coluna paraa
+
+98
+00:04:39,000 --> 00:04:43,759
+chave primária de avaliador e uma coluna
+
+99
+00:04:40,680 --> 00:04:46,400
+paraa chave primária de submissão além
+
+100
+00:04:43,759 --> 00:04:49,759
+de mapear os atributos de cada classe em
+
+101
+00:04:46,400 --> 00:04:53,280
+colunas nas tabelas mas a classe
+
+102
+00:04:49,759 --> 00:04:56,160
+avaliação foi mapeada em uma tabela que
+
+103
+00:04:53,280 --> 00:04:58,440
+recebeu o mesmo nome de avaliação eh
+
+104
+00:04:56,160 --> 00:04:59,800
+essa tabela todos os seus todos os
+
+105
+00:04:58,440 --> 00:05:02,759
+atributos da classe avaliação não for
+
+106
+00:04:59,800 --> 00:05:05,759
+mapeados em colunas nessa tabela mas
+
+107
+00:05:02,759 --> 00:05:07,880
+essa tabela ela necessita de Chaves
+
+108
+00:05:05,759 --> 00:05:11,600
+estrangeiras para
+
+109
+00:05:07,880 --> 00:05:14,320
+descobrir qual avaliador realizou uma
+
+110
+00:05:11,600 --> 00:05:16,759
+determinada avaliação e a qual submissão
+
+111
+00:05:14,320 --> 00:05:19,919
+aquela avaliação pertence então foi
+
+112
+00:05:16,759 --> 00:05:21,919
+necessário criar dois Campos código
+
+113
+00:05:19,919 --> 00:05:25,280
+avaliador da variação e código da
+
+114
+00:05:21,919 --> 00:05:29,120
+submissão da variação vocês notem que tá
+
+115
+00:05:25,280 --> 00:05:33,400
+escrito à esquerda o texto pfk quer
+
+116
+00:05:29,120 --> 00:05:35,240
+dizer que o conjunto dos dois Campos
+
+117
+00:05:33,400 --> 00:05:37,800
+formam a chave primária da tabela
+
+118
+00:05:35,240 --> 00:05:40,080
+avaliação mas ao mesmo tempo cada um
+
+119
+00:05:37,800 --> 00:05:42,800
+deles é também uma chave estrangeira
+
+120
+00:05:40,080 --> 00:05:46,520
+então o código Av código avaliador de
+
+121
+00:05:42,800 --> 00:05:49,319
+avaliação vai buscar por um código na
+
+122
+00:05:46,520 --> 00:05:52,039
+tabela avador que seja igual ao valor
+
+123
+00:05:49,319 --> 00:05:54,840
+contido nele no momento que ele contrá
+
+124
+00:05:52,039 --> 00:05:57,160
+ele vai saber de quem é o qual é o
+
+125
+00:05:54,840 --> 00:06:00,240
+avaliador que está avaliando essa
+
+126
+00:05:57,160 --> 00:06:02,039
+avaliação e também para descobrir a qual
+
+127
+00:06:00,240 --> 00:06:03,840
+submissão a avaliação se refere ele vai
+
+128
+00:06:02,039 --> 00:06:06,599
+pegar o código da submissão da avaliação
+
+129
+00:06:03,840 --> 00:06:09,120
+e vai comparar com o código da submissão
+
+130
+00:06:06,599 --> 00:06:11,319
+da tabela submissão E aí quando eles
+
+131
+00:06:09,120 --> 00:06:15,479
+forem iguais ele vai saber qual a
+
+132
+00:06:11,319 --> 00:06:18,479
+submissão aquela variação se refere
+
+133
+00:06:15,479 --> 00:06:21,000
+Então como vocês podem ver aqui nas
+
+134
+00:06:18,479 --> 00:06:24,240
+associações nos relacionamentos aqui a
+
+135
+00:06:21,000 --> 00:06:28,599
+chave estrangeira FK né for ke
+
+136
+00:06:24,240 --> 00:06:30,280
+ela descobre qual avaliador a avaliação
+
+137
+00:06:28,599 --> 00:06:31,759
+pertence com comparando o código do
+
+138
+00:06:30,280 --> 00:06:34,240
+Aviador da variação com o código do
+
+139
+00:06:31,759 --> 00:06:36,479
+Aviador e também descobre qual submissão
+
+140
+00:06:34,240 --> 00:06:39,400
+a variação pertence comparando o código
+
+141
+00:06:36,479 --> 00:06:43,319
+da submissão da variação com có a
+
+142
+00:06:39,400 --> 00:06:47,759
+submissão certo então aqui nós fizemos o
+
+143
+00:06:43,319 --> 00:06:49,720
+mapeamento desta a classe associativa em
+
+144
+00:06:47,759 --> 00:06:53,440
+tabelas relacionais
+
+145
+00:06:49,720 --> 00:06:55,599
+bom eh quando se trata de associações
+
+146
+00:06:53,440 --> 00:06:58,120
+ternárias Lembrando que uma associação
+
+147
+00:06:55,599 --> 00:07:00,000
+ternária é uma associação que envolve
+
+148
+00:06:58,120 --> 00:07:01,720
+três ou mais classes
+
+149
+00:07:00,000 --> 00:07:04,280
+eu pessoalmente não gosto de associações
+
+150
+00:07:01,720 --> 00:07:06,759
+ternárias acho que elas são complexas e
+
+151
+00:07:04,280 --> 00:07:09,759
+difíceis de ler procuro evitar mas às
+
+152
+00:07:06,759 --> 00:07:11,960
+vezes elas são inevitáveis Ah no caso de
+
+153
+00:07:09,759 --> 00:07:14,720
+associações ternárias quando foram fazer
+
+154
+00:07:11,960 --> 00:07:16,720
+um mapeamento um modelo relacional a
+
+155
+00:07:14,720 --> 00:07:19,160
+própria Associação ternária se torna uma
+
+156
+00:07:16,720 --> 00:07:21,479
+tabela e ela vai possuir uma chave
+
+157
+00:07:19,160 --> 00:07:24,280
+estrangeira para se relacionar com cada
+
+158
+00:07:21,479 --> 00:07:26,879
+uma das tabelas que ela está
+
+159
+00:07:24,280 --> 00:07:30,080
+associado então Aqui nós temos um
+
+160
+00:07:26,879 --> 00:07:31,800
+exemplo de associação ternária onde eu
+
+161
+00:07:30,080 --> 00:07:33,599
+digo que um professor leciona para
+
+162
+00:07:31,800 --> 00:07:34,919
+muitas turmas uma turma possui muitos
+
+163
+00:07:33,599 --> 00:07:37,400
+professores e um professor lecionando
+
+164
+00:07:34,919 --> 00:07:40,039
+para muitas turmas utiliza uma
+
+165
+00:07:37,400 --> 00:07:43,479
+determinada sala de
+
+166
+00:07:40,039 --> 00:07:43,479
+aula então
+
+167
+00:07:43,960 --> 00:07:49,319
+Eh Professor foi
+
+168
+00:07:46,240 --> 00:07:51,280
+mapeado na tabela Professor turma foi
+
+169
+00:07:49,319 --> 00:07:54,280
+mapeada na tabela turma e sala de aula
+
+170
+00:07:51,280 --> 00:07:57,000
+foi mapeada na tabela sala de aula e a
+
+171
+00:07:54,280 --> 00:08:01,039
+própria Associação ternária tem uma
+
+172
+00:07:57,000 --> 00:08:02,400
+piada na tabela utiliza vocês notem que
+
+173
+00:08:01,039 --> 00:08:06,159
+existem
+
+174
+00:08:02,400 --> 00:08:08,680
+H três Campos Três colunas o conjunto
+
+175
+00:08:06,159 --> 00:08:11,800
+dessas três colunas eh forma a chave
+
+176
+00:08:08,680 --> 00:08:13,639
+primária dessa tabela e cada uma delas
+
+177
+00:08:11,800 --> 00:08:15,720
+serve de chave estrangeira para
+
+178
+00:08:13,639 --> 00:08:17,759
+descobrir quem é o professor dessa
+
+179
+00:08:15,720 --> 00:08:21,680
+Associação a qual turma a associação se
+
+180
+00:08:17,759 --> 00:08:24,240
+refere e a qual sala de aula aquela
+
+181
+00:08:21,680 --> 00:08:28,039
+Associação específica se
+
+182
+00:08:24,240 --> 00:08:30,520
+refere Ok então esse é o exemplo de
+
+183
+00:08:28,039 --> 00:08:33,159
+mapeamento de Associação
+
+184
+00:08:30,520 --> 00:08:37,240
+ternária bom
+
+185
+00:08:33,159 --> 00:08:40,120
+Ahã agora com relação a hierarquias de
+
+186
+00:08:37,240 --> 00:08:43,240
+classes uma hierarquia de classes é
+
+187
+00:08:40,120 --> 00:08:45,440
+formada por um conjunto de classes que
+
+188
+00:08:43,240 --> 00:08:48,600
+foram sendo especializadas a partir de
+
+189
+00:08:45,440 --> 00:08:50,760
+uma classe mãe ou classe geral uma
+
+190
+00:08:48,600 --> 00:08:53,320
+hierarquia de classes pode ter várias
+
+191
+00:08:50,760 --> 00:08:58,519
+camadas
+
+192
+00:08:53,320 --> 00:09:00,920
+E no caso de mapear essa hierarquia isso
+
+193
+00:08:58,519 --> 00:09:03,279
+pode ser um pouco mais complexo
+
+194
+00:09:00,920 --> 00:09:05,720
+dependendo da situação basicamente
+
+195
+00:09:03,279 --> 00:09:06,920
+existem três estratégias possíveis para
+
+196
+00:09:05,720 --> 00:09:10,560
+fazer esse
+
+197
+00:09:06,920 --> 00:09:13,440
+mapeamento a primeira estratégia Toda A
+
+198
+00:09:10,560 --> 00:09:15,000
+Hierarquia de classes ela é mapeada em
+
+199
+00:09:13,440 --> 00:09:17,560
+uma tabela
+
+200
+00:09:15,000 --> 00:09:20,320
+única que vai precisar incluir uma
+
+201
+00:09:17,560 --> 00:09:21,839
+coluna para identificar o tipo do objeto
+
+202
+00:09:20,320 --> 00:09:24,480
+que está sendo representado em cada
+
+203
+00:09:21,839 --> 00:09:29,160
+linha Quais são as as desvantagens da
+
+204
+00:09:24,480 --> 00:09:32,959
+Estratégia Ah não existe normalização e
+
+205
+00:09:29,160 --> 00:09:36,880
+e podem ocorrer que hajam muitos Campos
+
+206
+00:09:32,959 --> 00:09:40,120
+nulos em muitas linhas da tabela a
+
+207
+00:09:36,880 --> 00:09:44,160
+vantagem o número de consultas no banco
+
+208
+00:09:40,120 --> 00:09:47,640
+de dados se torna bem menor bom
+
+209
+00:09:44,160 --> 00:09:49,480
+Ahã Então se se tratar de uma hierarquia
+
+210
+00:09:47,640 --> 00:09:51,519
+com uma hierarquia de classe com muitas
+
+211
+00:09:49,480 --> 00:09:54,279
+com muitas camadas de repente essa
+
+212
+00:09:51,519 --> 00:09:57,360
+estratégia pode ser útil Aqui nós temos
+
+213
+00:09:54,279 --> 00:09:59,640
+o exemplo de aplicação de do mapeamento
+
+214
+00:09:57,360 --> 00:10:02,279
+da hierarquia de classes o utilizando a
+
+215
+00:09:59,640 --> 00:10:05,320
+primeira estratégia então aqui nós
+
+216
+00:10:02,279 --> 00:10:07,920
+novamente nós temos um trecho do Sistema
+
+217
+00:10:05,320 --> 00:10:09,480
+de Controle De submissões Onde Eu tenho
+
+218
+00:10:07,920 --> 00:10:11,120
+uma classe submissão que é uma classe
+
+219
+00:10:09,480 --> 00:10:13,800
+abstrata Eu sei que era abstrata porque
+
+220
+00:10:11,120 --> 00:10:16,000
+ela está escrita em Itálico e ela foi
+
+221
+00:10:13,800 --> 00:10:19,880
+especializada nas classes artigo
+
+222
+00:10:16,000 --> 00:10:22,320
+minicurso e palestra então cada um des
+
+223
+00:10:19,880 --> 00:10:23,200
+cada uma dessas classes possui seus
+
+224
+00:10:22,320 --> 00:10:25,480
+próprios
+
+225
+00:10:23,200 --> 00:10:29,240
+atributos bom aplicando a primeira
+
+226
+00:10:25,480 --> 00:10:32,279
+estratégia Toda A Hierarquia foi mapeada
+
+227
+00:10:29,240 --> 00:10:35,800
+em uma tabela só chamada submissão foi
+
+228
+00:10:32,279 --> 00:10:37,800
+necessário criar uma um uma coluna para
+
+229
+00:10:35,800 --> 00:10:40,720
+chave para servir de chave primária que
+
+230
+00:10:37,800 --> 00:10:43,320
+foi chamada de códo de submissão o texto
+
+231
+00:10:40,720 --> 00:10:46,639
+PC lado significa queela chave primária
+
+232
+00:10:43,320 --> 00:10:49,279
+PC é batura de Primar e cada um dos
+
+233
+00:10:46,639 --> 00:10:53,320
+atributos de cada uma das classes foi
+
+234
+00:10:49,279 --> 00:10:55,560
+mapeado em uma coluna na tabela então
+
+235
+00:10:53,320 --> 00:11:00,000
+ficou uma tabela bastante grande e
+
+236
+00:10:55,560 --> 00:11:03,560
+quando se tratar de um tipo de submissão
+
+237
+00:11:00,000 --> 00:11:05,959
+do tipo artigo ou palestra muitos Campos
+
+238
+00:11:03,560 --> 00:11:08,440
+vão ser deixados em branco como
+
+239
+00:11:05,959 --> 00:11:12,200
+justificativa objetivo duração público
+
+240
+00:11:08,440 --> 00:11:14,360
+alvo etc bom mas essa é a primeira
+
+241
+00:11:12,200 --> 00:11:17,680
+estratégia com relação à segunda
+
+242
+00:11:14,360 --> 00:11:21,079
+estratégia na segunda estratégia cada
+
+243
+00:11:17,680 --> 00:11:25,320
+classe concreta é mapeada uma tabela as
+
+244
+00:11:21,079 --> 00:11:29,320
+classes eh abstratas não são mas nesse
+
+245
+00:11:25,320 --> 00:11:31,959
+caso os atributos das classes abstratas
+
+246
+00:11:29,320 --> 00:11:34,600
+devem estar contidas nas classes nas
+
+247
+00:11:31,959 --> 00:11:36,959
+tabelas mapeadas a partir das classes
+
+248
+00:11:34,600 --> 00:11:36,959
+concretas
+
+249
+00:11:38,519 --> 00:11:45,639
+ã então Aqui nós temos a mesma
+
+250
+00:11:41,440 --> 00:11:48,519
+hierarquia de classe e foi aplicada a
+
+251
+00:11:45,639 --> 00:11:51,360
+segunda estratégia então cada classe
+
+252
+00:11:48,519 --> 00:11:53,720
+concreta foi mapeada em uma tabela Ou
+
+253
+00:11:51,360 --> 00:11:55,720
+seja a classe artigo foi mapeada na
+
+254
+00:11:53,720 --> 00:11:58,120
+tabela artigo a classe minicurso foi
+
+255
+00:11:55,720 --> 00:12:00,760
+mapeada na tabela minicurso e a classe
+
+256
+00:11:58,120 --> 00:12:06,440
+palestra foi cada na tabela palestra
+
+257
+00:12:00,760 --> 00:12:08,399
+Lembrando que eh tabelas na uml elas são
+
+258
+00:12:06,440 --> 00:12:11,839
+representadas por meio de classe com o
+
+259
+00:12:08,399 --> 00:12:14,720
+estereótipo table o estereótipo table é
+
+260
+00:12:11,839 --> 00:12:18,120
+um estereótipo que modifica
+
+261
+00:12:14,720 --> 00:12:20,279
+a a função padrão da classe e ele ela
+
+262
+00:12:18,120 --> 00:12:23,399
+passa a se comportar como uma tabela
+
+263
+00:12:20,279 --> 00:12:25,639
+então a divisão de atributos passa a ser
+
+264
+00:12:23,399 --> 00:12:27,279
+a divisão de colunas e a divisão de
+
+265
+00:12:25,639 --> 00:12:29,800
+operações passa a conter as chaves
+
+266
+00:12:27,279 --> 00:12:34,320
+primárias estrangeiras e outras
+
+267
+00:12:29,800 --> 00:12:36,440
+informações bom então nessa abordagem
+
+268
+00:12:34,320 --> 00:12:39,320
+utilizando a segunda estratégia
+
+269
+00:12:36,440 --> 00:12:42,199
+ah a classe artigo Foi mapeada numa
+
+270
+00:12:39,320 --> 00:12:44,600
+tabela artigo mas os atributos da classe
+
+271
+00:12:42,199 --> 00:12:46,120
+geral que ela da qual ela é uma
+
+272
+00:12:44,600 --> 00:12:48,199
+especialização da classe submissão que
+
+273
+00:12:46,120 --> 00:12:50,560
+ela é uma especialização também foram
+
+274
+00:12:48,199 --> 00:12:53,079
+mapeadas na tabela artigo então a tabela
+
+275
+00:12:50,560 --> 00:12:55,440
+artigo além da sua chave primária código
+
+276
+00:12:53,079 --> 00:12:59,560
+do artigo vai ter título do artigo e
+
+277
+00:12:55,440 --> 00:13:01,800
+situação do artigo além dos do do das
+
+278
+00:12:59,560 --> 00:13:05,279
+colunas relacionadas aos atributos da
+
+279
+00:13:01,800 --> 00:13:07,560
+classe artigo resumo abstract e arquivo
+
+280
+00:13:05,279 --> 00:13:10,000
+o mesmo ocorre com minicurso e o mesmo
+
+281
+00:13:07,560 --> 00:13:13,399
+ocó com palestra todas as tabelas
+
+282
+00:13:10,000 --> 00:13:15,240
+possuem H colunas para armazenar o
+
+283
+00:13:13,399 --> 00:13:17,839
+título o título da submissão e a
+
+284
+00:13:15,240 --> 00:13:21,000
+situação da submissão isso pode levar a
+
+285
+00:13:17,839 --> 00:13:23,600
+uma certa redundância de informação mas
+
+286
+00:13:21,000 --> 00:13:26,560
+essa é a segunda
+
+287
+00:13:23,600 --> 00:13:28,800
+estratégia na terceira estratégia se
+
+288
+00:13:26,560 --> 00:13:32,040
+cria uma tabela para cada classe de
+
+289
+00:13:28,800 --> 00:13:34,800
+hierarquia Independente se ela é
+
+290
+00:13:32,040 --> 00:13:38,199
+eh abstrata ou
+
+291
+00:13:34,800 --> 00:13:41,040
+concreta a vantagem dessa estratégia é
+
+292
+00:13:38,199 --> 00:13:44,320
+que tenta se manter a normalização dos
+
+293
+00:13:41,040 --> 00:13:46,560
+dados e a estrutura final das tabelas
+
+294
+00:13:44,320 --> 00:13:50,720
+fica muito semelhante à
+
+295
+00:13:46,560 --> 00:13:52,600
+hierarquia O problema é que eh o número
+
+296
+00:13:50,720 --> 00:13:56,959
+de consultas no banco de dados se torna
+
+297
+00:13:52,600 --> 00:14:00,240
+maior uma vez que as tabelas eh têm que
+
+298
+00:13:56,959 --> 00:14:03,160
+se relacionar por meio de Chaves est
+
+299
+00:14:00,240 --> 00:14:06,399
+Ah então Aqui nós temos um exemplo de
+
+300
+00:14:03,160 --> 00:14:08,880
+aplicação da terceira estratégia aqui a
+
+301
+00:14:06,399 --> 00:14:11,880
+mesma hierarquia de
+
+302
+00:14:08,880 --> 00:14:14,360
+classes então a classe submissão Foi
+
+303
+00:14:11,880 --> 00:14:16,600
+mapeada numa tabela submissão a classe
+
+304
+00:14:14,360 --> 00:14:18,959
+artigo Foi mapeada numa tabela artigo a
+
+305
+00:14:16,600 --> 00:14:20,880
+classe minicurso Foi mapeada numa tabela
+
+306
+00:14:18,959 --> 00:14:24,759
+minicurso e a classe palestra foi
+
+307
+00:14:20,880 --> 00:14:28,759
+mapeada na tabela palestra a
+
+308
+00:14:24,759 --> 00:14:31,040
+submissão contém um campo para servir
+
+309
+00:14:28,759 --> 00:14:33,920
+chave primária e os seus atributos foram
+
+310
+00:14:31,040 --> 00:14:37,680
+mapeados em colunas na tabela mas foi
+
+311
+00:14:33,920 --> 00:14:41,279
+necessário criar também uma nova coluna
+
+312
+00:14:37,680 --> 00:14:45,240
+que identifica o tipo da submissão para
+
+313
+00:14:41,279 --> 00:14:48,040
+se saber se h a submissão se refere a um
+
+314
+00:14:45,240 --> 00:14:51,079
+artigo um minicurso e uma palestra em
+
+315
+00:14:48,040 --> 00:14:52,519
+cada tabela cada uma das tabelas artigo
+
+316
+00:14:51,079 --> 00:14:54,959
+minicurso e palestra foi necessário
+
+317
+00:14:52,519 --> 00:14:57,880
+criar uma chave estrangeira no caso de
+
+318
+00:14:54,959 --> 00:15:00,160
+artigo foi código da submissão código da
+
+319
+00:14:57,880 --> 00:15:02,440
+submissão do artigo artigo no minicurso
+
+320
+00:15:00,160 --> 00:15:04,120
+código da submissão do curso e na
+
+321
+00:15:02,440 --> 00:15:07,639
+palestra o código da submissão da
+
+322
+00:15:04,120 --> 00:15:09,160
+palestra então no momento que eu quiser
+
+323
+00:15:07,639 --> 00:15:13,959
+recuperar
+
+324
+00:15:09,160 --> 00:15:16,160
+as informações referentes à submissão a
+
+325
+00:15:13,959 --> 00:15:18,519
+qual o artigo se refere eu tenho que
+
+326
+00:15:16,160 --> 00:15:21,880
+pegar a chave estrangeira código código
+
+327
+00:15:18,519 --> 00:15:24,560
+da submissão do artigo e comparar com o
+
+328
+00:15:21,880 --> 00:15:27,120
+campo código da submissão da tabela
+
+329
+00:15:24,560 --> 00:15:30,199
+submissão até encontrar um cujo valor
+
+330
+00:15:27,120 --> 00:15:32,319
+seja igual a da tabela artigo aí eu vou
+
+331
+00:15:30,199 --> 00:15:35,639
+encontrar a submissão daquele artigo e
+
+332
+00:15:32,319 --> 00:15:40,319
+vou recuperar o título e a situação
+
+333
+00:15:35,639 --> 00:15:43,319
+dele ah então vocês podem notar que uma
+
+334
+00:15:40,319 --> 00:15:46,519
+submissão ela está associada a nenhum ou
+
+335
+00:15:43,319 --> 00:15:48,720
+um artigo ou a nenhum ou um minicurso ou
+
+336
+00:15:46,519 --> 00:15:51,560
+a nenhuma ou uma
+
+337
+00:15:48,720 --> 00:15:54,600
+palestra certo então aqui foi aplicando
+
+338
+00:15:51,560 --> 00:15:58,319
+a terceira a terceira estratégia
+
+339
+00:15:54,600 --> 00:16:01,600
+Ah se mantém a normalização da melhor
+
+340
+00:15:58,319 --> 00:16:03,279
+Man maneira possível A Hierarquia de
+
+341
+00:16:01,600 --> 00:16:05,000
+tabelas é semelhante à hierarquia de
+
+342
+00:16:03,279 --> 00:16:08,720
+classes a estrutura das tabelas
+
+343
+00:16:05,000 --> 00:16:12,560
+semelhante à hierarquia de classes mas o
+
+344
+00:16:08,720 --> 00:16:16,480
+número de consultas pode ser eh maior
+
+345
+00:16:12,560 --> 00:16:19,399
+nessa abordagem
+
+346
+00:16:16,480 --> 00:16:21,040
+ã como falei adotar estratégia pode
+
+347
+00:16:19,399 --> 00:16:23,319
+implicar uma maior quantidade de
+
+348
+00:16:21,040 --> 00:16:27,519
+consultas para que toda a informação
+
+349
+00:16:23,319 --> 00:16:30,160
+seja eh recuperada Então se o número de
+
+350
+00:16:27,519 --> 00:16:33,720
+camadas na aqui for grande o número de
+
+351
+00:16:30,160 --> 00:16:37,360
+consultas vai ser bem grande também eh a
+
+352
+00:16:33,720 --> 00:16:40,360
+primeira estratégia embora ela não
+
+353
+00:16:37,360 --> 00:16:42,120
+respeite a normalização ela diminui o
+
+354
+00:16:40,360 --> 00:16:45,880
+número de consultas então o tempo de
+
+355
+00:16:42,120 --> 00:16:48,519
+acesso à informações é mais rápido h o
+
+356
+00:16:45,880 --> 00:16:52,399
+mesmo pode ocorrer com relação à segunda
+
+357
+00:16:48,519 --> 00:16:55,959
+estratégia embora haja redundância de
+
+358
+00:16:52,399 --> 00:16:58,600
+dados então cada estratégia tem seus
+
+359
+00:16:55,959 --> 00:17:00,759
+méritos vantagens e desvantagens então
+
+360
+00:16:58,600 --> 00:17:04,039
+cada cenário precisa ser avaliado para
+
+361
+00:17:00,759 --> 00:17:05,959
+estabelecer qual estratégia seguir então
+
+362
+00:17:04,039 --> 00:17:08,280
+como eu falei se hierarquia de classes
+
+363
+00:17:05,959 --> 00:17:11,559
+tiver muitos níveis muitas camadas a
+
+364
+00:17:08,280 --> 00:17:13,919
+terceira estratégia pode não ser a mais
+
+365
+00:17:11,559 --> 00:17:16,919
+adequada devido à quantidade de
+
+366
+00:17:13,919 --> 00:17:20,600
+consultas que se fará
+
+367
+00:17:16,919 --> 00:17:24,480
+necessário bom Aqui nós temos um exemplo
+
+368
+00:17:20,600 --> 00:17:27,760
+de mapeamento do modelo conceitual do
+
+369
+00:17:24,480 --> 00:17:29,200
+Sistema de Controle bancário em tabelas
+
+370
+00:17:27,760 --> 00:17:31,679
+relacionais
+
+371
+00:17:29,200 --> 00:17:33,799
+esse sistema esse modelo conceitual já
+
+372
+00:17:31,679 --> 00:17:37,039
+foi apresentado em outros
+
+373
+00:17:33,799 --> 00:17:39,480
+vídeos basicamente ele contém
+
+374
+00:17:37,039 --> 00:17:42,799
+a classe pessoa que é uma classe
+
+375
+00:17:39,480 --> 00:17:45,840
+abstrata que foi especializada nas
+
+376
+00:17:42,799 --> 00:17:49,960
+classes pessoa física e pessoa jurídica
+
+377
+00:17:45,840 --> 00:17:52,240
+eh e a ele contém a classe conta comum
+
+378
+00:17:49,960 --> 00:17:54,159
+que foi especializada nas classes contas
+
+379
+00:17:52,240 --> 00:17:57,320
+especial e contra
+
+380
+00:17:54,159 --> 00:17:59,640
+poupança e possui a classe movimento que
+
+381
+00:17:57,320 --> 00:18:02,400
+se relaciona com a classe conta comum ou
+
+382
+00:17:59,640 --> 00:18:05,320
+conta especial ou conta poupança por quê
+
+383
+00:18:02,400 --> 00:18:07,000
+Porque como conta especial e conta
+
+384
+00:18:05,320 --> 00:18:09,280
+poupança são especializações de conta
+
+385
+00:18:07,000 --> 00:18:12,159
+comum elas herdam também todas as
+
+386
+00:18:09,280 --> 00:18:14,520
+associações então uma conta ela registra
+
+387
+00:18:12,159 --> 00:18:17,159
+no mínimo um no máximo muitos movimentos
+
+388
+00:18:14,520 --> 00:18:20,520
+Além disso uma conta comum ela é
+
+389
+00:18:17,159 --> 00:18:22,840
+possuída por no mínimo uma no máximo
+
+390
+00:18:20,520 --> 00:18:25,360
+muitas pessoas no caso com pessoa é uma
+
+391
+00:18:22,840 --> 00:18:27,320
+classe abstrata ela vai ser possuída ou
+
+392
+00:18:25,360 --> 00:18:29,960
+por uma pessoa física ou por uma pessoa
+
+393
+00:18:27,320 --> 00:18:31,600
+jurídica então uma conta comum ela é
+
+394
+00:18:29,960 --> 00:18:34,000
+possuída por no mínimo uma no máximo
+
+395
+00:18:31,600 --> 00:18:35,760
+muitas pessoas e uma pessoa pode possuir
+
+396
+00:18:34,000 --> 00:18:37,360
+no mínimo uma no máximo muitas contas
+
+397
+00:18:35,760 --> 00:18:42,280
+comums
+
+398
+00:18:37,360 --> 00:18:45,240
+bom agora Como nós mapeamos essa esse
+
+399
+00:18:42,280 --> 00:18:48,600
+modelo em tabelas relacionais aqui nós
+
+400
+00:18:45,240 --> 00:18:50,720
+temos uma figura contendo o mapeamento
+
+401
+00:18:48,600 --> 00:18:53,919
+essa figura ficou um pouco
+
+402
+00:18:50,720 --> 00:18:56,000
+grande na verdade no vídeo anterior nós
+
+403
+00:18:53,919 --> 00:18:59,280
+já explicamos parte dela
+
+404
+00:18:56,000 --> 00:19:01,640
+ah por exemplo quando nós nós
+
+405
+00:18:59,280 --> 00:19:04,640
+exemplificamos uma associação um para
+
+406
+00:19:01,640 --> 00:19:07,120
+muitos então nós identificamos o
+
+407
+00:19:04,640 --> 00:19:10,120
+mapeamento das classes movimento e da
+
+408
+00:19:07,120 --> 00:19:14,000
+classe Conta isso já se encontra no
+
+409
+00:19:10,120 --> 00:19:17,039
+outro vídeo e também com relação a ao
+
+410
+00:19:14,000 --> 00:19:19,480
+mapeamento de uma associação muitos para
+
+411
+00:19:17,039 --> 00:19:21,480
+muitos em tabelas relacionais onde nós
+
+412
+00:19:19,480 --> 00:19:23,320
+identificamos a classe conta classe
+
+413
+00:19:21,480 --> 00:19:25,679
+pessoa conta e a classe pessoa isso já
+
+414
+00:19:23,320 --> 00:19:27,679
+foi explicado no outro vídeo Então nós
+
+415
+00:19:25,679 --> 00:19:29,840
+vamos nos concentrar somente no
+
+416
+00:19:27,679 --> 00:19:32,840
+mapeamento as duas hierarquias de
+
+417
+00:19:29,840 --> 00:19:36,280
+classes que estão contidas neste
+
+418
+00:19:32,840 --> 00:19:38,400
+modelo então com relação à hierarquia de
+
+419
+00:19:36,280 --> 00:19:41,000
+classe da pessoa pessoa das classes
+
+420
+00:19:38,400 --> 00:19:43,039
+pessoa pessoa física e pessoa jurídica H
+
+421
+00:19:41,000 --> 00:19:45,720
+nós adotamos a terceira estratégia uma
+
+422
+00:19:43,039 --> 00:19:50,080
+vez que a hierarquia era pequena tinha
+
+423
+00:19:45,720 --> 00:19:52,760
+poucos níveis então a classe pessoa foi
+
+424
+00:19:50,080 --> 00:19:55,559
+mapeada numa tabela uma vez que na
+
+425
+00:19:52,760 --> 00:19:58,600
+hierarquia na na terceira estratégia
+
+426
+00:19:55,559 --> 00:20:01,840
+toda a classe Independente de ser trata
+
+427
+00:19:58,600 --> 00:20:04,679
+ou concreta é mapeado em tabela então se
+
+428
+00:20:01,840 --> 00:20:06,520
+mapeou a faz pessoa na tabela pessoa se
+
+429
+00:20:04,679 --> 00:20:09,600
+criou um campo para Serv de chave
+
+430
+00:20:06,520 --> 00:20:11,240
+primária e se mapeou as classes pessoa
+
+431
+00:20:09,600 --> 00:20:13,559
+física e pessoa jurídica nas tabelas
+
+432
+00:20:11,240 --> 00:20:16,039
+pessoa física e pessoa jurídica e se
+
+433
+00:20:13,559 --> 00:20:17,559
+criou um campo Aliás não foi necessário
+
+434
+00:20:16,039 --> 00:20:22,480
+criar um campo específico para isso
+
+435
+00:20:17,559 --> 00:20:24,120
+porque ao mapear os atributos CPF e CNPJ
+
+436
+00:20:22,480 --> 00:20:26,840
+das classes pessoa física e pessoa
+
+437
+00:20:24,120 --> 00:20:29,039
+jurídica em colunas H foi possível
+
+438
+00:20:26,840 --> 00:20:31,039
+utilizar esses dois Campos como Chaves
+
+439
+00:20:29,039 --> 00:20:33,360
+primárias de cada uma das
+
+440
+00:20:31,039 --> 00:20:34,720
+tabelas mas se criou uma chave
+
+441
+00:20:33,360 --> 00:20:37,960
+estrangeira foi necessário criar uma
+
+442
+00:20:34,720 --> 00:20:41,799
+chave estrangeira para identificar as
+
+443
+00:20:37,960 --> 00:20:44,880
+informações gerais de cada pessoa então
+
+444
+00:20:41,799 --> 00:20:46,799
+Eh se criou o campo código de pessoa
+
+445
+00:20:44,880 --> 00:20:48,960
+física na tabela pessoa física e o campo
+
+446
+00:20:46,799 --> 00:20:51,799
+código pessoa jurídica na tabela pessoa
+
+447
+00:20:48,960 --> 00:20:55,320
+jurídica então
+
+448
+00:20:51,799 --> 00:20:58,919
+Eh no momento que eu quero buscar as
+
+449
+00:20:55,320 --> 00:21:01,120
+informações eh Gerais da pessoa física
+
+450
+00:20:58,919 --> 00:21:04,919
+eu tenho que pegar a chave estrangeira
+
+451
+00:21:01,120 --> 00:21:07,679
+cód pessoa física e buscar uma linha na
+
+452
+00:21:04,919 --> 00:21:09,520
+tabela pessoa cujo valor seja igual cujo
+
+453
+00:21:07,679 --> 00:21:12,480
+valor no campo código de pessoa seja
+
+454
+00:21:09,520 --> 00:21:15,320
+igual ao valor contido no campo código
+
+455
+00:21:12,480 --> 00:21:19,240
+de pessoa física no momento que encontrá
+
+456
+00:21:15,320 --> 00:21:21,679
+eu descubro a que pessoa a a linha na
+
+457
+00:21:19,240 --> 00:21:23,559
+pessoa física se refere o mesmo vale
+
+458
+00:21:21,679 --> 00:21:26,320
+para pessoa jurídica então vocês vão
+
+459
+00:21:23,559 --> 00:21:28,080
+notar que H uma pessoa ela está
+
+460
+00:21:26,320 --> 00:21:31,520
+relacionada a nenhuma ou uma pessoa
+
+461
+00:21:28,080 --> 00:21:35,440
+física ou a nenhuma ou uma pessoa
+
+462
+00:21:31,520 --> 00:21:37,320
+jurídica então é necessário comparar o a
+
+463
+00:21:35,440 --> 00:21:40,480
+chave estrangeira código pessoa física
+
+464
+00:21:37,320 --> 00:21:42,240
+de pessoa física com a chave primária
+
+465
+00:21:40,480 --> 00:21:45,360
+de
+
+466
+00:21:42,240 --> 00:21:47,320
+pessoa que é o código pessoa o mesmo
+
+467
+00:21:45,360 --> 00:21:48,960
+vale para a pessoa jurídica é necessário
+
+468
+00:21:47,320 --> 00:21:52,080
+comparar a chave estrangeira código
+
+469
+00:21:48,960 --> 00:21:55,520
+pessoa jurídica com a chave primária da
+
+470
+00:21:52,080 --> 00:21:58,279
+tabela pessoa código pessoa assim eu
+
+471
+00:21:55,520 --> 00:22:00,080
+descubro as informações gerais de pessoa
+
+472
+00:21:58,279 --> 00:22:01,799
+jurídica ou pessoa física dependendo da
+
+473
+00:22:00,080 --> 00:22:06,679
+situação
+
+474
+00:22:01,799 --> 00:22:08,720
+Ah o Outro exemplo é o mapeamento da
+
+475
+00:22:06,679 --> 00:22:10,440
+hierarquia de classes de das classes
+
+476
+00:22:08,720 --> 00:22:13,440
+conta comum conta especial e conta
+
+477
+00:22:10,440 --> 00:22:16,799
+poupança Então se criou uma tabela
+
+478
+00:22:13,440 --> 00:22:20,840
+chamada conta que possui todos os
+
+479
+00:22:16,799 --> 00:22:24,919
+atributos eh da classe conta comum
+
+480
+00:22:20,840 --> 00:22:28,039
+mapeados em colunas obviamente além do
+
+481
+00:22:24,919 --> 00:22:30,320
+de um atributo chamado ah desculpem do
+
+482
+00:22:28,039 --> 00:22:32,400
+uma coluna chamada tipo de conta que
+
+483
+00:22:30,320 --> 00:22:33,880
+serve para determinar se a conta em
+
+484
+00:22:32,400 --> 00:22:37,919
+questão é uma conta comum uma conta
+
+485
+00:22:33,880 --> 00:22:38,799
+especial ou uma conta poupança ã e se
+
+486
+00:22:37,919 --> 00:22:42,440
+criou
+
+487
+00:22:38,799 --> 00:22:44,120
+ã duas Chaves estrangeiras e onde estão
+
+488
+00:22:42,440 --> 00:22:46,720
+essas chaves estrangeiras na verdade
+
+489
+00:22:44,120 --> 00:22:48,880
+elas são a própria chave a chave
+
+490
+00:22:46,720 --> 00:22:52,000
+primária Aqui tá escrito que número da
+
+491
+00:22:48,880 --> 00:22:55,559
+conta é uma chave primária uma PK uma p
+
+492
+00:22:52,000 --> 00:22:57,279
+Key né primary Key é uma chave primária
+
+493
+00:22:55,559 --> 00:22:58,640
+mas também é uma chave estrangeira ela é
+
+494
+00:22:57,279 --> 00:23:01,760
+uma chave estrangeira
+
+495
+00:22:58,640 --> 00:23:03,880
+para as tabelas conta especial e conta
+
+496
+00:23:01,760 --> 00:23:06,440
+poupança
+
+497
+00:23:03,880 --> 00:23:08,720
+Ah que foram mapeadas a partir das
+
+498
+00:23:06,440 --> 00:23:12,679
+classes do mesmo nome
+
+499
+00:23:08,720 --> 00:23:16,600
+então no momento que o tipo de conta não
+
+500
+00:23:12,679 --> 00:23:18,919
+for uma conta comum eu vou buscar as
+
+501
+00:23:16,600 --> 00:23:21,600
+informações complementares da conta
+
+502
+00:23:18,919 --> 00:23:25,080
+especial ou da conta
+
+503
+00:23:21,600 --> 00:23:29,679
+poupança em questão então para isso eu
+
+504
+00:23:25,080 --> 00:23:32,000
+vou pegar o número da conta da tabela
+
+505
+00:23:29,679 --> 00:23:33,039
+conta e vou comparar com o número da
+
+506
+00:23:32,000 --> 00:23:36,360
+conta
+
+507
+00:23:33,039 --> 00:23:38,320
+eh do com Campo número da conta especial
+
+508
+00:23:36,360 --> 00:23:41,720
+da tabela conta especial se se tratar de
+
+509
+00:23:38,320 --> 00:23:43,919
+uma conta especial Ah e no momento que
+
+510
+00:23:41,720 --> 00:23:46,640
+encontrar uma linha nessa tabela cujo
+
+511
+00:23:43,919 --> 00:23:49,279
+Campo eh número da conta especial for
+
+512
+00:23:46,640 --> 00:23:52,000
+igual ao número da conta eu descubro as
+
+513
+00:23:49,279 --> 00:23:54,720
+informações específicas daquele tipo de
+
+514
+00:23:52,000 --> 00:23:58,720
+conta o mesmo vale para conta
+
+515
+00:23:54,720 --> 00:24:02,960
+poupança então Aqui nós temos os dois
+
+516
+00:23:58,720 --> 00:24:05,840
+exemplos de como nós mapeamos as
+
+517
+00:24:02,960 --> 00:24:10,159
+hierarquias de classes do modelo
+
+518
+00:24:05,840 --> 00:24:10,159
+conceitual do Sistema de Controle
+
+519
+00:24:11,120 --> 00:24:18,520
+bancário e é isso nós terminamos essa
+
+520
+00:24:15,320 --> 00:24:21,960
+aula eu espero que vocês tenham achado
+
+521
+00:24:18,520 --> 00:24:24,400
+esse conteúdo útil se vocês gostaram eu
+
+522
+00:24:21,960 --> 00:24:28,279
+peço que vocês curtam e compartilh esse
+
+523
+00:24:24,400 --> 00:24:30,159
+vídeo eu agradeço a atenção e nós os na
+
+524
+00:24:28,279 --> 00:24:34,559
+próxima
+
+525
+00:24:30,159 --> 00:24:34,559
+aula Obrigado por terem
+
+526
+00:24:38,080 --> 00:24:41,080
+assistido
+

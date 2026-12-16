@@ -1,0 +1,2216 @@
+1
+00:00:01,439 --> 00:00:05,480
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,320 --> 00:00:07,439
+de software com ênfase ou ml Eu sou
+
+3
+00:00:05,480 --> 00:00:09,160
+professor Denis GS e eu já atuo na área
+
+4
+00:00:07,439 --> 00:00:10,639
+de modelagem de software há vários anos
+
+5
+00:00:09,160 --> 00:00:12,080
+eu tenho quatro vídeos publicados sobre
+
+6
+00:00:10,639 --> 00:00:13,799
+o assunto e eu já ministrei diversas
+
+7
+00:00:12,080 --> 00:00:16,039
+palestras e cursos técnicos so modelagem
+
+8
+00:00:13,799 --> 00:00:18,320
+de software utilizando a linguagem uml
+
+9
+00:00:16,039 --> 00:00:21,119
+na aula de hoje eu vou começar a falar
+
+10
+00:00:18,320 --> 00:00:23,160
+sobre o tema de maus cheiros de código
+
+11
+00:00:21,119 --> 00:00:25,680
+que está dentro da da área de
+
+12
+00:00:23,160 --> 00:00:29,800
+verificação e validação Então vamos
+
+13
+00:00:25,680 --> 00:00:29,800
+iniciar a nossa aula
+
+14
+00:00:30,199 --> 00:00:36,640
+Então esta vai ser a primeira aula sobre
+
+15
+00:00:32,200 --> 00:00:38,559
+Mach de código ou Cold smells Então
+
+16
+00:00:36,640 --> 00:00:42,440
+vamos
+
+17
+00:00:38,559 --> 00:00:44,879
+começar então ma cheos de código são
+
+18
+00:00:42,440 --> 00:00:48,800
+características que se apresentam no
+
+19
+00:00:44,879 --> 00:00:51,640
+código fonte que podem indicar a
+
+20
+00:00:48,800 --> 00:00:54,199
+possibilidade de problemas esses
+
+21
+00:00:51,640 --> 00:00:56,199
+problemas eles não vão surgir
+
+22
+00:00:54,199 --> 00:00:59,440
+imediatamente eles não vão impedir o
+
+23
+00:00:56,199 --> 00:01:02,800
+funcionamento do código ou do software
+
+24
+00:00:59,440 --> 00:01:07,360
+mas são características são
+
+25
+00:01:02,800 --> 00:01:11,080
+eh formas como o código foi escrito que
+
+26
+00:01:07,360 --> 00:01:16,159
+podem levar a possíveis ocorrências de
+
+27
+00:01:11,080 --> 00:01:19,080
+erros ou defeitos no futuro ou ainda
+
+28
+00:01:16,159 --> 00:01:22,119
+impedir ou dificultar muito a manutenção
+
+29
+00:01:19,080 --> 00:01:25,840
+e evolução do software então como eu
+
+30
+00:01:22,119 --> 00:01:27,920
+falei o software funciona Apesar desses
+
+31
+00:01:25,840 --> 00:01:32,200
+ma cheiros de código pelo menos no
+
+32
+00:01:27,920 --> 00:01:36,040
+início porém e esse tipo de
+
+33
+00:01:32,200 --> 00:01:41,200
+característica de código ele dá a
+
+34
+00:01:36,040 --> 00:01:44,320
+sugestão de que podem ter havido formas
+
+35
+00:01:41,200 --> 00:01:46,439
+eh pouco elegantes de implementação ou
+
+36
+00:01:44,320 --> 00:01:49,840
+seja o código pode ter sido mal
+
+37
+00:01:46,439 --> 00:01:51,119
+implementado e que isso poderá acarretar
+
+38
+00:01:49,840 --> 00:01:54,360
+problemas no
+
+39
+00:01:51,119 --> 00:01:56,600
+futuro e também que áreas do código
+
+40
+00:01:54,360 --> 00:01:59,920
+precisariam ser melhoradas precisariam
+
+41
+00:01:56,600 --> 00:01:59,920
+ser refatorado
+
+42
+00:02:00,159 --> 00:02:03,920
+bom
+
+43
+00:02:00,880 --> 00:02:06,280
+ah existem basicamente cinco grandes
+
+44
+00:02:03,920 --> 00:02:09,800
+grupos de ma cheiros de código são os
+
+45
+00:02:06,280 --> 00:02:14,879
+blots que representam excesso de código
+
+46
+00:02:09,800 --> 00:02:17,720
+os Object orientation abusers que são eh
+
+47
+00:02:14,879 --> 00:02:19,239
+os abusadores de orientação objetos são
+
+48
+00:02:17,720 --> 00:02:24,080
+tipos de erro
+
+49
+00:02:19,239 --> 00:02:25,200
+que tipos de de de estrutura de código
+
+50
+00:02:24,080 --> 00:02:28,840
+que
+
+51
+00:02:25,200 --> 00:02:30,599
+eh levam a concluir que houve um abuso
+
+52
+00:02:28,840 --> 00:02:34,120
+da orientação objeto
+
+53
+00:02:30,599 --> 00:02:37,200
+eh existe o grupo dos Change prevent ou
+
+54
+00:02:34,120 --> 00:02:40,200
+impedidores de mudança que dificultam
+
+55
+00:02:37,200 --> 00:02:43,159
+muito a manutenção ou evolução do código
+
+56
+00:02:40,200 --> 00:02:45,200
+tem o dispensa que são basicamente
+
+57
+00:02:43,159 --> 00:02:48,640
+código desnecessário código que pode ser
+
+58
+00:02:45,200 --> 00:02:50,720
+dispensado e tem os couplers que é que
+
+59
+00:02:48,640 --> 00:02:53,480
+são relacionados a código com
+
+60
+00:02:50,720 --> 00:02:55,599
+acoplamento excessivo nós vamos falar um
+
+61
+00:02:53,480 --> 00:02:57,879
+pouco sobre cada um desses grupos mas
+
+62
+00:02:55,599 --> 00:03:00,480
+nessa aula nós vamos nos concentrar nos
+
+63
+00:02:57,879 --> 00:03:04,159
+blotters
+
+64
+00:03:00,480 --> 00:03:08,000
+bom então os blotters em português se
+
+65
+00:03:04,159 --> 00:03:11,360
+traduziria por inchados ou Aren arenques
+
+66
+00:03:08,000 --> 00:03:13,840
+defumados porque é um tipo de peixe que
+
+67
+00:03:11,360 --> 00:03:18,599
+tem um cheiro forte
+
+68
+00:03:13,840 --> 00:03:19,670
+ã então basicamente os blotters eles eh
+
+69
+00:03:18,599 --> 00:03:21,480
+se caracterizam por
+
+70
+00:03:19,670 --> 00:03:25,799
+[Música]
+
+71
+00:03:21,480 --> 00:03:27,280
+eh possuírem códigos a verem trechos do
+
+72
+00:03:25,799 --> 00:03:31,400
+código
+
+73
+00:03:27,280 --> 00:03:34,560
+ã ou de métodos ou de classes
+
+74
+00:03:31,400 --> 00:03:38,799
+que foram aumentando muito ao longo do
+
+75
+00:03:34,560 --> 00:03:42,640
+tempo e chega um momento que eles estão
+
+76
+00:03:38,799 --> 00:03:45,799
+muito grandes e isso impede ou dificulta
+
+77
+00:03:42,640 --> 00:03:48,680
+muito trabalhar com esse código
+
+78
+00:03:45,799 --> 00:03:52,480
+extenso normalmente esse tipo de mau
+
+79
+00:03:48,680 --> 00:03:57,560
+cheiro ele não ocorre de forma imediata
+
+80
+00:03:52,480 --> 00:03:59,040
+mas vai ah crescendo Vai acumulando ah a
+
+81
+00:03:57,560 --> 00:04:02,159
+medida que o software vai sofrendo
+
+82
+00:03:59,040 --> 00:04:05,920
+manutenções então o código inicia
+
+83
+00:04:02,159 --> 00:04:07,799
+pequeno e razoavelmente elegante mas ao
+
+84
+00:04:05,920 --> 00:04:09,239
+longo do tempo ao longo das manutenções
+
+85
+00:04:07,799 --> 00:04:11,840
+Por uma questão de
+
+86
+00:04:09,239 --> 00:04:15,760
+eh prazos curtos
+
+87
+00:04:11,840 --> 00:04:17,639
+eh esse código vai aumentando E também
+
+88
+00:04:15,760 --> 00:04:19,560
+porque ninguém tenta refaturar ninguém
+
+89
+00:04:17,639 --> 00:04:22,320
+tenta melhorar esse código então ele vai
+
+90
+00:04:19,560 --> 00:04:25,040
+eh crescendo
+
+91
+00:04:22,320 --> 00:04:27,400
+naturalmente bom então
+
+92
+00:04:25,040 --> 00:04:31,120
+ah os principais
+
+93
+00:04:27,400 --> 00:04:33,880
+eh maus cheiros de código do tipo bloter
+
+94
+00:04:31,120 --> 00:04:36,840
+são métodos longos classes grandes
+
+95
+00:04:33,880 --> 00:04:38,520
+obsessão primitiva métodos com listas de
+
+96
+00:04:36,840 --> 00:04:41,280
+parâmetros com longas listas de
+
+97
+00:04:38,520 --> 00:04:43,919
+parâmetros e aglomerados de dados vamos
+
+98
+00:04:41,280 --> 00:04:47,320
+falar um pouquinho sobre cada um
+
+99
+00:04:43,919 --> 00:04:49,880
+deles bom os métodos longos o nome já
+
+100
+00:04:47,320 --> 00:04:52,680
+diz são métodos que possuem muitas
+
+101
+00:04:49,880 --> 00:04:55,759
+linhas de código eles são métodos
+
+102
+00:04:52,680 --> 00:04:57,479
+extensos Ah isso ocorre muitas vezes
+
+103
+00:04:55,759 --> 00:05:00,600
+quando o método possui mais
+
+104
+00:04:57,479 --> 00:05:03,800
+responsabilidades do que deveria
+
+105
+00:05:00,600 --> 00:05:07,199
+isso torna o método difícil de entender
+
+106
+00:05:03,800 --> 00:05:09,240
+e de alterar de evoluir de manter Então
+
+107
+00:05:07,199 --> 00:05:11,880
+se sugere quando ocorre esse tipo de
+
+108
+00:05:09,240 --> 00:05:14,160
+situação dividir o método em vários
+
+109
+00:05:11,880 --> 00:05:17,160
+métodos menores e Mais
+
+110
+00:05:14,160 --> 00:05:20,080
+coesos na verdade e eu acho isso talvez
+
+111
+00:05:17,160 --> 00:05:22,199
+um pouco exagerado se afirma que
+
+112
+00:05:20,080 --> 00:05:25,479
+qualquer método que tenha mais do que 10
+
+113
+00:05:22,199 --> 00:05:27,520
+linhas deve ser suspeito de ser um
+
+114
+00:05:25,479 --> 00:05:30,680
+bloter eu acho isso um pouquinho
+
+115
+00:05:27,520 --> 00:05:32,360
+exagerado mas existe essa afirmação
+
+116
+00:05:30,680 --> 00:05:35,639
+Quais são as razões para o problema dos
+
+117
+00:05:32,360 --> 00:05:38,160
+métodos longos então H ao longo do tempo
+
+118
+00:05:35,639 --> 00:05:41,919
+vai sempre se acrescentando novo código
+
+119
+00:05:38,160 --> 00:05:44,680
+ao método e nunca nada é retirado então
+
+120
+00:05:41,919 --> 00:05:46,759
+os métodos acabam ficando muito
+
+121
+00:05:44,680 --> 00:05:49,160
+extensos
+
+122
+00:05:46,759 --> 00:05:52,160
+Ah claro que existem
+
+123
+00:05:49,160 --> 00:05:53,680
+eh princípios que declaram que deve se
+
+124
+00:05:52,160 --> 00:05:56,280
+fazer
+
+125
+00:05:53,680 --> 00:05:57,039
+refaturar esse tipo de coisa mas nem
+
+126
+00:05:56,280 --> 00:06:00,880
+sempre
+
+127
+00:05:57,039 --> 00:06:03,759
+H se consegue cumprir esse em princípio
+
+128
+00:06:00,880 --> 00:06:05,840
+às vezes prazos muito curtos ou mesmo
+
+129
+00:06:03,759 --> 00:06:08,240
+programadores preguiçosos terminam
+
+130
+00:06:05,840 --> 00:06:12,039
+deixando se passar bom mas como tratar
+
+131
+00:06:08,240 --> 00:06:15,280
+esse mau cheiro Existem algumas formas
+
+132
+00:06:12,039 --> 00:06:17,960
+primeiro extraia novos métodos ou seja
+
+133
+00:06:15,280 --> 00:06:20,639
+divida o método em Pates menores em
+
+134
+00:06:17,960 --> 00:06:24,319
+métodos menores E
+
+135
+00:06:20,639 --> 00:06:27,720
+H selecione blocos de código que tenham
+
+136
+00:06:24,319 --> 00:06:30,800
+um determinado propósito e coloque esse
+
+137
+00:06:27,720 --> 00:06:33,759
+esse esses blocos em m separados com
+
+138
+00:06:30,800 --> 00:06:37,560
+nomes descritivos intuitivos Ou seja que
+
+139
+00:06:33,759 --> 00:06:40,000
+facilitem a comprensão da sua função e
+
+140
+00:06:37,560 --> 00:06:42,800
+isso melhora a clareza do código deixa o
+
+141
+00:06:40,000 --> 00:06:48,000
+código menor deixa ele mais fácil de
+
+142
+00:06:42,800 --> 00:06:51,919
+entender e também de reutilizar
+
+143
+00:06:48,000 --> 00:06:55,080
+Ah uma outra forma eh também é
+
+144
+00:06:51,919 --> 00:06:57,639
+substituir comentários por métodos então
+
+145
+00:06:55,080 --> 00:06:59,599
+basicamente se afirma que se é
+
+146
+00:06:57,639 --> 00:07:01,800
+necessário comentar algo dentro de um
+
+147
+00:06:59,599 --> 00:07:04,199
+método Então isto esse código que foi
+
+148
+00:07:01,800 --> 00:07:06,759
+comentado ele precisa ser retirado e
+
+149
+00:07:04,199 --> 00:07:09,639
+colocá-lo e colocá-lo e colocado no novo
+
+150
+00:07:06,759 --> 00:07:11,520
+método certo no caso assim comentado
+
+151
+00:07:09,639 --> 00:07:13,280
+quer dizer não que o código tenha sido
+
+152
+00:07:11,520 --> 00:07:16,960
+comentado mas que tenham sido colocados
+
+153
+00:07:13,280 --> 00:07:19,160
+comentários a respeito do código ah os
+
+154
+00:07:16,960 --> 00:07:21,039
+Defensores dessa prática eles afirmam
+
+155
+00:07:19,160 --> 00:07:23,759
+que mesmo uma única linha pode ser
+
+156
+00:07:21,039 --> 00:07:27,240
+dividida em um método novo se for
+
+157
+00:07:23,759 --> 00:07:29,879
+necessário explicar essa linha de código
+
+158
+00:07:27,240 --> 00:07:32,840
+e eles também defendem que o um nome
+
+159
+00:07:29,879 --> 00:07:34,879
+descritivo para o novo método ele iria
+
+160
+00:07:32,840 --> 00:07:37,680
+substituir a necessidade de comentários
+
+161
+00:07:34,879 --> 00:07:40,879
+eh
+
+162
+00:07:37,680 --> 00:07:42,720
+extensivos uma outra forma de tratar é
+
+163
+00:07:40,879 --> 00:07:44,560
+introduzir parâmetros de objetos
+
+164
+00:07:42,720 --> 00:07:47,240
+Lembrando que todos esses tratamentos
+
+165
+00:07:44,560 --> 00:07:49,639
+podem ser utilizados em conjunto Ah
+
+166
+00:07:47,240 --> 00:07:52,240
+então numa situação que o método está
+
+167
+00:07:49,639 --> 00:07:55,199
+recebendo muitos parâmetros o que por si
+
+168
+00:07:52,240 --> 00:07:57,879
+só pode caracterizar um outro ma cheiro
+
+169
+00:07:55,199 --> 00:08:01,199
+de código então pode-se por exemplo
+
+170
+00:07:57,879 --> 00:08:03,879
+criar objetos que encapsula esses dados
+
+171
+00:08:01,199 --> 00:08:05,759
+Ah isso irá reduzir a complexidade do
+
+172
+00:08:03,879 --> 00:08:09,440
+método e melhorar a organização do
+
+173
+00:08:05,759 --> 00:08:12,000
+código como um todo um outro uma outra
+
+174
+00:08:09,440 --> 00:08:14,599
+forma de tratar é procurar e remover
+
+175
+00:08:12,000 --> 00:08:17,479
+código duplicado na verdade esse é um
+
+176
+00:08:14,599 --> 00:08:19,280
+erro grave que deve ser evitado código
+
+177
+00:08:17,479 --> 00:08:21,800
+duplicado é sempre uma péssima
+
+178
+00:08:19,280 --> 00:08:24,080
+característica de um de um código então
+
+179
+00:08:21,800 --> 00:08:26,560
+deve se procurar por código repetido E
+
+180
+00:08:24,080 --> 00:08:29,759
+caso se encontre extrair os tros
+
+181
+00:08:26,560 --> 00:08:33,320
+duplicados e criar métodos que contenham
+
+182
+00:08:29,759 --> 00:08:35,120
+esse esse código que foi retirado e esse
+
+183
+00:08:33,320 --> 00:08:38,640
+método deve ser chamado sempre que for
+
+184
+00:08:35,120 --> 00:08:40,719
+necessário Executar a aquele trecho de
+
+185
+00:08:38,640 --> 00:08:42,719
+código então isso torna o código muito
+
+186
+00:08:40,719 --> 00:08:44,600
+mais elegante muito menor muito mais
+
+187
+00:08:42,719 --> 00:08:47,720
+fácil de entender muito mais fácil de
+
+188
+00:08:44,600 --> 00:08:49,279
+manter uma vez que se eu tiver código
+
+189
+00:08:47,720 --> 00:08:50,839
+duplicado quando eu tiver que alterar
+
+190
+00:08:49,279 --> 00:08:53,200
+esse código eu tenho que procurar toda
+
+191
+00:08:50,839 --> 00:08:56,800
+vez que ele ocorre então código
+
+192
+00:08:53,200 --> 00:09:00,200
+duplicado é uma péssima prática
+
+193
+00:08:56,800 --> 00:09:03,279
+Ah um outro tipo de tratamento é aplicar
+
+194
+00:09:00,200 --> 00:09:05,240
+padrões de projeto então Eh quando
+
+195
+00:09:03,279 --> 00:09:07,800
+existe muita lógica condicional em o
+
+196
+00:09:05,240 --> 00:09:10,800
+método pode-se pensar em aplicar os
+
+197
+00:09:07,800 --> 00:09:14,720
+padrões de projeto como por exemplo
+
+198
+00:09:10,800 --> 00:09:17,680
+strategy ou Command para procurar
+
+199
+00:09:14,720 --> 00:09:21,680
+modularizar a lógica do código
+
+200
+00:09:17,680 --> 00:09:24,800
+e evitar que hajam blocos muito grandes
+
+201
+00:09:21,680 --> 00:09:28,399
+de código dentro de um mesmo
+
+202
+00:09:24,800 --> 00:09:30,839
+método finalmente se recomenda então
+
+203
+00:09:28,399 --> 00:09:33,880
+ainda que se melhora a nomenclatura
+
+204
+00:09:30,839 --> 00:09:36,720
+Então deve refaturar o método procurando
+
+205
+00:09:33,880 --> 00:09:39,519
+por nomes de variáveis nomes de métodos
+
+206
+00:09:36,720 --> 00:09:42,160
+nomes de classes e tentar verificar se
+
+207
+00:09:39,519 --> 00:09:44,560
+esses nomes eles são descritivos
+
+208
+00:09:42,160 --> 00:09:47,480
+intuitivos que se ao ler se entende Qual
+
+209
+00:09:44,560 --> 00:09:50,240
+é a sua função nomes claros e
+
+210
+00:09:47,480 --> 00:09:52,399
+significativos eles ajudam a reduzir a
+
+211
+00:09:50,240 --> 00:09:54,519
+necessidade de comentários e torna o
+
+212
+00:09:52,399 --> 00:09:57,079
+código mais alto
+
+213
+00:09:54,519 --> 00:10:00,279
+explicativo Qual é a recompensa para
+
+214
+00:09:57,079 --> 00:10:03,399
+fazer esses tipo de refaturar
+
+215
+00:10:00,279 --> 00:10:06,399
+nós teremos classes com métodos curtos e
+
+216
+00:10:03,399 --> 00:10:09,360
+Por conseguinte métodos curtos costumam
+
+217
+00:10:06,399 --> 00:10:11,920
+ter vida mais longa esses métodos Eles
+
+218
+00:10:09,360 --> 00:10:14,360
+serão mais fáceis de entender e serão
+
+219
+00:10:11,920 --> 00:10:16,680
+mais fáceis de manter e
+
+220
+00:10:14,360 --> 00:10:19,480
+evoluir
+
+221
+00:10:16,680 --> 00:10:22,480
+Ah há uma questão que às vezes se
+
+222
+00:10:19,480 --> 00:10:25,160
+pergunta se eh Se aumentar muito o
+
+223
+00:10:22,480 --> 00:10:27,440
+número de métodos o desempenho do código
+
+224
+00:10:25,160 --> 00:10:30,880
+irá piorar na
+
+225
+00:10:27,440 --> 00:10:32,519
+verdade segundo já foram feit segundo
+
+226
+00:10:30,880 --> 00:10:34,959
+estudos que já foram feitos comparações
+
+227
+00:10:32,519 --> 00:10:38,519
+que já foram feitas e na maioria das
+
+228
+00:10:34,959 --> 00:10:42,160
+vezes o impacto é muito pequeno então
+
+229
+00:10:38,519 --> 00:10:44,279
+não dá para considerar e na verdade
+
+230
+00:10:42,160 --> 00:10:47,440
+quando se tem um código Claro e
+
+231
+00:10:44,279 --> 00:10:49,760
+compreensível é mais fácil encontrar
+
+232
+00:10:47,440 --> 00:10:52,040
+métodos efetivos para reestruturar o
+
+233
+00:10:49,760 --> 00:10:56,160
+código e assim conseguir ganhos de
+
+234
+00:10:52,040 --> 00:10:59,320
+desempenho reais Se isso for um
+
+235
+00:10:56,160 --> 00:11:02,480
+objetivo agora vamos falar de um outro
+
+236
+00:10:59,320 --> 00:11:05,040
+ah mau cheiro de código que são as
+
+237
+00:11:02,480 --> 00:11:07,320
+classes grandes também esse esse mau
+
+238
+00:11:05,040 --> 00:11:09,000
+cheiro ele é autoexplicativo basicamente
+
+239
+00:11:07,320 --> 00:11:12,360
+ele ocorre quando existem classes que
+
+240
+00:11:09,000 --> 00:11:14,480
+contém muitos Campos muitos métodos
+
+241
+00:11:12,360 --> 00:11:17,560
+muitas linhas de código
+
+242
+00:11:14,480 --> 00:11:20,079
+ah existe um princípio que é o princípio
+
+243
+00:11:17,560 --> 00:11:24,600
+de responsabilidade única o single
+
+244
+00:11:20,079 --> 00:11:27,800
+responsability principle ou srp que
+
+245
+00:11:24,600 --> 00:11:30,399
+prescreve que cada classe deve ter
+
+246
+00:11:27,800 --> 00:11:33,560
+apenas uma responsabilidade
+
+247
+00:11:30,399 --> 00:11:35,839
+então quando ocorre de existirem classes
+
+248
+00:11:33,560 --> 00:11:38,440
+grandes o recomendável é que ela seja
+
+249
+00:11:35,839 --> 00:11:40,760
+dividida em classes
+
+250
+00:11:38,440 --> 00:11:43,279
+menores Quais são as razões para esse
+
+251
+00:11:40,760 --> 00:11:46,399
+problema as classes em geral elas
+
+252
+00:11:43,279 --> 00:11:48,279
+iniciam pequenas mas ao longo do tempo
+
+253
+00:11:46,399 --> 00:11:51,160
+mais ou menos a exemplo do macheiro
+
+254
+00:11:48,279 --> 00:11:54,279
+anterior de métodos longos vai se
+
+255
+00:11:51,160 --> 00:11:56,760
+adicionando código vai se adicionando
+
+256
+00:11:54,279 --> 00:12:00,079
+métodos vai se adicionando atributos
+
+257
+00:11:56,760 --> 00:12:04,160
+e etc e a as classes elas vão se
+
+258
+00:12:00,079 --> 00:12:06,320
+tornando mais inchadas ao longo do das
+
+259
+00:12:04,160 --> 00:12:07,839
+manutenções que o software
+
+260
+00:12:06,320 --> 00:12:10,680
+sofre
+
+261
+00:12:07,839 --> 00:12:12,160
+Então os programadores eles em geral
+
+262
+00:12:10,680 --> 00:12:13,560
+acham mais fácil colocar novas
+
+263
+00:12:12,160 --> 00:12:15,920
+características de uma classe que já
+
+264
+00:12:13,560 --> 00:12:18,519
+existe do que criar uma nova classe
+
+265
+00:12:15,920 --> 00:12:20,519
+basicamente isso envolve um pouco de
+
+266
+00:12:18,519 --> 00:12:22,680
+preguiça então não se cria uma nova
+
+267
+00:12:20,519 --> 00:12:25,199
+classe vamos seguir adicionando coisas a
+
+268
+00:12:22,680 --> 00:12:27,800
+uma classe que já existe e isso pode
+
+269
+00:12:25,199 --> 00:12:31,600
+terminar causando problemas o código
+
+270
+00:12:27,800 --> 00:12:35,680
+fica difícil de manter erros costumam
+
+271
+00:12:31,600 --> 00:12:39,040
+ser se esconder numa classe
+
+272
+00:12:35,680 --> 00:12:41,920
+maior bom como tratar Então existe
+
+273
+00:12:39,040 --> 00:12:45,160
+algumas formas quando uma classe ela
+
+274
+00:12:41,920 --> 00:12:48,040
+possui muitas funções Então ela deve ser
+
+275
+00:12:45,160 --> 00:12:50,240
+dividida na maioria dos casos Então se
+
+276
+00:12:48,040 --> 00:12:53,480
+pode por exemplo extrair classes isso
+
+277
+00:12:50,240 --> 00:12:54,959
+ajuda se o comportamento se parte do
+
+278
+00:12:53,480 --> 00:12:57,680
+comportamento da classe pode ser
+
+279
+00:12:54,959 --> 00:13:01,040
+desmembrado em classes separadas ou
+
+280
+00:12:57,680 --> 00:13:02,519
+então pode subclasses se parte do
+
+281
+00:13:01,040 --> 00:13:05,199
+comportamento da classe pode ser
+
+282
+00:13:02,519 --> 00:13:09,000
+implementado de maneiras diferentes ou
+
+283
+00:13:05,199 --> 00:13:11,160
+ainda pode se extrair interfaces se é
+
+284
+00:13:09,000 --> 00:13:12,519
+necessário ter uma lista das operações e
+
+285
+00:13:11,160 --> 00:13:14,440
+comportamentos que o cliente pode
+
+286
+00:13:12,519 --> 00:13:18,760
+utilizar
+
+287
+00:13:14,440 --> 00:13:21,320
+Ah ainda se uma classe ela for grande e
+
+288
+00:13:18,760 --> 00:13:24,839
+ela é responsável pela interface
+
+289
+00:13:21,320 --> 00:13:26,680
+gráfica então uma alternativa seria
+
+290
+00:13:24,839 --> 00:13:28,399
+tentar mover alguns dos seus dados e
+
+291
+00:13:26,680 --> 00:13:31,120
+comportamentos Para um objeto de domínio
+
+292
+00:13:28,399 --> 00:13:34,440
+separado
+
+293
+00:13:31,120 --> 00:13:36,720
+bom qual é a recompensa ao refaturar uma
+
+294
+00:13:34,440 --> 00:13:38,440
+classe grande em classes menores ou
+
+295
+00:13:36,720 --> 00:13:40,320
+alguma das outras alternativas que foi
+
+296
+00:13:38,440 --> 00:13:44,240
+explicada
+
+297
+00:13:40,320 --> 00:13:46,160
+ã isso evita a duplicação de código e de
+
+298
+00:13:44,240 --> 00:13:48,920
+funcionalidades irá facilitar a
+
+299
+00:13:46,160 --> 00:13:52,240
+compreensão e manutenção das
+
+300
+00:13:48,920 --> 00:13:54,759
+classes um outro macheiro de código do
+
+301
+00:13:52,240 --> 00:13:59,240
+tipo ploter é a obsessão a obsessão
+
+302
+00:13:54,759 --> 00:14:02,320
+primitiva ou primitive Obsession então
+
+303
+00:13:59,240 --> 00:14:04,759
+esse tipo de ma cheiro ocorre quando há
+
+304
+00:14:02,320 --> 00:14:08,320
+um uso muito grande de tipos de dados
+
+305
+00:14:04,759 --> 00:14:12,440
+primitivos como por exemplo ent char
+
+306
+00:14:08,320 --> 00:14:14,680
+float Double etc ou mesmo uso excessivo
+
+307
+00:14:12,440 --> 00:14:18,440
+de constantes
+
+308
+00:14:14,680 --> 00:14:20,199
+hã e esses tipos primitivos eles são eh
+
+309
+00:14:18,440 --> 00:14:22,560
+utilizados para representar conceitos
+
+310
+00:14:20,199 --> 00:14:26,160
+mais complexos que poderiam
+
+311
+00:14:22,560 --> 00:14:28,519
+eventualmente ser melhor encapsulados em
+
+312
+00:14:26,160 --> 00:14:29,880
+objetos Quais são as razões para
+
+313
+00:14:28,519 --> 00:14:32,680
+problema
+
+314
+00:14:29,880 --> 00:14:35,880
+então é uma questão também de preguiça
+
+315
+00:14:32,680 --> 00:14:38,480
+um momento de fraqueza muitas vezes
+
+316
+00:14:35,880 --> 00:14:41,560
+criar um campo primitivo é mais fácil do
+
+317
+00:14:38,480 --> 00:14:43,600
+que criar uma nova classe e aí depois
+
+318
+00:14:41,560 --> 00:14:46,360
+que se utilizou essa abordagem vamos
+
+319
+00:14:43,600 --> 00:14:48,079
+dizer assim preguiçosa ã surge
+
+320
+00:14:46,360 --> 00:14:50,199
+imediatamente uma nova situação que
+
+321
+00:14:48,079 --> 00:14:52,199
+outro campo é necessário e ele vai ser
+
+322
+00:14:50,199 --> 00:14:54,440
+adicionado da mesma forma até que a
+
+323
+00:14:52,199 --> 00:14:56,600
+classe se torne muito grande e pesada
+
+324
+00:14:54,440 --> 00:14:58,040
+difícil de Difícil de Entender Difícil
+
+325
+00:14:56,600 --> 00:15:01,720
+de
+
+326
+00:14:58,040 --> 00:15:05,600
+manter Ah um outro exemplo
+
+327
+00:15:01,720 --> 00:15:07,839
+ã pode ser também a simulação de Campo
+
+328
+00:15:05,600 --> 00:15:11,519
+que ocorre quando uma classe Ela utiliza
+
+329
+00:15:07,839 --> 00:15:15,160
+um vetor e utiliza constantes do tipo
+
+330
+00:15:11,519 --> 00:15:16,920
+string ou inteiros como índices para
+
+331
+00:15:15,160 --> 00:15:20,279
+acessar os elementos do
+
+332
+00:15:16,920 --> 00:15:23,399
+vetor Aqui nós temos um exemplo onde eu
+
+333
+00:15:20,279 --> 00:15:25,759
+tenho um um vetor que foi chamo vetor de
+
+334
+00:15:23,399 --> 00:15:29,000
+string que foi chamado de cliente
+
+335
+00:15:25,759 --> 00:15:30,000
+cliente dados e vocês podem perceber que
+
+336
+00:15:29,000 --> 00:15:32,800
+cada
+
+337
+00:15:30,000 --> 00:15:35,639
+ã entrada desse vetor cada elemento
+
+338
+00:15:32,800 --> 00:15:39,360
+desse vetor recebe um valor
+
+339
+00:15:35,639 --> 00:15:41,160
+ã relacionado a um cliente então o
+
+340
+00:15:39,360 --> 00:15:43,199
+cliente de dados índice um recebe o
+
+341
+00:15:41,160 --> 00:15:44,639
+valor João o cliente de dados índice um
+
+342
+00:15:43,199 --> 00:15:46,480
+Aliás o cliente de dados índice zero
+
+343
+00:15:44,639 --> 00:15:48,839
+recebe o valor João o cliente dados
+
+344
+00:15:46,480 --> 00:15:51,959
+índice 1 recebe valor ruaa o cliente
+
+345
+00:15:48,839 --> 00:15:54,839
+dados índice 2 recebe valor 1 2 3 4 5 e
+
+346
+00:15:51,959 --> 00:15:56,600
+assim sucessivamente e os dados são São
+
+347
+00:15:54,839 --> 00:15:59,440
+ã recuperados
+
+348
+00:15:56,600 --> 00:16:01,279
+a através de índices
+
+349
+00:15:59,440 --> 00:16:05,040
+então eu tô dizendo aqui por exemplo que
+
+350
+00:16:01,279 --> 00:16:07,720
+a a variável o nome do tipo string
+
+351
+00:16:05,040 --> 00:16:09,000
+recebe o valor do vetor cliente dados
+
+352
+00:16:07,720 --> 00:16:11,920
+índice
+
+353
+00:16:09,000 --> 00:16:15,279
+zero bom isso não é a forma mais
+
+354
+00:16:11,920 --> 00:16:17,680
+inteligente de eh abordar esse problema
+
+355
+00:16:15,279 --> 00:16:20,079
+uma uma forma mais inteligente mais
+
+356
+00:16:17,680 --> 00:16:22,519
+elegante mais correta seria criar uma
+
+357
+00:16:20,079 --> 00:16:26,160
+classe chamada cliente e colocar
+
+358
+00:16:22,519 --> 00:16:28,279
+H atributos para representar cada um dos
+
+359
+00:16:26,160 --> 00:16:29,480
+Campos do cliente como nome endereço
+
+360
+00:16:28,279 --> 00:16:34,720
+telefônico
+
+361
+00:16:29,480 --> 00:16:39,199
+então Eh criar o método Construtor para
+
+362
+00:16:34,720 --> 00:16:42,040
+instanciar cada um dos clientes que são
+
+363
+00:16:39,199 --> 00:16:44,480
+manipulados pelo software atribuindo
+
+364
+00:16:42,040 --> 00:16:46,079
+ã valores para cada um dos seus
+
+365
+00:16:44,480 --> 00:16:49,639
+atributos
+
+366
+00:16:46,079 --> 00:16:52,839
+específicos bom
+
+367
+00:16:49,639 --> 00:16:55,399
+eh alguns problemas relacionados a a
+
+368
+00:16:52,839 --> 00:16:57,600
+obsessão primitiva primeiro falta de
+
+369
+00:16:55,399 --> 00:17:00,040
+abstração então o uso de tipos
+
+370
+00:16:57,600 --> 00:17:02,399
+primitivos quando são utilizados para
+
+371
+00:17:00,040 --> 00:17:04,439
+representar entidades complexas ele
+
+372
+00:17:02,399 --> 00:17:06,439
+costuma resultar em um código que é
+
+373
+00:17:04,439 --> 00:17:08,559
+difícil de entender e é difícil de
+
+374
+00:17:06,439 --> 00:17:10,919
+manter porque os detalhes da
+
+375
+00:17:08,559 --> 00:17:12,760
+implementação podem estar espalhados em
+
+376
+00:17:10,919 --> 00:17:15,319
+várias partes do código
+
+377
+00:17:12,760 --> 00:17:17,240
+eh uma outra um outro problema é a falta
+
+378
+00:17:15,319 --> 00:17:18,919
+de encapsulamento Então os dados que
+
+379
+00:17:17,240 --> 00:17:21,439
+poderiam estar encapsulados em uma
+
+380
+00:17:18,919 --> 00:17:26,039
+classe eles vão ser manipulados
+
+381
+00:17:21,439 --> 00:17:29,320
+diretamente o que é perigoso e aumenta a
+
+382
+00:17:26,039 --> 00:17:30,960
+a probabilidade de erros uma outra um
+
+383
+00:17:29,320 --> 00:17:33,520
+outro problema que pode ocorrer é a
+
+384
+00:17:30,960 --> 00:17:35,919
+repetição de lógica Quando se usa tipos
+
+385
+00:17:33,520 --> 00:17:38,679
+primitivos Às vezes a lógica para
+
+386
+00:17:35,919 --> 00:17:41,280
+manipular esses dados ele ela precisa
+
+387
+00:17:38,679 --> 00:17:43,880
+ser ser duplicada em vários lugares e
+
+388
+00:17:41,280 --> 00:17:46,760
+como já foi falado isso é uma péssima
+
+389
+00:17:43,880 --> 00:17:49,760
+prática
+
+390
+00:17:46,760 --> 00:17:49,760
+eh
+
+391
+00:17:51,600 --> 00:17:57,000
+continuando também existe a questão de
+
+392
+00:17:55,640 --> 00:17:59,280
+dificuldade de
+
+393
+00:17:57,000 --> 00:18:01,799
+manutenção já que já são problemas com
+
+394
+00:17:59,280 --> 00:18:04,640
+simulação de campo então se os índices
+
+395
+00:18:01,799 --> 00:18:08,280
+mudarem todo o código relacionado a eles
+
+396
+00:18:04,640 --> 00:18:11,280
+precisará ser ajustado também isso irá
+
+397
+00:18:08,280 --> 00:18:13,039
+aumentar a complexidade e a a
+
+398
+00:18:11,280 --> 00:18:15,799
+probabilidade
+
+399
+00:18:13,039 --> 00:18:17,400
+que ainda um outro problema é
+
+400
+00:18:15,799 --> 00:18:20,360
+relacionado ao código difícil de
+
+401
+00:18:17,400 --> 00:18:23,640
+entender então Eh ao se utilizar esse
+
+402
+00:18:20,360 --> 00:18:26,320
+tipo de índice o se pede muito do
+
+403
+00:18:23,640 --> 00:18:28,760
+contexto relacionado ao que os dados
+
+404
+00:18:26,320 --> 00:18:31,080
+representam então isso prejudica a
+
+405
+00:18:28,760 --> 00:18:33,799
+legibilidade do
+
+406
+00:18:31,080 --> 00:18:36,360
+código bom Como tratar a obsessão
+
+407
+00:18:33,799 --> 00:18:39,640
+primitiva Então se Existem muitos Campos
+
+408
+00:18:36,360 --> 00:18:42,520
+do tipo primitivo eh uma alternativa
+
+409
+00:18:39,640 --> 00:18:45,000
+seria agrupar logicamente alguns deles
+
+410
+00:18:42,520 --> 00:18:47,240
+em classes próprias relacionados ao
+
+411
+00:18:45,000 --> 00:18:50,480
+domínio do problema e se possível
+
+412
+00:18:47,240 --> 00:18:51,760
+incluir algum comportamento associado a
+
+413
+00:18:50,480 --> 00:18:54,720
+esses
+
+414
+00:18:51,760 --> 00:18:57,080
+campos ã Qual é a recompensa para isso
+
+415
+00:18:54,720 --> 00:18:58,960
+então o código se torna mais flexível já
+
+416
+00:18:57,080 --> 00:19:01,280
+que estamos utilizando objetos ao inv
+
+417
+00:18:58,960 --> 00:19:03,480
+tipos primitivos há uma melhor
+
+418
+00:19:01,280 --> 00:19:05,679
+compreensibilidade e organização de
+
+419
+00:19:03,480 --> 00:19:08,440
+código e há uma maior facilidade em
+
+420
+00:19:05,679 --> 00:19:08,440
+encontrar código
+
+421
+00:19:08,679 --> 00:19:13,320
+duplicado agora vamos falar sobre
+
+422
+00:19:11,200 --> 00:19:15,960
+métodos com longa listas de parâmetros
+
+423
+00:19:13,320 --> 00:19:18,600
+com longas listas de parâmetros então o
+
+424
+00:19:15,960 --> 00:19:21,120
+nome já diz eles se caracterizam por
+
+425
+00:19:18,600 --> 00:19:23,480
+métodos que possuem mais do que três ou
+
+426
+00:19:21,120 --> 00:19:26,559
+quatro parâmetros as razões para esse
+
+427
+00:19:23,480 --> 00:19:29,919
+problema podem ser por exemplo que
+
+428
+00:19:26,559 --> 00:19:32,000
+ã ao longo do tempo diversos tipos de
+
+429
+00:19:29,919 --> 00:19:34,480
+algoritmos foram mesclados em um método
+
+430
+00:19:32,000 --> 00:19:36,360
+único isso não é uma alternativa muito
+
+431
+00:19:34,480 --> 00:19:38,880
+inteligente na maioria das
+
+432
+00:19:36,360 --> 00:19:40,360
+vezes porque vai ocorrer em outros ma
+
+433
+00:19:38,880 --> 00:19:42,760
+cheiros de código que já foram falados
+
+434
+00:19:40,360 --> 00:19:45,799
+anteriormente como métodos longos por
+
+435
+00:19:42,760 --> 00:19:47,400
+exemplo então uma lista longa pode ter
+
+436
+00:19:45,799 --> 00:19:50,600
+sido criada para controlar qual
+
+437
+00:19:47,400 --> 00:19:52,960
+algoritmo será executado e como e isso
+
+438
+00:19:50,600 --> 00:19:55,960
+também pode ser subproduto de esforços
+
+439
+00:19:52,960 --> 00:19:59,240
+para tornar as classes mais
+
+440
+00:19:55,960 --> 00:20:01,039
+Independentes então por exemplo o código
+
+441
+00:19:59,240 --> 00:20:03,880
+para criar objetos específicos
+
+442
+00:20:01,039 --> 00:20:06,919
+necessários a um método ele foi movido
+
+443
+00:20:03,880 --> 00:20:09,280
+do método em si para o código utilizado
+
+444
+00:20:06,919 --> 00:20:11,240
+para chamar o método mas objetos que
+
+445
+00:20:09,280 --> 00:20:13,919
+foram criados eles são passados para o
+
+446
+00:20:11,240 --> 00:20:17,720
+método como parâmetros
+
+447
+00:20:13,919 --> 00:20:19,200
+E assim a classe original ela deixa de
+
+448
+00:20:17,720 --> 00:20:21,000
+ter conhecimento sobre os
+
+449
+00:20:19,200 --> 00:20:24,120
+relacionamentos entre os objetos e a
+
+450
+00:20:21,000 --> 00:20:26,200
+dependência então diminui mas se
+
+451
+00:20:24,120 --> 00:20:28,679
+diversos desses objetos são criados
+
+452
+00:20:26,200 --> 00:20:30,799
+então cada cada um deles irá requerir os
+
+453
+00:20:28,679 --> 00:20:33,760
+seu próprio parâmetro O que significa
+
+454
+00:20:30,799 --> 00:20:37,400
+uma lista de parâmetros
+
+455
+00:20:33,760 --> 00:20:39,919
+maior e isso faz com que seja difícil
+
+456
+00:20:37,400 --> 00:20:43,559
+compreender essas listas essas listas
+
+457
+00:20:39,919 --> 00:20:46,320
+elas podem se tornar contraditórias ã e
+
+458
+00:20:43,559 --> 00:20:47,840
+serem difíceis de usar ao à medida em
+
+459
+00:20:46,320 --> 00:20:50,600
+que elas vão
+
+460
+00:20:47,840 --> 00:20:53,039
+crescendo então ao invés de uma longa
+
+461
+00:20:50,600 --> 00:20:55,400
+lista de parâmetros o método ele poderia
+
+462
+00:20:53,039 --> 00:20:57,720
+utilizar os dados de seu próprio objeto
+
+463
+00:20:55,400 --> 00:20:59,840
+se o objeto corrente não contém todos os
+
+464
+00:20:57,720 --> 00:21:02,360
+dados necessários outro objeto pode ser
+
+465
+00:20:59,840 --> 00:21:05,120
+passado com o parâmetro de
+
+466
+00:21:02,360 --> 00:21:08,120
+método bom então vamos falar sobre o
+
+467
+00:21:05,120 --> 00:21:10,039
+tratamento deste machir então deve-se
+
+468
+00:21:08,120 --> 00:21:13,240
+verificar quais valores são passados
+
+469
+00:21:10,039 --> 00:21:15,240
+como parâmetros se algum dos argumentos
+
+470
+00:21:13,240 --> 00:21:18,720
+se algum dos parâmetros
+
+471
+00:21:15,240 --> 00:21:20,720
+são o resultado de chamada de métodos de
+
+472
+00:21:18,720 --> 00:21:22,279
+outro objeto então deve-se tentar
+
+473
+00:21:20,720 --> 00:21:25,520
+substituir o valor passado como
+
+474
+00:21:22,279 --> 00:21:29,279
+parâmetro inserido o código que obtém o
+
+475
+00:21:25,520 --> 00:21:29,279
+valor dentro do método
+
+476
+00:21:30,720 --> 00:21:36,120
+então uma outra forma ao invés de passar
+
+477
+00:21:33,760 --> 00:21:38,720
+um grupo de dados recebidos de outro
+
+478
+00:21:36,120 --> 00:21:41,360
+objeto com parâmetros deve tentar passar
+
+479
+00:21:38,720 --> 00:21:43,960
+o próprio objeto para o
+
+480
+00:21:41,360 --> 00:21:46,960
+método e se existem diversos elementos
+
+481
+00:21:43,960 --> 00:21:49,480
+de dados não relacionados pode-se tentar
+
+482
+00:21:46,960 --> 00:21:50,480
+mesclar esses elementos em um único
+
+483
+00:21:49,480 --> 00:21:53,520
+objeto
+
+484
+00:21:50,480 --> 00:21:55,760
+parâmetro Qual a recompensa para
+
+485
+00:21:53,520 --> 00:21:57,520
+refatorar métodos com longas listas de
+
+486
+00:21:55,760 --> 00:21:59,919
+parâmetros maior
+
+487
+00:21:57,520 --> 00:22:03,760
+legibilidade código mais curto e
+
+488
+00:21:59,919 --> 00:22:03,760
+identificação e eliminação de código
+
+489
+00:22:07,760 --> 00:22:14,600
+duplicado Vamos falar agora sobre o
+
+490
+00:22:10,960 --> 00:22:18,080
+último ma cheiro desta aula que é o o
+
+491
+00:22:14,600 --> 00:22:21,880
+aglomerado de dados ou data clan esse
+
+492
+00:22:18,080 --> 00:22:23,960
+tipo de macheiro ele ocorre quando
+
+493
+00:22:21,880 --> 00:22:26,000
+partes diferentes do código contém
+
+494
+00:22:23,960 --> 00:22:28,559
+grupos idênticos de
+
+495
+00:22:26,000 --> 00:22:30,760
+variáveis então esses aglomerados de
+
+496
+00:22:28,559 --> 00:22:33,720
+dados obviamente eles deveriam ser
+
+497
+00:22:30,760 --> 00:22:37,480
+movidos para suas próprias classes ou
+
+498
+00:22:33,720 --> 00:22:40,000
+métodos porque esse é um código que vai
+
+499
+00:22:37,480 --> 00:22:42,159
+ã que está se repetindo é código
+
+500
+00:22:40,000 --> 00:22:44,720
+duplicado código duplicado é uma péssima
+
+501
+00:22:42,159 --> 00:22:46,799
+característica de um código ã por
+
+502
+00:22:44,720 --> 00:22:48,640
+exemplo se eu tiver que dar manutenção
+
+503
+00:22:46,799 --> 00:22:49,840
+num código que está duplicado eu tenho
+
+504
+00:22:48,640 --> 00:22:53,240
+que procurar todas as vezes que ele
+
+505
+00:22:49,840 --> 00:22:56,400
+ocorre caso contrário o meu código fica
+
+506
+00:22:53,240 --> 00:23:00,120
+inconsistente então mover esse código
+
+507
+00:22:56,400 --> 00:23:02,640
+que se repete para uma específica e ou
+
+508
+00:23:00,120 --> 00:23:05,120
+um método específico torna o código mais
+
+509
+00:23:02,640 --> 00:23:07,159
+claro e torna a manutenção e a evolução
+
+510
+00:23:05,120 --> 00:23:09,440
+do software mais
+
+511
+00:23:07,159 --> 00:23:13,520
+fácil Quais são as razões para o
+
+512
+00:23:09,440 --> 00:23:15,919
+problema então esses grupos de dados
+
+513
+00:23:13,520 --> 00:23:18,720
+eles muitas vezes se devem a uma
+
+514
+00:23:15,919 --> 00:23:23,240
+estrutura de programação pobre ou então
+
+515
+00:23:18,720 --> 00:23:26,320
+a cópia de programação cópia de
+
+516
+00:23:23,240 --> 00:23:29,240
+código tratamento como nós tratamos este
+
+517
+00:23:26,320 --> 00:23:31,279
+mau cheiro então ah
+
+518
+00:23:29,240 --> 00:23:33,480
+se os dados repetidos eles compreendem
+
+519
+00:23:31,279 --> 00:23:35,720
+os campos de uma classe Então se cria
+
+520
+00:23:33,480 --> 00:23:39,919
+uma classe supondo que ela ainda não
+
+521
+00:23:35,720 --> 00:23:42,480
+exista e se move os campos para
+
+522
+00:23:39,919 --> 00:23:44,080
+classe já se os mesmos aglomerados de
+
+523
+00:23:42,480 --> 00:23:47,039
+dados eles são passados nos parâmetros
+
+524
+00:23:44,080 --> 00:23:50,120
+de métodos Então se substitui esses
+
+525
+00:23:47,039 --> 00:23:52,760
+aglomerados por um objeto é praticamente
+
+526
+00:23:50,120 --> 00:23:55,799
+a mesma alternativa
+
+527
+00:23:52,760 --> 00:23:58,159
+anterior ainda se algum dos dados é
+
+528
+00:23:55,799 --> 00:24:01,080
+passado para outros métodos Então deve
+
+529
+00:23:58,159 --> 00:24:04,200
+pensar em passar o objeto inteiro
+
+530
+00:24:01,080 --> 00:24:07,320
+ã deve-se verificar o código que é usado
+
+531
+00:24:04,200 --> 00:24:10,039
+pelos Campos e determinar se vale a pena
+
+532
+00:24:07,320 --> 00:24:12,679
+mover este código para uma
+
+533
+00:24:10,039 --> 00:24:15,720
+classe Qual a
+
+534
+00:24:12,679 --> 00:24:18,559
+recompensa a refatoração dos aglomerados
+
+535
+00:24:15,720 --> 00:24:21,799
+de dados melhora a compreensibilidade e
+
+536
+00:24:18,559 --> 00:24:23,880
+organização de código ah operações sobre
+
+537
+00:24:21,799 --> 00:24:27,120
+dados particulares são colocadas em um
+
+538
+00:24:23,880 --> 00:24:28,880
+único lugar e ao invés de estarem
+
+539
+00:24:27,120 --> 00:24:31,760
+espalhadas ao longo do código
+
+540
+00:24:28,880 --> 00:24:33,080
+então isso eh corrige o problema de
+
+541
+00:24:31,760 --> 00:24:36,799
+duplicação
+
+542
+00:24:33,080 --> 00:24:39,919
+eh e também reduz o tamanho do
+
+543
+00:24:36,799 --> 00:24:42,480
+código e nós terminamos a nossa primeira
+
+544
+00:24:39,919 --> 00:24:45,080
+aula sobre ma cheiros de código eu
+
+545
+00:24:42,480 --> 00:24:48,679
+espero que essa aula tenha sido
+
+546
+00:24:45,080 --> 00:24:51,440
+considerada razoável Ah então se vocês
+
+547
+00:24:48,679 --> 00:24:54,120
+gostaram desse vídeo eu peço que vocês
+
+548
+00:24:51,440 --> 00:24:55,679
+curtam esse vídeo se vocês ainda não
+
+549
+00:24:54,120 --> 00:24:58,679
+estão inscritos eu peço que vocês se
+
+550
+00:24:55,679 --> 00:25:00,520
+inscrevam e se vocês conhecerem
+
+551
+00:24:58,679 --> 00:25:03,679
+interessado nesse tipo de conteúdo
+
+552
+00:25:00,520 --> 00:25:06,559
+compartilhem esse conteúdo com essas
+
+553
+00:25:03,679 --> 00:25:10,240
+pessoas obrigado pela atenção nós nos
+
+554
+00:25:06,559 --> 00:25:10,240
+vemos na próxima aula
+

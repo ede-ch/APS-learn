@@ -1,0 +1,2408 @@
+1
+00:00:00,840 --> 00:00:04,799
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,720 --> 00:00:06,839
+de software com ênfase uml Eu sou
+
+3
+00:00:04,799 --> 00:00:08,599
+professor jis Gets e eu já atuo na área
+
+4
+00:00:06,839 --> 00:00:10,120
+de modelagem de software a vários anos
+
+5
+00:00:08,599 --> 00:00:11,559
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,120 --> 00:00:13,280
+o assunto e eu já ministrei diversas
+
+7
+00:00:11,559 --> 00:00:15,440
+palestras cursos técnicos com modelagem
+
+8
+00:00:13,280 --> 00:00:18,080
+de software utilizando a linguagem uml
+
+9
+00:00:15,440 --> 00:00:21,080
+na aula de hoje eu vou continuar sobre o
+
+10
+00:00:18,080 --> 00:00:23,599
+tema de verificação e validação dessa
+
+11
+00:00:21,080 --> 00:00:26,519
+vez abordando a técnica de leitura
+
+12
+00:00:23,599 --> 00:00:30,519
+baseada em lista de verificação Então
+
+13
+00:00:26,519 --> 00:00:30,519
+vamos iniciar a nossa aula
+
+14
+00:00:37,360 --> 00:00:44,399
+então nessa técnica como o nome já diz é
+
+15
+00:00:41,360 --> 00:00:47,520
+são utilizadas listas de verificações ou
+
+16
+00:00:44,399 --> 00:00:50,199
+checklists então os inspetores eles
+
+17
+00:00:47,520 --> 00:00:53,840
+recebem uma lista de perguntas que eles
+
+18
+00:00:50,199 --> 00:00:56,520
+precisam utilizar para inspecionar o
+
+19
+00:00:53,840 --> 00:00:59,199
+documento essas listas de perguntas
+
+20
+00:00:56,520 --> 00:01:02,160
+essas listas de verificação elas versam
+
+21
+00:00:59,199 --> 00:01:04,239
+sobre relativos ao artefato a ser
+
+22
+00:01:02,160 --> 00:01:07,280
+inspecionado
+
+23
+00:01:04,239 --> 00:01:10,600
+ã e as perguntas elas são elaboradas com
+
+24
+00:01:07,280 --> 00:01:13,000
+base de em defeitos e anomalias que
+
+25
+00:01:10,600 --> 00:01:16,880
+costumam ocorrer sobre o tipo de
+
+26
+00:01:13,000 --> 00:01:21,200
+artefato que irá ser inspecionado
+
+27
+00:01:16,880 --> 00:01:23,560
+ah Lembrando que técnicas de leitura são
+
+28
+00:01:21,200 --> 00:01:26,920
+diferentes de técnicas de verificação
+
+29
+00:01:23,560 --> 00:01:31,479
+técnicas de verificação podem utilizar
+
+30
+00:01:26,920 --> 00:01:31,479
+diversas técnicas de leitura ah
+
+31
+00:01:31,560 --> 00:01:37,600
+basicamente nós estamos nos concentrando
+
+32
+00:01:33,840 --> 00:01:40,840
+em inspeções Então inspeções pode
+
+33
+00:01:37,600 --> 00:01:41,960
+utilizar qualquer tipo de de de técnica
+
+34
+00:01:40,840 --> 00:01:45,119
+de leitura
+
+35
+00:01:41,960 --> 00:01:47,600
+existente Vamos hoje falar sobre a
+
+36
+00:01:45,119 --> 00:01:49,360
+técnica de leitura baseada em nío de
+
+37
+00:01:47,600 --> 00:01:53,360
+verificação
+
+38
+00:01:49,360 --> 00:01:56,880
+Ah então os inspetores eles então devem
+
+39
+00:01:53,360 --> 00:01:59,439
+responder as perguntas que são
+
+40
+00:01:56,880 --> 00:02:02,640
+fornecidas e as perguntas elas servem
+
+41
+00:01:59,439 --> 00:02:04,240
+como guia para que eles possam encontrar
+
+42
+00:02:02,640 --> 00:02:06,000
+determinados defeitos determinadas
+
+43
+00:02:04,240 --> 00:02:09,879
+anomalias determinadas
+
+44
+00:02:06,000 --> 00:02:12,800
+Fas então a lista de verificação ela
+
+45
+00:02:09,879 --> 00:02:15,040
+oferece alguma orientação para os
+
+46
+00:02:12,800 --> 00:02:17,400
+inspetores sobre como conferir o
+
+47
+00:02:15,040 --> 00:02:19,599
+artefato Lembrando que artefato é
+
+48
+00:02:17,400 --> 00:02:22,160
+qualquer produto
+
+49
+00:02:19,599 --> 00:02:24,840
+H relativo a um processo de
+
+50
+00:02:22,160 --> 00:02:27,519
+desenvolvimento de software qual tudo
+
+51
+00:02:24,840 --> 00:02:28,680
+que fori produzido por um processo eh de
+
+52
+00:02:27,519 --> 00:02:30,360
+desenvolvimento de software é
+
+53
+00:02:28,680 --> 00:02:31,879
+considerado um artefato então um
+
+54
+00:02:30,360 --> 00:02:34,760
+artefato pode ser especificação de
+
+55
+00:02:31,879 --> 00:02:37,120
+requisitos pode ser modelo arquitetural
+
+56
+00:02:34,760 --> 00:02:40,159
+pode ser modelo de projeto detalhado
+
+57
+00:02:37,120 --> 00:02:41,640
+pode ser caso de testes pode ser código
+
+58
+00:02:40,159 --> 00:02:44,200
+etc
+
+59
+00:02:41,640 --> 00:02:46,840
+Ah então a list de verificação ela
+
+60
+00:02:44,200 --> 00:02:49,680
+oferece uma certa orientação para os
+
+61
+00:02:46,840 --> 00:02:52,599
+inspetores de forma que eles inspecionam
+
+62
+00:02:49,680 --> 00:02:54,599
+o artefato mas não determina como eles
+
+63
+00:02:52,599 --> 00:02:56,840
+devem descobrir os defeitos então por
+
+64
+00:02:54,599 --> 00:02:59,120
+isso ela em geral é classificada como
+
+65
+00:02:56,840 --> 00:03:01,680
+não sistemática Lembrando que na aula
+
+66
+00:02:59,120 --> 00:03:04,360
+anterior nó nós eh estudamos
+
+67
+00:03:01,680 --> 00:03:08,040
+a os tipos de
+
+68
+00:03:04,360 --> 00:03:09,840
+orientação de leitura que existem que
+
+69
+00:03:08,040 --> 00:03:12,000
+são intuitivo não sistemático
+
+70
+00:03:09,840 --> 00:03:14,239
+sistemático E altamente sistemático
+
+71
+00:03:12,000 --> 00:03:19,159
+então não sistemático a orientação não
+
+72
+00:03:14,239 --> 00:03:21,640
+sistemática é uma orientação mínima mas
+
+73
+00:03:19,159 --> 00:03:25,120
+ainda assim alguma orientação sobre como
+
+74
+00:03:21,640 --> 00:03:27,360
+inspecionar determinado artefato ah essa
+
+75
+00:03:25,120 --> 00:03:31,439
+técnica também costuma ser classificada
+
+76
+00:03:27,360 --> 00:03:34,480
+como geral uma vez que todo documento é
+
+77
+00:03:31,439 --> 00:03:37,560
+inspecionado e Idêntica porque em geral
+
+78
+00:03:34,480 --> 00:03:40,239
+toda todos os inspetores ã leem o
+
+79
+00:03:37,560 --> 00:03:44,239
+documento da mesma
+
+80
+00:03:40,239 --> 00:03:47,280
+maneira então aqui E esse tipo de
+
+81
+00:03:44,239 --> 00:03:49,840
+técnica ela precisa de uma categorização
+
+82
+00:03:47,280 --> 00:03:52,120
+de erros que podem ser encontrados no
+
+83
+00:03:49,840 --> 00:03:54,959
+artefato que vai ser inspecionado então
+
+84
+00:03:52,120 --> 00:03:57,280
+Aqui nós temos um conjunto de categorias
+
+85
+00:03:54,959 --> 00:04:00,439
+de erros relativos a um documento de
+
+86
+00:03:57,280 --> 00:04:03,680
+especificação de requisitos
+
+87
+00:04:00,439 --> 00:04:05,280
+eh embora a técnica de verificação pode
+
+88
+00:04:03,680 --> 00:04:07,200
+ser possa ser aplicada a qualquer
+
+89
+00:04:05,280 --> 00:04:08,799
+artefato é bastante comum que ela seja
+
+90
+00:04:07,200 --> 00:04:10,599
+aplicada em documentos de especificação
+
+91
+00:04:08,799 --> 00:04:12,840
+de requisitos Lembrando que o documento
+
+92
+00:04:10,599 --> 00:04:15,560
+de especificação de requisitos ele
+
+93
+00:04:12,840 --> 00:04:17,959
+descreve os requisitos as
+
+94
+00:04:15,560 --> 00:04:20,600
+funcionalidades bem como os requisitos
+
+95
+00:04:17,959 --> 00:04:23,160
+não funcionais que o software deve
+
+96
+00:04:20,600 --> 00:04:25,000
+atender bom então Aqui nós temos essa
+
+97
+00:04:23,160 --> 00:04:26,960
+categoria de erros então nós temos erros
+
+98
+00:04:25,000 --> 00:04:30,880
+de omissão que são
+
+99
+00:04:26,960 --> 00:04:33,680
+eh informações omitidas como requisitos
+
+100
+00:04:30,880 --> 00:04:37,360
+ou regras de negócio que não foram
+
+101
+00:04:33,680 --> 00:04:40,479
+informados erros de ambiguidade que é um
+
+102
+00:04:37,360 --> 00:04:43,320
+erro muito grave para a engenharia de
+
+103
+00:04:40,479 --> 00:04:45,680
+requisitos que significa que um
+
+104
+00:04:43,320 --> 00:04:47,600
+requisito ou informação pode ser
+
+105
+00:04:45,680 --> 00:04:51,360
+passível de mais de uma interpretação
+
+106
+00:04:47,600 --> 00:04:54,840
+erros de inconsistência quando
+
+107
+00:04:51,360 --> 00:04:57,360
+existem requisitos ou informações que
+
+108
+00:04:54,840 --> 00:05:01,120
+estão em conflito ou se contradizem
+
+109
+00:04:57,360 --> 00:05:04,160
+erros de incompletude quando estão
+
+110
+00:05:01,120 --> 00:05:06,919
+faltando partes documentos Ou eles ou
+
+111
+00:05:04,160 --> 00:05:09,479
+essas partes estão incompletas ou são ou
+
+112
+00:05:06,919 --> 00:05:12,199
+são detalhadas de forma insuficiente
+
+113
+00:05:09,479 --> 00:05:14,800
+ah por exemplo podem não haver cenários
+
+114
+00:05:12,199 --> 00:05:16,840
+alternativos ou cenários de sessão ou
+
+115
+00:05:14,800 --> 00:05:18,600
+existem falta de detalh sobre requisitos
+
+116
+00:05:16,840 --> 00:05:19,720
+não funcionais Lembrando que requisitos
+
+117
+00:05:18,600 --> 00:05:21,400
+não funcionais representam
+
+118
+00:05:19,720 --> 00:05:23,400
+características que devem a ser
+
+119
+00:05:21,400 --> 00:05:25,080
+atendidas como pelo software como um
+
+120
+00:05:23,400 --> 00:05:27,319
+todo em geral também são chamados
+
+121
+00:05:25,080 --> 00:05:29,120
+requisitos eh de qualidade então
+
+122
+00:05:27,319 --> 00:05:33,120
+exemplos de requisitos não funcionais
+
+123
+00:05:29,120 --> 00:05:35,199
+são por exemplo desempenho e
+
+124
+00:05:33,120 --> 00:05:37,880
+confiabilidade outro tipo de erros são
+
+125
+00:05:35,199 --> 00:05:40,479
+os erros de precisão ah os requisitos
+
+126
+00:05:37,880 --> 00:05:42,440
+estão mal definidos com pouca precisão
+
+127
+00:05:40,479 --> 00:05:46,360
+sobre o que precisa ser implementado
+
+128
+00:05:42,440 --> 00:05:48,280
+ah como não como por exemplo eh números
+
+129
+00:05:46,360 --> 00:05:51,520
+exatos não foram especificados em termos
+
+130
+00:05:48,280 --> 00:05:53,919
+de tempo de resposta ou capacidade erros
+
+131
+00:05:51,520 --> 00:05:55,960
+de redundância quando informações ou
+
+132
+00:05:53,919 --> 00:05:58,800
+requisitos estão repetidos de forma
+
+133
+00:05:55,960 --> 00:06:00,880
+desnecessária ao longo do documento
+
+134
+00:05:58,800 --> 00:06:02,919
+outros tipos de erro erros de
+
+135
+00:06:00,880 --> 00:06:05,919
+rastreabilidade quando eu não consigo
+
+136
+00:06:02,919 --> 00:06:08,240
+saber a origem de um requisito em termos
+
+137
+00:06:05,919 --> 00:06:10,039
+de quem pediu quando pediu e por pediu
+
+138
+00:06:08,240 --> 00:06:12,960
+erros de
+
+139
+00:06:10,039 --> 00:06:16,199
+viabilidade que
+
+140
+00:06:12,960 --> 00:06:18,520
+eh identificam requisitos que são
+
+141
+00:06:16,199 --> 00:06:21,280
+inviáveis em termos técnicos ou
+
+142
+00:06:18,520 --> 00:06:25,319
+econômicos como por exemplo requisitos
+
+143
+00:06:21,280 --> 00:06:28,400
+que exigem hardware ou software que não
+
+144
+00:06:25,319 --> 00:06:30,319
+está disponível ou é muito caro ou
+
+145
+00:06:28,400 --> 00:06:35,120
+funcionalidades que não são compatíveis
+
+146
+00:06:30,319 --> 00:06:37,560
+com o cronograma e o orçamento
+
+147
+00:06:35,120 --> 00:06:40,319
+projeto outro erro são os erros de
+
+148
+00:06:37,560 --> 00:06:42,880
+consistência terminológica em que termos
+
+149
+00:06:40,319 --> 00:06:45,960
+técnicos são usados com significados
+
+150
+00:06:42,880 --> 00:06:49,120
+diferentes ao longo do documento ou são
+
+151
+00:06:45,960 --> 00:06:51,199
+usados sinônimos ou variações para se
+
+152
+00:06:49,120 --> 00:06:53,280
+referir ao mesmo ao mesmo conceito isso
+
+153
+00:06:51,199 --> 00:06:55,639
+é gravíssimo para um documento
+
+154
+00:06:53,280 --> 00:06:58,800
+especificação de requisitos pode causar
+
+155
+00:06:55,639 --> 00:07:00,840
+graves erros de compreensão erros de
+
+156
+00:06:58,800 --> 00:07:02,599
+testabilidade
+
+157
+00:07:00,840 --> 00:07:04,800
+que ocorrem quando um requisito ele não
+
+158
+00:07:02,599 --> 00:07:07,160
+pode ser verificado para garantir que
+
+159
+00:07:04,800 --> 00:07:08,680
+ele foi implementado de forma correta de
+
+160
+00:07:07,160 --> 00:07:11,360
+acordo com que foi
+
+161
+00:07:08,680 --> 00:07:13,919
+especificado Então os requisitos podem
+
+162
+00:07:11,360 --> 00:07:16,919
+não ter critérios de citação Claros os
+
+163
+00:07:13,919 --> 00:07:19,960
+requisitos não funcionais não não
+
+164
+00:07:16,919 --> 00:07:22,879
+possuem informações que permitam medir o
+
+165
+00:07:19,960 --> 00:07:26,560
+seu sucesso
+
+166
+00:07:22,879 --> 00:07:28,400
+ah erros de incorret quando existem
+
+167
+00:07:26,560 --> 00:07:30,199
+informações incorretas ou que não foram
+
+168
+00:07:28,400 --> 00:07:31,639
+validadas pelos pelas partes
+
+169
+00:07:30,199 --> 00:07:36,199
+interessadas
+
+170
+00:07:31,639 --> 00:07:38,960
+eh erros de compatibilidade quando não é
+
+171
+00:07:36,199 --> 00:07:41,800
+definido de que maneira o sistema deverá
+
+172
+00:07:38,960 --> 00:07:45,080
+ser compatível com outras tecnologias
+
+173
+00:07:41,800 --> 00:07:48,199
+plataformas ou softwares como nos casos
+
+174
+00:07:45,080 --> 00:07:50,479
+em que o software precisa trabalhar
+
+175
+00:07:48,199 --> 00:07:52,159
+integrado com outros sistemas ou que o
+
+176
+00:07:50,479 --> 00:07:54,599
+software precisa interagir com outros
+
+177
+00:07:52,159 --> 00:07:58,520
+softwares ou outros
+
+178
+00:07:54,599 --> 00:08:00,080
+hardwares erros de proteção quando não
+
+179
+00:07:58,520 --> 00:08:02,720
+são abordados
+
+180
+00:08:00,080 --> 00:08:05,280
+ou são abordados de forma inadequada
+
+181
+00:08:02,720 --> 00:08:06,800
+aspectos de proteção como de que maneira
+
+182
+00:08:05,280 --> 00:08:11,159
+os usuários irão se autenticar no
+
+183
+00:08:06,800 --> 00:08:14,120
+sistema o como os ativos do software vão
+
+184
+00:08:11,159 --> 00:08:17,840
+ser protegidos por exemplo dados como
+
+185
+00:08:14,120 --> 00:08:20,400
+eles vão estar protegidos erros de
+
+186
+00:08:17,840 --> 00:08:26,280
+usabilidade quando não há deamento
+
+187
+00:08:20,400 --> 00:08:26,280
+profundo ou correto de como o software
+
+188
+00:08:26,440 --> 00:08:31,640
+deverá ser usado aliás Qual será o de
+
+189
+00:08:29,800 --> 00:08:33,680
+usabilidade do
+
+190
+00:08:31,640 --> 00:08:35,519
+software ou ainda quando esses
+
+191
+00:08:33,680 --> 00:08:37,000
+requisitos de usabilidade eles são vagos
+
+192
+00:08:35,519 --> 00:08:40,839
+ou
+
+193
+00:08:37,000 --> 00:08:44,519
+inexistentes erros de desempenho que não
+
+194
+00:08:40,839 --> 00:08:47,240
+descrevem o o nível de desempenho
+
+195
+00:08:44,519 --> 00:08:51,080
+esperado por ceros requisitos como tempo
+
+196
+00:08:47,240 --> 00:08:54,320
+de resposta ou o desempenho esperado não
+
+197
+00:08:51,080 --> 00:08:58,200
+é realista erros de confiabilidade
+
+198
+00:08:54,320 --> 00:09:01,720
+quando não são não está explícito o quão
+
+199
+00:08:58,200 --> 00:09:04,440
+confiável o software deve ser ou está
+
+200
+00:09:01,720 --> 00:09:07,600
+descrito de forma muito vaga erros de
+
+201
+00:09:04,440 --> 00:09:10,560
+manutenibilidade e evolução quando não
+
+202
+00:09:07,600 --> 00:09:13,640
+se determina ã requisitos que
+
+203
+00:09:10,560 --> 00:09:17,240
+estabeleçam o nível de manutenibilidade
+
+204
+00:09:13,640 --> 00:09:20,000
+ou de evolução e ou de evolução esperado
+
+205
+00:09:17,240 --> 00:09:23,880
+pelo software ou Isso está muito vago
+
+206
+00:09:20,000 --> 00:09:24,720
+erros de legibilidade quando é difícil
+
+207
+00:09:23,880 --> 00:09:26,959
+ler o
+
+208
+00:09:24,720 --> 00:09:31,200
+documento quando o documento está mal
+
+209
+00:09:26,959 --> 00:09:34,079
+organizado ã como a de formatação como
+
+210
+00:09:31,200 --> 00:09:35,000
+as sessões não estão numeradas esse tipo
+
+211
+00:09:34,079 --> 00:09:39,279
+de
+
+212
+00:09:35,000 --> 00:09:40,240
+coisa opa e Aqui nós temos a lista de
+
+213
+00:09:39,279 --> 00:09:42,440
+verificação
+
+214
+00:09:40,240 --> 00:09:44,160
+ah a respeito do documento de
+
+215
+00:09:42,440 --> 00:09:46,640
+especificação de requisitos da mesma
+
+216
+00:09:44,160 --> 00:09:48,839
+forma que a que aquela categorização de
+
+217
+00:09:46,640 --> 00:09:50,839
+erros essa lista de verificação também
+
+218
+00:09:48,839 --> 00:09:52,880
+não é exaustiva quer dizer que podem
+
+219
+00:09:50,839 --> 00:09:55,120
+haver outros tipos de erros e podem
+
+220
+00:09:52,880 --> 00:09:55,800
+haver outras perguntas para essa lista
+
+221
+00:09:55,120 --> 00:09:59,560
+de
+
+222
+00:09:55,800 --> 00:10:02,279
+verificação então ah
+
+223
+00:09:59,560 --> 00:10:04,680
+Eu dividi essa verificação em diversas
+
+224
+00:10:02,279 --> 00:10:07,519
+categorias a primeira cobre a
+
+225
+00:10:04,680 --> 00:10:10,320
+justificativa e Esopo do software ou
+
+226
+00:10:07,519 --> 00:10:12,720
+seja por deve se desenvolver o software
+
+227
+00:10:10,320 --> 00:10:16,000
+e qual é o seu
+
+228
+00:10:12,720 --> 00:10:19,720
+objetivo realista de desenvolvimento
+
+229
+00:10:16,000 --> 00:10:22,279
+eh se essas respostas não forem
+
+230
+00:10:19,720 --> 00:10:22,279
+respondidas
+
+231
+00:10:22,480 --> 00:10:29,600
+eh de maneira positiva Então os
+
+232
+00:10:26,040 --> 00:10:30,800
+possíveis erros encontrados são omissão
+
+233
+00:10:29,600 --> 00:10:33,800
+ou
+
+234
+00:10:30,800 --> 00:10:36,959
+ambiguidade Então a primeira pergunta
+
+235
+00:10:33,800 --> 00:10:38,760
+ela pergunta se existe uma justificativa
+
+236
+00:10:36,959 --> 00:10:42,320
+Clara para o desenvolvimento do software
+
+237
+00:10:38,760 --> 00:10:44,639
+ah O inspetor ele deve marcar sim
+
+238
+00:10:42,320 --> 00:10:48,720
+parcialmente ou não
+
+239
+00:10:44,639 --> 00:10:50,079
+e em caso parcial ou se as respostas
+
+240
+00:10:48,720 --> 00:10:52,760
+foram parcialmente ou não ele deve
+
+241
+00:10:50,079 --> 00:10:55,120
+preencher as observações com os erros
+
+242
+00:10:52,760 --> 00:10:57,880
+que foram encontrados e o tipo de erro
+
+243
+00:10:55,120 --> 00:11:01,920
+se é omissão ou ambiguidade ou ambos
+
+244
+00:10:57,880 --> 00:11:04,760
+ã a que obviamente eh o campo de
+
+245
+00:11:01,920 --> 00:11:07,399
+observações deveria ser maior certo mas
+
+246
+00:11:04,760 --> 00:11:11,680
+por uma questão de espaço eh não foi
+
+247
+00:11:07,399 --> 00:11:14,240
+possível eh colocar o tamanho correto
+
+248
+00:11:11,680 --> 00:11:15,440
+eh a segunda pergunta os benefícios
+
+249
+00:11:14,240 --> 00:11:16,760
+esperados com a implementação dos
+
+250
+00:11:15,440 --> 00:11:19,040
+sistemas estão
+
+251
+00:11:16,760 --> 00:11:21,440
+descritos isso é importante para
+
+252
+00:11:19,040 --> 00:11:23,720
+justificar o desenvolvimento do software
+
+253
+00:11:21,440 --> 00:11:25,399
+o objetivo e o escopo do software estão
+
+254
+00:11:23,720 --> 00:11:28,519
+claramente
+
+255
+00:11:25,399 --> 00:11:30,720
+definidos pode haver ambiguidade nisso o
+
+256
+00:11:28,519 --> 00:11:32,320
+escopo de determina o objetivo e o
+
+257
+00:11:30,720 --> 00:11:34,480
+escopo são semelhantes mas o escopo
+
+258
+00:11:32,320 --> 00:11:36,440
+determina o objetivo real o objetivo do
+
+259
+00:11:34,480 --> 00:11:39,079
+que é realmente factível além de
+
+260
+00:11:36,440 --> 00:11:41,079
+estabelecer as fronteira do sistema os
+
+261
+00:11:39,079 --> 00:11:43,040
+limites do software estão claramente
+
+262
+00:11:41,079 --> 00:11:44,800
+estabelecidos os limites são mesmos que
+
+263
+00:11:43,040 --> 00:11:47,200
+as fronteiras está relacionado ao escopo
+
+264
+00:11:44,800 --> 00:11:49,720
+as soluções principais do sistema são
+
+265
+00:11:47,200 --> 00:11:52,360
+são listadas de forma geral se qualquer
+
+266
+00:11:49,720 --> 00:11:54,880
+uma dessas respostas for respondida como
+
+267
+00:11:52,360 --> 00:11:57,639
+parcialmente ou não então é necessário
+
+268
+00:11:54,880 --> 00:11:59,720
+identificar o que está errado e
+
+269
+00:11:57,639 --> 00:12:02,480
+classificar o erro com missão ou
+
+270
+00:11:59,720 --> 00:12:05,200
+ambiguidade ou ambos
+
+271
+00:12:02,480 --> 00:12:08,040
+ah eventualmente
+
+272
+00:12:05,200 --> 00:12:10,320
+as respostas podem ser diferentes por
+
+273
+00:12:08,040 --> 00:12:14,360
+exemplo pode o parcialmente às vezes
+
+274
+00:12:10,320 --> 00:12:17,720
+pode não não ser adequado a resposta
+
+275
+00:12:14,360 --> 00:12:18,839
+parcialmente pode não ser adequada mas
+
+276
+00:12:17,720 --> 00:12:23,320
+vamos ver
+
+277
+00:12:18,839 --> 00:12:25,079
+outras outros níveis de verificação com
+
+278
+00:12:23,320 --> 00:12:28,160
+relação à clareza E compreensibilidade
+
+279
+00:12:25,079 --> 00:12:30,560
+se o documento está claro e fácil de
+
+280
+00:12:28,160 --> 00:12:32,079
+entender Então os requisitos estão
+
+281
+00:12:30,560 --> 00:12:33,600
+claramente definidos e são
+
+282
+00:12:32,079 --> 00:12:35,000
+compreensíveis por todas as partes
+
+283
+00:12:33,600 --> 00:12:36,760
+interessadas Lembrando que parte
+
+284
+00:12:35,000 --> 00:12:40,040
+interessada é qualquer pessoa que tem
+
+285
+00:12:36,760 --> 00:12:42,000
+interesse no desenvolvimento software ou
+
+286
+00:12:40,040 --> 00:12:43,800
+que afetará o desenvolvimento ou que
+
+287
+00:12:42,000 --> 00:12:47,639
+será afetado por ele
+
+288
+00:12:43,800 --> 00:12:49,680
+ã aqui eu coloquei erros um tipo de erro
+
+289
+00:12:47,639 --> 00:12:53,880
+particular para cada pergunta
+
+290
+00:12:49,680 --> 00:12:55,480
+porque essa categoria pode ter erros
+
+291
+00:12:53,880 --> 00:12:57,320
+diferentes erros distintos dependendo da
+
+292
+00:12:55,480 --> 00:12:58,560
+pergunta então aqui com relação à
+
+293
+00:12:57,320 --> 00:13:00,279
+primeira pergunta o erro seria de
+
+294
+00:12:58,560 --> 00:13:02,839
+ambiguidade
+
+295
+00:13:00,279 --> 00:13:04,720
+em seguida deve se responder existe um
+
+296
+00:13:02,839 --> 00:13:06,880
+glossário definindo siglas e termos
+
+297
+00:13:04,720 --> 00:13:09,320
+técnicos utilizados no documento isso é
+
+298
+00:13:06,880 --> 00:13:11,800
+muito importante para evitar ambiguidade
+
+299
+00:13:09,320 --> 00:13:14,199
+se não existir o erro é
+
+300
+00:13:11,800 --> 00:13:17,160
+omissão os requisitos são passíveis de
+
+301
+00:13:14,199 --> 00:13:18,680
+uma única interpretação isso é básico
+
+302
+00:13:17,160 --> 00:13:20,240
+não deve haver um documento de
+
+303
+00:13:18,680 --> 00:13:23,519
+especificação passivo deais de uma
+
+304
+00:13:20,240 --> 00:13:25,160
+interpretação aqui o erro de ambiguidade
+
+305
+00:13:23,519 --> 00:13:27,600
+os requisitos utilizam uma linguagem
+
+306
+00:13:25,160 --> 00:13:29,639
+uniforme consistente em todo documento o
+
+307
+00:13:27,600 --> 00:13:32,880
+erro é consistência termin lógica se a
+
+308
+00:13:29,639 --> 00:13:32,880
+resposta for não
+
+309
+00:13:33,639 --> 00:13:38,600
+ah uma nova categoria é com relação a
+
+310
+00:13:36,560 --> 00:13:42,320
+completude ou seja se o documento está
+
+311
+00:13:38,600 --> 00:13:45,079
+completo e o possível erro é o erro de
+
+312
+00:13:42,320 --> 00:13:47,199
+incompletude Então se pergunta se todos
+
+313
+00:13:45,079 --> 00:13:49,079
+requisitos funcionais estão listados se
+
+314
+00:13:47,199 --> 00:13:51,320
+todos os requisitos não funcionais estão
+
+315
+00:13:49,079 --> 00:13:53,639
+cobertos se há omissões em relação às
+
+316
+00:13:51,320 --> 00:13:55,560
+necessidades do sistema se os cenários
+
+317
+00:13:53,639 --> 00:13:57,360
+alternativos de sessões relacionados a
+
+318
+00:13:55,560 --> 00:14:00,079
+cada requisito funcional foram estão
+
+319
+00:13:57,360 --> 00:14:02,880
+devidamente descritos
+
+320
+00:14:00,079 --> 00:14:04,839
+ainda continuando nesse tópico as áreas
+
+321
+00:14:02,880 --> 00:14:06,399
+de negócio consistências e validações
+
+322
+00:14:04,839 --> 00:14:09,199
+necessárias a cada requisito funcional
+
+323
+00:14:06,399 --> 00:14:10,880
+estão devidamente descritas o documento
+
+324
+00:14:09,199 --> 00:14:12,560
+contém todas as informações necessárias
+
+325
+00:14:10,880 --> 00:14:15,519
+para que o desenvolvimento e teste possa
+
+326
+00:14:12,560 --> 00:14:17,480
+ser realizados adequadamente o impacto
+
+327
+00:14:15,519 --> 00:14:20,720
+de constrangimentos legais ou
+
+328
+00:14:17,480 --> 00:14:20,720
+regulamentares foi
+
+329
+00:14:20,959 --> 00:14:25,880
+considerado outra categoria consistência
+
+330
+00:14:23,839 --> 00:14:28,880
+para verificar se não há conflitos ou
+
+331
+00:14:25,880 --> 00:14:31,839
+contradições o erro se for encontrado é
+
+332
+00:14:28,880 --> 00:14:33,839
+de inconsistência Então se pergunta os
+
+333
+00:14:31,839 --> 00:14:36,639
+requisitos estão consistentes entre si
+
+334
+00:14:33,839 --> 00:14:38,199
+sem contradições ou conflitos a
+
+335
+00:14:36,639 --> 00:14:40,240
+terminologia é usada de forma
+
+336
+00:14:38,199 --> 00:14:42,759
+consistente em todo documento isso é
+
+337
+00:14:40,240 --> 00:14:44,560
+muito importante os diagramas e
+
+338
+00:14:42,759 --> 00:14:46,560
+descrições textuais não entram em
+
+339
+00:14:44,560 --> 00:14:49,279
+conflito e são
+
+340
+00:14:46,560 --> 00:14:52,399
+coerentes com relação à categoria de
+
+341
+00:14:49,279 --> 00:14:56,240
+viabilidade e implement se realmente é
+
+342
+00:14:52,399 --> 00:14:57,839
+viável eh desenvolver o software o erro
+
+343
+00:14:56,240 --> 00:15:00,399
+o erro se for encontrado é o de
+
+344
+00:14:57,839 --> 00:15:02,959
+viabilidade Então se pergunta os
+
+345
+00:15:00,399 --> 00:15:04,800
+requisitos são factíveis considerando os
+
+346
+00:15:02,959 --> 00:15:07,360
+os recursos e tecnologias
+
+347
+00:15:04,800 --> 00:15:09,480
+disponíveis os requisitos são realistas
+
+348
+00:15:07,360 --> 00:15:11,519
+considerando as restrições de projeto
+
+349
+00:15:09,480 --> 00:15:14,519
+tais como cronograma orçamento e
+
+350
+00:15:11,519 --> 00:15:15,880
+expertiz da equipe existem riscos
+
+351
+00:15:14,519 --> 00:15:17,120
+identificados relacionados à
+
+352
+00:15:15,880 --> 00:15:19,120
+implementação dos
+
+353
+00:15:17,120 --> 00:15:21,160
+requisitos é importante sempre
+
+354
+00:15:19,120 --> 00:15:22,600
+identificar esse tipo de erro aliás de
+
+355
+00:15:21,160 --> 00:15:25,600
+de
+
+356
+00:15:22,600 --> 00:15:28,959
+risco com relação à categoria de
+
+357
+00:15:25,600 --> 00:15:30,519
+testabilidade se for encontrado erro ele
+
+358
+00:15:28,959 --> 00:15:33,519
+classificado como erro de testabilidade
+
+359
+00:15:30,519 --> 00:15:37,120
+obviamente Então se pergunta todos os
+
+360
+00:15:33,519 --> 00:15:38,480
+requisitos são testáveis ou seja eles
+
+361
+00:15:37,120 --> 00:15:41,040
+podem ser verificados por meio de
+
+362
+00:15:38,480 --> 00:15:44,120
+revisões inspeções ou testes basicamente
+
+363
+00:15:41,040 --> 00:15:47,360
+se determina se o requisito foi
+
+364
+00:15:44,120 --> 00:15:49,560
+atingido foi coberto ou foi foi
+
+365
+00:15:47,360 --> 00:15:51,639
+satisfeito de acordo com que foi
+
+366
+00:15:49,560 --> 00:15:53,519
+especificado outra pergunta existem
+
+367
+00:15:51,639 --> 00:15:56,480
+critérios de aceitação claros para cada
+
+368
+00:15:53,519 --> 00:15:59,040
+requisito isso é importante pros testes
+
+369
+00:15:56,480 --> 00:16:00,680
+de aceitação com cliente
+
+370
+00:15:59,040 --> 00:16:02,880
+outra pergunta os requisitos não deixam
+
+371
+00:16:00,680 --> 00:16:04,360
+margem para subjetividade Ao serem
+
+372
+00:16:02,880 --> 00:16:06,759
+verificados
+
+373
+00:16:04,360 --> 00:16:08,560
+ainda in testabilidade as
+
+374
+00:16:06,759 --> 00:16:11,399
+características relativas à descrição
+
+375
+00:16:08,560 --> 00:16:14,240
+dos itens de dados como tipo taxa de
+
+376
+00:16:11,399 --> 00:16:17,040
+variação unidade exatidão resolução
+
+377
+00:16:14,240 --> 00:16:19,120
+limites média e valores críticos são
+
+378
+00:16:17,040 --> 00:16:21,600
+definidos sempre que
+
+379
+00:16:19,120 --> 00:16:23,800
+necessário as características relativas
+
+380
+00:16:21,600 --> 00:16:26,360
+à descrição das entradas e saídas de
+
+381
+00:16:23,800 --> 00:16:28,360
+cada funcionalidade tais como precisão
+
+382
+00:16:26,360 --> 00:16:30,920
+média frequência e volume foram
+
+383
+00:16:28,360 --> 00:16:30,920
+definidas
+
+384
+00:16:31,360 --> 00:16:35,319
+com relação à categoria de
+
+385
+00:16:32,680 --> 00:16:37,600
+rastreabilidade rastreabilidade no caso
+
+386
+00:16:35,319 --> 00:16:39,279
+determinando a origem do requisito o
+
+387
+00:16:37,600 --> 00:16:41,759
+erro se for encontrado é o de
+
+388
+00:16:39,279 --> 00:16:43,639
+rastreabilidade Então se pergunta a
+
+389
+00:16:41,759 --> 00:16:45,800
+origem de cada requisito está bem
+
+390
+00:16:43,639 --> 00:16:48,519
+documentada em termos de quem o
+
+391
+00:16:45,800 --> 00:16:50,920
+solicitou quando o solicitou e por o
+
+392
+00:16:48,519 --> 00:16:53,360
+solicitou os requisitos possuem
+
+393
+00:16:50,920 --> 00:16:55,399
+referências Claras a fontes como
+
+394
+00:16:53,360 --> 00:16:57,360
+necessidad das partes interessadas ou
+
+395
+00:16:55,399 --> 00:17:00,199
+documentos que os
+
+396
+00:16:57,360 --> 00:17:02,160
+originaram a há uma conexão Clara entre
+
+397
+00:17:00,199 --> 00:17:04,319
+os requisitos de negócio e de usuário e
+
+398
+00:17:02,160 --> 00:17:06,120
+os requisitos de sistema Lembrando que
+
+399
+00:17:04,319 --> 00:17:08,760
+os requisitos de negócio e de usuário
+
+400
+00:17:06,120 --> 00:17:11,120
+são menos detalhados e os requisitos de
+
+401
+00:17:08,760 --> 00:17:12,559
+sistema são os mais detalhados eles só
+
+402
+00:17:11,120 --> 00:17:14,880
+são produzidos durante a análise de
+
+403
+00:17:12,559 --> 00:17:17,959
+requisitos e eles já definem um passo a
+
+404
+00:17:14,880 --> 00:17:20,199
+passo de como ã aqueles requisitos se
+
+405
+00:17:17,959 --> 00:17:22,079
+comportarão enquanto que requisitos de
+
+406
+00:17:20,199 --> 00:17:24,240
+negócio são mais gerais e os requisitos
+
+407
+00:17:22,079 --> 00:17:28,079
+de usuário são requisitos intermediários
+
+408
+00:17:24,240 --> 00:17:28,079
+mas ainda com pouco detalhe
+
+409
+00:17:28,960 --> 00:17:33,400
+relação à categoria de prioridade se for
+
+410
+00:17:31,200 --> 00:17:36,880
+encontrado erro ele poderá ser de
+
+411
+00:17:33,400 --> 00:17:38,280
+inconsistência ou omissão ou os dois
+
+412
+00:17:36,880 --> 00:17:40,520
+então se pergunta os requisitos foram
+
+413
+00:17:38,280 --> 00:17:43,679
+priorizados isso é muito importante para
+
+414
+00:17:40,520 --> 00:17:45,480
+identificar o mínimo produto viável o
+
+415
+00:17:43,679 --> 00:17:49,240
+mínimo que é necessário desenvolver para
+
+416
+00:17:45,480 --> 00:17:49,240
+que o cliente se sinta minimamente
+
+417
+00:17:49,360 --> 00:17:54,039
+satisfeito cada requisito tem uma
+
+418
+00:17:51,559 --> 00:17:57,200
+prioridade claramente definida ou seja
+
+419
+00:17:54,039 --> 00:17:59,559
+ele é essencial desejável opcional está
+
+420
+00:17:57,200 --> 00:18:01,760
+fora do escopo do projeto
+
+421
+00:17:59,559 --> 00:18:03,559
+foi definido o MVP o mínimo produto
+
+422
+00:18:01,760 --> 00:18:04,520
+viável contendo os requisitos cruciais
+
+423
+00:18:03,559 --> 00:18:07,120
+do
+
+424
+00:18:04,520 --> 00:18:08,760
+sistema as prioridades refletem
+
+425
+00:18:07,120 --> 00:18:11,520
+realmente as necessidades das partes
+
+426
+00:18:08,760 --> 00:18:15,760
+interessadas e o escopo do projeto aqui
+
+427
+00:18:11,520 --> 00:18:19,400
+no no no caso se realmente foi validado
+
+428
+00:18:15,760 --> 00:18:19,400
+esse esse software
+
+429
+00:18:19,480 --> 00:18:24,640
+ã com relação à categoria de correção ou
+
+430
+00:18:23,000 --> 00:18:26,880
+seja se o se a especificação está
+
+431
+00:18:24,640 --> 00:18:29,520
+correta se houver um erro ele será
+
+432
+00:18:26,880 --> 00:18:31,080
+classificado como incorret se pergunta
+
+433
+00:18:29,520 --> 00:18:33,640
+todos os requisitos são realmente
+
+434
+00:18:31,080 --> 00:18:34,840
+necessários para o sistema os requisitos
+
+435
+00:18:33,640 --> 00:18:36,360
+foram validados pelas partes
+
+436
+00:18:34,840 --> 00:18:39,120
+interessadas para garantir que eles
+
+437
+00:18:36,360 --> 00:18:41,960
+reflitam as necessidades reais e estão
+
+438
+00:18:39,120 --> 00:18:44,640
+corretos então de novo aqui
+
+439
+00:18:41,960 --> 00:18:48,400
+validação dos
+
+440
+00:18:44,640 --> 00:18:51,760
+requisitos garantir que o software
+
+441
+00:18:48,400 --> 00:18:53,000
+realmente atenderá as necessidades dos
+
+442
+00:18:51,760 --> 00:18:55,720
+das partes
+
+443
+00:18:53,000 --> 00:18:57,640
+interessadas ainda se pergunta Existe
+
+444
+00:18:55,720 --> 00:18:59,640
+algum requisito que precisa ser
+
+445
+00:18:57,640 --> 00:19:02,600
+reformulado ou
+
+446
+00:18:59,640 --> 00:19:05,159
+ido aqui é diferente se a resposta for
+
+447
+00:19:02,600 --> 00:19:06,039
+sim então vai se classificar como erro
+
+448
+00:19:05,159 --> 00:19:08,320
+de
+
+449
+00:19:06,039 --> 00:19:11,080
+incorret
+
+450
+00:19:08,320 --> 00:19:13,520
+ah com relação aos requisitos de
+
+451
+00:19:11,080 --> 00:19:15,760
+interface se houver erro o erro é
+
+452
+00:19:13,520 --> 00:19:18,760
+desabilidade com exceção da última
+
+453
+00:19:15,760 --> 00:19:20,520
+pergunta primeira pergunta então Eh se
+
+454
+00:19:18,760 --> 00:19:22,200
+pergunta se há protótipos escrevendo
+
+455
+00:19:20,520 --> 00:19:25,159
+Como será a interface Human computador
+
+456
+00:19:22,200 --> 00:19:27,120
+do sistema se os requisitos cobrem
+
+457
+00:19:25,159 --> 00:19:30,000
+aspectos de usabilidade que impactam
+
+458
+00:19:27,120 --> 00:19:31,640
+diretamente a experiência dos usuários
+
+459
+00:19:30,000 --> 00:19:32,919
+as entradas e saídas do sistema são
+
+460
+00:19:31,640 --> 00:19:35,240
+descritas
+
+461
+00:19:32,919 --> 00:19:37,200
+adequadamente e por último os requisitos
+
+462
+00:19:35,240 --> 00:19:39,559
+descrevem claramente as interface entre
+
+463
+00:19:37,200 --> 00:19:42,000
+o software e possíveis outros softwares
+
+464
+00:19:39,559 --> 00:19:44,480
+ou ou componentes de hardware aí seria
+
+465
+00:19:42,000 --> 00:19:47,240
+um erro de omissão ou ambiguidade caso
+
+466
+00:19:44,480 --> 00:19:49,679
+resposta for não aqui no caso pode ser
+
+467
+00:19:47,240 --> 00:19:52,200
+que essa pergunta não essa pergunta não
+
+468
+00:19:49,679 --> 00:19:54,120
+se aplique no caso de não haver
+
+469
+00:19:52,200 --> 00:19:56,640
+integração com software ou não ter uma
+
+470
+00:19:54,120 --> 00:19:59,799
+comunicação com hardware
+
+471
+00:19:56,640 --> 00:20:02,840
+especial com relação a teia 11 proteção
+
+472
+00:19:59,799 --> 00:20:05,080
+e confiabilidade então se pergunta os
+
+473
+00:20:02,840 --> 00:20:07,360
+requisitos cobrem questões de proteção
+
+474
+00:20:05,080 --> 00:20:09,799
+como autenticação e proteção de ativos
+
+475
+00:20:07,360 --> 00:20:12,960
+importantes do software como por exemplo
+
+476
+00:20:09,799 --> 00:20:15,799
+dados aqui o erro seria de proteção caso
+
+477
+00:20:12,960 --> 00:20:17,440
+a resposta for não há requisitos para
+
+478
+00:20:15,799 --> 00:20:19,280
+continuidade do serviços e Recuperação
+
+479
+00:20:17,440 --> 00:20:22,400
+de desastres aqu seria o erro de
+
+480
+00:20:19,280 --> 00:20:24,080
+confiabilidade e a confiabilidade
+
+481
+00:20:22,400 --> 00:20:27,280
+tolerância a falhas
+
+482
+00:20:24,080 --> 00:20:29,919
+eh e se elas foram abordadas os
+
+483
+00:20:27,280 --> 00:20:33,559
+requisitos não funcionais caso contrário
+
+484
+00:20:29,919 --> 00:20:36,919
+o erro é de confiabilidade com relação
+
+485
+00:20:33,559 --> 00:20:38,440
+ao item 12 desempenho se for encontrado
+
+486
+00:20:36,919 --> 00:20:41,520
+o erro o erro será classificado como
+
+487
+00:20:38,440 --> 00:20:44,000
+erro de desempenho se pergunta existem
+
+488
+00:20:41,520 --> 00:20:46,039
+requisitos que abordam o desempenho do
+
+489
+00:20:44,000 --> 00:20:48,600
+sistema como tempo de resposta taxa de
+
+490
+00:20:46,039 --> 00:20:50,960
+transferência ou uso de
+
+491
+00:20:48,600 --> 00:20:53,440
+recursos outra pergunta o desempenho
+
+492
+00:20:50,960 --> 00:20:56,039
+exigido é razoável e factível dentro das
+
+493
+00:20:53,440 --> 00:20:59,640
+limitações do projeto as limitações São
+
+494
+00:20:56,039 --> 00:21:01,679
+aquelas de cronograma oramento
+
+495
+00:20:59,640 --> 00:21:04,280
+limitações da equipe limitações de
+
+496
+00:21:01,679 --> 00:21:06,880
+ferramentas de apoio limitações de
+
+497
+00:21:04,280 --> 00:21:09,320
+hardware com relação a item de
+
+498
+00:21:06,880 --> 00:21:10,919
+manutenibilidade e evolução se houver um
+
+499
+00:21:09,320 --> 00:21:13,279
+erro ele será classificado como um erro
+
+500
+00:21:10,919 --> 00:21:16,200
+de manutenibilidade e evolução se
+
+501
+00:21:13,279 --> 00:21:18,279
+pergunta existem existem requisitos que
+
+502
+00:21:16,200 --> 00:21:19,960
+cubram a facilidade de manutenção e
+
+503
+00:21:18,279 --> 00:21:22,799
+evolução do sistema no
+
+504
+00:21:19,960 --> 00:21:24,200
+futuro dois foram definidos requisitos
+
+505
+00:21:22,799 --> 00:21:26,080
+para garantir que o sistema pode ser
+
+506
+00:21:24,200 --> 00:21:29,880
+atualizado sem grandes interrupções ou
+
+507
+00:21:26,080 --> 00:21:31,840
+contraindicações quando
+
+508
+00:21:29,880 --> 00:21:33,159
+outras outros setores do sistema deixam
+
+509
+00:21:31,840 --> 00:21:37,559
+de funcionar por
+
+510
+00:21:33,159 --> 00:21:41,000
+exemplo com relação ao item legal e
+
+511
+00:21:37,559 --> 00:21:43,559
+regulamentar o possível erro encontrado
+
+512
+00:21:41,000 --> 00:21:45,360
+seria de omissão ambiguidade Então se
+
+513
+00:21:43,559 --> 00:21:46,840
+pergunta o documento aborda todos os
+
+514
+00:21:45,360 --> 00:21:48,159
+aspectos legais e regulamentares
+
+515
+00:21:46,840 --> 00:21:51,000
+aplicáveis ao
+
+516
+00:21:48,159 --> 00:21:52,120
+projeto e dois foram identificados e
+
+517
+00:21:51,000 --> 00:21:55,120
+listados todos os padrões de
+
+518
+00:21:52,120 --> 00:21:58,720
+regulamentações que o sistema deve
+
+519
+00:21:55,120 --> 00:22:01,120
+seguir então essa foi um exemplo de de
+
+520
+00:21:58,720 --> 00:22:03,320
+lista de verificação como eu falei ele
+
+521
+00:22:01,120 --> 00:22:05,080
+não é exaustivo podem haver outras
+
+522
+00:22:03,320 --> 00:22:06,480
+perguntas de acordo com o documento de
+
+523
+00:22:05,080 --> 00:22:09,039
+acordo com o artefato que está sendo
+
+524
+00:22:06,480 --> 00:22:10,840
+espionado essa lista foi voltada para um
+
+525
+00:22:09,039 --> 00:22:13,799
+documento de especificação de requisitos
+
+526
+00:22:10,840 --> 00:22:16,840
+se o artefato for outro as perguntas
+
+527
+00:22:13,799 --> 00:22:18,320
+podem mudar e de novo mesmo com relação
+
+528
+00:22:16,840 --> 00:22:20,039
+a um documento de especificação de
+
+529
+00:22:18,320 --> 00:22:21,559
+requisitos outras perguntas poem ser
+
+530
+00:22:20,039 --> 00:22:24,480
+podem ser
+
+531
+00:22:21,559 --> 00:22:26,520
+elaboradas vantagens da técnica de
+
+532
+00:22:24,480 --> 00:22:29,520
+leitura baseada em lista de
+
+533
+00:22:26,520 --> 00:22:32,320
+verificação é ela tem uma boa
+
+534
+00:22:29,520 --> 00:22:35,279
+consistência uma lista de bem
+
+535
+00:22:32,320 --> 00:22:37,360
+padronizada ajuda os inspetores a manter
+
+536
+00:22:35,279 --> 00:22:40,159
+a consistência no exame do documento
+
+537
+00:22:37,360 --> 00:22:42,559
+ah mesmo Que várias pessoas participem
+
+538
+00:22:40,159 --> 00:22:45,080
+do processo ainda assim o resultado
+
+539
+00:22:42,559 --> 00:22:48,200
+normalmente é consistente
+
+540
+00:22:45,080 --> 00:22:51,000
+ah essa técnica ela permite uma
+
+541
+00:22:48,200 --> 00:22:53,120
+cobertura completa essa lista Garanta
+
+542
+00:22:51,000 --> 00:22:55,520
+que nenhum aspecto crítico que tenha
+
+543
+00:22:53,120 --> 00:22:58,919
+sido previsto para o artefato em questão
+
+544
+00:22:55,520 --> 00:23:00,720
+Deixe de ser coberto então cada it
+
+545
+00:22:58,919 --> 00:23:03,400
+representa uma verificação necessária
+
+546
+00:23:00,720 --> 00:23:06,480
+que precisará ser
+
+547
+00:23:03,400 --> 00:23:08,919
+feita eficiência uma vez que os os
+
+548
+00:23:06,480 --> 00:23:11,400
+inspetores eles sabem o que procurar
+
+549
+00:23:08,919 --> 00:23:14,080
+Isso é feito num tempo menor que outras
+
+550
+00:23:11,400 --> 00:23:17,640
+técnicas e não é necessário improvisar
+
+551
+00:23:14,080 --> 00:23:20,400
+como na técnica AD hck por exemplo
+
+552
+00:23:17,640 --> 00:23:22,679
+eh Outra vantagem é que uma maior
+
+553
+00:23:20,400 --> 00:23:25,640
+quantidade de erros eh são encontrados
+
+554
+00:23:22,679 --> 00:23:28,880
+com relação à técnica AD hoc
+
+555
+00:23:25,640 --> 00:23:30,799
+ã que foi explicada no vídeo anterior
+
+556
+00:23:28,880 --> 00:23:33,360
+então o número de falhas e
+
+557
+00:23:30,799 --> 00:23:35,480
+anomalias que costumam ser descobertos é
+
+558
+00:23:33,360 --> 00:23:37,679
+maior que inspeções mais
+
+559
+00:23:35,480 --> 00:23:40,200
+livres e uma Outra vantagem é a
+
+560
+00:23:37,679 --> 00:23:43,200
+facilidade de aplicação não exige
+
+561
+00:23:40,200 --> 00:23:45,720
+ferramentas complexas e ela e essa
+
+562
+00:23:43,200 --> 00:23:47,520
+técnica pode ser adaptada com facilidade
+
+563
+00:23:45,720 --> 00:23:50,600
+para diferentes
+
+564
+00:23:47,520 --> 00:23:53,640
+contextos agora com relação às
+
+565
+00:23:50,600 --> 00:23:55,640
+desvantagens existe um foco excessivo em
+
+566
+00:23:53,640 --> 00:23:58,880
+ítens específicos pode haver um foco
+
+567
+00:23:55,640 --> 00:24:00,840
+excessivo em ítens específicos ah Então
+
+568
+00:23:58,880 --> 00:24:03,320
+pode pode acontecer que os inspetores
+
+569
+00:24:00,840 --> 00:24:06,080
+eles se concentrem somente nos itens que
+
+570
+00:24:03,320 --> 00:24:09,679
+T que ser verificados
+
+571
+00:24:06,080 --> 00:24:12,679
+então outros problemas que não haviam S
+
+572
+00:24:09,679 --> 00:24:17,720
+previstos eles podem ser
+
+573
+00:24:12,679 --> 00:24:17,720
+Ã Não cobertos podem não ser encontrados
+
+574
+00:24:17,760 --> 00:24:24,360
+ã existe o risco de automatização os
+
+575
+00:24:21,520 --> 00:24:27,159
+inspetores eles podem considerar que a
+
+576
+00:24:24,360 --> 00:24:29,840
+lista é uma formalidade e eles podem
+
+577
+00:24:27,159 --> 00:24:33,200
+preencher essa lista
+
+578
+00:24:29,840 --> 00:24:35,880
+com com pouco empenho com pouca
+
+579
+00:24:33,200 --> 00:24:37,919
+dedicação de maneira superficial sem
+
+580
+00:24:35,880 --> 00:24:40,320
+fazer uma análise profunda do documento
+
+581
+00:24:37,919 --> 00:24:42,240
+com relação às perguntas Ou seja pode
+
+582
+00:24:40,320 --> 00:24:45,559
+haver pouca
+
+583
+00:24:42,240 --> 00:24:47,600
+seriedade e uma outra desvantagem é que
+
+584
+00:24:45,559 --> 00:24:48,880
+existe uma dependência muito forte com
+
+585
+00:24:47,600 --> 00:24:50,760
+relação à qualidade da lista de
+
+586
+00:24:48,880 --> 00:24:52,440
+verificação a lista de verificação
+
+587
+00:24:50,760 --> 00:24:54,840
+precisa ter sido bem feita ela precisa
+
+588
+00:24:52,440 --> 00:24:57,799
+ter sido feita eh ela precisa ter
+
+589
+00:24:54,840 --> 00:25:00,320
+abrangência e qualidade o sucesso da
+
+590
+00:24:57,799 --> 00:25:02,080
+inspeção depende disso então se a lista
+
+591
+00:25:00,320 --> 00:25:03,919
+não tiver sido bem elaborada Então
+
+592
+00:25:02,080 --> 00:25:07,480
+muitos defeitos muitos erros muitas
+
+593
+00:25:03,919 --> 00:25:10,720
+falhas muitas anomalias graves inclusive
+
+594
+00:25:07,480 --> 00:25:13,279
+podem passar despercebidos e nós
+
+595
+00:25:10,720 --> 00:25:16,159
+terminamos mais uma aula eu espero que
+
+596
+00:25:13,279 --> 00:25:18,760
+vocês tenham considerado essa aula
+
+597
+00:25:16,159 --> 00:25:20,520
+válida se vocês gostaram da aula eu peço
+
+598
+00:25:18,760 --> 00:25:22,679
+que vocês curtam o vídeo compartilhem
+
+599
+00:25:20,520 --> 00:25:24,159
+com quem possa ter interesse e se ainda
+
+600
+00:25:22,679 --> 00:25:26,679
+não estão inscritos eu peço que se
+
+601
+00:25:24,159 --> 00:25:31,080
+inscrevam obrigado pela atenção nós nos
+
+602
+00:25:26,679 --> 00:25:31,080
+vemos nas próximas aulas l
+

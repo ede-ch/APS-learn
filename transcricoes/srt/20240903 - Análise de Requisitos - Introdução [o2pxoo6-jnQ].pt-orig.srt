@@ -1,0 +1,960 @@
+1
+00:00:01,199 --> 00:00:04,920
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,960 --> 00:00:06,759
+de software com ênfase um ml Eu sou
+
+3
+00:00:04,920 --> 00:00:08,320
+professor J Denes gues e eu já at na
+
+4
+00:00:06,759 --> 00:00:10,120
+área de modelagem de software vários
+
+5
+00:00:08,320 --> 00:00:11,559
+anos eu tenho quatro vos publicados
+
+6
+00:00:10,120 --> 00:00:13,280
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,559 --> 00:00:14,599
+diversas palestras e cursos técnicos so
+
+8
+00:00:13,280 --> 00:00:17,320
+modelagem de software utilizando a
+
+9
+00:00:14,599 --> 00:00:19,840
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:17,320 --> 00:00:22,279
+começar a falar sobre a fase de análise
+
+11
+00:00:19,840 --> 00:00:24,199
+de requisitos uma das quatro principais
+
+12
+00:00:22,279 --> 00:00:26,439
+fases da engenharia da engenharia de
+
+13
+00:00:24,199 --> 00:00:29,439
+requisitos Então vamos iniciar a nossa
+
+14
+00:00:26,439 --> 00:00:29,439
+aula
+
+15
+00:00:31,199 --> 00:00:36,520
+Então esta vai ser a primeira aula sobre
+
+16
+00:00:33,840 --> 00:00:38,280
+esta fase eu vou introduzir alguns
+
+17
+00:00:36,520 --> 00:00:41,480
+conceitos básicos sobre a análise
+
+18
+00:00:38,280 --> 00:00:45,120
+requisitos em vídeos posteriores Eu
+
+19
+00:00:41,480 --> 00:00:47,559
+pretendo abordar alguns conceitos
+
+20
+00:00:45,120 --> 00:00:49,640
+algumas alguns temas mais avançados
+
+21
+00:00:47,559 --> 00:00:51,399
+dentro dessa área como por exemplo
+
+22
+00:00:49,640 --> 00:00:55,480
+priorização de requisitos e negociação
+
+23
+00:00:51,399 --> 00:00:58,039
+de requisitos Então vamos iniciar nosso
+
+24
+00:00:55,480 --> 00:01:01,719
+conteúdo então A análise requisitos como
+
+25
+00:00:58,039 --> 00:01:06,400
+eu falei é a segunda fase da engenharia
+
+26
+00:01:01,719 --> 00:01:08,680
+de requisitos o objetivo dela é examinar
+
+27
+00:01:06,400 --> 00:01:10,759
+e detalhar melhor os requisitos que
+
+28
+00:01:08,680 --> 00:01:13,680
+foram identificados durante a fase de
+
+29
+00:01:10,759 --> 00:01:16,280
+elicitação a fase anterior a análise
+
+30
+00:01:13,680 --> 00:01:18,000
+requisitos onde os requisitos eles são
+
+31
+00:01:16,280 --> 00:01:20,159
+levantados por meio das diversas
+
+32
+00:01:18,000 --> 00:01:23,079
+técnicas de elicitação de requisitos que
+
+33
+00:01:20,159 --> 00:01:25,240
+nós já vimos em outros vídeos então
+
+34
+00:01:23,079 --> 00:01:27,320
+basicamente durante a análise requisitos
+
+35
+00:01:25,240 --> 00:01:30,000
+os requisitos de negócio e os requisitos
+
+36
+00:01:27,320 --> 00:01:32,479
+de usuário que já foram produzidos
+
+37
+00:01:30,000 --> 00:01:35,360
+durante a licitação eles são
+
+38
+00:01:32,479 --> 00:01:37,240
+transformados em requisitos de sistema
+
+39
+00:01:35,360 --> 00:01:39,159
+ou seja requisitos com grau de
+
+40
+00:01:37,240 --> 00:01:43,040
+detalhamento um grau de
+
+41
+00:01:39,159 --> 00:01:45,040
+profundidade superior aos requisitos de
+
+42
+00:01:43,040 --> 00:01:47,000
+negócio e requisitos de usuário
+
+43
+00:01:45,040 --> 00:01:50,200
+basicamente os requisitos eles são
+
+44
+00:01:47,000 --> 00:01:52,759
+melhor detalhados em termos de quais são
+
+45
+00:01:50,200 --> 00:01:54,920
+os passos pretendidos para esse tipo de
+
+46
+00:01:52,759 --> 00:01:58,479
+requisito são descritos diversos
+
+47
+00:01:54,920 --> 00:02:00,799
+cenários para esses requisitos ã de
+
+48
+00:01:58,479 --> 00:02:04,759
+sistema
+
+49
+00:02:00,799 --> 00:02:06,560
+bom vamos continuar ainda durante a
+
+50
+00:02:04,759 --> 00:02:09,200
+análise requisitos muitas vezes é
+
+51
+00:02:06,560 --> 00:02:12,400
+possível descobrir novos requisitos a
+
+52
+00:02:09,200 --> 00:02:14,400
+partir do escrutínio a partir do
+
+53
+00:02:12,400 --> 00:02:16,440
+detalhamento mais profundo dos
+
+54
+00:02:14,400 --> 00:02:18,560
+requisitos que foram el citados
+
+55
+00:02:16,440 --> 00:02:21,959
+anteriormente se percebe a necessidade
+
+56
+00:02:18,560 --> 00:02:21,959
+de novos requisitos novas
+
+57
+00:02:23,440 --> 00:02:28,519
+funcionalidades também durante a fase de
+
+58
+00:02:26,200 --> 00:02:30,519
+análise requisitos é feito uma
+
+59
+00:02:28,519 --> 00:02:33,080
+verificação inicial
+
+60
+00:02:30,519 --> 00:02:35,920
+na verdade como eu já falei em outros
+
+61
+00:02:33,080 --> 00:02:39,519
+vídeos as fases de da engenharia de
+
+62
+00:02:35,920 --> 00:02:41,560
+requisitos elas não são estanques elas
+
+63
+00:02:39,519 --> 00:02:45,000
+não precisam ser totalmente concluídos
+
+64
+00:02:41,560 --> 00:02:48,280
+para se passar para uma fase seguinte e
+
+65
+00:02:45,000 --> 00:02:50,360
+também elas muitas vezes funcionam em
+
+66
+00:02:48,280 --> 00:02:52,480
+paralelo então A análise de requisitos
+
+67
+00:02:50,360 --> 00:02:54,360
+ela também faz uma certa verificação e
+
+68
+00:02:52,480 --> 00:02:57,000
+validação inicial a partir dos
+
+69
+00:02:54,360 --> 00:02:58,879
+requisitos elicitados Então ela busca
+
+70
+00:02:57,000 --> 00:03:01,280
+determinar se os requisitos Eles foram
+
+71
+00:02:58,879 --> 00:03:03,640
+bem compreendidos se os requisitos estão
+
+72
+00:03:01,280 --> 00:03:06,799
+completos e se eles não possuem
+
+73
+00:03:03,640 --> 00:03:11,040
+anomalias como conflitos ambiguidades e
+
+74
+00:03:06,799 --> 00:03:13,560
+inconsistências e outras
+
+75
+00:03:11,040 --> 00:03:17,480
+Ah também tenta determinar se os
+
+76
+00:03:13,560 --> 00:03:20,720
+requisitos realmente refletem as
+
+77
+00:03:17,480 --> 00:03:22,519
+necessidades que o produto deve suportar
+
+78
+00:03:20,720 --> 00:03:24,879
+então aqui já é feito uma certa
+
+79
+00:03:22,519 --> 00:03:26,360
+validação de requisitos O que é muito
+
+80
+00:03:24,879 --> 00:03:28,760
+mais complexo do que a simples
+
+81
+00:03:26,360 --> 00:03:31,120
+verificação eh para determinar seos
+
+82
+00:03:28,760 --> 00:03:33,400
+requisitos não possuem erros e anomalias
+
+83
+00:03:31,120 --> 00:03:36,040
+a validação tenta determinar se o
+
+84
+00:03:33,400 --> 00:03:38,439
+software realmente irá satisfazer as
+
+85
+00:03:36,040 --> 00:03:41,239
+necessidades das partes interessadas
+
+86
+00:03:38,439 --> 00:03:44,599
+Ah também durante a aná de requisitos
+
+87
+00:03:41,239 --> 00:03:47,200
+tenta-se determinar se as possíveis
+
+88
+00:03:44,599 --> 00:03:49,920
+restrições condições e regras de negócio
+
+89
+00:03:47,200 --> 00:03:53,000
+que os cada requisito funcional deverá
+
+90
+00:03:49,920 --> 00:03:55,439
+obedecer estão sendo eh foram
+
+91
+00:03:53,000 --> 00:03:55,439
+devidamente
+
+92
+00:03:56,439 --> 00:04:03,720
+descritas bom é também durante análise
+
+93
+00:04:00,599 --> 00:04:06,040
+que se produz aliás que se consolida a
+
+94
+00:04:03,720 --> 00:04:08,560
+visão do produto a visão do produto na
+
+95
+00:04:06,040 --> 00:04:10,920
+verdade ela já começa a ser produzida já
+
+96
+00:04:08,560 --> 00:04:13,040
+começa a ser esboçada durante a
+
+97
+00:04:10,920 --> 00:04:15,760
+licitação principalmente para se
+
+98
+00:04:13,040 --> 00:04:18,000
+produzir requisitos de negócio que entre
+
+99
+00:04:15,760 --> 00:04:19,880
+outras coisas tentam determinar Quais
+
+100
+00:04:18,000 --> 00:04:23,320
+são qual é a motivação para desenvolver
+
+101
+00:04:19,880 --> 00:04:27,000
+o software qual vai ser o lucro que a
+
+102
+00:04:23,320 --> 00:04:30,600
+empresa irá Obter ou prejuízo que irá
+
+103
+00:04:27,000 --> 00:04:33,720
+evitar mas durante a mais requisitos a
+
+104
+00:04:30,600 --> 00:04:36,759
+visão ela é consolidada
+
+105
+00:04:33,720 --> 00:04:38,560
+ã isso é feito entre outras maneir de
+
+106
+00:04:36,759 --> 00:04:40,720
+outras entre outras formas por meio da
+
+107
+00:04:38,560 --> 00:04:43,919
+priorização dos requisitos onde se
+
+108
+00:04:40,720 --> 00:04:46,199
+define o CNE do produto ou seja Quais
+
+109
+00:04:43,919 --> 00:04:48,039
+são os requisitos essenciais para para
+
+110
+00:04:46,199 --> 00:04:51,360
+que o software seja minimamente
+
+111
+00:04:48,039 --> 00:04:54,360
+aceitável paraos clientes
+
+112
+00:04:51,360 --> 00:04:56,960
+ã a visão do produto então el estabelece
+
+113
+00:04:54,360 --> 00:05:00,000
+qual problema se quer resolver qual o
+
+114
+00:04:56,960 --> 00:05:02,120
+público a que ele se destina Qual o
+
+115
+00:05:00,000 --> 00:05:04,160
+propósito final do software e quais são
+
+116
+00:05:02,120 --> 00:05:05,560
+as principais funcionalidades Ou pelo
+
+117
+00:05:04,160 --> 00:05:07,600
+menos quais são as as suas
+
+118
+00:05:05,560 --> 00:05:09,960
+funcionalidades
+
+119
+00:05:07,600 --> 00:05:13,479
+essenciais então a visão do produto
+
+120
+00:05:09,960 --> 00:05:16,919
+basicamente define Qual o motivo básico
+
+121
+00:05:13,479 --> 00:05:19,400
+para o desenvolvimento do
+
+122
+00:05:16,919 --> 00:05:21,199
+software nós vamos falar agora de escopo
+
+123
+00:05:19,400 --> 00:05:23,680
+de software e visão de produto na
+
+124
+00:05:21,199 --> 00:05:27,360
+verdade os dois conceitos estão bastante
+
+125
+00:05:23,680 --> 00:05:29,759
+interrelacionados a visão ela engloba o
+
+126
+00:05:27,360 --> 00:05:31,639
+que o produto deverá fazer para
+
+127
+00:05:29,759 --> 00:05:33,120
+satisfazer as necessidades das partes
+
+128
+00:05:31,639 --> 00:05:35,520
+interessadas Lembrando que parte
+
+129
+00:05:33,120 --> 00:05:37,400
+interessada é qualquer pessoa que tenha
+
+130
+00:05:35,520 --> 00:05:40,080
+interesse no desenvolvimento do software
+
+131
+00:05:37,400 --> 00:05:43,639
+e ou será afetado por
+
+132
+00:05:40,080 --> 00:05:46,280
+ele já o escopo ele determina o que
+
+133
+00:05:43,639 --> 00:05:50,039
+realmente poderá ser feito considerando
+
+134
+00:05:46,280 --> 00:05:52,600
+as restrições do projeto como cronograma
+
+135
+00:05:50,039 --> 00:05:54,520
+orçamento expertiz da empresa e
+
+136
+00:05:52,600 --> 00:05:57,360
+limitação de hardware software e
+
+137
+00:05:54,520 --> 00:05:57,360
+ferramentas
+
+138
+00:05:57,440 --> 00:06:01,919
+Ah ainda falando sobre escopo do
+
+139
+00:05:59,960 --> 00:06:03,759
+software o escopo ele também define as
+
+140
+00:06:01,919 --> 00:06:06,199
+fronteiras do software isso é muito
+
+141
+00:06:03,759 --> 00:06:08,919
+importante porque o escopo estabelece
+
+142
+00:06:06,199 --> 00:06:13,240
+Quais são os requisitos que realmente
+
+143
+00:06:08,919 --> 00:06:16,720
+fazem parte do produto e quais não fazem
+
+144
+00:06:13,240 --> 00:06:18,919
+parte isso é importante para não criar
+
+145
+00:06:16,720 --> 00:06:21,199
+falsas expectativas deixar bem claro
+
+146
+00:06:18,919 --> 00:06:23,880
+Logo no início do projeto o que o
+
+147
+00:06:21,199 --> 00:06:26,800
+software fará e o que não faz parte dos
+
+148
+00:06:23,880 --> 00:06:29,720
+seus objetivos então o escopo ele
+
+149
+00:06:26,800 --> 00:06:33,240
+determina o que se quer e o que não se
+
+150
+00:06:29,720 --> 00:06:33,240
+quer que o software Faça
+
+151
+00:06:33,960 --> 00:06:39,520
+Ah então estabelecer o escopo é muito
+
+152
+00:06:36,639 --> 00:06:41,880
+importante para permitir gerenciar cedo
+
+153
+00:06:39,520 --> 00:06:45,720
+as expectativas das partes interessadas
+
+154
+00:06:41,880 --> 00:06:48,280
+eh evitar que elas fiquem desapontadas
+
+155
+00:06:45,720 --> 00:06:50,639
+com o resultado final então não se deve
+
+156
+00:06:48,280 --> 00:06:53,680
+fazer grandes promessas para que não
+
+157
+00:06:50,639 --> 00:06:56,000
+sejam decepcionadas o cliente as partes
+
+158
+00:06:53,680 --> 00:06:58,520
+interessadas e a própria equipe de
+
+159
+00:06:56,000 --> 00:07:00,160
+desenvolvimento
+
+160
+00:06:58,520 --> 00:07:04,680
+ah
+
+161
+00:07:00,160 --> 00:07:08,680
+Ah então para evitar que os requisitos
+
+162
+00:07:04,680 --> 00:07:11,360
+eles não atendam ao escopo do produto eh
+
+163
+00:07:08,680 --> 00:07:14,000
+pode se aplicar algumas técnicas entre
+
+164
+00:07:11,360 --> 00:07:16,440
+elas estabelecer o escopo com cliente e
+
+165
+00:07:14,000 --> 00:07:18,919
+outras partes interessadas tornar
+
+166
+00:07:16,440 --> 00:07:21,479
+expectativas Claras Logo no início e
+
+167
+00:07:18,919 --> 00:07:23,960
+Pedir ao cliente e ou outras partes
+
+168
+00:07:21,479 --> 00:07:25,639
+interessadas que participem ativamente
+
+169
+00:07:23,960 --> 00:07:27,280
+da priorização dos requisitos vamos
+
+170
+00:07:25,639 --> 00:07:30,280
+falar um pouquinho sobre cada uma dessas
+
+171
+00:07:27,280 --> 00:07:30,280
+técnicas
+
+172
+00:07:30,319 --> 00:07:34,759
+então com relação à técnica que
+
+173
+00:07:32,759 --> 00:07:37,160
+estabelece o escopo com o cliente e
+
+174
+00:07:34,759 --> 00:07:39,800
+outras partes interessadas então o
+
+175
+00:07:37,160 --> 00:07:42,000
+objetivo é deixar claro as fronteiras do
+
+176
+00:07:39,800 --> 00:07:44,360
+software e qual é o propósito do seu
+
+177
+00:07:42,000 --> 00:07:46,479
+desenvolvimento então o objetivo é
+
+178
+00:07:44,360 --> 00:07:48,800
+deixar claro o que faz parte e o que não
+
+179
+00:07:46,479 --> 00:07:52,360
+faz parte do software e Qual é o
+
+180
+00:07:48,800 --> 00:07:55,000
+objetivo geral desse produto então para
+
+181
+00:07:52,360 --> 00:07:56,879
+isso nós podemos entre outras maneiras
+
+182
+00:07:55,000 --> 00:08:00,159
+utilizar o diagrama de caso de uso para
+
+183
+00:07:56,879 --> 00:08:02,360
+da ml para tentar demonstrar Quais as
+
+184
+00:08:00,159 --> 00:08:05,240
+funcionalidades que realmente fazem
+
+185
+00:08:02,360 --> 00:08:06,599
+parte do software e Quais atores poderão
+
+186
+00:08:05,240 --> 00:08:09,759
+utilizá-las
+
+187
+00:08:06,599 --> 00:08:12,120
+Ah e é importante Deixar claro o mais
+
+188
+00:08:09,759 --> 00:08:13,960
+cedo possível quais funcionalidades não
+
+189
+00:08:12,120 --> 00:08:16,919
+serão suportadas pelo software Por
+
+190
+00:08:13,960 --> 00:08:16,919
+estarem fora do seu
+
+191
+00:08:17,440 --> 00:08:23,479
+escopo uma outra técnica é tornar as
+
+192
+00:08:20,440 --> 00:08:27,080
+expectativas Claras então é garantir que
+
+193
+00:08:23,479 --> 00:08:30,240
+tudo tenha um início bem definido uma
+
+194
+00:08:27,080 --> 00:08:32,640
+data de início bem estabelecida e uma
+
+195
+00:08:30,240 --> 00:08:35,080
+data de término que deverá ser esticada
+
+196
+00:08:32,640 --> 00:08:39,039
+o máximo possível
+
+197
+00:08:35,080 --> 00:08:43,640
+para garantir Realmente seu o seu o seu
+
+198
+00:08:39,039 --> 00:08:47,880
+cumprimento que dando uma margem de de
+
+199
+00:08:43,640 --> 00:08:47,880
+erro para essa data final
+
+200
+00:08:49,440 --> 00:08:55,000
+ã e a outra técnica é Pedir ao cliente e
+
+201
+00:08:53,080 --> 00:08:57,560
+ou outras partes interessadas que
+
+202
+00:08:55,000 --> 00:08:59,920
+participem da priorização dos requisitos
+
+203
+00:08:57,560 --> 00:09:01,519
+o objetivo é garantir que as
+
+204
+00:08:59,920 --> 00:09:03,920
+funcionalidades essenciais as
+
+205
+00:09:01,519 --> 00:09:06,480
+funcionalidades cruciais as mais
+
+206
+00:09:03,920 --> 00:09:09,000
+importantes sejam identificadas e
+
+207
+00:09:06,480 --> 00:09:12,279
+portanto desenvolvidas
+
+208
+00:09:09,000 --> 00:09:16,240
+primeiro então aqui se trata de
+
+209
+00:09:12,279 --> 00:09:18,920
+estabelecer o mínimo produto viável o
+
+210
+00:09:16,240 --> 00:09:20,800
+MVP Então identificando quais os
+
+211
+00:09:18,920 --> 00:09:23,000
+requisitos essenciais se sabe que são
+
+212
+00:09:20,800 --> 00:09:25,279
+esses os requisitos necessários para que
+
+213
+00:09:23,000 --> 00:09:28,240
+o software atenda minimamente às
+
+214
+00:09:25,279 --> 00:09:31,360
+necessidades dos clientes e das outras
+
+215
+00:09:28,240 --> 00:09:31,360
+partes interessadas
+
+216
+00:09:37,800 --> 00:09:44,079
+garantir que usuários chave participem
+
+217
+00:09:40,720 --> 00:09:45,959
+da priorização dos requisitos por Bom
+
+218
+00:09:44,079 --> 00:09:48,640
+primeiramente lembrando usuários chave
+
+219
+00:09:45,959 --> 00:09:51,839
+são pessoas com conhecimento sobre o
+
+220
+00:09:48,640 --> 00:09:53,880
+problema sobre um determinado
+
+221
+00:09:51,839 --> 00:09:56,920
+departamento um determinado
+
+222
+00:09:53,880 --> 00:09:59,800
+processo e o conhecimento que eles
+
+223
+00:09:56,920 --> 00:10:02,120
+possuem ajuda muito a equipe terar Quais
+
+224
+00:09:59,800 --> 00:10:03,560
+são os requisitos críticos essenciais e
+
+225
+00:10:02,120 --> 00:10:05,680
+como já foi falado esse tipo de
+
+226
+00:10:03,560 --> 00:10:07,560
+requisito ele satisfaz as necessidades
+
+227
+00:10:05,680 --> 00:10:09,959
+mais importantes para a organização e
+
+228
+00:10:07,560 --> 00:10:11,720
+são os requisitos mínimos para que o
+
+229
+00:10:09,959 --> 00:10:14,519
+cliente se sinta razoavelmente
+
+230
+00:10:11,720 --> 00:10:18,480
+satisfeito que atenda minimamente às
+
+231
+00:10:14,519 --> 00:10:22,440
+necessidades do do cliente
+
+232
+00:10:18,480 --> 00:10:24,600
+Ah e nós terminamos essa primeira aula
+
+233
+00:10:22,440 --> 00:10:27,560
+introdutória sobre análise
+
+234
+00:10:24,600 --> 00:10:30,920
+requisitos eu espero que essa aula tenha
+
+235
+00:10:27,560 --> 00:10:33,560
+consistido considerada
+
+236
+00:10:30,920 --> 00:10:35,320
+se vocês gostaram desse desse vídeo eu
+
+237
+00:10:33,560 --> 00:10:37,120
+peço que vocês curtam o vídeo
+
+238
+00:10:35,320 --> 00:10:39,600
+compartilhem com quem possa interessar
+
+239
+00:10:37,120 --> 00:10:44,519
+sobre o assunto e nós nos veremos nas
+
+240
+00:10:39,600 --> 00:10:44,519
+próximas aulas obrigado pela atenção
+

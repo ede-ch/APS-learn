@@ -1,0 +1,1916 @@
+1
+00:00:05,359 --> 00:00:09,719
+Olá sejam bem-vindos ao canal engenheria
+
+2
+00:00:07,600 --> 00:00:11,559
+de software com ênfase uml Eu sou
+
+3
+00:00:09,719 --> 00:00:13,400
+professor Janes gedes e eu já atuo na
+
+4
+00:00:11,559 --> 00:00:16,080
+área de modelagem de software há vários
+
+5
+00:00:13,400 --> 00:00:18,039
+anos eu tenho quatro livos publicados
+
+6
+00:00:16,080 --> 00:00:19,600
+sobre o assunto e eu já ministrei
+
+7
+00:00:18,039 --> 00:00:21,840
+diversas palestras e cursos técnicos
+
+8
+00:00:19,600 --> 00:00:23,199
+sobre modelagem de software utilizando a
+
+9
+00:00:21,840 --> 00:00:26,279
+linguagem
+
+10
+00:00:23,199 --> 00:00:28,960
+uml na aula de hoje eu vou dar
+
+11
+00:00:26,279 --> 00:00:33,599
+continuidade ao tema processos
+
+12
+00:00:28,960 --> 00:00:33,599
+prescritivos Então vamos iniciar esse
+
+13
+00:00:37,040 --> 00:00:44,399
+conteúdo Ok então eu vou começar falando
+
+14
+00:00:41,039 --> 00:00:46,640
+sobre o modelo em espiral H antes de
+
+15
+00:00:44,399 --> 00:00:50,160
+mais nada é importante falar que muito
+
+16
+00:00:46,640 --> 00:00:53,960
+do material aqui representado foi eh
+
+17
+00:00:50,160 --> 00:00:55,039
+inspirado nos livros do summerville e do
+
+18
+00:00:53,960 --> 00:00:58,239
+vs
+
+19
+00:00:55,039 --> 00:01:02,000
+slavic então Eh eu vou falar sobre
+
+20
+00:00:58,239 --> 00:01:06,159
+modelo em espiral que apesar de ele ser
+
+21
+00:01:02,000 --> 00:01:08,680
+eh dividido em vários ciclos ele ainda é
+
+22
+00:01:06,159 --> 00:01:11,600
+considerado um modelo prescritivo Na
+
+23
+00:01:08,680 --> 00:01:16,720
+verdade o modelo em espiral ele é um
+
+24
+00:01:11,600 --> 00:01:19,720
+modelo fortemente focado em analisar e
+
+25
+00:01:16,720 --> 00:01:20,680
+mitigar a ocorrência de riscos e ele
+
+26
+00:01:19,720 --> 00:01:24,439
+utiliza
+
+27
+00:01:20,680 --> 00:01:25,640
+H outros processos de desenvolvimento de
+
+28
+00:01:24,439 --> 00:01:29,960
+acordo com
+
+29
+00:01:25,640 --> 00:01:32,280
+a os requisitos identificados então ele
+
+30
+00:01:29,960 --> 00:01:36,000
+identif ele escolhe um processo de
+
+31
+00:01:32,280 --> 00:01:40,560
+desenvolvimento mais adequado para cada
+
+32
+00:01:36,000 --> 00:01:43,159
+situação bom então ele é é composto de
+
+33
+00:01:40,560 --> 00:01:45,399
+diversos ciclos no primeiro ciclo se faz
+
+34
+00:01:43,159 --> 00:01:47,439
+um estudo de viabilidade para tentar
+
+35
+00:01:45,399 --> 00:01:50,000
+verificar se vale a pena realmente
+
+36
+00:01:47,439 --> 00:01:51,600
+desenvolver o software o segundo ciclo
+
+37
+00:01:50,000 --> 00:01:53,560
+corresponderia à engenharia de
+
+38
+00:01:51,600 --> 00:01:57,240
+requisitos o terceiro ciclo
+
+39
+00:01:53,560 --> 00:02:00,119
+corresponderia ao projeto o quarto ciclo
+
+40
+00:01:57,240 --> 00:02:02,880
+eh trabalharia com projeto mais
+
+41
+00:02:00,119 --> 00:02:06,000
+detalhado codificação e testes e assim
+
+42
+00:02:02,880 --> 00:02:07,239
+vai então em todos eles tem uma forte
+
+43
+00:02:06,000 --> 00:02:12,640
+análise de
+
+44
+00:02:07,239 --> 00:02:16,160
+riscos e tenta-se verificar alternativas
+
+45
+00:02:12,640 --> 00:02:19,120
+para impedir que o risco ocorra ou caso
+
+46
+00:02:16,160 --> 00:02:20,840
+ele ocorra que o impacto dessa
+
+47
+00:02:19,120 --> 00:02:26,000
+ocorrência
+
+48
+00:02:20,840 --> 00:02:29,360
+seja menor Então logo no primeiro ciclo
+
+49
+00:02:26,000 --> 00:02:32,280
+se faz uma análise de risco se produz um
+
+50
+00:02:29,360 --> 00:02:36,640
+prot tipo Inicial se tem uma ideia da
+
+51
+00:02:32,280 --> 00:02:37,879
+operação e se for viável eh for
+
+52
+00:02:36,640 --> 00:02:39,440
+considerado viável desenvolver o
+
+53
+00:02:37,879 --> 00:02:41,560
+software se faz um plano de requisitos e
+
+54
+00:02:39,440 --> 00:02:44,440
+um plano de ciclo de vida já se
+
+55
+00:02:41,560 --> 00:02:46,400
+estabelece Qual é o processo mais
+
+56
+00:02:44,440 --> 00:02:49,519
+adequado processo de desenvolvimento
+
+57
+00:02:46,400 --> 00:02:54,959
+mais adequado para o problema em questão
+
+58
+00:02:49,519 --> 00:02:58,239
+aí se passa paraa fase seguinte onde eh
+
+59
+00:02:54,959 --> 00:03:01,080
+são feitas a feita uma nova análise de
+
+60
+00:02:58,239 --> 00:03:03,120
+riscos se passa para um segundo
+
+61
+00:03:01,080 --> 00:03:06,000
+protótipo um pouco mais detalhado se
+
+62
+00:03:03,120 --> 00:03:09,200
+produzem simulações se faz o
+
+63
+00:03:06,000 --> 00:03:11,280
+levantamento e análise de requisitos eh
+
+64
+00:03:09,200 --> 00:03:12,920
+se estabelece como esses requisitos
+
+65
+00:03:11,280 --> 00:03:15,799
+serão
+
+66
+00:03:12,920 --> 00:03:18,440
+validados se cria um plano de
+
+67
+00:03:15,799 --> 00:03:18,440
+desenvolvimento
+
+68
+00:03:18,799 --> 00:03:25,080
+ã se passa por um novo ciclo se faz uma
+
+69
+00:03:22,080 --> 00:03:27,360
+nova análise de requisitos eh se faz
+
+70
+00:03:25,080 --> 00:03:30,159
+novos protótipos se produzem modelos que
+
+71
+00:03:27,360 --> 00:03:33,239
+vão ser utilizados pelo na prod do
+
+72
+00:03:30,159 --> 00:03:36,159
+projeto H também se cria um projeto de
+
+73
+00:03:33,239 --> 00:03:37,680
+verificação e validação do produto se
+
+74
+00:03:36,159 --> 00:03:38,840
+cria um plano de testes e um plano de
+
+75
+00:03:37,680 --> 00:03:41,680
+integração
+
+76
+00:03:38,840 --> 00:03:43,480
+eh em cada um desses ciclos também se
+
+77
+00:03:41,680 --> 00:03:47,200
+determina
+
+78
+00:03:43,480 --> 00:03:49,680
+eh alternativas para as possíveis
+
+79
+00:03:47,200 --> 00:03:51,319
+restrições que ocorram eh sobre esse
+
+80
+00:03:49,680 --> 00:03:54,439
+produto
+
+81
+00:03:51,319 --> 00:03:56,239
+eh depois é feito uma nova análise de
+
+82
+00:03:54,439 --> 00:03:58,239
+risco se faz um novo projeto um novo
+
+83
+00:03:56,239 --> 00:04:00,599
+protótipo um protótipo mais operacional
+
+84
+00:03:58,239 --> 00:04:04,599
+se faz uma análise de mercado para ver
+
+85
+00:04:00,599 --> 00:04:06,959
+eh possíveis produtos concorrentes se
+
+86
+00:04:04,599 --> 00:04:09,799
+trabalha num projeto detalhado se passa
+
+87
+00:04:06,959 --> 00:04:11,599
+para codificação e se fazem testes de
+
+88
+00:04:09,799 --> 00:04:14,200
+unidade teste de integração teste de
+
+89
+00:04:11,599 --> 00:04:16,639
+aceitação e se passa para implantação do
+
+90
+00:04:14,200 --> 00:04:19,959
+software eventualmente pode se planejar
+
+91
+00:04:16,639 --> 00:04:23,759
+uma próxima fase ou uma e uma nova
+
+92
+00:04:19,959 --> 00:04:23,759
+evolução do software
+
+93
+00:04:24,520 --> 00:04:32,919
+Eh ok então como já foi falado
+
+94
+00:04:28,720 --> 00:04:36,199
+eh e cada laço na espiral ela representa
+
+95
+00:04:32,919 --> 00:04:38,520
+uma fase do processo de software o o
+
+96
+00:04:36,199 --> 00:04:41,320
+laço mais interno estabelece a
+
+97
+00:04:38,520 --> 00:04:43,400
+viabilidade de desenvolver o software o
+
+98
+00:04:41,320 --> 00:04:44,680
+lá seguinte vai corresponder à
+
+99
+00:04:43,400 --> 00:04:48,400
+engenharia de
+
+100
+00:04:44,680 --> 00:04:51,600
+requisitos Ah o lado seguinte ao projeto
+
+101
+00:04:48,400 --> 00:04:55,440
+e assim sucessivamente vai ver projeto
+
+102
+00:04:51,600 --> 00:04:58,199
+detalhado vai em seguida vai passar
+
+103
+00:04:55,440 --> 00:04:58,199
+paraa
+
+104
+00:04:58,639 --> 00:05:04,320
+implementação bom ah o modelo espiral
+
+105
+00:05:02,320 --> 00:05:08,479
+ele possui quatro
+
+106
+00:05:04,320 --> 00:05:10,919
+etapas para cada um dos seus ciclos A
+
+107
+00:05:08,479 --> 00:05:13,720
+primeira é a definição de objetivos onde
+
+108
+00:05:10,919 --> 00:05:17,440
+se estabelece os objetivos específicos
+
+109
+00:05:13,720 --> 00:05:20,039
+para fase do projeto para Aquela fase do
+
+110
+00:05:17,440 --> 00:05:23,240
+projeto se for ã engenharia de
+
+111
+00:05:20,039 --> 00:05:25,240
+requisitos projeto etc se identificam as
+
+112
+00:05:23,240 --> 00:05:27,319
+possíveis restrições para aquele
+
+113
+00:05:25,240 --> 00:05:30,520
+processo e o para o produto que está
+
+114
+00:05:27,319 --> 00:05:32,600
+sendo eh desenvolvido se prepara um
+
+115
+00:05:30,520 --> 00:05:36,080
+plano de gerenciamento detalhado de
+
+116
+00:05:32,600 --> 00:05:39,600
+maneira a gerenciar o desenvolvimento do
+
+117
+00:05:36,080 --> 00:05:42,319
+do software gerenciar os riscos eh se
+
+118
+00:05:39,600 --> 00:05:44,800
+identificam os riscos do projeto e
+
+119
+00:05:42,319 --> 00:05:47,600
+possíveis estratégias alternativas para
+
+120
+00:05:44,800 --> 00:05:50,720
+eh contornar esses
+
+121
+00:05:47,600 --> 00:05:53,120
+riscos depois é feito uma avaliação e
+
+122
+00:05:50,720 --> 00:05:56,400
+redução desses riscos então para cada
+
+123
+00:05:53,120 --> 00:05:59,600
+risco identificado é feita uma análise
+
+124
+00:05:56,400 --> 00:06:02,360
+detalhada e a partir daí se toma
+
+125
+00:05:59,600 --> 00:06:05,039
+evidências para reduzir esses riscos são
+
+126
+00:06:02,360 --> 00:06:07,759
+criados planos de contingência eh de
+
+127
+00:06:05,039 --> 00:06:09,680
+maneira a mitigar o impacto que esse
+
+128
+00:06:07,759 --> 00:06:12,680
+risco possa
+
+129
+00:06:09,680 --> 00:06:16,039
+causar depois é feito o desenvolvimento
+
+130
+00:06:12,680 --> 00:06:18,800
+e validação eh se escolhe como foi
+
+131
+00:06:16,039 --> 00:06:21,680
+falado um modelo de desenvolvimento para
+
+132
+00:06:18,800 --> 00:06:24,280
+aquele sistema de acordo com
+
+133
+00:06:21,680 --> 00:06:25,960
+eh o tipo de software que está sendo
+
+134
+00:06:24,280 --> 00:06:28,199
+desenvolvido de acordo com os requisitos
+
+135
+00:06:25,960 --> 00:06:29,960
+não funcionais daquele software Então se
+
+136
+00:06:28,199 --> 00:06:31,599
+escolhe qual o processo de
+
+137
+00:06:29,960 --> 00:06:33,680
+desenvolvimento é mais adequado para
+
+138
+00:06:31,599 --> 00:06:35,160
+aquele software particular então como eu
+
+139
+00:06:33,680 --> 00:06:38,520
+falei o modelo
+
+140
+00:06:35,160 --> 00:06:42,560
+espiral não é o único não é um não é um
+
+141
+00:06:38,520 --> 00:06:42,560
+modelo de processo de desenvolvimento
+
+142
+00:06:43,039 --> 00:06:49,759
+eh único Ele trabalha com outros
+
+143
+00:06:46,880 --> 00:06:52,919
+processos dentro dos seus ciclos
+
+144
+00:06:49,759 --> 00:06:57,520
+Ah então considera-se os tipos de riscos
+
+145
+00:06:52,919 --> 00:07:01,680
+mais com maior probabilidade de
+
+146
+00:06:57,520 --> 00:07:04,440
+ocorrência e se foca mais neles depois
+
+147
+00:07:01,680 --> 00:07:06,680
+na fase seguinte na etapa seguinte é
+
+148
+00:07:04,440 --> 00:07:09,160
+feito o planejamento o projeto ele é
+
+149
+00:07:06,680 --> 00:07:11,400
+revisto e se decide se deve se continuar
+
+150
+00:07:09,160 --> 00:07:15,520
+para o próximo laço ou se o software
+
+151
+00:07:11,400 --> 00:07:18,599
+deve ser concluído ou eventualmente
+
+152
+00:07:15,520 --> 00:07:21,720
+abandonado vantagens do modelo espiral
+
+153
+00:07:18,599 --> 00:07:24,360
+ele identifica muitos riscos Logo no
+
+154
+00:07:21,720 --> 00:07:28,520
+início logo nas primeiras interações
+
+155
+00:07:24,360 --> 00:07:30,400
+então isso permite que os riscos sejam
+
+156
+00:07:28,520 --> 00:07:34,639
+contornados
+
+157
+00:07:30,400 --> 00:07:37,160
+e e mitigados ou eventualmente se se
+
+158
+00:07:34,639 --> 00:07:40,000
+criem planos de contingência
+
+159
+00:07:37,160 --> 00:07:42,120
+H Logo no início então nessas as
+
+160
+00:07:40,000 --> 00:07:45,840
+primeiras interações são mais baratas
+
+161
+00:07:42,120 --> 00:07:48,599
+eh o tempo e os recursos Ainda são
+
+162
+00:07:45,840 --> 00:07:49,759
+amplos para eh fazer o contorno desses
+
+163
+00:07:48,599 --> 00:07:52,440
+riscos
+
+164
+00:07:49,759 --> 00:07:56,960
+ah na medida que os custos vão
+
+165
+00:07:52,440 --> 00:08:00,000
+aumentando os riscos costumam diminuir E
+
+166
+00:07:56,960 --> 00:08:03,280
+se o projeto não puder ser concluído
+
+167
+00:08:00,000 --> 00:08:07,080
+por razões técnicas ou limitações de
+
+168
+00:08:03,280 --> 00:08:08,840
+orçamento ou limitações de prazo etc
+
+169
+00:08:07,080 --> 00:08:12,520
+então normalmente isso vai ser
+
+170
+00:08:08,840 --> 00:08:15,479
+descoberto H cedo então isso são
+
+171
+00:08:12,520 --> 00:08:16,879
+vantagens ainda possui fase bem
+
+172
+00:08:15,479 --> 00:08:19,759
+definidas
+
+173
+00:08:16,879 --> 00:08:21,520
+e isso permite um acompanhamento do
+
+174
+00:08:19,759 --> 00:08:25,120
+desenvolvimento bastante
+
+175
+00:08:21,520 --> 00:08:27,639
+objetivo e ele modelo espiral ele é
+
+176
+00:08:25,120 --> 00:08:30,639
+adequado a projetos que são complexos
+
+177
+00:08:27,639 --> 00:08:33,519
+que possuem um alto risco
+
+178
+00:08:30,639 --> 00:08:36,599
+de falha por exemplo por justamente
+
+179
+00:08:33,519 --> 00:08:39,519
+porque por ele ser complexo por por os
+
+180
+00:08:36,599 --> 00:08:42,680
+requisitos serem não se conseguir medir
+
+181
+00:08:39,519 --> 00:08:45,680
+totalmente a a complexidade dos
+
+182
+00:08:42,680 --> 00:08:49,959
+requisitos e os requisitos são pouco
+
+183
+00:08:45,680 --> 00:08:51,440
+conhecidos e o esforço para eh levantar
+
+184
+00:08:49,959 --> 00:08:53,720
+esses requisitos analisar esses
+
+185
+00:08:51,440 --> 00:08:56,360
+requisitos é muito
+
+186
+00:08:53,720 --> 00:08:59,600
+grande desvantagens
+
+187
+00:08:56,360 --> 00:09:02,360
+eh não existe uma indicação Clara para a
+
+188
+00:08:59,600 --> 00:09:05,320
+equipe eh sobre a quantidade de trabalho
+
+189
+00:09:02,360 --> 00:09:07,240
+esperada para cada ciclo então o tempo
+
+190
+00:09:05,320 --> 00:09:09,560
+de desenvolvimento principalmente nas
+
+191
+00:09:07,240 --> 00:09:11,839
+primeiras fases pode ser difícil de
+
+192
+00:09:09,560 --> 00:09:11,839
+prever
+
+193
+00:09:12,360 --> 00:09:19,720
+ã Exige uma gerência bastante eficaz a
+
+194
+00:09:17,640 --> 00:09:22,680
+gerência a gerência desse tipo de
+
+195
+00:09:19,720 --> 00:09:24,680
+processo costuma ser complexa então o
+
+196
+00:09:22,680 --> 00:09:27,200
+gerente tem que ser experiente tem que
+
+197
+00:09:24,680 --> 00:09:30,640
+ser bastante eficiente
+
+198
+00:09:27,200 --> 00:09:32,839
+porque o movimento com complexo entre as
+
+199
+00:09:30,640 --> 00:09:34,519
+várias fases ao longo das várias
+
+200
+00:09:32,839 --> 00:09:39,320
+interações da espiral
+
+201
+00:09:34,519 --> 00:09:41,600
+é bastante difícil exige muita
+
+202
+00:09:39,320 --> 00:09:43,800
+eficiência por parte do gerente exige
+
+203
+00:09:41,600 --> 00:09:48,440
+bastante experiência
+
+204
+00:09:43,800 --> 00:09:51,640
+ã e esse esse tipo de modelo ele não é
+
+205
+00:09:48,440 --> 00:09:54,760
+recomendado para projetos de eh porte
+
+206
+00:09:51,640 --> 00:09:56,959
+pequeno ou médio e que os requisitos
+
+207
+00:09:54,760 --> 00:10:01,920
+sejam bem
+
+208
+00:09:56,959 --> 00:10:04,920
+conhecidos e nós temos uma variação do
+
+209
+00:10:01,920 --> 00:10:09,320
+modelo em cascata com redução de risco
+
+210
+00:10:04,920 --> 00:10:11,640
+que utiliza o conceito eh de espiral
+
+211
+00:10:09,320 --> 00:10:14,720
+Então como o modelo espiral Ele trabalha
+
+212
+00:10:11,640 --> 00:10:19,200
+muito com a redução de riscos Então se
+
+213
+00:10:14,720 --> 00:10:19,920
+aplica esse modelo espiral a ao modelo
+
+214
+00:10:19,200 --> 00:10:22,519
+em
+
+215
+00:10:19,920 --> 00:10:24,880
+Cascata Então
+
+216
+00:10:22,519 --> 00:10:28,480
+ele pode ser qualquer variação do modelo
+
+217
+00:10:24,880 --> 00:10:30,480
+em Cascata Então se aplica um modelo ã
+
+218
+00:10:28,480 --> 00:10:33,480
+fortemente focado em riscos
+
+219
+00:10:30,480 --> 00:10:37,480
+principalmente antes das fases de
+
+220
+00:10:33,480 --> 00:10:40,519
+levantamento e ou análise de requisitos
+
+221
+00:10:37,480 --> 00:10:43,600
+mas na verdade eu posso aplicar uma fase
+
+222
+00:10:40,519 --> 00:10:47,279
+de redução de riscos em antes de
+
+223
+00:10:43,600 --> 00:10:47,279
+qualquer fase do modelo em Cascata
+
+224
+00:10:47,560 --> 00:10:56,240
+ã então o objetivo de aplicar o conceito
+
+225
+00:10:52,519 --> 00:10:59,920
+do ã do modelo em espiral junto com o
+
+226
+00:10:56,240 --> 00:11:02,399
+modelo em Cascata é tentar ã
+
+227
+00:10:59,920 --> 00:11:05,040
+diminuir a possibilidade que os
+
+228
+00:11:02,399 --> 00:11:09,399
+requisitos sejam mal definidos então
+
+229
+00:11:05,040 --> 00:11:12,639
+tenta-se Eh com essa aplicação
+
+230
+00:11:09,399 --> 00:11:15,480
+da da União do modelo espiral com modelo
+
+231
+00:11:12,639 --> 00:11:20,320
+em Cascata que os requisitos sejam bem
+
+232
+00:11:15,480 --> 00:11:23,360
+definidos ah nas fases iniciais
+
+233
+00:11:20,320 --> 00:11:25,360
+Então antes do início do processo em
+
+234
+00:11:23,360 --> 00:11:28,480
+Cascata se acrescenta uma fase de
+
+235
+00:11:25,360 --> 00:11:30,680
+redução uma fase de redução de riscos e
+
+236
+00:11:28,480 --> 00:11:33,279
+se aplica diversas técnicas para tornar
+
+237
+00:11:30,680 --> 00:11:35,760
+os requisitos mais estáveis e como eu
+
+238
+00:11:33,279 --> 00:11:37,480
+falei eu posso criar eu posso eu posso
+
+239
+00:11:35,760 --> 00:11:40,320
+inserir uma fase Extra de redução de
+
+240
+00:11:37,480 --> 00:11:42,920
+riscos antes de qualquer fase do projeto
+
+241
+00:11:40,320 --> 00:11:45,760
+aliás antes de qualquer fase do processo
+
+242
+00:11:42,920 --> 00:11:47,760
+antes da análise antes do projeto antes
+
+243
+00:11:45,760 --> 00:11:49,880
+da codificação antes dos Testes Se isso
+
+244
+00:11:47,760 --> 00:11:52,720
+for considerado necessário
+
+245
+00:11:49,880 --> 00:11:54,560
+eh algumas técnicas utilizadas Essa não
+
+246
+00:11:52,720 --> 00:11:56,800
+é uma lista exaustiva podem ser
+
+247
+00:11:54,560 --> 00:11:59,200
+utilizadas outras técnicas são
+
+248
+00:11:56,800 --> 00:12:02,160
+desenvolver protótipos de interface com
+
+249
+00:11:59,200 --> 00:12:03,800
+com um usuário para que os requisitos
+
+250
+00:12:02,160 --> 00:12:06,880
+sejam melhor compreendidos e a
+
+251
+00:12:03,800 --> 00:12:09,040
+arquitetura correta seja adotada ah
+
+252
+00:12:06,880 --> 00:12:11,200
+criar storyboards com usuário
+
+253
+00:12:09,040 --> 00:12:14,279
+apresentando imagens para descrever
+
+254
+00:12:11,200 --> 00:12:16,560
+cenários e situações de uso do sistema
+
+255
+00:12:14,279 --> 00:12:19,079
+conduzir tantas entrevistas quanto
+
+256
+00:12:16,560 --> 00:12:21,399
+necessários com os usuários e clientes
+
+257
+00:12:19,079 --> 00:12:23,839
+filmar os usuários para compreender como
+
+258
+00:12:21,399 --> 00:12:25,720
+o trabalho funciona realmente e aplicar
+
+259
+00:12:23,839 --> 00:12:27,480
+diversas outras técnicas para
+
+260
+00:12:25,720 --> 00:12:31,560
+identificação de requisitos como
+
+261
+00:12:27,480 --> 00:12:37,120
+tempestade cerebral grupo focal
+
+262
+00:12:31,560 --> 00:12:39,800
+etc um outro ã modelo de de
+
+263
+00:12:37,120 --> 00:12:42,079
+ã processo de desenvolvimento é o
+
+264
+00:12:39,800 --> 00:12:45,839
+desenvolvimento evolucionário ou
+
+265
+00:12:42,079 --> 00:12:50,279
+incremental em que se é feita uma
+
+266
+00:12:45,839 --> 00:12:52,160
+descrição do esboço do software e se
+
+267
+00:12:50,279 --> 00:12:53,760
+executam várias atividades concorrentes
+
+268
+00:12:52,160 --> 00:12:55,959
+onde se é feita especificação
+
+269
+00:12:53,760 --> 00:12:57,880
+desenvolvimento e validação do produto e
+
+270
+00:12:55,959 --> 00:12:59,800
+se produzem várias versões uma versão
+
+271
+00:12:57,880 --> 00:13:02,800
+Inicial diversas versões intermediárias
+
+272
+00:12:59,800 --> 00:13:07,760
+até atingir a versão final
+
+273
+00:13:02,800 --> 00:13:10,519
+eh Então esse processo ele desenvolve
+
+274
+00:13:07,760 --> 00:13:13,760
+uma implementação Inicial expõe o
+
+275
+00:13:10,519 --> 00:13:17,360
+resultado ao usuário e de acordo com o
+
+276
+00:13:13,760 --> 00:13:20,079
+parecer do usuário se faz aprimoramentos
+
+277
+00:13:17,360 --> 00:13:22,160
+produzindo diversas versões até que o
+
+278
+00:13:20,079 --> 00:13:25,920
+software seja considerado
+
+279
+00:13:22,160 --> 00:13:27,480
+adequado eh Então em vez de ter
+
+280
+00:13:25,920 --> 00:13:29,680
+atividades de especificação
+
+281
+00:13:27,480 --> 00:13:32,959
+desenvolvimento e validação
+
+282
+00:13:29,680 --> 00:13:35,199
+separadas todo esse trabalho é realizado
+
+283
+00:13:32,959 --> 00:13:39,360
+de forma concorrente com retorno rápido
+
+284
+00:13:35,199 --> 00:13:40,440
+do do cliente das partes interessadas o
+
+285
+00:13:39,360 --> 00:13:42,760
+problema do desenvolvimento
+
+286
+00:13:40,440 --> 00:13:44,199
+evolucionário é que muitas vezes ele
+
+287
+00:13:42,760 --> 00:13:47,800
+pode
+
+288
+00:13:44,199 --> 00:13:50,839
+eh se tornar o desenvolvimento clássico
+
+289
+00:13:47,800 --> 00:13:53,519
+de desenvolver e
+
+290
+00:13:50,839 --> 00:13:54,759
+testar bom então Existem algumas
+
+291
+00:13:53,519 --> 00:13:58,040
+variações existe o desenvolvimento
+
+292
+00:13:54,759 --> 00:14:00,800
+evolucionário exploratório e existe o
+
+293
+00:13:58,040 --> 00:14:03,079
+desenvolvimento ário com protótipos
+
+294
+00:14:00,800 --> 00:14:06,040
+descartáveis então no desenvolvimento
+
+295
+00:14:03,079 --> 00:14:08,519
+evolucionário exploratório h o objetivo
+
+296
+00:14:06,040 --> 00:14:12,000
+é trabalhar fortemente com cliente
+
+297
+00:14:08,519 --> 00:14:14,720
+eh a fim de forma que os os requisitos
+
+298
+00:14:12,000 --> 00:14:19,399
+sejam bem definidos e que se entregue eh
+
+299
+00:14:14,720 --> 00:14:22,320
+logo um sistema eh final concluído
+
+300
+00:14:19,399 --> 00:14:25,320
+ã então o
+
+301
+00:14:22,320 --> 00:14:27,160
+desenvolvimento ele se inicia com várias
+
+302
+00:14:25,320 --> 00:14:33,040
+entrevistas com várias
+
+303
+00:14:27,160 --> 00:14:33,040
+eh interações com as partes interessadas
+
+304
+00:14:33,560 --> 00:14:39,079
+eh não desculpe e o desenvolvimento ele
+
+305
+00:14:36,639 --> 00:14:40,759
+se inicia com as pes do sistema que são
+
+306
+00:14:39,079 --> 00:14:43,800
+compreendidas
+
+307
+00:14:40,759 --> 00:14:46,279
+ã e depois o sistema ele vai evoluindo
+
+308
+00:14:43,800 --> 00:14:48,279
+com acréscimo de novas características
+
+309
+00:14:46,279 --> 00:14:50,560
+na medida que elas são propostas pelo
+
+310
+00:14:48,279 --> 00:14:53,120
+cliente
+
+311
+00:14:50,560 --> 00:14:55,320
+Ahã já o desenvolvimento evolucionário
+
+312
+00:14:53,120 --> 00:14:57,839
+com protótipos descartáveis o nome já
+
+313
+00:14:55,320 --> 00:14:59,440
+diz são gerados muitos protótipos então
+
+314
+00:14:57,839 --> 00:15:02,040
+o objetivo é com compreender os
+
+315
+00:14:59,440 --> 00:15:03,759
+requisitos do cliente na verdade a
+
+316
+00:15:02,040 --> 00:15:05,560
+técnica de prototipação é muito
+
+317
+00:15:03,759 --> 00:15:06,560
+utilizada para compreender os requisitos
+
+318
+00:15:05,560 --> 00:15:08,120
+do cliente não somente no
+
+319
+00:15:06,560 --> 00:15:11,000
+desenvolvimento evolucionário mas em
+
+320
+00:15:08,120 --> 00:15:14,079
+outras em outros processos e a partir
+
+321
+00:15:11,000 --> 00:15:17,320
+desses protótipos se desenvolve uma
+
+322
+00:15:14,079 --> 00:15:22,160
+melhor compreensão dos requisitos então
+
+323
+00:15:17,320 --> 00:15:25,399
+O protótipo ele se concentra em auxiliar
+
+324
+00:15:22,160 --> 00:15:26,880
+a na compreensão dos requisitos na
+
+325
+00:15:25,399 --> 00:15:29,040
+medida em que são feitos experimentos
+
+326
+00:15:26,880 --> 00:15:30,959
+com patos requisitos que estejam mal
+
+327
+00:15:29,040 --> 00:15:33,040
+compreendidas Então se apresenta os
+
+328
+00:15:30,959 --> 00:15:34,759
+protótipos pros stakeholders paraas
+
+329
+00:15:33,040 --> 00:15:37,079
+partes interessadas e se faz as
+
+330
+00:15:34,759 --> 00:15:40,399
+modificações necessárias a partir dos
+
+331
+00:15:37,079 --> 00:15:40,399
+pareceres que eles fornecerem
+
+332
+00:15:40,720 --> 00:15:46,519
+Ahã eventualmente o desenvolvimento
+
+333
+00:15:44,000 --> 00:15:48,079
+evolucionário ele pode ser mais eficaz
+
+334
+00:15:46,519 --> 00:15:50,360
+que o modelo em
+
+335
+00:15:48,079 --> 00:15:52,120
+cascata no momento que ele atende as
+
+336
+00:15:50,360 --> 00:15:54,360
+necessidades de forma mais imediata dos
+
+337
+00:15:52,120 --> 00:15:56,680
+clientes gera menos
+
+338
+00:15:54,360 --> 00:15:59,519
+documentação a especificação ela pode
+
+339
+00:15:56,680 --> 00:16:01,360
+ser desenvolvida gradativamente já é um
+
+340
+00:15:59,519 --> 00:16:05,000
+precursor dos
+
+341
+00:16:01,360 --> 00:16:07,639
+ã modelos ágeis ou modelos interativos
+
+342
+00:16:05,000 --> 00:16:08,839
+incrementais E no momento que os
+
+343
+00:16:07,639 --> 00:16:11,399
+usuários eles desenvolvem uma
+
+344
+00:16:08,839 --> 00:16:13,319
+compreensão melhor do dos problemas
+
+345
+00:16:11,399 --> 00:16:15,279
+então isso vai se refletir no software
+
+346
+00:16:13,319 --> 00:16:17,759
+em termos que novos requisitos vão ser
+
+347
+00:16:15,279 --> 00:16:21,079
+identificados requisitos anteriores H
+
+348
+00:16:17,759 --> 00:16:24,079
+vão sofrendo modificações bom mas
+
+349
+00:16:21,079 --> 00:16:26,880
+desvantagens esse processo ele possui
+
+350
+00:16:24,079 --> 00:16:29,399
+várias desvantagens e as três principais
+
+351
+00:16:26,880 --> 00:16:31,160
+são as mais graves então sobre a
+
+352
+00:16:29,399 --> 00:16:34,079
+perspectiva de Engenharia e de
+
+353
+00:16:31,160 --> 00:16:35,880
+gerenciamento os três problemas são o
+
+354
+00:16:34,079 --> 00:16:39,800
+progresso ele não é
+
+355
+00:16:35,880 --> 00:16:43,360
+visível ah os gerentes
+
+356
+00:16:39,800 --> 00:16:46,959
+eles para saberem se o processo tá
+
+357
+00:16:43,360 --> 00:16:50,480
+realmente evoluindo a contento eles
+
+358
+00:16:46,959 --> 00:16:52,199
+precisam de alguma maneira medir o o
+
+359
+00:16:50,480 --> 00:16:54,880
+progresso do software e isso é muito
+
+360
+00:16:52,199 --> 00:16:57,839
+difícil de fazer adotando esse processo
+
+361
+00:16:54,880 --> 00:17:00,279
+de desenvolvimento um outro problema
+
+362
+00:16:57,839 --> 00:17:03,600
+eh como os sistemas eles costumam ser
+
+363
+00:17:00,279 --> 00:17:06,439
+desenvolvidos rapidamente então
+
+364
+00:17:03,600 --> 00:17:08,640
+a não é produzido muita documentação
+
+365
+00:17:06,439 --> 00:17:10,360
+basicamente são produzidos só protótipos
+
+366
+00:17:08,640 --> 00:17:14,280
+então
+
+367
+00:17:10,360 --> 00:17:16,559
+Eh muitas versões do sistema acabam
+
+368
+00:17:14,280 --> 00:17:19,000
+ficando somente no código ou somente em
+
+369
+00:17:16,559 --> 00:17:21,160
+protótipos e não tem documentação de
+
+370
+00:17:19,000 --> 00:17:23,120
+apoio para ela isso pode levar ao
+
+371
+00:17:21,160 --> 00:17:25,720
+desgaste rápido do
+
+372
+00:17:23,120 --> 00:17:27,959
+software em termos de muitas
+
+373
+00:17:25,720 --> 00:17:31,720
+modificações sem atualização da
+
+374
+00:17:27,959 --> 00:17:35,960
+documentação sem refatoração correta
+
+375
+00:17:31,720 --> 00:17:39,440
+Ah E isso também é uma está relacionado
+
+376
+00:17:35,960 --> 00:17:41,960
+com com o terceiro problema que o
+
+377
+00:17:39,440 --> 00:17:46,440
+software é muitas vezes mal estruturado
+
+378
+00:17:41,960 --> 00:17:49,320
+e ele tá ele muitas vezes ele já é
+
+379
+00:17:46,440 --> 00:17:51,679
+entregue com desgaste ou seja ele a
+
+380
+00:17:49,320 --> 00:17:54,159
+estrutura do software ele sofreu foi
+
+381
+00:17:51,679 --> 00:17:57,880
+corrompida pelas constantes
+
+382
+00:17:54,159 --> 00:17:59,960
+alterações então isso faz com que fazer
+
+383
+00:17:57,880 --> 00:18:04,120
+modificações no s software se torne cada
+
+384
+00:17:59,960 --> 00:18:09,280
+vez mais complexo mais difícil e mais
+
+385
+00:18:04,120 --> 00:18:11,720
+caro então esse tipo de de processo de
+
+386
+00:18:09,280 --> 00:18:13,960
+desenvolvimento evolucionário é pouco
+
+387
+00:18:11,720 --> 00:18:18,919
+melhor que o processo de desenvolvimento
+
+388
+00:18:13,960 --> 00:18:23,320
+ã desenvolver e corrigir tá então para
+
+389
+00:18:18,919 --> 00:18:25,640
+sistemas pequenos e talvez de médio
+
+390
+00:18:23,320 --> 00:18:29,080
+embora isso já seja bem mais arriscado
+
+391
+00:18:25,640 --> 00:18:30,919
+essa abordagem ela pode ser em algum
+
+392
+00:18:29,080 --> 00:18:33,360
+situações uma
+
+393
+00:18:30,919 --> 00:18:35,760
+alternativa talvez em situações em que o
+
+394
+00:18:33,360 --> 00:18:38,120
+prazo seja muito curto mas ela é uma
+
+395
+00:18:35,760 --> 00:18:40,480
+alternativa muito arriscada no momento
+
+396
+00:18:38,120 --> 00:18:43,360
+em que o software ele já pode ser
+
+397
+00:18:40,480 --> 00:18:45,000
+entregue com muito desgaste muito ele
+
+398
+00:18:43,360 --> 00:18:47,039
+pode ter sido ter sofrido muitas
+
+399
+00:18:45,000 --> 00:18:48,720
+alterações e essas alterações esse
+
+400
+00:18:47,039 --> 00:18:51,400
+código não foi refatorado de forma
+
+401
+00:18:48,720 --> 00:18:53,240
+adequada não possui documentação para
+
+402
+00:18:51,400 --> 00:18:56,440
+apoiar evoluções
+
+403
+00:18:53,240 --> 00:18:58,799
+então para sistemas de grande porte e
+
+404
+00:18:56,440 --> 00:19:00,480
+que o tempo de desenvolvimento é muito
+
+405
+00:18:58,799 --> 00:19:02,919
+longo essa abordagem é totalmente
+
+406
+00:19:00,480 --> 00:19:02,919
+inviável
+
+407
+00:19:03,000 --> 00:19:09,240
+Ah nós temos uma evolução dessa
+
+408
+00:19:06,320 --> 00:19:12,840
+abordagem que é a prototipação
+
+409
+00:19:09,240 --> 00:19:15,640
+evolucionária em que ela se trabalha com
+
+410
+00:19:12,840 --> 00:19:19,360
+protótipos mais sérios protótipos que
+
+411
+00:19:15,640 --> 00:19:22,320
+são levar são desenvolvidos com eh maior
+
+412
+00:19:19,360 --> 00:19:25,320
+seriedade Então ela trabalha com uma
+
+413
+00:19:22,320 --> 00:19:28,080
+fase de concepção da Concepção Inicial
+
+414
+00:19:25,320 --> 00:19:29,960
+Depois ela faz ela passa por uma fase de
+
+415
+00:19:28,080 --> 00:19:33,320
+projeto implementação do protótipo
+
+416
+00:19:29,960 --> 00:19:36,440
+Inicial E aí se testa O protótipo não é
+
+417
+00:19:33,320 --> 00:19:39,799
+aceitável então ele é refinado e ele
+
+418
+00:19:36,440 --> 00:19:42,720
+fica nesse ciclo até ele ser considerado
+
+419
+00:19:39,799 --> 00:19:45,240
+aceitável se o protótipo é aceitável
+
+420
+00:19:42,720 --> 00:19:48,200
+então o software é finalizado e o
+
+421
+00:19:45,240 --> 00:19:51,000
+produto é liberado bom
+
+422
+00:19:48,200 --> 00:19:54,320
+ã essa técnica de prototipação
+
+423
+00:19:51,000 --> 00:19:57,360
+evolucionária ela se baseia
+
+424
+00:19:54,320 --> 00:20:01,360
+na na técnica de prototipação corner
+
+425
+00:19:57,360 --> 00:20:03,760
+Stone que são protótipos desenvolvidos
+
+426
+00:20:01,360 --> 00:20:06,200
+com mais seriedade com bastante
+
+427
+00:20:03,760 --> 00:20:08,960
+planejamento e com mais
+
+428
+00:20:06,200 --> 00:20:12,080
+cuidado então O protótipo ele vai ser
+
+429
+00:20:08,960 --> 00:20:14,200
+parte do sistema final ele vai evoluindo
+
+430
+00:20:12,080 --> 00:20:16,480
+até que o software ele possa ser
+
+431
+00:20:14,200 --> 00:20:19,520
+entregue
+
+432
+00:20:16,480 --> 00:20:21,600
+Ahã ele preconiza que a equipe trabalha
+
+433
+00:20:19,520 --> 00:20:24,039
+com cliente e outras partes interessadas
+
+434
+00:20:21,600 --> 00:20:25,840
+os aspectos que são mais visíveis do
+
+435
+00:20:24,039 --> 00:20:27,640
+software basicamente em termos de
+
+436
+00:20:25,840 --> 00:20:29,400
+interface
+
+437
+00:20:27,640 --> 00:20:30,919
+e
+
+438
+00:20:29,400 --> 00:20:33,679
+vão ser produzidos então vários
+
+439
+00:20:30,919 --> 00:20:36,120
+protótipos até que o produto seja
+
+440
+00:20:33,679 --> 00:20:39,960
+aceitável
+
+441
+00:20:36,120 --> 00:20:42,280
+vantagens quando o cliente ele tiver
+
+442
+00:20:39,960 --> 00:20:44,760
+dificuldades em comunicar os seus
+
+443
+00:20:42,280 --> 00:20:48,039
+requisitos O que é bastante
+
+444
+00:20:44,760 --> 00:20:49,960
+frequente esse modelo esse esse processo
+
+445
+00:20:48,039 --> 00:20:53,159
+de desenvolvimento pode ser útil
+
+446
+00:20:49,960 --> 00:20:55,320
+ã também situações em que nem equipe nem
+
+447
+00:20:53,159 --> 00:20:58,080
+o cliente conhecem bem os requisitos
+
+448
+00:20:55,320 --> 00:21:00,520
+então a prototipação evolucionária pode
+
+449
+00:20:58,080 --> 00:21:03,240
+ser vantajosa nessas
+
+450
+00:21:00,520 --> 00:21:07,679
+situações porém
+
+451
+00:21:03,240 --> 00:21:10,240
+ã tem várias desvantagens ela
+
+452
+00:21:07,679 --> 00:21:11,799
+é é difícil de prever o tempo de
+
+453
+00:21:10,240 --> 00:21:14,600
+desenvolvimento
+
+454
+00:21:11,799 --> 00:21:17,240
+eh como já foi falado o gerente Tem
+
+455
+00:21:14,600 --> 00:21:19,520
+dificuldades em saber o se o processo
+
+456
+00:21:17,240 --> 00:21:23,400
+está seguindo a contento ou não
+
+457
+00:21:19,520 --> 00:21:25,159
+ah Além disso o projeto ele é difícil de
+
+458
+00:21:23,400 --> 00:21:28,279
+gerir porque
+
+459
+00:21:25,159 --> 00:21:31,360
+ã é difícil identificar quando a quando
+
+460
+00:21:28,279 --> 00:21:35,039
+C da fase foi realmente concluída E como
+
+461
+00:21:31,360 --> 00:21:38,240
+eu falei esse tipo de processo ele pode
+
+462
+00:21:35,039 --> 00:21:39,919
+acabar se tornando o modelo codificar e
+
+463
+00:21:38,240 --> 00:21:43,799
+consertar
+
+464
+00:21:39,919 --> 00:21:46,320
+Ah é preciso garantir que o processo ele
+
+465
+00:21:43,799 --> 00:21:48,200
+realmente ele Identifique as
+
+466
+00:21:46,320 --> 00:21:51,400
+necessidades do
+
+467
+00:21:48,200 --> 00:21:53,520
+sistema e devem ser os requisitos eles
+
+468
+00:21:51,400 --> 00:21:55,960
+devem sofrer uma análise e produzir um
+
+469
+00:21:53,520 --> 00:21:57,520
+projeto realista antes de realmente se
+
+470
+00:21:55,960 --> 00:21:59,720
+iniciar a
+
+471
+00:21:57,520 --> 00:22:03,360
+codificação
+
+472
+00:21:59,720 --> 00:22:05,120
+e é isso nós terminamos a primeira a
+
+473
+00:22:03,360 --> 00:22:10,320
+segunda fase
+
+474
+00:22:05,120 --> 00:22:13,559
+do do tema de processos prescritivos eu
+
+475
+00:22:10,320 --> 00:22:16,559
+espero que essa aula tenha sido eh
+
+476
+00:22:13,559 --> 00:22:19,679
+adequada tenha sido útil para vocês eu
+
+477
+00:22:16,559 --> 00:22:22,159
+agradeço a atenção e nós nos vemos na
+
+478
+00:22:19,679 --> 00:22:22,159
+próxima
+
+479
+00:22:24,960 --> 00:22:27,960
+aula
+

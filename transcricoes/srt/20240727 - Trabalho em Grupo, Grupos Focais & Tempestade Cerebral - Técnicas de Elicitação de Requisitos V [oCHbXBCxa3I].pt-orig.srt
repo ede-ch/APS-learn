@@ -1,0 +1,1732 @@
+1
+00:00:01,240 --> 00:00:05,279
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,080 --> 00:00:07,279
+de software com ênfase uml Eu sou
+
+3
+00:00:05,279 --> 00:00:09,120
+professor jis Gets e eu já atuo na área
+
+4
+00:00:07,279 --> 00:00:10,639
+de modelagem de software há vários anos
+
+5
+00:00:09,120 --> 00:00:12,160
+eu tenho quatro livros publicados sobre
+
+6
+00:00:10,639 --> 00:00:13,519
+o assunto e eu já ministrei diversas
+
+7
+00:00:12,160 --> 00:00:14,960
+palestras e cursos técnicos sobre
+
+8
+00:00:13,519 --> 00:00:17,920
+modelagem de software utilizando a
+
+9
+00:00:14,960 --> 00:00:20,119
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,920 --> 00:00:23,800
+continuidade ao tema sobre elicitação de
+
+11
+00:00:20,119 --> 00:00:26,119
+requisitos dessa vez abordando técnicas
+
+12
+00:00:23,800 --> 00:00:28,800
+de análise requisitos em grupo como
+
+13
+00:00:26,119 --> 00:00:31,640
+trabalho em grupo grupos focais e
+
+14
+00:00:28,800 --> 00:00:34,160
+tempestade cerebral Então vamos iniciar
+
+15
+00:00:31,640 --> 00:00:34,160
+a nossa
+
+16
+00:00:40,719 --> 00:00:45,079
+aula vamos começar falando sobre o
+
+17
+00:00:42,920 --> 00:00:48,640
+trabalho em grupo Então essa é uma
+
+18
+00:00:45,079 --> 00:00:52,199
+técnica bastante utilizada e já um pouco
+
+19
+00:00:48,640 --> 00:00:54,559
+antiga mas a condução dessa técnica pode
+
+20
+00:00:52,199 --> 00:00:56,800
+ser um pouco árdua dependendo do
+
+21
+00:00:54,559 --> 00:01:02,079
+entrosamento do grupo
+
+22
+00:00:56,800 --> 00:01:05,920
+eh e também da da questão de
+
+23
+00:01:02,079 --> 00:01:07,240
+ã conflitos que podem existir entre as
+
+24
+00:01:05,920 --> 00:01:09,799
+partes
+
+25
+00:01:07,240 --> 00:01:12,200
+interessadas então no trabalho em grupo
+
+26
+00:01:09,799 --> 00:01:14,640
+partes interessadas diferentes elas são
+
+27
+00:01:12,200 --> 00:01:17,400
+convidadas para participar do referido
+
+28
+00:01:14,640 --> 00:01:20,640
+grupo e dessa forma colaborar na
+
+29
+00:01:17,400 --> 00:01:20,640
+elicitação dos
+
+30
+00:01:21,000 --> 00:01:27,600
+requisitos esse tipo de técnica ele
+
+31
+00:01:24,720 --> 00:01:29,200
+permite um ambiente cooperativo em que
+
+32
+00:01:27,600 --> 00:01:32,200
+várias pessoas várias partes
+
+33
+00:01:29,200 --> 00:01:33,200
+interessadas colaboram para identificar
+
+34
+00:01:32,200 --> 00:01:36,640
+os
+
+35
+00:01:33,200 --> 00:01:39,079
+requisitos ela é efetiva para resolver
+
+36
+00:01:36,640 --> 00:01:43,560
+conflitos entre as partes interessadas
+
+37
+00:01:39,079 --> 00:01:46,439
+desde que haja boa vontade entre as
+
+38
+00:01:43,560 --> 00:01:48,399
+partes interessadas assim os os
+
+39
+00:01:46,439 --> 00:01:51,719
+possíveis conflitos entre os requisitos
+
+40
+00:01:48,399 --> 00:01:56,039
+H podem ser discutidos durante a reunião
+
+41
+00:01:51,719 --> 00:01:58,439
+então conflitos podem ocorrer quando uma
+
+42
+00:01:56,039 --> 00:01:59,880
+parte interessada deseja que um
+
+43
+00:01:58,439 --> 00:02:01,759
+requisito tenha um determinado comp
+
+44
+00:01:59,880 --> 00:02:05,360
+comportamento e outra parte interessada
+
+45
+00:02:01,759 --> 00:02:08,920
+deseja um comportamento diferente
+
+46
+00:02:05,360 --> 00:02:10,840
+Ah então existem situações em que o
+
+47
+00:02:08,920 --> 00:02:13,319
+trabalho em grupo ajuda a resolver esses
+
+48
+00:02:10,840 --> 00:02:15,040
+conflitos ajuda as pessoas a chegarem em
+
+49
+00:02:13,319 --> 00:02:18,360
+um
+
+50
+00:02:15,040 --> 00:02:20,840
+consenso bom então os aspectos
+
+51
+00:02:18,360 --> 00:02:23,280
+requisitos eles são negociados se
+
+52
+00:02:20,840 --> 00:02:26,160
+produzem sugestões de como solucionar
+
+53
+00:02:23,280 --> 00:02:27,920
+esses conflitos durante as negociações e
+
+54
+00:02:26,160 --> 00:02:29,920
+as partes interessadas escrevem
+
+55
+00:02:27,920 --> 00:02:33,440
+comentários sobre os requisitos do
+
+56
+00:02:29,920 --> 00:02:36,400
+produto sugerindo formas de solucionar
+
+57
+00:02:33,440 --> 00:02:36,400
+esses conflitos
+
+58
+00:02:37,920 --> 00:02:46,280
+ah na verdade a negociação é uma parte
+
+59
+00:02:42,920 --> 00:02:49,200
+bastante espinhosa da engenharia de
+
+60
+00:02:46,280 --> 00:02:52,519
+requisitos podem H surgir conflitos por
+
+61
+00:02:49,200 --> 00:02:52,519
+n motivos
+
+62
+00:02:53,000 --> 00:03:00,120
+Ah
+
+63
+00:02:55,560 --> 00:03:03,599
+então quando as pessoas são maduras após
+
+64
+00:03:00,120 --> 00:03:06,959
+uma discussão civilizada e saudável
+
+65
+00:03:03,599 --> 00:03:09,799
+e se pode se chegar um consenso e uma
+
+66
+00:03:06,959 --> 00:03:13,959
+parte interessada admitir que
+
+67
+00:03:09,799 --> 00:03:16,840
+a a visão da outra é melhor que a dela
+
+68
+00:03:13,959 --> 00:03:19,040
+isso não é não é admitir que alguém tem
+
+69
+00:03:16,840 --> 00:03:22,879
+uma ideia melhor não
+
+70
+00:03:19,040 --> 00:03:25,040
+é não é uma fraqueza pelo contrário se
+
+71
+00:03:22,879 --> 00:03:28,400
+demonstra que a pessoa é
+
+72
+00:03:25,040 --> 00:03:30,920
+madura que a pessoa é racional existem
+
+73
+00:03:28,400 --> 00:03:34,480
+situações que resolução de conflitos
+
+74
+00:03:30,920 --> 00:03:37,400
+pode não ser tão simples nós isso é
+
+75
+00:03:34,480 --> 00:03:39,879
+uma isso vai gerar algumas aulas no
+
+76
+00:03:37,400 --> 00:03:43,319
+futuro negociação de requisitos
+
+77
+00:03:39,879 --> 00:03:47,080
+tem bastante material para ser falado
+
+78
+00:03:43,319 --> 00:03:48,879
+Ah mas existe situações em que a
+
+79
+00:03:47,080 --> 00:03:52,200
+negociação de requisitos pode ser
+
+80
+00:03:48,879 --> 00:03:53,720
+bastante complexa bom ah alguns
+
+81
+00:03:52,200 --> 00:03:57,239
+problemas do trabalho em
+
+82
+00:03:53,720 --> 00:04:00,560
+grupo ele exige muito mais esforço
+
+83
+00:03:57,239 --> 00:04:05,040
+quando comparado a outras técnicas mais
+
+84
+00:04:00,560 --> 00:04:07,799
+como entrevistas questionários pesquisas
+
+85
+00:04:05,040 --> 00:04:09,400
+ah existe um problema que nem sempre
+
+86
+00:04:07,799 --> 00:04:10,799
+possível reunir todas as partes
+
+87
+00:04:09,400 --> 00:04:13,799
+interessadas
+
+88
+00:04:10,799 --> 00:04:15,519
+necessárias porque muitas das partes
+
+89
+00:04:13,799 --> 00:04:18,320
+necessárias muitas das partes
+
+90
+00:04:15,519 --> 00:04:22,079
+interessadas podem ser muito
+
+91
+00:04:18,320 --> 00:04:24,080
+ocupadas os horários delas Não batem e
+
+92
+00:04:22,079 --> 00:04:26,040
+muitas das partes interessadas elas vão
+
+93
+00:04:24,080 --> 00:04:28,759
+ser compostas por usuários Chaves que
+
+94
+00:04:26,040 --> 00:04:30,520
+costumam ser muito caros para a empresa
+
+95
+00:04:28,759 --> 00:04:33,840
+e muitas vezes eles não podem ser
+
+96
+00:04:30,520 --> 00:04:35,560
+dispensados durante muito tempo então às
+
+97
+00:04:33,840 --> 00:04:37,560
+vezes por uma questão de conflito de
+
+98
+00:04:35,560 --> 00:04:39,600
+horário disponibilidade das partes
+
+99
+00:04:37,560 --> 00:04:42,560
+interessadas não é possível reunir todas
+
+100
+00:04:39,600 --> 00:04:45,360
+então o objetivo do trabalho em grupo
+
+101
+00:04:42,560 --> 00:04:48,080
+pode ser um pouco
+
+102
+00:04:45,360 --> 00:04:51,240
+prejudicado e existem as situações
+
+103
+00:04:48,080 --> 00:04:54,280
+políticas tensas em que a negociação é
+
+104
+00:04:51,240 --> 00:04:56,840
+difícil então essa técnica pode ser
+
+105
+00:04:54,280 --> 00:04:59,120
+menos efetiva por causa disso mas o
+
+106
+00:04:56,840 --> 00:05:02,639
+problema não é tanto da técnica é mais
+
+107
+00:04:59,120 --> 00:05:05,080
+das pessoas existem pessoas que não
+
+108
+00:05:02,639 --> 00:05:08,280
+admitem estar erradas ou não admitem
+
+109
+00:05:05,080 --> 00:05:10,080
+ceder E essas são pessoas problemáticas
+
+110
+00:05:08,280 --> 00:05:11,840
+nesse tipo de de negociação de
+
+111
+00:05:10,080 --> 00:05:14,960
+requisitos como eu falei o trabalho em
+
+112
+00:05:11,840 --> 00:05:18,600
+grupo ele ajuda a solucionar muitos dos
+
+113
+00:05:14,960 --> 00:05:22,680
+conflitos muitos das
+
+114
+00:05:18,600 --> 00:05:22,680
+das dos problemas de
+
+115
+00:05:23,199 --> 00:05:27,800
+eh basicamente conflitos entre entre
+
+116
+00:05:26,360 --> 00:05:31,080
+partes interessadas que T ideias
+
+117
+00:05:27,800 --> 00:05:34,680
+diferentes então quando se enra contra
+
+118
+00:05:31,080 --> 00:05:38,400
+quando o grupo é composto de pessoas
+
+119
+00:05:34,680 --> 00:05:41,000
+civilizadas maduras e com boa vontade o
+
+120
+00:05:38,400 --> 00:05:45,000
+trabalho em grupo ajuda a resolver
+
+121
+00:05:41,000 --> 00:05:47,080
+muitos dos conflitos agora quando o
+
+122
+00:05:45,000 --> 00:05:52,120
+problema é com as pessoas que não
+
+123
+00:05:47,080 --> 00:05:54,360
+aceitam ceder aí esse esse essa técnica
+
+124
+00:05:52,120 --> 00:05:55,680
+pode apresentar problemas como eu falei
+
+125
+00:05:54,360 --> 00:05:59,759
+nós vamos estudar negociação de
+
+126
+00:05:55,680 --> 00:06:01,639
+requisitos em outras áreas quando Ah o o
+
+127
+00:05:59,759 --> 00:06:03,199
+tema sobre engenheria requisitos estiver
+
+128
+00:06:01,639 --> 00:06:05,560
+mais
+
+129
+00:06:03,199 --> 00:06:07,960
+adiantado bom eu vou falar agora sobre
+
+130
+00:06:05,560 --> 00:06:09,960
+grupos focais um grupo focal não deixa
+
+131
+00:06:07,960 --> 00:06:12,240
+de ser um trabalho em grupo mas ele é um
+
+132
+00:06:09,960 --> 00:06:17,199
+pouco mais especializado
+
+133
+00:06:12,240 --> 00:06:20,199
+Ah então é necessário às vezes eh
+
+134
+00:06:17,199 --> 00:06:23,240
+consultar o grupo de partes interessadas
+
+135
+00:06:20,199 --> 00:06:27,000
+como ela fosse uma entidade única para
+
+136
+00:06:23,240 --> 00:06:30,360
+obter informações o objetivo é evitar
+
+137
+00:06:27,000 --> 00:06:33,919
+conflitos ou ao menos gerar esses
+
+138
+00:06:30,360 --> 00:06:35,000
+conflitos e já tentar direcioná-los para
+
+139
+00:06:33,919 --> 00:06:37,840
+serem
+
+140
+00:06:35,000 --> 00:06:39,880
+solucionados e se acredita que o grupo
+
+141
+00:06:37,840 --> 00:06:42,880
+ele tem respostas melhores que os
+
+142
+00:06:39,880 --> 00:06:42,880
+indivíduos
+
+143
+00:06:43,120 --> 00:06:49,479
+separados os grupos focais eles costumam
+
+144
+00:06:46,080 --> 00:06:51,599
+ser reuniões informais em que as partes
+
+145
+00:06:49,479 --> 00:06:52,720
+interessadas elas opinam sobre um
+
+146
+00:06:51,599 --> 00:06:55,319
+determinado
+
+147
+00:06:52,720 --> 00:06:58,960
+tema costuma ser muito utilizado em
+
+148
+00:06:55,319 --> 00:07:02,800
+pesquisa de marketing quando o objetivo
+
+149
+00:06:58,960 --> 00:07:05,199
+é vericar a as opiniões e necessidades
+
+150
+00:07:02,800 --> 00:07:08,240
+de clientes potenciais
+
+151
+00:07:05,199 --> 00:07:10,800
+futuros mas nada impede que a técnica de
+
+152
+00:07:08,240 --> 00:07:13,800
+grupo focal seja aplicada em outras
+
+153
+00:07:10,800 --> 00:07:13,800
+situações
+
+154
+00:07:14,000 --> 00:07:19,800
+Ah então um grupo focal ele se
+
+155
+00:07:16,800 --> 00:07:23,000
+caracteriza como uma uma ampla pesquisa
+
+156
+00:07:19,800 --> 00:07:26,000
+qualitativa não tanto quantitativa então
+
+157
+00:07:23,000 --> 00:07:29,120
+o objetivo é eh produzir eh requisitos
+
+158
+00:07:26,000 --> 00:07:32,599
+de qualidade em que esses requisitos
+
+159
+00:07:29,120 --> 00:07:35,639
+serão produzidos identificados ao longo
+
+160
+00:07:32,599 --> 00:07:39,160
+da reunião das reuniões do grupo
+
+161
+00:07:35,639 --> 00:07:42,319
+focal então ele busca coletar impressões
+
+162
+00:07:39,160 --> 00:07:47,199
+Gerais de grandes públicos a partir dos
+
+163
+00:07:42,319 --> 00:07:51,039
+quais eh não se tem muita informação
+
+164
+00:07:47,199 --> 00:07:53,800
+Ah e os seus objetivos específicos são
+
+165
+00:07:51,039 --> 00:07:57,039
+gerar ideias obter opiniões sobre o
+
+166
+00:07:53,800 --> 00:08:00,360
+produto ou demonstração obter respostas
+
+167
+00:07:57,039 --> 00:08:02,800
+sobre um conjunto de questões escer
+
+168
+00:08:00,360 --> 00:08:04,960
+terminologias da área identificar
+
+169
+00:08:02,800 --> 00:08:06,720
+expectativas de diferentes subgrupos
+
+170
+00:08:04,960 --> 00:08:11,360
+descobrir problemas preferências
+
+171
+00:08:06,720 --> 00:08:11,360
+aversões entre outras
+
+172
+00:08:13,440 --> 00:08:18,639
+possibilidades grupos focais eles geram
+
+173
+00:08:16,080 --> 00:08:21,039
+documentação então alguns dos possíveis
+
+174
+00:08:18,639 --> 00:08:24,759
+documentos que uma sessão de grupo focal
+
+175
+00:08:21,039 --> 00:08:26,360
+pode gerar são anotações e transcrições
+
+176
+00:08:24,759 --> 00:08:30,319
+da
+
+177
+00:08:26,360 --> 00:08:32,760
+sessão gravações de vídeo e de áudio
+
+178
+00:08:30,319 --> 00:08:35,240
+listas de requisitos coleções de
+
+179
+00:08:32,760 --> 00:08:38,159
+histórias de usuário que são uma forma
+
+180
+00:08:35,240 --> 00:08:40,959
+de representar e especificar requisitos
+
+181
+00:08:38,159 --> 00:08:44,080
+nós vamos estudar isso em outras aulas e
+
+182
+00:08:40,959 --> 00:08:46,000
+produzir eh documentação de caso de uso
+
+183
+00:08:44,080 --> 00:08:48,680
+ou especificações de caso de uso e
+
+184
+00:08:46,000 --> 00:08:51,640
+diagramas de caso de uso embora
+
+185
+00:08:48,680 --> 00:08:53,560
+ã casos de uso estejam mais além assim
+
+186
+00:08:51,640 --> 00:08:55,240
+como histórias de usuário estejam mais
+
+187
+00:08:53,560 --> 00:08:57,680
+voltadas
+
+188
+00:08:55,240 --> 00:08:59,720
+para análise e especificação de
+
+189
+00:08:57,680 --> 00:09:02,360
+requisitos eles podem se pode ser
+
+190
+00:08:59,720 --> 00:09:05,279
+produzido um rascunho deles durante um
+
+191
+00:09:02,360 --> 00:09:05,279
+grupo focal
+
+192
+00:09:05,519 --> 00:09:11,959
+eh também é produzido um relatório eh o
+
+193
+00:09:09,959 --> 00:09:14,480
+relatório identifica o propósito do
+
+194
+00:09:11,959 --> 00:09:17,560
+estudo do grupo focal Quais foram os
+
+195
+00:09:14,480 --> 00:09:21,000
+procedimentos adotados Faz um resumo dos
+
+196
+00:09:17,560 --> 00:09:23,720
+resultados do grupo focal e quais foram
+
+197
+00:09:21,000 --> 00:09:26,800
+os temas mais importantes que foram
+
+198
+00:09:23,720 --> 00:09:29,800
+produzidos durante uma sessão do grupo
+
+199
+00:09:26,800 --> 00:09:29,800
+focal
+
+200
+00:09:29,920 --> 00:09:35,120
+com relação às pessoas envolvidas grupo
+
+201
+00:09:32,160 --> 00:09:38,640
+grupos focais costumam ah ser formados
+
+202
+00:09:35,120 --> 00:09:41,959
+por um moderador por Possivelmente
+
+203
+00:09:38,640 --> 00:09:46,040
+opcionalmente por redatores ou
+
+204
+00:09:41,959 --> 00:09:48,440
+observadores e por uma equipe e per
+
+205
+00:09:46,040 --> 00:09:52,480
+equipe de de desenvolvimento do produto
+
+206
+00:09:48,440 --> 00:09:57,200
+e os os usuários que serão afetados por
+
+207
+00:09:52,480 --> 00:10:00,120
+ele que tem interesse nele então ah
+
+208
+00:09:57,200 --> 00:10:02,880
+falando um pouquinho sobre o moderador
+
+209
+00:10:00,120 --> 00:10:05,160
+o objetivo dele é mediar conflitos Esse
+
+210
+00:10:02,880 --> 00:10:08,480
+é um papel essencial
+
+211
+00:10:05,160 --> 00:10:11,000
+Eh ele também promove a interação dos
+
+212
+00:10:08,480 --> 00:10:13,399
+membros do grupo e tenta garantir que
+
+213
+00:10:11,000 --> 00:10:16,800
+todos
+
+214
+00:10:13,399 --> 00:10:19,959
+participem os redatores e observadores
+
+215
+00:10:16,800 --> 00:10:22,279
+eles não produzem requisitos eles não
+
+216
+00:10:19,959 --> 00:10:25,519
+colaboram com as respostas eles não
+
+217
+00:10:22,279 --> 00:10:28,120
+interagem com grupo mas eles registram
+
+218
+00:10:25,519 --> 00:10:31,519
+ou tentam registrar e avaliar as
+
+219
+00:10:28,120 --> 00:10:34,480
+posturas e rel datos
+
+220
+00:10:31,519 --> 00:10:37,399
+produzidos já a equipe de
+
+221
+00:10:34,480 --> 00:10:40,399
+desenvolvimento e os usuários
+
+222
+00:10:37,399 --> 00:10:44,800
+interessados ou afetados pelo produto
+
+223
+00:10:40,399 --> 00:10:47,560
+elas eh formam a população pesquisada Ou
+
+224
+00:10:44,800 --> 00:10:49,480
+pelo menos uma amostra dela ah membros
+
+225
+00:10:47,560 --> 00:10:52,560
+da equipe de desenvolvimento usuários
+
+226
+00:10:49,480 --> 00:10:55,040
+Chaves usuários que possuem conhecimento
+
+227
+00:10:52,560 --> 00:10:58,120
+e sobre um determinado Setor O
+
+228
+00:10:55,040 --> 00:11:00,079
+determinado departamento um determinado
+
+229
+00:10:58,120 --> 00:11:04,800
+processo da empresa
+
+230
+00:11:00,079 --> 00:11:04,800
+gerentes clientes e outras partes
+
+231
+00:11:04,959 --> 00:11:11,519
+interessadas bom falando um pouquinho
+
+232
+00:11:07,639 --> 00:11:15,880
+mais sobre o moderador então o moderador
+
+233
+00:11:11,519 --> 00:11:19,600
+ele precisa eh fazer com que a discussão
+
+234
+00:11:15,880 --> 00:11:22,880
+flua e que todos participem ele deve
+
+235
+00:11:19,600 --> 00:11:28,240
+fazer a perguntas abertas perguntas mais
+
+236
+00:11:22,880 --> 00:11:30,720
+gerais eh de forma a tentar eh manter a
+
+237
+00:11:28,240 --> 00:11:34,639
+discussão dentro do os tópicos chave
+
+238
+00:11:30,720 --> 00:11:37,360
+ã que são objetivo do grupo focal ele
+
+239
+00:11:34,639 --> 00:11:39,120
+deve facilitar a interação entre os
+
+240
+00:11:37,360 --> 00:11:42,519
+membros do grupo e garantir que eles
+
+241
+00:11:39,120 --> 00:11:46,040
+mantém o foco nesses tópicos ele precisa
+
+242
+00:11:42,519 --> 00:11:50,360
+permanecer neutro ele não pode apoiar
+
+243
+00:11:46,040 --> 00:11:53,120
+eh nenhum subgrupo do grupo focal ele
+
+244
+00:11:50,360 --> 00:11:55,519
+precisa ser adaptável e flexível
+
+245
+00:11:53,120 --> 00:11:59,760
+e ao longo da
+
+246
+00:11:55,519 --> 00:12:02,600
+discussão ele também ele deve evitar que
+
+247
+00:11:59,760 --> 00:12:07,800
+hajam conflitos ele deve tentar manter
+
+248
+00:12:02,600 --> 00:12:07,800
+um nível de de civilidade entre os
+
+249
+00:12:08,320 --> 00:12:14,560
+participantes vantagens dos grupos dos
+
+250
+00:12:10,880 --> 00:12:19,480
+grupos focais em uma única
+
+251
+00:12:14,560 --> 00:12:21,720
+sessão se obtém requisitos de vários
+
+252
+00:12:19,480 --> 00:12:22,680
+tipos diferentes de partes interessadas
+
+253
+00:12:21,720 --> 00:12:26,440
+e
+
+254
+00:12:22,680 --> 00:12:30,360
+portanto isso economiza
+
+255
+00:12:26,440 --> 00:12:33,880
+tempo eles são efetivos para atitudes e
+
+256
+00:12:30,360 --> 00:12:37,839
+desejos das partes interessadas e também
+
+257
+00:12:33,880 --> 00:12:42,199
+do público a que ela se destina
+
+258
+00:12:37,839 --> 00:12:44,720
+eh uma discussão ativa incentiva a
+
+259
+00:12:42,199 --> 00:12:47,440
+considerar as diversas perspectivas
+
+260
+00:12:44,720 --> 00:12:49,079
+então cada parte interessada ela
+
+261
+00:12:47,440 --> 00:12:53,959
+consegue
+
+262
+00:12:49,079 --> 00:12:57,040
+eh entender a visão a perspectiva das
+
+263
+00:12:53,959 --> 00:12:59,760
+outras partes interessadas isso auxilia
+
+264
+00:12:57,040 --> 00:13:02,800
+na resolução de conflitos as pessoas têm
+
+265
+00:12:59,760 --> 00:13:06,839
+mais tempo de explicar a
+
+266
+00:13:02,800 --> 00:13:08,800
+sua o seu ponto de
+
+267
+00:13:06,839 --> 00:13:11,480
+vista
+
+268
+00:13:08,800 --> 00:13:14,839
+desvantagens não examina comportamentos
+
+269
+00:13:11,480 --> 00:13:14,839
+ouv histórias
+
+270
+00:13:15,560 --> 00:13:24,920
+ã e existe um outro problema
+
+271
+00:13:19,560 --> 00:13:27,959
+que do num grupo ah algumas partes
+
+272
+00:13:24,920 --> 00:13:31,079
+interessadas podem se mostrar reticentes
+
+273
+00:13:27,959 --> 00:13:32,800
+em AES entar suas opiniões reais com
+
+274
+00:13:31,079 --> 00:13:35,680
+medo de retaliações
+
+275
+00:13:32,800 --> 00:13:37,800
+elas podem ter medo de represálias no
+
+276
+00:13:35,680 --> 00:13:39,920
+momento que o chefe delas tá
+
+277
+00:13:37,800 --> 00:13:42,360
+participando por exemplo então elas
+
+278
+00:13:39,920 --> 00:13:45,880
+podem não se sentir totalmente soltas
+
+279
+00:13:42,360 --> 00:13:49,639
+para expressar suas ideias suas
+
+280
+00:13:45,880 --> 00:13:53,639
+ã opiniões reais
+
+281
+00:13:49,639 --> 00:13:56,399
+eh Além disso as pessoas podem afirmar
+
+282
+00:13:53,639 --> 00:13:59,560
+que procedem de determinada maneira com
+
+283
+00:13:56,399 --> 00:14:02,440
+o objetivo de eh demonstrar que estão
+
+284
+00:13:59,560 --> 00:14:06,160
+seguindo as regras os manuais da empresa
+
+285
+00:14:02,440 --> 00:14:07,560
+mas que na na na vida real elas não se
+
+286
+00:14:06,160 --> 00:14:11,040
+comportam
+
+287
+00:14:07,560 --> 00:14:14,160
+assim então os dados que foram coletados
+
+288
+00:14:11,040 --> 00:14:16,839
+eles podem não ser consistentes como com
+
+289
+00:14:14,160 --> 00:14:19,360
+qual é o comportamento verdadeiro das
+
+290
+00:14:16,839 --> 00:14:21,360
+pessoas da empresa às vezes existe um
+
+291
+00:14:19,360 --> 00:14:24,440
+conjunto de regras um conjunto
+
+292
+00:14:21,360 --> 00:14:27,279
+de normas manuais etc que deveriam ser
+
+293
+00:14:24,440 --> 00:14:30,399
+seguidos mas que na prática eles não são
+
+294
+00:14:27,279 --> 00:14:33,839
+não são realmente úteis eles não
+
+295
+00:14:30,399 --> 00:14:36,160
+são não são práticos então às vezes o
+
+296
+00:14:33,839 --> 00:14:38,000
+comportamento de determinadas partes
+
+297
+00:14:36,160 --> 00:14:40,320
+interessadas é diferente do que as
+
+298
+00:14:38,000 --> 00:14:42,639
+regras mandam e elas podem não se sentir
+
+299
+00:14:40,320 --> 00:14:45,759
+confortáveis em confessar
+
+300
+00:14:42,639 --> 00:14:47,399
+isso e existe A outra situação que é
+
+301
+00:14:45,759 --> 00:14:49,800
+conseguir reunir todas as partes
+
+302
+00:14:47,399 --> 00:14:53,120
+interessadas necessárias por quê porque
+
+303
+00:14:49,800 --> 00:14:56,560
+existem usuários Chaves existem usuários
+
+304
+00:14:53,120 --> 00:14:59,240
+de existem partes interessadas Ah que
+
+305
+00:14:56,560 --> 00:15:01,079
+são muito atarefas tem tem muita tem
+
+306
+00:14:59,240 --> 00:15:03,120
+muitas atribuições então às vezes é
+
+307
+00:15:01,079 --> 00:15:06,480
+difícil conseguir reunir todas elas no
+
+308
+00:15:03,120 --> 00:15:08,199
+mesmo horário Além disso O moderador ele
+
+309
+00:15:06,480 --> 00:15:11,720
+precisa ter uma certa experiência deve
+
+310
+00:15:08,199 --> 00:15:13,839
+ter boas habilidades para trabalhar com
+
+311
+00:15:11,720 --> 00:15:16,759
+um grupo de partes interessadas
+
+312
+00:15:13,839 --> 00:15:20,079
+distintas e principalmente ser capaz de
+
+313
+00:15:16,759 --> 00:15:24,360
+manter o foco manter a civilidade eh e
+
+314
+00:15:20,079 --> 00:15:24,360
+evitar conflitos entre os
+
+315
+00:15:24,880 --> 00:15:31,279
+participantes Fala um pouquinho sobre
+
+316
+00:15:27,040 --> 00:15:36,160
+tempestade cerebral o storming
+
+317
+00:15:31,279 --> 00:15:42,120
+Ah aqui nós temos uma tirinha do rit rit
+
+318
+00:15:36,160 --> 00:15:45,560
+é é um desenho A aqui do Sul então o
+
+319
+00:15:42,120 --> 00:15:49,000
+radit é esse esse descendente de
+
+320
+00:15:45,560 --> 00:15:51,040
+italianos aí que ele f e o filho dele é
+
+321
+00:15:49,000 --> 00:15:53,519
+um pouquinho mais preguiçoso mais
+
+322
+00:15:51,040 --> 00:15:56,199
+malandro então ele chega e diz pro filho
+
+323
+00:15:53,519 --> 00:15:58,319
+vai trabalhar artista E ele fala estou
+
+324
+00:15:56,199 --> 00:16:00,839
+fazendo um Brainstorm tempestade
+
+325
+00:15:58,319 --> 00:16:03,160
+cerebral saca aí o pai dele Manda ele
+
+326
+00:16:00,839 --> 00:16:06,959
+trabalhar na chuva e ele fala odeio esse
+
+327
+00:16:03,160 --> 00:16:10,120
+humor Colono uma Tininha para ilustrar a
+
+328
+00:16:06,959 --> 00:16:13,199
+a tempestade cerebral
+
+329
+00:16:10,120 --> 00:16:15,880
+Ah aqui nós temos uma outra tirinha que
+
+330
+00:16:13,199 --> 00:16:18,959
+é do Dilbert o Dilbert é um engenheiro
+
+331
+00:16:15,880 --> 00:16:20,600
+que trabalha numa empresa o chefe dele é
+
+332
+00:16:18,959 --> 00:16:26,399
+esse
+
+333
+00:16:20,600 --> 00:16:29,319
+esse careca com a o cabelo espetado
+
+334
+00:16:26,399 --> 00:16:31,440
+ã então
+
+335
+00:16:29,319 --> 00:16:33,839
+durante o desenvolvimento do produto ele
+
+336
+00:16:31,440 --> 00:16:36,720
+fala primeiro nós vamos cobrir as
+
+337
+00:16:33,839 --> 00:16:41,639
+paredes com ideias de tempestade
+
+338
+00:16:36,720 --> 00:16:44,440
+cerebral aí esse colega do do Gilbert
+
+339
+00:16:41,639 --> 00:16:48,040
+ele fala que tal alguma coisa que
+
+340
+00:16:44,440 --> 00:16:52,720
+transforme chatice em torta de
+
+341
+00:16:48,040 --> 00:16:55,360
+chocolate ou quem sabe pedaços
+
+342
+00:16:52,720 --> 00:16:58,959
+de bife cuzido
+
+343
+00:16:55,360 --> 00:17:01,279
+aí o chefe deles pensa eu deveria ter
+
+344
+00:16:58,959 --> 00:17:03,480
+ter feito isto antes do almoço aliás eu
+
+345
+00:17:01,279 --> 00:17:06,000
+deveria ter feito isto depois do almoço
+
+346
+00:17:03,480 --> 00:17:07,319
+tá mas aqui só para ilustrar essas
+
+347
+00:17:06,000 --> 00:17:10,880
+tiinha só para ilustrar O que é uma
+
+348
+00:17:07,319 --> 00:17:14,400
+tempestade cerebral um começo tempestade
+
+349
+00:17:10,880 --> 00:17:17,679
+cerebral bom então tempestade cerebral
+
+350
+00:17:14,400 --> 00:17:21,640
+também é um tipo de trabalho em grupo em
+
+351
+00:17:17,679 --> 00:17:23,280
+que se tenta produzir muitas ideias ah a
+
+352
+00:17:21,640 --> 00:17:25,720
+respeito de um determinado problema de
+
+353
+00:17:23,280 --> 00:17:29,000
+um determinado tema
+
+354
+00:17:25,720 --> 00:17:32,160
+ã e a
+
+355
+00:17:29,000 --> 00:17:34,360
+a filosofia é que isso incentive o
+
+356
+00:17:32,160 --> 00:17:37,880
+pensamento criativo dos
+
+357
+00:17:34,360 --> 00:17:40,760
+participantes então o objetivo é obter
+
+358
+00:17:37,880 --> 00:17:45,120
+requisitos dos usuários um deles ou
+
+359
+00:17:40,760 --> 00:17:47,799
+então para elencar soluções da equipe de
+
+360
+00:17:45,120 --> 00:17:50,799
+desenvolvimento na tempestade cerebral
+
+361
+00:17:47,799 --> 00:17:53,559
+ela não se preocupa em tomada de decisão
+
+362
+00:17:50,799 --> 00:17:56,240
+ou análise crítica sobre as ideias todas
+
+363
+00:17:53,559 --> 00:17:59,679
+as ideias são bem-vindas então qualquer
+
+364
+00:17:56,240 --> 00:18:04,600
+um pode colaborar com o que que quiser e
+
+365
+00:17:59,679 --> 00:18:04,600
+não deve não pode ser criticado
+
+366
+00:18:05,640 --> 00:18:11,840
+Ahã no grupo focal ou Focus group se
+
+367
+00:18:09,440 --> 00:18:15,039
+trabalhava com perguntas específicas na
+
+368
+00:18:11,840 --> 00:18:16,840
+tempestade cerebral não simplesmente se
+
+369
+00:18:15,039 --> 00:18:18,280
+dão temas Gerais que precisam ser
+
+370
+00:18:16,840 --> 00:18:21,200
+discutidos
+
+371
+00:18:18,280 --> 00:18:26,240
+Ah deve envolver um grupo de pessoas
+
+372
+00:18:21,200 --> 00:18:29,240
+engajadas além do moderador mas essa
+
+373
+00:18:26,240 --> 00:18:32,360
+técnica pode ser aplicada para uma
+
+374
+00:18:29,240 --> 00:18:35,240
+pessoa única uma pessoa H
+
+375
+00:18:32,360 --> 00:18:38,440
+individual Então fala um pouquinho sobre
+
+376
+00:18:35,240 --> 00:18:40,240
+o moderador então ele apresenta o tema
+
+377
+00:18:38,440 --> 00:18:43,200
+básico da sessão
+
+378
+00:18:40,240 --> 00:18:46,080
+Ah e ele deve tentar manter o foco da
+
+379
+00:18:43,200 --> 00:18:50,000
+discussão deve manter o foco sobre esse
+
+380
+00:18:46,080 --> 00:18:52,840
+tema ele deve promover a discussão
+
+381
+00:18:50,000 --> 00:18:55,640
+incentivar a participação de todos e ele
+
+382
+00:18:52,840 --> 00:18:58,120
+não pode deixar que hajam críticas ou
+
+383
+00:18:55,640 --> 00:18:59,760
+que sejam apresentadas restrições às
+
+384
+00:18:58,120 --> 00:19:03,080
+ideias
+
+385
+00:18:59,760 --> 00:19:05,400
+produzidas então ele deve de forma
+
+386
+00:19:03,080 --> 00:19:07,200
+educada mas repreender quem tentar
+
+387
+00:19:05,400 --> 00:19:10,080
+criticar ou restringir as ideias dos
+
+388
+00:19:07,200 --> 00:19:11,720
+outros todas as ideias são válidas não é
+
+389
+00:19:10,080 --> 00:19:14,320
+o momento de
+
+390
+00:19:11,720 --> 00:19:16,039
+criticá-las ele deve permanecer neutro
+
+391
+00:19:14,320 --> 00:19:19,080
+ele não
+
+392
+00:19:16,039 --> 00:19:21,360
+pode satisfazer favorecer um determinado
+
+393
+00:19:19,080 --> 00:19:24,200
+membro do grupo ele deve tentar ser
+
+394
+00:19:21,360 --> 00:19:24,200
+adaptável e
+
+395
+00:19:24,919 --> 00:19:32,520
+flexível pode haver também um redator
+
+396
+00:19:28,720 --> 00:19:35,679
+específico que ele vai esperar que o o
+
+397
+00:19:32,520 --> 00:19:39,320
+moderador ouça cada uma das ideias ele
+
+398
+00:19:35,679 --> 00:19:41,880
+vai parafrasear essa ideia para a pessoa
+
+399
+00:19:39,320 --> 00:19:45,000
+que a produziu às vezes ajudando a
+
+400
+00:19:41,880 --> 00:19:47,799
+elaborar melhor a ideia e se a parte
+
+401
+00:19:45,000 --> 00:19:49,880
+interessada concordar o redator com a
+
+402
+00:19:47,799 --> 00:19:52,280
+com a paráfrase do moderador então o
+
+403
+00:19:49,880 --> 00:19:56,039
+redator vai anotá-la
+
+404
+00:19:52,280 --> 00:19:58,320
+ah e uma outra situação ou uma outra
+
+405
+00:19:56,039 --> 00:20:01,080
+possibilidade todos os membros do grupo
+
+406
+00:19:58,320 --> 00:20:04,720
+poem ser redatores das suas ideias e
+
+407
+00:20:01,080 --> 00:20:08,200
+depois eles as apresentam ao
+
+408
+00:20:04,720 --> 00:20:11,200
+grupo finalmente as ideias coletadas
+
+409
+00:20:08,200 --> 00:20:13,720
+elas são compiladas e listadas pelo
+
+410
+00:20:11,200 --> 00:20:13,720
+organizador
+
+411
+00:20:13,760 --> 00:20:20,520
+Ah o documento produzido ele é enviado
+
+412
+00:20:17,440 --> 00:20:23,400
+para os interessados nas respostas e
+
+413
+00:20:20,520 --> 00:20:25,720
+depois o documento ele é avaliado de
+
+414
+00:20:23,400 --> 00:20:28,880
+forma detalhada onde as ideias
+
+415
+00:20:25,720 --> 00:20:34,039
+produzidas elas podem ser escolhidas
+
+416
+00:20:28,880 --> 00:20:38,480
+filtradas ou eventualmente descartadas
+
+417
+00:20:34,039 --> 00:20:41,080
+para uma futura uma uma uma para serem
+
+418
+00:20:38,480 --> 00:20:43,640
+aproveitados ou não Então a partir do
+
+419
+00:20:41,080 --> 00:20:45,440
+conjunto de ideias produzidas vão se
+
+420
+00:20:43,640 --> 00:20:49,280
+escolher Quais delas
+
+421
+00:20:45,440 --> 00:20:53,240
+ã podem ser mais
+
+422
+00:20:49,280 --> 00:20:55,640
+promissoras e nós terminamos mais essa
+
+423
+00:20:53,240 --> 00:20:59,640
+aula sobre técnicas de
+
+424
+00:20:55,640 --> 00:21:03,440
+licitação eu espero que essa aula tenha
+
+425
+00:20:59,640 --> 00:21:06,080
+sido considerada válida adequada por
+
+426
+00:21:03,440 --> 00:21:08,760
+vocês eu agradeço a atenção de todos eu
+
+427
+00:21:06,080 --> 00:21:12,039
+peço que se vocês gostaram desse vídeo
+
+428
+00:21:08,760 --> 00:21:14,000
+que vocês o curtam e se você souber de
+
+429
+00:21:12,039 --> 00:21:16,080
+quem se interessa pelo assunto eu
+
+430
+00:21:14,000 --> 00:21:18,720
+gostaria de pedir que vocês compartilhem
+
+431
+00:21:16,080 --> 00:21:21,679
+esse conteúdo com essas pessoas obrigado
+
+432
+00:21:18,720 --> 00:21:24,679
+pela atenção nós nos vemos na próxima
+
+433
+00:21:21,679 --> 00:21:24,679
+aula
+

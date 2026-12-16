@@ -1,0 +1,1900 @@
+1
+00:00:00,960 --> 00:00:04,839
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,800 --> 00:00:06,600
+de software com ênfase uml Eu sou
+
+3
+00:00:04,839 --> 00:00:08,200
+professor Julian GES e eu já atuo na
+
+4
+00:00:06,600 --> 00:00:10,120
+área de modelagem de software a vários
+
+5
+00:00:08,200 --> 00:00:11,480
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,120 --> 00:00:12,920
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,480 --> 00:00:15,240
+diversas palestras e cursos técnicos
+
+8
+00:00:12,920 --> 00:00:17,600
+utilizando a linguagem uml na aula de
+
+9
+00:00:15,240 --> 00:00:20,039
+hoje eu vou dar continuidade ao tema
+
+10
+00:00:17,600 --> 00:00:24,000
+sobre engenharia de requisitos dessa vez
+
+11
+00:00:20,039 --> 00:00:28,640
+a abordando qualidade de requisitos
+
+12
+00:00:24,000 --> 00:00:28,640
+Então vamos iniciar a nossa aula
+
+13
+00:00:33,520 --> 00:00:39,399
+Então vamos falar sobre qualidade
+
+14
+00:00:36,040 --> 00:00:41,920
+software com relação aos requisitos os
+
+15
+00:00:39,399 --> 00:00:45,200
+requisitos eles são a base a partir da
+
+16
+00:00:41,920 --> 00:00:47,680
+qual a qualidade de um software é medida
+
+17
+00:00:45,200 --> 00:00:49,960
+se não há conformidade com os requisitos
+
+18
+00:00:47,680 --> 00:00:52,320
+então não há qualidade não importa o que
+
+19
+00:00:49,960 --> 00:00:55,079
+o software faça ele pode ser muito bom
+
+20
+00:00:52,320 --> 00:00:56,719
+pode ter diversas funcionalidades se ele
+
+21
+00:00:55,079 --> 00:00:59,000
+não atende as necessidades do cliente
+
+22
+00:00:56,719 --> 00:01:00,600
+não atende ao que foi solicitado ao que
+
+23
+00:00:59,000 --> 00:01:03,400
+foi expressamente definido que o
+
+24
+00:01:00,600 --> 00:01:04,960
+software precisava atender ele não tem
+
+25
+00:01:03,400 --> 00:01:09,000
+qualidade
+
+26
+00:01:04,960 --> 00:01:12,040
+Então para que ele os requisitos sirvam
+
+27
+00:01:09,000 --> 00:01:15,479
+de Base a um produto de boa qualidade
+
+28
+00:01:12,040 --> 00:01:17,680
+eles precisam individualmente e a
+
+29
+00:01:15,479 --> 00:01:19,080
+especificação de requisitos como um todo
+
+30
+00:01:17,680 --> 00:01:22,560
+ou seja a forma como eles foram
+
+31
+00:01:19,080 --> 00:01:24,360
+documentados é satisfazer uma série de
+
+32
+00:01:22,560 --> 00:01:27,680
+características de qualidade que nós
+
+33
+00:01:24,360 --> 00:01:30,400
+vamos ã abordar nessa
+
+34
+00:01:27,680 --> 00:01:31,880
+aula então Aqui nós temos uma lista das
+
+35
+00:01:30,400 --> 00:01:34,079
+características de um bom requisito um
+
+36
+00:01:31,880 --> 00:01:37,320
+requisito ele precisa ser necessário
+
+37
+00:01:34,079 --> 00:01:41,159
+apropriado não ambíguo ou preciso
+
+38
+00:01:37,320 --> 00:01:45,990
+completo singular factível ou possível
+
+39
+00:01:41,159 --> 00:01:49,050
+verificável correto conforme
+
+40
+00:01:45,990 --> 00:01:49,050
+[Música]
+
+41
+00:01:57,759 --> 00:02:02,680
+priorizá-lo então o requisito ele deve
+
+42
+00:02:01,000 --> 00:02:05,079
+definir uma funcionalidade uma
+
+43
+00:02:02,680 --> 00:02:08,039
+característica uma restrição ou um fator
+
+44
+00:02:05,079 --> 00:02:10,520
+de qualidade que seja realmente
+
+45
+00:02:08,039 --> 00:02:14,480
+necessário ao software Lembrando que
+
+46
+00:02:10,520 --> 00:02:17,519
+fator de qualidade é um é um atributo
+
+47
+00:02:14,480 --> 00:02:19,680
+que deve ser obedecido em geral pelo
+
+48
+00:02:17,519 --> 00:02:21,319
+software como um todo ou por grande
+
+49
+00:02:19,680 --> 00:02:24,760
+parte dele
+
+50
+00:02:21,319 --> 00:02:28,200
+eh e exemplos disso seriam
+
+51
+00:02:24,760 --> 00:02:30,440
+usabilidade desempenho portabilidade
+
+52
+00:02:28,200 --> 00:02:33,519
+escalabilidade confiabilidade esse tipo
+
+53
+00:02:30,440 --> 00:02:37,280
+de coisa restrições São consistências
+
+54
+00:02:33,519 --> 00:02:39,159
+Regras normas que precisam ser
+
+55
+00:02:37,280 --> 00:02:41,239
+satisfeitas por uma determinada
+
+56
+00:02:39,159 --> 00:02:42,720
+funcionalidade e uma funcionalidade é um
+
+57
+00:02:41,239 --> 00:02:46,480
+serviço
+
+58
+00:02:42,720 --> 00:02:49,000
+ou função que o software oferece aos
+
+59
+00:02:46,480 --> 00:02:52,159
+seus usuários então um requisito ele
+
+60
+00:02:49,000 --> 00:02:54,200
+precisa ser necessário se ele não é se
+
+61
+00:02:52,159 --> 00:02:56,480
+ele não é necessário Não há necessidade
+
+62
+00:02:54,200 --> 00:03:00,080
+de desenvolvê-lo não há motivo para
+
+63
+00:02:56,480 --> 00:03:00,080
+desenvolvê-lo Ahã
+
+64
+00:03:00,440 --> 00:03:06,400
+um requisito ele precisa ser apropriado
+
+65
+00:03:03,360 --> 00:03:08,640
+a intenção específica e a quantidade de
+
+66
+00:03:06,400 --> 00:03:11,799
+detalhe do requisito precisa ser
+
+67
+00:03:08,640 --> 00:03:14,280
+descrita de forma apropriada no nível de
+
+68
+00:03:11,799 --> 00:03:17,120
+abstração necessário assim é preciso
+
+69
+00:03:14,280 --> 00:03:19,920
+evitar restrições desnecessárias sobre a
+
+70
+00:03:17,120 --> 00:03:24,159
+arquitetura e entrar em detalhes da
+
+71
+00:03:19,920 --> 00:03:26,840
+solução porque isso é função da fase de
+
+72
+00:03:24,159 --> 00:03:29,200
+projeto a fase de projeto deve definir
+
+73
+00:03:26,840 --> 00:03:32,360
+como o problema será solucionado a fase
+
+74
+00:03:29,200 --> 00:03:33,760
+de Aria de requisitos apenas identifica
+
+75
+00:03:32,360 --> 00:03:36,480
+o
+
+76
+00:03:33,760 --> 00:03:39,400
+problema um requisito ele precisa ser
+
+77
+00:03:36,480 --> 00:03:41,239
+não ambíguo ou preciso e isso é uma
+
+78
+00:03:39,400 --> 00:03:43,840
+característica muito importante de um
+
+79
+00:03:41,239 --> 00:03:46,239
+requisito um requisito ambíguo ou seja
+
+80
+00:03:43,840 --> 00:03:49,560
+passível de mais de uma interpretação
+
+81
+00:03:46,239 --> 00:03:51,360
+ele pode levar ao fracasso de um projeto
+
+82
+00:03:49,560 --> 00:03:54,120
+então um requisito ele precisa ser
+
+83
+00:03:51,360 --> 00:03:58,720
+declarado de tal maneira que ele possa
+
+84
+00:03:54,120 --> 00:04:03,159
+ter apenas uma única interpretação e
+
+85
+00:03:58,720 --> 00:04:07,280
+essa descrição deve ser simples e fácil
+
+86
+00:04:03,159 --> 00:04:10,840
+de entender não deve haver problemas de
+
+87
+00:04:07,280 --> 00:04:13,400
+interpretação do que o requisito
+
+88
+00:04:10,840 --> 00:04:15,879
+eh do que precisa ser feito com relação
+
+89
+00:04:13,400 --> 00:04:15,879
+à aquele
+
+90
+00:04:16,280 --> 00:04:23,040
+requisito quando palavras termos
+
+91
+00:04:19,440 --> 00:04:25,160
+técnicos siglas ou acrônimos podem ser
+
+92
+00:04:23,040 --> 00:04:27,800
+interpretadas de maneira
+
+93
+00:04:25,160 --> 00:04:30,320
+diferentes então deve-se elaborar um
+
+94
+00:04:27,800 --> 00:04:34,479
+glossário onde cada um desses esses
+
+95
+00:04:30,320 --> 00:04:37,919
+termos deve ser declarado
+
+96
+00:04:34,479 --> 00:04:39,039
+eh de forma explícita e claramente Qual
+
+97
+00:04:37,919 --> 00:04:42,960
+o seu
+
+98
+00:04:39,039 --> 00:04:45,680
+significado e somente esse significado
+
+99
+00:04:42,960 --> 00:04:48,720
+será aceito pelo projeto nenhum outro
+
+100
+00:04:45,680 --> 00:04:51,039
+significado é aceito além do que está
+
+101
+00:04:48,720 --> 00:04:54,000
+estabelecido no
+
+102
+00:04:51,039 --> 00:04:56,120
+glossário isso para evitar ambiguidades
+
+103
+00:04:54,000 --> 00:05:00,360
+e erros de
+
+104
+00:04:56,120 --> 00:05:02,360
+interpretação por quê Porque as palavras
+
+105
+00:05:00,360 --> 00:05:04,360
+a língua portuguesa a maioria dos
+
+106
+00:05:02,360 --> 00:05:06,639
+idiomas como um todo eles costumam ser
+
+107
+00:05:04,360 --> 00:05:09,160
+muito ricos e uma mesma palavra o mesmo
+
+108
+00:05:06,639 --> 00:05:11,280
+termo pode variar pode pode ter
+
+109
+00:05:09,160 --> 00:05:14,000
+múltiplas interpretações dependendo do
+
+110
+00:05:11,280 --> 00:05:16,560
+ambiente dependendo da área dependendo
+
+111
+00:05:14,000 --> 00:05:18,800
+da região onde ele é utilizado então é
+
+112
+00:05:16,560 --> 00:05:22,199
+muito importante Deixar claro o
+
+113
+00:05:18,800 --> 00:05:25,520
+significado de cada termo para evitar
+
+114
+00:05:22,199 --> 00:05:27,440
+ambiguidade para evitar erros de
+
+115
+00:05:25,520 --> 00:05:30,240
+interpretação então erros de
+
+116
+00:05:27,440 --> 00:05:32,680
+interpretação de dos requisitos eles
+
+117
+00:05:30,240 --> 00:05:34,960
+podem ser extremamente graves em um
+
+118
+00:05:32,680 --> 00:05:37,560
+projeto de software um requisito que for
+
+119
+00:05:34,960 --> 00:05:40,919
+mal interpretado ele é um requisito
+
+120
+00:05:37,560 --> 00:05:43,880
+errado ele não atende às necessidades
+
+121
+00:05:40,919 --> 00:05:45,680
+das partes interessadas e isso resultará
+
+122
+00:05:43,880 --> 00:05:48,440
+em um produto
+
+123
+00:05:45,680 --> 00:05:50,639
+insatisfatório então requisitos não
+
+124
+00:05:48,440 --> 00:05:53,000
+podem ser mal interpretados eles
+
+125
+00:05:50,639 --> 00:05:55,639
+precisam ter uma definição única e
+
+126
+00:05:53,000 --> 00:05:58,080
+aceita por todas as
+
+127
+00:05:55,639 --> 00:05:59,919
+partes vamos falar um pouco sobre uma
+
+128
+00:05:58,080 --> 00:06:02,280
+outra característica de um bom requisito
+
+129
+00:05:59,919 --> 00:06:04,120
+um requisito precisa ser completo então
+
+130
+00:06:02,280 --> 00:06:06,440
+a descrição de o requisito precisa
+
+131
+00:06:04,120 --> 00:06:08,919
+conter a informação necessária a
+
+132
+00:06:06,440 --> 00:06:11,880
+compreensão do requisito sem que seja
+
+133
+00:06:08,919 --> 00:06:14,039
+necessário consultar qualquer outra
+
+134
+00:06:11,880 --> 00:06:16,280
+fonte de informação nenhum outro
+
+135
+00:06:14,039 --> 00:06:19,039
+documento precisa ser consultado somente
+
+136
+00:06:16,280 --> 00:06:21,680
+a especificação de
+
+137
+00:06:19,039 --> 00:06:24,639
+requisitos um requisito ele precisa ser
+
+138
+00:06:21,680 --> 00:06:27,199
+factível ou seja ele deve ser possível
+
+139
+00:06:24,639 --> 00:06:29,840
+de ser atingido
+
+140
+00:06:27,199 --> 00:06:32,319
+então um requisito ele deve poder ser
+
+141
+00:06:29,840 --> 00:06:35,039
+implementado atendendo às restrições que
+
+142
+00:06:32,319 --> 00:06:36,880
+foram impostas ao projeto que podem ser
+
+143
+00:06:35,039 --> 00:06:39,120
+por exemplo orçamento cronograma
+
+144
+00:06:36,880 --> 00:06:42,400
+limitações tecnológicas com o nível de
+
+145
+00:06:39,120 --> 00:06:44,360
+risco aceitável Então deve ser possível
+
+146
+00:06:42,400 --> 00:06:45,599
+atender ao requisito dentro dessas
+
+147
+00:06:44,360 --> 00:06:48,520
+restrições
+
+148
+00:06:45,599 --> 00:06:51,039
+o requisito ele precisa ser singular um
+
+149
+00:06:48,520 --> 00:06:53,840
+requisito ele deve declarar uma única
+
+150
+00:06:51,039 --> 00:06:57,360
+funcionalidade característica restrição
+
+151
+00:06:53,840 --> 00:06:59,560
+ou fator de de qualidade não o requisito
+
+152
+00:06:57,360 --> 00:07:01,440
+não pode declarar mais de uma função
+
+153
+00:06:59,560 --> 00:07:04,479
+personalidade ao mesmo tempo cada
+
+154
+00:07:01,440 --> 00:07:07,080
+requisito é único é
+
+155
+00:07:04,479 --> 00:07:09,879
+singular um requisito ele precisa ser
+
+156
+00:07:07,080 --> 00:07:12,479
+verificável ele deve ser escrito e
+
+157
+00:07:09,879 --> 00:07:14,639
+estruturado de tal forma que seja
+
+158
+00:07:12,479 --> 00:07:17,879
+possível verificar se ele foi
+
+159
+00:07:14,639 --> 00:07:20,720
+implementado de maneira efetiva dentro
+
+160
+00:07:17,879 --> 00:07:25,440
+do que foi especificado
+
+161
+00:07:20,720 --> 00:07:27,800
+e um requisito ele é verificável se ele
+
+162
+00:07:25,440 --> 00:07:30,280
+atender as seguintes
+
+163
+00:07:27,800 --> 00:07:33,039
+condições Deve existir ti um processo
+
+164
+00:07:30,280 --> 00:07:35,120
+finito para verificá-lo com um custo
+
+165
+00:07:33,039 --> 00:07:37,280
+compensador Ou seja a verificação não
+
+166
+00:07:35,120 --> 00:07:40,000
+pode levar tempo demais nem custar caro
+
+167
+00:07:37,280 --> 00:07:43,840
+demais que possa ser executado por uma
+
+168
+00:07:40,000 --> 00:07:46,319
+pessoa ou máquina e que comprove que o
+
+169
+00:07:43,840 --> 00:07:50,280
+produto final está de acordo com o
+
+170
+00:07:46,319 --> 00:07:52,560
+requisito que foi solicitado o requisito
+
+171
+00:07:50,280 --> 00:07:54,879
+ele precisa ser correto o requisito ele
+
+172
+00:07:52,560 --> 00:07:58,560
+deve representar uma necessidade real do
+
+173
+00:07:54,879 --> 00:08:01,919
+produto a ser construído e deve ser
+
+174
+00:07:58,560 --> 00:08:04,400
+descrito corretamente é necessário
+
+175
+00:08:01,919 --> 00:08:07,120
+garantir que o requisito em questão
+
+176
+00:08:04,400 --> 00:08:09,680
+realmente pertence ao software a ser
+
+177
+00:08:07,120 --> 00:08:13,080
+desenvolvido ou se ele está fora do
+
+178
+00:08:09,680 --> 00:08:15,039
+escopo e deve ser descartado isso pode
+
+179
+00:08:13,080 --> 00:08:17,000
+ser facilitado por meio de priorização
+
+180
+00:08:15,039 --> 00:08:18,520
+de requisitos priorização de requisitos
+
+181
+00:08:17,000 --> 00:08:21,240
+ajuda a determinar quando o requisito
+
+182
+00:08:18,520 --> 00:08:22,759
+está fora do escopo H por exemplo eu
+
+183
+00:08:21,240 --> 00:08:25,879
+posso utilizar uma técnica de
+
+184
+00:08:22,759 --> 00:08:27,960
+priorização como a a técnica Moscou que
+
+185
+00:08:25,879 --> 00:08:31,520
+estabelece os requisitos essenciais
+
+186
+00:08:27,960 --> 00:08:33,120
+desejáveis ou opcionais e que não devem
+
+187
+00:08:31,520 --> 00:08:35,039
+ser desenvolvidos ou seja os requisitos
+
+188
+00:08:33,120 --> 00:08:36,959
+que estão fora do escopo é importante
+
+189
+00:08:35,039 --> 00:08:39,719
+identificar os requisitos que estão fora
+
+190
+00:08:36,959 --> 00:08:42,200
+do escopo Logo no início para não dar
+
+191
+00:08:39,719 --> 00:08:43,880
+falsas esperanças para os clientes já
+
+192
+00:08:42,200 --> 00:08:45,519
+dizer Logo no início esse requisito não
+
+193
+00:08:43,880 --> 00:08:47,399
+será desenvolvido porque não faz parte
+
+194
+00:08:45,519 --> 00:08:49,040
+do escopo desse software ele faz parte
+
+195
+00:08:47,399 --> 00:08:52,160
+de um outro
+
+196
+00:08:49,040 --> 00:08:55,080
+sistema um requisito ele precisa ser
+
+197
+00:08:52,160 --> 00:08:58,560
+conforme e significa que cada requisito
+
+198
+00:08:55,080 --> 00:09:01,839
+precisa estar de acordo com o padrão e
+
+199
+00:08:58,560 --> 00:09:03,680
+estilo de de escrita da especificação de
+
+200
+00:09:01,839 --> 00:09:06,880
+requisitos que foi
+
+201
+00:09:03,680 --> 00:09:09,079
+adotado então eu não devo escrever um
+
+202
+00:09:06,880 --> 00:09:11,240
+requisito utilizando um padrão um estilo
+
+203
+00:09:09,079 --> 00:09:13,720
+de escrita diferente eu devo utilizar o
+
+204
+00:09:11,240 --> 00:09:15,000
+padrão adotado pela empresa de
+
+205
+00:09:13,720 --> 00:09:18,680
+desenvolvimento pela equipe de
+
+206
+00:09:15,000 --> 00:09:21,680
+desenvolvimento como eh
+
+207
+00:09:18,680 --> 00:09:24,160
+estabelecido um requisito ele precisa
+
+208
+00:09:21,680 --> 00:09:27,040
+ser priorizado como já falei é
+
+209
+00:09:24,160 --> 00:09:29,360
+importante priorizar os requisitos
+
+210
+00:09:27,040 --> 00:09:32,320
+existem diversos critérios que podem ser
+
+211
+00:09:29,360 --> 00:09:34,640
+considerados então eh a priorização de
+
+212
+00:09:32,320 --> 00:09:37,360
+requisitos ajuda a determinar quais os
+
+213
+00:09:34,640 --> 00:09:40,600
+requisitos devem ser enfocados primeiro
+
+214
+00:09:37,360 --> 00:09:42,600
+implementados primeiro e também quais
+
+215
+00:09:40,600 --> 00:09:44,839
+requisitos podem ser descartados se
+
+216
+00:09:42,600 --> 00:09:49,200
+houver problemas de orçamento de
+
+217
+00:09:44,839 --> 00:09:51,680
+cronograma se a equipe perder membros
+
+218
+00:09:49,200 --> 00:09:52,920
+por exemplo qualquer outro risco que
+
+219
+00:09:51,680 --> 00:09:54,839
+possa afetar o desenvolvimento do
+
+220
+00:09:52,920 --> 00:09:57,160
+software como eu falei existe uma
+
+221
+00:09:54,839 --> 00:09:58,680
+técnica Moscou que ela estabelece quais
+
+222
+00:09:57,160 --> 00:10:00,959
+os requisitos essenciais Quais são os
+
+223
+00:09:58,680 --> 00:10:04,640
+desejáveis Quais são os opcionais e
+
+224
+00:10:00,959 --> 00:10:07,920
+quais estão fora do escopo os requisitos
+
+225
+00:10:04,640 --> 00:10:09,360
+eh essenciais como o nome já dis são os
+
+226
+00:10:07,920 --> 00:10:12,440
+requisitos que precisam ser
+
+227
+00:10:09,360 --> 00:10:15,839
+desenvolvidos impreterivelmente são
+
+228
+00:10:12,440 --> 00:10:18,800
+requisitos que ajudam a determinar o MVP
+
+229
+00:10:15,839 --> 00:10:21,200
+o mínimo produto viável ou seja o mínimo
+
+230
+00:10:18,800 --> 00:10:23,839
+que o software deve atender para agregar
+
+231
+00:10:21,200 --> 00:10:26,040
+valor ao usuário então em situações em
+
+232
+00:10:23,839 --> 00:10:27,880
+que podem haver pode ocorrer riscos
+
+233
+00:10:26,040 --> 00:10:29,800
+estabelecer quais os requisitos mais
+
+234
+00:10:27,880 --> 00:10:32,160
+importantes ajuda a a atender
+
+235
+00:10:29,800 --> 00:10:34,360
+minimamente o cliente e também por uma
+
+236
+00:10:32,160 --> 00:10:36,600
+questão de negociação às vezes há
+
+237
+00:10:34,360 --> 00:10:39,360
+grandes mudanças nos requisitos ou há
+
+238
+00:10:36,600 --> 00:10:41,399
+grandes mudanças na no enfoque da
+
+239
+00:10:39,360 --> 00:10:43,399
+empresa ou há grandes cortes
+
+240
+00:10:41,399 --> 00:10:45,720
+orçamentários ou o cronograma precisa
+
+241
+00:10:43,399 --> 00:10:47,519
+ser adiantado n riscos podem ocorrer
+
+242
+00:10:45,720 --> 00:10:49,680
+então isso ajuda a negociar com o
+
+243
+00:10:47,519 --> 00:10:51,720
+cliente eles podde nós podemos chegar a
+
+244
+00:10:49,680 --> 00:10:53,839
+dizer olha com essas mudanças nós não
+
+245
+00:10:51,720 --> 00:10:55,320
+conseguimos atender todos os requisitos
+
+246
+00:10:53,839 --> 00:10:58,639
+mas nós conseguimos atender aos
+
+247
+00:10:55,320 --> 00:11:00,639
+requisitos essenciais Então pelo menos o
+
+248
+00:10:58,639 --> 00:11:02,639
+mínimo produto viável vocês terão para
+
+249
+00:11:00,639 --> 00:11:04,399
+começar a trabalhar os outros requisitos
+
+250
+00:11:02,639 --> 00:11:06,800
+podem ser atendidos em uma segunda
+
+251
+00:11:04,399 --> 00:11:08,399
+versão também pode se estabelecer de
+
+252
+00:11:06,800 --> 00:11:10,519
+acordo com essa priorização determinar
+
+253
+00:11:08,399 --> 00:11:12,240
+quais requisitos podem ser cortados eu
+
+254
+00:11:10,519 --> 00:11:13,920
+posso dizer bom por exemplo já que houve
+
+255
+00:11:12,240 --> 00:11:15,760
+essas mudança os requisitos opcionais
+
+256
+00:11:13,920 --> 00:11:17,600
+poderão não ser desenvolvidos ou alguns
+
+257
+00:11:15,760 --> 00:11:21,079
+dos requisitos desejáveis precisaram ser
+
+258
+00:11:17,600 --> 00:11:23,440
+abandonados esse tipo de coisa
+
+259
+00:11:21,079 --> 00:11:25,440
+Ahã Então os requisitos eles podem ser
+
+260
+00:11:23,440 --> 00:11:28,399
+priorizados de acordo com sua
+
+261
+00:11:25,440 --> 00:11:30,720
+estabilidade Ou seja a probabilidade que
+
+262
+00:11:28,399 --> 00:11:32,880
+o requisito V sofrer modificações
+
+263
+00:11:30,720 --> 00:11:34,760
+durante o projeto então existem
+
+264
+00:11:32,880 --> 00:11:37,120
+requisitos que são bastante instáveis e
+
+265
+00:11:34,760 --> 00:11:40,519
+isso pode ser problemático de acordo com
+
+266
+00:11:37,120 --> 00:11:42,519
+a sua importância para o cliente então
+
+267
+00:11:40,519 --> 00:11:45,120
+por exemplo utilizando a a técnica
+
+268
+00:11:42,519 --> 00:11:48,760
+Moscou ã de acordo com a sua
+
+269
+00:11:45,120 --> 00:11:51,639
+complexidade esse último item é bastante
+
+270
+00:11:48,760 --> 00:11:55,480
+complicado não é muito fácil estimar a
+
+271
+00:11:51,639 --> 00:11:57,880
+complexidade de um requisito às vezes
+
+272
+00:11:55,480 --> 00:11:59,200
+eh um requisito ele precisa ser
+
+273
+00:11:57,880 --> 00:12:02,839
+rastreável
+
+274
+00:11:59,200 --> 00:12:04,680
+basicamente eh a rastreabilidade me
+
+275
+00:12:02,839 --> 00:12:07,760
+permite determinar a origem de cada
+
+276
+00:12:04,680 --> 00:12:10,360
+requisito e o impacto de sua mudança
+
+277
+00:12:07,760 --> 00:12:12,160
+eh existem dois tipos de rastreabilidade
+
+278
+00:12:10,360 --> 00:12:14,199
+a rastreabilidade para a frente e
+
+279
+00:12:12,160 --> 00:12:17,680
+rastreabilidade para
+
+280
+00:12:14,199 --> 00:12:20,079
+trás a rastreabilidade para trás ela
+
+281
+00:12:17,680 --> 00:12:22,240
+permite determinar a origem do requisito
+
+282
+00:12:20,079 --> 00:12:25,639
+isso ou
+
+283
+00:12:22,240 --> 00:12:28,560
+seja verificar quem solicitou o
+
+284
+00:12:25,639 --> 00:12:31,160
+requisito quando a solicitação foi feita
+
+285
+00:12:28,560 --> 00:12:34,199
+por que o o requisito foi
+
+286
+00:12:31,160 --> 00:12:36,360
+solicitado o que se tencionava obter por
+
+287
+00:12:34,199 --> 00:12:38,839
+meio daquele requisito isso é importante
+
+288
+00:12:36,360 --> 00:12:42,000
+para determinar se o requisito ele é ind
+
+289
+00:12:38,839 --> 00:12:44,680
+válido ou se ele deixou de ter validade
+
+290
+00:12:42,000 --> 00:12:46,279
+e pode ser descartado como eu falei os
+
+291
+00:12:44,680 --> 00:12:47,800
+requisitos pode sofrer mudanças ao longo
+
+292
+00:12:46,279 --> 00:12:49,399
+do projeto Às vezes pode ser útil
+
+293
+00:12:47,800 --> 00:12:51,839
+determinar se o requisito ainda não
+
+294
+00:12:49,399 --> 00:12:54,240
+desenvolvido ainda é válido
+
+295
+00:12:51,839 --> 00:12:56,880
+ah existe a rastreabilidade para a
+
+296
+00:12:54,240 --> 00:12:58,480
+frente que ela determina o impacto da
+
+297
+00:12:56,880 --> 00:13:01,880
+modificação do requisito em termos de
+
+298
+00:12:58,480 --> 00:13:02,880
+quais artefatos ou seja artefato é
+
+299
+00:13:01,880 --> 00:13:04,880
+basicamente qualquer produto
+
+300
+00:13:02,880 --> 00:13:06,199
+desenvolvido durante o ciclo de vida do
+
+301
+00:13:04,880 --> 00:13:08,000
+do sistema durante o processo de
+
+302
+00:13:06,199 --> 00:13:10,320
+desenvolvimento do software então
+
+303
+00:13:08,000 --> 00:13:13,040
+artefatos podem ser especificação de
+
+304
+00:13:10,320 --> 00:13:16,880
+requisitos podem ser modelos de projeto
+
+305
+00:13:13,040 --> 00:13:18,760
+podem ser eh testes de software pode ser
+
+306
+00:13:16,880 --> 00:13:21,040
+código qualquer coisa que foi
+
+307
+00:13:18,760 --> 00:13:22,480
+desenvolvida então a rastreabilidade
+
+308
+00:13:21,040 --> 00:13:25,160
+paraa frente ela estabelece quais
+
+309
+00:13:22,480 --> 00:13:27,560
+artefatos podem sofrer Impacto podem ser
+
+310
+00:13:25,160 --> 00:13:30,800
+afetados pela modificação de
+
+311
+00:13:27,560 --> 00:13:33,720
+requisito e isso permite avaliar o
+
+312
+00:13:30,800 --> 00:13:36,720
+impacto dessa modificação e se essa
+
+313
+00:13:33,720 --> 00:13:39,240
+modificação ela se justifica levando em
+
+314
+00:13:36,720 --> 00:13:42,720
+consideração o custo e o tempo que se
+
+315
+00:13:39,240 --> 00:13:45,079
+levará para modificar o requisito e
+
+316
+00:13:42,720 --> 00:13:48,040
+comparar isso com o benefício que essa
+
+317
+00:13:45,079 --> 00:13:51,279
+mudança iria trazer
+
+318
+00:13:48,040 --> 00:13:55,720
+efetivamente e ela também garante que
+
+319
+00:13:51,279 --> 00:13:57,959
+todas as atualizações que H deverão ser
+
+320
+00:13:55,720 --> 00:14:00,839
+deverão ser efetivadas a partir da
+
+321
+00:13:57,959 --> 00:14:03,000
+alteração do requisito realmente ocorram
+
+322
+00:14:00,839 --> 00:14:05,120
+então isso evitaria deixar a
+
+323
+00:14:03,000 --> 00:14:07,639
+documentação ou o código do produto
+
+324
+00:14:05,120 --> 00:14:09,160
+inconsistente Porque no momento que um
+
+325
+00:14:07,639 --> 00:14:13,160
+requisito foi
+
+326
+00:14:09,160 --> 00:14:16,880
+modificado o projeto ou a a parte do
+
+327
+00:14:13,160 --> 00:14:19,720
+projeto que foi afetada por ele deve ser
+
+328
+00:14:16,880 --> 00:14:21,279
+atualizada e agora vamos falar sobre as
+
+329
+00:14:19,720 --> 00:14:23,519
+características de uma boa especificação
+
+330
+00:14:21,279 --> 00:14:25,720
+de requisitos existe o requisito e
+
+331
+00:14:23,519 --> 00:14:28,120
+existe a especificação de requisitos a
+
+332
+00:14:25,720 --> 00:14:30,000
+especificação de requisitos engloba o o
+
+333
+00:14:28,120 --> 00:14:32,079
+conjunto total de requisitos e é
+
+334
+00:14:30,000 --> 00:14:34,240
+basicamente um documento que descreve e
+
+335
+00:14:32,079 --> 00:14:36,560
+organiza esses requisitos de acordo com
+
+336
+00:14:34,240 --> 00:14:39,920
+um determinado padrão
+
+337
+00:14:36,560 --> 00:14:42,399
+ã então de forma a servir de base para
+
+338
+00:14:39,920 --> 00:14:44,519
+um produto de boa qualidade a a
+
+339
+00:14:42,399 --> 00:14:47,639
+especificação de requisitos ela precisa
+
+340
+00:14:44,519 --> 00:14:50,920
+satisfazer várias qualidades
+
+341
+00:14:47,639 --> 00:14:53,560
+eh que nós vamos falar
+
+342
+00:14:50,920 --> 00:14:56,279
+Eh então uma especificação de requisitos
+
+343
+00:14:53,560 --> 00:15:00,040
+ela deve ser compreensível factível ou
+
+344
+00:14:56,279 --> 00:15:02,320
+possível completa consistente e validá
+
+345
+00:15:00,040 --> 00:15:03,519
+alguns dessas características se
+
+346
+00:15:02,320 --> 00:15:05,800
+confundem um pouco com as
+
+347
+00:15:03,519 --> 00:15:08,199
+características de um bom requisito as
+
+348
+00:15:05,800 --> 00:15:11,079
+as duas coisas estão pouco
+
+349
+00:15:08,199 --> 00:15:13,839
+interrelacionadas mas vamos falar então
+
+350
+00:15:11,079 --> 00:15:16,560
+uma especificação de requisitos ela deve
+
+351
+00:15:13,839 --> 00:15:18,399
+ser compreensível ou seja a
+
+352
+00:15:16,560 --> 00:15:21,320
+especificação ela precisa ser escrita de
+
+353
+00:15:18,399 --> 00:15:23,440
+tal maneira que eu consiga entendê-la de
+
+354
+00:15:21,320 --> 00:15:25,480
+forma Clara que eu consiga perceber Qual
+
+355
+00:15:23,440 --> 00:15:29,120
+é o comportamento esperado do software
+
+356
+00:15:25,480 --> 00:15:29,120
+pelas partes interessadas
+
+357
+00:15:29,360 --> 00:15:35,120
+Ah uma especificação de requisitos ela
+
+358
+00:15:32,000 --> 00:15:37,440
+precisa ser factível ou possível então
+
+359
+00:15:35,120 --> 00:15:39,199
+isso é uma característica também de dos
+
+360
+00:15:37,440 --> 00:15:42,240
+requisitos individualmente mas
+
+361
+00:15:39,199 --> 00:15:45,240
+basicamente o conjunto de requisitos
+
+362
+00:15:42,240 --> 00:15:48,839
+representado na especificação precisa
+
+363
+00:15:45,240 --> 00:15:51,199
+ser passível de ser implementado levando
+
+364
+00:15:48,839 --> 00:15:53,880
+em consideração restrições impostas ao
+
+365
+00:15:51,199 --> 00:15:56,040
+projeto tais como cronograma custos
+
+366
+00:15:53,880 --> 00:15:59,720
+limitações tecnológicas nível de
+
+367
+00:15:56,040 --> 00:16:03,199
+expertise da equipe esse tipo de coisa e
+
+368
+00:15:59,720 --> 00:16:06,440
+a um nível de risco
+
+369
+00:16:03,199 --> 00:16:08,639
+aceitável ainda uma boa especificação de
+
+370
+00:16:06,440 --> 00:16:10,560
+requisitos ela precisa ser completa
+
+371
+00:16:08,639 --> 00:16:12,399
+então a especificação de requisitos ela
+
+372
+00:16:10,560 --> 00:16:14,279
+deve ser suficiente para descrever as
+
+373
+00:16:12,399 --> 00:16:17,160
+funcionalidades características
+
+374
+00:16:14,279 --> 00:16:19,959
+restrições fatores de qualidade sem que
+
+375
+00:16:17,160 --> 00:16:22,000
+seja necessário consultar outra fonte de
+
+376
+00:16:19,959 --> 00:16:24,279
+informação
+
+377
+00:16:22,000 --> 00:16:25,759
+Ah todas as informações necessárias
+
+378
+00:16:24,279 --> 00:16:27,440
+sobre os requisitos de software devem
+
+379
+00:16:25,759 --> 00:16:31,199
+estar contidas na especificação Isso
+
+380
+00:16:27,440 --> 00:16:33,519
+inclui as ostas para todas as entradas
+
+381
+00:16:31,199 --> 00:16:35,360
+possíveis sejam elas válidas ou
+
+382
+00:16:33,519 --> 00:16:37,800
+inválidas em todas as situações
+
+383
+00:16:35,360 --> 00:16:40,319
+possíveis Nem sempre é possível
+
+384
+00:16:37,800 --> 00:16:42,959
+conseguir representar todas as entradas
+
+385
+00:16:40,319 --> 00:16:44,880
+mas é o ideal um glossário definindo a
+
+386
+00:16:42,959 --> 00:16:48,399
+única interpretação aceita para cada
+
+387
+00:16:44,880 --> 00:16:50,800
+termo técnico sigla unidade medida
+
+388
+00:16:48,399 --> 00:16:53,360
+referências a todos os diagramas figuras
+
+389
+00:16:50,800 --> 00:16:55,880
+e tabelas contidos na
+
+390
+00:16:53,360 --> 00:16:58,319
+especificação e a especificação ela deve
+
+391
+00:16:55,880 --> 00:17:00,360
+também refletir todas as decisões de
+
+392
+00:16:58,319 --> 00:17:02,440
+especificação que foram tomadas não
+
+393
+00:17:00,360 --> 00:17:06,959
+conter pendências
+
+394
+00:17:02,440 --> 00:17:09,039
+também não devem ser aceitos comentários
+
+395
+00:17:06,959 --> 00:17:10,720
+de algo que ainda precisa ser melhorado
+
+396
+00:17:09,039 --> 00:17:12,559
+que ainda precisa ser estabelecido que
+
+397
+00:17:10,720 --> 00:17:14,079
+ainda precisa ser resolvido isso
+
+398
+00:17:12,559 --> 00:17:17,240
+obviamente determina que o documento
+
+399
+00:17:14,079 --> 00:17:19,799
+está incompleto não foi finalizado
+
+400
+00:17:17,240 --> 00:17:22,880
+Ah uma boa especificação de requisitos
+
+401
+00:17:19,799 --> 00:17:25,559
+ela precisa ser consistente então cada
+
+402
+00:17:22,880 --> 00:17:29,160
+requisito da especificação precisa ser
+
+403
+00:17:25,559 --> 00:17:33,080
+único e não estar em conflito ou se
+
+404
+00:17:29,160 --> 00:17:36,919
+sobrepor a outro requisito do documento
+
+405
+00:17:33,080 --> 00:17:39,280
+Ah ainda com relação à consistência as
+
+406
+00:17:36,919 --> 00:17:42,799
+unidades e sistemas de medida devem ser
+
+407
+00:17:39,280 --> 00:17:44,919
+as mesmas em toda a especificação e a
+
+408
+00:17:42,799 --> 00:17:47,960
+terminologia empregada como termos
+
+409
+00:17:44,919 --> 00:17:49,840
+expressões e siglas devem ter um único
+
+410
+00:17:47,960 --> 00:17:53,240
+significado
+
+411
+00:17:49,840 --> 00:17:55,200
+e uma única interpretação em toda
+
+412
+00:17:53,240 --> 00:17:57,919
+especificação aqui entra também a
+
+413
+00:17:55,200 --> 00:18:00,120
+questão de ambiguidade se uma
+
+414
+00:17:57,919 --> 00:18:02,440
+terminologia poder ser interpretada de
+
+415
+00:18:00,120 --> 00:18:04,919
+mais de uma maneira Isso é um problema
+
+416
+00:18:02,440 --> 00:18:07,760
+grave paraa especificação de
+
+417
+00:18:04,919 --> 00:18:09,640
+requisitos Existem três tipos comuns de
+
+418
+00:18:07,760 --> 00:18:10,720
+conflitos entre requisitos de acordo com
+
+419
+00:18:09,640 --> 00:18:13,360
+summerville
+
+420
+00:18:10,720 --> 00:18:16,400
+ah conflitos entre características de
+
+421
+00:18:13,360 --> 00:18:18,919
+objetos do mundo real como formatos de
+
+422
+00:18:16,400 --> 00:18:21,840
+relatórios formatos utilizando padrões
+
+423
+00:18:18,919 --> 00:18:25,640
+diferentes com cabeçário diferentes
+
+424
+00:18:21,840 --> 00:18:27,360
+cores padrões de interface Então e o
+
+425
+00:18:25,640 --> 00:18:28,799
+momento se usa uma cor e outro momento
+
+426
+00:18:27,360 --> 00:18:30,120
+se usa outra e o momento se usa um
+
+427
+00:18:28,799 --> 00:18:33,240
+padrão de interface no outro momento se
+
+428
+00:18:30,120 --> 00:18:35,559
+usar outro isso é um conflito a
+
+429
+00:18:33,240 --> 00:18:37,480
+inconsistência um outro conflito é o
+
+430
+00:18:35,559 --> 00:18:40,799
+conflito lógico ou temporal entre as
+
+431
+00:18:37,480 --> 00:18:42,640
+ações que pode acontecer de que um
+
+432
+00:18:40,799 --> 00:18:44,400
+requisito diz que a ação a deve ser
+
+433
+00:18:42,640 --> 00:18:47,120
+realizada antes da b e um outro
+
+434
+00:18:44,400 --> 00:18:51,159
+requisito diz exatamente o contrário e
+
+435
+00:18:47,120 --> 00:18:54,080
+tem o também ah o conflito de uso de
+
+436
+00:18:51,159 --> 00:18:56,960
+termos diferentes para designar um mesmo
+
+437
+00:18:54,080 --> 00:19:00,280
+objeto mundo real como por exemplo aviso
+
+438
+00:18:56,960 --> 00:19:00,280
+e mensagem
+
+439
+00:19:00,600 --> 00:19:05,559
+e ainda uma especificação de requisitos
+
+440
+00:19:03,520 --> 00:19:07,799
+ela precisa ser validá então deve ser
+
+441
+00:19:05,559 --> 00:19:10,320
+possível dentro de um tempo e de um
+
+442
+00:19:07,799 --> 00:19:11,840
+custo aceitável estabelecer se o
+
+443
+00:19:10,320 --> 00:19:13,720
+conjunto de requisitos Eles foram
+
+444
+00:19:11,840 --> 00:19:16,159
+efetivamente implementados de acordo com
+
+445
+00:19:13,720 --> 00:19:18,240
+o que foi especificado se o resultado
+
+446
+00:19:16,159 --> 00:19:20,720
+realmente satisfaz as necessidades das
+
+447
+00:19:18,240 --> 00:19:20,720
+partes
+
+448
+00:19:20,799 --> 00:19:25,400
+interessadas então para isso é preciso
+
+449
+00:19:23,400 --> 00:19:28,159
+considerar diversas restrições
+
+450
+00:19:25,400 --> 00:19:31,159
+estabelecidas tais como restrições de
+
+451
+00:19:28,159 --> 00:19:33,679
+qualidade essencialmente atendimento a
+
+452
+00:19:31,159 --> 00:19:35,159
+requisitos não funcionais requisitos não
+
+453
+00:19:33,679 --> 00:19:37,240
+funcionais de produto Como foi como
+
+454
+00:19:35,159 --> 00:19:39,960
+foram ensinados na aula anterior
+
+455
+00:19:37,240 --> 00:19:42,039
+restrições orçamentárias restrições de
+
+456
+00:19:39,960 --> 00:19:44,159
+cronograma restrições técnicas
+
+457
+00:19:42,039 --> 00:19:46,520
+restrições legais restrições
+
+458
+00:19:44,159 --> 00:19:49,520
+regulatórias e Essas duas últimas as
+
+459
+00:19:46,520 --> 00:19:51,919
+legais regulatórias elas podem eh estar
+
+460
+00:19:49,520 --> 00:19:54,480
+contida totalmente ou em grande parte
+
+461
+00:19:51,919 --> 00:19:57,640
+nas regras de negócio as regras de
+
+462
+00:19:54,480 --> 00:20:00,280
+negócio foram explicadas no no vídeo
+
+463
+00:19:57,640 --> 00:20:04,039
+anterior e basicamente estabelece normas
+
+464
+00:20:00,280 --> 00:20:06,679
+que devem ser seguidas por uma ou todas
+
+465
+00:20:04,039 --> 00:20:09,480
+as funcionalidades do
+
+466
+00:20:06,679 --> 00:20:11,960
+software então nós terminamos mais essa
+
+467
+00:20:09,480 --> 00:20:14,159
+aula sobre engenharia de requisitos eu
+
+468
+00:20:11,960 --> 00:20:15,919
+espero que esse vídeo tenha sido útil se
+
+469
+00:20:14,159 --> 00:20:17,960
+vocês gostaram do vídeo eu peço que
+
+470
+00:20:15,919 --> 00:20:20,679
+vocês curtam esse vídeo compartilhem com
+
+471
+00:20:17,960 --> 00:20:22,520
+quem possa ter interesse e se ainda não
+
+472
+00:20:20,679 --> 00:20:25,080
+estão inscritos eu peço que vocês se
+
+473
+00:20:22,520 --> 00:20:26,880
+inscrevam nesse canal eu agradeço a
+
+474
+00:20:25,080 --> 00:20:30,280
+atenção de vocês nós nos vemos nas
+
+475
+00:20:26,880 --> 00:20:30,280
+próximas aulas
+

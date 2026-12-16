@@ -1,0 +1,1680 @@
+1
+00:00:05,560 --> 00:00:09,679
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,520 --> 00:00:11,679
+de software com ênfase uml Eu sou
+
+3
+00:00:09,679 --> 00:00:13,280
+professor ganes Guedes e eu já atuo na
+
+4
+00:00:11,679 --> 00:00:15,240
+área de modelagem de software há vários
+
+5
+00:00:13,280 --> 00:00:17,800
+anos eu tenho quatro livros publicados
+
+6
+00:00:15,240 --> 00:00:19,640
+sobre o assunto e eu já ministrei
+
+7
+00:00:17,800 --> 00:00:21,519
+diversas palestras e cursos técnicos
+
+8
+00:00:19,640 --> 00:00:24,519
+sobre modelagem de software utilizando a
+
+9
+00:00:21,519 --> 00:00:26,199
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:24,519 --> 00:00:30,080
+continuidade ao tema sobre o diagrama de
+
+11
+00:00:26,199 --> 00:00:34,000
+classes dessa vez explicando uma técnica
+
+12
+00:00:30,080 --> 00:00:36,879
+básica para identificação de classes e
+
+13
+00:00:34,000 --> 00:00:39,800
+operações ou seja métodos e também
+
+14
+00:00:36,879 --> 00:00:42,680
+apresentando alguns exemplos utilizando
+
+15
+00:00:39,800 --> 00:00:47,360
+os estereótipos UTI apresentados na aula
+
+16
+00:00:42,680 --> 00:00:47,360
+anterior então vamos dar início à nossa
+
+17
+00:00:48,520 --> 00:00:53,960
+aula Então essa é a sexta aula sobre o
+
+18
+00:00:51,520 --> 00:00:57,039
+diagrama de classes e nós vamos iniciar
+
+19
+00:00:53,960 --> 00:00:58,960
+eh aprendendo uma técnica para
+
+20
+00:00:57,039 --> 00:01:01,840
+identificar classes para pessoas que têm
+
+21
+00:00:58,960 --> 00:01:03,120
+pouca experiência
+
+22
+00:01:01,840 --> 00:01:05,119
+então eu gosto sempre de fazer uma
+
+23
+00:01:03,120 --> 00:01:06,560
+pequena propaganda eu já publiquei
+
+24
+00:01:05,119 --> 00:01:08,960
+quatro livros sobre o assunto o meu
+
+25
+00:01:06,560 --> 00:01:12,560
+primeiro livro foi uma abordagem prática
+
+26
+00:01:08,960 --> 00:01:15,080
+que na época tratava da omr 1.5 mas já
+
+27
+00:01:12,560 --> 00:01:18,680
+abordava o omr 2 no final do
+
+28
+00:01:15,080 --> 00:01:20,840
+livro depois eu lancei o livro MR2 guia
+
+29
+00:01:18,680 --> 00:01:24,079
+de consulta rápida em seguida eu lancei
+
+30
+00:01:20,840 --> 00:01:27,000
+o MR2 guia prático e depois eu lancei
+
+31
+00:01:24,079 --> 00:01:29,159
+meu livro mais completo mais atualizado
+
+32
+00:01:27,000 --> 00:01:31,240
+que é o MR2 uma abordagem prática que se
+
+33
+00:01:29,159 --> 00:01:34,280
+encontra na ter terceira
+
+34
+00:01:31,240 --> 00:01:36,439
+Edição Então vamos lá como identificar
+
+35
+00:01:34,280 --> 00:01:38,680
+classes bom existem algumas técnicas
+
+36
+00:01:36,439 --> 00:01:40,920
+para identificar as classes candidatas
+
+37
+00:01:38,680 --> 00:01:44,040
+classes candidatas são aquelas que TM
+
+38
+00:01:40,920 --> 00:01:48,479
+probabilidade de fazer parte do
+
+39
+00:01:44,040 --> 00:01:50,680
+modelo bom a uma das estratégias mais
+
+40
+00:01:48,479 --> 00:01:53,640
+clássicas
+
+41
+00:01:50,680 --> 00:01:58,079
+é inspecionar os
+
+42
+00:01:53,640 --> 00:02:01,479
+requisitos e esses eh em busca de eh
+
+43
+00:01:58,079 --> 00:02:03,719
+substantivos e verbos Eh esses
+
+44
+00:02:01,479 --> 00:02:05,119
+requisitos eles podem estar contidos no
+
+45
+00:02:03,719 --> 00:02:07,560
+próprio documento de especificação de
+
+46
+00:02:05,119 --> 00:02:11,640
+requisitos ou na documentação eh
+
+47
+00:02:07,560 --> 00:02:14,160
+relativa aos casos de uso por
+
+48
+00:02:11,640 --> 00:02:16,599
+exemplo então como eu falei se procura
+
+49
+00:02:14,160 --> 00:02:19,840
+por substantivos e verbos ou descrições
+
+50
+00:02:16,599 --> 00:02:22,920
+de ações um verbo descreve uma ação ah
+
+51
+00:02:19,840 --> 00:02:25,120
+os substantivos eles podem representar
+
+52
+00:02:22,920 --> 00:02:27,519
+classes candidatas ou eventualmente seus
+
+53
+00:02:25,120 --> 00:02:32,120
+atributos e os verbos podem identificar
+
+54
+00:02:27,519 --> 00:02:34,120
+a operações ah relacionados a uma
+
+55
+00:02:32,120 --> 00:02:36,879
+determinada classe ou eventualmente
+
+56
+00:02:34,120 --> 00:02:40,319
+associações entre essas
+
+57
+00:02:36,879 --> 00:02:43,480
+classes eh Lembrando
+
+58
+00:02:40,319 --> 00:02:46,360
+que existem vários tipos de modelos que
+
+59
+00:02:43,480 --> 00:02:48,159
+podem ser produzidos com ml os mais
+
+60
+00:02:46,360 --> 00:02:50,760
+comuns são o modelo conceitual e o
+
+61
+00:02:48,159 --> 00:02:52,640
+modelo domínio o modelo conceitual é
+
+62
+00:02:50,760 --> 00:02:54,319
+produzido durante a fase de engenharia
+
+63
+00:02:52,640 --> 00:02:56,800
+de requisitos e o modelo domínio durante
+
+64
+00:02:54,319 --> 00:02:58,599
+a fase de projeto como o modelo
+
+65
+00:02:56,800 --> 00:03:00,640
+conceitual é produzido durante a fase de
+
+66
+00:02:58,599 --> 00:03:02,280
+engenharia de requisitos somente se
+
+67
+00:03:00,640 --> 00:03:04,000
+identificam classe de entidade
+
+68
+00:03:02,280 --> 00:03:07,519
+relacionadas diretamente ao domínio do
+
+69
+00:03:04,000 --> 00:03:09,840
+problema e não se modelam métodos ou
+
+70
+00:03:07,519 --> 00:03:11,440
+operações como são chamadas na oml
+
+71
+00:03:09,840 --> 00:03:13,840
+porque as operações fazem parte da
+
+72
+00:03:11,440 --> 00:03:16,959
+solução elas só são descobertas na fase
+
+73
+00:03:13,840 --> 00:03:18,879
+de projeto e elas são representadas em
+
+74
+00:03:16,959 --> 00:03:22,080
+um modelo domínio que nada mais é que um
+
+75
+00:03:18,879 --> 00:03:24,640
+modelo conceitual H melhorado avançado
+
+76
+00:03:22,080 --> 00:03:28,040
+em que foram H Onde se passa a
+
+77
+00:03:24,640 --> 00:03:31,400
+identificar eh como o problema vai ser
+
+78
+00:03:28,040 --> 00:03:34,439
+solucionado bom Então essa técnica de
+
+79
+00:03:31,400 --> 00:03:37,080
+identificação de substantivos e verbos
+
+80
+00:03:34,439 --> 00:03:38,760
+ela é uma técnica já bastante antiga e
+
+81
+00:03:37,080 --> 00:03:41,120
+ela precisa ser refinada ela tem que
+
+82
+00:03:38,760 --> 00:03:43,239
+passar por vários ciclos então a gente
+
+83
+00:03:41,120 --> 00:03:45,439
+pode começar primeiramente identificando
+
+84
+00:03:43,239 --> 00:03:48,920
+somente substantivos E aí depois em uma
+
+85
+00:03:45,439 --> 00:03:52,280
+fase posterior identificar os verbos
+
+86
+00:03:48,920 --> 00:03:54,519
+bom então para cada substantivo é
+
+87
+00:03:52,280 --> 00:03:57,319
+preciso representar uma classe no modelo
+
+88
+00:03:54,519 --> 00:04:00,400
+conceitual ou eventualmente um atributo
+
+89
+00:03:57,319 --> 00:04:02,480
+em uma das classes desse modelo e para
+
+90
+00:04:00,400 --> 00:04:04,959
+cada descrição de ação Então deve se
+
+91
+00:04:02,480 --> 00:04:06,120
+procurar um comportamento associado a
+
+92
+00:04:04,959 --> 00:04:09,799
+uma classe
+
+93
+00:04:06,120 --> 00:04:12,280
+ã muitas vezes esse comportamento será
+
+94
+00:04:09,799 --> 00:04:15,280
+representado como uma operação ou seja
+
+95
+00:04:12,280 --> 00:04:17,759
+um método então verbos em geral
+
+96
+00:04:15,280 --> 00:04:19,799
+identificam ações mas eventualmente eles
+
+97
+00:04:17,759 --> 00:04:22,600
+podem identificar uma associação entre
+
+98
+00:04:19,799 --> 00:04:22,600
+as classes
+
+99
+00:04:23,199 --> 00:04:28,520
+Ah também é preciso garantir que as
+
+100
+00:04:25,919 --> 00:04:30,800
+operações recebam os dados corretos para
+
+101
+00:04:28,520 --> 00:04:34,479
+que o comportamento ser executado de
+
+102
+00:04:30,800 --> 00:04:36,440
+forma correta e normalmente esses dados
+
+103
+00:04:34,479 --> 00:04:40,280
+serão atributos que precisarão estar
+
+104
+00:04:36,440 --> 00:04:44,160
+contidos em uma determinada classe
+
+105
+00:04:40,280 --> 00:04:46,680
+Além disso eh pode ser útil procurar por
+
+106
+00:04:44,160 --> 00:04:48,520
+eh descrições de restrições
+
+107
+00:04:46,680 --> 00:04:52,440
+restrições
+
+108
+00:04:48,520 --> 00:04:54,600
+estabelecem condições regras de negócio
+
+109
+00:04:52,440 --> 00:04:58,800
+validações que precisam ser levadas em
+
+110
+00:04:54,600 --> 00:05:01,160
+consideração quando da implementação da
+
+111
+00:04:58,800 --> 00:05:04,280
+das classes dos seus atributos dos seus
+
+112
+00:05:01,160 --> 00:05:09,120
+métodos então identificar restrições
+
+113
+00:05:04,280 --> 00:05:12,759
+Ah é útil para eh verificar
+
+114
+00:05:09,120 --> 00:05:15,240
+eh quais regras Quais consistências
+
+115
+00:05:12,759 --> 00:05:17,400
+quais validações precisariam ser
+
+116
+00:05:15,240 --> 00:05:20,560
+aplicadas às classes aos seus atributos
+
+117
+00:05:17,400 --> 00:05:23,400
+à suas operações ou as suas associações
+
+118
+00:05:20,560 --> 00:05:25,160
+E como eu já falei anteriormente esse
+
+119
+00:05:23,400 --> 00:05:28,680
+processo ele precisa passar por vários
+
+120
+00:05:25,160 --> 00:05:31,479
+refinamentos e o o modelo ele precisa
+
+121
+00:05:28,680 --> 00:05:35,120
+ser analisado refinado corrigido
+
+122
+00:05:31,479 --> 00:05:37,160
+melhorado até ah ser considerado válido
+
+123
+00:05:35,120 --> 00:05:40,120
+como eu falei ele pode ter no mínimo
+
+124
+00:05:37,160 --> 00:05:42,000
+duas fases ele pode ser aplicado durante
+
+125
+00:05:40,120 --> 00:05:44,039
+engenharia de de requisitos apenas para
+
+126
+00:05:42,000 --> 00:05:46,080
+identificar classes conceituais nesse
+
+127
+00:05:44,039 --> 00:05:49,000
+caso eu vou procurar para substantivos e
+
+128
+00:05:46,080 --> 00:05:50,639
+na no na fase de projeto eu passo a
+
+129
+00:05:49,000 --> 00:05:52,360
+procurar também por verbos para
+
+130
+00:05:50,639 --> 00:05:54,080
+identificar as operações que devem ser
+
+131
+00:05:52,360 --> 00:05:57,160
+aplicadas a cada
+
+132
+00:05:54,080 --> 00:06:00,360
+classe bom Então essa é uma técnica
+
+133
+00:05:57,160 --> 00:06:02,199
+básica para identificação de classe e
+
+134
+00:06:00,360 --> 00:06:04,160
+operações agora eu vou falar um
+
+135
+00:06:02,199 --> 00:06:06,800
+pouquinho sobre a arquitetura mvc que eu
+
+136
+00:06:04,160 --> 00:06:10,919
+comecei a discutir no vídeo anterior
+
+137
+00:06:06,800 --> 00:06:13,880
+então arquitetura mvc ela representa
+
+138
+00:06:10,919 --> 00:06:17,520
+classes com o estereótipo entity e um
+
+139
+00:06:13,880 --> 00:06:20,400
+módulo chamado modelo
+
+140
+00:06:17,520 --> 00:06:22,759
+ah Lembrando que nós temos outros dois
+
+141
+00:06:20,400 --> 00:06:25,919
+módulos que são módulo de Fronteira ou
+
+142
+00:06:22,759 --> 00:06:28,199
+visão onde ficam as classes de Fronteira
+
+143
+00:06:25,919 --> 00:06:30,000
+ou visão e eu tenho módulo de controle
+
+144
+00:06:28,199 --> 00:06:31,560
+que onde ficam as classes controle que
+
+145
+00:06:30,000 --> 00:06:33,080
+interpreta os eventos que ocorrem sobre
+
+146
+00:06:31,560 --> 00:06:37,039
+as classes de
+
+147
+00:06:33,080 --> 00:06:40,360
+visão objetos que pertencem a classes
+
+148
+00:06:37,039 --> 00:06:43,479
+com estereótipo entity não costumam em
+
+149
+00:06:40,360 --> 00:06:44,639
+geral interagir muito com os objetos das
+
+150
+00:06:43,479 --> 00:06:46,880
+classes de
+
+151
+00:06:44,639 --> 00:06:50,440
+Fronteira eventualmente
+
+152
+00:06:46,880 --> 00:06:53,039
+pode acontecer das classes da
+
+153
+00:06:50,440 --> 00:06:56,120
+entidade se comunicarem diretamente com
+
+154
+00:06:53,039 --> 00:06:58,440
+classe divisão Aliás com seus objetos eh
+
+155
+00:06:56,120 --> 00:07:02,720
+avisando que houve mudanças nos estados
+
+156
+00:06:58,440 --> 00:07:05,680
+dos objetos e a visão pode eventualmente
+
+157
+00:07:02,720 --> 00:07:07,599
+os objetos da classe visão no caso fazer
+
+158
+00:07:05,680 --> 00:07:10,199
+uma solicitação de atualização
+
+159
+00:07:07,599 --> 00:07:11,639
+diretamente as classes contidas no
+
+160
+00:07:10,199 --> 00:07:13,919
+módulo de modelo
+
+161
+00:07:11,639 --> 00:07:16,319
+eh mas é
+
+162
+00:07:13,919 --> 00:07:18,319
+importante destacar que isso varia um
+
+163
+00:07:16,319 --> 00:07:20,520
+pouco de autor para autor existe uma
+
+164
+00:07:18,319 --> 00:07:23,240
+certa controvérsia com relação à
+
+165
+00:07:20,520 --> 00:07:25,800
+arquitetura mvc alguns autores defendem
+
+166
+00:07:23,240 --> 00:07:27,879
+que não que tudo tem que passar pelas
+
+167
+00:07:25,800 --> 00:07:29,759
+classes de controle e as classes de
+
+168
+00:07:27,879 --> 00:07:32,800
+fronteira e entidade não não se
+
+169
+00:07:29,759 --> 00:07:36,160
+comunicam outros autores permitem uma
+
+170
+00:07:32,800 --> 00:07:38,919
+interação mínima quando é feita apenas
+
+171
+00:07:36,160 --> 00:07:41,280
+uma atualização nos dados das classes de
+
+172
+00:07:38,919 --> 00:07:43,280
+entidade Então não é necessário que a
+
+173
+00:07:41,280 --> 00:07:46,680
+classe que os objetos da classe controle
+
+174
+00:07:43,280 --> 00:07:49,680
+interfiram para que a visão seja
+
+175
+00:07:46,680 --> 00:07:53,919
+atualizada bom
+
+176
+00:07:49,680 --> 00:07:56,599
+ah mas de qualquer maneira o A grande
+
+177
+00:07:53,919 --> 00:08:00,120
+maioria das interações entre a visão e o
+
+178
+00:07:56,599 --> 00:08:03,599
+modelo ela passa pelo intermédio de
+
+179
+00:08:00,120 --> 00:08:06,159
+objetos de classes controladoras então é
+
+180
+00:08:03,599 --> 00:08:10,120
+função dos objetos de controle eh
+
+181
+00:08:06,159 --> 00:08:12,120
+interpretar os eventos que ocorrem nas
+
+182
+00:08:10,120 --> 00:08:14,199
+classes de nos objetos das classes de
+
+183
+00:08:12,120 --> 00:08:17,000
+fronteira e se acharem necessário
+
+184
+00:08:14,199 --> 00:08:20,280
+solicitar a execução de métodos em
+
+185
+00:08:17,000 --> 00:08:23,919
+instâncias das classes entidade
+
+186
+00:08:20,280 --> 00:08:26,319
+hã e também é função dos controladores
+
+187
+00:08:23,919 --> 00:08:28,800
+dos objetos das classes de controle H
+
+188
+00:08:26,319 --> 00:08:33,560
+determinar se os resultados dos métodos
+
+189
+00:08:28,800 --> 00:08:36,320
+devem um não ser apresentados nas pelos
+
+190
+00:08:33,560 --> 00:08:36,320
+objetos de
+
+191
+00:08:36,560 --> 00:08:41,839
+visão Aqui nós temos o exemplo de
+
+192
+00:08:39,839 --> 00:08:44,120
+diagrama de classes Esse é o modelo
+
+193
+00:08:41,839 --> 00:08:47,120
+conceitual onde foi aplicado o
+
+194
+00:08:44,120 --> 00:08:48,880
+estereótipo entity lembrando Como já foi
+
+195
+00:08:47,120 --> 00:08:50,360
+falado que o modelo conceitual é
+
+196
+00:08:48,880 --> 00:08:52,240
+produzido durante a fase de engenharia
+
+197
+00:08:50,360 --> 00:08:55,320
+de requisitos conté somente classe
+
+198
+00:08:52,240 --> 00:08:58,440
+identidade e não ah
+
+199
+00:08:55,320 --> 00:09:00,720
+representa detalhes de implementação não
+
+200
+00:08:58,440 --> 00:09:02,920
+representa operações ou seja métodos
+
+201
+00:09:00,720 --> 00:09:04,680
+porque isso já faz parte da solução
+
+202
+00:09:02,920 --> 00:09:06,880
+então aqui eu tenho o modelo conceitual
+
+203
+00:09:04,680 --> 00:09:08,959
+do sistema controle bancário eu tenho
+
+204
+00:09:06,880 --> 00:09:10,600
+uma classe conta comum que foi
+
+205
+00:09:08,959 --> 00:09:12,760
+especializada nas classes conta especial
+
+206
+00:09:10,600 --> 00:09:14,560
+e conta poupança eu tenho uma classe
+
+207
+00:09:12,760 --> 00:09:16,440
+pessoa que foi especializada nas classes
+
+208
+00:09:14,560 --> 00:09:20,200
+pessoa física e pessoa jurídica e eu
+
+209
+00:09:16,440 --> 00:09:23,040
+tenho uma classe movimento então uma
+
+210
+00:09:20,200 --> 00:09:25,279
+pessoa ou uma pessoa física ou uma
+
+211
+00:09:23,040 --> 00:09:27,880
+pessoa jurídica possuem no mínimo uma no
+
+212
+00:09:25,279 --> 00:09:30,839
+máximo muitas contas comum ou conta
+
+213
+00:09:27,880 --> 00:09:32,519
+especial ou conta poupança e qualquer
+
+214
+00:09:30,839 --> 00:09:34,519
+uma dessas contas pode ser possuída por
+
+215
+00:09:32,519 --> 00:09:36,839
+no mínimo uma no máximo muitas
+
+216
+00:09:34,519 --> 00:09:38,640
+pessoas notem que isto é uma associação
+
+217
+00:09:36,839 --> 00:09:40,480
+de agregação quer dizer que quando eu
+
+218
+00:09:38,640 --> 00:09:42,399
+consultar uma pessoa eu quero que surjam
+
+219
+00:09:40,480 --> 00:09:43,839
+todas as contas com todas as contas que
+
+220
+00:09:42,399 --> 00:09:46,959
+ela possui também
+
+221
+00:09:43,839 --> 00:09:50,600
+ah Além disso aqui tem uma restrição
+
+222
+00:09:46,959 --> 00:09:52,720
+Unic determinando que uma pessoa pode
+
+223
+00:09:50,600 --> 00:09:56,040
+possuir muitas contas contas contas
+
+224
+00:09:52,720 --> 00:09:58,120
+comuns especial ou poupança porém elas
+
+225
+00:09:56,040 --> 00:10:02,240
+não podem se repetir na coleção
+
+226
+00:09:58,120 --> 00:10:04,560
+associada a uma pessoa além disso a
+
+227
+00:10:02,240 --> 00:10:06,519
+classe conta comum ou especial ou
+
+228
+00:10:04,560 --> 00:10:08,959
+poupança porque elas erdam por herança
+
+229
+00:10:06,519 --> 00:10:11,560
+possui uma associação com a classe
+
+230
+00:10:08,959 --> 00:10:13,480
+movimento ela determina que todos os
+
+231
+00:10:11,560 --> 00:10:15,800
+movimentos que ocorrem numa conta devem
+
+232
+00:10:13,480 --> 00:10:17,640
+ser registrados nessa classe então uma
+
+233
+00:10:15,800 --> 00:10:19,920
+conta ela pode registrar no mínimo um no
+
+234
+00:10:17,640 --> 00:10:23,399
+máximo muitos
+
+235
+00:10:19,920 --> 00:10:26,120
+movimentos bom Aqui nós temos exatamente
+
+236
+00:10:23,399 --> 00:10:28,160
+o mesmo modelo conceitual o mesmo
+
+237
+00:10:26,120 --> 00:10:30,399
+diagrama de classes só que dessa vez sem
+
+238
+00:10:28,160 --> 00:10:32,680
+a aplicação do estereótipo entity eu
+
+239
+00:10:30,399 --> 00:10:34,680
+pessoalmente não gosto de utilizar no
+
+240
+00:10:32,680 --> 00:10:36,720
+modelo conceitual estereótipo entity
+
+241
+00:10:34,680 --> 00:10:39,839
+porque ele esconde os atributos das
+
+242
+00:10:36,720 --> 00:10:41,720
+classes porém existem situações em que
+
+243
+00:10:39,839 --> 00:10:43,120
+isso pode ser útil quando se trata de
+
+244
+00:10:41,720 --> 00:10:44,800
+diagramas bastante grandes então se
+
+245
+00:10:43,120 --> 00:10:48,120
+aplica o estereótipo entity e usa um
+
+246
+00:10:44,800 --> 00:10:50,680
+símbolo menor para não ã ocupar tanto
+
+247
+00:10:48,120 --> 00:10:53,560
+espaço eu posso então ter um diagrama
+
+248
+00:10:50,680 --> 00:10:55,079
+com utilizando eh clássico estereótipo
+
+249
+00:10:53,560 --> 00:10:57,600
+ênteses para deixar claro que elas são
+
+250
+00:10:55,079 --> 00:10:59,800
+classes de entidade e um outro diagrama
+
+251
+00:10:57,600 --> 00:11:01,160
+posteriormente sem utilizar estereótipo
+
+252
+00:10:59,800 --> 00:11:05,040
+é uma questão de
+
+253
+00:11:01,160 --> 00:11:07,720
+eh estilo Mas eu prefiro não usar o
+
+254
+00:11:05,040 --> 00:11:10,480
+estereótipo entity porque ele esconde os
+
+255
+00:11:07,720 --> 00:11:12,079
+atributos então Aqui nós temos o mesmo
+
+256
+00:11:10,480 --> 00:11:15,800
+modelo só que dessa vez detalhando os
+
+257
+00:11:12,079 --> 00:11:17,000
+atributos de cada uma das classes notem
+
+258
+00:11:15,800 --> 00:11:18,800
+que a classe pessoa é uma classe
+
+259
+00:11:17,000 --> 00:11:21,240
+abstrata Eu sei disso porque o nome dela
+
+260
+00:11:18,800 --> 00:11:22,760
+tá em Itálico Então na verdade só nós só
+
+261
+00:11:21,240 --> 00:11:24,720
+vamos interagir com pessoas físicas e
+
+262
+00:11:22,760 --> 00:11:26,959
+pessoas jurídicas não haverão objetos da
+
+263
+00:11:24,720 --> 00:11:30,440
+classe
+
+264
+00:11:26,959 --> 00:11:31,560
+pessoa e Aqui nós temos o o diagrama de
+
+265
+00:11:30,440 --> 00:11:33,560
+classe para o sistema de controle
+
+266
+00:11:31,560 --> 00:11:36,800
+bancário dessa vez enfocando o modelo de
+
+267
+00:11:33,560 --> 00:11:38,920
+domínio se vocês observarem as classes
+
+268
+00:11:36,800 --> 00:11:42,120
+elas possuem a terceira divisão contendo
+
+269
+00:11:38,920 --> 00:11:44,200
+as operações então a classe conta comum
+
+270
+00:11:42,120 --> 00:11:47,160
+tem as operações relacionadas às
+
+271
+00:11:44,200 --> 00:11:48,639
+operações com as contas que são herdadas
+
+272
+00:11:47,160 --> 00:11:50,279
+pela conta especial e conta poupança
+
+273
+00:11:48,639 --> 00:11:53,279
+então eu posso abrir contas consultar
+
+274
+00:11:50,279 --> 00:11:55,760
+validar consultar contas validar senhas
+
+275
+00:11:53,279 --> 00:11:57,560
+e assim vai a classe movimento eu tenho
+
+276
+00:11:55,760 --> 00:11:59,600
+as operações para registrar movimento
+
+277
+00:11:57,560 --> 00:12:01,279
+para consultar movimentos a a classe
+
+278
+00:11:59,600 --> 00:12:03,519
+pessoas físicas eu ten as operações para
+
+279
+00:12:01,279 --> 00:12:06,120
+registrar uma pessoa validar o seu CPF
+
+280
+00:12:03,519 --> 00:12:08,480
+consultar uma pessoa para seu CPF e
+
+281
+00:12:06,120 --> 00:12:10,880
+assim por diante então isso aqui é um
+
+282
+00:12:08,480 --> 00:12:12,959
+exemplo de modelo de domínio ele já foi
+
+283
+00:12:10,880 --> 00:12:16,000
+se pegou o modelo conceitual e se
+
+284
+00:12:12,959 --> 00:12:17,839
+enriqueceu ele com as operações ou seja
+
+285
+00:12:16,000 --> 00:12:20,199
+os métodos relacionados às classes da
+
+286
+00:12:17,839 --> 00:12:22,839
+entidade poderiam haver outras classes
+
+287
+00:12:20,199 --> 00:12:25,920
+nesse modelo que fossem necessárias a
+
+288
+00:12:22,839 --> 00:12:28,440
+solução do problema mas nesse momento a
+
+289
+00:12:25,920 --> 00:12:30,920
+gente só enriqueceu as classes de
+
+290
+00:12:28,440 --> 00:12:34,800
+entidade com as
+
+291
+00:12:30,920 --> 00:12:37,079
+operações Aqui nós temos um diagrama de
+
+292
+00:12:34,800 --> 00:12:39,279
+classes relacionado diretamente ou
+
+293
+00:12:37,079 --> 00:12:41,639
+exclusivamente ao processo de emissão de
+
+294
+00:12:39,279 --> 00:12:43,440
+saldo então aqui só tem as classes que
+
+295
+00:12:41,639 --> 00:12:45,440
+estão envolvidas com processo de emissão
+
+296
+00:12:43,440 --> 00:12:48,279
+de saldo notem que aqui nós temos a
+
+297
+00:12:45,440 --> 00:12:50,040
+classe de visão de visão emitir saldo e
+
+298
+00:12:48,279 --> 00:12:52,760
+a classe de controle emitir saldo porque
+
+299
+00:12:50,040 --> 00:12:54,519
+elas fazem parte desse processo e eu
+
+300
+00:12:52,760 --> 00:12:56,120
+tenho novamente as classes pessoa
+
+301
+00:12:54,519 --> 00:12:57,800
+especializada em pessoa física e pessoa
+
+302
+00:12:56,120 --> 00:12:59,399
+jurídica e a classe conta comum
+
+303
+00:12:57,800 --> 00:13:01,279
+especializada em contto especial e
+
+304
+00:12:59,399 --> 00:13:03,399
+poupança mas eu não tenho a classe
+
+305
+00:13:01,279 --> 00:13:05,959
+movimento porque ela não é necessária
+
+306
+00:13:03,399 --> 00:13:07,839
+para o processo de emissão de saldo
+
+307
+00:13:05,959 --> 00:13:09,800
+notem que aqui eu apliquei estereótipos
+
+308
+00:13:07,839 --> 00:13:12,040
+então eu posso perceber Posso perceber
+
+309
+00:13:09,800 --> 00:13:15,000
+que visão é uma classe de Fronteira
+
+310
+00:13:12,040 --> 00:13:17,160
+controle emitir saldo é uma classe
+
+311
+00:13:15,000 --> 00:13:19,000
+controladora e as outras classes são
+
+312
+00:13:17,160 --> 00:13:21,199
+classes de
+
+313
+00:13:19,000 --> 00:13:22,959
+entidade Aqui nós temos um outro
+
+314
+00:13:21,199 --> 00:13:24,600
+diagrama de classes dessa vez referente
+
+315
+00:13:22,959 --> 00:13:25,839
+ao modelo domínio pro Sistema de
+
+316
+00:13:24,600 --> 00:13:30,040
+Controle de
+
+317
+00:13:25,839 --> 00:13:32,839
+biblioteca Então eu tenho várias classes
+
+318
+00:13:30,040 --> 00:13:35,240
+de entidade eu tenho uma classe gênero
+
+319
+00:13:32,839 --> 00:13:36,959
+que identificam todos os gêneros de
+
+320
+00:13:35,240 --> 00:13:38,959
+livros que eu tenho armazenado na
+
+321
+00:13:36,959 --> 00:13:41,680
+biblioteca Eu tenho uma classe para
+
+322
+00:13:38,959 --> 00:13:43,399
+armazenar os autores dos livros eu tenho
+
+323
+00:13:41,680 --> 00:13:45,480
+uma classe para armazenar as editoras
+
+324
+00:13:43,399 --> 00:13:48,399
+que publicam os livros e eu tenho uma
+
+325
+00:13:45,480 --> 00:13:50,680
+classe livro que contém o que representa
+
+326
+00:13:48,399 --> 00:13:52,480
+os livros que a Biblioteca possui os
+
+327
+00:13:50,680 --> 00:13:54,279
+títulos que a Biblioteca possui Então
+
+328
+00:13:52,480 --> 00:13:55,920
+você v notar que eu tenho informações
+
+329
+00:13:54,279 --> 00:13:58,880
+relacionadas diretamente ao livro Como o
+
+330
+00:13:55,920 --> 00:14:01,880
+título do livro O ano a edição a o total
+
+331
+00:13:58,880 --> 00:14:04,759
+de de páginas o isbn e aqui eu tenho
+
+332
+00:14:01,880 --> 00:14:07,079
+algumas associações binárias simples com
+
+333
+00:14:04,759 --> 00:14:09,040
+outras classes então eu sei que um livro
+
+334
+00:14:07,079 --> 00:14:10,839
+ele possui apenas um gênero mas um
+
+335
+00:14:09,040 --> 00:14:13,639
+gênero é possuído por no mínimo no
+
+336
+00:14:10,839 --> 00:14:15,600
+máximo muitos livros Ah um livro pode
+
+337
+00:14:13,639 --> 00:14:17,639
+ser escrito por muitos autores e um
+
+338
+00:14:15,600 --> 00:14:19,680
+autor pode escrever muitos livros é uma
+
+339
+00:14:17,639 --> 00:14:21,720
+associação muitos para muitos e uma
+
+340
+00:14:19,680 --> 00:14:23,279
+editora ela pode publicar muitos livros
+
+341
+00:14:21,720 --> 00:14:24,639
+mas um livro Só pode ser publicado por
+
+342
+00:14:23,279 --> 00:14:27,399
+uma
+
+343
+00:14:24,639 --> 00:14:29,920
+editora eu tenho também uma classe
+
+344
+00:14:27,399 --> 00:14:31,920
+exemplar a classe exemplar está
+
+345
+00:14:29,920 --> 00:14:34,279
+associada a classe livro por meio de uma
+
+346
+00:14:31,920 --> 00:14:35,720
+associação de agregação isso significa
+
+347
+00:14:34,279 --> 00:14:38,120
+que quando eu consultar um livro eu
+
+348
+00:14:35,720 --> 00:14:40,000
+quero eh que sejam listados além das
+
+349
+00:14:38,120 --> 00:14:41,920
+informações do livro as informações de
+
+350
+00:14:40,000 --> 00:14:43,680
+todos os exemplares daquele livro com a
+
+351
+00:14:41,920 --> 00:14:45,800
+sua situação se eles estão emprestados
+
+352
+00:14:43,680 --> 00:14:48,279
+se eles são para consulta local se eles
+
+353
+00:14:45,800 --> 00:14:50,959
+estão disponíveis esse tipo de coisa
+
+354
+00:14:48,279 --> 00:14:53,480
+notem que ao lado da classe exemplar
+
+355
+00:14:50,959 --> 00:14:54,880
+existe uma classe de enumeração a gente
+
+356
+00:14:53,480 --> 00:14:57,079
+consegue perceber isso pelo pelo
+
+357
+00:14:54,880 --> 00:14:59,000
+estereótipo enumeration que é chamada de
+
+358
+00:14:57,079 --> 00:15:01,079
+situação e ela tem quatro literais
+
+359
+00:14:59,000 --> 00:15:04,160
+disponível emprestado reservado consulta
+
+360
+00:15:01,079 --> 00:15:06,680
+local Esses são os valores válidos para
+
+361
+00:15:04,160 --> 00:15:09,000
+o atributo situação exemplar do da
+
+362
+00:15:06,680 --> 00:15:10,839
+classe exemplar notem que esse atributo
+
+363
+00:15:09,000 --> 00:15:14,000
+é do tipo
+
+364
+00:15:10,839 --> 00:15:16,160
+situação eu tenho também uma classe
+
+365
+00:15:14,000 --> 00:15:18,839
+empréstimo que ela contém os atributos
+
+366
+00:15:16,160 --> 00:15:20,160
+data empréstimo data evolução e data em
+
+367
+00:15:18,839 --> 00:15:22,440
+que o empréstimo foi efetivamente
+
+368
+00:15:20,160 --> 00:15:24,759
+devolvido notem que a multiplicidade
+
+369
+00:15:22,440 --> 00:15:26,600
+aqui é no mínimo Zero no máximo um que
+
+370
+00:15:24,759 --> 00:15:29,279
+empréstimo Pode não ter sido devolvido
+
+371
+00:15:26,600 --> 00:15:31,360
+ainda e empréstimo possui uma ação de
+
+372
+00:15:29,279 --> 00:15:33,120
+agregação com exemplar então o
+
+373
+00:15:31,360 --> 00:15:34,639
+empréstimo pode conter no mínimo um no
+
+374
+00:15:33,120 --> 00:15:36,319
+máximo muitos exemplares um exemplar
+
+375
+00:15:34,639 --> 00:15:38,360
+pode estar contido em nenhum ou muitos
+
+376
+00:15:36,319 --> 00:15:40,120
+empréstimos então quando eu consultar um
+
+377
+00:15:38,360 --> 00:15:42,959
+empréstimo eu quero que sejam listados
+
+378
+00:15:40,120 --> 00:15:45,519
+todos os exemplares ah relacionados a
+
+379
+00:15:42,959 --> 00:15:47,040
+aquele empréstimo também o empréstimo
+
+380
+00:15:45,519 --> 00:15:48,839
+possui uma associação de composição com
+
+381
+00:15:47,040 --> 00:15:51,240
+a classe renovação então eu posso
+
+382
+00:15:48,839 --> 00:15:53,680
+renovar o empréstimo então a classe
+
+383
+00:15:51,240 --> 00:15:56,880
+renovação possui o atributo data de
+
+384
+00:15:53,680 --> 00:15:58,639
+renovação Então sempre que eu consultar
+
+385
+00:15:56,880 --> 00:16:00,199
+o empréstimo eu quero saber também todas
+
+386
+00:15:58,639 --> 00:16:02,680
+as vezes que ele foi renovado ele pode
+
+387
+00:16:00,199 --> 00:16:05,360
+ser renovado nenhuma ou muitas
+
+388
+00:16:02,680 --> 00:16:06,839
+vezes Mas diferente do exemplar um
+
+389
+00:16:05,360 --> 00:16:09,480
+exemplar pode fazer parte de muitos impr
+
+390
+00:16:06,839 --> 00:16:11,839
+préstimos uma renovação faz parte de um
+
+391
+00:16:09,480 --> 00:16:13,199
+empréstimo específico então por isso que
+
+392
+00:16:11,839 --> 00:16:16,160
+foi usado aqui uma
+
+393
+00:16:13,199 --> 00:16:18,120
+composição Além disso empréstimo possui
+
+394
+00:16:16,160 --> 00:16:20,680
+três associações binárias simples com a
+
+395
+00:16:18,120 --> 00:16:23,199
+classe sócio a classe sócio representa
+
+396
+00:16:20,680 --> 00:16:25,480
+os sócios que podem retirar livos da
+
+397
+00:16:23,199 --> 00:16:27,440
+biblioteca então o sócio pode realizar
+
+398
+00:16:25,480 --> 00:16:29,480
+nenhum ou muitos empréstimos ele pode
+
+399
+00:16:27,440 --> 00:16:31,279
+renovar nenhum ou muitos empréstimos
+
+400
+00:16:29,480 --> 00:16:33,800
+e ele pode devolver nenhum ou muitos
+
+401
+00:16:31,279 --> 00:16:35,399
+empréstimos Além disso o sócio possui
+
+402
+00:16:33,800 --> 00:16:38,519
+uma associação binária simples com a
+
+403
+00:16:35,399 --> 00:16:40,279
+classe tipo sócio então a tipo sócio
+
+404
+00:16:38,519 --> 00:16:42,759
+contém os vários tipos de sócio que a
+
+405
+00:16:40,279 --> 00:16:45,000
+Biblioteca possui então tipo de sócio
+
+406
+00:16:42,759 --> 00:16:47,800
+pode possuir nenhum ou muito sócios mas
+
+407
+00:16:45,000 --> 00:16:49,839
+o sócio poderá deverá possuir um e
+
+408
+00:16:47,800 --> 00:16:52,319
+somente um tipo deverá ser de um e
+
+409
+00:16:49,839 --> 00:16:55,440
+somente um tipo Então esse aqui é mais
+
+410
+00:16:52,319 --> 00:16:57,839
+um exemplo de modelo de classes modelo
+
+411
+00:16:55,440 --> 00:17:00,079
+de domínio para o sistema de controle de
+
+412
+00:16:57,839 --> 00:17:03,400
+biblioteca e nós concluímos mais essa
+
+413
+00:17:00,079 --> 00:17:06,959
+aula eu espero que vocês tenham gostado
+
+414
+00:17:03,400 --> 00:17:09,319
+desse vídeo Se vocês gostaram da aula eu
+
+415
+00:17:06,959 --> 00:17:11,520
+peço que vocês curtam compartilhem esse
+
+416
+00:17:09,319 --> 00:17:12,959
+conteúdo com quem possa se interessar e
+
+417
+00:17:11,520 --> 00:17:15,039
+se ainda não se inscreveu no canal eu
+
+418
+00:17:12,959 --> 00:17:19,720
+peço que você se inscrevam obrigado pela
+
+419
+00:17:15,039 --> 00:17:19,720
+atenção nós nos vemos nas próximas aulas
+
+420
+00:17:20,300 --> 00:17:24,119
+[Música]
+

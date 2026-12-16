@@ -1,0 +1,2592 @@
+1
+00:00:05,520 --> 00:00:10,639
+Olá sejam bem-vindos ao canal in
+
+2
+00:00:08,000 --> 00:00:14,000
+software com ênfase ml Eu sou professor
+
+3
+00:00:10,639 --> 00:00:17,840
+Janes Guedes e eu já trabalho com ml há
+
+4
+00:00:14,000 --> 00:00:20,160
+vários anos eu já publiquei quatro
+
+5
+00:00:17,840 --> 00:00:22,240
+livros sobre o assunto e já ministrei
+
+6
+00:00:20,160 --> 00:00:26,039
+diversas palestras e cursos técnicos
+
+7
+00:00:22,240 --> 00:00:28,320
+sobre modelagem softare com ML na aula
+
+8
+00:00:26,039 --> 00:00:30,759
+de hoje eu pretendo iniciar a falar
+
+9
+00:00:28,320 --> 00:00:32,719
+sobre o diagrama de caso de uso esta vai
+
+10
+00:00:30,759 --> 00:00:34,719
+ser uma aula introdutória haverá um
+
+11
+00:00:32,719 --> 00:00:38,200
+segundo vídeo um pouco mais avançado
+
+12
+00:00:34,719 --> 00:00:40,559
+sobre o assunto e Nesta aula eu pretendo
+
+13
+00:00:38,200 --> 00:00:43,239
+introduzir diagrama de caso de uso e
+
+14
+00:00:40,559 --> 00:00:45,960
+falar sobre alguns conceitos básicos
+
+15
+00:00:43,239 --> 00:00:47,480
+sobre atores casos de uso e sobre como
+
+16
+00:00:45,960 --> 00:00:53,600
+documentar ess caso de
+
+17
+00:00:47,480 --> 00:00:53,600
+uso Então vamos dar início à nossa
+
+18
+00:00:57,640 --> 00:01:04,080
+aula então como eu falei hoje nós vamos
+
+19
+00:01:00,920 --> 00:01:06,119
+falar sobre diagrama de caso de uso vai
+
+20
+00:01:04,080 --> 00:01:08,880
+ser a primeira parte dessa
+
+21
+00:01:06,119 --> 00:01:10,640
+aula Haverá uma segunda aula com
+
+22
+00:01:08,880 --> 00:01:12,560
+conceitos um pouco mais avançados e
+
+23
+00:01:10,640 --> 00:01:15,119
+exemplos
+
+24
+00:01:12,560 --> 00:01:17,400
+ah como eu falei eu já publiquei quatro
+
+25
+00:01:15,119 --> 00:01:20,000
+livros sobre o assunto Ah então me
+
+26
+00:01:17,400 --> 00:01:21,400
+primeiro livro foi sobre ml uma
+
+27
+00:01:20,000 --> 00:01:24,079
+abordagem prática que tratava
+
+28
+00:01:21,400 --> 00:01:26,159
+exclusivamente sobre ml 1.5 mas já
+
+29
+00:01:24,079 --> 00:01:29,119
+abordava o MR2 no final do livro que ela
+
+30
+00:01:26,159 --> 00:01:32,640
+estava surgindo depois eu lancei o guia
+
+31
+00:01:29,119 --> 00:01:35,560
+de consulta rápida o ml2 era exclusivo
+
+32
+00:01:32,640 --> 00:01:38,399
+sobre essa segunda versão da linguagem
+
+33
+00:01:35,560 --> 00:01:42,200
+em seguida eu lancei o ml2 guia prático
+
+34
+00:01:38,399 --> 00:01:46,200
+e finalmente eu lancei o carro chefe dos
+
+35
+00:01:42,200 --> 00:01:47,719
+meus das minhas publicações que é o em2
+
+36
+00:01:46,200 --> 00:01:49,079
+uma abordagem prática que se encontra na
+
+37
+00:01:47,719 --> 00:01:51,159
+terceira Edição e eu já estou
+
+38
+00:01:49,079 --> 00:01:53,439
+trabalhando na quarta Edição Esse é o
+
+39
+00:01:51,159 --> 00:01:56,119
+livro mais atualizado e mais completo
+
+40
+00:01:53,439 --> 00:01:57,680
+dos que eu já publiquei Então vamos
+
+41
+00:01:56,119 --> 00:02:00,560
+deixar a propaganda vamos começar a
+
+42
+00:01:57,680 --> 00:02:02,520
+falar sobre o diagrama de caso de uso
+
+43
+00:02:00,560 --> 00:02:05,000
+Então esse diagrama ele é utilizado
+
+44
+00:02:02,520 --> 00:02:07,960
+durante a fase de engenheria de
+
+45
+00:02:05,000 --> 00:02:09,800
+quisitos sobretudo durante as fases de
+
+46
+00:02:07,960 --> 00:02:11,879
+análise de requisitos e especificação de
+
+47
+00:02:09,800 --> 00:02:13,640
+requisitos Como já falei no meu vídeo
+
+48
+00:02:11,879 --> 00:02:15,959
+anterior a engenheria de requisitos é na
+
+49
+00:02:13,640 --> 00:02:19,280
+minha opinião a fase mais importante da
+
+50
+00:02:15,959 --> 00:02:21,840
+engenharia de softw uma vez que é nela
+
+51
+00:02:19,280 --> 00:02:24,519
+que nós definimos o que precisa ser
+
+52
+00:02:21,840 --> 00:02:26,879
+feito nós compreendemos o problema que
+
+53
+00:02:24,519 --> 00:02:29,000
+precisa ser resolvido Então essa fase
+
+54
+00:02:26,879 --> 00:02:30,519
+precisa ser muito bem feita com muita
+
+55
+00:02:29,000 --> 00:02:32,599
+responsabilidade
+
+56
+00:02:30,519 --> 00:02:35,200
+porque não adianta desenvolver uma
+
+57
+00:02:32,599 --> 00:02:36,879
+solução e Nós não sabemos exatamente
+
+58
+00:02:35,200 --> 00:02:39,280
+qual é o problema a ser
+
+59
+00:02:36,879 --> 00:02:40,319
+solucionado ah durante as fases de
+
+60
+00:02:39,280 --> 00:02:43,000
+análise
+
+61
+00:02:40,319 --> 00:02:45,239
+requisitos os requisitos que foram
+
+62
+00:02:43,000 --> 00:02:47,319
+elicitados que foram levantados na fase
+
+63
+00:02:45,239 --> 00:02:49,800
+de elicitação de requisitos primeira
+
+64
+00:02:47,319 --> 00:02:53,159
+fase das requisitos eles são melhor
+
+65
+00:02:49,800 --> 00:02:55,599
+detalhados eles são analisados eles são
+
+66
+00:02:53,159 --> 00:02:59,000
+examinados e são gerados requisitos de
+
+67
+00:02:55,599 --> 00:03:02,200
+sistema requisitos com maior
+
+68
+00:02:59,000 --> 00:03:03,920
+profundidade e maior detalhe esses
+
+69
+00:03:02,200 --> 00:03:05,239
+requisitos Eles já passam a fazer parte
+
+70
+00:03:03,920 --> 00:03:06,799
+da especificação de requisitos na
+
+71
+00:03:05,239 --> 00:03:08,640
+verdade análise e especificação se
+
+72
+00:03:06,799 --> 00:03:10,040
+confundem um pouco basicamente a
+
+73
+00:03:08,640 --> 00:03:12,640
+especificação de requisitos é a
+
+74
+00:03:10,040 --> 00:03:15,480
+documentação dos requisitos analisados
+
+75
+00:03:12,640 --> 00:03:17,519
+bom embora o diagrama de caso de uso ele
+
+76
+00:03:15,480 --> 00:03:20,040
+seja produzido durante a fase de Eng
+
+77
+00:03:17,519 --> 00:03:22,120
+requisitos ele costuma ser consultado
+
+78
+00:03:20,040 --> 00:03:24,959
+durante todo o processo de modelagem uma
+
+79
+00:03:22,120 --> 00:03:29,040
+vez que ele é a base da modelagem do
+
+80
+00:03:24,959 --> 00:03:31,319
+softw e ele serve também como base para
+
+81
+00:03:29,040 --> 00:03:34,040
+diversos diagramas que nós iremos
+
+82
+00:03:31,319 --> 00:03:36,760
+estudar em outras
+
+83
+00:03:34,040 --> 00:03:38,480
+aulas o diagrama de caso de uso ele
+
+84
+00:03:36,760 --> 00:03:41,040
+apresenta uma linguagem simples e de
+
+85
+00:03:38,480 --> 00:03:43,680
+fácil compreensão o objetivo é que quem
+
+86
+00:03:41,040 --> 00:03:45,879
+Leia esses diagramas e a Sua
+
+87
+00:03:43,680 --> 00:03:48,560
+documentação possa ter uma ideia Geral
+
+88
+00:03:45,879 --> 00:03:50,319
+de como o sistema irá se comportar um
+
+89
+00:03:48,560 --> 00:03:52,920
+diagrama de caso de uso identifica os
+
+90
+00:03:50,319 --> 00:03:54,799
+atores que poderão utilizar o software e
+
+91
+00:03:52,920 --> 00:03:57,480
+as funcionalidades que o sistema irá
+
+92
+00:03:54,799 --> 00:04:00,400
+disponibilizar a esses atores atores são
+
+93
+00:03:57,480 --> 00:04:02,959
+essencialmente conjuntos de usuários e
+
+94
+00:04:00,400 --> 00:04:07,720
+as funcionalidades são as funções os
+
+95
+00:04:02,959 --> 00:04:07,720
+serviços que o software oferece aos seus
+
+96
+00:04:08,200 --> 00:04:13,560
+usuários vamos falar um pouquinho sobre
+
+97
+00:04:10,879 --> 00:04:15,519
+atores Então os atores eles representam
+
+98
+00:04:13,560 --> 00:04:17,840
+os papéis desempenhados pelos usuários
+
+99
+00:04:15,519 --> 00:04:20,479
+que irão utilizar as funcionalidades do
+
+100
+00:04:17,840 --> 00:04:22,120
+sistema Mas por que são chamados de
+
+101
+00:04:20,479 --> 00:04:25,360
+atores
+
+102
+00:04:22,120 --> 00:04:29,000
+ah os atores eles representam grupos de
+
+103
+00:04:25,360 --> 00:04:31,000
+usuários Como já havia falado e eles são
+
+104
+00:04:29,000 --> 00:04:34,120
+chamados de porque esses grupos de
+
+105
+00:04:31,000 --> 00:04:38,240
+usuários eles desempenham papéis na
+
+106
+00:04:34,120 --> 00:04:40,800
+medida que utiliza o software então um
+
+107
+00:04:38,240 --> 00:04:44,680
+usuário ele pode em um determinado
+
+108
+00:04:40,800 --> 00:04:47,880
+momento desempenhar o papel de digitador
+
+109
+00:04:44,680 --> 00:04:49,720
+ou programador e ter acesso a um
+
+110
+00:04:47,880 --> 00:04:52,840
+conjunto de funcionalidades mais
+
+111
+00:04:49,720 --> 00:04:55,520
+limitado em um outro momento ele pode se
+
+112
+00:04:52,840 --> 00:04:57,840
+logar no sistema com permissões de
+
+113
+00:04:55,520 --> 00:05:00,560
+administrador então ele vai desempenhar
+
+114
+00:04:57,840 --> 00:05:02,520
+um papel mais importante E terá acesso a
+
+115
+00:05:00,560 --> 00:05:05,680
+funcionalidades mais importantes do
+
+116
+00:05:02,520 --> 00:05:08,320
+sistema então por isso que são esse tipo
+
+117
+00:05:05,680 --> 00:05:10,639
+de componente é chamado de ator porque
+
+118
+00:05:08,320 --> 00:05:14,199
+representa um papel do
+
+119
+00:05:10,639 --> 00:05:15,800
+sistema então atores em geral
+
+120
+00:05:14,199 --> 00:05:17,680
+representam grupos de pessoas que
+
+121
+00:05:15,800 --> 00:05:20,840
+interagem com o sistema mas
+
+122
+00:05:17,680 --> 00:05:22,680
+eventualmente e com bastante Raridade
+
+123
+00:05:20,840 --> 00:05:25,000
+eles podem representar um hardware
+
+124
+00:05:22,680 --> 00:05:26,840
+especial ou um software especial que
+
+125
+00:05:25,000 --> 00:05:28,240
+interaja com o sistema mas não é
+
+126
+00:05:26,840 --> 00:05:31,039
+qualquer hardware não é qualquer
+
+127
+00:05:28,240 --> 00:05:34,160
+software é um hard
+
+128
+00:05:31,039 --> 00:05:36,280
+e realmente seja importante pro software
+
+129
+00:05:34,160 --> 00:05:39,000
+realmente transmita informações receba
+
+130
+00:05:36,280 --> 00:05:40,600
+instruções do software para agir e
+
+131
+00:05:39,000 --> 00:05:42,319
+também não é qualquer software são
+
+132
+00:05:40,600 --> 00:05:44,080
+softwares que tem algum nível de
+
+133
+00:05:42,319 --> 00:05:46,280
+integração com o meu software que
+
+134
+00:05:44,080 --> 00:05:48,479
+interajam com ele de alguma maneira como
+
+135
+00:05:46,280 --> 00:05:52,039
+sistema integrado por
+
+136
+00:05:48,479 --> 00:05:53,680
+exemplo Então os atores no diagrama de
+
+137
+00:05:52,039 --> 00:05:55,919
+cas de uso eles são representados por
+
+138
+00:05:53,680 --> 00:05:58,880
+bonecos Magos que são esses bonequinhos
+
+139
+00:05:55,919 --> 00:06:00,440
+aqui e com o texto abaio deles para
+
+140
+00:05:58,880 --> 00:06:01,880
+identificar qual é o papel que eles
+
+141
+00:06:00,440 --> 00:06:04,919
+representam então Aqui nós temos alguns
+
+142
+00:06:01,880 --> 00:06:07,120
+exemplos gerente funcionário cliente
+
+143
+00:06:04,919 --> 00:06:09,639
+aqui são atores que representam grupos
+
+144
+00:06:07,120 --> 00:06:12,240
+de usuários e aqui embaixo Nós temos
+
+145
+00:06:09,639 --> 00:06:14,560
+dois atores especiais que é o medidor de
+
+146
+00:06:12,240 --> 00:06:16,680
+radiação e o sistema integrado notem que
+
+147
+00:06:14,560 --> 00:06:19,360
+ele possui esse texto entre entre sinais
+
+148
+00:06:16,680 --> 00:06:22,880
+de maior e menor que tem o a palavra
+
+149
+00:06:19,360 --> 00:06:25,720
+System Isso significa que is é um ator
+
+150
+00:06:22,880 --> 00:06:28,199
+especial no caso que pode representar um
+
+151
+00:06:25,720 --> 00:06:31,160
+hardware ou software especial então is
+
+152
+00:06:28,199 --> 00:06:33,360
+aqui representa um medo de radiação que
+
+153
+00:06:31,160 --> 00:06:35,240
+é um hardware que vai ficar transmitindo
+
+154
+00:06:33,360 --> 00:06:38,800
+informações pro sistema e recebendo
+
+155
+00:06:35,240 --> 00:06:41,800
+instruções dele Ah é um Harder especial
+
+156
+00:06:38,800 --> 00:06:44,160
+porque ele está no local provavelmente
+
+157
+00:06:41,800 --> 00:06:48,400
+distante e no lugar perigoso para vidas
+
+158
+00:06:44,160 --> 00:06:51,560
+humanas então é válido representar este
+
+159
+00:06:48,400 --> 00:06:54,120
+robô como sendo um ator e Aqui nós temos
+
+160
+00:06:51,560 --> 00:06:56,199
+um outro ator especial que representa um
+
+161
+00:06:54,120 --> 00:06:58,520
+software um sistema integrado que vai
+
+162
+00:06:56,199 --> 00:07:00,440
+interagir com o meu sistema para receber
+
+163
+00:06:58,520 --> 00:07:03,160
+informações out itir informações para
+
+164
+00:07:00,440 --> 00:07:06,240
+ele por isso é válido representar ele
+
+165
+00:07:03,160 --> 00:07:07,960
+como ator mas na maioria das vezes 99%
+
+166
+00:07:06,240 --> 00:07:10,440
+das vezes os atores vão representar
+
+167
+00:07:07,960 --> 00:07:10,440
+grupos de
+
+168
+00:07:10,479 --> 00:07:16,800
+usuários agora como identificar atores
+
+169
+00:07:13,800 --> 00:07:19,199
+bom Então primeiramente deve-se procurar
+
+170
+00:07:16,800 --> 00:07:20,960
+identificar as entidades externas que
+
+171
+00:07:19,199 --> 00:07:24,520
+irão interagir com o
+
+172
+00:07:20,960 --> 00:07:27,840
+sistema em seguida deve agrupar essas
+
+173
+00:07:24,520 --> 00:07:30,199
+entidades que possuam características
+
+174
+00:07:27,840 --> 00:07:33,560
+semelhantes ir utilizar as mesmas
+
+175
+00:07:30,199 --> 00:07:36,000
+funcionalidades do software e possuiram
+
+176
+00:07:33,560 --> 00:07:39,000
+os mesmos níveis de permissão então Elas
+
+177
+00:07:36,000 --> 00:07:42,879
+serão identificadas como um único ator
+
+178
+00:07:39,000 --> 00:07:46,919
+então exemplos desse tipo de entidades
+
+179
+00:07:42,879 --> 00:07:46,919
+ditadores desenvolvedores ou
+
+180
+00:07:47,240 --> 00:07:52,240
+projetistas algumas perguntas que podem
+
+181
+00:07:49,520 --> 00:07:56,120
+ser feitas para se identificar atores
+
+182
+00:07:52,240 --> 00:07:58,759
+que tipos de usuários poderão utilizar o
+
+183
+00:07:56,120 --> 00:08:00,039
+sistema quais usuários Estão
+
+184
+00:07:58,759 --> 00:08:01,919
+interessados
+
+185
+00:08:00,039 --> 00:08:04,800
+utilizarão quais funcionalidades e
+
+186
+00:08:01,919 --> 00:08:07,960
+serviços do software quem fornecerá
+
+187
+00:08:04,800 --> 00:08:09,879
+informações ao sistema quem utilizará as
+
+188
+00:08:07,960 --> 00:08:13,560
+informações do
+
+189
+00:08:09,879 --> 00:08:16,159
+sistema ainda quem poderá alterar ou mes
+
+190
+00:08:13,560 --> 00:08:17,919
+excluir informações do sistema Existe
+
+191
+00:08:16,159 --> 00:08:20,280
+algum outro software como sistema
+
+192
+00:08:17,919 --> 00:08:22,080
+integrado que irá interagir com o
+
+193
+00:08:20,280 --> 00:08:23,919
+sistema aqui nós estamos tentando
+
+194
+00:08:22,080 --> 00:08:26,120
+identificar softwares especiais que
+
+195
+00:08:23,919 --> 00:08:28,560
+interagem com nosso software Existe
+
+196
+00:08:26,120 --> 00:08:31,759
+algum hardware especial como por exemplo
+
+197
+00:08:28,560 --> 00:08:34,279
+o robô vai interagir com soft aqui nós
+
+198
+00:08:31,759 --> 00:08:36,740
+estamos tentando identificar algum ator
+
+199
+00:08:34,279 --> 00:08:37,919
+que irá representar algum
+
+200
+00:08:36,740 --> 00:08:41,120
+[Música]
+
+201
+00:08:37,919 --> 00:08:44,760
+hard no momento que eu identifico esses
+
+202
+00:08:41,120 --> 00:08:47,160
+candidatos atores eu preciso listá-los e
+
+203
+00:08:44,760 --> 00:08:50,560
+tentar atribuir responsabilidades e
+
+204
+00:08:47,160 --> 00:08:54,160
+objetivos a esses atores
+
+205
+00:08:50,560 --> 00:08:56,720
+basicamente o que cada ator pretende
+
+206
+00:08:54,160 --> 00:09:00,040
+atingir a utilizar o
+
+207
+00:08:56,720 --> 00:09:03,920
+softw se eu não consigo atribuir io para
+
+208
+00:09:00,040 --> 00:09:06,680
+um ator então dificilmente ele realmente
+
+209
+00:09:03,920 --> 00:09:08,880
+será um ator e deverá ser
+
+210
+00:09:06,680 --> 00:09:11,160
+eliminado
+
+211
+00:09:08,880 --> 00:09:13,800
+Ah agora vamos falar um pouquinho sobre
+
+212
+00:09:11,160 --> 00:09:16,200
+caso de uso casos de uso eles
+
+213
+00:09:13,800 --> 00:09:19,399
+representam as funcionalidades que irão
+
+214
+00:09:16,200 --> 00:09:22,760
+ser utilizados pelos atores um caso de
+
+215
+00:09:19,399 --> 00:09:25,480
+uso ele expressa e documenta um
+
+216
+00:09:22,760 --> 00:09:27,839
+comportamento pretendido para uma
+
+217
+00:09:25,480 --> 00:09:29,760
+funcionalidade através de um ou mais
+
+218
+00:09:27,839 --> 00:09:31,200
+cenários um caso de uso el sempre vai
+
+219
+00:09:29,760 --> 00:09:33,440
+ter no mínimo um cenário que é o cenário
+
+220
+00:09:31,200 --> 00:09:35,480
+principal mas ele poderá ter cenários
+
+221
+00:09:33,440 --> 00:09:38,640
+alternativos e cenários de
+
+222
+00:09:35,480 --> 00:09:41,760
+sessão existem casos de usos primários e
+
+223
+00:09:38,640 --> 00:09:43,920
+casos de usos secundários casos de usos
+
+224
+00:09:41,760 --> 00:09:48,839
+primários
+
+225
+00:09:43,920 --> 00:09:51,360
+ão representam processos importantes que
+
+226
+00:09:48,839 --> 00:09:53,440
+vão enfocar requisitos funcionais do
+
+227
+00:09:51,360 --> 00:09:54,959
+software enquanto que os casos
+
+228
+00:09:53,440 --> 00:09:58,320
+secundários são casos de uso que se
+
+229
+00:09:54,959 --> 00:09:59,839
+referem a processos não tão importantes
+
+230
+00:09:58,320 --> 00:10:02,839
+processos periféricos
+
+231
+00:09:59,839 --> 00:10:05,200
+como cadastros e relatórios simples em
+
+232
+00:10:02,839 --> 00:10:06,720
+alguns casos Principalmente quando há
+
+233
+00:10:05,200 --> 00:10:08,519
+muitos casos de usos primários os casos
+
+234
+00:10:06,720 --> 00:10:11,320
+de US secundários nem devem ser
+
+235
+00:10:08,519 --> 00:10:14,560
+representados para não deixar o diagrama
+
+236
+00:10:11,320 --> 00:10:16,399
+polu então caso de uso na uml
+
+237
+00:10:14,560 --> 00:10:18,040
+representado como um elipse contendo um
+
+238
+00:10:16,399 --> 00:10:20,839
+texto dentro
+
+239
+00:10:18,040 --> 00:10:23,440
+dele nas primeiras versões da umr em
+
+240
+00:10:20,839 --> 00:10:25,720
+algumas ferramentas cas antigas o texto
+
+241
+00:10:23,440 --> 00:10:28,200
+vi embaixo da elipse mas atualmente o
+
+242
+00:10:25,720 --> 00:10:30,760
+texto vem dentro da elipse o texto emal
+
+243
+00:10:28,200 --> 00:10:34,000
+tem que tem ser tem que iniciar com
+
+244
+00:10:30,760 --> 00:10:36,120
+verbo no infinitivo e deve ser suscinto
+
+245
+00:10:34,000 --> 00:10:39,760
+deve representar aquela funcionalidade
+
+246
+00:10:36,120 --> 00:10:42,920
+da forma resumida mas
+
+247
+00:10:39,760 --> 00:10:44,880
+Clara Bom os casos de uso eles costumam
+
+248
+00:10:42,920 --> 00:10:47,560
+possuir documentação eles costumam ser
+
+249
+00:10:44,880 --> 00:10:49,519
+documentados então a documentação
+
+250
+00:10:47,560 --> 00:10:53,000
+descreve várias
+
+251
+00:10:49,519 --> 00:10:56,079
+informações e principalmente os cenários
+
+252
+00:10:53,000 --> 00:10:58,560
+que comporão aquele caso de uso mas Além
+
+253
+00:10:56,079 --> 00:11:00,760
+disso uma um caso de uso ele vai
+
+254
+00:10:58,560 --> 00:11:02,440
+representar ele vai a documentação de
+
+255
+00:11:00,760 --> 00:11:04,440
+caso de uso vai conter o objetivo de o
+
+256
+00:11:02,440 --> 00:11:06,279
+caso de uso as suas possíveis
+
+257
+00:11:04,440 --> 00:11:08,880
+pré-condições as suas possíveis pós
+
+258
+00:11:06,279 --> 00:11:10,720
+condições pré-condições são condições
+
+259
+00:11:08,880 --> 00:11:12,839
+que precisam ser satisfeitas antes que o
+
+260
+00:11:10,720 --> 00:11:15,680
+caso de uso possa ser executado pós
+
+261
+00:11:12,839 --> 00:11:18,839
+condições são condições que passam a
+
+262
+00:11:15,680 --> 00:11:21,560
+valer após o caso de uso ter sido
+
+263
+00:11:18,839 --> 00:11:23,600
+concluído Quais atores irão interagir
+
+264
+00:11:21,560 --> 00:11:26,279
+com o caso de uso deve haver no mínimo
+
+265
+00:11:23,600 --> 00:11:29,320
+um ator podem haver atores secundários
+
+266
+00:11:26,279 --> 00:11:31,600
+mas tem que ha sempre um ator primário e
+
+267
+00:11:29,320 --> 00:11:33,920
+e a descrição passo a passo de cada
+
+268
+00:11:31,600 --> 00:11:33,920
+cenário
+
+269
+00:11:34,040 --> 00:11:38,839
+ã então nessa descrição eu devo
+
+270
+00:11:37,399 --> 00:11:42,240
+determinar quais ações devem ser
+
+271
+00:11:38,839 --> 00:11:44,839
+executadas pelo ator principal e quais
+
+272
+00:11:42,240 --> 00:11:49,040
+ações devem ser executadas pelo sistema
+
+273
+00:11:44,839 --> 00:11:52,120
+durante a execução do caso de uso ã
+
+274
+00:11:49,040 --> 00:11:54,639
+também devo explicar quais parâmetros
+
+275
+00:11:52,120 --> 00:11:58,240
+devem ser fornecidos e quais restrições
+
+276
+00:11:54,639 --> 00:11:59,760
+e validações o caso de uso deve
+
+277
+00:11:58,240 --> 00:12:02,320
+obedecer
+
+278
+00:11:59,760 --> 00:12:05,240
+eh Existem várias formas de documentar
+
+279
+00:12:02,320 --> 00:12:08,480
+Eh caso de uso
+
+280
+00:12:05,240 --> 00:12:10,880
+eh a documentação ela pode ser mais
+
+281
+00:12:08,480 --> 00:12:13,720
+estruturada ou pode ser por meio de um
+
+282
+00:12:10,880 --> 00:12:16,000
+texto mais líde então nessa aula nós
+
+283
+00:12:13,720 --> 00:12:20,240
+iremos apresentar duas formas de de
+
+284
+00:12:16,000 --> 00:12:22,000
+escrever caso de uso aqui tem a uma
+
+285
+00:12:20,240 --> 00:12:22,760
+forma de documentação de caso de uso
+
+286
+00:12:22,000 --> 00:12:26,079
+mais
+
+287
+00:12:22,760 --> 00:12:27,519
+estruturada então aqui ele representada
+
+288
+00:12:26,079 --> 00:12:30,240
+a documentação representada por uma
+
+289
+00:12:27,519 --> 00:12:31,720
+tabela ise aqui é um modelo então o
+
+290
+00:12:30,240 --> 00:12:34,160
+primeiro campo é Identificação do caso
+
+291
+00:12:31,720 --> 00:12:37,600
+de uso em geral ele vai ser vai ter um
+
+292
+00:12:34,160 --> 00:12:39,320
+código e o nome do caso de uso a
+
+293
+00:12:37,600 --> 00:12:41,160
+identificação do caso de uso geral isso
+
+294
+00:12:39,320 --> 00:12:43,680
+é um pouco raro
+
+295
+00:12:41,160 --> 00:12:47,240
+tá vai conter o código e o nome do caso
+
+296
+00:12:43,680 --> 00:12:49,760
+de uso geral a partir do do qual este
+
+297
+00:12:47,240 --> 00:12:51,480
+caso de uso atual foi derivado isso não
+
+298
+00:12:49,760 --> 00:12:55,279
+é obrigatório Como eu disse não é muito
+
+299
+00:12:51,480 --> 00:12:58,120
+comum um resumo onde se descreve
+
+300
+00:12:55,279 --> 00:12:59,920
+resumidamente a Aquele caso de uso se
+
+301
+00:12:58,120 --> 00:13:03,560
+destina Qual é o se ob
+
+302
+00:12:59,920 --> 00:13:05,440
+o ator principal que é o ator que mais
+
+303
+00:13:03,560 --> 00:13:06,360
+interage com esse caso de uso é o único
+
+304
+00:13:05,440 --> 00:13:09,600
+ator
+
+305
+00:13:06,360 --> 00:13:11,959
+obrigatório possíveis atores secundários
+
+306
+00:13:09,600 --> 00:13:15,410
+pode haver algum ator
+
+307
+00:13:11,959 --> 00:13:16,519
+que interaja com o sistema de maneira
+
+308
+00:13:15,410 --> 00:13:19,000
+[Música]
+
+309
+00:13:16,519 --> 00:13:21,240
+secundária fornecendo ou recebendo
+
+310
+00:13:19,000 --> 00:13:23,920
+informações por exemplo isso não é
+
+311
+00:13:21,240 --> 00:13:25,519
+obrigatório podem existir ou não
+
+312
+00:13:23,920 --> 00:13:27,720
+pré-condições
+
+313
+00:13:25,519 --> 00:13:29,399
+nesse Campo vai se descrever as
+
+314
+00:13:27,720 --> 00:13:32,480
+possíveis pré-condições
+
+315
+00:13:29,399 --> 00:13:38,000
+árias para a execução daquele caso de
+
+316
+00:13:32,480 --> 00:13:40,000
+uso isso não é obrigatório pós condições
+
+317
+00:13:38,000 --> 00:13:42,880
+também descreve as possíveis condições
+
+318
+00:13:40,000 --> 00:13:44,720
+que deveriam ser satisfeitas quando o
+
+319
+00:13:42,880 --> 00:13:46,199
+caso de uso fosse encerrado isso também
+
+320
+00:13:44,720 --> 00:13:48,440
+não é
+
+321
+00:13:46,199 --> 00:13:50,360
+obrigatório em seguida vem o cenário
+
+322
+00:13:48,440 --> 00:13:53,240
+principal é o único cenário que precisa
+
+323
+00:13:50,360 --> 00:13:55,480
+existir ele é dividido em duas partes
+
+324
+00:13:53,240 --> 00:13:58,160
+ações do ator e ações do sistema as
+
+325
+00:13:55,480 --> 00:14:02,600
+ações do ator descrevem cada uma das
+
+326
+00:13:58,160 --> 00:14:05,639
+ações que o ator principal executa no
+
+327
+00:14:02,600 --> 00:14:08,399
+naquele cenário e as ações do sistema
+
+328
+00:14:05,639 --> 00:14:11,920
+são cada uma das ações que o sistema
+
+329
+00:14:08,399 --> 00:14:12,920
+executa normalmente em resposta a alguma
+
+330
+00:14:11,920 --> 00:14:16,199
+ação do
+
+331
+00:14:12,920 --> 00:14:18,720
+ator depois nós descrevemos as regras de
+
+332
+00:14:16,199 --> 00:14:21,560
+negócio restrições e validações vamos
+
+333
+00:14:18,720 --> 00:14:25,079
+descrever cada regra de negócio ou seja
+
+334
+00:14:21,560 --> 00:14:27,000
+como aquele cenário deve ser executado
+
+335
+00:14:25,079 --> 00:14:29,519
+condições que precisam ser validadas
+
+336
+00:14:27,000 --> 00:14:31,639
+regras que precisam ser obedecidas esse
+
+337
+00:14:29,519 --> 00:14:35,519
+tipo de coisa
+
+338
+00:14:31,639 --> 00:14:38,279
+Ah depois pode haver cenários
+
+339
+00:14:35,519 --> 00:14:40,399
+alternativos isso não é obrigatório Mas
+
+340
+00:14:38,279 --> 00:14:42,440
+podem haver mais de um cenário
+
+341
+00:14:40,399 --> 00:14:44,639
+alternativo também são divididos em
+
+342
+00:14:42,440 --> 00:14:46,399
+ações do ator e ações do sistema um
+
+343
+00:14:44,639 --> 00:14:48,079
+cenário alternativa um cenário que pode
+
+344
+00:14:46,399 --> 00:14:49,959
+ocorrer ou não de acordo com a
+
+345
+00:14:48,079 --> 00:14:53,000
+satisfação de uma condição que não quer
+
+346
+00:14:49,959 --> 00:14:55,079
+dizer que eles sejam raros e depois vem
+
+347
+00:14:53,000 --> 00:14:58,040
+o cenário de sessão que também não são
+
+348
+00:14:55,079 --> 00:14:59,600
+obrigatórios podem existir ou
+
+349
+00:14:58,040 --> 00:15:02,079
+não
+
+350
+00:14:59,600 --> 00:15:03,480
+esse cenário de exceção assim como o
+
+351
+00:15:02,079 --> 00:15:06,040
+cenário alternativo precisa ter um
+
+352
+00:15:03,480 --> 00:15:08,320
+título curto para descrever a condição
+
+353
+00:15:06,040 --> 00:15:09,959
+para que aquele cenário de exão ocorre e
+
+354
+00:15:08,320 --> 00:15:12,240
+também vai ser dividido em ações de ator
+
+355
+00:15:09,959 --> 00:15:14,920
+e ações sistema então o cenário de exão
+
+356
+00:15:12,240 --> 00:15:19,240
+como nome disz descreve uma exceção algo
+
+357
+00:15:14,920 --> 00:15:21,399
+que precisa ser tratado caso uma ação
+
+358
+00:15:19,240 --> 00:15:25,480
+inválida
+
+359
+00:15:21,399 --> 00:15:28,199
+ocorra bom Aqui nós temos um exemplo de
+
+360
+00:15:25,480 --> 00:15:32,319
+daquela da da do preenchimento desse
+
+361
+00:15:28,199 --> 00:15:34,079
+modelo e um caso de uso real e o Sistema
+
+362
+00:15:32,319 --> 00:15:37,240
+de Controle bancário que representa a
+
+363
+00:15:34,079 --> 00:15:38,880
+abertura de uma conta comum então Aqui
+
+364
+00:15:37,240 --> 00:15:42,839
+nós temos a identificação do caso de uso
+
+365
+00:15:38,880 --> 00:15:45,920
+é o c01 pode o c01 e o título é Abrir
+
+366
+00:15:42,839 --> 00:15:47,720
+conta comum resumo este caso descreve as
+
+367
+00:15:45,920 --> 00:15:50,160
+etapas percorridas por um cliente
+
+368
+00:15:47,720 --> 00:15:52,440
+intermediado por um funcionário para
+
+369
+00:15:50,160 --> 00:15:55,000
+abrir uma conta corrente comum o ator
+
+370
+00:15:52,440 --> 00:15:57,720
+principal é o funcionário porque é ele
+
+371
+00:15:55,000 --> 00:16:00,880
+que realmente interage com o sistema
+
+372
+00:15:57,720 --> 00:16:03,199
+apesar do interesse maior C do cliente o
+
+373
+00:16:00,880 --> 00:16:05,040
+cliente ele só representa o papel de
+
+374
+00:16:03,199 --> 00:16:07,120
+ator secundário uma vez que ele fornece
+
+375
+00:16:05,040 --> 00:16:09,959
+informações para funcionário
+
+376
+00:16:07,120 --> 00:16:11,880
+pré-condições Nós temos duas nessa
+
+377
+00:16:09,959 --> 00:16:14,000
+situação o cliente precisa possuir um
+
+378
+00:16:11,880 --> 00:16:15,519
+cadastro autualizado e para abrir uma
+
+379
+00:16:14,000 --> 00:16:18,600
+conta corrente é precisa ser maior de
+
+380
+00:16:15,519 --> 00:16:21,079
+idade e as pós condições é necessário
+
+381
+00:16:18,600 --> 00:16:24,399
+realizar um depósito inicial e deve ser
+
+382
+00:16:21,079 --> 00:16:26,560
+emitir o cartão da conta para o
+
+383
+00:16:24,399 --> 00:16:29,319
+cliente aqui nós temos o cenário
+
+384
+00:16:26,560 --> 00:16:32,920
+principal do caso de uso Abrir conta
+
+385
+00:16:29,319 --> 00:16:34,759
+comum então nós teria dividid em ações
+
+386
+00:16:32,920 --> 00:16:37,680
+de ator e ações do sistema Então
+
+387
+00:16:34,759 --> 00:16:40,040
+primeiramente o funcionário ele solicita
+
+388
+00:16:37,680 --> 00:16:42,720
+abertura de uma conta corrente comum ou
+
+389
+00:16:40,040 --> 00:16:45,639
+seja solicita a execução dessa
+
+390
+00:16:42,720 --> 00:16:47,519
+funcionalidade o sistema em resposta ele
+
+391
+00:16:45,639 --> 00:16:51,560
+solicita a Identificação do cliente por
+
+392
+00:16:47,519 --> 00:16:54,880
+meio do seu CPF o funcionário informa o
+
+393
+00:16:51,560 --> 00:16:58,880
+CPF do cliente
+
+394
+00:16:54,880 --> 00:17:02,079
+o sistema consulta o cliente e solicita
+
+395
+00:16:58,880 --> 00:17:05,480
+comprovante residência oos funcionário
+
+396
+00:17:02,079 --> 00:17:08,839
+fornece o comprovante o sistema solicita
+
+397
+00:17:05,480 --> 00:17:12,199
+a senha da conta o Cliente informa a
+
+398
+00:17:08,839 --> 00:17:14,880
+senha notem
+
+399
+00:17:12,199 --> 00:17:17,039
+queor principal que está atuando então
+
+400
+00:17:14,880 --> 00:17:19,480
+nós temos que especificar que é o ator
+
+401
+00:17:17,039 --> 00:17:21,640
+secundário o Cliente informa a senha o
+
+402
+00:17:19,480 --> 00:17:24,720
+sistema em resposta abre a conta
+
+403
+00:17:21,640 --> 00:17:27,559
+corrente executo o caso de uso o c08
+
+404
+00:17:24,720 --> 00:17:31,039
+realizar depósito porque é uma regra de
+
+405
+00:17:27,559 --> 00:17:33,720
+negócio que a ao concluir o a abertura
+
+406
+00:17:31,039 --> 00:17:35,160
+deve se fazer um depósito e esse
+
+407
+00:17:33,720 --> 00:17:37,880
+processo é representado por um outro
+
+408
+00:17:35,160 --> 00:17:41,080
+caso de uso e depois emite o cartão da
+
+409
+00:17:37,880 --> 00:17:43,760
+conta e também uma pós-condição da
+
+410
+00:17:41,080 --> 00:17:45,559
+execução desse caso de uso aqui nós
+
+411
+00:17:43,760 --> 00:17:48,600
+temos as regras de negócios restrições e
+
+412
+00:17:45,559 --> 00:17:50,400
+validações que precisam ser obedecidas e
+
+413
+00:17:48,600 --> 00:17:51,760
+são três no caso o cliente precisa
+
+414
+00:17:50,400 --> 00:17:55,440
+fornecer algum comprovante recente de
+
+415
+00:17:51,760 --> 00:17:57,840
+residência a 100 pr6 dígitos e o valor
+
+416
+00:17:55,440 --> 00:18:00,919
+depósito é R
+
+417
+00:17:57,840 --> 00:18:03,440
+5 nós temos um cenário
+
+418
+00:18:00,919 --> 00:18:06,120
+alternativo que se refere à manutenção
+
+419
+00:18:03,440 --> 00:18:08,360
+do cadastro do cliente e basicamente
+
+420
+00:18:06,120 --> 00:18:09,720
+informa que caso o cliente não possua
+
+421
+00:18:08,360 --> 00:18:12,039
+cadastro ou seu cadastro seja
+
+422
+00:18:09,720 --> 00:18:15,679
+desatualizado é necessário executar o
+
+423
+00:18:12,039 --> 00:18:18,480
+caso de uso o c04 gerenciar clientes
+
+424
+00:18:15,679 --> 00:18:20,240
+Então vai ser feita a manutenção do
+
+425
+00:18:18,480 --> 00:18:23,320
+cadastro daquele cliente por meio desse
+
+426
+00:18:20,240 --> 00:18:26,080
+outro caso de uso e nós temos três
+
+427
+00:18:23,320 --> 00:18:28,960
+cenários de sessão cenário de sessão 1 2
+
+428
+00:18:26,080 --> 00:18:31,039
+e TR cenário de sessão um se refere a
+
+429
+00:18:28,960 --> 00:18:33,200
+situação que o cliente é menor de idade
+
+430
+00:18:31,039 --> 00:18:34,960
+então o sistema ele tem que informar que
+
+431
+00:18:33,200 --> 00:18:36,919
+o cliente não possui idade mínima para
+
+432
+00:18:34,960 --> 00:18:39,080
+uma conta corrente e deve recusar o
+
+433
+00:18:36,919 --> 00:18:41,320
+pedido de abertura de conta o segundo
+
+434
+00:18:39,080 --> 00:18:43,720
+cenário de sessão se refere à situação
+
+435
+00:18:41,320 --> 00:18:45,240
+que o comprovante de residência á então
+
+436
+00:18:43,720 --> 00:18:46,760
+o sistema el D informar que o
+
+437
+00:18:45,240 --> 00:18:48,960
+comprovante residência inválido e
+
+438
+00:18:46,760 --> 00:18:52,120
+recusar o pedido de abertura da conta e
+
+439
+00:18:48,960 --> 00:18:56,000
+o terceiro cenário de sessão refere a
+
+440
+00:18:52,120 --> 00:18:58,080
+sen inválido a não tem dígito suficiente
+
+441
+00:18:56,000 --> 00:18:59,919
+por exemplo então o sistema Dev informar
+
+442
+00:18:58,080 --> 00:19:03,080
+que o número de da senha inválido e
+
+443
+00:18:59,919 --> 00:19:05,960
+solicitar que outra senha seja
+
+444
+00:19:03,080 --> 00:19:07,840
+escolhida e Aqui nós temos um modelo
+
+445
+00:19:05,960 --> 00:19:09,480
+textual documentação de caso de uso é
+
+446
+00:19:07,840 --> 00:19:11,720
+uma outra forma de documentação de
+
+447
+00:19:09,480 --> 00:19:13,640
+documentação de caso de uso alguns
+
+448
+00:19:11,720 --> 00:19:15,320
+preferem uma forma estruturada outros
+
+449
+00:19:13,640 --> 00:19:17,159
+preferem uma forma mais textual e
+
+450
+00:19:15,320 --> 00:19:20,640
+Existem várias variações
+
+451
+00:19:17,159 --> 00:19:22,440
+aqui então nós temos um exemplo de de um
+
+452
+00:19:20,640 --> 00:19:24,400
+modelo textual para documentar caso de
+
+453
+00:19:22,440 --> 00:19:27,400
+uso então aqui
+
+454
+00:19:24,400 --> 00:19:27,400
+eh
+
+455
+00:19:27,720 --> 00:19:31,000
+ã
+
+456
+00:19:29,240 --> 00:19:33,799
+primeiramente se coloca o código do caso
+
+457
+00:19:31,000 --> 00:19:35,600
+de uso e o título dele é o mesmo da
+
+458
+00:19:33,799 --> 00:19:38,120
+outra documentação obviamente só tá
+
+459
+00:19:35,600 --> 00:19:41,559
+representado de forma diferente então é
+
+460
+00:19:38,120 --> 00:19:43,360
+o c01 Abrir conta comum o resumo é o
+
+461
+00:19:41,559 --> 00:19:44,919
+mesmo que já foi descrito o ator
+
+462
+00:19:43,360 --> 00:19:46,600
+principal o ator secundário são os
+
+463
+00:19:44,919 --> 00:19:48,280
+mesmos as prés condições e pós condições
+
+464
+00:19:46,600 --> 00:19:50,440
+são os mesmos as regras de negócio
+
+465
+00:19:48,280 --> 00:19:52,480
+restrições e validações são as mesmas
+
+466
+00:19:50,440 --> 00:19:55,919
+elas só estão sendo representadas de
+
+467
+00:19:52,480 --> 00:19:58,159
+maneira diferente Ah o cenário principal
+
+468
+00:19:55,919 --> 00:20:00,200
+é representado dessa maneira com os
+
+469
+00:19:58,159 --> 00:20:01,919
+passos numerados Então tem que se
+
+470
+00:20:00,200 --> 00:20:04,039
+colocar o funcionário solicita abertur
+
+471
+00:20:01,919 --> 00:20:05,799
+de uma conta corrente comum sistema
+
+472
+00:20:04,039 --> 00:20:09,080
+solicita edicação do cliente com meio de
+
+473
+00:20:05,799 --> 00:20:11,600
+seu CPF funcionário farmac do cliente o
+
+474
+00:20:09,080 --> 00:20:13,760
+sistema consulta o cliente o sistema
+
+475
+00:20:11,600 --> 00:20:16,360
+solicita um comprovante de residência o
+
+476
+00:20:13,760 --> 00:20:18,080
+funcionário fornece comprovante sistema
+
+477
+00:20:16,360 --> 00:20:20,960
+solicita senha da conta o Cliente
+
+478
+00:20:18,080 --> 00:20:23,240
+informa a senha o sistema abre a conta
+
+479
+00:20:20,960 --> 00:20:26,080
+corrente Sista executa o caso de uso o
+
+480
+00:20:23,240 --> 00:20:27,640
+c08 realizar depósito o sistema emite o
+
+481
+00:20:26,080 --> 00:20:29,760
+cartão da
+
+482
+00:20:27,640 --> 00:20:32,320
+conta E aí nós temos cenários
+
+483
+00:20:29,760 --> 00:20:34,400
+alternativos o meso os mesmos cenários
+
+484
+00:20:32,320 --> 00:20:37,320
+só a forma de descrever os passos é
+
+485
+00:20:34,400 --> 00:20:40,440
+diferente então cenário alternativo se
+
+486
+00:20:37,320 --> 00:20:45,000
+manutenção do C cliente então ele começa
+
+487
+00:20:40,440 --> 00:20:47,400
+com 4 a né porque a partir do Passo 4
+
+488
+00:20:45,000 --> 00:20:49,480
+que pode ocorrer o cenário alternativo
+
+489
+00:20:47,400 --> 00:20:51,559
+então o cliente não possui cadastro ou
+
+490
+00:20:49,480 --> 00:20:54,080
+seu cadastro desatualizado o sistema
+
+491
+00:20:51,559 --> 00:20:56,880
+executa cas de uso o c04 gerenciar
+
+492
+00:20:54,080 --> 00:21:02,679
+clientes nós temos cenário de
+
+493
+00:20:56,880 --> 00:21:05,559
+exão que se f a também éo passo quatro
+
+494
+00:21:02,679 --> 00:21:08,880
+tá então o cliente é menor de
+
+495
+00:21:05,559 --> 00:21:10,760
+idade ã então o sistema informa que o
+
+496
+00:21:08,880 --> 00:21:12,919
+cliente não possui idade mínima para
+
+497
+00:21:10,760 --> 00:21:15,760
+abrir uma conta corrente o sistema
+
+498
+00:21:12,919 --> 00:21:17,400
+recusa o pedido de abertur de conta o
+
+499
+00:21:15,760 --> 00:21:19,559
+segundo cenário de sessão se refere a
+
+500
+00:21:17,400 --> 00:21:22,799
+situação em o comprovante de resistência
+
+501
+00:21:19,559 --> 00:21:25,919
+inválido aqui está 6 a porque isso
+
+502
+00:21:22,799 --> 00:21:27,880
+ocorre no Passo seis áo principal né
+
+503
+00:21:25,919 --> 00:21:29,520
+pode anunciar na sessão relativa a ele
+
+504
+00:21:27,880 --> 00:21:31,279
+então o sistema informa comprovante de
+
+505
+00:21:29,520 --> 00:21:33,480
+residência inválido e o sistema recusa o
+
+506
+00:21:31,279 --> 00:21:35,640
+pedido de abertura de conta e no cenário
+
+507
+00:21:33,480 --> 00:21:37,720
+de sessão três se refere a situação de
+
+508
+00:21:35,640 --> 00:21:41,120
+ser inválida que pode ocorrer no Passo
+
+509
+00:21:37,720 --> 00:21:43,159
+oito cenário principal então o sistema
+
+510
+00:21:41,120 --> 00:21:46,200
+informa que o nú de digitos a 100 válida
+
+511
+00:21:43,159 --> 00:21:49,000
+e o sistema solicita que outra ser ser
+
+512
+00:21:46,200 --> 00:21:51,919
+escolhido bom Como identificar caso de
+
+513
+00:21:49,000 --> 00:21:54,120
+uso deve-se definir a fronteira do
+
+514
+00:21:51,919 --> 00:21:57,360
+sistema basicamente a fronteira do
+
+515
+00:21:54,120 --> 00:22:01,520
+sistema ela define o que está dentro e o
+
+516
+00:21:57,360 --> 00:22:04,200
+que está fora sistema isso é útil para
+
+517
+00:22:01,520 --> 00:22:07,440
+ajudar a definir o escopo do software no
+
+518
+00:22:04,200 --> 00:22:09,360
+escopo do software eu defino Quais são
+
+519
+00:22:07,440 --> 00:22:11,720
+as reais funcionalidades que se referem
+
+520
+00:22:09,360 --> 00:22:13,799
+aqu aquele software e o que está fora do
+
+521
+00:22:11,720 --> 00:22:16,039
+seu escopo que pertence a outros
+
+522
+00:22:13,799 --> 00:22:18,320
+sistemas ainda que possam ser integrados
+
+523
+00:22:16,039 --> 00:22:21,320
+mas não aquele a fronteira do sistema é
+
+524
+00:22:18,320 --> 00:22:23,279
+muito útil para já para já estabelecer
+
+525
+00:22:21,320 --> 00:22:25,320
+para os stakeholders para os clientes
+
+526
+00:22:23,279 --> 00:22:27,080
+para as partes interessadas o que
+
+527
+00:22:25,320 --> 00:22:30,080
+pertence ao software e o que não
+
+528
+00:22:27,080 --> 00:22:32,400
+pertence a ele tá Para não acontecer de
+
+529
+00:22:30,080 --> 00:22:34,360
+já causar decepção às partes
+
+530
+00:22:32,400 --> 00:22:36,919
+interessadas e para deixar bem claro
+
+531
+00:22:34,360 --> 00:22:39,679
+Qual é o objetivo daquele
+
+532
+00:22:36,919 --> 00:22:41,200
+software Além disso além de definir a
+
+533
+00:22:39,679 --> 00:22:42,600
+fronteira do sistema deve se identificar
+
+534
+00:22:41,200 --> 00:22:44,960
+as funcionalidades necessárias ao
+
+535
+00:22:42,600 --> 00:22:46,840
+software Como já foi falado
+
+536
+00:22:44,960 --> 00:22:49,240
+funcionalidades são as funções e
+
+537
+00:22:46,840 --> 00:22:52,120
+serviços que correspondem aos requisitos
+
+538
+00:22:49,240 --> 00:22:54,720
+funcionais que foram estabelecidos pelas
+
+539
+00:22:52,120 --> 00:22:57,440
+partes interessadas que são que o
+
+540
+00:22:54,720 --> 00:23:00,080
+software precisa suportar
+
+541
+00:22:57,440 --> 00:23:02,799
+então reitos funcionais já foram faladas
+
+542
+00:23:00,080 --> 00:23:05,679
+na aula anterior basicamente os
+
+543
+00:23:02,799 --> 00:23:08,640
+requisitos funcionais determinam as
+
+544
+00:23:05,679 --> 00:23:11,440
+funcionalidades todos os serviços que o
+
+545
+00:23:08,640 --> 00:23:15,240
+software precisa
+
+546
+00:23:11,440 --> 00:23:17,799
+suportar agora como identificar casos
+
+547
+00:23:15,240 --> 00:23:19,880
+então basicamente identificar caso de
+
+548
+00:23:17,799 --> 00:23:22,120
+uso muitas vezes se confunde com
+
+549
+00:23:19,880 --> 00:23:23,919
+identificar atores é um pouco difícil
+
+550
+00:23:22,120 --> 00:23:25,480
+separar as duas coisas na medida que a
+
+551
+00:23:23,919 --> 00:23:27,440
+gente vai identificando atores A Nós já
+
+552
+00:23:25,480 --> 00:23:30,200
+vamos identificando caso de uso
+
+553
+00:23:27,440 --> 00:23:32,720
+Ahã
+
+554
+00:23:30,200 --> 00:23:35,200
+então uma maneira de auxiliar na
+
+555
+00:23:32,720 --> 00:23:36,840
+identificação das funcionalidades é
+
+556
+00:23:35,200 --> 00:23:39,240
+verificar a lista dos atores que vão
+
+557
+00:23:36,840 --> 00:23:41,919
+compor o sistema e verificar Quais são
+
+558
+00:23:39,240 --> 00:23:44,080
+os objetivos de cada ator os objetivos
+
+559
+00:23:41,919 --> 00:23:47,520
+de um ator muitas vezes vão corresponder
+
+560
+00:23:44,080 --> 00:23:50,880
+a uma ou mais funcionalidades
+
+561
+00:23:47,520 --> 00:23:52,840
+Ahã também pode ser útil identificar os
+
+562
+00:23:50,880 --> 00:23:55,720
+possíveis eventos externos que afetarão
+
+563
+00:23:52,840 --> 00:23:57,480
+sóa muitas vezes esses eventos fazem com
+
+564
+00:23:55,720 --> 00:23:59,799
+que seja executado uma determinada
+
+565
+00:23:57,480 --> 00:24:04,120
+funcionalidade ou influenciam de alguma
+
+566
+00:23:59,799 --> 00:24:06,840
+maneira no processamento de uma ou mais
+
+567
+00:24:04,120 --> 00:24:08,880
+funcionalidades outra maneira é
+
+568
+00:24:06,840 --> 00:24:10,200
+verificar o conjunto de requisitos
+
+569
+00:24:08,880 --> 00:24:13,559
+funcionais que foram
+
+570
+00:24:10,200 --> 00:24:16,640
+identificados durante a elicitação de
+
+571
+00:24:13,559 --> 00:24:20,120
+requisitos e verificar se cada um desses
+
+572
+00:24:16,640 --> 00:24:24,600
+requisitos eles possuem um caso de uso e
+
+573
+00:24:20,120 --> 00:24:27,360
+determina Qual é o seu comportamento e
+
+574
+00:24:24,600 --> 00:24:29,679
+qual ator ou atores podem
+
+575
+00:24:27,360 --> 00:24:32,000
+utilizá-lo
+
+576
+00:24:29,679 --> 00:24:34,679
+agora como saber se os casos de uso
+
+577
+00:24:32,000 --> 00:24:38,399
+foram identificados corretamente
+
+578
+00:24:34,679 --> 00:24:41,559
+é muito comum que
+
+579
+00:24:38,399 --> 00:24:44,240
+eh usuários
+
+580
+00:24:41,559 --> 00:24:49,120
+projetistas analistas
+
+581
+00:24:44,240 --> 00:24:51,480
+eh iniciantes na no uso da umr no na
+
+582
+00:24:49,120 --> 00:24:53,679
+utilização de casos de uso come cometam
+
+583
+00:24:51,480 --> 00:24:56,200
+erros básicos identificar casos de uso
+
+584
+00:24:53,679 --> 00:25:00,200
+às vezes eles confundem casos de usos
+
+585
+00:24:56,200 --> 00:25:03,600
+com passos de cenários bom então como
+
+586
+00:25:00,200 --> 00:25:05,799
+nós sabemos se um caso de uso foi
+
+587
+00:25:03,600 --> 00:25:07,600
+realmente identificado corretamente se
+
+588
+00:25:05,799 --> 00:25:09,200
+aquele realmente um caso de uso Bom
+
+589
+00:25:07,600 --> 00:25:10,440
+primeiramente um caso de uso ele costuma
+
+590
+00:25:09,200 --> 00:25:13,919
+ter uma série de
+
+591
+00:25:10,440 --> 00:25:16,559
+passos e uma série de cenários no mínimo
+
+592
+00:25:13,919 --> 00:25:18,720
+um então uma maneira de determinar se
+
+593
+00:25:16,559 --> 00:25:22,399
+uma funcionalidade é realmente um caso
+
+594
+00:25:18,720 --> 00:25:24,919
+de uso é verificar quais ações vão ser
+
+595
+00:25:22,399 --> 00:25:26,320
+realizados quando aquela funcionalidade
+
+596
+00:25:24,919 --> 00:25:31,200
+for ser
+
+597
+00:25:26,320 --> 00:25:32,960
+executada e eu não consigo identificar
+
+598
+00:25:31,200 --> 00:25:34,799
+as ações que devem ser executadas
+
+599
+00:25:32,960 --> 00:25:37,320
+durante a execução do caso de uso
+
+600
+00:25:34,799 --> 00:25:40,960
+provavelmente ele não é um caso de uso
+
+601
+00:25:37,320 --> 00:25:43,720
+real também ah se o número de passos de
+
+602
+00:25:40,960 --> 00:25:46,200
+um caso de uso for muito pequeno então
+
+603
+00:25:43,720 --> 00:25:48,679
+eu preciso verificar se esse caso de uso
+
+604
+00:25:46,200 --> 00:25:50,760
+realmente ele é um caso de uso real ou
+
+605
+00:25:48,679 --> 00:25:53,720
+seja deveria ser englobado por outro
+
+606
+00:25:50,760 --> 00:25:56,840
+caso de uso acrescentando seus passos as
+
+607
+00:25:53,720 --> 00:25:58,720
+etapas um outro caso de uso ou então de
+
+608
+00:25:56,840 --> 00:26:01,320
+repente se tornar um cenário alterna
+
+609
+00:25:58,720 --> 00:26:03,799
+desse outro caso de uso como eu falei é
+
+610
+00:26:01,320 --> 00:26:06,880
+muito comum que os iniciantes eles
+
+611
+00:26:03,799 --> 00:26:08,720
+confundam cenários alternativos ou mesmo
+
+612
+00:26:06,880 --> 00:26:11,679
+Passos individuais como casos de usos
+
+613
+00:26:08,720 --> 00:26:11,679
+completos
+
+614
+00:26:12,240 --> 00:26:17,360
+ah Além disso para identificar casos de
+
+615
+00:26:15,679 --> 00:26:19,360
+usos primários que são realmente os
+
+616
+00:26:17,360 --> 00:26:21,720
+casos de usos que importa representar
+
+617
+00:26:19,360 --> 00:26:23,320
+num diagrama de casos de uso deve se
+
+618
+00:26:21,720 --> 00:26:25,360
+verificar se eles realmente agregam
+
+619
+00:26:23,320 --> 00:26:26,880
+valor ao software a ser desenvolvido
+
+620
+00:26:25,360 --> 00:26:31,000
+eles devem representar processos
+
+621
+00:26:26,880 --> 00:26:33,960
+importantes para interessados Se não
+
+622
+00:26:31,000 --> 00:26:36,080
+eles podem ser simples casos de uso
+
+623
+00:26:33,960 --> 00:26:39,799
+secundários como
+
+624
+00:26:36,080 --> 00:26:41,240
+ã cadastro simples ou relatório simples
+
+625
+00:26:39,799 --> 00:26:43,039
+e muitas vezes não é necessário
+
+626
+00:26:41,240 --> 00:26:45,919
+representá-los porque isso até às vezes
+
+627
+00:26:43,039 --> 00:26:47,760
+até atrapalha no momento que um diagrama
+
+628
+00:26:45,919 --> 00:26:49,000
+de casos de uso ele possui muitos casos
+
+629
+00:26:47,760 --> 00:26:50,360
+de uso representar casos de usos
+
+630
+00:26:49,000 --> 00:26:51,720
+secundários pode tornar o diagrama de
+
+631
+00:26:50,360 --> 00:26:56,679
+casos de uso
+
+632
+00:26:51,720 --> 00:26:59,120
+ã muito difícil de ler muito poluído bom
+
+633
+00:26:56,679 --> 00:27:01,240
+e é isso
+
+634
+00:26:59,120 --> 00:27:03,960
+nós concluímos
+
+635
+00:27:01,240 --> 00:27:07,159
+a nossa primeira parte sobre diagrama de
+
+636
+00:27:03,960 --> 00:27:10,440
+cas de uso logo nós iremos gravar um
+
+637
+00:27:07,159 --> 00:27:12,600
+segundo vídeo sobre outras
+
+638
+00:27:10,440 --> 00:27:16,799
+características do cas de uso como
+
+639
+00:27:12,600 --> 00:27:19,799
+associações inclusões extensões iremos
+
+640
+00:27:16,799 --> 00:27:23,000
+dar alguns exemplos práticos de
+
+641
+00:27:19,799 --> 00:27:27,159
+aplicação desse
+
+642
+00:27:23,000 --> 00:27:29,679
+diagrama eu espero que vocês tenham
+
+643
+00:27:27,159 --> 00:27:34,000
+gostado essa aula
+
+644
+00:27:29,679 --> 00:27:36,640
+e se vocês gostaram eu gostaria de
+
+645
+00:27:34,000 --> 00:27:40,519
+solicitar que vocês curtam esse vídeo
+
+646
+00:27:36,640 --> 00:27:45,200
+compartilhem e comentem obrigado pela
+
+647
+00:27:40,519 --> 00:27:45,200
+atenção nós nos vemos nos próximos
+
+648
+00:27:48,720 --> 00:27:51,720
+vídeos
+

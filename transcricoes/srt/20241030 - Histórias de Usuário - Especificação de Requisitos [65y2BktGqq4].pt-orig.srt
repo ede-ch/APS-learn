@@ -1,0 +1,1676 @@
+1
+00:00:00,960 --> 00:00:04,799
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,800 --> 00:00:06,480
+de software com ênfase o ML Eu sou
+
+3
+00:00:04,799 --> 00:00:08,000
+professor J Denis geds e eu já atuo na
+
+4
+00:00:06,480 --> 00:00:09,719
+área de modelagem de software há vários
+
+5
+00:00:08,000 --> 00:00:11,000
+anos eu tenho quatro vos publicados
+
+6
+00:00:09,719 --> 00:00:12,679
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,000 --> 00:00:13,960
+diversas palestras e cursos técnicos so
+
+8
+00:00:12,679 --> 00:00:17,359
+modelagem de software utilizando a
+
+9
+00:00:13,960 --> 00:00:19,000
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,359 --> 00:00:21,640
+continuidade ao tema de especificação de
+
+11
+00:00:19,000 --> 00:00:25,920
+requisitos dessa vez abordando histórias
+
+12
+00:00:21,640 --> 00:00:29,359
+de usuário Então vamos iniciar nossa
+
+13
+00:00:25,920 --> 00:00:31,679
+aula então na aula anterior eu comecei a
+
+14
+00:00:29,359 --> 00:00:34,760
+falar sobre especificação de requisitos
+
+15
+00:00:31,679 --> 00:00:37,320
+então nessa aula eu vou eh abordar um
+
+16
+00:00:34,760 --> 00:00:39,079
+tipo de de especificação de requisitos
+
+17
+00:00:37,320 --> 00:00:41,200
+representado por histórias de usuário
+
+18
+00:00:39,079 --> 00:00:42,840
+histórias de usuário não deixam de ser
+
+19
+00:00:41,200 --> 00:00:45,760
+uma forma de especificação de requisitos
+
+20
+00:00:42,840 --> 00:00:48,320
+ainda que simples eh muito esse esse
+
+21
+00:00:45,760 --> 00:00:51,120
+tipo de especificação é muito popular
+
+22
+00:00:48,320 --> 00:00:53,680
+dentro dos métodos
+
+23
+00:00:51,120 --> 00:00:55,719
+ágeis Então vamos iniciar a nossa aula
+
+24
+00:00:53,680 --> 00:00:58,399
+com uma pequena historinha do Gilbert
+
+25
+00:00:55,719 --> 00:01:00,680
+ele vai falar sobre user histories ou
+
+26
+00:00:58,399 --> 00:01:03,320
+histórias de usuário então o Dilbert é
+
+27
+00:01:00,680 --> 00:01:04,600
+esse rapaz no canto esquerdo do
+
+28
+00:01:03,320 --> 00:01:07,040
+quadrinho
+
+29
+00:01:04,600 --> 00:01:10,159
+então aqui tá escrito Extreme
+
+30
+00:01:07,040 --> 00:01:11,880
+programming porque foi na programação
+
+31
+00:01:10,159 --> 00:01:14,080
+extrema no processo de desenvolvimento
+
+32
+00:01:11,880 --> 00:01:17,520
+XP ou extreme programming que as
+
+33
+00:01:14,080 --> 00:01:20,360
+histórias do usuário foram criadas Então
+
+34
+00:01:17,520 --> 00:01:22,240
+à direita tem uma parte interessada que
+
+35
+00:01:20,360 --> 00:01:25,880
+apresenta uma lista de funcionalidades
+
+36
+00:01:22,240 --> 00:01:29,920
+que ela deseja e o dber tá tá examinando
+
+37
+00:01:25,880 --> 00:01:32,320
+essas essa lista e ele fala eu não posso
+
+38
+00:01:29,920 --> 00:01:34,079
+te dar todas essas funcionalidades nessa
+
+39
+00:01:32,320 --> 00:01:35,280
+primeira versão em inglês
+
+40
+00:01:34,079 --> 00:01:36,920
+funcionalidades são normalmente
+
+41
+00:01:35,280 --> 00:01:40,000
+representadas pela palavra
+
+42
+00:01:36,920 --> 00:01:42,000
+features e ele acrescenta e cada
+
+43
+00:01:40,000 --> 00:01:44,840
+funcionalidade precisa ter o que nós
+
+44
+00:01:42,000 --> 00:01:47,439
+chamamos uma história de usuário e aí a
+
+45
+00:01:44,840 --> 00:01:50,200
+parte interessada fala para ele ok aqui
+
+46
+00:01:47,439 --> 00:01:51,880
+está uma história ou você me dá todas as
+
+47
+00:01:50,200 --> 00:01:53,399
+minhas funcionalidades ou eu vou
+
+48
+00:01:51,880 --> 00:01:55,920
+arruinar a sua
+
+49
+00:01:53,399 --> 00:01:57,560
+vida então uma historinha para nós
+
+50
+00:01:55,920 --> 00:02:01,119
+iniciarmos a nossa
+
+51
+00:01:57,560 --> 00:02:02,479
+aula bom então histórias de usuário são
+
+52
+00:02:01,119 --> 00:02:05,360
+uma representação de requisitos
+
+53
+00:02:02,479 --> 00:02:09,399
+funcionais uma representação simples mas
+
+54
+00:02:05,360 --> 00:02:10,560
+com bastante conteúdo elas surgiram como
+
+55
+00:02:09,399 --> 00:02:12,760
+eu falei
+
+56
+00:02:10,560 --> 00:02:14,959
+no juntamente com processo de
+
+57
+00:02:12,760 --> 00:02:18,239
+desenvolvimento XP ou extreme
+
+58
+00:02:14,959 --> 00:02:21,680
+programming e portanto elas são usadas
+
+59
+00:02:18,239 --> 00:02:24,120
+essencialmente métodos ágeis como o XP e
+
+60
+00:02:21,680 --> 00:02:24,120
+o scrum
+
+61
+00:02:24,720 --> 00:02:30,400
+Ah então os requisitos eles eram
+
+62
+00:02:28,040 --> 00:02:33,879
+Originalmente e ainda são com muita
+
+63
+00:02:30,400 --> 00:02:37,920
+frequência representados por cartões
+
+64
+00:02:33,879 --> 00:02:41,000
+físicos pequenos cartões que continham
+
+65
+00:02:37,920 --> 00:02:44,840
+uma frase e algumas poucas informações
+
+66
+00:02:41,000 --> 00:02:46,959
+extras como por exemplo quem pediu Ah o
+
+67
+00:02:44,840 --> 00:02:48,280
+nível de prioridade da história a
+
+68
+00:02:46,959 --> 00:02:51,040
+estimativa para
+
+69
+00:02:48,280 --> 00:02:53,920
+desenvolvê-lo possível possíveis testes
+
+70
+00:02:51,040 --> 00:02:56,040
+Associados a ela esse tipo de coisa
+
+71
+00:02:53,920 --> 00:02:58,319
+então as histórias de usuário elas
+
+72
+00:02:56,040 --> 00:03:00,400
+comprovadamente elas geram envolvimento
+
+73
+00:02:58,319 --> 00:03:03,640
+do cliente
+
+74
+00:03:00,400 --> 00:03:05,680
+porque as esses cartões eles criam um
+
+75
+00:03:03,640 --> 00:03:08,000
+vínculo psicológico com as partes
+
+76
+00:03:05,680 --> 00:03:11,440
+interessadas uma vez que elas passam a
+
+77
+00:03:08,000 --> 00:03:15,120
+ter um comprometimento maior e conseguem
+
+78
+00:03:11,440 --> 00:03:18,440
+pensar melhor sobre as suas necessidades
+
+79
+00:03:15,120 --> 00:03:21,480
+então há um maior comprometimento o
+
+80
+00:03:18,440 --> 00:03:23,440
+usuário as partes interessadas elas se
+
+81
+00:03:21,480 --> 00:03:25,680
+envolvem mais na definição dos
+
+82
+00:03:23,440 --> 00:03:29,799
+requisitos utilizando histórias
+
+83
+00:03:25,680 --> 00:03:31,720
+usuários então isso ailia a as partes
+
+84
+00:03:29,799 --> 00:03:34,280
+interessadas a especificarem as suas
+
+85
+00:03:31,720 --> 00:03:35,879
+necessidades E priorizarem essas
+
+86
+00:03:34,280 --> 00:03:38,239
+necessidades
+
+87
+00:03:35,879 --> 00:03:40,799
+bom
+
+88
+00:03:38,239 --> 00:03:42,640
+ah vamos falar um pouquinho sobre as
+
+89
+00:03:40,799 --> 00:03:45,200
+estruturas mais comuns das histórias do
+
+90
+00:03:42,640 --> 00:03:47,760
+usuário podem existir outras estruturas
+
+91
+00:03:45,200 --> 00:03:49,519
+essas duas são as mais comuns então
+
+92
+00:03:47,760 --> 00:03:52,239
+normalmente uma história de usuário tem
+
+93
+00:03:49,519 --> 00:03:56,000
+uma dessas duas estruturas a primeira
+
+94
+00:03:52,239 --> 00:03:58,000
+como um a um determinado papel ou seja
+
+95
+00:03:56,000 --> 00:04:00,560
+como um determinado tipo de usuário pode
+
+96
+00:03:58,000 --> 00:04:04,360
+ser um gerente um v
+
+97
+00:04:00,560 --> 00:04:07,879
+um um cliente um desenvolvedor esse tipo
+
+98
+00:04:04,360 --> 00:04:10,599
+de coisa como um determinado papel eu
+
+99
+00:04:07,879 --> 00:04:14,920
+quero atingir determinado objetivo de
+
+100
+00:04:10,599 --> 00:04:16,840
+tal forma que ou para que eu atinja um
+
+101
+00:04:14,920 --> 00:04:19,759
+determinado benefício obtenha um
+
+102
+00:04:16,840 --> 00:04:23,479
+determinado benefício uma outra forma de
+
+103
+00:04:19,759 --> 00:04:27,160
+escrever de histórias de usuário é
+
+104
+00:04:23,479 --> 00:04:29,320
+representado aqui embaixo onde se começa
+
+105
+00:04:27,160 --> 00:04:31,840
+a história com para atingir um
+
+106
+00:04:29,320 --> 00:04:35,080
+determinado benefício como um
+
+107
+00:04:31,840 --> 00:04:37,360
+determinado papel devo poder atingir
+
+108
+00:04:35,080 --> 00:04:40,680
+determinado
+
+109
+00:04:37,360 --> 00:04:43,520
+objetivo devo poder realizar determinado
+
+110
+00:04:40,680 --> 00:04:45,840
+objetivo bom Aqui nós temos alguns
+
+111
+00:04:43,520 --> 00:04:48,560
+exemplos relacionados ao sistema de
+
+112
+00:04:45,840 --> 00:04:50,639
+controle de encomendas Então como
+
+113
+00:04:48,560 --> 00:04:53,039
+cliente quero acompanhar a situação da
+
+114
+00:04:50,639 --> 00:04:57,039
+minha encomenda em tempo real para que
+
+115
+00:04:53,039 --> 00:05:00,000
+eu possa saber onde ela está outra Como
+
+116
+00:04:57,039 --> 00:05:02,440
+funcionário de Logística da filial queer
+
+117
+00:05:00,000 --> 00:05:04,560
+as encomendas automaticamente no sistema
+
+118
+00:05:02,440 --> 00:05:07,039
+de maneira a permitir a otimização das
+
+119
+00:05:04,560 --> 00:05:09,360
+rotas e facilitar o carregamento e
+
+120
+00:05:07,039 --> 00:05:11,960
+descarregamento como gerente de
+
+121
+00:05:09,360 --> 00:05:13,639
+encomendas uma terceira história um
+
+122
+00:05:11,960 --> 00:05:16,199
+terceiro exemplo como gerente de
+
+123
+00:05:13,639 --> 00:05:18,880
+encomendas desejo gerar relatórios de
+
+124
+00:05:16,199 --> 00:05:20,639
+desempenho de entrega para monitorar a
+
+125
+00:05:18,880 --> 00:05:24,639
+eficiência das entregas tanto das
+
+126
+00:05:20,639 --> 00:05:27,280
+filiais quanto das das distribuidoras
+
+127
+00:05:24,639 --> 00:05:28,560
+parceiras um quarto exemplo Como
+
+128
+00:05:27,280 --> 00:05:31,080
+funcionário de Logística da
+
+129
+00:05:28,560 --> 00:05:33,199
+distribuidora parceira quero atualizar a
+
+130
+00:05:31,080 --> 00:05:35,400
+situação de entrega das encomendas no
+
+131
+00:05:33,199 --> 00:05:37,280
+sistema em tempo real para garantir que
+
+132
+00:05:35,400 --> 00:05:40,240
+o cliente e o sistema Central estejam
+
+133
+00:05:37,280 --> 00:05:42,120
+atualizados e finalmente como cliente
+
+134
+00:05:40,240 --> 00:05:43,919
+quero receber notificações de qualquer
+
+135
+00:05:42,120 --> 00:05:45,720
+alteração na situação de entrega da
+
+136
+00:05:43,919 --> 00:05:48,160
+minha encomenda para que eu possa
+
+137
+00:05:45,720 --> 00:05:51,400
+ajustar meu planejamento caso ocorra um
+
+138
+00:05:48,160 --> 00:05:54,840
+atraso ou entrega antecipada então
+
+139
+00:05:51,400 --> 00:05:57,880
+alguns exemplos de histórias de usuário
+
+140
+00:05:54,840 --> 00:05:59,639
+ah as histórias de usuário elas não
+
+141
+00:05:57,880 --> 00:06:02,840
+deixam de ser também uma forma de
+
+142
+00:05:59,639 --> 00:06:05,000
+converter E resumir cenários então por
+
+143
+00:06:02,840 --> 00:06:06,560
+exemplo aqui nós temos um cenário um
+
+144
+00:06:05,000 --> 00:06:08,440
+usuário percebe que acentuou
+
+145
+00:06:06,560 --> 00:06:10,479
+incorretamente uma palavra em todo seu
+
+146
+00:06:08,440 --> 00:06:12,319
+documento Então usa o processador de
+
+147
+00:06:10,479 --> 00:06:13,960
+texto para procurar de substituir todas
+
+148
+00:06:12,319 --> 00:06:16,880
+as ocorrências daquela palavra pela
+
+149
+00:06:13,960 --> 00:06:18,680
+palavra correta traduzindo esse cenário
+
+150
+00:06:16,880 --> 00:06:22,240
+numa história do usuário nós poderemos
+
+151
+00:06:18,680 --> 00:06:23,840
+escrever como usuário quero procurar e
+
+152
+00:06:22,240 --> 00:06:26,800
+substituir todas as ocorrências de uma
+
+153
+00:06:23,840 --> 00:06:29,680
+palavra por outra de forma a corrigir um
+
+154
+00:06:26,800 --> 00:06:33,000
+erro de digitação recorrente então o
+
+155
+00:06:29,680 --> 00:06:34,880
+usuário é o papel o texto em azul
+
+156
+00:06:33,000 --> 00:06:38,120
+procurar substituir todas as ocorrências
+
+157
+00:06:34,880 --> 00:06:40,280
+de uma palavra por outra é o objetivo e
+
+158
+00:06:38,120 --> 00:06:41,840
+corrigir um erro de digitação recorrente
+
+159
+00:06:40,280 --> 00:06:43,800
+é o
+
+160
+00:06:41,840 --> 00:06:46,759
+benefício
+
+161
+00:06:43,800 --> 00:06:49,520
+bom quem faz as história do usuário como
+
+162
+00:06:46,759 --> 00:06:51,400
+eu falei anteriormente Quem deve fazer a
+
+163
+00:06:49,520 --> 00:06:53,400
+história do usuário Quem deve escrever a
+
+164
+00:06:51,400 --> 00:06:56,599
+história do usuário são as partes
+
+165
+00:06:53,400 --> 00:06:58,520
+interessadas os desenvolvedores e talvez
+
+166
+00:06:56,599 --> 00:07:00,680
+outros membros da equipe eles devem
+
+167
+00:06:58,520 --> 00:07:03,039
+auxiliar devem ensinar e auxiliar as
+
+168
+00:07:00,680 --> 00:07:05,800
+partes interessadas a escrever histórias
+
+169
+00:07:03,039 --> 00:07:08,560
+Claras e seguindo o formato
+
+170
+00:07:05,800 --> 00:07:11,120
+correto Por que as partes interessadas
+
+171
+00:07:08,560 --> 00:07:13,680
+devem escrever as histórias porque isso
+
+172
+00:07:11,120 --> 00:07:16,520
+permite que elas raciocinem melhor sobre
+
+173
+00:07:13,680 --> 00:07:19,879
+a funcionalidade que elas desejam cria
+
+174
+00:07:16,520 --> 00:07:22,479
+um vínculo psicológico com o quartão a
+
+175
+00:07:19,879 --> 00:07:24,400
+no momento que elas o escrevem elas se
+
+176
+00:07:22,479 --> 00:07:26,680
+sentem mais responsáveis com relação a
+
+177
+00:07:24,400 --> 00:07:30,879
+esse cartão consegue pensar mais se
+
+178
+00:07:26,680 --> 00:07:33,560
+sentem mais obrigadas a formar conceitos
+
+179
+00:07:30,879 --> 00:07:34,879
+vagos em conceitos Concretos e além
+
+180
+00:07:33,560 --> 00:07:36,680
+disso o cartão passa a ser uma
+
+181
+00:07:34,879 --> 00:07:40,879
+representação física do curso de
+
+182
+00:07:36,680 --> 00:07:40,879
+desenvolvimento daquela história daquela
+
+183
+00:07:41,280 --> 00:07:46,280
+funcionalidade Aqui nós temos um exemplo
+
+184
+00:07:43,599 --> 00:07:51,879
+de cartão de história do usuário que foi
+
+185
+00:07:46,280 --> 00:07:56,240
+tirado do livro do Scott w angler aliás
+
+186
+00:07:51,879 --> 00:07:59,560
+ambler como estudante eu quero comprar
+
+187
+00:07:56,240 --> 00:08:01,840
+uma um passe de estacionamento
+
+188
+00:07:59,560 --> 00:08:03,240
+forma que eu possa dirigir até a escola
+
+189
+00:08:01,840 --> 00:08:06,800
+e Aqui nós temos algumas outras
+
+190
+00:08:03,240 --> 00:08:08,560
+informações a prioridade era must passou
+
+191
+00:08:06,800 --> 00:08:10,479
+a ser should aqui nós percebemos que nós
+
+192
+00:08:08,560 --> 00:08:12,280
+estamos utilizando a técnica de
+
+193
+00:08:10,479 --> 00:08:15,520
+priorização Moscou que já foi ensinada
+
+194
+00:08:12,280 --> 00:08:17,319
+em outros vídeos e foi estimada essa
+
+195
+00:08:15,520 --> 00:08:19,560
+história do usuário foi estimada em
+
+196
+00:08:17,319 --> 00:08:22,840
+quatro pontos de história
+
+197
+00:08:19,560 --> 00:08:26,199
+Ah então o cartão na frente ele costuma
+
+198
+00:08:22,840 --> 00:08:28,639
+possuir Ah o identificador único daquela
+
+199
+00:08:26,199 --> 00:08:29,960
+história o texto da história
+
+200
+00:08:28,639 --> 00:08:32,760
+propriamente dita
+
+201
+00:08:29,960 --> 00:08:35,159
+a prioridade que foi atribuída à
+
+202
+00:08:32,760 --> 00:08:38,200
+história pelo cliente ou pela parte
+
+203
+00:08:35,159 --> 00:08:41,479
+interessada e o custo ou estimativa que
+
+204
+00:08:38,200 --> 00:08:43,440
+foi eh estabelecido pela equipe de
+
+205
+00:08:41,479 --> 00:08:45,120
+desenvolvimento para conseguir concluir
+
+206
+00:08:43,440 --> 00:08:49,240
+aquela
+
+207
+00:08:45,120 --> 00:08:51,240
+história já atrás do cartão podem haver
+
+208
+00:08:49,240 --> 00:08:53,480
+outras informações como por exemplo
+
+209
+00:08:51,240 --> 00:08:56,080
+conversas associadas descrições
+
+210
+00:08:53,480 --> 00:08:57,480
+adicionais requisitos Associados a elas
+
+211
+00:08:56,080 --> 00:09:00,680
+à
+
+212
+00:08:57,480 --> 00:09:02,640
+história ainda testes que podem ser
+
+213
+00:09:00,680 --> 00:09:05,360
+feitos sobre aquela história
+
+214
+00:09:02,640 --> 00:09:07,519
+estabelecendo critérios de aceitação Ah
+
+215
+00:09:05,360 --> 00:09:10,480
+qual é o comportamento esperado no caso
+
+216
+00:09:07,519 --> 00:09:12,320
+de erros coisas desse tipo e também
+
+217
+00:09:10,480 --> 00:09:14,360
+outras informações opcionais mas que
+
+218
+00:09:12,320 --> 00:09:16,399
+podem ser bastante úteis como
+
+219
+00:09:14,360 --> 00:09:18,519
+estabelecer quem é o dono da história ou
+
+220
+00:09:16,399 --> 00:09:20,839
+seja quem pediu a história e o seu
+
+221
+00:09:18,519 --> 00:09:23,560
+contato e a data que a história foi
+
+222
+00:09:20,839 --> 00:09:26,160
+criada o que isso permite isso permite
+
+223
+00:09:23,560 --> 00:09:29,519
+rastreabilidade para trás isso permite
+
+224
+00:09:26,160 --> 00:09:33,200
+determinar quem pediu quando pediu e
+
+225
+00:09:29,519 --> 00:09:35,880
+eventualmente por foi pedido o porque eu
+
+226
+00:09:33,200 --> 00:09:38,560
+consigo determinar eh na parte da frente
+
+227
+00:09:35,880 --> 00:09:42,079
+do cartão no benefício que se espera
+
+228
+00:09:38,560 --> 00:09:43,920
+isso permite eh cobrar responsabilidades
+
+229
+00:09:42,079 --> 00:09:46,680
+uma vez que eu sei quem pediu eu vou
+
+230
+00:09:43,920 --> 00:09:48,440
+atrás essa pessoa e pergunto por que tu
+
+231
+00:09:46,680 --> 00:09:50,760
+pediu essa história se essa história
+
+232
+00:09:48,440 --> 00:09:53,839
+ainda está válida e eu consigo
+
+233
+00:09:50,760 --> 00:09:56,640
+determinar o porquê dela ter sido ã
+
+234
+00:09:53,839 --> 00:09:56,640
+solicitada
+
+235
+00:09:57,120 --> 00:10:01,680
+ã Aqui nós temos uma representando as
+
+236
+00:10:00,279 --> 00:10:04,160
+características de uma boa história de
+
+237
+00:10:01,680 --> 00:10:05,560
+usuário que é representado pela sigla
+
+238
+00:10:04,160 --> 00:10:08,240
+Invest
+
+239
+00:10:05,560 --> 00:10:09,560
+Invest representa as seis
+
+240
+00:10:08,240 --> 00:10:11,399
+características de uma história de
+
+241
+00:10:09,560 --> 00:10:12,959
+usuário ou seja uma história de usuário
+
+242
+00:10:11,399 --> 00:10:16,560
+precisa ser
+
+243
+00:10:12,959 --> 00:10:16,560
+independente negociável
+
+244
+00:10:16,880 --> 00:10:24,040
+valiosa estimável pequena e testável
+
+245
+00:10:21,680 --> 00:10:25,399
+vamos falar um pouquinho sobre cada uma
+
+246
+00:10:24,040 --> 00:10:27,760
+dessas
+
+247
+00:10:25,399 --> 00:10:31,680
+características
+
+248
+00:10:27,760 --> 00:10:33,720
+então com relação a independência toda a
+
+249
+00:10:31,680 --> 00:10:36,959
+história precisa ser independente das
+
+250
+00:10:33,720 --> 00:10:39,120
+demais então ela deve ser ela isso
+
+251
+00:10:36,959 --> 00:10:42,600
+permite que ela seja desenvolvida e
+
+252
+00:10:39,120 --> 00:10:46,079
+testada de maneira isolada e evita que
+
+253
+00:10:42,600 --> 00:10:50,040
+ela dependa de outras histórias seja que
+
+254
+00:10:46,079 --> 00:10:53,600
+outras histórias sejam concluídas e isso
+
+255
+00:10:50,040 --> 00:10:55,480
+e que e essa dependência pode atrasar o
+
+256
+00:10:53,600 --> 00:10:57,200
+trabalho o desenvolvimento da história
+
+257
+00:10:55,480 --> 00:10:59,360
+propriamente dita
+
+258
+00:10:57,200 --> 00:11:03,560
+Ah uma história ela tem que ser
+
+259
+00:10:59,360 --> 00:11:06,160
+negociável ou seja ela pode sofrer
+
+260
+00:11:03,560 --> 00:11:11,040
+modificação em termos de prioridade em
+
+261
+00:11:06,160 --> 00:11:14,560
+termos de objetivo em termos n n formas
+
+262
+00:11:11,040 --> 00:11:16,000
+de de de negociação ela pode ser
+
+263
+00:11:14,560 --> 00:11:18,639
+diminuída por
+
+264
+00:11:16,000 --> 00:11:20,120
+exemplo então uma boa história de
+
+265
+00:11:18,639 --> 00:11:24,079
+usuário
+
+266
+00:11:20,120 --> 00:11:27,279
+ela pode ser Ela deve ser aberta a
+
+267
+00:11:24,079 --> 00:11:29,800
+discussões e É pode ser e e deve
+
+268
+00:11:27,279 --> 00:11:31,760
+permitir que ela possa ser refinada
+
+269
+00:11:29,800 --> 00:11:34,360
+essas discussões Elas costumam ocorrer
+
+270
+00:11:31,760 --> 00:11:37,519
+entre o product aer ou seja o
+
+271
+00:11:34,360 --> 00:11:39,360
+representante das partes interessadas E
+
+272
+00:11:37,519 --> 00:11:43,279
+a equipe de desenvolvimento
+
+273
+00:11:39,360 --> 00:11:46,040
+eh o producer normalmente Pode ser um
+
+274
+00:11:43,279 --> 00:11:48,760
+executivo ou um usuário chave que tem
+
+275
+00:11:46,040 --> 00:11:53,200
+conhecimento sobre o domínio do problema
+
+276
+00:11:48,760 --> 00:11:55,200
+é ele que estabelece a o produto de
+
+277
+00:11:53,200 --> 00:11:57,320
+backlog ou seja o conjunto de
+
+278
+00:11:55,200 --> 00:12:01,600
+funcionalidades que
+
+279
+00:11:57,320 --> 00:12:05,760
+ã fazem parte deverão ser
+
+280
+00:12:01,600 --> 00:12:07,519
+eh atendidas pelo sistema também é ele
+
+281
+00:12:05,760 --> 00:12:10,760
+que dá a Palavra Final sobre o Sprint
+
+282
+00:12:07,519 --> 00:12:13,440
+backlog ou seja quais funcionalidades eh
+
+283
+00:12:10,760 --> 00:12:14,680
+serão desenvolvidas em um determinado
+
+284
+00:12:13,440 --> 00:12:18,440
+Sprint
+
+285
+00:12:14,680 --> 00:12:20,600
+Ah ele faz parte da equipe o produto faz
+
+286
+00:12:18,440 --> 00:12:23,560
+parte da equipe mas ele não é um
+
+287
+00:12:20,600 --> 00:12:28,360
+desenvolvedor ele é um usuário com
+
+288
+00:12:23,560 --> 00:12:30,079
+conhecimento e ou a autoridade para ã
+
+289
+00:12:28,360 --> 00:12:33,720
+estabelecer as funcionalidades do
+
+290
+00:12:30,079 --> 00:12:36,279
+sistema e tratar com as outras partes
+
+291
+00:12:33,720 --> 00:12:39,040
+interessadas então uma boa história de
+
+292
+00:12:36,279 --> 00:12:42,519
+usuário ela deve ser aberta a discussões
+
+293
+00:12:39,040 --> 00:12:44,320
+deve ser possível refin e essas
+
+294
+00:12:42,519 --> 00:12:46,519
+discussões e refinamentos ocorrem entre
+
+295
+00:12:44,320 --> 00:12:49,320
+o produto de aer E a equipe de
+
+296
+00:12:46,519 --> 00:12:51,839
+desenvolvimento ela não pode se tornar
+
+297
+00:12:49,320 --> 00:12:53,600
+um um requisito rígido ela tem que ser
+
+298
+00:12:51,839 --> 00:12:55,800
+aberta à
+
+299
+00:12:53,600 --> 00:12:57,920
+mudanças isso permite que a história
+
+300
+00:12:55,800 --> 00:13:01,240
+possa ser adaptada no momento que
+
+301
+00:12:57,920 --> 00:13:04,240
+houverem mudanças de necessidad surgirem
+
+302
+00:13:01,240 --> 00:13:06,279
+novas ideias esse tipo de
+
+303
+00:13:04,240 --> 00:13:08,680
+coisa uma história ela precisa ser
+
+304
+00:13:06,279 --> 00:13:12,040
+valiosa isso significa que ela precisa
+
+305
+00:13:08,680 --> 00:13:15,519
+agregar valor aos usuários finais e ou
+
+306
+00:13:12,040 --> 00:13:16,800
+ao cliente o que justificaria o esforço
+
+307
+00:13:15,519 --> 00:13:19,680
+de seu
+
+308
+00:13:16,800 --> 00:13:23,519
+desenvolvimento então a equipe
+
+309
+00:13:19,680 --> 00:13:25,760
+ela se concentra em tarefas que impactam
+
+310
+00:13:23,519 --> 00:13:27,360
+positivamente o produto e a experiência
+
+311
+00:13:25,760 --> 00:13:30,519
+do
+
+312
+00:13:27,360 --> 00:13:32,720
+usuário ainda uma boa história ela é
+
+313
+00:13:30,519 --> 00:13:35,360
+estimável eu preciso ser capaz de
+
+314
+00:13:32,720 --> 00:13:37,959
+determinar quantos pontos de história
+
+315
+00:13:35,360 --> 00:13:41,360
+aquela história eh vai
+
+316
+00:13:37,959 --> 00:13:42,800
+eh necessitar quanto ponto quantos post
+
+317
+00:13:41,360 --> 00:13:45,160
+histórias serão necessários necessários
+
+318
+00:13:42,800 --> 00:13:47,560
+para implementar aquela história então
+
+319
+00:13:45,160 --> 00:13:50,880
+para isso a história precisa ser Clara e
+
+320
+00:13:47,560 --> 00:13:54,399
+detalhada para que possa ser feita essa
+
+321
+00:13:50,880 --> 00:13:57,360
+Estimativa de esforço se eu não consigo
+
+322
+00:13:54,399 --> 00:13:59,360
+estimar quanto tempo eu vou levar para
+
+323
+00:13:57,360 --> 00:14:00,680
+desenvolver uma história então Então
+
+324
+00:13:59,360 --> 00:14:02,720
+essa história ela pode ser uma história
+
+325
+00:14:00,680 --> 00:14:05,880
+Épica pode ser uma história grande
+
+326
+00:14:02,720 --> 00:14:09,040
+demais ou uma história vaga demais que
+
+327
+00:14:05,880 --> 00:14:11,120
+Possivelmente precisará ser dividida ou
+
+328
+00:14:09,040 --> 00:14:13,680
+melhor
+
+329
+00:14:11,120 --> 00:14:17,399
+refinada uma história de usuário ela
+
+330
+00:14:13,680 --> 00:14:20,720
+deve ser pequena ou seja ela precisa ser
+
+331
+00:14:17,399 --> 00:14:23,199
+eh suficientemente pequena para que
+
+332
+00:14:20,720 --> 00:14:25,880
+possa ser concluída dentro de um ciclo
+
+333
+00:14:23,199 --> 00:14:29,120
+de interação em um Sprint por exemplo se
+
+334
+00:14:25,880 --> 00:14:31,920
+estiver se estivermos utilizando scrum
+
+335
+00:14:29,120 --> 00:14:35,399
+então isso impede que a história ela
+
+336
+00:14:31,920 --> 00:14:39,720
+ocupe várias iterações
+
+337
+00:14:35,399 --> 00:14:42,440
+e aumenta a a capacidade de entregar
+
+338
+00:14:39,720 --> 00:14:42,440
+valor
+
+339
+00:14:43,279 --> 00:14:47,199
+continuamente Finalmente uma boa
+
+340
+00:14:45,839 --> 00:14:50,079
+história de usuário ela precisa ser
+
+341
+00:14:47,199 --> 00:14:53,120
+testável então cada história deve ter
+
+342
+00:14:50,079 --> 00:14:55,240
+seus critérios de aceitação Claros O que
+
+343
+00:14:53,120 --> 00:14:57,079
+permite que a equipe determine se a
+
+344
+00:14:55,240 --> 00:15:00,920
+funcionalidade realmente atende ao
+
+345
+00:14:57,079 --> 00:15:03,000
+objetivo ao qual ela se destina inava e
+
+346
+00:15:00,920 --> 00:15:05,839
+isso aumenta a confiabilidade e
+
+347
+00:15:03,000 --> 00:15:08,680
+qualidade do sistema a aumenta a
+
+348
+00:15:05,839 --> 00:15:10,600
+satisfação do cliente e permite validar
+
+349
+00:15:08,680 --> 00:15:13,600
+o que foi implementado garantir que
+
+350
+00:15:10,600 --> 00:15:16,880
+realmente aquela história ela atende o
+
+351
+00:15:13,600 --> 00:15:16,880
+que foi solicitado O Que Foi
+
+352
+00:15:17,000 --> 00:15:20,839
+estabelecido falar rapidamente sobre
+
+353
+00:15:19,079 --> 00:15:22,279
+histórias épicas histórias épicas são
+
+354
+00:15:20,839 --> 00:15:25,639
+histórias grandes
+
+355
+00:15:22,279 --> 00:15:30,399
+demais que H muitas vezes precisam ser
+
+356
+00:15:25,639 --> 00:15:30,399
+divididas em histórias menores
+
+357
+00:15:31,199 --> 00:15:34,680
+então Aqui nós temos o
+
+358
+00:15:34,759 --> 00:15:40,040
+exemplo temos uma história para um
+
+359
+00:15:37,560 --> 00:15:42,079
+sistema de reserva de viagens Então como
+
+360
+00:15:40,040 --> 00:15:43,959
+um comprador eu quero poder planejar
+
+361
+00:15:42,079 --> 00:15:46,079
+minhas férias para me divertir com a
+
+362
+00:15:43,959 --> 00:15:48,759
+família bom Aqui nós temos alguns
+
+363
+00:15:46,079 --> 00:15:51,240
+problemas com essa história
+
+364
+00:15:48,759 --> 00:15:53,440
+eh Quanto tempo se demora para
+
+365
+00:15:51,240 --> 00:15:55,279
+implementar essa funcionalidade é muito
+
+366
+00:15:53,440 --> 00:15:58,160
+difícil estabelecer isso porque a
+
+367
+00:15:55,279 --> 00:16:01,079
+história tá Ampla demais planejar minhas
+
+368
+00:15:58,160 --> 00:16:03,600
+férias é algo muito amplo quantas
+
+369
+00:16:01,079 --> 00:16:06,040
+tarefas estão envolvidas nisso é difícil
+
+370
+00:16:03,600 --> 00:16:08,440
+saber isso é realmente um requisito de
+
+371
+00:16:06,040 --> 00:16:10,279
+sistema essa é uma história Épica na
+
+372
+00:16:08,440 --> 00:16:13,759
+verdade ela precisa ser dividida em
+
+373
+00:16:10,279 --> 00:16:16,480
+histórias menores ela não satisfaz a o
+
+374
+00:16:13,759 --> 00:16:18,079
+requisito investe ou seja ela não tem as
+
+375
+00:16:16,480 --> 00:16:19,720
+características de uma boa história de
+
+376
+00:16:18,079 --> 00:16:22,639
+usuário
+
+377
+00:16:19,720 --> 00:16:24,600
+então eh falar um pouquinho sobre
+
+378
+00:16:22,639 --> 00:16:27,360
+Estimativa de histórias as histórias
+
+379
+00:16:24,600 --> 00:16:32,120
+elas precisam ser estimadas em Pontos de
+
+380
+00:16:27,360 --> 00:16:34,519
+história ou his points ah pela equipe de
+
+381
+00:16:32,120 --> 00:16:36,639
+desenvolvimento se isso não é possível
+
+382
+00:16:34,519 --> 00:16:40,040
+então a história ela apresenta problemas
+
+383
+00:16:36,639 --> 00:16:42,480
+ela pode ser uma história Épica ou ainda
+
+384
+00:16:40,040 --> 00:16:44,720
+falta informações sobre ela ela precisa
+
+385
+00:16:42,480 --> 00:16:47,279
+ser melhor detalhada Possivelmente
+
+386
+00:16:44,720 --> 00:16:48,600
+melhor refinada talvez dividida em
+
+387
+00:16:47,279 --> 00:16:51,880
+histórias
+
+388
+00:16:48,600 --> 00:16:55,800
+menores então
+
+389
+00:16:51,880 --> 00:16:59,160
+Eh um ponto de história é uma medida eh
+
+390
+00:16:55,800 --> 00:17:00,920
+de estimativa mas ela essa medida ela
+
+391
+00:16:59,160 --> 00:17:03,720
+não é vamos dizer assim
+
+392
+00:17:00,920 --> 00:17:07,039
+H totalmente estabelecida ela não é
+
+393
+00:17:03,720 --> 00:17:10,600
+rígida é uma medida bastante flexível e
+
+394
+00:17:07,039 --> 00:17:12,439
+essa medida ela varia de instituição
+
+395
+00:17:10,600 --> 00:17:15,360
+para instituição de equipe para equipe
+
+396
+00:17:12,439 --> 00:17:17,319
+ou de projeto para projeto então um
+
+397
+00:17:15,360 --> 00:17:19,959
+ponto de história pode ser equivalente a
+
+398
+00:17:17,319 --> 00:17:23,559
+um dia ideal de trabalho de um
+
+399
+00:17:19,959 --> 00:17:25,360
+desenvolvedor ou ao custo de uma pequena
+
+400
+00:17:23,559 --> 00:17:28,960
+história que serve como base como
+
+401
+00:17:25,360 --> 00:17:33,360
+referência ou o que não é recomendado
+
+402
+00:17:28,960 --> 00:17:35,919
+uma hora de trabalho por exemplo
+
+403
+00:17:33,360 --> 00:17:37,880
+ah depois que as histórias elas foram
+
+404
+00:17:35,919 --> 00:17:40,160
+estimadas então elas devem ser
+
+405
+00:17:37,880 --> 00:17:42,280
+priorizadas pelas partes interessadas
+
+406
+00:17:40,160 --> 00:17:44,520
+então aqui pode se aplicar técnicas de
+
+407
+00:17:42,280 --> 00:17:47,840
+priorização como por exemplo a técnica
+
+408
+00:17:44,520 --> 00:17:50,760
+mosc que já foi ensinada em uma outra
+
+409
+00:17:47,840 --> 00:17:53,559
+aula e nós concluímos essa breve
+
+410
+00:17:50,760 --> 00:17:56,039
+introdução sobre histórias do
+
+411
+00:17:53,559 --> 00:17:58,360
+usuário eu espero que vocês tenham
+
+412
+00:17:56,039 --> 00:18:00,799
+achado essa aula útil eso que vocês
+
+413
+00:17:58,360 --> 00:18:02,559
+tenham gostado desse vídeo Se vocês
+
+414
+00:18:00,799 --> 00:18:04,559
+gostaram desse vídeo eu peço que vocês
+
+415
+00:18:02,559 --> 00:18:07,400
+curtam esse vídeo compartilh com quem
+
+416
+00:18:04,559 --> 00:18:08,960
+possa ter interesse nesse assunto e se
+
+417
+00:18:07,400 --> 00:18:11,600
+ainda não estão inscritos eu peço que se
+
+418
+00:18:08,960 --> 00:18:15,559
+inscrevam no canal obrigado pela atenção
+
+419
+00:18:11,600 --> 00:18:15,559
+nós nos vemos nas próximas aulas
+

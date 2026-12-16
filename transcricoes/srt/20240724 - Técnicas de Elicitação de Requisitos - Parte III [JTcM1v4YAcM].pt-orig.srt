@@ -1,0 +1,1484 @@
+1
+00:00:01,199 --> 00:00:05,520
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,159 --> 00:00:07,560
+de software com ênfase uml eu sou o
+
+3
+00:00:05,520 --> 00:00:09,360
+professor Janes Gets e eu já atuo na
+
+4
+00:00:07,560 --> 00:00:11,280
+área de modelagem de software há vários
+
+5
+00:00:09,360 --> 00:00:12,639
+anos eu tenho quatro líos publicados
+
+6
+00:00:11,280 --> 00:00:14,360
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,639 --> 00:00:15,719
+diversas palestras cursos técnicos sobre
+
+8
+00:00:14,360 --> 00:00:18,840
+modelagem de software utilizando a
+
+9
+00:00:15,719 --> 00:00:21,439
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:18,840 --> 00:00:24,840
+continuidade ao tema de elicitação de
+
+11
+00:00:21,439 --> 00:00:27,000
+requisitos Mais especificamente eu vou
+
+12
+00:00:24,840 --> 00:00:30,480
+tratar das técnicas de
+
+13
+00:00:27,000 --> 00:00:33,559
+elicitação de pesquisa análise tarefas
+
+14
+00:00:30,480 --> 00:00:37,079
+análise de domínio e introspecção então
+
+15
+00:00:33,559 --> 00:00:37,079
+vamos iniciar esse
+
+16
+00:00:40,320 --> 00:00:45,160
+conteúdo Então essa é a terceira aula
+
+17
+00:00:43,280 --> 00:00:47,760
+sobre técnicas de licitação de
+
+18
+00:00:45,160 --> 00:00:49,239
+requisitos como eu falei eu vou falar
+
+19
+00:00:47,760 --> 00:00:51,320
+sobre pesquisas análise de tarefas
+
+20
+00:00:49,239 --> 00:00:54,160
+análise de domínio e introspecção
+
+21
+00:00:51,320 --> 00:00:56,199
+lembrando que elicitação de requisitos é
+
+22
+00:00:54,160 --> 00:00:58,199
+a primeira etapa da engenharia de
+
+23
+00:00:56,199 --> 00:01:00,199
+requisitos como eu já falei em aulas
+
+24
+00:00:58,199 --> 00:01:02,519
+anteriores a engenharia de requisitos
+
+25
+00:01:00,199 --> 00:01:04,799
+busca determinar o que precisa ser feito
+
+26
+00:01:02,519 --> 00:01:07,080
+busca compreender o problema ele é
+
+27
+00:01:04,799 --> 00:01:10,320
+dividida em quatro etapas
+
+28
+00:01:07,080 --> 00:01:12,560
+elicitação análise especificação e
+
+29
+00:01:10,320 --> 00:01:16,200
+verificação de requisitos na elicitação
+
+30
+00:01:12,560 --> 00:01:18,600
+de requisitos se busca Levantar se busca
+
+31
+00:01:16,200 --> 00:01:21,880
+descobrir os requisitos necessários ao
+
+32
+00:01:18,600 --> 00:01:23,799
+software Então nós vamos analisar essas
+
+33
+00:01:21,880 --> 00:01:26,200
+técnicas de
+
+34
+00:01:23,799 --> 00:01:30,200
+elicitação vamos iniciar a falar sobre
+
+35
+00:01:26,200 --> 00:01:33,880
+pesquisas ou surveys em inglês
+
+36
+00:01:30,200 --> 00:01:37,439
+Então essa é um tipo de técnica que pode
+
+37
+00:01:33,880 --> 00:01:41,399
+ser aplicado a uma grande população de
+
+38
+00:01:37,439 --> 00:01:43,680
+pessoas o objetivo é reunir uma grande
+
+39
+00:01:41,399 --> 00:01:48,119
+quantidade de requisitos de uma
+
+40
+00:01:43,680 --> 00:01:53,079
+população bastante Ampla de pessoas
+
+41
+00:01:48,119 --> 00:01:56,600
+eh provavelmente espalhadas por diversos
+
+42
+00:01:53,079 --> 00:02:00,039
+locais ã diversas regiões diversos
+
+43
+00:01:56,600 --> 00:02:03,280
+países ou seja elas vão estar geogrfica
+
+44
+00:02:00,039 --> 00:02:07,800
+ente distribuídas distantes entre
+
+45
+00:02:03,280 --> 00:02:10,679
+si esse tipo de eh técnica ela é mais
+
+46
+00:02:07,800 --> 00:02:13,720
+utilizada quando se pretende desenvolver
+
+47
+00:02:10,679 --> 00:02:17,800
+um software para
+
+48
+00:02:13,720 --> 00:02:21,400
+uma ampla quantidade de usuários que
+
+49
+00:02:17,800 --> 00:02:27,280
+estão espalhados por uma grande região
+
+50
+00:02:21,400 --> 00:02:30,920
+por um país ou por ou pelo mundo inteiro
+
+51
+00:02:27,280 --> 00:02:34,519
+ah então essa esse tipo de técnica
+
+52
+00:02:30,920 --> 00:02:39,319
+costuma reunir informações de um número
+
+53
+00:02:34,519 --> 00:02:42,959
+de usuários bastante grande e ela é
+
+54
+00:02:39,319 --> 00:02:46,640
+geralmente econômica e rápida em termos
+
+55
+00:02:42,959 --> 00:02:46,640
+de análise dos dados
+
+56
+00:02:47,840 --> 00:02:53,040
+obtidos então como eu falei ela é mais
+
+57
+00:02:50,519 --> 00:02:54,840
+adequada quando o software ser
+
+58
+00:02:53,040 --> 00:02:57,680
+desenvolvido é um software de propósito
+
+59
+00:02:54,840 --> 00:03:00,040
+geral ou seja ele é voltado a um grande
+
+60
+00:02:57,680 --> 00:03:03,680
+público ã
+
+61
+00:03:00,040 --> 00:03:07,040
+que está espalhado por uma grande região
+
+62
+00:03:03,680 --> 00:03:07,040
+por um país ou pelo mundo
+
+63
+00:03:07,200 --> 00:03:14,680
+inteiro ela é uma técnica relativamente
+
+64
+00:03:10,400 --> 00:03:17,159
+barata de desenvolver e de aplicar ela
+
+65
+00:03:14,680 --> 00:03:18,200
+costuma reunir informações de um grande
+
+66
+00:03:17,159 --> 00:03:21,720
+número de
+
+67
+00:03:18,200 --> 00:03:25,319
+usuários relativamente ao mesmo tempo e
+
+68
+00:03:21,720 --> 00:03:27,879
+se ela for Projetada da maneira correta
+
+69
+00:03:25,319 --> 00:03:31,239
+A análise dos dados costuma ser
+
+70
+00:03:27,879 --> 00:03:35,599
+razoavelmente rápida e fá
+
+71
+00:03:31,239 --> 00:03:38,120
+porém todavia contudo ela não costuma
+
+72
+00:03:35,599 --> 00:03:39,959
+fornecer uma visão completa uma visão
+
+73
+00:03:38,120 --> 00:03:43,760
+holística do
+
+74
+00:03:39,959 --> 00:03:46,120
+software e ela não é capaz em geral de
+
+75
+00:03:43,760 --> 00:03:48,680
+reunir dados ricos ou seja dados
+
+76
+00:03:46,120 --> 00:03:51,159
+qualitativos em geral ela reúne apenas
+
+77
+00:03:48,680 --> 00:03:51,159
+dados
+
+78
+00:03:51,239 --> 00:03:56,560
+quantitativos Bom agora vou falar sobre
+
+79
+00:03:54,400 --> 00:03:59,840
+a técnica de análise de
+
+80
+00:03:56,560 --> 00:04:02,280
+tarefas nessa técnica se constrói uma
+
+81
+00:03:59,840 --> 00:04:05,079
+hierarquia de tarefas do software
+
+82
+00:04:02,280 --> 00:04:08,079
+utilizando uma abordagem topd ou seja de
+
+83
+00:04:05,079 --> 00:04:11,840
+cima para baixo se identificam tarefas
+
+84
+00:04:08,079 --> 00:04:14,720
+mais Gerais e vão se eh
+
+85
+00:04:11,840 --> 00:04:18,079
+identificando smando subtarefas
+
+86
+00:04:14,720 --> 00:04:20,519
+relacionadas a elas então o conjunto de
+
+87
+00:04:18,079 --> 00:04:24,080
+tarefas e subtarefas que são realizados
+
+88
+00:04:20,519 --> 00:04:27,639
+pelos usuários e pelo software elas são
+
+89
+00:04:24,080 --> 00:04:30,000
+colocadas em vários níveis diferentes e
+
+90
+00:04:27,639 --> 00:04:32,639
+é necessário determinar qual o
+
+91
+00:04:30,000 --> 00:04:32,639
+conhecimento
+
+92
+00:04:32,880 --> 00:04:39,919
+e que é preciso para
+
+93
+00:04:37,080 --> 00:04:42,680
+realizá-las essa técnica é bem mais
+
+94
+00:04:39,919 --> 00:04:46,080
+detalhada que outras técnicas de
+
+95
+00:04:42,680 --> 00:04:48,960
+licitação porém ela costuma ser um pouco
+
+96
+00:04:46,080 --> 00:04:52,280
+mais complexa e exigir bastante esforço
+
+97
+00:04:48,960 --> 00:04:52,280
+da parte do engenheiro de
+
+98
+00:04:52,680 --> 00:05:00,880
+requisitos ah essa técnica ela é efetiva
+
+99
+00:04:56,919 --> 00:05:04,320
+principalmente para elicitar requisit de
+
+100
+00:05:00,880 --> 00:05:07,320
+usuário sobretudo os requisitos
+
+101
+00:05:04,320 --> 00:05:09,680
+relacionados a questões de interface
+
+102
+00:05:07,320 --> 00:05:12,680
+humano
+
+103
+00:05:09,680 --> 00:05:15,880
+computador Então a maneira como os
+
+104
+00:05:12,680 --> 00:05:18,520
+usuários realizam seus trabalhos ela é
+
+105
+00:05:15,880 --> 00:05:22,120
+analisada considerando as atividades que
+
+106
+00:05:18,520 --> 00:05:25,560
+eles realizam e como Essas atividades
+
+107
+00:05:22,120 --> 00:05:28,360
+elas são estruturadas além de qual o
+
+108
+00:05:25,560 --> 00:05:30,280
+conhecimento necessário para que Essas
+
+109
+00:05:28,360 --> 00:05:33,000
+atividades sejam desempenhadas
+
+110
+00:05:30,280 --> 00:05:36,080
+na verdade existe uma subt écnica ou uma
+
+111
+00:05:33,000 --> 00:05:38,400
+técnica associada à análise de tarefas
+
+112
+00:05:36,080 --> 00:05:43,520
+que é a análise de conhecimento que
+
+113
+00:05:38,400 --> 00:05:45,759
+ajuda a identificar produzir esse
+
+114
+00:05:43,520 --> 00:05:48,400
+conhecimento Aqui nós temos um exemplo
+
+115
+00:05:45,759 --> 00:05:51,440
+simples de análise tarefas relacionada à
+
+116
+00:05:48,400 --> 00:05:55,120
+funcionalidade de envio de encomenda
+
+117
+00:05:51,440 --> 00:05:59,160
+para o sistema de encomendas mundiais
+
+118
+00:05:55,120 --> 00:06:00,360
+que nós temos utilizado como estudo de
+
+119
+00:05:59,160 --> 00:06:04,120
+caso
+
+120
+00:06:00,360 --> 00:06:06,039
+durante essas aulas então aqui nós
+
+121
+00:06:04,120 --> 00:06:09,160
+estamos enfocando a funcionalidade
+
+122
+00:06:06,039 --> 00:06:11,000
+enviar encomenda o nível dela é zero o
+
+123
+00:06:09,160 --> 00:06:13,560
+título da funcionalidade começa nível
+
+124
+00:06:11,000 --> 00:06:18,520
+zero e aí nós vamos esmiuçando
+
+125
+00:06:13,560 --> 00:06:20,840
+detalhando a subtarefas relacionadas a a
+
+126
+00:06:18,520 --> 00:06:23,240
+essa funcionalidade então nós temos a
+
+127
+00:06:20,840 --> 00:06:25,599
+tarefa verificar dados do envio que é
+
+128
+00:06:23,240 --> 00:06:27,520
+subdividida nas tarefas solicitar os
+
+129
+00:06:25,599 --> 00:06:29,960
+dados do cliente e solicitar os dados do
+
+130
+00:06:27,520 --> 00:06:32,000
+destinatário depois nós temos a tarefa
+
+131
+00:06:29,960 --> 00:06:34,240
+verificar dados da encomenda que se
+
+132
+00:06:32,000 --> 00:06:36,599
+divide em solicitar informações sobre o
+
+133
+00:06:34,240 --> 00:06:40,160
+conteúdo da encomenda que por sua vez se
+
+134
+00:06:36,599 --> 00:06:42,319
+divide em se for um conteúdo proibido ou
+
+135
+00:06:40,160 --> 00:06:45,720
+não aceito recusar
+
+136
+00:06:42,319 --> 00:06:47,919
+encomenda caso contrário se verificam as
+
+137
+00:06:45,720 --> 00:06:49,639
+medidas da encomenda se verifica o peso
+
+138
+00:06:47,919 --> 00:06:52,000
+da encomenda e se calcula o valor de
+
+139
+00:06:49,639 --> 00:06:54,319
+envio da encomenda depois nós temos a
+
+140
+00:06:52,000 --> 00:06:57,199
+tarefa colocar encomenda na esteira de
+
+141
+00:06:54,319 --> 00:07:02,720
+análise e empacotamento E aí nós temos a
+
+142
+00:06:57,199 --> 00:07:06,560
+subtarefa onde o o sistema ele escaneia
+
+143
+00:07:02,720 --> 00:07:10,319
+a encomenda procurando por itens Ilegais
+
+144
+00:07:06,560 --> 00:07:14,039
+ah itens proibidos itens procurados ou
+
+145
+00:07:10,319 --> 00:07:17,080
+itens que não são aceitos eh nos países
+
+146
+00:07:14,039 --> 00:07:19,240
+de origem e ou nos países de destino da
+
+147
+00:07:17,080 --> 00:07:24,280
+encomenda
+
+148
+00:07:19,240 --> 00:07:27,960
+Ah se forem detectados itens Ilegais ou
+
+149
+00:07:24,280 --> 00:07:31,120
+procurados então o sistema ele convoca a
+
+150
+00:07:27,960 --> 00:07:33,960
+polícia e caso sejam encontrados itens
+
+151
+00:07:31,120 --> 00:07:36,080
+proibidos ou que de acordo com a
+
+152
+00:07:33,960 --> 00:07:39,360
+política da empresa não são aceitos para
+
+153
+00:07:36,080 --> 00:07:42,520
+envio então a encomenda é
+
+154
+00:07:39,360 --> 00:07:44,520
+recusada Caso contrário é executada a
+
+155
+00:07:42,520 --> 00:07:47,560
+tarefa em que o sistema embala e
+
+156
+00:07:44,520 --> 00:07:50,240
+etiqueta encomenda depois o sistema
+
+157
+00:07:47,560 --> 00:07:52,360
+despacha a encomenda E aí nós temos a
+
+158
+00:07:50,240 --> 00:07:54,240
+tarefa onde o cliente paga pela
+
+159
+00:07:52,360 --> 00:07:56,479
+encomenda poderia ainda ter uma
+
+160
+00:07:54,240 --> 00:07:57,879
+subtarefa onde o atendente registra o
+
+161
+00:07:56,479 --> 00:08:00,840
+pagamento
+
+162
+00:07:57,879 --> 00:08:03,280
+mas não achei Necessário colocar aqui
+
+163
+00:08:00,840 --> 00:08:05,720
+mas poderia ter
+
+164
+00:08:03,280 --> 00:08:08,960
+[Música]
+
+165
+00:08:05,720 --> 00:08:11,680
+ã Fala um pouquinho sobre uma outra
+
+166
+00:08:08,960 --> 00:08:14,199
+técnica associada à técnica de análise
+
+167
+00:08:11,680 --> 00:08:15,440
+de tarefas que é a técnica de análise
+
+168
+00:08:14,199 --> 00:08:19,479
+baseada em
+
+169
+00:08:15,440 --> 00:08:21,360
+conhecimento ela como o nome já diz ela
+
+170
+00:08:19,479 --> 00:08:23,520
+busca determinar o conhecimento
+
+171
+00:08:21,360 --> 00:08:26,759
+necessário para realizar uma determinada
+
+172
+00:08:23,520 --> 00:08:29,639
+tarefa ela é complementar à análise de
+
+173
+00:08:26,759 --> 00:08:31,479
+tarefas é utilizada em conjunto com ela
+
+174
+00:08:29,639 --> 00:08:34,120
+À vezes para determinar determinados
+
+175
+00:08:31,479 --> 00:08:38,120
+conhecimentos e ela costuma produzir
+
+176
+00:08:34,120 --> 00:08:41,360
+modelos de objetos relações e eventos
+
+177
+00:08:38,120 --> 00:08:43,640
+relacionados ao domínio da tarefa aqui
+
+178
+00:08:41,360 --> 00:08:46,240
+nós temos um exemplo simples de análise
+
+179
+00:08:43,640 --> 00:08:50,839
+baseada em conhecimento por meio do qual
+
+180
+00:08:46,240 --> 00:08:54,200
+eu determinei o conjunto de itens que
+
+181
+00:08:50,839 --> 00:08:58,440
+não são aceitáveis para
+
+182
+00:08:54,200 --> 00:09:00,800
+a envio então eu representei isso por
+
+183
+00:08:58,440 --> 00:09:03,959
+meio de uma hierarquia de de classes eu
+
+184
+00:09:00,800 --> 00:09:05,279
+criei uma classe que eu chamei de item
+
+185
+00:09:03,959 --> 00:09:09,120
+inaceitável
+
+186
+00:09:05,279 --> 00:09:12,560
+e especializei ela em item roubado item
+
+187
+00:09:09,120 --> 00:09:15,600
+proibido e item ilegal item proibido foi
+
+188
+00:09:12,560 --> 00:09:19,120
+especializado em líquido perecível
+
+189
+00:09:15,600 --> 00:09:22,399
+frágil semente e elemento vivo Então são
+
+190
+00:09:19,120 --> 00:09:25,279
+itens que a empresa se recusa a
+
+191
+00:09:22,399 --> 00:09:28,519
+enviar
+
+192
+00:09:25,279 --> 00:09:30,560
+ã porque líquido pode ramar perecível
+
+193
+00:09:28,519 --> 00:09:32,920
+pode estragar frágil pode quebrar
+
+194
+00:09:30,560 --> 00:09:35,720
+semente é muito perigoso enviar porque
+
+195
+00:09:32,920 --> 00:09:39,480
+pode causar problemas ambientais e um
+
+196
+00:09:35,720 --> 00:09:39,480
+elemento vivo por questões éticas
+
+197
+00:09:40,160 --> 00:09:46,440
+ã já o item ilegal ele foi especializado
+
+198
+00:09:43,839 --> 00:09:49,120
+em drogas e armas poderia ter outros
+
+199
+00:09:46,440 --> 00:09:50,680
+itens aqui então isso aqui é um exemplo
+
+200
+00:09:49,120 --> 00:09:53,000
+simples de análise baseada em
+
+201
+00:09:50,680 --> 00:09:56,360
+conhecimento para determinar
+
+202
+00:09:53,000 --> 00:09:59,560
+ã no caso o conhecimento relacionado aos
+
+203
+00:09:56,360 --> 00:10:03,519
+itens inaceitáveis hã
+
+204
+00:09:59,560 --> 00:10:06,800
+que a empresa se recusa ou é proibida de
+
+205
+00:10:03,519 --> 00:10:10,399
+enviar bom algumas considerações sobre a
+
+206
+00:10:06,800 --> 00:10:13,839
+análise tarefas ela costuma fornecer
+
+207
+00:10:10,399 --> 00:10:17,680
+entradas valiosas para o processo de
+
+208
+00:10:13,839 --> 00:10:21,640
+licitação porém essas entradas elas
+
+209
+00:10:17,680 --> 00:10:24,519
+servem basicamente para compreender para
+
+210
+00:10:21,640 --> 00:10:26,640
+esclarecer para organizar um
+
+211
+00:10:24,519 --> 00:10:28,320
+conhecimento que já existe sobre o
+
+212
+00:10:26,640 --> 00:10:32,200
+domínio do
+
+213
+00:10:28,320 --> 00:10:36,160
+problema Ah então A análise de tarefas
+
+214
+00:10:32,200 --> 00:10:39,680
+essencialmente era analisa o processo
+
+215
+00:10:36,160 --> 00:10:44,040
+como ele está como ele existe como ele
+
+216
+00:10:39,680 --> 00:10:46,800
+se comporta atualmente e não Como irá se
+
+217
+00:10:44,040 --> 00:10:50,519
+comportar quando software eh tiver
+
+218
+00:10:46,800 --> 00:10:53,279
+desenvolvido então Eh A análise de
+
+219
+00:10:50,519 --> 00:10:55,680
+tarefas ela é mais útil mais adequada
+
+220
+00:10:53,279 --> 00:10:58,000
+para compreender o funcionamento de um
+
+221
+00:10:55,680 --> 00:11:00,480
+processo da forma como ele funciona
+
+222
+00:10:58,000 --> 00:11:02,800
+atualmente e e não tanto para gerar
+
+223
+00:11:00,480 --> 00:11:02,800
+novos
+
+224
+00:11:03,560 --> 00:11:11,320
+requisitos porém a compreensão de como
+
+225
+00:11:07,600 --> 00:11:12,920
+um processo funciona permite pensar
+
+226
+00:11:11,320 --> 00:11:16,000
+elocubrar
+
+227
+00:11:12,920 --> 00:11:18,200
+imaginar como modificá-lo e como
+
+228
+00:11:16,000 --> 00:11:20,600
+melhorá-lo que é o que muitas vezes se
+
+229
+00:11:18,200 --> 00:11:23,040
+espera do engenheiro de requisitos Isso
+
+230
+00:11:20,600 --> 00:11:25,399
+inclui a adição de novas
+
+231
+00:11:23,040 --> 00:11:30,519
+funcionalidades então após análise de
+
+232
+00:11:25,399 --> 00:11:32,720
+tarefas nós vamos saber como o Esso ou
+
+233
+00:11:30,519 --> 00:11:35,560
+até mesmo o software antigo se comporta
+
+234
+00:11:32,720 --> 00:11:38,440
+se comporta e a partir daí alguns
+
+235
+00:11:35,560 --> 00:11:41,680
+comportamentos poderão permanecer
+
+236
+00:11:38,440 --> 00:11:44,600
+iguais poderão permanecer
+
+237
+00:11:41,680 --> 00:11:47,480
+inalterados porém outros poderão sofrer
+
+238
+00:11:44,600 --> 00:11:51,000
+grandes mudanças alguns poderão até
+
+239
+00:11:47,480 --> 00:11:53,040
+mesmo ser abandonados excluídos e
+
+240
+00:11:51,000 --> 00:11:56,040
+provavelmente muitos novos
+
+241
+00:11:53,040 --> 00:11:56,040
+comportamentos
+
+242
+00:11:57,040 --> 00:12:02,200
+surgirão vamos falar um pouquinho sobre
+
+243
+00:11:59,760 --> 00:12:05,519
+a técnica de análise
+
+244
+00:12:02,200 --> 00:12:09,040
+domínio então o objetivo dela é reunir
+
+245
+00:12:05,519 --> 00:12:11,519
+requisitos iniciais e capturar uma visão
+
+246
+00:12:09,040 --> 00:12:14,560
+Geral do conhecimento de domínio do
+
+247
+00:12:11,519 --> 00:12:17,880
+problema investigando aplicações
+
+248
+00:12:14,560 --> 00:12:20,959
+existentes e documentos que sejam
+
+249
+00:12:17,880 --> 00:12:23,199
+relacionados a elas essas aplicações
+
+250
+00:12:20,959 --> 00:12:25,560
+existentes muitas vezes podem ser
+
+251
+00:12:23,199 --> 00:12:27,800
+software legados ou seja um software
+
+252
+00:12:25,560 --> 00:12:30,000
+antigo cujos desenvolvedores não se
+
+253
+00:12:27,800 --> 00:12:31,839
+encontram mais na empresa ou a empresa
+
+254
+00:12:30,000 --> 00:12:33,639
+que desenvolveu já não existe mais ou
+
+255
+00:12:31,839 --> 00:12:36,279
+foi
+
+256
+00:12:33,639 --> 00:12:38,839
+fechada ela essa técnica costuma ser
+
+257
+00:12:36,279 --> 00:12:40,839
+utilizada por especialistas domínio Ou
+
+258
+00:12:38,839 --> 00:12:43,160
+seja pessoas que TM bastante
+
+259
+00:12:40,839 --> 00:12:44,639
+conhecimento sobre domínio do problema
+
+260
+00:12:43,160 --> 00:12:48,440
+sobre como funciona um determinado
+
+261
+00:12:44,639 --> 00:12:50,920
+processo setor então eles aplicam essa
+
+262
+00:12:48,440 --> 00:12:53,680
+técnica para estudar a área do problema
+
+263
+00:12:50,920 --> 00:12:55,199
+o mais completamente
+
+264
+00:12:53,680 --> 00:12:59,279
+possível
+
+265
+00:12:55,199 --> 00:13:01,399
+então no momento que eu possuo
+
+266
+00:12:59,279 --> 00:13:04,160
+an documentação eu possuo documentos de
+
+267
+00:13:01,399 --> 00:13:06,560
+projeto eu possuo manuais de instrução
+
+268
+00:13:04,160 --> 00:13:08,279
+modelos relatórios formulários essa
+
+269
+00:13:06,560 --> 00:13:10,160
+técnica pode ser bastante útil para
+
+270
+00:13:08,279 --> 00:13:12,600
+elicitar requisitos a partir desses
+
+271
+00:13:10,160 --> 00:13:12,600
+documentos
+
+272
+00:13:13,600 --> 00:13:20,000
+Ahã Então essa técnica costuma ser
+
+273
+00:13:16,839 --> 00:13:22,240
+utilizada sobretudo quando o projeto
+
+274
+00:13:20,000 --> 00:13:25,079
+está relacionado a sistemas
+
+275
+00:13:22,240 --> 00:13:28,320
+legados ou seja softwares antigos então
+
+276
+00:13:25,079 --> 00:13:31,680
+quando eu quero manter melhorar ou
+
+277
+00:13:28,320 --> 00:13:34,160
+evoluir ou mesmo substituir um software
+
+278
+00:13:31,680 --> 00:13:37,519
+que já existe há um certo tempo na
+
+279
+00:13:34,160 --> 00:13:39,800
+empresa e é um software relativamente
+
+280
+00:13:37,519 --> 00:13:39,800
+antigo
+
+281
+00:13:39,880 --> 00:13:45,120
+ã Então ela também pode ser útil quando
+
+282
+00:13:43,120 --> 00:13:47,720
+se deseja identificar componentes que
+
+283
+00:13:45,120 --> 00:13:50,279
+possam ser reutilizáveis que possam ser
+
+284
+00:13:47,720 --> 00:13:54,320
+reaproveitados em novas versões do
+
+285
+00:13:50,279 --> 00:13:57,440
+software ou em novos projetos
+
+286
+00:13:54,320 --> 00:13:59,560
+ã Então esse o resultado dessas técnicas
+
+287
+00:13:57,440 --> 00:14:02,360
+eles normalmente são utiliz ados por
+
+288
+00:13:59,560 --> 00:14:04,600
+outras técnicas de licitação para servir
+
+289
+00:14:02,360 --> 00:14:06,759
+de entrada de informação e novos
+
+290
+00:14:04,600 --> 00:14:08,680
+requisitos surgirão na verdade a maioria
+
+291
+00:14:06,759 --> 00:14:10,920
+das técnicas de licitação de requisitos
+
+292
+00:14:08,680 --> 00:14:13,680
+não devem ser utilizadas de maneira
+
+293
+00:14:10,920 --> 00:14:16,120
+individual em geral elas devem ser eh
+
+294
+00:14:13,680 --> 00:14:17,880
+complementares devem se aplicar mais de
+
+295
+00:14:16,120 --> 00:14:20,959
+uma técnica de licitação
+
+296
+00:14:17,880 --> 00:14:24,199
+eh porém essa técnica ela pode ser um
+
+297
+00:14:20,959 --> 00:14:26,759
+tanto complexa porque ela precisa
+
+298
+00:14:24,199 --> 00:14:31,279
+examinar muitos tipos diferentes de
+
+299
+00:14:26,759 --> 00:14:36,240
+domínios e é necessário que o engenheiro
+
+300
+00:14:31,279 --> 00:14:38,519
+de de requisitos o a o o profissional
+
+301
+00:14:36,240 --> 00:14:41,360
+que utilizar a técnica de análise
+
+302
+00:14:38,519 --> 00:14:44,079
+domínio tenha bastante perícia
+
+303
+00:14:41,360 --> 00:14:46,880
+habilidade experiência em vários Campos
+
+304
+00:14:44,079 --> 00:14:46,880
+da engenharia de
+
+305
+00:14:47,079 --> 00:14:52,079
+software bom vamos falar agora sobre a
+
+306
+00:14:49,759 --> 00:14:55,320
+técnica de introspecção
+
+307
+00:14:52,079 --> 00:14:58,199
+ah essencialmente introspecção essa
+
+308
+00:14:55,320 --> 00:15:01,320
+técnica de introspecção ela é utilizada
+
+309
+00:14:58,199 --> 00:15:03,399
+por H um engenheiro de requisitos que já
+
+310
+00:15:01,320 --> 00:15:05,720
+tenha bastante conhecimento sobre o
+
+311
+00:15:03,399 --> 00:15:07,519
+domínio do problema então ele pode
+
+312
+00:15:05,720 --> 00:15:10,800
+produzir muitos dos requisitos
+
+313
+00:15:07,519 --> 00:15:12,839
+necessários ao software baseado H em sua
+
+314
+00:15:10,800 --> 00:15:16,600
+própria experiência em seu próprio
+
+315
+00:15:12,839 --> 00:15:18,600
+conhecimento e como em outros casos ela
+
+316
+00:15:16,600 --> 00:15:19,720
+serve de base para outras técnicas de
+
+317
+00:15:18,600 --> 00:15:21,759
+elação de
+
+318
+00:15:19,720 --> 00:15:24,120
+requisitos então como eu falei os
+
+319
+00:15:21,759 --> 00:15:27,800
+engenheiros requisitos Ele eles aplicam
+
+320
+00:15:24,120 --> 00:15:29,440
+sua experiência e perícia de maneira a
+
+321
+00:15:27,800 --> 00:15:32,000
+adquirir requisitos da as partes
+
+322
+00:15:29,440 --> 00:15:35,279
+interessadas em termos das expectativas
+
+323
+00:15:32,000 --> 00:15:35,279
+que eles têm sobre o novo
+
+324
+00:15:36,199 --> 00:15:40,959
+software porém como eu falei é preciso
+
+325
+00:15:38,920 --> 00:15:43,079
+que o engenheiro de requisitos ele tenha
+
+326
+00:15:40,959 --> 00:15:46,319
+bastante experiência na área essa
+
+327
+00:15:43,079 --> 00:15:49,199
+técnica ela é efetiva se o engenheiro de
+
+328
+00:15:46,319 --> 00:15:51,319
+requisitos ele possuir bastante
+
+329
+00:15:49,199 --> 00:15:54,959
+conhecimento do domínio e objetivo do
+
+330
+00:15:51,319 --> 00:15:58,240
+software e ele seja um especialista nos
+
+331
+00:15:54,959 --> 00:16:01,199
+processos de negócio que os usuários
+
+332
+00:15:58,240 --> 00:16:03,399
+estão normalmente
+
+333
+00:16:01,199 --> 00:16:05,480
+envolvidos então é preciso que o
+
+334
+00:16:03,399 --> 00:16:07,360
+engenheiro de requisitos ele tenha amplo
+
+335
+00:16:05,480 --> 00:16:09,560
+conhecimento sobre domínio do problema e
+
+336
+00:16:07,360 --> 00:16:12,120
+ele seja capaz de determinar muitos dos
+
+337
+00:16:09,560 --> 00:16:13,839
+requisitos do sistema então de acordo
+
+338
+00:16:12,120 --> 00:16:15,759
+com a sua própria experiência de acordo
+
+339
+00:16:13,839 --> 00:16:18,360
+com o seu próprio conhecimento ele
+
+340
+00:16:15,759 --> 00:16:20,399
+consegue produzir requisitos do software
+
+341
+00:16:18,360 --> 00:16:22,040
+como eu falei essa técnica tem que
+
+342
+00:16:20,399 --> 00:16:23,839
+depois ser complementada por outras
+
+343
+00:16:22,040 --> 00:16:26,160
+técnicas de elicitação de requisitos mas
+
+344
+00:16:23,839 --> 00:16:29,440
+no momento que eu tenho um profissional
+
+345
+00:16:26,160 --> 00:16:32,199
+que além de ser um engenheiro requisito
+
+346
+00:16:29,440 --> 00:16:34,319
+Já possui um forte domínio do problema
+
+347
+00:16:32,199 --> 00:16:37,519
+tem experiência e conhecimento sobre o
+
+348
+00:16:34,319 --> 00:16:39,839
+assunto ele próprio já pode produzir uma
+
+349
+00:16:37,519 --> 00:16:42,920
+grande quantidade de requisitos
+
+350
+00:16:39,839 --> 00:16:45,160
+importantes para o
+
+351
+00:16:42,920 --> 00:16:46,240
+software Mas como eu falei esses
+
+352
+00:16:45,160 --> 00:16:48,319
+requisitos eles precisam ser
+
+353
+00:16:46,240 --> 00:16:51,199
+complementados por outros requisitos que
+
+354
+00:16:48,319 --> 00:16:53,839
+deverão ser obtidos através de outras
+
+355
+00:16:51,199 --> 00:16:53,839
+técnicas de
+
+356
+00:16:54,000 --> 00:16:59,440
+licitação e nós concluímos mais a mais
+
+357
+00:16:57,720 --> 00:17:01,519
+essa etapa
+
+358
+00:16:59,440 --> 00:17:03,959
+mais essa aula sobre técnicas de
+
+359
+00:17:01,519 --> 00:17:06,000
+licitação então nós vimos as técnicas de
+
+360
+00:17:03,959 --> 00:17:08,199
+pesquisa análise de tarefas análise de
+
+361
+00:17:06,000 --> 00:17:11,559
+domínio e introspecção
+
+362
+00:17:08,199 --> 00:17:15,039
+eh em outras aulas nós iríamos estudar
+
+363
+00:17:11,559 --> 00:17:18,199
+outras técnicas eu espero que essa aula
+
+364
+00:17:15,039 --> 00:17:20,079
+tenha sido útil para vocês então se
+
+365
+00:17:18,199 --> 00:17:22,919
+vocês gostaram dessa aula eu peço que
+
+366
+00:17:20,079 --> 00:17:25,679
+vocês curtam essa aula
+
+367
+00:17:22,919 --> 00:17:28,240
+eh compartilhe esse vídeo com quem possa
+
+368
+00:17:25,679 --> 00:17:29,360
+se interessar e eu agradeço a atenção de
+
+369
+00:17:28,240 --> 00:17:32,200
+todos
+
+370
+00:17:29,360 --> 00:17:35,480
+nós nos vemos em outros vídeos obrigado
+
+371
+00:17:32,200 --> 00:17:35,480
+pela atenção
+

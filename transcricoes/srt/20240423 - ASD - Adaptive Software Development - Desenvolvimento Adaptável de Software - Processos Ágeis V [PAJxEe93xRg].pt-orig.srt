@@ -1,0 +1,1076 @@
+1
+00:00:05,560 --> 00:00:09,679
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,480 --> 00:00:11,480
+de software com ênfase em uml Eu sou
+
+3
+00:00:09,679 --> 00:00:12,960
+professor ganes Guedes e eu já atuo na
+
+4
+00:00:11,480 --> 00:00:14,920
+área de modelagem de software há vários
+
+5
+00:00:12,960 --> 00:00:16,359
+anos eu tenho quatro livros publicados
+
+6
+00:00:14,920 --> 00:00:18,199
+sobre o assunto e eu já ministrei
+
+7
+00:00:16,359 --> 00:00:20,720
+diversas palestras e cursos técnicos
+
+8
+00:00:18,199 --> 00:00:22,920
+utilizando a linguagem em na aula de
+
+9
+00:00:20,720 --> 00:00:24,760
+hoje eu vou dar continuidade ao tema
+
+10
+00:00:22,920 --> 00:00:27,480
+sobre processos de desenvolvimento de
+
+11
+00:00:24,760 --> 00:00:30,400
+software dessa vez abordando a quinta
+
+12
+00:00:27,480 --> 00:00:31,880
+aula sobre processos ágeis onde eu vou
+
+13
+00:00:30,400 --> 00:00:36,280
+falar sobre o processo
+
+14
+00:00:31,880 --> 00:00:36,280
+asd Então vamos iniciar a nossa
+
+15
+00:00:37,320 --> 00:00:44,039
+aula então o processo asd é abreviatura
+
+16
+00:00:41,160 --> 00:00:47,079
+de adaptive software development ou
+
+17
+00:00:44,039 --> 00:00:52,680
+desenvolvimento de software adaptativo
+
+18
+00:00:47,079 --> 00:00:54,520
+então ah Aqui nós temos uma figura sobre
+
+19
+00:00:52,680 --> 00:00:59,160
+o processo
+
+20
+00:00:54,520 --> 00:01:03,280
+asd inspirado no livro do Raul vsav de
+
+21
+00:00:59,160 --> 00:01:06,479
+engenharia de software então nós temos
+
+22
+00:01:03,280 --> 00:01:09,520
+uma fase de iniciação do projeto uma
+
+23
+00:01:06,479 --> 00:01:13,880
+fase onde ocorre as interações que tem
+
+24
+00:01:09,520 --> 00:01:17,080
+quatro eh três fases internas que são a
+
+25
+00:01:13,880 --> 00:01:19,759
+de especulação colaboração e aprendizado
+
+26
+00:01:17,080 --> 00:01:21,360
+e nós temos uma fase onde é feito o
+
+27
+00:01:19,759 --> 00:01:24,759
+encerramento do
+
+28
+00:01:21,360 --> 00:01:26,680
+projeto Vamos então ver com detalhes
+
+29
+00:01:24,759 --> 00:01:31,000
+esse processo de
+
+30
+00:01:26,680 --> 00:01:33,960
+desenvolvimento então a o no processo SD
+
+31
+00:01:31,000 --> 00:01:36,840
+ele aplica ideias oriundas da área de
+
+32
+00:01:33,960 --> 00:01:38,479
+sistemas adaptativos complexos se baseia
+
+33
+00:01:36,840 --> 00:01:41,759
+na teoria do caos
+
+34
+00:01:38,479 --> 00:01:44,520
+Ah o processo de desenvolvimento é visto
+
+35
+00:01:41,759 --> 00:01:47,280
+como um sistema complexo contendo
+
+36
+00:01:44,520 --> 00:01:49,600
+agentes ambientes e saídas emergentes
+
+37
+00:01:47,280 --> 00:01:52,200
+agentes são compostos de desenvolvedores
+
+38
+00:01:49,600 --> 00:01:55,039
+clientes e outros outras partes
+
+39
+00:01:52,200 --> 00:01:57,119
+interessadas ambientes podem ser
+
+40
+00:01:55,039 --> 00:01:59,960
+organizacionais tecnológicos e de
+
+41
+00:01:57,119 --> 00:02:02,039
+processo e saídas emergentes são
+
+42
+00:01:59,960 --> 00:02:04,079
+basicamente os artefatos os produtos
+
+43
+00:02:02,039 --> 00:02:06,880
+desenvolvidos pelo
+
+44
+00:02:04,079 --> 00:02:10,599
+processo as características do
+
+45
+00:02:06,880 --> 00:02:14,519
+SD ele é baseado em ciclos iterativos de
+
+46
+00:02:10,599 --> 00:02:17,160
+4 a 8 semanas os prazos são prefixados
+
+47
+00:02:14,519 --> 00:02:19,440
+se utiliza a técnica time Boxing da
+
+48
+00:02:17,160 --> 00:02:23,440
+mesma forma que nas técnicas nos
+
+49
+00:02:19,440 --> 00:02:27,000
+processos dsdm e Crystal Clear onde se
+
+50
+00:02:23,440 --> 00:02:30,080
+estabelece um prazo baseado nos
+
+51
+00:02:27,000 --> 00:02:32,640
+requisitos eh evidenciados
+
+52
+00:02:30,080 --> 00:02:36,640
+almente é tolerante à mudança e
+
+53
+00:02:32,640 --> 00:02:39,480
+adaptação e ele procura desenvolver os
+
+54
+00:02:36,640 --> 00:02:42,319
+requisitos de maior
+
+55
+00:02:39,480 --> 00:02:45,239
+risco os principais papéis do
+
+56
+00:02:42,319 --> 00:02:48,760
+asd São patrocinador
+
+57
+00:02:45,239 --> 00:02:52,239
+executivo basicamente ele age como um
+
+58
+00:02:48,760 --> 00:02:54,720
+patrocinador de projeto gerenciando e
+
+59
+00:02:52,239 --> 00:02:56,920
+for e fornecendo recursos para o
+
+60
+00:02:54,720 --> 00:03:00,920
+desenvolvimento facilitador
+
+61
+00:02:56,920 --> 00:03:03,920
+é um profissional que lidera e planeja
+
+62
+00:03:00,920 --> 00:03:06,360
+as reuniões da equipe tenta auxiliar a
+
+63
+00:03:03,920 --> 00:03:10,200
+equipe nas dificuldades que ela possa
+
+64
+00:03:06,360 --> 00:03:13,760
+ter Escriba é um
+
+65
+00:03:10,200 --> 00:03:16,400
+funcionário que toma notas da das
+
+66
+00:03:13,760 --> 00:03:18,920
+reuniões Anota os requisitos
+
+67
+00:03:16,400 --> 00:03:19,799
+identificados as decisões de projeto que
+
+68
+00:03:18,920 --> 00:03:24,560
+foram
+
+69
+00:03:19,799 --> 00:03:27,120
+ã tomadas esse tipo de coisa cliente a
+
+70
+00:03:24,560 --> 00:03:30,760
+pessoa que pede pelo software que deve
+
+71
+00:03:27,120 --> 00:03:32,760
+estar sempre presente o que não é
+
+72
+00:03:30,760 --> 00:03:36,319
+simples mas é
+
+73
+00:03:32,760 --> 00:03:39,760
+uma característica geral dos processos
+
+74
+00:03:36,319 --> 00:03:42,000
+ágeis gerente de projeto que como o nome
+
+75
+00:03:39,760 --> 00:03:45,319
+já diz ele coordena o desenvolvimento e
+
+76
+00:03:42,000 --> 00:03:47,400
+os desenvolvedores tenta Man o software
+
+77
+00:03:45,319 --> 00:03:50,200
+dentro dos prazos e custos esperados
+
+78
+00:03:47,400 --> 00:03:52,840
+gerencia riscos esse tipo de cois e os
+
+79
+00:03:50,200 --> 00:03:55,560
+desenvolvedores que são os queam o
+
+80
+00:03:52,840 --> 00:03:58,319
+software
+
+81
+00:03:55,560 --> 00:04:02,000
+realmente bom falando um pouco sobre as
+
+82
+00:03:58,319 --> 00:04:04,519
+fases do SD na iniciação de projeto
+
+83
+00:04:02,000 --> 00:04:07,159
+basicamente é feito uma preparação para
+
+84
+00:04:04,519 --> 00:04:09,840
+iniciar os ciclos
+
+85
+00:04:07,159 --> 00:04:13,120
+interativos depois nós temos as três
+
+86
+00:04:09,840 --> 00:04:16,560
+fases iterativas que são de especulação
+
+87
+00:04:13,120 --> 00:04:19,199
+colaboração e aprendizado na especulação
+
+88
+00:04:16,560 --> 00:04:22,360
+é feito um planejamento adaptativo de
+
+89
+00:04:19,199 --> 00:04:24,440
+ciclo na colaboração é feita a
+
+90
+00:04:22,360 --> 00:04:27,479
+engenharia concorrente dos componentes
+
+91
+00:04:24,440 --> 00:04:30,400
+que vão fazer parte do software e na
+
+92
+00:04:27,479 --> 00:04:31,199
+fase de aprendizado é feito uma revisão
+
+93
+00:04:30,400 --> 00:04:34,520
+de
+
+94
+00:04:31,199 --> 00:04:36,800
+qualidade na fase final após todas as
+
+95
+00:04:34,520 --> 00:04:39,199
+interações é feito o encerramento e
+
+96
+00:04:36,800 --> 00:04:41,440
+tenta-se garantir a qualidade do
+
+97
+00:04:39,199 --> 00:04:43,360
+software e que ele esteja disponível
+
+98
+00:04:41,440 --> 00:04:47,080
+para os usuários
+
+99
+00:04:43,360 --> 00:04:49,639
+finais então durante a a iniciação de
+
+100
+00:04:47,080 --> 00:04:51,479
+projeto como foi falado é feita uma
+
+101
+00:04:49,639 --> 00:04:55,039
+preparação para iniciar os ciclos
+
+102
+00:04:51,479 --> 00:04:56,240
+interativos Deve existir uma oficina de
+
+103
+00:04:55,039 --> 00:04:59,680
+poucos
+
+104
+00:04:56,240 --> 00:05:02,880
+dias de acordo com o tamanho do projeto
+
+105
+00:04:59,680 --> 00:05:07,320
+onde vão se estabelecer as missões ou
+
+106
+00:05:02,880 --> 00:05:07,320
+objetivos do projeto São
+
+107
+00:05:07,520 --> 00:05:11,350
+ã
+
+108
+00:05:09,560 --> 00:05:12,639
+levantados são
+
+109
+00:05:11,350 --> 00:05:14,400
+[Música]
+
+110
+00:05:12,639 --> 00:05:18,000
+eh
+
+111
+00:05:14,400 --> 00:05:20,880
+elicitados os requisitos iniciais as
+
+112
+00:05:18,000 --> 00:05:21,720
+restrições e os riscos que o projeto
+
+113
+00:05:20,880 --> 00:05:24,680
+pode
+
+114
+00:05:21,720 --> 00:05:27,400
+sofrer são feitas as estimativas
+
+115
+00:05:24,680 --> 00:05:27,400
+iniciais de
+
+116
+00:05:27,639 --> 00:05:33,840
+esforço durante a fase de especulação ou
+
+117
+00:05:31,160 --> 00:05:36,479
+durante a fase especular é feito o
+
+118
+00:05:33,840 --> 00:05:40,919
+planejamento adaptativo de ciclo
+
+119
+00:05:36,479 --> 00:05:43,520
+eh se assume que no começo as partes
+
+120
+00:05:40,919 --> 00:05:46,000
+interessadas não sabem exatamente o que
+
+121
+00:05:43,520 --> 00:05:48,080
+elas precisam o que elas desejam então
+
+122
+00:05:46,000 --> 00:05:51,199
+por isso que essa fase é chamada de
+
+123
+00:05:48,080 --> 00:05:53,280
+especulação muitos dos requisitos são
+
+124
+00:05:51,199 --> 00:05:57,639
+realmente descobertos nessa
+
+125
+00:05:53,280 --> 00:05:59,840
+fase porém os objetivos e prazos devem
+
+126
+00:05:57,639 --> 00:06:02,840
+ser estabelecidos
+
+127
+00:05:59,840 --> 00:06:06,080
+e o plano de desenvolvimento vai ser
+
+128
+00:06:02,840 --> 00:06:07,639
+baseado em Componentes vão se
+
+129
+00:06:06,080 --> 00:06:09,080
+desenvolver diversos componentes
+
+130
+00:06:07,639 --> 00:06:11,720
+contando contendo algumas
+
+131
+00:06:09,080 --> 00:06:11,720
+funcionalidades
+
+132
+00:06:12,560 --> 00:06:17,319
+eh durante a fase de especulação ou
+
+133
+00:06:16,240 --> 00:06:20,680
+especular
+
+134
+00:06:17,319 --> 00:06:23,000
+eh são feitas várias atividades tais
+
+135
+00:06:20,680 --> 00:06:26,280
+como determinar o tempo de duração do
+
+136
+00:06:23,000 --> 00:06:27,479
+projeto o número de ciclos e a sua
+
+137
+00:06:26,280 --> 00:06:32,160
+duração ideal
+
+138
+00:06:27,479 --> 00:06:35,199
+eh se descreve se estabelece um objetivo
+
+139
+00:06:32,160 --> 00:06:37,360
+geral um objetivo Grande para cada ciclo
+
+140
+00:06:35,199 --> 00:06:41,240
+se definem Quais componentes de software
+
+141
+00:06:37,360 --> 00:06:46,400
+que serão desenvolvidos em cada ciclo se
+
+142
+00:06:41,240 --> 00:06:48,360
+definem as tecnologias necessárias e o
+
+143
+00:06:46,400 --> 00:06:52,759
+que vai ser necessário para
+
+144
+00:06:48,360 --> 00:06:56,360
+a auxiliar os ciclos a serem concluídos
+
+145
+00:06:52,759 --> 00:06:58,160
+com sucesso e se desenvolve a lista de
+
+146
+00:06:56,360 --> 00:07:01,160
+tarefas do
+
+147
+00:06:58,160 --> 00:07:02,160
+projeto na na fase de colaboração ou de
+
+148
+00:07:01,160 --> 00:07:05,680
+colaborar
+
+149
+00:07:02,160 --> 00:07:09,039
+ah é quando os componentes serão eh
+
+150
+00:07:05,680 --> 00:07:12,080
+produzidos concorrentemente
+
+151
+00:07:09,039 --> 00:07:15,199
+Então se recomenda que a equipe tente
+
+152
+00:07:12,080 --> 00:07:18,400
+equilibrar os seus esforços para
+
+153
+00:07:15,199 --> 00:07:20,759
+realizar as atividades que são mais
+
+154
+00:07:18,400 --> 00:07:23,560
+previsíveis e que são mais incertas
+
+155
+00:07:20,759 --> 00:07:26,560
+então tenta se fazer um equilíbrio entre
+
+156
+00:07:23,560 --> 00:07:29,840
+essas esses dois extremos de atividades
+
+157
+00:07:26,560 --> 00:07:31,639
+e a partir dessa colaboração ah
+
+158
+00:07:29,840 --> 00:07:33,639
+vários componentes vão ser desenvolvidos
+
+159
+00:07:31,639 --> 00:07:35,599
+de maneira
+
+160
+00:07:33,639 --> 00:07:38,720
+concorrente depois na fase de
+
+161
+00:07:35,599 --> 00:07:41,680
+aprendizado ou na fase de aprender é
+
+162
+00:07:38,720 --> 00:07:45,240
+feita a revisão de qualidade do produto
+
+163
+00:07:41,680 --> 00:07:47,360
+os ciclos de aprendizagem eles são eles
+
+164
+00:07:45,240 --> 00:07:50,960
+se basei em pequenas interações de
+
+165
+00:07:47,360 --> 00:07:52,960
+projeto codificação e teste então aqui é
+
+166
+00:07:50,960 --> 00:07:54,639
+bom destacar que diferente do que
+
+167
+00:07:52,960 --> 00:07:58,199
+algumas pessoas pensam a respeito dos
+
+168
+00:07:54,639 --> 00:08:00,080
+métodos ágeis é feito projeto é feito
+
+169
+00:07:58,199 --> 00:08:02,639
+engenharia de quisitos
+
+170
+00:08:00,080 --> 00:08:07,199
+não é simplesmente codificação não é
+
+171
+00:08:02,639 --> 00:08:10,080
+porque Ah se evita documentação inútil e
+
+172
+00:08:07,199 --> 00:08:14,000
+burocrática que não é feita documentação
+
+173
+00:08:10,080 --> 00:08:17,280
+tá pessoas confundem métodos ágeis com
+
+174
+00:08:14,000 --> 00:08:19,639
+método clássico de desenvolver e testar
+
+175
+00:08:17,280 --> 00:08:22,159
+não é isso como já foram vistos em
+
+176
+00:08:19,639 --> 00:08:24,680
+várias nas nas várias aulas sobre os
+
+177
+00:08:22,159 --> 00:08:26,759
+processos ágeis a produção de
+
+178
+00:08:24,680 --> 00:08:28,680
+documentação é feito engenharia de
+
+179
+00:08:26,759 --> 00:08:30,919
+requisitos é feito projeto é feito
+
+180
+00:08:28,680 --> 00:08:33,440
+modelagem
+
+181
+00:08:30,919 --> 00:08:36,039
+então Eh quando os desenvolvedores
+
+182
+00:08:33,440 --> 00:08:38,839
+cometem pequenos erros quando se basam
+
+183
+00:08:36,039 --> 00:08:40,760
+em hipóteses incorretas eles aprimoram
+
+184
+00:08:38,839 --> 00:08:43,399
+seu conhecimento sobre o problema até
+
+185
+00:08:40,760 --> 00:08:46,240
+dominá-lo com maior profundidade por
+
+186
+00:08:43,399 --> 00:08:49,920
+isso a fase é chamada de aprendizagem
+
+187
+00:08:46,240 --> 00:08:52,880
+Ah e essa fase exige muitas revisões de
+
+188
+00:08:49,920 --> 00:08:55,200
+qualidade muitos testes de aceitação com
+
+189
+00:08:52,880 --> 00:08:58,000
+a presença constante do cliente e de
+
+190
+00:08:55,200 --> 00:09:00,880
+especialistas do domínio
+
+191
+00:08:58,000 --> 00:09:03,200
+Ahã e existem três atividades de
+
+192
+00:09:00,880 --> 00:09:06,360
+aprendizagem recomendadas
+
+193
+00:09:03,200 --> 00:09:09,399
+ah grupos de revisão com foco de usuário
+
+194
+00:09:06,360 --> 00:09:11,760
+inspeções de software e post morens os
+
+195
+00:09:09,399 --> 00:09:15,680
+grupos de revisão com foco no usuário
+
+196
+00:09:11,760 --> 00:09:17,839
+são basicamente uma oficina em que o ou
+
+197
+00:09:15,680 --> 00:09:19,480
+workshop se preferirem em que os
+
+198
+00:09:17,839 --> 00:09:22,240
+desenvolvedores eles apresentam o
+
+199
+00:09:19,480 --> 00:09:26,040
+produto e os usuários tentam utilizá-lo
+
+200
+00:09:22,240 --> 00:09:29,079
+e eles dão pareceres sobre esse uso
+
+201
+00:09:26,040 --> 00:09:31,519
+dizendo se o software o produto até o
+
+202
+00:09:29,079 --> 00:09:34,120
+momento foi considerado adequado ou não
+
+203
+00:09:31,519 --> 00:09:36,240
+depois são feitas inspeções de software
+
+204
+00:09:34,120 --> 00:09:39,440
+inspeções são técnicas que permitem
+
+205
+00:09:36,240 --> 00:09:42,360
+inspecionar o código e outros artefatos
+
+206
+00:09:39,440 --> 00:09:45,519
+através de anomalias erros
+
+207
+00:09:42,360 --> 00:09:49,320
+ah falta de padronização ma cheiros de
+
+208
+00:09:45,519 --> 00:09:52,320
+código esse tipo de coisa e testes que
+
+209
+00:09:49,320 --> 00:09:55,279
+são o teste do software funcionando que
+
+210
+00:09:52,320 --> 00:09:56,040
+tenta detectar anomalias falhas defeitos
+
+211
+00:09:55,279 --> 00:10:00,120
+do
+
+212
+00:09:56,040 --> 00:10:04,560
+software e atividade postmortem em que a
+
+213
+00:10:00,120 --> 00:10:12,120
+equipe determina se o o que fez no ciclo
+
+214
+00:10:04,560 --> 00:10:12,120
+e se é necessário H mudar o seu modo de
+
+215
+00:10:12,600 --> 00:10:17,800
+trabalho finalmente na fase de
+
+216
+00:10:14,680 --> 00:10:20,680
+encerramento é feito os testes finais
+
+217
+00:10:17,800 --> 00:10:25,519
+para determinar a qualidade do software
+
+218
+00:10:20,680 --> 00:10:29,839
+e o software é implantado no
+
+219
+00:10:25,519 --> 00:10:32,720
+usuário vantagens Ahã
+
+220
+00:10:29,839 --> 00:10:35,760
+a SD costuma produzir uma qualidade
+
+221
+00:10:32,720 --> 00:10:37,079
+geral maior do produto final ela possui
+
+222
+00:10:35,760 --> 00:10:38,800
+maior transparência entre
+
+223
+00:10:37,079 --> 00:10:41,959
+desenvolvedores e consumidores os
+
+224
+00:10:38,800 --> 00:10:44,920
+usuários finais ela é útil em projetos
+
+225
+00:10:41,959 --> 00:10:48,839
+que precisam de monitoria constante e
+
+226
+00:10:44,920 --> 00:10:53,279
+avaliação constante dos clientes ela é
+
+227
+00:10:48,839 --> 00:10:55,880
+flexível a adaptações do planejamento em
+
+228
+00:10:53,279 --> 00:10:59,480
+qualquer estágio do
+
+229
+00:10:55,880 --> 00:11:01,480
+projeto ela é focada no usuário que era
+
+230
+00:10:59,480 --> 00:11:03,600
+um software mais intuitivo mais fácil de
+
+231
+00:11:01,480 --> 00:11:07,959
+usar
+
+232
+00:11:03,600 --> 00:11:11,440
+eh Ela tem maior probabilidade de ser
+
+233
+00:11:07,959 --> 00:11:14,040
+entregue no prazo devido aos ciclos
+
+234
+00:11:11,440 --> 00:11:16,839
+iterativos de três de três estágios que
+
+235
+00:11:14,040 --> 00:11:19,880
+já foram explicados que permitem
+
+236
+00:11:16,839 --> 00:11:21,399
+identificação e resolução de problemas
+
+237
+00:11:19,880 --> 00:11:24,760
+potenciais
+
+238
+00:11:21,399 --> 00:11:28,440
+e ela permite aprendizagem com os erros
+
+239
+00:11:24,760 --> 00:11:31,680
+e permite trabalho e equipe o que
+
+240
+00:11:28,440 --> 00:11:34,240
+permite gerar um produto mais
+
+241
+00:11:31,680 --> 00:11:38,000
+refinado porém ela também tem
+
+242
+00:11:34,240 --> 00:11:41,040
+desvantagens ela executa muitos testes
+
+243
+00:11:38,000 --> 00:11:43,720
+que podem aumentar o custo do
+
+244
+00:11:41,040 --> 00:11:46,600
+projeto exige um alto grau de
+
+245
+00:11:43,720 --> 00:11:49,480
+envolvimento do usuário o que nem sempre
+
+246
+00:11:46,600 --> 00:11:52,839
+é fácil de conseguir Às vezes isso é
+
+247
+00:11:49,480 --> 00:11:56,000
+economicamente inviável para o cliente
+
+248
+00:11:52,839 --> 00:11:58,240
+enfatiza muitas repetições O que pode
+
+249
+00:11:56,000 --> 00:12:01,880
+causar fadiga na
+
+250
+00:11:58,240 --> 00:12:03,600
+equipe ah funciona melhor com equipes
+
+251
+00:12:01,880 --> 00:12:05,519
+que estão focadas em apenas um único
+
+252
+00:12:03,600 --> 00:12:08,959
+projeto
+
+253
+00:12:05,519 --> 00:12:13,079
+Ah e ela pode não ser útil para projetos
+
+254
+00:12:08,959 --> 00:12:15,320
+de alto risco é um pouco mais difícil
+
+255
+00:12:13,079 --> 00:12:18,440
+implementar desenvolvimento de software
+
+256
+00:12:15,320 --> 00:12:21,320
+adaptativo nesse tipo de
+
+257
+00:12:18,440 --> 00:12:23,440
+projeto e aqui nós concluímos a nossa
+
+258
+00:12:21,320 --> 00:12:25,800
+quinta aula sobre processos de
+
+259
+00:12:23,440 --> 00:12:28,639
+desenvolvimento ágeis dessa vez nós
+
+260
+00:12:25,800 --> 00:12:30,199
+falamos sobre o método adaptive software
+
+261
+00:12:28,639 --> 00:12:32,639
+develop
+
+262
+00:12:30,199 --> 00:12:35,720
+eu espero que esse conteúdo tenha sido
+
+263
+00:12:32,639 --> 00:12:37,720
+útil para vocês se vocês gostaram dessa
+
+264
+00:12:35,720 --> 00:12:40,360
+aula eu peço que vocês curtam
+
+265
+00:12:37,720 --> 00:12:42,560
+compartilhem com quem possa se
+
+266
+00:12:40,360 --> 00:12:44,320
+interessar e se ainda não estão
+
+267
+00:12:42,560 --> 00:12:49,079
+inscritos eu peço que você se inscrevam
+
+268
+00:12:44,320 --> 00:12:49,079
+no canal obrigado pela atenção
+
+269
+00:12:50,230 --> 00:12:54,049
+[Música]
+

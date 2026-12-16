@@ -1,0 +1,2748 @@
+1
+00:00:00,880 --> 00:00:04,640
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,639 --> 00:00:06,399
+de software com ênfase uml Eu sou
+
+3
+00:00:04,640 --> 00:00:07,919
+professor J Denis Gets e eu já atuo na
+
+4
+00:00:06,399 --> 00:00:09,800
+área de modelagem de software há vários
+
+5
+00:00:07,919 --> 00:00:11,080
+anos eu tenho quatro livros publicados
+
+6
+00:00:09,800 --> 00:00:12,799
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,080 --> 00:00:14,480
+diversas palestras e cursos técnicos so
+
+8
+00:00:12,799 --> 00:00:17,720
+Model de software utilizando a linguagem
+
+9
+00:00:14,480 --> 00:00:19,480
+uml na aula de hoje eu vou concluir o
+
+10
+00:00:17,720 --> 00:00:22,720
+padrão internacional de especificação de
+
+11
+00:00:19,480 --> 00:00:25,080
+requisitos da i3e dessa vez abordando a
+
+12
+00:00:22,720 --> 00:00:27,080
+última especificação desse padrão que é
+
+13
+00:00:25,080 --> 00:00:31,560
+especificação de requisitos de software
+
+14
+00:00:27,080 --> 00:00:31,560
+Então vamos iniciar a nossa aula
+
+15
+00:00:34,800 --> 00:00:40,440
+então eu já estou falando sobre padrão
+
+16
+00:00:37,760 --> 00:00:42,559
+esse padrão internacional a algumas
+
+17
+00:00:40,440 --> 00:00:45,120
+aulas essa vai ser a quarta e última
+
+18
+00:00:42,559 --> 00:00:48,719
+aula sobre esse padrão eh esse padrão
+
+19
+00:00:45,120 --> 00:00:50,280
+ele possui quatro ã especificações que
+
+20
+00:00:48,719 --> 00:00:51,960
+são especificação de requisitos de
+
+21
+00:00:50,280 --> 00:00:54,039
+negócio especificação de requisitos de
+
+22
+00:00:51,960 --> 00:00:56,280
+partes interessadas especificação de
+
+23
+00:00:54,039 --> 00:00:58,960
+requisitos de sistema e especificação de
+
+24
+00:00:56,280 --> 00:01:00,359
+requisitos de software então cada uma
+
+25
+00:00:58,960 --> 00:01:03,160
+dessas especificação dessas
+
+26
+00:01:00,359 --> 00:01:06,360
+especificações ela possui um nível um um
+
+27
+00:01:03,160 --> 00:01:08,840
+nível de detalhamento maior e essa
+
+28
+00:01:06,360 --> 00:01:11,439
+especificação de requisito de software é
+
+29
+00:01:08,840 --> 00:01:14,799
+a que possui um detalhamento
+
+30
+00:01:11,439 --> 00:01:17,439
+H num nível de detalhamento mais baixo
+
+31
+00:01:14,799 --> 00:01:20,400
+mais detal mais detalhado
+
+32
+00:01:17,439 --> 00:01:25,320
+ã Então vamos iniciar esse
+
+33
+00:01:20,400 --> 00:01:28,920
+conteúdo Então essa especificação ela
+
+34
+00:01:25,320 --> 00:01:31,960
+indica a precedência e a criticidade dos
+
+35
+00:01:28,920 --> 00:01:34,040
+requisitos ah estabelece todos os
+
+36
+00:01:31,960 --> 00:01:36,799
+recursos necessários ao produto de
+
+37
+00:01:34,040 --> 00:01:39,439
+software e e e para isso é preciso
+
+38
+00:01:36,799 --> 00:01:42,640
+documentar as condições e restrições a
+
+39
+00:01:39,439 --> 00:01:44,719
+que o software deve obedecer e como os
+
+40
+00:01:42,640 --> 00:01:46,799
+requisitos precisarão ser verificados
+
+41
+00:01:44,719 --> 00:01:48,520
+para garantir que eles estão corretos
+
+42
+00:01:46,799 --> 00:01:52,079
+que eles não possuem anomalias que a
+
+43
+00:01:48,520 --> 00:01:54,759
+especificação está eh completa e correta
+
+44
+00:01:52,079 --> 00:01:57,399
+não possuindo erros não possuindo falhas
+
+45
+00:01:54,759 --> 00:02:01,759
+não possuído incompletitud
+
+46
+00:01:57,399 --> 00:02:03,759
+ã bom a essa especificação de requisitos
+
+47
+00:02:01,759 --> 00:02:05,600
+ela pode se referir a um software que
+
+48
+00:02:03,759 --> 00:02:08,200
+pode conter todas as funcionalidades de
+
+49
+00:02:05,600 --> 00:02:09,319
+um projeto ou que possa ser parte de um
+
+50
+00:02:08,200 --> 00:02:11,920
+sistema
+
+51
+00:02:09,319 --> 00:02:16,319
+maior as duas situações são possíveis
+
+52
+00:02:11,920 --> 00:02:19,400
+bom a Aqui nós temos uma figura retirada
+
+53
+00:02:16,319 --> 00:02:21,599
+do padrão i3e
+
+54
+00:02:19,400 --> 00:02:24,920
+29148 sobre a especificação de
+
+55
+00:02:21,599 --> 00:02:27,080
+requisitos de software Então os tópicos
+
+56
+00:02:24,920 --> 00:02:29,280
+cobertos por essa especificação são
+
+57
+00:02:27,080 --> 00:02:31,640
+introdução que se dividem em propósito
+
+58
+00:02:29,280 --> 00:02:33,519
+escopo visão geral do produto
+
+59
+00:02:31,640 --> 00:02:35,959
+perspectiva do produto funções do
+
+60
+00:02:33,519 --> 00:02:41,720
+produto características do usuário
+
+61
+00:02:35,959 --> 00:02:44,959
+limitações e definições além de
+
+62
+00:02:41,720 --> 00:02:46,640
+referências que são uma informação
+
+63
+00:02:44,959 --> 00:02:48,680
+padrão de todas especificações
+
+64
+00:02:46,640 --> 00:02:53,000
+basicamente conté os documentos que
+
+65
+00:02:48,680 --> 00:02:54,680
+podem ser referenciados E também o item
+
+66
+00:02:53,000 --> 00:02:56,760
+definições também é comum a todas as
+
+67
+00:02:54,680 --> 00:02:59,840
+especificações basicamente estabelece um
+
+68
+00:02:56,760 --> 00:03:02,800
+glossário de termos para que não haja
+
+69
+00:02:59,840 --> 00:03:04,920
+idade estabelece o qual a interpretação
+
+70
+00:03:02,800 --> 00:03:08,080
+é válida para determinados termos ou
+
+71
+00:03:04,920 --> 00:03:09,319
+frases dos utilizadas durante a
+
+72
+00:03:08,080 --> 00:03:11,799
+especificação do
+
+73
+00:03:09,319 --> 00:03:14,280
+sistema ainda nós temos o tópico
+
+74
+00:03:11,799 --> 00:03:16,319
+requisitos que se divide em funções
+
+75
+00:03:14,280 --> 00:03:18,680
+requisitos de desempenho requisitos de
+
+76
+00:03:16,319 --> 00:03:21,120
+usabilidade requisitos de interface
+
+77
+00:03:18,680 --> 00:03:23,640
+requisitos de banco de dados lógico
+
+78
+00:03:21,120 --> 00:03:25,519
+restrições de projeto atributos de
+
+79
+00:03:23,640 --> 00:03:28,920
+sistema de software e informação de
+
+80
+00:03:25,519 --> 00:03:31,319
+suporte bem Como Um item de verificação
+
+81
+00:03:28,920 --> 00:03:32,799
+que é como também a maioria das
+
+82
+00:03:31,319 --> 00:03:35,519
+especificações determina como a
+
+83
+00:03:32,799 --> 00:03:37,879
+qualidade da especificação ou mesmo do
+
+84
+00:03:35,519 --> 00:03:40,760
+sistema ao ser concluído será
+
+85
+00:03:37,879 --> 00:03:42,680
+determinada então que tipo de inspeções
+
+86
+00:03:40,760 --> 00:03:45,439
+serão aplicadas para garantir que a
+
+87
+00:03:42,680 --> 00:03:47,680
+especificação está correta que ela não
+
+88
+00:03:45,439 --> 00:03:49,599
+possui erros que não possui falhas que
+
+89
+00:03:47,680 --> 00:03:51,560
+não possui anomalias e de que maneira
+
+90
+00:03:49,599 --> 00:03:54,360
+vai se verificar se o software
+
+91
+00:03:51,560 --> 00:03:56,920
+desenvolvido cumpre com o que Foi
+
+92
+00:03:54,360 --> 00:03:58,959
+estabelecido na especificação nós temos
+
+93
+00:03:56,920 --> 00:03:59,840
+também o item apendices que contém
+
+94
+00:03:58,959 --> 00:04:01,480
+suposições
+
+95
+00:03:59,840 --> 00:04:03,239
+dependências e também acrônimos e
+
+96
+00:04:01,480 --> 00:04:06,760
+abreviações O que é comum em todas as
+
+97
+00:04:03,239 --> 00:04:09,680
+especificações ou seja estabelece siglas
+
+98
+00:04:06,760 --> 00:04:12,439
+slogans acrônimos abreviações que são
+
+99
+00:04:09,680 --> 00:04:14,959
+utilizados durante a
+
+100
+00:04:12,439 --> 00:04:17,199
+especificação Lembrando que Como já foi
+
+101
+00:04:14,959 --> 00:04:21,040
+falado nas outras aulas
+
+102
+00:04:17,199 --> 00:04:22,759
+ã nem todos os itens contidos nessa
+
+103
+00:04:21,040 --> 00:04:26,520
+especificação precisam ser
+
+104
+00:04:22,759 --> 00:04:28,759
+Obrigatoriamente ã cobertos em toda
+
+105
+00:04:26,520 --> 00:04:30,840
+especificação de software eles podem ser
+
+106
+00:04:28,759 --> 00:04:34,039
+necessários algumas situações e podem
+
+107
+00:04:30,840 --> 00:04:37,039
+ser desnecessários em outras bom vamos
+
+108
+00:04:34,039 --> 00:04:40,160
+falar então sobre esses tópicos
+
+109
+00:04:37,039 --> 00:04:42,280
+introdução basicamente como nas outras
+
+110
+00:04:40,160 --> 00:04:44,720
+especificações estabelece o conteúdo
+
+111
+00:04:42,280 --> 00:04:47,759
+normativo da especificação de requisitos
+
+112
+00:04:44,720 --> 00:04:49,800
+do software o propósito do sistema
+
+113
+00:04:47,759 --> 00:04:52,520
+delineia o propósito do software ser
+
+114
+00:04:49,800 --> 00:04:56,120
+especificado alguns itens se repetem
+
+115
+00:04:52,520 --> 00:05:01,440
+entre as especificações mas eh alguns TM
+
+116
+00:04:56,120 --> 00:05:01,440
+mais detalhe ou um viés específico
+
+117
+00:05:01,759 --> 00:05:06,160
+com relação ao escopo descreve o escopo
+
+118
+00:05:04,199 --> 00:05:08,639
+do software que está sendo considerado
+
+119
+00:05:06,160 --> 00:05:11,440
+Então se identifica o nome dos produtos
+
+120
+00:05:08,639 --> 00:05:14,440
+de software que poderão ser produzidos
+
+121
+00:05:11,440 --> 00:05:17,000
+ã explicando o que os produtos de
+
+122
+00:05:14,440 --> 00:05:19,199
+software farão também descreve a
+
+123
+00:05:17,000 --> 00:05:22,800
+aplicação do software que está sendo
+
+124
+00:05:19,199 --> 00:05:25,280
+ã especificado para que ele vai ser
+
+125
+00:05:22,800 --> 00:05:26,319
+utilizado e Isso inclui também quais
+
+126
+00:05:25,280 --> 00:05:29,400
+benefícios
+
+127
+00:05:26,319 --> 00:05:31,440
+ã ele trará para a organização ou para
+
+128
+00:05:29,400 --> 00:05:34,160
+os usuários quais metas e objetivos
+
+129
+00:05:31,440 --> 00:05:34,160
+serão cumpridos
+
+130
+00:05:34,720 --> 00:05:39,919
+Ahã essa descrição de escopo precisa ser
+
+131
+00:05:38,000 --> 00:05:42,280
+consistente com as declarações
+
+132
+00:05:39,919 --> 00:05:43,800
+anteriores em especificação de nível
+
+133
+00:05:42,280 --> 00:05:47,280
+mais alto como por exemplo a
+
+134
+00:05:43,800 --> 00:05:50,080
+especificação de requisitos de sistema
+
+135
+00:05:47,280 --> 00:05:52,440
+ah com relação à perspectiva do produto
+
+136
+00:05:50,080 --> 00:05:54,680
+estabelece o relacionamento do sistema
+
+137
+00:05:52,440 --> 00:05:57,560
+com eventuais outros produtos
+
+138
+00:05:54,680 --> 00:05:59,759
+relacionados então por exemplo quando se
+
+139
+00:05:57,560 --> 00:06:02,800
+trabalha com uma família de software que
+
+140
+00:05:59,759 --> 00:06:05,039
+ã são sistemas relacionados como sistema
+
+141
+00:06:02,800 --> 00:06:07,039
+de contabilidade sistema de F de
+
+142
+00:06:05,039 --> 00:06:08,919
+pagamento sistema de estoque Ou quando
+
+143
+00:06:07,039 --> 00:06:10,960
+eu trabalho com linhas de produtos de
+
+144
+00:06:08,919 --> 00:06:13,919
+software que são sistemas
+
+145
+00:06:10,960 --> 00:06:15,680
+relacionados Então eu preciso às vezes
+
+146
+00:06:13,919 --> 00:06:17,520
+estabelecer o relacionamento desse
+
+147
+00:06:15,680 --> 00:06:18,880
+sistema com outros sistemas com os quais
+
+148
+00:06:17,520 --> 00:06:21,080
+ele se
+
+149
+00:06:18,880 --> 00:06:24,160
+relaciona eventualmente o produto ele
+
+150
+00:06:21,080 --> 00:06:25,240
+pode seramento do sistema maior Então
+
+151
+00:06:24,160 --> 00:06:28,599
+nesse caso
+
+152
+00:06:25,240 --> 00:06:30,160
+eh deve se relacionar os requisitos do
+
+153
+00:06:28,599 --> 00:06:32,400
+sistema maior
+
+154
+00:06:30,160 --> 00:06:34,319
+com relação ao produto que está sendo
+
+155
+00:06:32,400 --> 00:06:38,080
+coberto pela especificação de requisitos
+
+156
+00:06:34,319 --> 00:06:40,520
+de software em questão também identific
+
+157
+00:06:38,080 --> 00:06:42,599
+as interfaces entre o produto que está
+
+158
+00:06:40,520 --> 00:06:45,199
+sendo estabelecido pela especificação de
+
+159
+00:06:42,599 --> 00:06:46,919
+requisitos com esse sistema maior de que
+
+160
+00:06:45,199 --> 00:06:49,199
+maneira vai ser feita a
+
+161
+00:06:46,919 --> 00:06:52,680
+intercambialidade de que maneira vai ser
+
+162
+00:06:49,199 --> 00:06:52,680
+feita a comunicação a troca de
+
+163
+00:06:52,919 --> 00:06:57,919
+informações a perspectiva do produto
+
+164
+00:06:55,160 --> 00:07:00,479
+Então ela cobre diversos itens como por
+
+165
+00:06:57,919 --> 00:07:02,680
+exemplo interfaces de sistem interfaces
+
+166
+00:07:00,479 --> 00:07:04,599
+de usuário interfaces de hardware
+
+167
+00:07:02,680 --> 00:07:07,199
+interface de software interface de
+
+168
+00:07:04,599 --> 00:07:09,520
+comunicação restrições de memória
+
+169
+00:07:07,199 --> 00:07:12,160
+operações requisitos de adaptação de
+
+170
+00:07:09,520 --> 00:07:14,800
+site interfaces com
+
+171
+00:07:12,160 --> 00:07:18,440
+serviços vamos falar um pouquinho sobre
+
+172
+00:07:14,800 --> 00:07:18,440
+cada uma dessas restrições
+
+173
+00:07:19,800 --> 00:07:24,960
+então com relação às interfaces de
+
+174
+00:07:22,440 --> 00:07:28,840
+sistema então cada interface do sistema
+
+175
+00:07:24,960 --> 00:07:31,840
+é listada e deve identificar a qual
+
+176
+00:07:28,840 --> 00:07:32,680
+funci idade software eh que ela se
+
+177
+00:07:31,840 --> 00:07:36,240
+refere
+
+178
+00:07:32,680 --> 00:07:39,840
+ah e também a descrição da interface de
+
+179
+00:07:36,240 --> 00:07:40,680
+forma coerente em relação ao sistema eh
+
+180
+00:07:39,840 --> 00:07:43,400
+em
+
+181
+00:07:40,680 --> 00:07:47,319
+questão as interfaces de usuário
+
+182
+00:07:43,400 --> 00:07:50,479
+determinam de que maneira ã os usuários
+
+183
+00:07:47,319 --> 00:07:52,479
+interagiram com o sistema estabelece
+
+184
+00:07:50,479 --> 00:07:54,960
+quais as características lógicas de cada
+
+185
+00:07:52,479 --> 00:07:56,440
+interface entre o produto de software e
+
+186
+00:07:54,960 --> 00:07:59,639
+seus usuários
+
+187
+00:07:56,440 --> 00:08:01,720
+finais as interfaces de hardware podem
+
+188
+00:07:59,639 --> 00:08:05,280
+ser necessárias ou não elas determinam
+
+189
+00:08:01,720 --> 00:08:07,759
+de que maneira ã o software interagirá
+
+190
+00:08:05,280 --> 00:08:09,840
+com determinados hardwares quando isso
+
+191
+00:08:07,759 --> 00:08:12,919
+for considerado necessário isso também
+
+192
+00:08:09,840 --> 00:08:15,479
+inclui características de configuração e
+
+193
+00:08:12,919 --> 00:08:17,759
+também cobre questões como ah quais
+
+194
+00:08:15,479 --> 00:08:19,840
+dispositivos deverão ser suportados como
+
+195
+00:08:17,759 --> 00:08:22,800
+eles deverão ser suportados e protocolos
+
+196
+00:08:19,840 --> 00:08:27,520
+a serem utilizados
+
+197
+00:08:22,800 --> 00:08:28,960
+Ahã também especifica o uso de aliás
+
+198
+00:08:27,520 --> 00:08:31,319
+desculpe com relação à interface de
+
+199
+00:08:28,960 --> 00:08:33,599
+software se especifica o uso de produtos
+
+200
+00:08:31,319 --> 00:08:36,800
+de software necessários então por
+
+201
+00:08:33,599 --> 00:08:39,719
+exemplo quando é necessário haver uma eh
+
+202
+00:08:36,800 --> 00:08:44,039
+interação com sistemas de gerenciamento
+
+203
+00:08:39,719 --> 00:08:46,160
+de dados ã sgbds no caso eh sistemas
+
+204
+00:08:44,039 --> 00:08:48,480
+operacionais pacotes matemáticos esse
+
+205
+00:08:46,160 --> 00:08:50,080
+tipo de coisa e também estabelece
+
+206
+00:08:48,480 --> 00:08:53,320
+interfaces com outros sistemas de
+
+207
+00:08:50,080 --> 00:08:54,720
+aplicação como por exemplo Ah no caso a
+
+208
+00:08:53,320 --> 00:08:57,240
+ligação entre o sistema de contas a
+
+209
+00:08:54,720 --> 00:08:58,720
+pagar e receber e um sistema de
+
+210
+00:08:57,240 --> 00:09:01,240
+contabilidade de que maneira vai ser
+
+211
+00:08:58,720 --> 00:09:04,560
+feita essa
+
+212
+00:09:01,240 --> 00:09:07,200
+interação ainda interface de software
+
+213
+00:09:04,560 --> 00:09:09,760
+elas estabelecem para cada de produto de
+
+214
+00:09:07,200 --> 00:09:12,120
+software requerido eh deve se
+
+215
+00:09:09,760 --> 00:09:15,480
+estabelecer o nome desse produto um nome
+
+216
+00:09:12,120 --> 00:09:18,240
+mnemônico para simplificar o nome mais
+
+217
+00:09:15,480 --> 00:09:19,880
+completo número de especificação para
+
+218
+00:09:18,240 --> 00:09:23,800
+que ele possa ser identificar de forma
+
+219
+00:09:19,880 --> 00:09:26,959
+única número da versão e a fonte da onde
+
+220
+00:09:23,800 --> 00:09:30,320
+esse produto é retirado
+
+221
+00:09:26,959 --> 00:09:33,399
+ã ainda para cada interface deve se
+
+222
+00:09:30,320 --> 00:09:35,920
+especificar uma discussão do propósito
+
+223
+00:09:33,399 --> 00:09:38,680
+do software de interface relacionado ao
+
+224
+00:09:35,920 --> 00:09:40,399
+produto de software em questão a
+
+225
+00:09:38,680 --> 00:09:43,120
+definição da interface em termos de
+
+226
+00:09:40,399 --> 00:09:45,519
+conteúdo e formato da mensagem
+
+227
+00:09:43,120 --> 00:09:47,040
+ah quando existe uma interface bem
+
+228
+00:09:45,519 --> 00:09:48,600
+documentada ela não precisa ser
+
+229
+00:09:47,040 --> 00:09:50,480
+detalhada Mas ela precisa ser
+
+230
+00:09:48,600 --> 00:09:53,200
+referenciada
+
+231
+00:09:50,480 --> 00:09:55,519
+ã com relação ao documento que define o
+
+232
+00:09:53,200 --> 00:09:57,680
+documento que define essa interface
+
+233
+00:09:55,519 --> 00:10:00,240
+precisa ser referenciado nessa
+
+234
+00:09:57,680 --> 00:10:03,240
+especificação
+
+235
+00:10:00,240 --> 00:10:06,440
+com relação à perspectiva do produto
+
+236
+00:10:03,240 --> 00:10:09,120
+ã ainda falando sobre interface de
+
+237
+00:10:06,440 --> 00:10:11,160
+comunicação eh determina como vão ser
+
+238
+00:10:09,120 --> 00:10:12,800
+feitas a interfaces de comunicação
+
+239
+00:10:11,160 --> 00:10:14,480
+levando em consideração o
+
+240
+00:10:12,800 --> 00:10:15,880
+estabelecimento de Protocolos de redes
+
+241
+00:10:14,480 --> 00:10:18,480
+locais por
+
+242
+00:10:15,880 --> 00:10:22,079
+exemplo também pode cobrir restrições de
+
+243
+00:10:18,480 --> 00:10:24,880
+memória que se for necessário determina
+
+244
+00:10:22,079 --> 00:10:27,640
+quaisquer características aplicadas ao
+
+245
+00:10:24,880 --> 00:10:30,800
+gerenciamento de memória inclui limites
+
+246
+00:10:27,640 --> 00:10:33,480
+sobre a memória primária e a memória
+
+247
+00:10:30,800 --> 00:10:35,200
+secundária com relação a operações
+
+248
+00:10:33,480 --> 00:10:37,399
+determina Quais são as operações normais
+
+249
+00:10:35,200 --> 00:10:40,440
+e quais são as operações especiais que
+
+250
+00:10:37,399 --> 00:10:44,000
+são que podem ser eh necessárias ao
+
+251
+00:10:40,440 --> 00:10:46,160
+usuário com por exemplo os possíveis
+
+252
+00:10:44,000 --> 00:10:49,880
+vários modos de operação na organização
+
+253
+00:10:46,160 --> 00:10:51,200
+do usuário se existirem ah os períodos
+
+254
+00:10:49,880 --> 00:10:54,000
+que podem ocorrer as operações
+
+255
+00:10:51,200 --> 00:10:56,040
+interativas e quais são os períodos que
+
+256
+00:10:54,000 --> 00:10:58,000
+as operações não serão
+
+257
+00:10:56,040 --> 00:11:00,760
+atendidas funções de suporte
+
+258
+00:10:58,000 --> 00:11:03,680
+apressamento de dados operações de
+
+259
+00:11:00,760 --> 00:11:06,000
+backup e Recuperação
+
+260
+00:11:03,680 --> 00:11:08,800
+Ah também existe os requisitos de
+
+261
+00:11:06,000 --> 00:11:11,680
+adaptação de site que definem os
+
+262
+00:11:08,800 --> 00:11:13,720
+requisitos para quaisquer danos ou
+
+263
+00:11:11,680 --> 00:11:16,680
+sequências de iniciação que são
+
+264
+00:11:13,720 --> 00:11:18,639
+específicos para um determinado site ou
+
+265
+00:11:16,680 --> 00:11:21,079
+uma determinada missão ou um determinado
+
+266
+00:11:18,639 --> 00:11:24,120
+modo operacional
+
+267
+00:11:21,079 --> 00:11:25,760
+ã a especificação do site ou
+
+268
+00:11:24,120 --> 00:11:27,680
+características relacionadas à missão
+
+269
+00:11:25,760 --> 00:11:29,720
+que precisariam ser modificados para
+
+270
+00:11:27,680 --> 00:11:33,160
+adaptar o software a uma instalação
+
+271
+00:11:29,720 --> 00:11:35,880
+particular também pode ser necessários
+
+272
+00:11:33,160 --> 00:11:39,240
+ah com relação às interfaces com com
+
+273
+00:11:35,880 --> 00:11:42,160
+serviços Então esse item ele especifica
+
+274
+00:11:39,240 --> 00:11:44,760
+interações com serviços como por exemplo
+
+275
+00:11:42,160 --> 00:11:48,079
+software como serviço ou software as a
+
+276
+00:11:44,760 --> 00:11:50,800
+service Saas ou eventualmente interações
+
+277
+00:11:48,079 --> 00:11:54,440
+com serviço de
+
+278
+00:11:50,800 --> 00:11:57,680
+nuvem com relação às funções do produto
+
+279
+00:11:54,440 --> 00:11:59,920
+se sumariza as principais funções que o
+
+280
+00:11:57,680 --> 00:12:02,680
+software irá fornecer
+
+281
+00:11:59,920 --> 00:12:05,760
+E para isso pode-se utilizar casos de
+
+282
+00:12:02,680 --> 00:12:07,880
+uso histórias de usuários ou cenários
+
+283
+00:12:05,760 --> 00:12:10,120
+essa é uma lista não exaustiva outros
+
+284
+00:12:07,880 --> 00:12:12,079
+elementos outras outros mecanismos podem
+
+285
+00:12:10,120 --> 00:12:14,399
+ser utilizados também
+
+286
+00:12:12,079 --> 00:12:16,639
+eh com relação às características do
+
+287
+00:12:14,399 --> 00:12:18,959
+usuário se descreve as características
+
+288
+00:12:16,639 --> 00:12:22,600
+genéricas dos grupos de usuários que
+
+289
+00:12:18,959 --> 00:12:24,560
+utilizaram o produto Isso inclui aquelas
+
+290
+00:12:22,600 --> 00:12:26,760
+características que podem influenciar a
+
+291
+00:12:24,560 --> 00:12:29,480
+usabilidade Como por exemplo o nível
+
+292
+00:12:26,760 --> 00:12:31,120
+Educacional dos dos usuários a sua
+
+293
+00:12:29,480 --> 00:12:33,959
+experiência as suas possíveis
+
+294
+00:12:31,120 --> 00:12:37,000
+deficiências a e as perícias técnicas
+
+295
+00:12:33,959 --> 00:12:39,560
+que eles podem precisar
+
+296
+00:12:37,000 --> 00:12:42,360
+possuir com relação às limitações
+
+297
+00:12:39,560 --> 00:12:44,639
+descreve de forma geral quaisquer outros
+
+298
+00:12:42,360 --> 00:12:47,480
+itens que possam eventualmente limitar
+
+299
+00:12:44,639 --> 00:12:49,680
+as opções do fornecedor Isso inclui
+
+300
+00:12:47,480 --> 00:12:52,199
+requisitos regulatórios e políticos
+
+301
+00:12:49,680 --> 00:12:54,240
+normas leis que precisam ser obedecidas
+
+302
+00:12:52,199 --> 00:12:56,760
+limitações físicas de hardware
+
+303
+00:12:54,240 --> 00:13:00,839
+interfaces com Outras aplicações com
+
+304
+00:12:56,760 --> 00:13:03,360
+outros softwares com outros H com outros
+
+305
+00:13:00,839 --> 00:13:05,760
+sistemas integrados esse tipo de coisa
+
+306
+00:13:03,360 --> 00:13:08,839
+operações que podem ocorrer em paralelo
+
+307
+00:13:05,760 --> 00:13:11,959
+ou que devem ocorrer em paralelo eh de
+
+308
+00:13:08,839 --> 00:13:16,279
+que forma poderão ser auditadas o o
+
+309
+00:13:11,959 --> 00:13:18,880
+software eh de que forma ele poderá ser
+
+310
+00:13:16,279 --> 00:13:21,199
+controlado Que tipos de
+
+311
+00:13:18,880 --> 00:13:23,519
+linguagem foram estabelecidas para o
+
+312
+00:13:21,199 --> 00:13:26,040
+desenvolvimento software eh Protocolos
+
+313
+00:13:23,519 --> 00:13:30,639
+de rank de sinal como vai se estabelecer
+
+314
+00:13:26,040 --> 00:13:32,600
+a comunicação entre componentes ou entre
+
+315
+00:13:30,639 --> 00:13:36,680
+sistemas integrados
+
+316
+00:13:32,600 --> 00:13:38,480
+eh requisitos de qualidade que podem
+
+317
+00:13:36,680 --> 00:13:41,120
+cobrir diversos requisitos não
+
+318
+00:13:38,480 --> 00:13:43,760
+funcionais quão críticas as aplicações
+
+319
+00:13:41,120 --> 00:13:45,839
+são H considerações de segurança e
+
+320
+00:13:43,760 --> 00:13:48,360
+proteção como garantir que ameaças
+
+321
+00:13:45,839 --> 00:13:50,839
+intencionais ou não intencionais ocorram
+
+322
+00:13:48,360 --> 00:13:52,800
+considerações físicas e mentais
+
+323
+00:13:50,839 --> 00:13:54,639
+limitações que possam ser originadas de
+
+324
+00:13:52,800 --> 00:13:56,199
+outros sistemas isso pode incluir
+
+325
+00:13:54,639 --> 00:13:59,440
+requisitos de tempo real
+
+326
+00:13:56,199 --> 00:14:01,399
+ã considerando sistemas que são contados
+
+327
+00:13:59,440 --> 00:14:03,360
+através de interfaces entre outras
+
+328
+00:14:01,399 --> 00:14:06,440
+possíveis limitações
+
+329
+00:14:03,360 --> 00:14:08,240
+suposições e dependências listam cada um
+
+330
+00:14:06,440 --> 00:14:10,759
+dos fatores que poderiam afetar os
+
+331
+00:14:08,240 --> 00:14:14,199
+requisitos declarados na especificação
+
+332
+00:14:10,759 --> 00:14:16,120
+esses fatores eles não são restrições de
+
+333
+00:14:14,199 --> 00:14:18,199
+projeto e software Mas podem envolver
+
+334
+00:14:16,120 --> 00:14:20,360
+quaisquer Mas que especificam que
+
+335
+00:14:18,199 --> 00:14:22,399
+quaisquer mudanças nesses fatores irão
+
+336
+00:14:20,360 --> 00:14:23,959
+afetar os requisitos nessa especificação
+
+337
+00:14:22,399 --> 00:14:26,839
+como por exemplo
+
+338
+00:14:23,959 --> 00:14:29,320
+ah existe a suposição que um sistema
+
+339
+00:14:26,839 --> 00:14:31,560
+operacional existirá e está instalado no
+
+340
+00:14:29,320 --> 00:14:33,600
+hardware h para o qual o produto e
+
+341
+00:14:31,560 --> 00:14:35,399
+software se destina mas se esse sistema
+
+342
+00:14:33,600 --> 00:14:37,839
+operacional não estiver disponível então
+
+343
+00:14:35,399 --> 00:14:41,160
+a especificação ela precisa ser alterada
+
+344
+00:14:37,839 --> 00:14:43,360
+precisa ser autorizada de acordo
+
+345
+00:14:41,160 --> 00:14:45,639
+ah com relação à distribuição dos
+
+346
+00:14:43,360 --> 00:14:47,279
+requisitos esse tópico ele distribui os
+
+347
+00:14:45,639 --> 00:14:50,519
+requisitos de software para os elementos
+
+348
+00:14:47,279 --> 00:14:52,880
+do software Então ele pode agrupar os
+
+349
+00:14:50,519 --> 00:14:56,800
+requisitos entre os diversos componentes
+
+350
+00:14:52,880 --> 00:14:58,399
+que os irão implementar Então esse item
+
+351
+00:14:56,800 --> 00:15:01,040
+deve declarar requisitos que irão
+
+352
+00:14:58,399 --> 00:15:03,279
+requerer implementação sobre múltiplos
+
+353
+00:15:01,040 --> 00:15:05,279
+elementos de software ou quando a
+
+354
+00:15:03,279 --> 00:15:07,759
+locação para elemento de software é
+
+355
+00:15:05,279 --> 00:15:11,120
+inicialmente indefinida
+
+356
+00:15:07,759 --> 00:15:14,720
+eh também identifica eh requisitos que
+
+357
+00:15:11,120 --> 00:15:17,120
+poderiam ser atrasados eventualmente se
+
+358
+00:15:14,720 --> 00:15:20,040
+for necessário para uma versão futura
+
+359
+00:15:17,120 --> 00:15:21,320
+ã também uma tabela de referência também
+
+360
+00:15:20,040 --> 00:15:23,399
+se recomenda que haja uma tabela de
+
+361
+00:15:21,320 --> 00:15:26,320
+referência cruzada por função e elemento
+
+362
+00:15:23,399 --> 00:15:29,079
+software para que ajude a sunalizer as
+
+363
+00:15:26,320 --> 00:15:30,759
+distribuições entre as funcionalidades e
+
+364
+00:15:29,079 --> 00:15:33,519
+os elementos que podem por exemplo ser
+
+365
+00:15:30,759 --> 00:15:36,959
+componentes como eu falei
+
+366
+00:15:33,519 --> 00:15:38,759
+ah requisitos especificados Então esse
+
+367
+00:15:36,959 --> 00:15:40,800
+item especifica os requisitos de sistema
+
+368
+00:15:38,759 --> 00:15:43,440
+de software num nível de detalhe
+
+369
+00:15:40,800 --> 00:15:46,199
+suficiente para que se possa desenvolver
+
+370
+00:15:43,440 --> 00:15:48,040
+o o projeto do software Lembrando que o
+
+371
+00:15:46,199 --> 00:15:49,800
+projeto é uma fase seguinte a engenharia
+
+372
+00:15:48,040 --> 00:15:51,399
+de requisitos que a engenharia de
+
+373
+00:15:49,800 --> 00:15:53,319
+requisitos ela se preocupa em determinar
+
+374
+00:15:51,399 --> 00:15:55,279
+a identificar o problema enquanto que o
+
+375
+00:15:53,319 --> 00:15:57,639
+projeto se preocupa em identificar a
+
+376
+00:15:55,279 --> 00:15:59,560
+solução então a especificação deve ser
+
+377
+00:15:57,639 --> 00:16:02,480
+detalhada o suficiente para que se possa
+
+378
+00:15:59,560 --> 00:16:06,000
+fazer um projeto de software adequado ah
+
+379
+00:16:02,480 --> 00:16:08,639
+e também e determina como vai se
+
+380
+00:16:06,000 --> 00:16:11,160
+verificar se o incremento ou a entrega
+
+381
+00:16:08,639 --> 00:16:14,639
+do software final ah
+
+382
+00:16:11,160 --> 00:16:16,839
+é adequado para ser
+
+383
+00:16:14,639 --> 00:16:19,319
+instalado Então os requisitos eles
+
+384
+00:16:16,839 --> 00:16:20,920
+precisariam ser declarados de acordo com
+
+385
+00:16:19,319 --> 00:16:23,839
+as características de um bom requisito
+
+386
+00:16:20,920 --> 00:16:26,199
+que já foram explicadas em outras aulas
+
+387
+00:16:23,839 --> 00:16:29,600
+mas que um bom requisito ele precisa ser
+
+388
+00:16:26,199 --> 00:16:32,839
+factível ele precisa ser não ambíguo ele
+
+389
+00:16:29,600 --> 00:16:34,440
+precisa ser completo entre outras
+
+390
+00:16:32,839 --> 00:16:37,560
+diversas características que já foram
+
+391
+00:16:34,440 --> 00:16:40,560
+explicadas em outras aulas Ah também é
+
+392
+00:16:37,560 --> 00:16:43,880
+necessário que haja referências cruzadas
+
+393
+00:16:40,560 --> 00:16:45,600
+com com versões com possíveis versões
+
+394
+00:16:43,880 --> 00:16:48,360
+anteriores ou com possíveis documentos
+
+395
+00:16:45,600 --> 00:16:49,680
+relacionados e que e esses requisitos
+
+396
+00:16:48,360 --> 00:16:50,639
+eles precisam ser identificados de
+
+397
+00:16:49,680 --> 00:16:52,920
+maneira
+
+398
+00:16:50,639 --> 00:16:55,519
+única ainda os requisitos eles
+
+399
+00:16:52,920 --> 00:16:57,920
+precisariam descrever qualquer entrada
+
+400
+00:16:55,519 --> 00:17:00,440
+ou seja estímulo no sistema de software
+
+401
+00:16:57,920 --> 00:17:02,880
+e qualquer saí ida ou seja resposta do
+
+402
+00:17:00,440 --> 00:17:04,439
+sistema de software e também todas as
+
+403
+00:17:02,880 --> 00:17:06,439
+funções que são executadas pelo sistema
+
+404
+00:17:04,439 --> 00:17:09,039
+de software em resposta a uma entrada ou
+
+405
+00:17:06,439 --> 00:17:11,959
+em apoio a uma saída
+
+406
+00:17:09,039 --> 00:17:15,880
+Ah com relação à interfaces externas
+
+407
+00:17:11,959 --> 00:17:18,520
+então quaisquer ã entradas e saídas do
+
+408
+00:17:15,880 --> 00:17:20,679
+sistema de software devem ser definidas
+
+409
+00:17:18,520 --> 00:17:23,760
+esse item e cada interface ela precisa
+
+410
+00:17:20,679 --> 00:17:26,160
+incluir conteúdos como nome do item
+
+411
+00:17:23,760 --> 00:17:29,080
+descrição do Propósito dessa interface
+
+412
+00:17:26,160 --> 00:17:32,960
+fonte de entrada ou destino de saída
+
+413
+00:17:29,080 --> 00:17:34,280
+faixa válida de dados o quão corretos ou
+
+414
+00:17:32,960 --> 00:17:38,000
+quão tolerantes
+
+415
+00:17:34,280 --> 00:17:40,640
+eh nesse nos valores contidos nesses
+
+416
+00:17:38,000 --> 00:17:43,880
+dados o sistema deve ser unidad de
+
+417
+00:17:40,640 --> 00:17:47,160
+medida cronometragem em termos de quanto
+
+418
+00:17:43,880 --> 00:17:50,720
+eh quando tem que é necessário
+
+419
+00:17:47,160 --> 00:17:53,520
+estabelecer um relógio muito rígido de
+
+420
+00:17:50,720 --> 00:17:56,080
+início de transmissão e início de eh
+
+421
+00:17:53,520 --> 00:17:59,200
+recebimento de informações relações com
+
+422
+00:17:56,080 --> 00:18:02,000
+outras possíveis entradas e saídas ou ou
+
+423
+00:17:59,200 --> 00:18:04,120
+saídas formato de dados formato de
+
+424
+00:18:02,000 --> 00:18:06,559
+comando itens de dados ou informação
+
+425
+00:18:04,120 --> 00:18:10,080
+incluída na entrada e
+
+426
+00:18:06,559 --> 00:18:12,000
+saída depois nós temos as funções o item
+
+427
+00:18:10,080 --> 00:18:13,480
+sobre as funções o tópico sobre funções
+
+428
+00:18:12,000 --> 00:18:14,840
+que define Quais são as ações
+
+429
+00:18:13,480 --> 00:18:16,679
+fundamentais que devem ocorrer no
+
+430
+00:18:14,840 --> 00:18:21,720
+software quando
+
+431
+00:18:16,679 --> 00:18:24,280
+ah são aceitas e processadas as entradas
+
+432
+00:18:21,720 --> 00:18:26,919
+e quando são processadas e geradas
+
+433
+00:18:24,280 --> 00:18:31,159
+saídas Isso inclui verificar a validad
+
+434
+00:18:26,919 --> 00:18:33,400
+das entradas e a se exata das operações
+
+435
+00:18:31,159 --> 00:18:36,600
+bem como as respostas a possíveis
+
+436
+00:18:33,400 --> 00:18:38,760
+situações anormais como overflow ou
+
+437
+00:18:36,600 --> 00:18:41,240
+transbordamento que pode acontecer Por
+
+438
+00:18:38,760 --> 00:18:44,159
+exemplo quando se
+
+439
+00:18:41,240 --> 00:18:46,840
+tenta se referenciar a Um item de o
+
+440
+00:18:44,159 --> 00:18:48,919
+vetor cujo índice não existe naquele
+
+441
+00:18:46,840 --> 00:18:50,520
+vetor não é suportado como naquele vetor
+
+442
+00:18:48,919 --> 00:18:52,559
+ou quando por exemplo um buffer de
+
+443
+00:18:50,520 --> 00:18:55,559
+memória histó sua capacidade é
+
+444
+00:18:52,559 --> 00:18:55,559
+totalmente
+
+445
+00:18:56,000 --> 00:19:01,240
+ocupada mecanismos de comunicação para
+
+446
+00:18:59,000 --> 00:19:03,919
+transmitir essas situações anormais
+
+447
+00:19:01,240 --> 00:19:06,200
+avisar que elas ocorreram ah como vão
+
+448
+00:19:03,919 --> 00:19:08,440
+ser tratado erros e falhas de hardware
+
+449
+00:19:06,200 --> 00:19:11,240
+como vão ser tratados
+
+450
+00:19:08,440 --> 00:19:15,120
+eh erros em geral e como eles vão ser
+
+451
+00:19:11,240 --> 00:19:19,039
+recuperados como eles vão ser eh
+
+452
+00:19:15,120 --> 00:19:21,159
+corrigidos ainda eh efeito outras outras
+
+453
+00:19:19,039 --> 00:19:23,360
+funções dizem respeito a efeito dos
+
+454
+00:19:21,159 --> 00:19:25,080
+parâmetros relação de saídas para
+
+455
+00:19:23,360 --> 00:19:28,720
+entradas que incluem sequências de
+
+456
+00:19:25,080 --> 00:19:31,400
+entrada ou saída e possíveis fórmulas
+
+457
+00:19:28,720 --> 00:19:33,960
+para conversão de entrada para
+
+458
+00:19:31,400 --> 00:19:36,960
+saída e nós temos também os requisitos
+
+459
+00:19:33,960 --> 00:19:39,000
+de de usabilidade que eles estabelecem
+
+460
+00:19:36,960 --> 00:19:43,240
+requisitos e metas de usabilidade
+
+461
+00:19:39,000 --> 00:19:45,360
+Lembrando que usabilidade é a quão fácil
+
+462
+00:19:43,240 --> 00:19:49,080
+o software deve ser de utilizar de
+
+463
+00:19:45,360 --> 00:19:51,679
+aprender de e quão satisfeito o usuário
+
+464
+00:19:49,080 --> 00:19:54,039
+fica com esse com a uso desse
+
+465
+00:19:51,679 --> 00:19:56,200
+software isso pode incluir medidas de
+
+466
+00:19:54,039 --> 00:19:58,080
+efetividade medidas de eficiência
+
+467
+00:19:56,200 --> 00:20:00,440
+critérios de satisfação do cliente como
+
+468
+00:19:58,080 --> 00:20:03,640
+vai se medir a satisfação do cliente
+
+469
+00:20:00,440 --> 00:20:06,320
+prevenções de dano de qual de quão quão
+
+470
+00:20:03,640 --> 00:20:08,520
+é quão fácil eh de que maneira a
+
+471
+00:20:06,320 --> 00:20:13,000
+interface de software permite que o
+
+472
+00:20:08,520 --> 00:20:16,000
+usuário evita que o usuário Cometa erros
+
+473
+00:20:13,000 --> 00:20:18,919
+Ah então situações que podem surgir em
+
+474
+00:20:16,000 --> 00:20:20,440
+contexto de uso específicos com relação
+
+475
+00:20:18,919 --> 00:20:22,039
+aos requisitos de desempenho Lembrando
+
+476
+00:20:20,440 --> 00:20:23,600
+que desempenho leva em consideração o
+
+477
+00:20:22,039 --> 00:20:26,200
+tempo de
+
+478
+00:20:23,600 --> 00:20:28,440
+resposta especifica requisitos numéricos
+
+479
+00:20:26,200 --> 00:20:30,480
+estáticos e dinâmicos que são colocados
+
+480
+00:20:28,440 --> 00:20:32,600
+no software ou as interações humanas com
+
+481
+00:20:30,480 --> 00:20:35,280
+o software como um todo requisitos
+
+482
+00:20:32,600 --> 00:20:39,240
+numéricos estáticos podem cobrir por
+
+483
+00:20:35,280 --> 00:20:42,440
+exemplo o número de terminais a serem
+
+484
+00:20:39,240 --> 00:20:45,039
+suportados quantos terminais quantos
+
+485
+00:20:42,440 --> 00:20:47,159
+ã usuários podem estar acessão do
+
+486
+00:20:45,039 --> 00:20:48,720
+software ao mesmo tempo o número de
+
+487
+00:20:47,159 --> 00:20:50,960
+usuários simultâneos que podem ser
+
+488
+00:20:48,720 --> 00:20:53,600
+suportados a quantidade e tipo de
+
+489
+00:20:50,960 --> 00:20:56,039
+informação que poderia ser
+
+490
+00:20:53,600 --> 00:20:58,039
+manuseada e com relação aos requisitos
+
+491
+00:20:56,039 --> 00:21:00,480
+numéricos dinâmicos eles podem incluir
+
+492
+00:20:58,039 --> 00:21:02,360
+osú número de transações e tarefas os
+
+493
+00:21:00,480 --> 00:21:04,480
+números máximos permitidos transações e
+
+494
+00:21:02,360 --> 00:21:06,640
+tarefas a quantidade de dados a serem
+
+495
+00:21:04,480 --> 00:21:07,720
+processados em determinados períodos de
+
+496
+00:21:06,640 --> 00:21:10,960
+tempo
+
+497
+00:21:07,720 --> 00:21:14,240
+eh isso especifica tanto condições
+
+498
+00:21:10,960 --> 00:21:16,919
+normais como eh em situações de pico de
+
+499
+00:21:14,240 --> 00:21:19,760
+carga de trabalho
+
+500
+00:21:16,919 --> 00:21:21,559
+ah os requisitos de desempenho eles
+
+501
+00:21:19,760 --> 00:21:23,520
+precisam ser declarados de uma forma que
+
+502
+00:21:21,559 --> 00:21:27,679
+eles possam ser mensuráveis
+
+503
+00:21:23,520 --> 00:21:29,360
+e testados como por exemplo 95% das
+
+504
+00:21:27,679 --> 00:21:32,200
+transações devem ser processadas em
+
+505
+00:21:29,360 --> 00:21:34,120
+menos de 1 segundo não se deve utilizar
+
+506
+00:21:32,200 --> 00:21:36,640
+frases como um operador não terá de
+
+507
+00:21:34,120 --> 00:21:40,080
+esperar que a transação seja concluída
+
+508
+00:21:36,640 --> 00:21:42,640
+deve-se deve-se tentar eh estabelecer
+
+509
+00:21:40,080 --> 00:21:44,480
+números que permitam medir eh se o
+
+510
+00:21:42,640 --> 00:21:46,919
+desempenho foi
+
+511
+00:21:44,480 --> 00:21:49,960
+atingido nós temos também requisitos de
+
+512
+00:21:46,919 --> 00:21:52,919
+bancos de dados lógicos que estabelecem
+
+513
+00:21:49,960 --> 00:21:54,720
+H requisitos lógicos para quaisquer
+
+514
+00:21:52,919 --> 00:21:57,440
+informações que precisam ser colocadas
+
+515
+00:21:54,720 --> 00:22:00,440
+em um banco de dados Isso inclui tipos
+
+516
+00:21:57,440 --> 00:22:03,320
+de informações usadas por várias funções
+
+517
+00:22:00,440 --> 00:22:04,919
+frequência de uso mecanismos de acesso
+
+518
+00:22:03,320 --> 00:22:08,320
+entidades de dados e seus
+
+519
+00:22:04,919 --> 00:22:09,960
+relacionamentos então Eh aqui pode se
+
+520
+00:22:08,320 --> 00:22:12,679
+aplicar por exemplo modelos entidad
+
+521
+00:22:09,960 --> 00:22:15,080
+relacionamento eh restrições de
+
+522
+00:22:12,679 --> 00:22:17,880
+integridade segurança requisitos de
+
+523
+00:22:15,080 --> 00:22:21,640
+retenção de dados esse tipo de
+
+524
+00:22:17,880 --> 00:22:24,159
+coisa restrições de projeto estabelecem
+
+525
+00:22:21,640 --> 00:22:27,080
+quaisquer restrições de projeto que
+
+526
+00:22:24,159 --> 00:22:29,039
+seriam impostos ao sistema eh por
+
+527
+00:22:27,080 --> 00:22:32,159
+padrões externos
+
+528
+00:22:29,039 --> 00:22:33,240
+por requisitos regulatórios leis normas
+
+529
+00:22:32,159 --> 00:22:37,679
+sindicatos
+
+530
+00:22:33,240 --> 00:22:40,279
+eh conglomerados instituições etc ou
+
+531
+00:22:37,679 --> 00:22:42,799
+limitações de projeto como cronograma e
+
+532
+00:22:40,279 --> 00:22:45,880
+orçamento entre outros
+
+533
+00:22:42,799 --> 00:22:48,320
+a observância de padrões determina que
+
+534
+00:22:45,880 --> 00:22:51,279
+os requisitos derivados de padrões ou
+
+535
+00:22:48,320 --> 00:22:54,279
+regulamentações existentes eles devem
+
+536
+00:22:51,279 --> 00:22:56,640
+incluir formato de relatório nomeação de
+
+537
+00:22:54,279 --> 00:22:59,159
+dados procedimentos contábeis
+
+538
+00:22:56,640 --> 00:23:02,600
+rastreabilidade de auditoria
+
+539
+00:22:59,159 --> 00:23:04,320
+entre outros também eh pode-se
+
+540
+00:23:02,600 --> 00:23:06,679
+especificar por exemplo que os
+
+541
+00:23:04,320 --> 00:23:08,840
+requisitos para o software os requisitos
+
+542
+00:23:06,679 --> 00:23:11,240
+necessários para o software rastrear a
+
+543
+00:23:08,840 --> 00:23:14,080
+atividade de processamento eh Tais
+
+544
+00:23:11,240 --> 00:23:16,120
+rastreamentos eles são necessários para
+
+545
+00:23:14,080 --> 00:23:17,919
+determinadas aplicações quando é
+
+546
+00:23:16,120 --> 00:23:19,640
+necessário atender padrões mínimos de
+
+547
+00:23:17,919 --> 00:23:21,600
+regulamento ou padrões mínimos
+
+548
+00:23:19,640 --> 00:23:23,640
+financeiros então requisito de
+
+549
+00:23:21,600 --> 00:23:26,000
+rastreamento de auditoria pode por
+
+550
+00:23:23,640 --> 00:23:27,640
+exemplo declarar que todas mudanças de
+
+551
+00:23:26,000 --> 00:23:29,080
+um banco de dados de fo de pagamento
+
+552
+00:23:27,640 --> 00:23:31,320
+precisam ser registr estadas em um
+
+553
+00:23:29,080 --> 00:23:32,960
+arquivo de rastreamento com valores de
+
+554
+00:23:31,320 --> 00:23:36,880
+antes e depois
+
+555
+00:23:32,960 --> 00:23:39,480
+ã de uma determinada
+
+556
+00:23:36,880 --> 00:23:42,400
+operação nós temos os atributos de
+
+557
+00:23:39,480 --> 00:23:44,720
+sistema de software que especificam os
+
+558
+00:23:42,400 --> 00:23:46,559
+atributos necessários para o produtos
+
+559
+00:23:44,720 --> 00:23:48,200
+software como por exemplo confiabilidade
+
+560
+00:23:46,559 --> 00:23:50,919
+disponibilidade segurança
+
+561
+00:23:48,200 --> 00:23:52,960
+manutenibilidade e portabilidade
+
+562
+00:23:50,919 --> 00:23:56,440
+confiabilidade é o quão confiável o
+
+563
+00:23:52,960 --> 00:23:59,159
+software deve ser o qu eh garant a
+
+564
+00:23:56,440 --> 00:24:01,000
+garantia que o quão deve ser garantido
+
+565
+00:23:59,159 --> 00:24:02,720
+que o software seguirá funcionando mesmo
+
+566
+00:24:01,000 --> 00:24:05,520
+que um erro ocorra e quanto tempo deve
+
+567
+00:24:02,720 --> 00:24:07,760
+se esperar para que esse erro seja
+
+568
+00:24:05,520 --> 00:24:10,159
+corrigido de preferência de forma
+
+569
+00:24:07,760 --> 00:24:13,520
+transparência para o usuário que ele não
+
+570
+00:24:10,159 --> 00:24:15,159
+enxergue Ah o quão disponível o software
+
+571
+00:24:13,520 --> 00:24:17,520
+Deve ser isso está associado com a
+
+572
+00:24:15,159 --> 00:24:19,600
+confiabilidade o nível de segurança em
+
+573
+00:24:17,520 --> 00:24:22,520
+termos de quão seguro o software deve
+
+574
+00:24:19,600 --> 00:24:24,240
+ser em termos de impedir que ã erros não
+
+575
+00:24:22,520 --> 00:24:27,039
+intencionais ou ataques intencionais
+
+576
+00:24:24,240 --> 00:24:29,399
+ocorram o quão manuten o software deve
+
+577
+00:24:27,039 --> 00:24:32,080
+ser o quão fácil de modificar deve ser o
+
+578
+00:24:29,399 --> 00:24:35,000
+comportável software deve ser ou seja se
+
+579
+00:24:32,080 --> 00:24:36,760
+ele deve poder rodar em várias
+
+580
+00:24:35,000 --> 00:24:38,720
+plataformas em várias sistemas
+
+581
+00:24:36,760 --> 00:24:40,320
+operacionais ou ele deve ser nativo de
+
+582
+00:24:38,720 --> 00:24:41,720
+um sistema operacional específico esse
+
+583
+00:24:40,320 --> 00:24:43,960
+tipo de
+
+584
+00:24:41,720 --> 00:24:46,440
+coisa então falando um pouquinho sobre
+
+585
+00:24:43,960 --> 00:24:48,279
+cada um deles a confiabilidade
+
+586
+00:24:46,440 --> 00:24:49,640
+especifica os fatores que são
+
+587
+00:24:48,279 --> 00:24:51,480
+necessários para estabelecer a
+
+588
+00:24:49,640 --> 00:24:54,440
+confiabilidade necessária do sistema de
+
+589
+00:24:51,480 --> 00:24:57,279
+software no momento em que ele for
+
+590
+00:24:54,440 --> 00:24:59,440
+entregue disponibilidade especifica
+
+591
+00:24:57,279 --> 00:25:01,840
+fatores que são necess para garantir um
+
+592
+00:24:59,440 --> 00:25:04,320
+nível de disponibilidade definido para
+
+593
+00:25:01,840 --> 00:25:09,440
+todo o sistema com por exemplo ponto de
+
+594
+00:25:04,320 --> 00:25:09,440
+verificação recuperação e reinício
+
+595
+00:25:10,159 --> 00:25:17,279
+eh segurança determina requisitos para
+
+596
+00:25:13,720 --> 00:25:20,399
+proteger o software de acesso uso
+
+597
+00:25:17,279 --> 00:25:24,480
+modificação destruição ou divulgação
+
+598
+00:25:20,399 --> 00:25:28,520
+acidental ou maliciosa
+
+599
+00:25:24,480 --> 00:25:32,440
+ah com relação ainda a segurança eh
+
+600
+00:25:28,520 --> 00:25:34,559
+esses eh requisitos eles podem incluir a
+
+601
+00:25:32,440 --> 00:25:36,880
+necessidade de utilizar técnicas
+
+602
+00:25:34,559 --> 00:25:39,120
+criptográficas manter conjuntos de dados
+
+603
+00:25:36,880 --> 00:25:41,200
+específicos de log ou de história
+
+604
+00:25:39,120 --> 00:25:44,039
+atribuir certas funções a diferentes
+
+605
+00:25:41,200 --> 00:25:46,720
+módulos restringir comunicações entre
+
+606
+00:25:44,039 --> 00:25:48,840
+algumas áreas do programa verificar a
+
+607
+00:25:46,720 --> 00:25:52,039
+integridade dos dados para variáveis
+
+608
+00:25:48,840 --> 00:25:56,520
+críticas garantir a privacidade de
+
+609
+00:25:52,039 --> 00:25:59,880
+dados com relação à manutenibilidade
+
+610
+00:25:56,520 --> 00:26:02,440
+ã determina Quais são os atributos de
+
+611
+00:25:59,880 --> 00:26:04,799
+software que estão relacionadas ao quão
+
+612
+00:26:02,440 --> 00:26:06,880
+fácil de manter e evoluir o software
+
+613
+00:26:04,799 --> 00:26:08,480
+deverá ser então isso pode incluir
+
+614
+00:26:06,880 --> 00:26:09,880
+requisitos para a modularidade no
+
+615
+00:26:08,480 --> 00:26:12,000
+momento que o software precisa ser
+
+616
+00:26:09,880 --> 00:26:14,840
+dividido em vários módulos requisitos de
+
+617
+00:26:12,000 --> 00:26:17,760
+interfaces interfaces lógicas interfaces
+
+618
+00:26:14,840 --> 00:26:19,960
+entre e componentes de software entre
+
+619
+00:26:17,760 --> 00:26:23,200
+softwares integrados interfaces de
+
+620
+00:26:19,960 --> 00:26:25,960
+hardware esse tipo de coisa ou outras
+
+621
+00:26:23,200 --> 00:26:29,120
+ã atributos e software relacionados à
+
+622
+00:26:25,960 --> 00:26:32,399
+limitação de de complexidade por
+
+623
+00:26:29,120 --> 00:26:35,000
+exemplo com relação à portabilidade se
+
+624
+00:26:32,399 --> 00:26:38,520
+especifica ã atributos de software
+
+625
+00:26:35,000 --> 00:26:41,559
+relacionados a quão fácil de portar qu
+
+626
+00:26:38,520 --> 00:26:43,440
+portável software deve ser para outros
+
+627
+00:26:41,559 --> 00:26:47,039
+equipamentos para outros servidores para
+
+628
+00:26:43,440 --> 00:26:50,440
+outros hosts ou sistemas operacionais
+
+629
+00:26:47,039 --> 00:26:52,320
+Ah isso também inclui a percentagem de
+
+630
+00:26:50,440 --> 00:26:55,159
+elementos com código dependente de
+
+631
+00:26:52,320 --> 00:26:56,720
+máquina ou servidor a percentagem de
+
+632
+00:26:55,159 --> 00:26:59,440
+código que é dependente de máquina ou
+
+633
+00:26:56,720 --> 00:27:02,200
+servidor o uso uso de uma linguagem
+
+634
+00:26:59,440 --> 00:27:04,159
+comprovadamente portável o uso de um
+
+635
+00:27:02,200 --> 00:27:05,880
+compilador particular ou subconjunto de
+
+636
+00:27:04,159 --> 00:27:08,200
+linguagem e o uso de um sistema
+
+637
+00:27:05,880 --> 00:27:11,919
+operacional particular Lembrando que
+
+638
+00:27:08,200 --> 00:27:14,200
+esses itens eles são ã incompatíveis
+
+639
+00:27:11,919 --> 00:27:19,039
+entre si dependendo da situação vai se
+
+640
+00:27:14,200 --> 00:27:22,440
+escolher um ou outro alguns deles ou
+
+641
+00:27:19,039 --> 00:27:25,720
+outros com relação à verificação tenta
+
+642
+00:27:22,440 --> 00:27:28,159
+se estabelecer de que maneira os o a
+
+643
+00:27:25,720 --> 00:27:30,120
+especificação e o software a ser
+
+644
+00:27:28,159 --> 00:27:31,880
+concluído será verificado para
+
+645
+00:27:30,120 --> 00:27:33,720
+determinar a qualidade do software se a
+
+646
+00:27:31,880 --> 00:27:35,480
+especificação realmente está correta se
+
+647
+00:27:33,720 --> 00:27:38,480
+ela não possui erros se ela não possui
+
+648
+00:27:35,480 --> 00:27:41,159
+anomalias E se o software está de acordo
+
+649
+00:27:38,480 --> 00:27:43,159
+com o que foi especificado cumpre o que
+
+650
+00:27:41,159 --> 00:27:45,760
+a especificação
+
+651
+00:27:43,159 --> 00:27:48,120
+determina ah com relação à informação de
+
+652
+00:27:45,760 --> 00:27:50,559
+suporte então é uma informação de
+
+653
+00:27:48,120 --> 00:27:52,880
+suporte adicional que pode ser
+
+654
+00:27:50,559 --> 00:27:55,240
+necessário ou não e que poderá incluir
+
+655
+00:27:52,880 --> 00:27:57,480
+exemplos de formatos de entrada ou saída
+
+656
+00:27:55,240 --> 00:28:00,120
+descrições de estudo de análise de custo
+
+657
+00:27:57,480 --> 00:28:02,480
+ou resultados de pesquisa de usuário
+
+658
+00:28:00,120 --> 00:28:05,159
+informações de suporte ou fundamentação
+
+659
+00:28:02,480 --> 00:28:08,000
+que possam ajudar os leitores da
+
+660
+00:28:05,159 --> 00:28:11,360
+especificação H também informações de
+
+661
+00:28:08,000 --> 00:28:12,840
+suporte eh também pode incluir eh
+
+662
+00:28:11,360 --> 00:28:15,399
+descrição dos problemas a serem
+
+663
+00:28:12,840 --> 00:28:17,679
+solucionados pelo software instruções de
+
+664
+00:28:15,399 --> 00:28:19,200
+empacotamento especiais para código e
+
+665
+00:28:17,679 --> 00:28:20,840
+mídia para atender de segurança
+
+666
+00:28:19,200 --> 00:28:22,760
+exportação carregamento Inicial ou
+
+667
+00:28:20,840 --> 00:28:25,600
+outros requisitos isso pode ser
+
+668
+00:28:22,760 --> 00:28:28,279
+necessário ou não depend da situação
+
+669
+00:28:25,600 --> 00:28:30,120
+ã se for necessário a especificação
+
+670
+00:28:28,279 --> 00:28:31,679
+precisa explicitamente declarar se esses
+
+671
+00:28:30,120 --> 00:28:33,080
+itens de informação são considerados
+
+672
+00:28:31,679 --> 00:28:35,600
+parte dos
+
+673
+00:28:33,080 --> 00:28:39,200
+requisitos e nós concluímos
+
+674
+00:28:35,600 --> 00:28:42,240
+mais essa aula sobre o padrão de
+
+675
+00:28:39,200 --> 00:28:45,679
+especificação de requisitos das i3e eh
+
+676
+00:28:42,240 --> 00:28:48,320
+dessa vez concluindo a a especificação
+
+677
+00:28:45,679 --> 00:28:51,080
+de requisito de software a última das
+
+678
+00:28:48,320 --> 00:28:52,960
+especificações da i3e eu espero que
+
+679
+00:28:51,080 --> 00:28:54,840
+vocês tenham considerado essa essa aula
+
+680
+00:28:52,960 --> 00:28:57,039
+vá espero que vocês tenham gostado desse
+
+681
+00:28:54,840 --> 00:28:58,679
+conteúdo se vocês gostaram desse vídeo
+
+682
+00:28:57,039 --> 00:29:01,080
+eu peço que vocês curta o vídeo
+
+683
+00:28:58,679 --> 00:29:02,799
+compartilhe com que possa ter interesse
+
+684
+00:29:01,080 --> 00:29:05,240
+e se vocês ainda não estão inscritos no
+
+685
+00:29:02,799 --> 00:29:07,320
+canal eu peço que se inscrevam obrigado
+
+686
+00:29:05,240 --> 00:29:10,320
+pela atenção nós nos vemos nas próximas
+
+687
+00:29:07,320 --> 00:29:10,320
+aulas
+

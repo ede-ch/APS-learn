@@ -1,0 +1,1576 @@
+1
+00:00:05,400 --> 00:00:08,200
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:06,800 --> 00:00:10,600
+Engenharia de Software com ênfase em
+
+3
+00:00:08,200 --> 00:00:12,000
+UML. Eu sou professor Juliano Guedes e
+
+4
+00:00:10,600 --> 00:00:13,800
+eu já atuo na área de modelagem de
+
+5
+00:00:12,000 --> 00:00:15,300
+software há vários anos.
+
+6
+00:00:13,800 --> 00:00:17,100
+Eu tenho quatro livros publicados sobre
+
+7
+00:00:15,300 --> 00:00:19,600
+o assunto e eu já ministrei diversas
+
+8
+00:00:17,100 --> 00:00:21,100
+palestras e cursos técnicos sobre
+
+9
+00:00:19,600 --> 00:00:22,600
+modelagem de software utilizando a
+
+10
+00:00:21,100 --> 00:00:24,900
+linguagem UML.
+
+11
+00:00:22,600 --> 00:00:27,600
+Na aula de hoje, eu vou dar a
+
+12
+00:00:24,900 --> 00:00:30,800
+continuidade ao tema sobre o diagrama de
+
+13
+00:00:27,600 --> 00:00:32,700
+atividades. Dessa vez, enfocando alguns
+
+14
+00:00:30,800 --> 00:00:33,900
+recursos mais avançados como nós de
+
+15
+00:00:32,700 --> 00:00:37,400
+objeto.
+
+16
+00:00:33,900 --> 00:00:37,400
+Então vamos dar início à nossa aula.
+
+17
+00:00:41,000 --> 00:00:43,900
+Ah,
+
+18
+00:00:42,400 --> 00:00:45,100
+eu gosto sempre de fazer uma pequena
+
+19
+00:00:43,900 --> 00:00:46,500
+propaganda.
+
+20
+00:00:45,100 --> 00:00:48,200
+Eu já
+
+21
+00:00:46,500 --> 00:00:49,500
+publiquei quatro livros sobre o assunto.
+
+22
+00:00:48,200 --> 00:00:51,400
+Meu primeiro livro foi o UML uma
+
+23
+00:00:49,500 --> 00:00:54,300
+abordagem prática,
+
+24
+00:00:51,400 --> 00:00:57,500
+que na época tratava da UML 1.5 mas já
+
+25
+00:00:54,300 --> 00:00:59,200
+abordava a UML 2 no final do vídeo,
+
+26
+00:00:57,500 --> 00:01:01,600
+no final do livro.
+
+27
+00:00:59,200 --> 00:01:03,200
+Depois eu lancei o livro UML 2 Guia de
+
+28
+00:01:01,600 --> 00:01:05,000
+Consulta Rápida,
+
+29
+00:01:03,200 --> 00:01:07,200
+em seguida eu lancei o UML 2 Guia
+
+30
+00:01:05,000 --> 00:01:09,200
+Prático e finalmente eu lancei o meu
+
+31
+00:01:07,200 --> 00:01:10,800
+livro mais completo que é o UML 2 Uma
+
+32
+00:01:09,200 --> 00:01:13,100
+Abordagem Prática que se encontra na
+
+33
+00:01:10,800 --> 00:01:14,200
+terceira edição.
+
+34
+00:01:13,100 --> 00:01:16,400
+Então
+
+35
+00:01:14,200 --> 00:01:17,600
+vamos dar continuidade ao tema sobre o
+
+36
+00:01:16,400 --> 00:01:21,100
+diagrama de atividades. Na aula
+
+37
+00:01:17,600 --> 00:01:23,300
+anterior, eu apresentei a onde o
+
+38
+00:01:21,100 --> 00:01:24,800
+diagrama de atividades pode ser aplicado
+
+39
+00:01:23,300 --> 00:01:27,800
+e os seus componentes básicos como
+
+40
+00:01:24,800 --> 00:01:29,400
+atividade, nós de ação, nós de decisão,
+
+41
+00:01:27,800 --> 00:01:30,700
+fluxo de controle.
+
+42
+00:01:29,400 --> 00:01:32,400
+Dessa vez eu eu vou falar sobre
+
+43
+00:01:30,700 --> 00:01:34,800
+partições de atividade.
+
+44
+00:01:32,400 --> 00:01:37,400
+As partições de de atividade,
+
+45
+00:01:34,800 --> 00:01:40,500
+também chamados de raias de natação,
+
+46
+00:01:37,400 --> 00:01:43,800
+elas são um tipo de grupo de atividade
+
+47
+00:01:40,500 --> 00:01:46,000
+que agrupa um conjunto de elementos
+
+48
+00:01:43,800 --> 00:01:48,600
+envolvidos na atividade, como por
+
+49
+00:01:46,000 --> 00:01:50,500
+exemplo um conjunto de nós e um conjunto
+
+50
+00:01:48,600 --> 00:01:52,900
+de fluxo de controle,
+
+51
+00:01:50,500 --> 00:01:54,800
+entre outros elementos possíveis.
+
+52
+00:01:52,900 --> 00:01:57,500
+Então essas essas partições de
+
+53
+00:01:54,800 --> 00:01:58,700
+atividade, elas permitem representar o
+
+54
+00:01:57,500 --> 00:02:00,692
+fluxo
+
+55
+00:01:58,700 --> 00:02:01,792
+de um
+
+56
+00:02:00,692 --> 00:02:06,992
+que
+
+57
+00:02:01,792 --> 00:02:10,292
+passa, é manipulado por diversos atores,
+
+58
+00:02:06,992 --> 00:02:12,192
+e também em situações em que o processo
+
+59
+00:02:10,292 --> 00:02:14,492
+passa por diversos setores ou
+
+60
+00:02:12,192 --> 00:02:16,392
+departamentos.
+
+61
+00:02:14,492 --> 00:02:18,392
+Então aqui nós temos exemplo de
+
+62
+00:02:16,392 --> 00:02:20,892
+partições de atividade. Para quem
+
+63
+00:02:18,392 --> 00:02:23,892
+assistiu a aula anterior, vocês lembram
+
+64
+00:02:20,892 --> 00:02:25,192
+que eu modelei um diagrama de atividade
+
+65
+00:02:23,892 --> 00:02:26,392
+referente ao processo de emissão de
+
+66
+00:02:25,192 --> 00:02:28,792
+saldo.
+
+67
+00:02:26,392 --> 00:02:30,892
+Dessa vez eu acrescentei duas
+
+68
+00:02:28,792 --> 00:02:33,692
+duas partições de atividade.
+
+69
+00:02:30,892 --> 00:02:36,692
+Uma representando o as ações do ator
+
+70
+00:02:33,692 --> 00:02:38,292
+cliente e outras representando as ações
+
+71
+00:02:36,692 --> 00:02:39,592
+do ator sistema.
+
+72
+00:02:38,292 --> 00:02:41,492
+Do ator sistema não, do sistema
+
+73
+00:02:39,592 --> 00:02:44,292
+propriamente dito. As partições de
+
+74
+00:02:41,492 --> 00:02:47,492
+atividade deixam o diagrama de atividade
+
+75
+00:02:44,292 --> 00:02:51,192
+mais semelhante à documentação do caso
+
+76
+00:02:47,492 --> 00:02:54,392
+de uso, quando a atividade se refere à
+
+77
+00:02:51,192 --> 00:02:57,892
+descrição de um caso de uso específico.
+
+78
+00:02:54,392 --> 00:03:01,092
+Então, hã o o diagrama de atividade fica
+
+79
+00:02:57,892 --> 00:03:05,292
+mais semelhante àquela documentação.
+
+80
+00:03:01,092 --> 00:03:06,492
+Então, nesse processo o
+
+81
+00:03:05,292 --> 00:03:08,392
+diferente do processo que foi
+
+82
+00:03:06,492 --> 00:03:10,392
+demonstrado anteriormente, eu consigo
+
+83
+00:03:08,392 --> 00:03:13,092
+incluir as ações do cliente.
+
+84
+00:03:10,392 --> 00:03:15,692
+Então o cliente o processo inicia com o
+
+85
+00:03:13,092 --> 00:03:18,392
+cliente informando o número da conta,
+
+86
+00:03:15,692 --> 00:03:20,992
+o sistema em resposta consulta a conta
+
+87
+00:03:18,392 --> 00:03:23,092
+e testa. Se a conta for inválida, o
+
+88
+00:03:20,992 --> 00:03:25,292
+processo é encerrado. Se a conta for
+
+89
+00:03:23,092 --> 00:03:26,892
+válida, então se passa para a ação de
+
+90
+00:03:25,292 --> 00:03:29,292
+solicitar senha.
+
+91
+00:03:26,892 --> 00:03:30,592
+Vocês reparem que existe esse texto
+
+92
+00:03:29,292 --> 00:03:32,092
+entre colchetes que é chamado de
+
+93
+00:03:30,592 --> 00:03:34,092
+condição de guarda que estabelece a
+
+94
+00:03:32,092 --> 00:03:35,492
+condição para se seguir um fluxo ou
+
+95
+00:03:34,092 --> 00:03:37,992
+outro.
+
+96
+00:03:35,492 --> 00:03:40,292
+Após a senha ser solicitada, o cliente
+
+97
+00:03:37,992 --> 00:03:43,292
+em resposta informa a senha,
+
+98
+00:03:40,292 --> 00:03:45,092
+o fluxo passa para a partição do cliente
+
+99
+00:03:43,292 --> 00:03:46,492
+e depois da senha ter sido informada, o
+
+100
+00:03:45,092 --> 00:03:49,092
+fluxo retorna para a partição do
+
+101
+00:03:46,492 --> 00:03:51,992
+sistema, onde o sistema valida a senha
+
+102
+00:03:49,092 --> 00:03:53,692
+e testa o resultado dessa validação. Se
+
+103
+00:03:51,992 --> 00:03:56,692
+a senha for inválida, o processo é
+
+104
+00:03:53,692 --> 00:04:00,192
+encerrado. E se a senha for válida, se
+
+105
+00:03:56,692 --> 00:04:02,994
+passa para a ação de consultar saldo,
+
+106
+00:04:00,192 --> 00:04:05,894
+depois se apresenta o saldo e se encerra
+
+107
+00:04:02,994 --> 00:04:05,894
+a atividade.
+
+108
+00:04:05,994 --> 00:04:08,494
+Bom,
+
+109
+00:04:07,194 --> 00:04:11,494
+vou falar um pouquinho sobre nós de
+
+110
+00:04:08,494 --> 00:04:14,094
+objeto. Os nós de objeto eles são uma
+
+111
+00:04:11,494 --> 00:04:17,494
+instância de uma classe.
+
+112
+00:04:14,094 --> 00:04:19,494
+E essa instância, esse nó de objeto,
+
+113
+00:04:17,494 --> 00:04:21,194
+pode estar disponível em um determinado
+
+114
+00:04:19,494 --> 00:04:23,194
+ponto da atividade.
+
+115
+00:04:21,194 --> 00:04:24,694
+O nó de objeto ele pode ser criado
+
+116
+00:04:23,194 --> 00:04:26,594
+durante uma atividade, pode ser
+
+117
+00:04:24,694 --> 00:04:30,494
+destruído durante uma atividade, pode
+
+118
+00:04:26,594 --> 00:04:30,494
+ser consultado, pode ser atualizado.
+
+119
+00:04:32,094 --> 00:04:35,694
+Na forma mais tradicional, os nós de
+
+120
+00:04:34,294 --> 00:04:37,194
+objetos são representados como um
+
+121
+00:04:35,694 --> 00:04:38,594
+retângulo.
+
+122
+00:04:37,194 --> 00:04:39,794
+Então aqui nós temos um exemplo de nó de
+
+123
+00:04:38,594 --> 00:04:40,694
+objeto
+
+124
+00:04:39,794 --> 00:04:42,594
+que
+
+125
+00:04:40,694 --> 00:04:43,894
+tem a mesma representação utilizada pelo
+
+126
+00:04:42,594 --> 00:04:46,994
+diagrama de objetos, ou seja, um
+
+127
+00:04:43,894 --> 00:04:48,994
+retângulo e dentro desse retângulo nós
+
+128
+00:04:46,994 --> 00:04:51,794
+temos que informar no mínimo o nome da
+
+129
+00:04:48,994 --> 00:04:53,494
+classe a a qual ele pertence. Poderia se
+
+130
+00:04:51,794 --> 00:04:55,294
+definir um nome, mas em geral isso não é
+
+131
+00:04:53,494 --> 00:04:56,494
+necessário. Eu pessoalmente não uso
+
+132
+00:04:55,294 --> 00:04:58,094
+muito.
+
+133
+00:04:56,494 --> 00:05:00,494
+Eu sei que esse é o nome do objeto da
+
+134
+00:04:58,094 --> 00:05:01,794
+classe conta comum
+
+135
+00:05:00,494 --> 00:05:03,194
+porque o nome vem definido depois dos
+
+136
+00:05:01,794 --> 00:05:04,694
+dois pontos. O que tiver antes dos dois
+
+137
+00:05:03,194 --> 00:05:05,794
+dos dois pontos os dois pontos é o nome
+
+138
+00:05:04,694 --> 00:05:07,394
+do objeto,
+
+139
+00:05:05,794 --> 00:05:09,894
+o que estiver depois dos dois pontos é o
+
+140
+00:05:07,394 --> 00:05:11,594
+nome da classe.
+
+141
+00:05:09,894 --> 00:05:14,194
+Bom, falar um pouquinho sobre fluxo de
+
+142
+00:05:11,594 --> 00:05:16,494
+objetos. Fluxo de objetos são muito
+
+143
+00:05:14,194 --> 00:05:21,494
+semelhantes aos fluxos de controle,
+
+144
+00:05:16,494 --> 00:05:23,694
+porém eles transmitem objetos ou dados.
+
+145
+00:05:21,494 --> 00:05:24,894
+Hã, então ele representa um fluxo de
+
+146
+00:05:23,694 --> 00:05:26,894
+valores
+
+147
+00:05:24,894 --> 00:05:28,994
+que vai conter esses objetos ou dados
+
+148
+00:05:26,894 --> 00:05:32,594
+que são enviados a partir de um de um nó
+
+149
+00:05:28,994 --> 00:05:34,494
+de objeto ou para um nó de objeto.
+
+150
+00:05:32,594 --> 00:05:36,194
+Hã,
+
+151
+00:05:34,494 --> 00:05:39,994
+e o fluxo de objetos ele pode ser
+
+152
+00:05:36,194 --> 00:05:43,094
+utilizado entre outras funções
+
+153
+00:05:39,994 --> 00:05:45,194
+para recuperar informações de um objeto,
+
+154
+00:05:43,094 --> 00:05:46,894
+modificar o estado de objeto, por
+
+155
+00:05:45,194 --> 00:05:49,894
+exemplo, definir um valor para um dos
+
+156
+00:05:46,894 --> 00:05:51,794
+seus atributos, ou instanciar ou
+
+157
+00:05:49,894 --> 00:05:55,094
+destruir um objeto,
+
+158
+00:05:51,794 --> 00:05:56,494
+entre outras possibilidades.
+
+159
+00:05:55,094 --> 00:05:58,294
+Então aqui nós temos dois exemplos de
+
+160
+00:05:56,494 --> 00:05:59,794
+fluxo de objetos. O fluxo de objetos é
+
+161
+00:05:58,294 --> 00:06:01,994
+representado por uma seta muito
+
+162
+00:05:59,794 --> 00:06:03,694
+semelhante ao fluxo de controle. Eu
+
+163
+00:06:01,994 --> 00:06:04,694
+pessoalmente não vejo diferença entre as
+
+164
+00:06:03,694 --> 00:06:06,595
+duas.
+
+165
+00:06:04,694 --> 00:06:08,195
+Então aqui eu tenho um um nó de objeto
+
+166
+00:06:06,595 --> 00:06:10,595
+da classe conta comum,
+
+167
+00:06:08,195 --> 00:06:12,995
+onde há um fluxo de objetos para ação
+
+168
+00:06:10,595 --> 00:06:14,795
+consultar saldo. Quer dizer que ação
+
+169
+00:06:12,995 --> 00:06:16,795
+consultar saldo está recuperando
+
+170
+00:06:14,795 --> 00:06:19,795
+informações desse objeto.
+
+171
+00:06:16,795 --> 00:06:21,695
+E aqui eu tenho um nó de ação abrir
+
+172
+00:06:19,795 --> 00:06:23,395
+conta que tem um fluxo de objetos para
+
+173
+00:06:21,695 --> 00:06:25,395
+um objeto da mesma classe.
+
+174
+00:06:23,395 --> 00:06:28,395
+Esse fluxo de objetos nesse dessa
+
+175
+00:06:25,395 --> 00:06:30,295
+situação está criando um objeto da
+
+176
+00:06:28,395 --> 00:06:32,495
+classe conta comum.
+
+177
+00:06:30,295 --> 00:06:35,995
+Ah, nessa situação
+
+178
+00:06:32,495 --> 00:06:38,495
+inicial não fica bem claro se e se o
+
+179
+00:06:35,995 --> 00:06:40,295
+objeto está sendo consultado ou criado,
+
+180
+00:06:38,495 --> 00:06:42,095
+mas nós vamos ver nessa aula alguns
+
+181
+00:06:40,295 --> 00:06:44,395
+mecanismos que permitem deixar isto mais
+
+182
+00:06:42,095 --> 00:06:44,395
+claro.
+
+183
+00:06:44,895 --> 00:06:48,595
+Aqui nós temos o mesmo diagrama
+
+184
+00:06:47,295 --> 00:06:51,195
+referente ao processo de emissão de
+
+185
+00:06:48,595 --> 00:06:54,395
+saldo, dessa vez com o fluxo de objetos.
+
+186
+00:06:51,195 --> 00:06:56,595
+Vocês podem notar então que existem três
+
+187
+00:06:54,395 --> 00:06:57,995
+objetos da classe conta comum dentro
+
+188
+00:06:56,595 --> 00:07:00,395
+desse diagrama
+
+189
+00:06:57,995 --> 00:07:02,295
+ou três símbolos representando objetos
+
+190
+00:07:00,395 --> 00:07:03,595
+da classe conta comum.
+
+191
+00:07:02,295 --> 00:07:05,695
+Ah,
+
+192
+00:07:03,595 --> 00:07:08,195
+então
+
+193
+00:07:05,695 --> 00:07:09,995
+isso permite tornar esse diagrama mais
+
+194
+00:07:08,195 --> 00:07:11,595
+ah fácil de entender.
+
+195
+00:07:09,995 --> 00:07:14,895
+Então, por exemplo,
+
+196
+00:07:11,595 --> 00:07:17,295
+ah a ação consultar conta, ela consulta
+
+197
+00:07:14,895 --> 00:07:19,295
+um nó de objeto da classe conta comum.
+
+198
+00:07:17,295 --> 00:07:21,595
+O o mesmo ocorre com a ação validar
+
+199
+00:07:19,295 --> 00:07:22,895
+senha, um objeto da classe conta comum,
+
+200
+00:07:21,595 --> 00:07:27,495
+o mesmo
+
+201
+00:07:22,895 --> 00:07:30,995
+nessa situação ele é ah consultado.
+
+202
+00:07:27,495 --> 00:07:33,695
+E da mesma forma, quando a ação
+
+203
+00:07:30,995 --> 00:07:35,795
+consultar saldo é executado, novamente
+
+204
+00:07:33,695 --> 00:07:38,395
+um objeto da classe conta comum ele é
+
+205
+00:07:35,795 --> 00:07:39,495
+consultado para recuperar o saldo em
+
+206
+00:07:38,395 --> 00:07:41,395
+questão.
+
+207
+00:07:39,495 --> 00:07:43,295
+Então esses nós de objeto eles
+
+208
+00:07:41,395 --> 00:07:46,695
+enriquecem o diagrama
+
+209
+00:07:43,295 --> 00:07:49,795
+ah informando nessa situação de onde as
+
+210
+00:07:46,695 --> 00:07:52,395
+informações estão sendo ah consultadas e
+
+211
+00:07:49,795 --> 00:07:52,395
+retiradas.
+
+212
+00:07:52,695 --> 00:07:57,095
+Bom, vou falar sobre alfinetes.
+
+213
+00:07:54,895 --> 00:07:59,595
+Alfinetes é a é a minha tradução para
+
+214
+00:07:57,095 --> 00:08:00,895
+pins na UML. Pin quer dizer literalmente
+
+215
+00:07:59,595 --> 00:08:03,495
+alfinete.
+
+216
+00:08:00,895 --> 00:08:05,895
+Então alfinetes são nós de objeto
+
+217
+00:08:03,495 --> 00:08:07,697
+que eles representam ou uma saída de uma
+
+218
+00:08:05,895 --> 00:08:09,397
+ação ou uma
+
+219
+00:08:07,697 --> 00:08:11,197
+para uma ação.
+
+220
+00:08:09,397 --> 00:08:13,797
+Então, quando representa uma saída, um
+
+221
+00:08:11,197 --> 00:08:16,097
+alfinete ele recebe os resultados da
+
+222
+00:08:13,797 --> 00:08:16,997
+ação, os valores resultantes daquela
+
+223
+00:08:16,097 --> 00:08:18,597
+ação.
+
+224
+00:08:16,997 --> 00:08:20,997
+E quando representa uma entrada, um
+
+225
+00:08:18,597 --> 00:08:22,797
+alfinete ele fornece valores para aquela
+
+226
+00:08:20,997 --> 00:08:23,997
+ação.
+
+227
+00:08:22,797 --> 00:08:26,297
+Então aqui nós temos dois exemplos de
+
+228
+00:08:23,997 --> 00:08:28,097
+alfinetes. Então aqui o alfinete é
+
+229
+00:08:26,297 --> 00:08:29,997
+representado como nó de objeto
+
+230
+00:08:28,097 --> 00:08:31,797
+tradicional e no segundo exemplo, no
+
+231
+00:08:29,997 --> 00:08:34,097
+segundo exemplo embaixo, eles são
+
+232
+00:08:31,797 --> 00:08:38,697
+representados hã
+
+233
+00:08:34,097 --> 00:08:41,597
+colados à ação de saída ou ação de
+
+234
+00:08:38,697 --> 00:08:43,597
+entrada. O exemplo é o mesmo. São duas
+
+235
+00:08:41,597 --> 00:08:46,297
+opções, duas alternativas para utilizar
+
+236
+00:08:43,597 --> 00:08:48,897
+alfinetes. Então a ação de de atender
+
+237
+00:08:46,297 --> 00:08:50,197
+pedido gera como saída o nó de objeto da
+
+238
+00:08:48,897 --> 00:08:52,397
+classe pedido
+
+239
+00:08:50,197 --> 00:08:54,297
+e a ação enviar pedido recebe como
+
+240
+00:08:52,397 --> 00:08:55,697
+entrada um nó de objeto da classe
+
+241
+00:08:54,297 --> 00:08:58,697
+pedido.
+
+242
+00:08:55,697 --> 00:09:01,097
+Hã, o mesmo ocorre no exemplo de baixo.
+
+243
+00:08:58,697 --> 00:09:04,097
+A ação atender pedido gera um objeto da
+
+244
+00:09:01,097 --> 00:09:07,297
+classe pedido como saída e a ação de
+
+245
+00:09:04,097 --> 00:09:09,697
+enviar pedido recebe como entrada um nó
+
+246
+00:09:07,297 --> 00:09:11,797
+de objeto da classe pedido.
+
+247
+00:09:09,697 --> 00:09:13,797
+Então a ação de atender pedido gera um
+
+248
+00:09:11,797 --> 00:09:15,797
+objeto da classe pedido e a ação de
+
+249
+00:09:13,797 --> 00:09:18,197
+enviar pedido trabalha com esse objeto
+
+250
+00:09:15,797 --> 00:09:18,197
+gerado.
+
+251
+00:09:18,697 --> 00:09:21,397
+Hã,
+
+252
+00:09:19,797 --> 00:09:24,497
+os nós de objetos, eles podem ter
+
+253
+00:09:21,397 --> 00:09:26,897
+estados. Em algumas situações pode ser
+
+254
+00:09:24,497 --> 00:09:27,997
+útil determinar o estado de um nó de
+
+255
+00:09:26,897 --> 00:09:29,797
+objeto.
+
+256
+00:09:27,997 --> 00:09:31,197
+Então aqui nós demos continuidade ao
+
+257
+00:09:29,797 --> 00:09:34,597
+exemplo anterior.
+
+258
+00:09:31,197 --> 00:09:37,897
+Então hã após executar a ação analisar
+
+259
+00:09:34,597 --> 00:09:40,797
+pedido, gera-se como saída um objeto da
+
+260
+00:09:37,897 --> 00:09:43,497
+classe pedido e ele o estado dele é
+
+261
+00:09:40,797 --> 00:09:44,997
+aceito. O pedido foi analisado e foi
+
+262
+00:09:43,497 --> 00:09:47,897
+aceito.
+
+263
+00:09:44,997 --> 00:09:49,597
+Hã, esse pedido ele é recebido como
+
+264
+00:09:47,897 --> 00:09:52,697
+entrada
+
+265
+00:09:49,597 --> 00:09:55,897
+pela ação atender pedido e o estado
+
+266
+00:09:52,697 --> 00:09:58,797
+desse do nó de objeto ainda é aceito.
+
+267
+00:09:55,897 --> 00:10:02,497
+Mas após o a ação atender pedido ser
+
+268
+00:09:58,797 --> 00:10:05,297
+executado, ela vai gerar como saída
+
+269
+00:10:02,497 --> 00:10:06,997
+um um nó de objeto da classe pedido. Ele
+
+270
+00:10:05,297 --> 00:10:09,898
+não vai ser gerado nesse caso, ele vai
+
+271
+00:10:06,997 --> 00:10:11,198
+ser só alterado e e estado passa a ser
+
+272
+00:10:09,898 --> 00:10:14,898
+atendido.
+
+273
+00:10:11,198 --> 00:10:17,498
+Esse mesmo nó de objeto é recebido pela
+
+274
+00:10:14,898 --> 00:10:19,698
+ação de enviar pedido, que recebe o nó
+
+275
+00:10:17,498 --> 00:10:21,598
+de objeto da classe pedido ainda com
+
+276
+00:10:19,698 --> 00:10:23,798
+estado atendido.
+
+277
+00:10:21,598 --> 00:10:25,898
+Então aqui nós temos um exemplo de hã
+
+278
+00:10:23,798 --> 00:10:28,098
+nós de objetos com seus estados
+
+279
+00:10:25,898 --> 00:10:30,598
+representados. Isso facilita a
+
+280
+00:10:28,098 --> 00:10:32,498
+compreensão do
+
+281
+00:10:30,598 --> 00:10:34,398
+qual qual papel está sendo desempenhado
+
+282
+00:10:32,498 --> 00:10:36,898
+pelo nó de objeto em uma determinada
+
+283
+00:10:34,398 --> 00:10:36,898
+situação.
+
+284
+00:10:37,198 --> 00:10:40,898
+Hã, eu também posso aplicar efeitos
+
+285
+00:10:39,298 --> 00:10:43,098
+sobre os nós de objeto.
+
+286
+00:10:40,898 --> 00:10:45,898
+E eles deixam mais claro
+
+287
+00:10:43,098 --> 00:10:47,798
+o que está ocorrendo naquele fluxo de
+
+288
+00:10:45,898 --> 00:10:49,398
+objetos específicos.
+
+289
+00:10:47,798 --> 00:10:50,998
+Então os efeitos eles podem ser de
+
+290
+00:10:49,398 --> 00:10:52,898
+entrada ou de saída
+
+291
+00:10:50,998 --> 00:10:56,298
+e basicamente eles podem ser do tipo
+
+292
+00:10:52,898 --> 00:10:58,498
+create, read, update ou delete. Ou seja,
+
+293
+00:10:56,298 --> 00:11:01,398
+eu posso hã os efeitos podem representar
+
+294
+00:10:58,498 --> 00:11:03,098
+a criação de um objeto, a leitura dos
+
+295
+00:11:01,398 --> 00:11:05,198
+valores de um objeto, a leitura de seus
+
+296
+00:11:03,098 --> 00:11:07,998
+atributos, a atualização de seus
+
+297
+00:11:05,198 --> 00:11:11,698
+atributos ou a destruição dos objetos.
+
+298
+00:11:07,998 --> 00:11:14,398
+O efeito create ele só é possível na nas
+
+299
+00:11:11,698 --> 00:11:15,698
+ações de uma ação, aliás, nas saídas de
+
+300
+00:11:14,398 --> 00:11:17,498
+uma ação.
+
+301
+00:11:15,698 --> 00:11:19,098
+Somente na saída de uma ação um objeto
+
+302
+00:11:17,498 --> 00:11:21,798
+pode ser criado.
+
+303
+00:11:19,098 --> 00:11:24,198
+E o efeito delete é só somente na
+
+304
+00:11:21,798 --> 00:11:26,598
+entrada de uma ação. Vamos ver exemplos
+
+305
+00:11:24,198 --> 00:11:26,598
+disso.
+
+306
+00:11:26,698 --> 00:11:31,698
+Então aqui nós temos alguns eh uns
+
+307
+00:11:29,398 --> 00:11:34,098
+exemplos de efeito sobre nós de objeto.
+
+308
+00:11:31,698 --> 00:11:37,698
+Então aqui eu
+
+309
+00:11:34,098 --> 00:11:39,598
+continuei hã o exemplo que havia sido
+
+310
+00:11:37,698 --> 00:11:41,398
+mostrado anteriormente sobre análise e
+
+311
+00:11:39,598 --> 00:11:42,798
+atendimento de um pedido
+
+312
+00:11:41,398 --> 00:11:44,198
+em que
+
+313
+00:11:42,798 --> 00:11:46,698
+hã
+
+314
+00:11:44,198 --> 00:11:47,898
+a ação de analisar pedido gera como
+
+315
+00:11:46,698 --> 00:11:50,198
+saída
+
+316
+00:11:47,898 --> 00:11:51,698
+o nó de objeto da classe pedido. Ele vai
+
+317
+00:11:50,198 --> 00:11:54,098
+ter o estado aceito, ele vai possuir o
+
+318
+00:11:51,698 --> 00:11:55,698
+estado aceito, mas aqui eu tenho um
+
+319
+00:11:54,098 --> 00:11:57,098
+efeito
+
+320
+00:11:55,698 --> 00:11:59,198
+sobre aquele nó de objeto. Eu estou
+
+321
+00:11:57,098 --> 00:12:00,598
+dizendo que esse objeto ele foi criado,
+
+322
+00:11:59,198 --> 00:12:01,998
+ele foi construído a partir desse
+
+323
+00:12:00,598 --> 00:12:04,598
+momento.
+
+324
+00:12:01,998 --> 00:12:08,198
+Em seguida, o mesmo nó de objeto da
+
+325
+00:12:04,598 --> 00:12:10,198
+classe pedido é recebido como entrada
+
+326
+00:12:08,198 --> 00:12:11,898
+pela ação de atender pedido.
+
+327
+00:12:10,198 --> 00:12:14,299
+E aqui o efeito que está ocorrendo sobre
+
+328
+00:12:11,898 --> 00:12:17,099
+o nó de objeto é o de leitura.
+
+329
+00:12:14,299 --> 00:12:18,099
+A ação de atender pedido está lendo o
+
+330
+00:12:17,099 --> 00:12:20,099
+pedido
+
+331
+00:12:18,099 --> 00:12:22,399
+em questão.
+
+332
+00:12:20,099 --> 00:12:23,799
+E aqui nós temos novamente nós temos um
+
+333
+00:12:22,399 --> 00:12:26,199
+um outro exemplo de diagrama de
+
+334
+00:12:23,799 --> 00:12:28,999
+atividades, dessa vez enfocando a
+
+335
+00:12:26,199 --> 00:12:30,999
+atividade de realizar depósito referente
+
+336
+00:12:28,999 --> 00:12:33,199
+ao caso de uso realizar depósito,
+
+337
+00:12:30,999 --> 00:12:34,999
+onde eu tenho nós de objetos com
+
+338
+00:12:33,199 --> 00:12:37,099
+efeitos.
+
+339
+00:12:34,999 --> 00:12:38,299
+Então eu tenho duas partições de
+
+340
+00:12:37,099 --> 00:12:39,799
+atividade, uma representando o
+
+341
+00:12:38,299 --> 00:12:41,699
+funcionário, outra representando o
+
+342
+00:12:39,799 --> 00:12:43,299
+sistema, as ações do funcionário e as
+
+343
+00:12:41,699 --> 00:12:47,599
+ações do sistema.
+
+344
+00:12:43,299 --> 00:12:48,999
+Então os o a atividade se inicia com o
+
+345
+00:12:47,599 --> 00:12:50,399
+funcionário informando o número da
+
+346
+00:12:48,999 --> 00:12:52,899
+conta.
+
+347
+00:12:50,399 --> 00:12:55,299
+Em resposta o sistema ele consulta a
+
+348
+00:12:52,899 --> 00:12:56,999
+conta referente a quele número.
+
+349
+00:12:55,299 --> 00:12:58,699
+Aqui vocês podem ver que está sendo
+
+350
+00:12:56,999 --> 00:13:01,899
+consultado o objeto da classe conta
+
+351
+00:12:58,699 --> 00:13:03,999
+comum e o efeito desse fluxo de objetos
+
+352
+00:13:01,899 --> 00:13:05,599
+é o de leitura. Então estou lendo
+
+353
+00:13:03,999 --> 00:13:07,699
+valores daquele objeto.
+
+354
+00:13:05,599 --> 00:13:09,399
+Em seguida eu passo para o nó de decisão
+
+355
+00:13:07,699 --> 00:13:10,899
+onde eu verifico se a conta for
+
+356
+00:13:09,399 --> 00:13:13,099
+inválida,
+
+357
+00:13:10,899 --> 00:13:15,299
+aquele aquela conta não for encontrada,
+
+358
+00:13:13,099 --> 00:13:17,099
+então se encerra a atividade. Já se a
+
+359
+00:13:15,299 --> 00:13:19,299
+conta for válida, então se passa para a
+
+360
+00:13:17,099 --> 00:13:22,299
+ação de solicitar valor
+
+361
+00:13:19,299 --> 00:13:24,499
+e ah se volta o fluxo volta para a
+
+362
+00:13:22,299 --> 00:13:27,299
+partição do funcionário, que vai
+
+363
+00:13:24,499 --> 00:13:29,499
+informar o valor para depósito.
+
+364
+00:13:27,299 --> 00:13:32,199
+Após o valor ser depositado for ser
+
+365
+00:13:29,499 --> 00:13:34,699
+informado, o fluxo de controle volta
+
+366
+00:13:32,199 --> 00:13:37,299
+para a partição do sistema, onde o
+
+367
+00:13:34,699 --> 00:13:38,699
+sistema irá executar a ação de somar o
+
+368
+00:13:37,299 --> 00:13:40,599
+valor ao saldo.
+
+369
+00:13:38,699 --> 00:13:42,499
+Então há um fluxo de objetos para o nó
+
+370
+00:13:40,599 --> 00:13:45,699
+de objeto da classe conta comum
+
+371
+00:13:42,499 --> 00:13:48,699
+que tem como efeito ah
+
+372
+00:13:45,699 --> 00:13:51,899
+o um update. Significa que os valores
+
+373
+00:13:48,699 --> 00:13:54,799
+desse objeto estão sendo atualizados.
+
+374
+00:13:51,899 --> 00:13:56,499
+Após o movimento é registrado, o
+
+375
+00:13:54,799 --> 00:13:59,299
+movimento relativo ao depósito é
+
+376
+00:13:56,499 --> 00:14:01,699
+registrado e há um novo fluxo de objetos
+
+377
+00:13:59,299 --> 00:14:03,999
+para um objeto da classe movimento.
+
+378
+00:14:01,699 --> 00:14:05,799
+Notem que o fluxo de objetos possui o
+
+379
+00:14:03,999 --> 00:14:06,799
+efeito create, quer dizer que o objeto
+
+380
+00:14:05,799 --> 00:14:08,799
+da classe movimento está sendo
+
+381
+00:14:06,799 --> 00:14:12,499
+instanciado nesse momento.
+
+382
+00:14:08,799 --> 00:14:15,399
+Após isso a atividade se encerra.
+
+383
+00:14:12,499 --> 00:14:17,501
+Então nós terminamos mais essa aula
+
+384
+00:14:15,399 --> 00:14:20,101
+sobre diagrama de atividades.
+
+385
+00:14:17,501 --> 00:14:23,201
+Eu espero que esse conteúdo tenha sido
+
+386
+00:14:20,101 --> 00:14:26,901
+útil para vocês. Se vocês gostaram desse
+
+387
+00:14:23,201 --> 00:14:28,801
+vídeo, eu peço que vocês deem like,
+
+388
+00:14:26,901 --> 00:14:31,501
+compartilhem com quem possa se
+
+389
+00:14:28,801 --> 00:14:34,701
+interessar sobre esse conteúdo.
+
+390
+00:14:31,501 --> 00:14:38,301
+E se vocês acharem
+
+391
+00:14:34,701 --> 00:14:40,401
+esse considerar esse vídeo útil
+
+392
+00:14:38,301 --> 00:14:42,301
+e se ainda não estão inscritos no canal,
+
+393
+00:14:40,401 --> 00:14:46,101
+eu peço que se inscrevam.
+
+394
+00:14:42,301 --> 00:14:46,101
+Obrigado pela atenção.
+

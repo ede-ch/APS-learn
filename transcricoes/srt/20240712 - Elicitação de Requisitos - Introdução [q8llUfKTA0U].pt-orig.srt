@@ -1,0 +1,3088 @@
+1
+00:00:01,000 --> 00:00:05,120
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,840 --> 00:00:07,160
+de software com ênfase em uml Eu sou
+
+3
+00:00:05,120 --> 00:00:08,840
+professor jis GES e eu já atuo na área
+
+4
+00:00:07,160 --> 00:00:10,679
+de modelagem de software há vários anos
+
+5
+00:00:08,840 --> 00:00:12,280
+eu tenho quatro Dios publicados sobre o
+
+6
+00:00:10,679 --> 00:00:13,719
+assunto e eu já ministrei diversas
+
+7
+00:00:12,280 --> 00:00:15,080
+palestras e cursos técnicos sobre
+
+8
+00:00:13,719 --> 00:00:17,960
+modelagem de software utilizando a
+
+9
+00:00:15,080 --> 00:00:20,320
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,960 --> 00:00:23,240
+continuidade ao tema sobre engenharia de
+
+11
+00:00:20,320 --> 00:00:26,640
+requisitos dessa vez enfocando
+
+12
+00:00:23,240 --> 00:00:29,439
+elicitação de requisitos eu vou nessa
+
+13
+00:00:26,640 --> 00:00:32,960
+aula dar uma introdução inicial a
+
+14
+00:00:29,439 --> 00:00:35,440
+respeito desse tema Então vamos iniciar
+
+15
+00:00:32,960 --> 00:00:35,440
+o nosso
+
+16
+00:00:36,120 --> 00:00:42,239
+vídeo então
+
+17
+00:00:38,719 --> 00:00:42,239
+ah retomando
+
+18
+00:00:43,000 --> 00:00:50,079
+a a inaria de requisitos é na minha
+
+19
+00:00:47,000 --> 00:00:52,199
+opinião a área mais importante da higiia
+
+20
+00:00:50,079 --> 00:00:55,039
+de software por quê Porque ela
+
+21
+00:00:52,199 --> 00:00:59,120
+estabelece o que precisa ser feito ela
+
+22
+00:00:55,039 --> 00:01:01,920
+identifica o problema não é possível
+
+23
+00:00:59,120 --> 00:01:04,760
+desenvolver uma solução correta E
+
+24
+00:01:01,920 --> 00:01:06,920
+adequada sem conhecer o problema
+
+25
+00:01:04,760 --> 00:01:08,640
+corretamente então por isso eu considero
+
+26
+00:01:06,920 --> 00:01:11,000
+engen requisitos a mais importante de
+
+27
+00:01:08,640 --> 00:01:13,520
+todas dentro da engenheria de software
+
+28
+00:01:11,000 --> 00:01:15,520
+porque ela estabelece o alicerce a base
+
+29
+00:01:13,520 --> 00:01:19,159
+a partir da qual todo o software será
+
+30
+00:01:15,520 --> 00:01:21,560
+construído a higia de requisitos Como já
+
+31
+00:01:19,159 --> 00:01:23,880
+falei em outras aulas ela se divide em
+
+32
+00:01:21,560 --> 00:01:26,119
+quatro fases principais elicitação de
+
+33
+00:01:23,880 --> 00:01:27,479
+requisitos análise de requisitos
+
+34
+00:01:26,119 --> 00:01:32,439
+especificação de requisitos e
+
+35
+00:01:27,479 --> 00:01:34,360
+verificação de requisitos da El ação nós
+
+36
+00:01:32,439 --> 00:01:36,159
+identificamos nós identificamos
+
+37
+00:01:34,360 --> 00:01:38,159
+requisitos levantamos os requisitos
+
+38
+00:01:36,159 --> 00:01:40,880
+descobrimos os requisitos necessários ao
+
+39
+00:01:38,159 --> 00:01:43,560
+software na análise esses requisitos
+
+40
+00:01:40,880 --> 00:01:46,520
+eles são como Rob já diz analisados ou
+
+41
+00:01:43,560 --> 00:01:49,560
+seja ã os requisitos são transformados
+
+42
+00:01:46,520 --> 00:01:52,320
+em requisitos de usuário e para
+
+43
+00:01:49,560 --> 00:01:56,360
+requisitos de sistema e eu faço uma
+
+44
+00:01:52,320 --> 00:02:00,520
+série de verificações para determinar se
+
+45
+00:01:56,360 --> 00:02:04,840
+ã os requisitos estão corretos completos
+
+46
+00:02:00,520 --> 00:02:06,719
+hã sem conflitos esse tipo de coisa Ah a
+
+47
+00:02:04,840 --> 00:02:09,440
+especificação de requisitos ela funciona
+
+48
+00:02:06,719 --> 00:02:12,200
+em paralelo Qual é licitação e comal a
+
+49
+00:02:09,440 --> 00:02:14,599
+análise basicamente é a documentação dos
+
+50
+00:02:12,200 --> 00:02:16,920
+requisitos que vão ser identificados e a
+
+51
+00:02:14,599 --> 00:02:20,080
+validação de requisitos eu faço uma
+
+52
+00:02:16,920 --> 00:02:22,519
+última inspeção ou claro um conjunto de
+
+53
+00:02:20,080 --> 00:02:24,760
+inspeções para determinar se realmente
+
+54
+00:02:22,519 --> 00:02:27,080
+os requisitos estão corretos se eles não
+
+55
+00:02:24,760 --> 00:02:30,280
+eh se eles não estão não t conflitos
+
+56
+00:02:27,080 --> 00:02:32,120
+entre si se eles não têm ã seres estão
+
+57
+00:02:30,280 --> 00:02:35,239
+consistentes se eles estão completos
+
+58
+00:02:32,120 --> 00:02:37,160
+eles não contêm anomalias mas na aula de
+
+59
+00:02:35,239 --> 00:02:40,680
+hoje eu vou iniciar a falar sobre
+
+60
+00:02:37,160 --> 00:02:42,440
+elicitação de requisitos eu vou hoje dar
+
+61
+00:02:40,680 --> 00:02:44,800
+uma introdução sobre licitação de
+
+62
+00:02:42,440 --> 00:02:47,519
+requisitos e nas próximas aulas vou
+
+63
+00:02:44,800 --> 00:02:49,879
+falar sobre H algumas das diversas
+
+64
+00:02:47,519 --> 00:02:52,080
+técnicas de
+
+65
+00:02:49,879 --> 00:02:54,120
+elicitação bom vamos iniciar nosso
+
+66
+00:02:52,080 --> 00:02:57,000
+conteúdo
+
+67
+00:02:54,120 --> 00:02:58,360
+então aqui eu inicio com uma pequena
+
+68
+00:02:57,000 --> 00:03:02,720
+historinha do
+
+69
+00:02:58,360 --> 00:03:07,000
+Gilbert do criado pelo Scott Adams onde
+
+70
+00:03:02,720 --> 00:03:08,640
+a Alice ela vai entrevistar um usuário
+
+71
+00:03:07,000 --> 00:03:10,120
+ela fala eu preciso saber do seus
+
+72
+00:03:08,640 --> 00:03:13,120
+requisitos antes que eu comece a
+
+73
+00:03:10,120 --> 00:03:15,319
+projetar o software primeiramente o que
+
+74
+00:03:13,120 --> 00:03:17,440
+você está querendo fazer aí o usuário
+
+75
+00:03:15,319 --> 00:03:20,360
+fala eu estou tentando fazer você
+
+76
+00:03:17,440 --> 00:03:21,599
+projetar meu software eu quero dizer o
+
+77
+00:03:20,360 --> 00:03:24,159
+que você está querendo fazer com o
+
+78
+00:03:21,599 --> 00:03:25,480
+software e ele responde eu não vou saber
+
+79
+00:03:24,159 --> 00:03:27,519
+o que eu estou querendo fazer até que
+
+80
+00:03:25,480 --> 00:03:31,120
+você me diga o que o software pode fazer
+
+81
+00:03:27,519 --> 00:03:32,840
+e a fala isso na sua cabeça dura o
+
+82
+00:03:31,120 --> 00:03:34,799
+software pode fazer qualquer coisa que
+
+83
+00:03:32,840 --> 00:03:38,480
+eu projete que ele
+
+84
+00:03:34,799 --> 00:03:41,040
+faça aí tem alguns minutos de silêncio e
+
+85
+00:03:38,480 --> 00:03:43,959
+o usuário fala você pode projetá-lo para
+
+86
+00:03:41,040 --> 00:03:46,879
+que ele lhe diga os meus requisitos
+
+87
+00:03:43,959 --> 00:03:51,120
+bom é claro que
+
+88
+00:03:46,879 --> 00:03:54,560
+essa historinha é uma piadinha mas ela
+
+89
+00:03:51,120 --> 00:03:57,040
+ilustra a dificuldade em descobrir os
+
+90
+00:03:54,560 --> 00:04:00,920
+requisitos e levantar e elicitar os
+
+91
+00:03:57,040 --> 00:04:03,879
+requisitos e destaca a ade que os
+
+92
+00:04:00,920 --> 00:04:06,280
+usuários muitas vezes T de conseguir
+
+93
+00:04:03,879 --> 00:04:09,360
+expressar as suas necessidades de
+
+94
+00:04:06,280 --> 00:04:11,640
+conseguir comunicar o que eles precisam
+
+95
+00:04:09,360 --> 00:04:15,600
+e alguns
+
+96
+00:04:11,640 --> 00:04:17,720
+casos eles não nem mesmo
+
+97
+00:04:15,600 --> 00:04:19,519
+conseguem conceber todas as
+
+98
+00:04:17,720 --> 00:04:21,680
+possibilidades que o software poderia
+
+99
+00:04:19,519 --> 00:04:26,120
+oferecer para
+
+100
+00:04:21,680 --> 00:04:29,199
+eles bom Opa eu voltei uma lâmina Então
+
+101
+00:04:26,120 --> 00:04:31,520
+vamos falar sobre o que é elicitação na
+
+102
+00:04:29,199 --> 00:04:33,960
+verdade a palavra correta seria
+
+103
+00:04:31,520 --> 00:04:37,800
+eliciação que é uma palavra que já
+
+104
+00:04:33,960 --> 00:04:40,000
+existe no português há muito tempo ela é
+
+105
+00:04:37,800 --> 00:04:43,520
+obviamente derivada do latim como a
+
+106
+00:04:40,000 --> 00:04:45,919
+maioria dos termos em português já que o
+
+107
+00:04:43,520 --> 00:04:49,120
+português é uma língua neolatina
+
+108
+00:04:45,919 --> 00:04:54,039
+acontece que elicitação com c com aliás
+
+109
+00:04:49,120 --> 00:04:56,160
+com T ela veio da língua inglesa porque
+
+110
+00:04:54,039 --> 00:04:58,280
+o inglês embora em Essência seja uma
+
+111
+00:04:56,160 --> 00:05:00,440
+língua Germânica ele tem uma influência
+
+112
+00:04:58,280 --> 00:05:03,560
+latina muito forte
+
+113
+00:05:00,440 --> 00:05:06,440
+então eles pegaram o mesmo termo a mesma
+
+114
+00:05:03,560 --> 00:05:07,880
+origem a mesma palavra Latina e criaram
+
+115
+00:05:06,440 --> 00:05:10,560
+o termo
+
+116
+00:05:07,880 --> 00:05:13,680
+elicitation e começaram a utilizar esse
+
+117
+00:05:10,560 --> 00:05:16,639
+termo para tratar de elicitação de
+
+118
+00:05:13,680 --> 00:05:18,000
+requisitos da eles publicaram artigos
+
+119
+00:05:16,639 --> 00:05:21,080
+esses artigos foram traduzidos em
+
+120
+00:05:18,000 --> 00:05:23,440
+português e aí os tradutores talvez não
+
+121
+00:05:21,080 --> 00:05:25,600
+conhecessem o termo iniciação porque era
+
+122
+00:05:23,440 --> 00:05:27,639
+um termo Talvez um pouco arcaico talvez
+
+123
+00:05:25,600 --> 00:05:31,160
+não muito utilizado então Eles
+
+124
+00:05:27,639 --> 00:05:33,759
+resolveram criar o termo eles citação e
+
+125
+00:05:31,160 --> 00:05:37,360
+entrou português então o termo mais
+
+126
+00:05:33,759 --> 00:05:39,880
+comumente utilizado mas Nós criamos um
+
+127
+00:05:37,360 --> 00:05:41,840
+termo novo do inglês para uma palavra
+
+128
+00:05:39,880 --> 00:05:43,840
+que já existia em português que era até
+
+129
+00:05:41,840 --> 00:05:44,680
+um pouco mais simples não era elicitação
+
+130
+00:05:43,840 --> 00:05:46,840
+era
+
+131
+00:05:44,680 --> 00:05:49,560
+iniciação Mas de qualquer forma o mais
+
+132
+00:05:46,840 --> 00:05:51,800
+correto seria eliciação mas todo mundo
+
+133
+00:05:49,560 --> 00:05:53,080
+ou quase todo mundo na área de de gên de
+
+134
+00:05:51,800 --> 00:05:55,560
+requisito fala em
+
+135
+00:05:53,080 --> 00:05:56,880
+elicitação Então nós vamos trabalhar com
+
+136
+00:05:55,560 --> 00:06:00,560
+esse
+
+137
+00:05:56,880 --> 00:06:04,840
+tema então basicamente elicita
+
+138
+00:06:00,560 --> 00:06:09,199
+significa elucidar ou trazer à tona algo
+
+139
+00:06:04,840 --> 00:06:11,440
+que está latente ou que possui potencial
+
+140
+00:06:09,199 --> 00:06:15,319
+também pode querer dizer tornar visível
+
+141
+00:06:11,440 --> 00:06:15,319
+ou extrair algo como
+
+142
+00:06:15,919 --> 00:06:21,440
+informação bom a elicitação de
+
+143
+00:06:19,599 --> 00:06:23,319
+requisitos como eu falei ela também é
+
+144
+00:06:21,440 --> 00:06:26,160
+chamada de levantamento de requisitos e
+
+145
+00:06:23,319 --> 00:06:30,680
+descoberta de requisitos entre outros
+
+146
+00:06:26,160 --> 00:06:32,919
+termos e ela tem por ob identificar as
+
+147
+00:06:30,680 --> 00:06:35,080
+necessidades das partes interessadas
+
+148
+00:06:32,919 --> 00:06:37,199
+partes interessadas são todas as pessoas
+
+149
+00:06:35,080 --> 00:06:39,479
+que têm interesse no desenvolvimento do
+
+150
+00:06:37,199 --> 00:06:41,080
+produto ou que serão afetadas por eles
+
+151
+00:06:39,479 --> 00:06:42,680
+Isso inclui até mesmo a equipe de
+
+152
+00:06:41,080 --> 00:06:45,759
+desenvolvimento porque ela tem interesse
+
+153
+00:06:42,680 --> 00:06:48,160
+no desenvolvimento só então a ilação de
+
+154
+00:06:45,759 --> 00:06:51,479
+requisitos ela procura identificar os
+
+155
+00:06:48,160 --> 00:06:54,319
+requisitos que o software deverá
+
+156
+00:06:51,479 --> 00:06:56,000
+satisfazer e obviamente os requisitos
+
+157
+00:06:54,319 --> 00:06:58,680
+eles precisam ser bem compreendidos e
+
+158
+00:06:56,000 --> 00:07:01,520
+bem definidos porque senão o projeto
+
+159
+00:06:58,680 --> 00:07:01,520
+muito provavelmente
+
+160
+00:07:01,639 --> 00:07:06,000
+fracassará se os requisitos não forem
+
+161
+00:07:04,160 --> 00:07:07,919
+bem compreendidos não tiverem sido bem
+
+162
+00:07:06,000 --> 00:07:11,560
+definidos dificilmente
+
+163
+00:07:07,919 --> 00:07:13,319
+o produto desenvolvido satisfará o
+
+164
+00:07:11,560 --> 00:07:16,000
+cliente bom
+
+165
+00:07:13,319 --> 00:07:18,639
+Ah então os erros de especificação de
+
+166
+00:07:16,000 --> 00:07:21,440
+requisitos costuma implicar em
+
+167
+00:07:18,639 --> 00:07:25,680
+retrabalho aumentos do orçamento e
+
+168
+00:07:21,440 --> 00:07:28,560
+atraso do cronograma e dependendo do
+
+169
+00:07:25,680 --> 00:07:30,520
+grau desses erros e do momento em que
+
+170
+00:07:28,560 --> 00:07:34,639
+eles forem descobertos
+
+171
+00:07:30,520 --> 00:07:38,720
+impo pode ser muito alto e caro e pode
+
+172
+00:07:34,639 --> 00:07:38,720
+causar até mesmo o fracasso do
+
+173
+00:07:39,599 --> 00:07:45,280
+projeto então obviamente nós concluímos
+
+174
+00:07:42,440 --> 00:07:49,159
+que ele citar requisitos é uma tarefa
+
+175
+00:07:45,280 --> 00:07:51,879
+essencial deve ser muito bem feita Mas
+
+176
+00:07:49,159 --> 00:07:54,840
+ela é uma tarefa um tanto
+
+177
+00:07:51,879 --> 00:07:59,919
+difícil por
+
+178
+00:07:54,840 --> 00:08:02,440
+qu o engiro de requisitos tem trabalho
+
+179
+00:07:59,919 --> 00:08:06,479
+de transformar um conjunto de conceitos
+
+180
+00:08:02,440 --> 00:08:09,199
+vagos nebulosos mal formulados em
+
+181
+00:08:06,479 --> 00:08:12,120
+conceitos Concretos e compreensíveis
+
+182
+00:08:09,199 --> 00:08:15,560
+isso não é uma tarefa fácil
+
+183
+00:08:12,120 --> 00:08:17,599
+ah por quê por diversos motivos por
+
+184
+00:08:15,560 --> 00:08:19,919
+exemplo os clientes eles não conseguem
+
+185
+00:08:17,599 --> 00:08:21,440
+expressar as suas necessidades de forma
+
+186
+00:08:19,919 --> 00:08:24,639
+Clara
+
+187
+00:08:21,440 --> 00:08:25,479
+ah das muitas vezes eles nem ao menos
+
+188
+00:08:24,639 --> 00:08:28,199
+sabem
+
+189
+00:08:25,479 --> 00:08:30,360
+ã nem ao menos conceberam essas
+
+190
+00:08:28,199 --> 00:08:33,760
+necessidades completamente às vezes eles
+
+191
+00:08:30,360 --> 00:08:36,080
+têm ideias vagas e não conseguiram
+
+192
+00:08:33,760 --> 00:08:39,120
+formular não conseguiram pensar em todas
+
+193
+00:08:36,080 --> 00:08:42,640
+as necessidades que eles poderiam
+
+194
+00:08:39,120 --> 00:08:45,080
+ter então Existem várias situações em
+
+195
+00:08:42,640 --> 00:08:47,800
+que as partes eh interessadas elas não
+
+196
+00:08:45,080 --> 00:08:50,399
+têm certeza do que elas querem e elas
+
+197
+00:08:47,800 --> 00:08:52,080
+não conseguem enxergar as possibilidades
+
+198
+00:08:50,399 --> 00:08:54,720
+reais que o software poderia
+
+199
+00:08:52,080 --> 00:08:59,560
+proporcionar a elas ao setor em que elas
+
+200
+00:08:54,720 --> 00:08:59,560
+trabalham e a empresa como um todo
+
+201
+00:09:01,279 --> 00:09:04,959
+então muitas vezes é necessário que o
+
+202
+00:09:03,240 --> 00:09:07,760
+gen requisitos ele preste uma uma
+
+203
+00:09:04,959 --> 00:09:10,360
+espécie de Consultoria ele precisa
+
+204
+00:09:07,760 --> 00:09:11,920
+auxiliar as partes interessadas de forma
+
+205
+00:09:10,360 --> 00:09:14,680
+que elas possam definir as suas
+
+206
+00:09:11,920 --> 00:09:17,800
+necessidades para isso se usa várias
+
+207
+00:09:14,680 --> 00:09:19,640
+técnicas por exemplo tempestade cerebral
+
+208
+00:09:17,800 --> 00:09:23,120
+grupo focal que a gente vai estudar mais
+
+209
+00:09:19,640 --> 00:09:25,040
+mais para frente e o engo de requisitos
+
+210
+00:09:23,120 --> 00:09:27,120
+muit às vezes ele precisa sugerir muitas
+
+211
+00:09:25,040 --> 00:09:27,839
+funcionalidades para o software que vai
+
+212
+00:09:27,120 --> 00:09:30,680
+ser
+
+213
+00:09:27,839 --> 00:09:33,839
+desenvolvido funci idades essas que em
+
+214
+00:09:30,680 --> 00:09:35,920
+geral não passaram pela pela cabeça do
+
+215
+00:09:33,839 --> 00:09:39,040
+das partes interessadas eles não haviam
+
+216
+00:09:35,920 --> 00:09:41,560
+concebido essas
+
+217
+00:09:39,040 --> 00:09:43,240
+possibilidades Então como falei muitas
+
+218
+00:09:41,560 --> 00:09:46,399
+vezes é preciso prestar uma espécie de
+
+219
+00:09:43,240 --> 00:09:49,880
+consultoria ao cliente por quê Porque é
+
+220
+00:09:46,399 --> 00:09:51,920
+necessário muitas vezes reestruturar e
+
+221
+00:09:49,880 --> 00:09:55,040
+melhorar a forma como a informação é
+
+222
+00:09:51,920 --> 00:09:58,320
+produzida e gerida na empresa de forma a
+
+223
+00:09:55,040 --> 00:10:00,240
+que a empresa ela se torne mais
+
+224
+00:09:58,320 --> 00:10:02,279
+competitiva que ela tenha um tempo de
+
+225
+00:10:00,240 --> 00:10:04,720
+resposta mais rápido que ela consiga
+
+226
+00:10:02,279 --> 00:10:09,760
+apresentar que ela consiga trabalhar eh
+
+227
+00:10:04,720 --> 00:10:12,519
+com informações que auxilie a a ela
+
+228
+00:10:09,760 --> 00:10:12,519
+tomar decisões
+
+229
+00:10:12,959 --> 00:10:18,160
+Ah então o Ino de requisitos ele tem que
+
+230
+00:10:16,800 --> 00:10:21,920
+reformular a forma como essas
+
+231
+00:10:18,160 --> 00:10:24,640
+informações são apresentadas produzidas
+
+232
+00:10:21,920 --> 00:10:28,200
+e consumidas
+
+233
+00:10:24,640 --> 00:10:29,839
+e pegar as informações combiná-las e
+
+234
+00:10:28,200 --> 00:10:32,160
+apresentá-las de tal forma que elas
+
+235
+00:10:29,839 --> 00:10:34,480
+possam ser melhor aproveitadas e que
+
+236
+00:10:32,160 --> 00:10:36,639
+possam ser utilizadas por organização
+
+237
+00:10:34,480 --> 00:10:38,959
+para que ela se possa ser mais
+
+238
+00:10:36,639 --> 00:10:41,240
+competitiva
+
+239
+00:10:38,959 --> 00:10:43,600
+Ah então por que é necessária essa
+
+240
+00:10:41,240 --> 00:10:45,360
+consultoria porque muitas vezes o
+
+241
+00:10:43,600 --> 00:10:48,440
+cliente ele não possui conhecimento
+
+242
+00:10:45,360 --> 00:10:51,000
+suficiente para conseguir conceber
+
+243
+00:10:48,440 --> 00:10:53,560
+conseguir imaginar os benefícios que o
+
+244
+00:10:51,000 --> 00:10:55,920
+software poderia proporcionar a ele e a
+
+245
+00:10:53,560 --> 00:11:00,279
+empresa
+
+246
+00:10:55,920 --> 00:11:03,279
+Ah então Eh essa consult
+
+247
+00:11:00,279 --> 00:11:05,639
+na verdade em muitas situações é o que o
+
+248
+00:11:03,279 --> 00:11:07,800
+cliente espera é o que as partes
+
+249
+00:11:05,639 --> 00:11:10,839
+interessadas esperam que o g requisitos
+
+250
+00:11:07,800 --> 00:11:14,560
+faça eles não esperam simplesmente uma
+
+251
+00:11:10,839 --> 00:11:18,440
+informatização eles querem uma melhoria
+
+252
+00:11:14,560 --> 00:11:21,760
+da forma como a um determinado setor da
+
+253
+00:11:18,440 --> 00:11:25,560
+empresa funciona então eles muitas vezes
+
+254
+00:11:21,760 --> 00:11:27,639
+aceitam a maioria das sugestões
+
+255
+00:11:25,560 --> 00:11:31,240
+com bastante
+
+256
+00:11:27,639 --> 00:11:33,839
+facilidade mas um outro extremo em que
+
+257
+00:11:31,240 --> 00:11:36,480
+os clientes eles não aceitam essas
+
+258
+00:11:33,839 --> 00:11:39,040
+sugestões eles dizem não nós vamos
+
+259
+00:11:36,480 --> 00:11:41,040
+informatizar mas a empresa vai continuar
+
+260
+00:11:39,040 --> 00:11:44,160
+trabalhando do jeito que sempre
+
+261
+00:11:41,040 --> 00:11:47,360
+trabalhou então eles não aceitam certas
+
+262
+00:11:44,160 --> 00:11:50,200
+sugestões de mudança Então para que
+
+263
+00:11:47,360 --> 00:11:52,639
+informatizar porque na verdade nós
+
+264
+00:11:50,200 --> 00:11:56,720
+desenvolvemos software para tornar as
+
+265
+00:11:52,639 --> 00:11:59,279
+empresas mais competitivas mais rápidas
+
+266
+00:11:56,720 --> 00:12:00,760
+melhores nós desenvolvemos software de
+
+267
+00:11:59,279 --> 00:12:02,880
+forma que a informação flua de maneira
+
+268
+00:12:00,760 --> 00:12:04,959
+mais rápida seja combinada de maneira
+
+269
+00:12:02,880 --> 00:12:07,839
+que ela possa auxiliar a
+
+270
+00:12:04,959 --> 00:12:09,240
+empresa simplesmente informatizar mas
+
+271
+00:12:07,839 --> 00:12:12,760
+continuar mantendo a forma como a
+
+272
+00:12:09,240 --> 00:12:14,720
+informação é produzida ã não auxilia
+
+273
+00:12:12,760 --> 00:12:16,000
+muito a empresa a informação vai est um
+
+274
+00:12:14,720 --> 00:12:18,519
+pouco mais
+
+275
+00:12:16,000 --> 00:12:21,600
+organizada Talvez os relatórios os
+
+276
+00:12:18,519 --> 00:12:23,760
+resultados sai um pouco mais rápido mas
+
+277
+00:12:21,600 --> 00:12:26,279
+é somente isso a empresa não vai se
+
+278
+00:12:23,760 --> 00:12:28,399
+tornar mais competitiva não vai não vai
+
+279
+00:12:26,279 --> 00:12:29,800
+se tornar melhor só fazendo isso na
+
+280
+00:12:28,399 --> 00:12:31,600
+verdade se for para fazer esse tipo de
+
+281
+00:12:29,800 --> 00:12:33,360
+coisa nem precisa criar o software dá
+
+282
+00:12:31,600 --> 00:12:36,600
+para fazer tudo com planilhas
+
+283
+00:12:33,360 --> 00:12:39,120
+eletrônicas na maioria das vezes certo
+
+284
+00:12:36,600 --> 00:12:41,639
+então o software ele tem que acrescentar
+
+285
+00:12:39,120 --> 00:12:44,600
+é por isso que o ingiro de requisitos
+
+286
+00:12:41,639 --> 00:12:46,760
+ele tem que extrair as funcionalidades
+
+287
+00:12:44,600 --> 00:12:50,240
+dos das suas partes interessadas e
+
+288
+00:12:46,760 --> 00:12:54,680
+sugerir muitas dessas funcionalidades a
+
+289
+00:12:50,240 --> 00:12:57,279
+eles bom ah o outro grande problema que
+
+290
+00:12:54,680 --> 00:12:59,880
+a elicitação de requisitos enfrenta é
+
+291
+00:12:57,279 --> 00:13:02,320
+relativo à comunicação
+
+292
+00:12:59,880 --> 00:13:04,880
+Ah eu costumo dizer que nós não falamos
+
+293
+00:13:02,320 --> 00:13:08,920
+a mesma língua nós falamos dialetos
+
+294
+00:13:04,880 --> 00:13:12,240
+semelhantes por quê Porque os termos
+
+295
+00:13:08,920 --> 00:13:15,760
+utilizados pelos profissionais de áreas
+
+296
+00:13:12,240 --> 00:13:19,760
+distintas costumam ser empregados ter
+
+297
+00:13:15,760 --> 00:13:23,320
+significados ã e sentidos bastante
+
+298
+00:13:19,760 --> 00:13:26,279
+diferentes o exemplo compilar o que é
+
+299
+00:13:23,320 --> 00:13:29,959
+compilar compilar é verificar se a
+
+300
+00:13:26,279 --> 00:13:33,040
+síntese do código está correta é o Que
+
+301
+00:13:29,959 --> 00:13:34,760
+Nós pensamos nós da área de computação
+
+302
+00:13:33,040 --> 00:13:37,639
+Agora se vocês foram falar em termo
+
+303
+00:13:34,760 --> 00:13:40,199
+compilar para editor de livros pro
+
+304
+00:13:37,639 --> 00:13:43,000
+bibliotecário pro advogado ele vai
+
+305
+00:13:40,199 --> 00:13:46,720
+tentar vai entender compilar como sendo
+
+306
+00:13:43,000 --> 00:13:49,160
+a a criação de um livro O termo é
+
+307
+00:13:46,720 --> 00:13:51,639
+utilizado de forma diferente a mesma
+
+308
+00:13:49,160 --> 00:13:53,399
+coisa a palavra servidor para nós
+
+309
+00:13:51,639 --> 00:13:55,360
+servidor nós vamos pensar Opa é uma
+
+310
+00:13:53,399 --> 00:13:56,959
+máquina que suporta o serviço que roda o
+
+311
+00:13:55,360 --> 00:14:00,600
+software que oferece o serviço a outras
+
+312
+00:13:56,959 --> 00:14:02,399
+máquinas clientes né né o servidor de
+
+313
+00:14:00,600 --> 00:14:04,720
+arquivos o servidor de banco de dados o
+
+314
+00:14:02,399 --> 00:14:06,680
+servidor web o servidor de comunicação
+
+315
+00:14:04,720 --> 00:14:09,639
+eles servidores
+
+316
+00:14:06,680 --> 00:14:11,720
+Ah mas para pessoas por exemplo que
+
+317
+00:14:09,639 --> 00:14:14,120
+trabalham no serviço público eles podem
+
+318
+00:14:11,720 --> 00:14:17,759
+entender servidor Como funcionário que o
+
+319
+00:14:14,120 --> 00:14:21,160
+funcionário concursado por exemplo Então
+
+320
+00:14:17,759 --> 00:14:23,360
+as palavras elas H podem ter vários
+
+321
+00:14:21,160 --> 00:14:25,399
+significados dependendo da área
+
+322
+00:14:23,360 --> 00:14:26,680
+dependendo do sentido que elas que elas
+
+323
+00:14:25,399 --> 00:14:29,120
+forem
+
+324
+00:14:26,680 --> 00:14:31,800
+empregadas na verdade o português é uma
+
+325
+00:14:29,120 --> 00:14:34,360
+língua muito rica então as palavras e já
+
+326
+00:14:31,800 --> 00:14:35,959
+existe Há muitos séculos Então as
+
+327
+00:14:34,360 --> 00:14:37,560
+palavras podem ter múltiplos
+
+328
+00:14:35,959 --> 00:14:39,120
+significados dependendo do contexto
+
+329
+00:14:37,560 --> 00:14:40,959
+dependendo da área que elas forem sendo
+
+330
+00:14:39,120 --> 00:14:44,160
+utilizadas e isso é um problema para
+
+331
+00:14:40,959 --> 00:14:44,160
+ineria requisitos
+
+332
+00:14:44,360 --> 00:14:50,040
+Ahã aliás fazendo o adendo né muitas
+
+333
+00:14:47,680 --> 00:14:52,519
+vezes essa questão eh também é
+
+334
+00:14:50,040 --> 00:14:55,519
+verdadeira de acordo com a região onde
+
+335
+00:14:52,519 --> 00:14:58,120
+as pessoas vivem e da sua faixa etária
+
+336
+00:14:55,519 --> 00:15:01,720
+entre outros fatores o nosso país o
+
+337
+00:14:58,120 --> 00:15:03,079
+Brasil é muito grande então e uma região
+
+338
+00:15:01,720 --> 00:15:04,839
+determinado termo pode ter um
+
+339
+00:15:03,079 --> 00:15:08,320
+significado e outra pode pode ser
+
+340
+00:15:04,839 --> 00:15:11,920
+pregada num sentido bastante diferente
+
+341
+00:15:08,320 --> 00:15:14,120
+Ah mas então Eh o problema do ingiro de
+
+342
+00:15:11,920 --> 00:15:15,759
+requisitos é que a maioria dos software
+
+343
+00:15:14,120 --> 00:15:19,480
+são desenvolvidos para pessoas de áreas
+
+344
+00:15:15,759 --> 00:15:20,720
+diferentes da computação e cada área ela
+
+345
+00:15:19,480 --> 00:15:24,120
+costuma
+
+346
+00:15:20,720 --> 00:15:27,199
+ah utilizar alguns determinados termos
+
+347
+00:15:24,120 --> 00:15:30,800
+de maneira específica para aquela área
+
+348
+00:15:27,199 --> 00:15:32,560
+Ahã então mesma Palavra ou expressão ela
+
+349
+00:15:30,800 --> 00:15:33,959
+pode ser interpretada de maneiras
+
+350
+00:15:32,560 --> 00:15:36,639
+diferentes por grupos de pessoas
+
+351
+00:15:33,959 --> 00:15:39,079
+diferentes e isso é particularmente
+
+352
+00:15:36,639 --> 00:15:42,079
+perigoso quando se emprega ou quando se
+
+353
+00:15:39,079 --> 00:15:43,519
+utiliza as gírias o uso de gírias é
+
+354
+00:15:42,079 --> 00:15:44,959
+muito perigoso na licitação de
+
+355
+00:15:43,519 --> 00:15:48,079
+requisitos porque as gírias elas
+
+356
+00:15:44,959 --> 00:15:51,120
+modificam muito o significado das
+
+357
+00:15:48,079 --> 00:15:53,759
+palavras por exemplo a palavra curtir
+
+358
+00:15:51,120 --> 00:15:55,720
+Originalmente curtir seria esticar um
+
+359
+00:15:53,759 --> 00:15:58,120
+couro ao sol para que ele não rachasse
+
+360
+00:15:55,720 --> 00:16:00,920
+para que Ele pudesse ser utilizado eh
+
+361
+00:15:58,120 --> 00:16:05,480
+com o tempo passou a ser utilizado
+
+362
+00:16:00,920 --> 00:16:07,639
+como no sentido de Sofrimento tá Ah
+
+363
+00:16:05,480 --> 00:16:09,680
+porque Teoricamente uma pessoa ficar
+
+364
+00:16:07,639 --> 00:16:11,519
+esticada ao sol não é agradável Mas
+
+365
+00:16:09,680 --> 00:16:13,800
+então o pessoal começou a falar o Fulano
+
+366
+00:16:11,519 --> 00:16:17,480
+está curtindo uma ressaca o Fulano
+
+367
+00:16:13,800 --> 00:16:19,519
+curtiu 10 dias de 10 anos de cadeia E aí
+
+368
+00:16:17,480 --> 00:16:21,440
+depois eu não sei por que motivo
+
+369
+00:16:19,519 --> 00:16:24,600
+exatamente a palavra passou a ter o
+
+370
+00:16:21,440 --> 00:16:27,480
+sentido de gostar eu estou curtindo uma
+
+371
+00:16:24,600 --> 00:16:29,560
+música Eu estou curtindo o livro eu
+
+372
+00:16:27,480 --> 00:16:34,079
+estou curtindo o filme esse tipo de
+
+373
+00:16:29,560 --> 00:16:35,880
+coisa então a a gíria modificou
+
+374
+00:16:34,079 --> 00:16:39,480
+completamente o sentido da
+
+375
+00:16:35,880 --> 00:16:42,399
+palavra Ah então não se deve empregar
+
+376
+00:16:39,480 --> 00:16:45,360
+gírias porque isso
+
+377
+00:16:42,399 --> 00:16:50,040
+causa pode causar
+
+378
+00:16:45,360 --> 00:16:53,199
+incompreensão pode eh causar ambiguidade
+
+379
+00:16:50,040 --> 00:16:55,720
+e também não se emprega gírias porque em
+
+380
+00:16:53,199 --> 00:16:58,920
+alguns ambientes isso pode causar uma má
+
+381
+00:16:55,720 --> 00:17:04,480
+impressão as pessoas podem não te ver
+
+382
+00:16:58,920 --> 00:17:07,520
+com seriedade se eh Se empregar giras
+
+383
+00:17:04,480 --> 00:17:09,640
+constantemente poem não não não
+
+384
+00:17:07,520 --> 00:17:11,919
+considerar a pessoa
+
+385
+00:17:09,640 --> 00:17:14,799
+uma pessoa
+
+386
+00:17:11,919 --> 00:17:17,280
+profissional bom mas
+
+387
+00:17:14,799 --> 00:17:20,600
+então uma maneira de contar esse
+
+388
+00:17:17,280 --> 00:17:22,919
+problema utilizar glossários a
+
+389
+00:17:20,600 --> 00:17:26,799
+elicitação de requisitos deve produzir
+
+390
+00:17:22,919 --> 00:17:28,280
+um glossário neste glossário cada termo
+
+391
+00:17:26,799 --> 00:17:29,840
+que é utilizado pelas partes
+
+392
+00:17:28,280 --> 00:17:32,960
+interessadas principalmente os termos
+
+393
+00:17:29,840 --> 00:17:35,919
+técnicos mas não limitados a esses
+
+394
+00:17:32,960 --> 00:17:37,240
+precisa estar contida no glossário deve
+
+395
+00:17:35,919 --> 00:17:40,840
+ter uma
+
+396
+00:17:37,240 --> 00:17:43,880
+definição que Estabeleça o significado
+
+397
+00:17:40,840 --> 00:17:47,160
+de cada termo de cada de cada expressão
+
+398
+00:17:43,880 --> 00:17:50,559
+para o domínio do problema e que se está
+
+399
+00:17:47,160 --> 00:17:53,000
+enfocando e somente aquela definição
+
+400
+00:17:50,559 --> 00:17:55,840
+deverá ser aceita por todas as partes
+
+401
+00:17:53,000 --> 00:17:58,840
+interessadas por todos os envolvidos no
+
+402
+00:17:55,840 --> 00:17:58,840
+projeto
+
+403
+00:17:59,320 --> 00:18:06,039
+então cada definição de glossário deve
+
+404
+00:18:02,600 --> 00:18:08,880
+Obrigatoriamente ser única e passível de
+
+405
+00:18:06,039 --> 00:18:12,720
+somente uma interpretação ela não pode
+
+406
+00:18:08,880 --> 00:18:14,600
+ser ambígua ambiguidade significa que
+
+407
+00:18:12,720 --> 00:18:17,720
+uma expressão pode ser interpretada de
+
+408
+00:18:14,600 --> 00:18:20,880
+mais uma maneira então o glossário ele
+
+409
+00:18:17,720 --> 00:18:23,400
+tem uma única definição passível de
+
+410
+00:18:20,880 --> 00:18:25,799
+somente uma interpretação e nenhum outro
+
+411
+00:18:23,400 --> 00:18:29,720
+significado pode ser aceito no contexto
+
+412
+00:18:25,799 --> 00:18:29,720
+do produto sobre desenvolvimento
+
+413
+00:18:29,960 --> 00:18:35,840
+ambiguidade é algo muito perigoso na
+
+414
+00:18:33,400 --> 00:18:39,799
+higiia de requisitos ambiguidade é algo
+
+415
+00:18:35,840 --> 00:18:41,840
+inaceitável que não pode passar não pode
+
+416
+00:18:39,799 --> 00:18:44,760
+ir não pode seguir para as outras fases
+
+417
+00:18:41,840 --> 00:18:47,360
+do desenvolvimento porque pode acarretar
+
+418
+00:18:44,760 --> 00:18:49,440
+ã o desenvolvimento errôneo de
+
+419
+00:18:47,360 --> 00:18:51,679
+funcionalidades e que não satisfaçam o
+
+420
+00:18:49,440 --> 00:18:53,720
+cliente então todas as partes
+
+421
+00:18:51,679 --> 00:18:56,360
+interessadas utilizando um glossário
+
+422
+00:18:53,720 --> 00:19:00,640
+terão um único entendimento sobre cada
+
+423
+00:18:56,360 --> 00:19:00,640
+um dos requisitos el citados
+
+424
+00:19:00,960 --> 00:19:04,200
+bom agora nós vamos falar sobre
+
+425
+00:19:02,600 --> 00:19:06,760
+identificação das partes interessadas
+
+426
+00:19:04,200 --> 00:19:09,320
+que deve ser uma das primeiras tarefas
+
+427
+00:19:06,760 --> 00:19:12,039
+ah a ser realizadas durante a igia de
+
+428
+00:19:09,320 --> 00:19:13,960
+quisitos antes mesmo de se aplicar a
+
+429
+00:19:12,039 --> 00:19:16,760
+maioria das técnicas de
+
+430
+00:19:13,960 --> 00:19:19,520
+licitação então identificar as partes
+
+431
+00:19:16,760 --> 00:19:22,080
+interessadas é uma tarefa essencial Isso
+
+432
+00:19:19,520 --> 00:19:24,480
+inclui também quais os papéis que essas
+
+433
+00:19:22,080 --> 00:19:27,240
+partes interessadas desempenho no
+
+434
+00:19:24,480 --> 00:19:29,880
+processo de desenvolvimento
+
+435
+00:19:27,240 --> 00:19:31,720
+ah como como eu falei a identificação
+
+436
+00:19:29,880 --> 00:19:34,240
+das partes interessadas da maioria das
+
+437
+00:19:31,720 --> 00:19:37,520
+vezes precisa ser feito antes de aplicar
+
+438
+00:19:34,240 --> 00:19:39,640
+técnicas de licitação de requisitos Ah
+
+439
+00:19:37,520 --> 00:19:41,600
+claro existem algumas técnicas que não
+
+440
+00:19:39,640 --> 00:19:43,440
+não necessariamente exigem que tu
+
+441
+00:19:41,600 --> 00:19:46,039
+interaja com as partes interessadas mas
+
+442
+00:19:43,440 --> 00:19:48,480
+a maioria das técnicas de licitação
+
+443
+00:19:46,039 --> 00:19:50,880
+exige essa
+
+444
+00:19:48,480 --> 00:19:53,840
+interação Então muitos dos requisitos
+
+445
+00:19:50,880 --> 00:19:55,400
+serão obtidos através de conversas
+
+446
+00:19:53,840 --> 00:19:57,280
+através de interações com as partes
+
+447
+00:19:55,400 --> 00:19:59,799
+interessadas então identificar essas
+
+448
+00:19:57,280 --> 00:20:03,520
+partes interessadas é muito importante
+
+449
+00:19:59,799 --> 00:20:05,679
+para geria de requisitos como um todo
+
+450
+00:20:03,520 --> 00:20:08,360
+Ahã
+
+451
+00:20:05,679 --> 00:20:11,440
+Então eu preciso identificar as partes
+
+452
+00:20:08,360 --> 00:20:13,280
+interessadas Isso inclui Quais são os
+
+453
+00:20:11,440 --> 00:20:15,520
+papéis que elas desempenham dentro da
+
+454
+00:20:13,280 --> 00:20:18,400
+empresa dentro da organização os
+
+455
+00:20:15,520 --> 00:20:20,880
+departamentos onde elas trabalham Como
+
+456
+00:20:18,400 --> 00:20:22,760
+Elas serão afetadas pelo produto isso é
+
+457
+00:20:20,880 --> 00:20:24,640
+bastante importante as pessoas que serão
+
+458
+00:20:22,760 --> 00:20:27,960
+bastante afetados pelo produto é
+
+459
+00:20:24,640 --> 00:20:29,880
+importante trazer elas pro nosso lado
+
+460
+00:20:27,960 --> 00:20:31,559
+mesmo que se se trata de usuários finais
+
+461
+00:20:29,880 --> 00:20:35,840
+que vão poder
+
+462
+00:20:31,559 --> 00:20:37,919
+ã que tem pouca ã poder tem pouco poder
+
+463
+00:20:35,840 --> 00:20:41,520
+de decisão Mas eles irão utilizar o
+
+464
+00:20:37,919 --> 00:20:43,919
+software Então é bom trazer essas essas
+
+465
+00:20:41,520 --> 00:20:46,280
+partes interessadas pro nosso lado
+
+466
+00:20:43,919 --> 00:20:48,600
+porque muitas vezes elas não gostam do
+
+467
+00:20:46,280 --> 00:20:49,960
+do software novo sobre desenvolvimento
+
+468
+00:20:48,600 --> 00:20:51,880
+elas podem já estar utilizando o
+
+469
+00:20:49,960 --> 00:20:54,480
+software antigo que mesmo que que tenha
+
+470
+00:20:51,880 --> 00:20:56,360
+erros elas já sabe como ele funciona e
+
+471
+00:20:54,480 --> 00:20:58,799
+elas não gostam da ideia de ter que
+
+472
+00:20:56,360 --> 00:21:00,559
+aprender um software novo elas sab sabe
+
+473
+00:20:58,799 --> 00:21:03,200
+que vai demorar para aprender que no
+
+474
+00:21:00,559 --> 00:21:07,240
+começo ocorrerão Possivelmente
+
+475
+00:21:03,200 --> 00:21:09,640
+ã alguns problemas ela sabe que elas vão
+
+476
+00:21:07,240 --> 00:21:11,080
+ter que sacrificar Talvez um final de
+
+477
+00:21:09,640 --> 00:21:13,720
+semana para aprender a utilizar o
+
+478
+00:21:11,080 --> 00:21:15,640
+software e então elas podem não gostar
+
+479
+00:21:13,720 --> 00:21:17,240
+da ideia do software novo então é
+
+480
+00:21:15,640 --> 00:21:20,200
+importante identificar essas partes
+
+481
+00:21:17,240 --> 00:21:23,120
+interessadas e tentar convencer elas de
+
+482
+00:21:20,200 --> 00:21:26,200
+que o software vai melhorar a vida delas
+
+483
+00:21:23,120 --> 00:21:28,640
+e ajudar a expressar que elas expressem
+
+484
+00:21:26,200 --> 00:21:30,320
+as necessidades que elas têm E também o
+
+485
+00:21:28,640 --> 00:21:33,000
+que poderia ser melhorado em relação ao
+
+486
+00:21:30,320 --> 00:21:35,360
+software antigo mesmo que elas tenham
+
+487
+00:21:33,000 --> 00:21:38,400
+pouco poder de decisão identificar essas
+
+488
+00:21:35,360 --> 00:21:40,320
+pessoas é muito importante também eu
+
+489
+00:21:38,400 --> 00:21:42,200
+preciso saber qual é o conhecimento que
+
+490
+00:21:40,320 --> 00:21:44,080
+essas partes interessadas possuem sobre
+
+491
+00:21:42,200 --> 00:21:46,320
+o determinado setor ou determinado
+
+492
+00:21:44,080 --> 00:21:49,039
+processo eu preciso identificar usuários
+
+493
+00:21:46,320 --> 00:21:51,240
+Chaves ou seja usuários que T bastante
+
+494
+00:21:49,039 --> 00:21:52,720
+conhecimento sobre um determinado setor
+
+495
+00:21:51,240 --> 00:21:54,400
+sobre um determinado processo
+
+496
+00:21:52,720 --> 00:21:55,679
+determinado departamento da empresa
+
+497
+00:21:54,400 --> 00:21:57,440
+muitas vezes esse tipo de parte
+
+498
+00:21:55,679 --> 00:21:59,559
+interessada tem mais conhecimento que o
+
+499
+00:21:57,440 --> 00:22:02,039
+próprio chefe que o próprio presidente
+
+500
+00:21:59,559 --> 00:22:03,840
+que o próprio dono da organização sobre
+
+501
+00:22:02,039 --> 00:22:06,720
+aquele setor específico
+
+502
+00:22:03,840 --> 00:22:08,559
+dela eu também tenho que identificar a
+
+503
+00:22:06,720 --> 00:22:11,720
+capacidade que essa parte interessada
+
+504
+00:22:08,559 --> 00:22:15,799
+tem de decidir sobre questões relativas
+
+505
+00:22:11,720 --> 00:22:20,720
+ao produto quem decide quem tem poder de
+
+506
+00:22:15,799 --> 00:22:23,600
+ã dar o voto de Minerva de aprovar isso
+
+507
+00:22:20,720 --> 00:22:25,720
+é importante e principalmente como essas
+
+508
+00:22:23,600 --> 00:22:27,320
+partes interessadas elas podem auxiliar
+
+509
+00:22:25,720 --> 00:22:30,320
+e Influenciar no processo de
+
+510
+00:22:27,320 --> 00:22:30,320
+desenvolvimento
+
+511
+00:22:31,039 --> 00:22:36,360
+Além disso eu não posso me ater somente
+
+512
+00:22:33,159 --> 00:22:38,480
+às partes interessadas internas eu tenho
+
+513
+00:22:36,360 --> 00:22:40,880
+que investigar o domínio do negócio para
+
+514
+00:22:38,480 --> 00:22:43,960
+que eu possa identificar possíveis
+
+515
+00:22:40,880 --> 00:22:46,279
+acionistas fornecedores clientes que
+
+516
+00:22:43,960 --> 00:22:48,600
+irão eh que poderão utilizar o meu
+
+517
+00:22:46,279 --> 00:22:51,480
+software também ou ser afetado pelo
+
+518
+00:22:48,600 --> 00:22:54,200
+produto que eu estou
+
+519
+00:22:51,480 --> 00:22:55,640
+desenvolvendo órgãos governamentais que
+
+520
+00:22:54,200 --> 00:22:58,559
+estabelecem leis que precisam ser
+
+521
+00:22:55,640 --> 00:23:01,840
+seguidas leis regras do negócio
+
+522
+00:22:58,559 --> 00:23:03,760
+entidades reguladoras do mesmo sentido
+
+523
+00:23:01,840 --> 00:23:05,640
+órgãos de controle associações
+
+524
+00:23:03,760 --> 00:23:07,960
+sindicatos e outras possíveis
+
+525
+00:23:05,640 --> 00:23:10,960
+instituições é importante identificar
+
+526
+00:23:07,960 --> 00:23:10,960
+esse tipo de parte
+
+527
+00:23:11,000 --> 00:23:16,159
+interessada então a identificação da
+
+528
+00:23:13,320 --> 00:23:18,360
+parte das partes interessados exige que
+
+529
+00:23:16,159 --> 00:23:21,159
+nós analisemos a estrutura da
+
+530
+00:23:18,360 --> 00:23:23,720
+organização os processos organizacionais
+
+531
+00:23:21,159 --> 00:23:26,279
+e as necessidades do
+
+532
+00:23:23,720 --> 00:23:28,840
+negócio aqui eu tenho uma
+
+533
+00:23:26,279 --> 00:23:32,159
+figurinha sobre a análise da das partes
+
+534
+00:23:28,840 --> 00:23:34,520
+interessadas então A análise das partes
+
+535
+00:23:32,159 --> 00:23:38,240
+das partes interessadas é o processo de
+
+536
+00:23:34,520 --> 00:23:41,880
+compreender quem tem o interesse real e
+
+537
+00:23:38,240 --> 00:23:43,960
+uma um esforço de mudança e trabalhar
+
+538
+00:23:41,880 --> 00:23:45,799
+com essas pessoas para garantir sucesso
+
+539
+00:23:43,960 --> 00:23:48,039
+então algumas perguntas que devem ser
+
+540
+00:23:45,799 --> 00:23:50,159
+feitas quem tem o interesse real nesse
+
+541
+00:23:48,039 --> 00:23:53,600
+projeto
+
+542
+00:23:50,159 --> 00:23:58,840
+ah essas essas pessoas Elas irão nos
+
+543
+00:23:53,600 --> 00:24:01,559
+apoiar o que H há nesse software nesse
+
+544
+00:23:58,840 --> 00:24:04,640
+produto que seja do interesse delas que
+
+545
+00:24:01,559 --> 00:24:07,000
+irá afetá-las de alguma maneira e como
+
+546
+00:24:04,640 --> 00:24:09,159
+eu me mantenho conectado com
+
+547
+00:24:07,000 --> 00:24:12,919
+elas são algumas perguntas que tem que
+
+548
+00:24:09,159 --> 00:24:16,559
+se fazer durante a análise de das partes
+
+549
+00:24:12,919 --> 00:24:18,279
+interessadas bom H falar um pouquinho
+
+550
+00:24:16,559 --> 00:24:20,840
+sobre técnicas de modelagem
+
+551
+00:24:18,279 --> 00:24:23,279
+organizacional uma forma de identificar
+
+552
+00:24:20,840 --> 00:24:25,679
+as partes eh interessadas e compreender
+
+553
+00:24:23,279 --> 00:24:27,840
+a organização como um todo é trabalhar
+
+554
+00:24:25,679 --> 00:24:31,200
+com técnicas de modelagem organizacional
+
+555
+00:24:27,840 --> 00:24:33,200
+e de processos algumas delas são
+
+556
+00:24:31,200 --> 00:24:35,360
+organogramas matrizes de partes
+
+557
+00:24:33,200 --> 00:24:37,399
+interessadas ou matrizes de
+
+558
+00:24:35,360 --> 00:24:39,840
+stakeholders stakeholder é o termo
+
+559
+00:24:37,399 --> 00:24:43,080
+inglês para parte interessado diagramas
+
+560
+00:24:39,840 --> 00:24:45,080
+de cebola diagramas BPMN e diagramas de
+
+561
+00:24:43,080 --> 00:24:47,159
+atividade nós vamos estudar algumas
+
+562
+00:24:45,080 --> 00:24:49,679
+dessas técnicas dessa
+
+563
+00:24:47,159 --> 00:24:51,799
+aula então falar um pouquinho sobre
+
+564
+00:24:49,679 --> 00:24:53,960
+organogramas os organogramas
+
+565
+00:24:51,799 --> 00:24:56,159
+essencialmente eles demonstram como a
+
+566
+00:24:53,960 --> 00:24:58,960
+organização está estruturada
+
+567
+00:24:56,159 --> 00:25:01,760
+hierarquicamente Então ela apresenta os
+
+568
+00:24:58,960 --> 00:25:03,080
+setores as divisões os departamentos da
+
+569
+00:25:01,760 --> 00:25:06,240
+da organização
+
+570
+00:25:03,080 --> 00:25:09,080
+ah e também destacam quais divisões
+
+571
+00:25:06,240 --> 00:25:12,640
+podem ter alguma predominância sobre
+
+572
+00:25:09,080 --> 00:25:14,840
+outras então produzir o orgama ajuda a
+
+573
+00:25:12,640 --> 00:25:17,440
+identificar onde estão as partes
+
+574
+00:25:14,840 --> 00:25:20,000
+interessadas mais importantes ou seja as
+
+575
+00:25:17,440 --> 00:25:21,679
+que têm maior poder de decisão e também
+
+576
+00:25:20,000 --> 00:25:24,559
+quais partes interessadas TM mais
+
+577
+00:25:21,679 --> 00:25:27,919
+influência sobre produto ou sobre outras
+
+578
+00:25:24,559 --> 00:25:27,919
+partes interessadas
+
+579
+00:25:28,520 --> 00:25:32,559
+Então os fatores que precisam ser
+
+580
+00:25:29,960 --> 00:25:34,520
+considerados para cada parte interessada
+
+581
+00:25:32,559 --> 00:25:37,039
+Qual é a influência da parte interessada
+
+582
+00:25:34,520 --> 00:25:39,440
+com relação ao projeto com relação à
+
+583
+00:25:37,039 --> 00:25:42,080
+organização com relação a outras partes
+
+584
+00:25:39,440 --> 00:25:45,159
+interessadas e qual é a autoridade da
+
+585
+00:25:42,080 --> 00:25:49,039
+parte interessada para aprovar entregas
+
+586
+00:25:45,159 --> 00:25:51,440
+entregas de do do software e mudanças
+
+587
+00:25:49,039 --> 00:25:51,440
+dos seus
+
+588
+00:25:52,000 --> 00:25:58,679
+requisitos bom Aqui nós temos o exemplo
+
+589
+00:25:54,880 --> 00:26:00,799
+de organograma
+
+590
+00:25:58,679 --> 00:26:04,279
+aqui eu eu estou identificando uma
+
+591
+00:26:00,799 --> 00:26:06,559
+empresa de entregas mundiais que eu vou
+
+592
+00:26:04,279 --> 00:26:10,760
+utilizar em alguns em algumas aulas como
+
+593
+00:26:06,559 --> 00:26:13,240
+estudo de caso então é uma empresa que
+
+594
+00:26:10,760 --> 00:26:17,039
+garante entregar Encomendas em qualquer
+
+595
+00:26:13,240 --> 00:26:19,919
+parte do mundo então ela possui filiais
+
+596
+00:26:17,039 --> 00:26:22,600
+espalhados por diversos países e vários
+
+597
+00:26:19,919 --> 00:26:25,320
+países terão várias filiais e quando ela
+
+598
+00:26:22,600 --> 00:26:28,480
+não cobre uma região ela tem eh contatos
+
+599
+00:26:25,320 --> 00:26:30,720
+com distribuidoras parceiras então esse
+
+600
+00:26:28,480 --> 00:26:33,440
+organ esse organograma ele é formado da
+
+601
+00:26:30,720 --> 00:26:36,880
+seguinte forma nós temos uma divisão que
+
+602
+00:26:33,440 --> 00:26:39,640
+representa a presidência Ah uma alta
+
+603
+00:26:36,880 --> 00:26:41,880
+diretoria e um conjunto de secretárias
+
+604
+00:26:39,640 --> 00:26:43,640
+de alto nível que apoia a presidência e
+
+605
+00:26:41,880 --> 00:26:47,000
+essa alta
+
+606
+00:26:43,640 --> 00:26:48,679
+diretoria depois nós temos três eh
+
+607
+00:26:47,000 --> 00:26:50,880
+gerências principais ou três
+
+608
+00:26:48,679 --> 00:26:52,679
+departamentos principais ou três
+
+609
+00:26:50,880 --> 00:26:54,640
+divisões principais que são a gerência
+
+610
+00:26:52,679 --> 00:26:56,640
+de comendas a gerência administrativa e
+
+611
+00:26:54,640 --> 00:27:01,320
+a gerência financeira a gerência de
+
+612
+00:26:56,640 --> 00:27:02,960
+comendas obviamente trabalha com o Ah o
+
+613
+00:27:01,320 --> 00:27:04,600
+serviço que é ofertado paraa empresa que
+
+614
+00:27:02,960 --> 00:27:07,279
+é a entrega de encomendas propriamente
+
+615
+00:27:04,600 --> 00:27:08,799
+DIT bom a gerência de encomendas ela se
+
+616
+00:27:07,279 --> 00:27:10,679
+divide em departamento de filiais e o
+
+617
+00:27:08,799 --> 00:27:12,399
+departamento de distribuidoras parceiras
+
+618
+00:27:10,679 --> 00:27:15,000
+Porque como falei em algumas situações é
+
+619
+00:27:12,399 --> 00:27:17,799
+necessário ã estabelecer parcerias com
+
+620
+00:27:15,000 --> 00:27:20,600
+outras distribuidoras e o departamento
+
+621
+00:27:17,799 --> 00:27:22,600
+de filiais ela Gere uma série de filiais
+
+622
+00:27:20,600 --> 00:27:25,279
+cada filial tem um setor de encomendas o
+
+623
+00:27:22,600 --> 00:27:27,559
+setor de entregas e encaminhamentos o
+
+624
+00:27:25,279 --> 00:27:28,760
+setor de RG de recursos humanos e o
+
+625
+00:27:27,559 --> 00:27:32,360
+setor
+
+626
+00:27:28,760 --> 00:27:34,640
+sa já gerência administrativa ela tem o
+
+627
+00:27:32,360 --> 00:27:36,720
+departamento de R principal departamento
+
+628
+00:27:34,640 --> 00:27:38,840
+de recursos humanos e Departamento de
+
+629
+00:27:36,720 --> 00:27:40,679
+Tecnologia de Informação ela gera esses
+
+630
+00:27:38,840 --> 00:27:42,440
+dois departamentos e a gerência
+
+631
+00:27:40,679 --> 00:27:44,360
+financeira ela trabalha com o
+
+632
+00:27:42,440 --> 00:27:46,399
+departamento de
+
+633
+00:27:44,360 --> 00:27:49,880
+contabilidade bom então isso aqui é o
+
+634
+00:27:46,399 --> 00:27:53,360
+organograma simples de uma empresa para
+
+635
+00:27:49,880 --> 00:27:53,360
+auxiliar identificar as partes
+
+636
+00:27:53,840 --> 00:27:59,279
+interessadas uma outra forma que pode
+
+637
+00:27:56,919 --> 00:28:01,799
+ser utilizada em para é produzir
+
+638
+00:27:59,279 --> 00:28:04,200
+matrizes de partes interessadas aqui eu
+
+639
+00:28:01,799 --> 00:28:05,480
+tenho uma um exemplo de matriz de uma
+
+640
+00:28:04,200 --> 00:28:08,039
+estrutura de Matriz de partes
+
+641
+00:28:05,480 --> 00:28:13,159
+interessada inspirada no
+
+642
+00:28:08,039 --> 00:28:16,440
+babo onde eu represento uma matriz
+
+643
+00:28:13,159 --> 00:28:18,399
+considerando ã dois itens que é a
+
+644
+00:28:16,440 --> 00:28:20,799
+influência da parte interessada que vai
+
+645
+00:28:18,399 --> 00:28:22,919
+de baixo a alto e o impacto sobre a
+
+646
+00:28:20,799 --> 00:28:25,640
+parte interessada a o impacto do
+
+647
+00:28:22,919 --> 00:28:29,200
+software ã sobre a parte interessada que
+
+648
+00:28:25,640 --> 00:28:32,760
+também irá de baixo a alto então nós
+
+649
+00:28:29,200 --> 00:28:36,320
+temos a primeira divisão eh contei
+
+650
+00:28:32,760 --> 00:28:39,600
+a as partes interessadas que tem inf
+
+651
+00:28:36,320 --> 00:28:42,880
+pouca influência eh sobre o o produto
+
+652
+00:28:39,600 --> 00:28:45,640
+que está em desenvolvimento e que não
+
+653
+00:28:42,880 --> 00:28:48,679
+vai sofrer um impacto muito grande então
+
+654
+00:28:45,640 --> 00:28:51,600
+deve se monitorar se essa influência ou
+
+655
+00:28:48,679 --> 00:28:52,960
+o impacto da parte interessada não vai
+
+656
+00:28:51,600 --> 00:28:55,840
+se
+
+657
+00:28:52,960 --> 00:28:58,640
+alterar nós temos pessoas nós temos
+
+658
+00:28:55,840 --> 00:29:01,360
+partes interessadas com alta influência
+
+659
+00:28:58,640 --> 00:29:02,720
+mas que serão pouco impactadas então
+
+660
+00:29:01,360 --> 00:29:06,120
+tenho que garantir que a parte
+
+661
+00:29:02,720 --> 00:29:09,960
+interessada vai permanecer satisfeita eu
+
+662
+00:29:06,120 --> 00:29:13,159
+tenho partes interessadas com alta
+
+663
+00:29:09,960 --> 00:29:16,480
+Ah que vão sofrer um alto impacto mas
+
+664
+00:29:13,159 --> 00:29:18,679
+que tem pouca influência Então são
+
+665
+00:29:16,480 --> 00:29:20,559
+basicamente os os usuários finais que
+
+666
+00:29:18,679 --> 00:29:22,679
+vai utilizar vai utilizar o software
+
+667
+00:29:20,559 --> 00:29:24,799
+quando ele estiver pronto então tenho
+
+668
+00:29:22,679 --> 00:29:27,120
+que tentar manter essas pessoas
+
+669
+00:29:24,799 --> 00:29:31,279
+informadas sobre a evolução do projeto
+
+670
+00:29:27,120 --> 00:29:34,120
+de tal forma que eu consiga evitar que
+
+671
+00:29:31,279 --> 00:29:37,519
+elas se sintam ansiosas ou menosprezadas
+
+672
+00:29:34,120 --> 00:29:40,080
+pela falta de controle e nós temos asos
+
+673
+00:29:37,519 --> 00:29:42,039
+interessados que T alta influência e que
+
+674
+00:29:40,080 --> 00:29:45,080
+terão um alto impacto sofrerão um alto
+
+675
+00:29:42,039 --> 00:29:46,679
+impacto do produto Então essas são as
+
+676
+00:29:45,080 --> 00:29:48,880
+pessoas que eu tenho que trabalhar o
+
+677
+00:29:46,679 --> 00:29:50,919
+mais próximo possível para garantir que
+
+678
+00:29:48,880 --> 00:29:53,320
+elas estejam de acordo com o que está
+
+679
+00:29:50,919 --> 00:29:57,039
+sendo desenvolvido que apoia as mudanças
+
+680
+00:29:53,320 --> 00:30:00,600
+e que nos forneçam informações
+
+681
+00:29:57,039 --> 00:30:00,600
+e pareceres
+
+682
+00:30:01,080 --> 00:30:06,320
+feedbacks Aqui nós temos o exemplo de
+
+683
+00:30:03,760 --> 00:30:08,480
+aplicação dessa Matriz de partes
+
+684
+00:30:06,320 --> 00:30:12,000
+interessadas
+
+685
+00:30:08,480 --> 00:30:13,080
+eh para o sistema de empresas de
+
+686
+00:30:12,000 --> 00:30:17,519
+entregas
+
+687
+00:30:13,080 --> 00:30:19,240
+mundiais então aqui eu identifiquei que
+
+688
+00:30:17,519 --> 00:30:21,679
+as partes interessadas com baixa
+
+689
+00:30:19,240 --> 00:30:24,080
+influência e baixo Impacto que sofreram
+
+690
+00:30:21,679 --> 00:30:25,919
+baixo Impacto são os funcionários que
+
+691
+00:30:24,080 --> 00:30:28,279
+terão pouco ou nenhuma interação com o
+
+692
+00:30:25,919 --> 00:30:30,559
+software como os funcionários trabal das
+
+693
+00:30:28,279 --> 00:30:32,760
+gerências administrativas e financeiras
+
+694
+00:30:30,559 --> 00:30:34,720
+as partes interessadas que terão que
+
+695
+00:30:32,760 --> 00:30:36,799
+terão alta influência mas que sofrerão
+
+696
+00:30:34,720 --> 00:30:40,000
+pouco Impacto são essencialmente o
+
+697
+00:30:36,799 --> 00:30:42,880
+presidente e os membros da alta
+
+698
+00:30:40,000 --> 00:30:44,480
+diretoria as pessoas que terão pouca
+
+699
+00:30:42,880 --> 00:30:46,960
+influência mas que sofrer um alto
+
+700
+00:30:44,480 --> 00:30:48,679
+impacto serão as secretárias os
+
+701
+00:30:46,960 --> 00:30:51,399
+funcionários menores dos departamentos
+
+702
+00:30:48,679 --> 00:30:53,960
+de encomendas e dos departamentos de
+
+703
+00:30:51,399 --> 00:30:55,600
+distribuidoras parceiras e a lei é claro
+
+704
+00:30:53,960 --> 00:30:58,120
+das pessoas que trabalham nas diversas
+
+705
+00:30:55,600 --> 00:31:01,399
+filiais da empresa e as pessoas que
+
+706
+00:30:58,120 --> 00:31:04,760
+terão ah forte influência e que sofrerão
+
+707
+00:31:01,399 --> 00:31:08,159
+os um forte impacto do produto são o
+
+708
+00:31:04,760 --> 00:31:10,200
+gerente de encomendas e e os
+
+709
+00:31:08,159 --> 00:31:12,559
+funcionários experientes dos
+
+710
+00:31:10,200 --> 00:31:14,480
+departamentos de encomendas de
+
+711
+00:31:12,559 --> 00:31:17,320
+distribuidoras parceiras e das diversas
+
+712
+00:31:14,480 --> 00:31:19,919
+filiais da empresa
+
+713
+00:31:17,320 --> 00:31:22,720
+ah existe aqui também o diagrama de
+
+714
+00:31:19,919 --> 00:31:24,960
+cebola aqui nós temos um exemplo de
+
+715
+00:31:22,720 --> 00:31:28,679
+estrutura do diagrama de cebola H
+
+716
+00:31:24,960 --> 00:31:30,440
+inspirado do babo então nós temos
+
+717
+00:31:28,679 --> 00:31:33,279
+quatro camadas desse diagrama de de
+
+718
+00:31:30,440 --> 00:31:35,320
+cebola A primeira é a entrega da solução
+
+719
+00:31:33,279 --> 00:31:37,200
+que é formada pela equipe de
+
+720
+00:31:35,320 --> 00:31:40,279
+desenvolvimento propriamente dita e
+
+721
+00:31:37,200 --> 00:31:42,320
+outras partes interessadas envolvidas
+
+722
+00:31:40,279 --> 00:31:44,960
+diretamente com o desenvolvimento do
+
+723
+00:31:42,320 --> 00:31:47,360
+produto nós temos a unidade
+
+724
+00:31:44,960 --> 00:31:50,200
+organizacional afetada que era o setor
+
+725
+00:31:47,360 --> 00:31:52,840
+departamento que será mais afetado pelo
+
+726
+00:31:50,200 --> 00:31:55,279
+produto quando
+
+727
+00:31:52,840 --> 00:31:58,000
+implantado essencialmente é formado por
+
+728
+00:31:55,279 --> 00:32:01,679
+usuários finais que terão seu trabalho
+
+729
+00:31:58,000 --> 00:32:03,039
+afetado pelo produto a organização ou
+
+730
+00:32:01,679 --> 00:32:06,120
+Corporação
+
+731
+00:32:03,039 --> 00:32:08,440
+Ah eu vou identificar então aqui os
+
+732
+00:32:06,120 --> 00:32:10,720
+patrocinadores executivos especialistas
+
+733
+00:32:08,440 --> 00:32:13,440
+do assunto e outras pessoas que vão
+
+734
+00:32:10,720 --> 00:32:15,880
+ã interagir com o grupo
+
+735
+00:32:13,440 --> 00:32:17,159
+afetado e nós temos as partes
+
+736
+00:32:15,880 --> 00:32:18,519
+interessadas externas que vão ser
+
+737
+00:32:17,159 --> 00:32:20,440
+afetadas que são os clientes os
+
+738
+00:32:18,519 --> 00:32:23,000
+fornecedores reguladores e partes
+
+739
+00:32:20,440 --> 00:32:26,279
+interessadas AF fim e afins
+
+740
+00:32:23,000 --> 00:32:28,360
+Ah aqui nós temos um exemplo simples de
+
+741
+00:32:26,279 --> 00:32:29,600
+diagrama de cebola que identifica as
+
+742
+00:32:28,360 --> 00:32:32,679
+partes interessadas para o sistema de
+
+743
+00:32:29,600 --> 00:32:34,120
+entrega de comentos então na camada mais
+
+744
+00:32:32,679 --> 00:32:36,639
+profunda nós temos a equipe de
+
+745
+00:32:34,120 --> 00:32:38,799
+desenvolvimento propriamente dito ah e
+
+746
+00:32:36,639 --> 00:32:42,159
+uma segunda camada nós identificamos os
+
+747
+00:32:38,799 --> 00:32:45,200
+usuários finais da da gerência de
+
+748
+00:32:42,159 --> 00:32:47,320
+encomendas do setor do da divisão de
+
+749
+00:32:45,200 --> 00:32:51,639
+direço de encomendas que vai incluir os
+
+750
+00:32:47,320 --> 00:32:54,399
+departamentos de eh encomendas e
+
+751
+00:32:51,639 --> 00:32:56,840
+de
+
+752
+00:32:54,399 --> 00:33:00,039
+eh
+
+753
+00:32:56,840 --> 00:33:03,519
+parceiras tribuidoras parceiras bem como
+
+754
+00:33:00,039 --> 00:33:06,519
+os usuários finais das diversas filiais
+
+755
+00:33:03,519 --> 00:33:09,360
+a organização é a Organização das
+
+756
+00:33:06,519 --> 00:33:13,399
+entregas mundiais então aqui eu tenho o
+
+757
+00:33:09,360 --> 00:33:15,720
+presidente alta diretoria e na última
+
+758
+00:33:13,399 --> 00:33:17,200
+camada nós temos as entidades externas
+
+759
+00:33:15,720 --> 00:33:19,760
+que vão ser os clientes que serão
+
+760
+00:33:17,200 --> 00:33:21,840
+apitados pelo software as distribuidoras
+
+761
+00:33:19,760 --> 00:33:25,880
+parceiras e os fiscais dos diversos
+
+762
+00:33:21,840 --> 00:33:29,760
+países ou de a a empresa
+
+763
+00:33:25,880 --> 00:33:34,760
+atua e a isso nós terminamos mais essa
+
+764
+00:33:29,760 --> 00:33:38,360
+aula eu espero que essa aula tenha sido
+
+765
+00:33:34,760 --> 00:33:43,200
+ah adequada terha sido útil para
+
+766
+00:33:38,360 --> 00:33:46,639
+vocês eu agradeço a atenção
+
+767
+00:33:43,200 --> 00:33:49,559
+e se vocês gostaram desse vídeo eu peço
+
+768
+00:33:46,639 --> 00:33:50,960
+que vocês curtam e compartilhem com que
+
+769
+00:33:49,559 --> 00:33:52,880
+possa ter interesse e se ainda não
+
+770
+00:33:50,960 --> 00:33:55,559
+estiver inscritos eu peço que se
+
+771
+00:33:52,880 --> 00:33:59,360
+inscreva obrigado pela atenção nós nos
+
+772
+00:33:55,559 --> 00:33:59,360
+vemos na próxima aula
+

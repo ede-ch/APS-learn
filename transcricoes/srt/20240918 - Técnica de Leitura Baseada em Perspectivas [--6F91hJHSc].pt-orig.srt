@@ -1,0 +1,5660 @@
+1
+00:00:01,319 --> 00:00:05,240
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,159 --> 00:00:07,000
+de software com ênfase o ML Eu sou
+
+3
+00:00:05,240 --> 00:00:08,519
+professor julianes gues e eu já atuo na
+
+4
+00:00:07,000 --> 00:00:10,320
+área de modelagem de software há vários
+
+5
+00:00:08,519 --> 00:00:11,679
+anos eu tenho quatro livros publicados
+
+6
+00:00:10,320 --> 00:00:13,120
+sobre o assunto e eu já ministrei
+
+7
+00:00:11,679 --> 00:00:14,679
+diversas palestras e cursos técnicos
+
+8
+00:00:13,120 --> 00:00:17,279
+sobre modelagem de software utilizando a
+
+9
+00:00:14,679 --> 00:00:18,720
+linguagem uml na aula de hoje eu vou dar
+
+10
+00:00:17,279 --> 00:00:20,800
+continuidade ao tema de verificação e
+
+11
+00:00:18,720 --> 00:00:22,960
+validação de software dessa vez
+
+12
+00:00:20,800 --> 00:00:26,000
+abordando a técnica de leitura baseada
+
+13
+00:00:22,960 --> 00:00:28,760
+em perspectiva é uma técnica de leitura
+
+14
+00:00:26,000 --> 00:00:30,880
+poderosa Principalmente quando aplicada
+
+15
+00:00:28,760 --> 00:00:32,800
+na inspeção de documentos de
+
+16
+00:00:30,880 --> 00:00:35,800
+especificação de requisitos Vamos
+
+17
+00:00:32,800 --> 00:00:35,800
+iniciar Então a nossa
+
+18
+00:00:37,280 --> 00:00:42,000
+aula então como eu falei eu vou tratar
+
+19
+00:00:40,239 --> 00:00:44,320
+da técnica de leitura baseada em
+
+20
+00:00:42,000 --> 00:00:47,079
+perspectivas ou Perspective based
+
+21
+00:00:44,320 --> 00:00:50,480
+Reading ou PBR
+
+22
+00:00:47,079 --> 00:00:53,600
+eh Então vamos iniciar esse
+
+23
+00:00:50,480 --> 00:00:57,760
+conteúdo então
+
+24
+00:00:53,600 --> 00:01:00,160
+Eh essa técnica como o nome já diz ela
+
+25
+00:00:57,760 --> 00:01:01,440
+examina o
+
+26
+00:01:00,160 --> 00:01:04,879
+o artefato
+
+27
+00:01:01,440 --> 00:01:08,560
+ah por meio de diversas perspectivas ou
+
+28
+00:01:04,879 --> 00:01:11,920
+seja diversos pontos de vista
+
+29
+00:01:08,560 --> 00:01:14,520
+então cada inspetor o grupo de
+
+30
+00:01:11,920 --> 00:01:16,960
+inspetores assume o papel de um
+
+31
+00:01:14,520 --> 00:01:19,520
+determinado tipo de parte interessada
+
+32
+00:01:16,960 --> 00:01:21,759
+pode ser o usuário final pode ser o
+
+33
+00:01:19,520 --> 00:01:23,439
+projetista pode ser o desenvolvedor pode
+
+34
+00:01:21,759 --> 00:01:26,560
+ser o testador pode ser o gerente de
+
+35
+00:01:23,439 --> 00:01:28,960
+projeto entre outras possibilidades e
+
+36
+00:01:26,560 --> 00:01:31,119
+ele passa a inspecionar o artefato de
+
+37
+00:01:28,960 --> 00:01:33,479
+acordo com a perspectiva do Papel
+
+38
+00:01:31,119 --> 00:01:36,079
+escolhido levando em consideração as
+
+39
+00:01:33,479 --> 00:01:39,280
+prioridades interesses e preocupações
+
+40
+00:01:36,079 --> 00:01:39,280
+relacionadas a esse
+
+41
+00:01:39,840 --> 00:01:45,000
+papel Então essa é uma técnica que
+
+42
+00:01:42,680 --> 00:01:47,840
+garante uma uma cobertura muito
+
+43
+00:01:45,000 --> 00:01:50,159
+abrangente dos problemas anomalias ou
+
+44
+00:01:47,840 --> 00:01:52,119
+inconsistências que um artefato possa
+
+45
+00:01:50,159 --> 00:01:56,920
+conter
+
+46
+00:01:52,119 --> 00:02:00,159
+eh já que examinar o artefato so
+
+47
+00:01:56,920 --> 00:02:04,200
+diferentes perspectivas pode revelar
+
+48
+00:02:00,159 --> 00:02:07,960
+falhas que outros pontos eh de vista não
+
+49
+00:02:04,200 --> 00:02:10,879
+detectar eu então se examina o artefato
+
+50
+00:02:07,960 --> 00:02:13,120
+considerando diversas facetas diversos
+
+51
+00:02:10,879 --> 00:02:16,680
+pontos de vista diferentes e cada um
+
+52
+00:02:13,120 --> 00:02:19,480
+cobre eh o documento analiza o documento
+
+53
+00:02:16,680 --> 00:02:22,040
+de uma maneira e encontra Possivelmente
+
+54
+00:02:19,480 --> 00:02:24,840
+erros diferentes então por isso ela é
+
+55
+00:02:22,040 --> 00:02:27,480
+mais abrangente é mais completa porém
+
+56
+00:02:24,840 --> 00:02:29,260
+ela costuma ser mais demorada e mais
+
+57
+00:02:27,480 --> 00:02:31,160
+cara também ã
+
+58
+00:02:29,260 --> 00:02:33,599
+[Música]
+
+59
+00:02:31,160 --> 00:02:35,560
+Então essa técnica ela é mais voltada
+
+60
+00:02:33,599 --> 00:02:37,680
+para a inspeção de documentos e
+
+61
+00:02:35,560 --> 00:02:41,440
+especificação de requisitos mas ela pode
+
+62
+00:02:37,680 --> 00:02:41,440
+ser utilizada na inspeção de outros
+
+63
+00:02:41,840 --> 00:02:48,120
+documentos essa técnica ela pode ser
+
+64
+00:02:44,239 --> 00:02:50,760
+classificada como sistemática Porque
+
+65
+00:02:48,120 --> 00:02:53,440
+existe quando se adota uma determinada
+
+66
+00:02:50,760 --> 00:02:56,680
+perspectiva existe uma orientação para o
+
+67
+00:02:53,440 --> 00:02:58,720
+inspetor como ele deve eh procurar
+
+68
+00:02:56,680 --> 00:03:02,120
+defeitos e onde ele deve procurar esses
+
+69
+00:02:58,720 --> 00:03:06,200
+defeitos essa é uma técnica específica
+
+70
+00:03:02,120 --> 00:03:08,080
+ou também chamada focada porque o
+
+71
+00:03:06,200 --> 00:03:10,280
+inspetor ele se concentra em aspectos
+
+72
+00:03:08,080 --> 00:03:13,080
+específicos do documento e ela é
+
+73
+00:03:10,280 --> 00:03:16,000
+distinta porque cada inspetor ou cada
+
+74
+00:03:13,080 --> 00:03:19,080
+grupo de inspetores examina o artefato
+
+75
+00:03:16,000 --> 00:03:19,080
+sobre uma perspectiva
+
+76
+00:03:19,200 --> 00:03:24,760
+diferente outras características dessa
+
+77
+00:03:21,840 --> 00:03:26,840
+técnica ela é customizável Ela produz
+
+78
+00:03:24,760 --> 00:03:30,439
+listas de verificação personal
+
+79
+00:03:26,840 --> 00:03:32,760
+personalizadas para cada perspectiva
+
+80
+00:03:30,439 --> 00:03:35,680
+ela tem uma cobertura muito
+
+81
+00:03:32,760 --> 00:03:38,959
+Ampla ela permite um aperfeiçoamento
+
+82
+00:03:35,680 --> 00:03:40,720
+controlado e permite treinamento aos
+
+83
+00:03:38,959 --> 00:03:43,720
+inspetores vamos falar um pouquinho
+
+84
+00:03:40,720 --> 00:03:43,720
+sobre cada uma dessas
+
+85
+00:03:44,920 --> 00:03:52,760
+características então com relação à
+
+86
+00:03:47,640 --> 00:03:56,200
+customização a PBR ela não
+
+87
+00:03:52,760 --> 00:03:58,720
+formaliza eh explicitamente um conjunto
+
+88
+00:03:56,200 --> 00:04:02,519
+de procedimentos de inspeção para cada
+
+89
+00:03:58,720 --> 00:04:04,720
+artefato eh na verdade ela simplesmente
+
+90
+00:04:02,519 --> 00:04:07,280
+instrui como as perspectivas os
+
+91
+00:04:04,720 --> 00:04:10,400
+procedimentos e as listas de verificação
+
+92
+00:04:07,280 --> 00:04:12,920
+podem ou devem ser criadas
+
+93
+00:04:10,400 --> 00:04:15,760
+eh levando em consideração o tipo de
+
+94
+00:04:12,920 --> 00:04:19,120
+artefato que está sendo examinado que
+
+95
+00:04:15,760 --> 00:04:21,720
+está sendo inspecionado claro como ela
+
+96
+00:04:19,120 --> 00:04:23,880
+foi proposta inicialmente para a
+
+97
+00:04:21,720 --> 00:04:26,720
+inspeção de documento especificação de
+
+98
+00:04:23,880 --> 00:04:29,680
+requisitos já existem muitas listas de
+
+99
+00:04:26,720 --> 00:04:32,479
+verificação já existem muitas instruções
+
+100
+00:04:29,680 --> 00:04:36,280
+para diversas perspectivas que
+
+101
+00:04:32,479 --> 00:04:38,880
+eh podem ser utilizadas para inspecionar
+
+102
+00:04:36,280 --> 00:04:43,280
+o documento Mas elas podem ser
+
+103
+00:04:38,880 --> 00:04:45,400
+customizadas para cada projeto e para e
+
+104
+00:04:43,280 --> 00:04:47,840
+também para outros tipos de
+
+105
+00:04:45,400 --> 00:04:50,720
+artefatos
+
+106
+00:04:47,840 --> 00:04:54,120
+ah listas de verificação personalizadas
+
+107
+00:04:50,720 --> 00:04:57,280
+por perspectiva então cada perspectiva
+
+108
+00:04:54,120 --> 00:04:59,960
+ela deve possuir uma lista de
+
+109
+00:04:57,280 --> 00:05:03,360
+verificação ou seja um conjunto de
+
+110
+00:04:59,960 --> 00:05:06,080
+perguntas e critérios de análise
+
+111
+00:05:03,360 --> 00:05:08,039
+específico dependendo da perspectiva as
+
+112
+00:05:06,080 --> 00:05:10,919
+perguntas que deverão ser feitas ou que
+
+113
+00:05:08,039 --> 00:05:14,080
+deverão ser respondidas serão diferentes
+
+114
+00:05:10,919 --> 00:05:15,520
+embora ocorram às vezes perguntas
+
+115
+00:05:14,080 --> 00:05:19,080
+semelhantes
+
+116
+00:05:15,520 --> 00:05:21,160
+ah entre um duas ou mais perspectivas
+
+117
+00:05:19,080 --> 00:05:22,680
+como nós vamos perceber
+
+118
+00:05:21,160 --> 00:05:25,800
+Ah
+
+119
+00:05:22,680 --> 00:05:27,560
+então um inspetor por exemplo que
+
+120
+00:05:25,800 --> 00:05:30,240
+analise o documento a partir da
+
+121
+00:05:27,560 --> 00:05:32,800
+perspectiva do usuário final ele se
+
+122
+00:05:30,240 --> 00:05:34,919
+concentra em verificar aspectos como
+
+123
+00:05:32,800 --> 00:05:36,800
+usabilidade e determinar se os
+
+124
+00:05:34,919 --> 00:05:38,080
+requisitos realmente atendem às
+
+125
+00:05:36,800 --> 00:05:41,560
+necessidades do
+
+126
+00:05:38,080 --> 00:05:43,400
+usuário já se o inspetor ele examinar o
+
+127
+00:05:41,560 --> 00:05:46,319
+documento sobre a perspectiva do
+
+128
+00:05:43,400 --> 00:05:49,199
+desenvolvedor então ele irá analisar a
+
+129
+00:05:46,319 --> 00:05:50,840
+clareza técnica dos requisitos e se a
+
+130
+00:05:49,199 --> 00:05:53,520
+implementação desses requisitos é
+
+131
+00:05:50,840 --> 00:05:55,960
+realmente viável levando em consideração
+
+132
+00:05:53,520 --> 00:05:58,560
+restrições de
+
+133
+00:05:55,960 --> 00:06:01,240
+projeto com relação à característica de
+
+134
+00:05:58,560 --> 00:06:04,520
+cobertura Ampla como Como já foi falado
+
+135
+00:06:01,240 --> 00:06:06,680
+uma vez que são aplicadas diversas
+
+136
+00:06:04,520 --> 00:06:09,960
+perspectivas então
+
+137
+00:06:06,680 --> 00:06:13,880
+Eh essa técnica ela tende a cobrir
+
+138
+00:06:09,960 --> 00:06:15,400
+melhor a inspeção do artefato e de
+
+139
+00:06:13,880 --> 00:06:18,680
+maneira que
+
+140
+00:06:15,400 --> 00:06:21,120
+ah como o artefato é inspecionado sobre
+
+141
+00:06:18,680 --> 00:06:25,840
+diversas perspectivas erros diferentes
+
+142
+00:06:21,120 --> 00:06:28,919
+erros diversos costumam ser encontrados
+
+143
+00:06:25,840 --> 00:06:30,280
+então é uma cobertura mais Ampla mais
+
+144
+00:06:28,919 --> 00:06:33,639
+abrangente
+
+145
+00:06:30,280 --> 00:06:36,560
+do do artefato e encontra um número
+
+146
+00:06:33,639 --> 00:06:39,280
+maior de anomalias de erros e
+
+147
+00:06:36,560 --> 00:06:42,400
+falhas permite acionamento controlado
+
+148
+00:06:39,280 --> 00:06:44,960
+Então as instruções a respeito de cada
+
+149
+00:06:42,400 --> 00:06:47,080
+perspectiva e as questões relacionadas a
+
+150
+00:06:44,960 --> 00:06:49,280
+cada perspectiva elas podem ser
+
+151
+00:06:47,080 --> 00:06:53,280
+melhoradas levando em consideração as
+
+152
+00:06:49,280 --> 00:06:53,280
+experiências das inspeções
+
+153
+00:06:53,479 --> 00:06:59,680
+anteriores permite treinamento já que
+
+154
+00:06:55,960 --> 00:07:01,360
+essa não é uma técnica AD hoc Então ela
+
+155
+00:06:59,680 --> 00:07:03,440
+não se baseia exclusivamente no
+
+156
+00:07:01,360 --> 00:07:05,879
+conhecimento ou na experiência do
+
+157
+00:07:03,440 --> 00:07:09,520
+Inspetor Então os inspetores eles podem
+
+158
+00:07:05,879 --> 00:07:12,280
+ser treinados então qualquer pessoa com
+
+159
+00:07:09,520 --> 00:07:15,319
+o conhecimento técnico necessário a
+
+160
+00:07:12,280 --> 00:07:16,680
+perspectiva que vai ser eh que ele vai
+
+161
+00:07:15,319 --> 00:07:18,000
+examinar a partir da qual ele vai
+
+162
+00:07:16,680 --> 00:07:21,280
+examinar o documento ele pode ser
+
+163
+00:07:18,000 --> 00:07:21,280
+treinado nessa técnica
+
+164
+00:07:21,440 --> 00:07:27,599
+Ah então a aplicação dessa técnica
+
+165
+00:07:24,960 --> 00:07:29,680
+consiste em três partes principais
+
+166
+00:07:27,599 --> 00:07:31,879
+introdução instruções
+
+167
+00:07:29,680 --> 00:07:36,639
+e perguntas ou lista de verificações
+
+168
+00:07:31,879 --> 00:07:40,360
+como nós vamos abordar a seguir então
+
+169
+00:07:36,639 --> 00:07:43,479
+introdução basicamente a introdução ela
+
+170
+00:07:40,360 --> 00:07:46,440
+fornece um texto como o nome já diz
+
+171
+00:07:43,479 --> 00:07:49,280
+introdutório básico que explica como O
+
+172
+00:07:46,440 --> 00:07:52,120
+inspetor deverá aplicar a perspectiva em
+
+173
+00:07:49,280 --> 00:07:54,039
+questão vai haver uma introdução para
+
+174
+00:07:52,120 --> 00:07:55,440
+cada tipo de perspectiva diferente
+
+175
+00:07:54,039 --> 00:08:00,000
+porque
+
+176
+00:07:55,440 --> 00:08:02,479
+a a introdução os objetivos eles variam
+
+177
+00:08:00,000 --> 00:08:04,879
+dependendo da perspectiva obviamente
+
+178
+00:08:02,479 --> 00:08:06,759
+então a introdução ela explica como O
+
+179
+00:08:04,879 --> 00:08:09,000
+inspetor deverá aplicar essa a
+
+180
+00:08:06,759 --> 00:08:12,479
+perspectiva que ele
+
+181
+00:08:09,000 --> 00:08:14,599
+assumiu Que tipo de informações Ele
+
+182
+00:08:12,479 --> 00:08:17,400
+precisará se concentrar para cumprir o
+
+183
+00:08:14,599 --> 00:08:20,159
+objetivo da perspectiva e que tipo de
+
+184
+00:08:17,400 --> 00:08:22,720
+erros ou anomalias ele estará buscando
+
+185
+00:08:20,159 --> 00:08:24,479
+então cada perspectiva busca por
+
+186
+00:08:22,720 --> 00:08:25,800
+determinados erros responde a
+
+187
+00:08:24,479 --> 00:08:28,159
+determinadas
+
+188
+00:08:25,800 --> 00:08:31,039
+questões e com relação às instruções
+
+189
+00:08:28,159 --> 00:08:32,919
+elas basicamente elas informam ao
+
+190
+00:08:31,039 --> 00:08:35,640
+inspetor de que maneira ele deverá
+
+191
+00:08:32,919 --> 00:08:38,479
+examinar o artefato e dependendo da
+
+192
+00:08:35,640 --> 00:08:41,360
+perspectiva e ele recebe instruções
+
+193
+00:08:38,479 --> 00:08:42,719
+também para desenvolver certos modelos
+
+194
+00:08:41,360 --> 00:08:46,120
+ou produzir
+
+195
+00:08:42,719 --> 00:08:48,000
+documentos em Alto Nível que sirvam de
+
+196
+00:08:46,120 --> 00:08:50,720
+apoio para a
+
+197
+00:08:48,000 --> 00:08:53,760
+inspeção na verdade ele pode utilizar
+
+198
+00:08:50,720 --> 00:08:57,120
+documentos ou ou modelos que já estejam
+
+199
+00:08:53,760 --> 00:09:01,079
+prontos na no artefato como por exemplo
+
+200
+00:08:57,120 --> 00:09:05,360
+num documento de esp ação de requisitos
+
+201
+00:09:01,079 --> 00:09:07,040
+e a o terceiro item são as perguntas que
+
+202
+00:09:05,360 --> 00:09:08,800
+é um conjunto o nome já diz é um
+
+203
+00:09:07,040 --> 00:09:11,160
+conjunto de perguntas que formam uma
+
+204
+00:09:08,800 --> 00:09:15,200
+lista de verificação que são utilizadas
+
+205
+00:09:11,160 --> 00:09:17,680
+pelo inspetor para a verificar o
+
+206
+00:09:15,200 --> 00:09:19,760
+artefato essas perguntas elas precisam
+
+207
+00:09:17,680 --> 00:09:22,920
+ser elaboradas levando em consideração a
+
+208
+00:09:19,760 --> 00:09:26,000
+perspectiva selecionada como eu falei já
+
+209
+00:09:22,920 --> 00:09:28,920
+existem eh sugestões de perguntas mas
+
+210
+00:09:26,000 --> 00:09:32,200
+como a técnica ela é customizável essas
+
+211
+00:09:28,920 --> 00:09:35,640
+perguntas podem ser atualizadas podem
+
+212
+00:09:32,200 --> 00:09:35,640
+ser modificadas podem ser
+
+213
+00:09:37,240 --> 00:09:41,839
+melhoradas então o efeito dessas
+
+214
+00:09:39,320 --> 00:09:44,200
+instruções são três as instruções ajudam
+
+215
+00:09:41,839 --> 00:09:47,120
+os inspetores os inspetores a decompor
+
+216
+00:09:44,200 --> 00:09:50,279
+os requisitos do documento em partes
+
+217
+00:09:47,120 --> 00:09:52,240
+menores força os inspetores a trabalhar
+
+218
+00:09:50,279 --> 00:09:55,000
+mais ativamente com os requisitos
+
+219
+00:09:52,240 --> 00:09:57,000
+levando em consideração a perspectiva e
+
+220
+00:09:55,000 --> 00:10:00,320
+focalizam a atenção do Inspetor nas
+
+221
+00:09:57,000 --> 00:10:03,200
+informações que realmente são antes para
+
+222
+00:10:00,320 --> 00:10:03,200
+a perspectiva em
+
+223
+00:10:03,240 --> 00:10:09,000
+questão bom existem vários tipos de de
+
+224
+00:10:06,920 --> 00:10:11,880
+perspectivas aqui nós vamos apresentar
+
+225
+00:10:09,000 --> 00:10:14,600
+uma lista não exaustiva de perspectivas
+
+226
+00:10:11,880 --> 00:10:18,640
+para a técnica eh para essa técnica de
+
+227
+00:10:14,600 --> 00:10:20,320
+leitura então Eh pode ser aplicadas a
+
+228
+00:10:18,640 --> 00:10:22,320
+perspectiva do usuário final a
+
+229
+00:10:20,320 --> 00:10:23,959
+perspectiva do projetista a perspectiva
+
+230
+00:10:22,320 --> 00:10:26,320
+do desenvolvedor a perspectiva do
+
+231
+00:10:23,959 --> 00:10:28,680
+testador a perspectiva do gerente de
+
+232
+00:10:26,320 --> 00:10:31,440
+projetos a perspectiva do mantenedor a
+
+233
+00:10:28,680 --> 00:10:34,320
+perspectiva do regulador e a perspectiva
+
+234
+00:10:31,440 --> 00:10:37,760
+do auditor Mas como eu falei essa é uma
+
+235
+00:10:34,320 --> 00:10:40,959
+lista não exaustiva ou seja podem eh
+
+236
+00:10:37,760 --> 00:10:45,000
+serem criadas outras perspectivas por
+
+237
+00:10:40,959 --> 00:10:48,440
+exemplo um aluno meu de mestrado na na
+
+238
+00:10:45,000 --> 00:10:51,320
+sua dissertação Ele criou como parte do
+
+239
+00:10:48,440 --> 00:10:55,000
+trabalho dele uma perspectiva de um de
+
+240
+00:10:51,320 --> 00:11:00,079
+um agente de software uma vez que ele
+
+241
+00:10:55,000 --> 00:11:02,880
+estava desenvolvendo uma
+
+242
+00:11:00,079 --> 00:11:06,200
+um padrão de especificação de requisitos
+
+243
+00:11:02,880 --> 00:11:08,920
+para sistemas multiagentes e ele então
+
+244
+00:11:06,200 --> 00:11:11,720
+ele também desenvolveu uma técnica de
+
+245
+00:11:08,920 --> 00:11:14,600
+inspeção para esse padrão e ele criou
+
+246
+00:11:11,720 --> 00:11:16,360
+uma ele utilizou a técnica de leitura
+
+247
+00:11:14,600 --> 00:11:19,399
+baseada em perspectiva criando a
+
+248
+00:11:16,360 --> 00:11:20,760
+perspectiva de um agente de soft então
+
+249
+00:11:19,399 --> 00:11:22,959
+outras perspectivas podem ser
+
+250
+00:11:20,760 --> 00:11:26,959
+adicionadas outras perspectivas podem
+
+251
+00:11:22,959 --> 00:11:29,360
+ser criadas agora é necessário ã
+
+252
+00:11:26,959 --> 00:11:32,120
+analisar o documento sobre todas essas
+
+253
+00:11:29,360 --> 00:11:34,839
+perspectivas não depende do objetivo do
+
+254
+00:11:32,120 --> 00:11:38,040
+projeto alguns projetos não precisam que
+
+255
+00:11:34,839 --> 00:11:39,959
+todas essas perspectivas eh sejam
+
+256
+00:11:38,040 --> 00:11:43,240
+aplicadas dependendo do projeto
+
+257
+00:11:39,959 --> 00:11:44,920
+dependendo do objetivo do do software H
+
+258
+00:11:43,240 --> 00:11:48,079
+algumas perspectivas são mais válidas
+
+259
+00:11:44,920 --> 00:11:49,920
+que outras Eu recomendo que pelo menos a
+
+260
+00:11:48,079 --> 00:11:53,959
+perspectiva do usuário final do
+
+261
+00:11:49,920 --> 00:11:56,880
+projetista e do testador sejam
+
+262
+00:11:53,959 --> 00:11:59,839
+aplicadas Mas como eu falei essa técnica
+
+263
+00:11:56,880 --> 00:12:01,560
+ela é customizável a cada projeto e cada
+
+264
+00:11:59,839 --> 00:12:03,200
+projeto terá as suas prioridades e as
+
+265
+00:12:01,560 --> 00:12:06,110
+suas perspectivas mais
+
+266
+00:12:03,200 --> 00:12:07,760
+adequadas
+
+267
+00:12:06,110 --> 00:12:10,680
+[Música]
+
+268
+00:12:07,760 --> 00:12:14,720
+ã Então vamos falar sobre a perspectiva
+
+269
+00:12:10,680 --> 00:12:18,279
+do usuário ou operador Então vamos
+
+270
+00:12:14,720 --> 00:12:19,639
+iniciar com a introdução ah Assuma que
+
+271
+00:12:18,279 --> 00:12:21,560
+você está lendo os requisitos so a
+
+272
+00:12:19,639 --> 00:12:23,240
+perspectiva do usuário você está
+
+273
+00:12:21,560 --> 00:12:25,800
+interessado em saber se os requisitos
+
+274
+00:12:23,240 --> 00:12:29,199
+descrevem adequadamente as funções do
+
+275
+00:12:25,800 --> 00:12:33,240
+sistema concentre-se sobre a corretude
+
+276
+00:12:29,199 --> 00:12:33,240
+completude e usabilidade dos
+
+277
+00:12:33,480 --> 00:12:40,079
+requisitos instruções
+
+278
+00:12:35,800 --> 00:12:43,040
+caso não existam Produza um conjunto de
+
+279
+00:12:40,079 --> 00:12:45,360
+casos de uso casos de uso são muito
+
+280
+00:12:43,040 --> 00:12:49,079
+úteis para entender as funcionalidades
+
+281
+00:12:45,360 --> 00:12:51,360
+que um sistema oferece aos seus usuários
+
+282
+00:12:49,079 --> 00:12:54,959
+e Quais atores ou seja quais grupos de
+
+283
+00:12:51,360 --> 00:12:57,320
+usuário podem pode utilizar essas
+
+284
+00:12:54,959 --> 00:12:59,680
+funcionalidades Então esse conjunto de
+
+285
+00:12:57,320 --> 00:13:01,600
+casos de uso ele deve cobrir pelo menos
+
+286
+00:12:59,680 --> 00:13:04,160
+os requisitos essenciais e mais críticos
+
+287
+00:13:01,600 --> 00:13:06,480
+do sistema preferencialmente que
+
+288
+00:13:04,160 --> 00:13:09,880
+cubram-se todos os todos os casos de uso
+
+289
+00:13:06,480 --> 00:13:13,519
+primários ou seja casos de uso que ah
+
+290
+00:13:09,880 --> 00:13:15,600
+agregam valor ao sistema os casos de uso
+
+291
+00:13:13,519 --> 00:13:18,040
+eles devem ser documentados
+
+292
+00:13:15,600 --> 00:13:20,279
+cuidadosamente e devem ser definidas as
+
+293
+00:13:18,040 --> 00:13:22,360
+entradas necessárias e as saídas geradas
+
+294
+00:13:20,279 --> 00:13:25,240
+para cada
+
+295
+00:13:22,360 --> 00:13:27,680
+funcionalidade também se não existirem
+
+296
+00:13:25,240 --> 00:13:29,800
+deve-se definir fluxos de controle para
+
+297
+00:13:27,680 --> 00:13:32,920
+cada funcionalidade utilizando por
+
+298
+00:13:29,800 --> 00:13:32,920
+exemplo diagramas de
+
+299
+00:13:33,680 --> 00:13:39,680
+atividade e agora nós temos a lista de
+
+300
+00:13:36,320 --> 00:13:43,000
+verificação relacionada à perspectiva do
+
+301
+00:13:39,680 --> 00:13:45,160
+usuário então primeira pergunta os
+
+302
+00:13:43,000 --> 00:13:49,360
+requisitos são passíveis de uma única
+
+303
+00:13:45,160 --> 00:13:51,560
+interpretação o possível erro caso essa
+
+304
+00:13:49,360 --> 00:13:53,600
+a a resposta a essa pergunta seja
+
+305
+00:13:51,560 --> 00:13:56,600
+negativa é o de
+
+306
+00:13:53,600 --> 00:13:59,120
+ambiguidade em seguida os requisitos
+
+307
+00:13:56,600 --> 00:14:02,880
+cobrem os as principais necessidades e
+
+308
+00:13:59,120 --> 00:14:05,519
+expectativas dos usuários possível erro
+
+309
+00:14:02,880 --> 00:14:07,279
+omissão toda informação relevante está
+
+310
+00:14:05,519 --> 00:14:11,160
+disponível para a criação dos casos de
+
+311
+00:14:07,279 --> 00:14:13,360
+uso possível erro
+
+312
+00:14:11,160 --> 00:14:16,240
+incompletude se os casos de uso já
+
+313
+00:14:13,360 --> 00:14:19,360
+existem eles estão Claros precisos e
+
+314
+00:14:16,240 --> 00:14:20,279
+completos possíveis erros incompletude
+
+315
+00:14:19,360 --> 00:14:22,480
+ou
+
+316
+00:14:20,279 --> 00:14:24,600
+ambiguidade se os casos de uso já
+
+317
+00:14:22,480 --> 00:14:26,800
+existem eles cobrem corretamente os
+
+318
+00:14:24,600 --> 00:14:29,360
+cenários principais alternativos de
+
+319
+00:14:26,800 --> 00:14:30,959
+exceção de cada funcionalidade
+
+320
+00:14:29,360 --> 00:14:34,160
+possível erro
+
+321
+00:14:30,959 --> 00:14:36,199
+incompletude os cenários quando existem
+
+322
+00:14:34,160 --> 00:14:40,320
+são consistentes com as necessidades do
+
+323
+00:14:36,199 --> 00:14:42,680
+usuário possível erro
+
+324
+00:14:40,320 --> 00:14:44,920
+inconsistência a especificação permite
+
+325
+00:14:42,680 --> 00:14:47,759
+criar um software intuitivo e fácil de
+
+326
+00:14:44,920 --> 00:14:50,000
+aprender e usar possível erro
+
+327
+00:14:47,759 --> 00:14:52,759
+usabilidade a especificação inclui
+
+328
+00:14:50,000 --> 00:14:55,560
+considerações sobre a acessibilidade e a
+
+329
+00:14:52,759 --> 00:14:59,079
+experiência do usuário possíveis erros
+
+330
+00:14:55,560 --> 00:15:00,759
+omissão ou ambiguidade a especificação
+
+331
+00:14:59,079 --> 00:15:03,360
+tempo o treinamento e a documentação
+
+332
+00:15:00,759 --> 00:15:07,000
+necessários para os usuários possível
+
+333
+00:15:03,360 --> 00:15:08,800
+erro omissão ou irrealismo há protótipos
+
+334
+00:15:07,000 --> 00:15:10,759
+descrevendo a proposta de interface com
+
+335
+00:15:08,800 --> 00:15:14,839
+os usuários Eles foram validados e
+
+336
+00:15:10,759 --> 00:15:14,839
+aprovados possível erro
+
+337
+00:15:15,199 --> 00:15:21,440
+omissão agora vamos analisar a
+
+338
+00:15:18,199 --> 00:15:23,079
+perspectiva do projetista Assuma que
+
+339
+00:15:21,440 --> 00:15:25,800
+você está examinando os requisitos a
+
+340
+00:15:23,079 --> 00:15:28,120
+partir da perspectiva do projetista do
+
+341
+00:15:25,800 --> 00:15:29,759
+software você está interessado em saber
+
+342
+00:15:28,120 --> 00:15:31,480
+se os requisitos estão detalhados o
+
+343
+00:15:29,759 --> 00:15:33,959
+suficiente para que o projeto possa ser
+
+344
+00:15:31,480 --> 00:15:35,440
+feito baseado neles Verifique se os
+
+345
+00:15:33,959 --> 00:15:37,440
+requisitos cobrem todos os aspectos
+
+346
+00:15:35,440 --> 00:15:39,319
+relevantes Garanta que o software
+
+347
+00:15:37,440 --> 00:15:41,199
+descrito possa ser projetado de forma
+
+348
+00:15:39,319 --> 00:15:43,319
+eficiente sustentável e consistente com
+
+349
+00:15:41,199 --> 00:15:45,720
+boas práticas de engenharia de software
+
+350
+00:15:43,319 --> 00:15:47,839
+então essencialmente essa perspectiva
+
+351
+00:15:45,720 --> 00:15:49,600
+ela tenta determinar se é possível fazer
+
+352
+00:15:47,839 --> 00:15:52,079
+um projeto adequado baseado na
+
+353
+00:15:49,600 --> 00:15:54,800
+especificação de
+
+354
+00:15:52,079 --> 00:15:56,399
+requisitos E aí nós temos as instruções
+
+355
+00:15:54,800 --> 00:15:57,880
+baseando-se no documento de
+
+356
+00:15:56,399 --> 00:16:00,040
+especificação e requisitos crie um
+
+357
+00:15:57,880 --> 00:16:02,399
+projeto de alto nível do sistema que
+
+358
+00:16:00,040 --> 00:16:04,639
+abranja uma proposta de arquitetura para
+
+359
+00:16:02,399 --> 00:16:06,839
+o software identificado Lembrando que a
+
+360
+00:16:04,639 --> 00:16:08,319
+arquitetura é o esqueleto do software é
+
+361
+00:16:06,839 --> 00:16:09,600
+estrutura a partir do Qual o software
+
+362
+00:16:08,319 --> 00:16:11,519
+será
+
+363
+00:16:09,600 --> 00:16:13,199
+construído por exemplo pode ser uma
+
+364
+00:16:11,519 --> 00:16:14,519
+arquitetura mvc uma arquitetura em
+
+365
+00:16:13,199 --> 00:16:16,560
+camadas uma arquitetura de
+
+366
+00:16:14,519 --> 00:16:19,160
+microsserviços uma
+
+367
+00:16:16,560 --> 00:16:22,959
+arquitetura architecture uma arquitetura
+
+368
+00:16:19,160 --> 00:16:25,240
+de componentes distribuídos e assim vai
+
+369
+00:16:22,959 --> 00:16:27,920
+então uma proposta essa essa proposta de
+
+370
+00:16:25,240 --> 00:16:30,920
+arquitetura ela deve identificar módulos
+
+371
+00:16:27,920 --> 00:16:33,680
+componentes E se for o caso sistemas
+
+372
+00:16:30,920 --> 00:16:35,880
+integrados E também como eles se
+
+373
+00:16:33,680 --> 00:16:38,399
+integrarão dentro dessa
+
+374
+00:16:35,880 --> 00:16:40,079
+arquitetura também o projetista deve
+
+375
+00:16:38,399 --> 00:16:43,680
+produzir qualquer outro modelo de
+
+376
+00:16:40,079 --> 00:16:46,120
+projeto em Alto Nível que julgar
+
+377
+00:16:43,680 --> 00:16:50,560
+necessário como por exemplo modelos de
+
+378
+00:16:46,120 --> 00:16:50,560
+classe de domínio ou diagramas de
+
+379
+00:16:52,160 --> 00:16:56,319
+interação e agora nós vamos à lista de
+
+380
+00:16:54,600 --> 00:16:58,519
+verificação relacionada a essa
+
+381
+00:16:56,319 --> 00:17:00,360
+perspectiva ela tem ela está dividida em
+
+382
+00:16:58,519 --> 00:17:03,319
+diversos noos tópicos o primeiro tópico
+
+383
+00:17:00,360 --> 00:17:05,559
+é sobre clareza e completude técnica
+
+384
+00:17:03,319 --> 00:17:08,679
+então primeira pergunta os requisitos
+
+385
+00:17:05,559 --> 00:17:10,160
+são claros precisos e não ambíguos de
+
+386
+00:17:08,679 --> 00:17:12,240
+maneira que um projeto possa ser
+
+387
+00:17:10,160 --> 00:17:14,559
+produzido baseado em uma única
+
+388
+00:17:12,240 --> 00:17:18,319
+interpretação possível erro caso a
+
+389
+00:17:14,559 --> 00:17:20,559
+resposta seja negativa ambiguidade ou
+
+390
+00:17:18,319 --> 00:17:22,919
+incompletude todas as funcionalidades
+
+391
+00:17:20,559 --> 00:17:24,679
+necessárias estão definidas no documento
+
+392
+00:17:22,919 --> 00:17:27,480
+possível erro
+
+393
+00:17:24,679 --> 00:17:30,120
+omissão o documento cobre Tod todas as
+
+394
+00:17:27,480 --> 00:17:33,000
+regras de negócio e outras consistências
+
+395
+00:17:30,120 --> 00:17:33,840
+associadas às funcionalidades possível
+
+396
+00:17:33,000 --> 00:17:37,160
+erro
+
+397
+00:17:33,840 --> 00:17:41,120
+omissão todas as restrições de projeto
+
+398
+00:17:37,160 --> 00:17:45,360
+ou seja cronograma orçamento
+
+399
+00:17:41,120 --> 00:17:48,760
+ã expertiz da equipe limitações de
+
+400
+00:17:45,360 --> 00:17:50,919
+ferramentas estão listadas e detalhadas
+
+401
+00:17:48,760 --> 00:17:54,240
+possível erro
+
+402
+00:17:50,919 --> 00:17:56,240
+comissão a especificação fornece
+
+403
+00:17:54,240 --> 00:17:58,200
+informações suficientes para permitir o
+
+404
+00:17:56,240 --> 00:18:01,039
+desenvolvimento do projeto arquitetônico
+
+405
+00:17:58,200 --> 00:18:02,840
+e do projeto detalhado Lembrando que o
+
+406
+00:18:01,039 --> 00:18:04,600
+projeto arquitetônico como nome já diz
+
+407
+00:18:02,840 --> 00:18:06,440
+define a arquitetura e o projeto
+
+408
+00:18:04,600 --> 00:18:08,320
+detalhado detalha as
+
+409
+00:18:06,440 --> 00:18:10,840
+funcionalidades demonstra como as
+
+410
+00:18:08,320 --> 00:18:13,240
+funcionalidades serão solucionadas o
+
+411
+00:18:10,840 --> 00:18:14,960
+projeto destaca a solução enquanto que a
+
+412
+00:18:13,240 --> 00:18:18,280
+especificação de requisitos identifica o
+
+413
+00:18:14,960 --> 00:18:20,280
+problema possível erro omissão ou
+
+414
+00:18:18,280 --> 00:18:21,760
+incompletude os requisitos são
+
+415
+00:18:20,280 --> 00:18:24,200
+suficientemente detalhados para o
+
+416
+00:18:21,760 --> 00:18:26,320
+projeto possível erro
+
+417
+00:18:24,200 --> 00:18:29,159
+incompletude existem informações
+
+418
+00:18:26,320 --> 00:18:30,960
+específicas sobre modularidade interface
+
+419
+00:18:29,159 --> 00:18:33,400
+integração que o projetista precisa
+
+420
+00:18:30,960 --> 00:18:35,919
+saber para construir o sistema possível
+
+421
+00:18:33,400 --> 00:18:35,919
+erro
+
+422
+00:18:36,120 --> 00:18:41,039
+omissão os cenários principais
+
+423
+00:18:38,840 --> 00:18:42,799
+alternativos e de exceção de cada
+
+424
+00:18:41,039 --> 00:18:45,280
+requisito funcional estão devidamente
+
+425
+00:18:42,799 --> 00:18:48,280
+descritos possível erro omissão ou
+
+426
+00:18:45,280 --> 00:18:50,120
+incompletude há um modelo conceitual
+
+427
+00:18:48,280 --> 00:18:52,120
+identificando as classes de entidade
+
+428
+00:18:50,120 --> 00:18:53,559
+devidamente classes de entidade são
+
+429
+00:18:52,120 --> 00:18:56,480
+classes relacionados diretamente ao
+
+430
+00:18:53,559 --> 00:19:00,000
+domínio do problema possível erro
+
+431
+00:18:56,480 --> 00:19:02,200
+omissão ou incompletude
+
+432
+00:19:00,000 --> 00:19:04,640
+os requisitos são consistentes entre si
+
+433
+00:19:02,200 --> 00:19:08,400
+não existem contradições ou conflitos
+
+434
+00:19:04,640 --> 00:19:10,159
+entre eles possível erro inconsistência
+
+435
+00:19:08,400 --> 00:19:12,720
+os requisitos são consistentes com as
+
+436
+00:19:10,159 --> 00:19:13,760
+normas e padrões da organização possível
+
+437
+00:19:12,720 --> 00:19:15,559
+erro
+
+438
+00:19:13,760 --> 00:19:16,919
+inconsistência os requisitos são
+
+439
+00:19:15,559 --> 00:19:18,840
+Tecnicamente viáveis para a
+
+440
+00:19:16,919 --> 00:19:23,200
+implementação considerando as restrições
+
+441
+00:19:18,840 --> 00:19:26,080
+de projeto possível erro e
+
+442
+00:19:23,200 --> 00:19:26,840
+realismo agora falando sobre viabilidade
+
+443
+00:19:26,080 --> 00:19:29,960
+de
+
+444
+00:19:26,840 --> 00:19:31,640
+implementação a descreve Quais são as
+
+445
+00:19:29,960 --> 00:19:33,880
+exigências de hardware sistema
+
+446
+00:19:31,640 --> 00:19:37,000
+operacional ou outras ferramentas
+
+447
+00:19:33,880 --> 00:19:39,000
+possível erro omissão existem
+
+448
+00:19:37,000 --> 00:19:41,679
+considerações sobre a escalabilidade do
+
+449
+00:19:39,000 --> 00:19:43,840
+sistema levando em consideração carga de
+
+450
+00:19:41,679 --> 00:19:47,320
+usuários processamento de dados ou
+
+451
+00:19:43,840 --> 00:19:49,280
+comunicação possível erro omissão os
+
+452
+00:19:47,320 --> 00:19:51,360
+requisitos levam em conta otimizações de
+
+453
+00:19:49,280 --> 00:19:55,159
+desempenho uso de memória e consumo de
+
+454
+00:19:51,360 --> 00:19:57,440
+recursos possível erro
+
+455
+00:19:55,159 --> 00:19:59,240
+omissão os requisitos consideram
+
+456
+00:19:57,440 --> 00:20:01,080
+aspectos de proteção e controle de
+
+457
+00:19:59,240 --> 00:20:04,480
+acesso como autenticação e proteção
+
+458
+00:20:01,080 --> 00:20:06,440
+contra ataques possível erro omissão
+
+459
+00:20:04,480 --> 00:20:09,000
+existem requisitos explícitos sobre a
+
+460
+00:20:06,440 --> 00:20:12,320
+proteção dos dados do usuário e
+
+461
+00:20:09,000 --> 00:20:14,559
+confidencialidade possível erro omissão
+
+462
+00:20:12,320 --> 00:20:17,240
+os requisitos garantem robustez e
+
+463
+00:20:14,559 --> 00:20:20,200
+tratamento de erros possível erro
+
+464
+00:20:17,240 --> 00:20:23,240
+omissão
+
+465
+00:20:20,200 --> 00:20:25,799
+Ahã falando um pouco sobre o tópico de
+
+466
+00:20:23,240 --> 00:20:27,919
+confiabilidade a especificação detalha o
+
+467
+00:20:25,799 --> 00:20:29,480
+quão confiável o software deve ser em
+
+468
+00:20:27,919 --> 00:20:31,799
+termos de disponibilidade e
+
+469
+00:20:29,480 --> 00:20:34,280
+transparência de falhas possível erro
+
+470
+00:20:31,799 --> 00:20:35,880
+omissão o sistema inclui mecanismos para
+
+471
+00:20:34,280 --> 00:20:38,240
+lidar com falhas ou situações
+
+472
+00:20:35,880 --> 00:20:40,760
+excepcionais como erros de rede falta de
+
+473
+00:20:38,240 --> 00:20:43,640
+recursos ou entradas inválidas possível
+
+474
+00:20:40,760 --> 00:20:45,320
+erro omissão existe um plano Claro para
+
+475
+00:20:43,640 --> 00:20:49,120
+recuperação de falhas e continuidade de
+
+476
+00:20:45,320 --> 00:20:49,120
+operação possível erro
+
+477
+00:20:49,480 --> 00:20:54,480
+omissão manutenibilidade e
+
+478
+00:20:52,360 --> 00:20:56,120
+extensibilidade os requisitos permitem
+
+479
+00:20:54,480 --> 00:20:58,640
+que o sistema seja projetado para ser
+
+480
+00:20:56,120 --> 00:21:01,480
+fácil de manter e evoluir no futuro
+
+481
+00:20:58,640 --> 00:21:03,320
+possível erro omissão a especificação
+
+482
+00:21:01,480 --> 00:21:05,240
+prevê a possibilidade de atualizar ou
+
+483
+00:21:03,320 --> 00:21:06,559
+modificar o sistema sem comprometer a
+
+484
+00:21:05,240 --> 00:21:09,440
+integridade dos componentes já
+
+485
+00:21:06,559 --> 00:21:11,880
+implementados possível erro
+
+486
+00:21:09,440 --> 00:21:13,559
+omissão existe preocupação com a
+
+487
+00:21:11,880 --> 00:21:15,440
+modularidade e a separação de
+
+488
+00:21:13,559 --> 00:21:19,600
+responsabilidades facilitando futuras
+
+489
+00:21:15,440 --> 00:21:22,200
+expansões possível erro
+
+490
+00:21:19,600 --> 00:21:24,440
+omissão o sistema foi pensado para
+
+491
+00:21:22,200 --> 00:21:28,000
+suportar futuras mudanças e evoluções
+
+492
+00:21:24,440 --> 00:21:29,840
+tecnológicas possível erro omissão há
+
+493
+00:21:28,000 --> 00:21:31,960
+requisito que prevêem possíveis
+
+494
+00:21:29,840 --> 00:21:33,880
+necessidades de atualização ou mudança
+
+495
+00:21:31,960 --> 00:21:36,559
+de tecnologias permitindo que o sistema
+
+496
+00:21:33,880 --> 00:21:39,919
+acompanhe a evolução do mercado possível
+
+497
+00:21:36,559 --> 00:21:41,320
+erro comissão o documento destaca-se a
+
+498
+00:21:39,919 --> 00:21:43,159
+requisitos com alto nível de
+
+499
+00:21:41,320 --> 00:21:45,080
+volatilidade e que poderão sofrer
+
+500
+00:21:43,159 --> 00:21:47,559
+mudanças após o software ser concluído
+
+501
+00:21:45,080 --> 00:21:50,480
+ou Mesmo durante seu desenvolvimento
+
+502
+00:21:47,559 --> 00:21:52,960
+possível erro
+
+503
+00:21:50,480 --> 00:21:55,240
+omissão com relação aos requisitos não
+
+504
+00:21:52,960 --> 00:21:57,679
+funcionais os requisitos não funcionais
+
+505
+00:21:55,240 --> 00:22:00,480
+como desempenho escalabilidade proteção
+
+506
+00:21:57,679 --> 00:22:03,440
+usabilidade e outros estão claros e são
+
+507
+00:22:00,480 --> 00:22:05,799
+mensuráveis possível erro ambiguidade ou
+
+508
+00:22:03,440 --> 00:22:08,000
+omissão os requisitos especificam
+
+509
+00:22:05,799 --> 00:22:10,080
+limites ou metas Claras para tempo de
+
+510
+00:22:08,000 --> 00:22:12,640
+resposta capacidade de carga e outros
+
+511
+00:22:10,080 --> 00:22:15,600
+critérios de desempenho possível erro
+
+512
+00:22:12,640 --> 00:22:17,559
+ambiguidade ou omissão requisitos como
+
+513
+00:22:15,600 --> 00:22:19,000
+tempo de inatividade permitido
+
+514
+00:22:17,559 --> 00:22:20,960
+capacidade de suportar milhões de
+
+515
+00:22:19,000 --> 00:22:23,360
+usuários ou tempo de recuperação em caso
+
+516
+00:22:20,960 --> 00:22:26,000
+de falha estão bem definidos possível
+
+517
+00:22:23,360 --> 00:22:26,000
+erro
+
+518
+00:22:26,240 --> 00:22:32,960
+omissão bom e nós terminamos a lista de
+
+519
+00:22:29,279 --> 00:22:36,559
+verificação da perspectiva do projetista
+
+520
+00:22:32,960 --> 00:22:38,600
+Lembrando que essa é uma sugestão de
+
+521
+00:22:36,559 --> 00:22:41,039
+lista de verificação essa é uma lista
+
+522
+00:22:38,600 --> 00:22:43,320
+não exaustiva e como já foi falado essa
+
+523
+00:22:41,039 --> 00:22:44,880
+técnica ela é customizável novas
+
+524
+00:22:43,320 --> 00:22:46,679
+perguntas podem ser adicionadas
+
+525
+00:22:44,880 --> 00:22:49,240
+perguntas anteriores podem ser retiradas
+
+526
+00:22:46,679 --> 00:22:51,760
+ou modificadas agora nós vamos falar
+
+527
+00:22:49,240 --> 00:22:53,520
+sobre a perspectiva do desenvolvedor a
+
+528
+00:22:51,760 --> 00:22:55,840
+suma que você está lendo a especificação
+
+529
+00:22:53,520 --> 00:22:56,840
+a partir da perspectiva do desenvolvedor
+
+530
+00:22:55,840 --> 00:22:59,200
+do
+
+531
+00:22:56,840 --> 00:23:00,640
+software você está interessado em
+
+532
+00:22:59,200 --> 00:23:02,960
+Verificar se os requisitos fornecem
+
+533
+00:23:00,640 --> 00:23:05,480
+informações suficientes e Claras para a
+
+534
+00:23:02,960 --> 00:23:07,799
+implementação correta do
+
+535
+00:23:05,480 --> 00:23:10,279
+sistema seu objetivo é garantir que os
+
+536
+00:23:07,799 --> 00:23:12,760
+requisitos serão viáveis bem detalhados
+
+537
+00:23:10,279 --> 00:23:12,760
+e não
+
+538
+00:23:13,679 --> 00:23:19,080
+ambíguos instruções revise os requisitos
+
+539
+00:23:17,279 --> 00:23:21,480
+para determinar se estão Claros
+
+540
+00:23:19,080 --> 00:23:23,919
+completos e são implementáveis o foco
+
+541
+00:23:21,480 --> 00:23:27,039
+aqui é garantir que os requisitos Eles
+
+542
+00:23:23,919 --> 00:23:29,200
+são passíveis de serem implementados de
+
+543
+00:23:27,039 --> 00:23:31,520
+forma fácil
+
+544
+00:23:29,200 --> 00:23:33,200
+identifique se existem ambiguidades ou
+
+545
+00:23:31,520 --> 00:23:35,480
+lacunas que possam dificultar o
+
+546
+00:23:33,200 --> 00:23:37,320
+desenvolvimento avalie a viabilidade de
+
+547
+00:23:35,480 --> 00:23:39,360
+implementação considerando as restrições
+
+548
+00:23:37,320 --> 00:23:41,200
+de projeto lembrando restrições de
+
+549
+00:23:39,360 --> 00:23:44,559
+projeto leva em consideração por exemplo
+
+550
+00:23:41,200 --> 00:23:46,120
+orçamento cronograma ã necessidade
+
+551
+00:23:44,559 --> 00:23:48,200
+ferramentas necessidade hardware
+
+552
+00:23:46,120 --> 00:23:51,159
+necessidade de software conhecimento da
+
+553
+00:23:48,200 --> 00:23:51,159
+equipe esse tipo de
+
+554
+00:23:51,520 --> 00:23:56,480
+coisa e vamos à lista de verificação da
+
+555
+00:23:54,240 --> 00:23:58,600
+perspectiva do desenvolvedor os
+
+556
+00:23:56,480 --> 00:24:00,640
+requisitos são claros precisos e e
+
+557
+00:23:58,600 --> 00:24:02,360
+detalhados o suficiente para transformar
+
+558
+00:24:00,640 --> 00:24:05,200
+para serem transformados em código
+
+559
+00:24:02,360 --> 00:24:07,159
+possível erro ambiguidade vocês vão
+
+560
+00:24:05,200 --> 00:24:09,360
+notar que algumas perguntas são
+
+561
+00:24:07,159 --> 00:24:11,120
+semelhantes H entre as listas de
+
+562
+00:24:09,360 --> 00:24:13,679
+verificação possuem alguma semelhança
+
+563
+00:24:11,120 --> 00:24:16,000
+algumas À vezes são muito parecidas Esse
+
+564
+00:24:13,679 --> 00:24:17,919
+é um dos problemas dessa técnica às
+
+565
+00:24:16,000 --> 00:24:20,039
+vezes existe uma certa redundância nas
+
+566
+00:24:17,919 --> 00:24:22,679
+perguntas Mas como já foi falado o
+
+567
+00:24:20,039 --> 00:24:24,840
+objetivo é cumrir completamente o
+
+568
+00:24:22,679 --> 00:24:26,840
+artefato ou mais completamente possível
+
+569
+00:24:24,840 --> 00:24:29,399
+por meio de diversas
+
+570
+00:24:26,840 --> 00:24:30,880
+perspectivas continuando os requisitos
+
+571
+00:24:29,399 --> 00:24:33,559
+são viáveis considerando as restrições
+
+572
+00:24:30,880 --> 00:24:36,000
+de projeto possível erro inviabilidade
+
+573
+00:24:33,559 --> 00:24:37,360
+os requisitos são Tecnicamente viáveis
+
+574
+00:24:36,000 --> 00:24:39,960
+considerando as ferramentas e
+
+575
+00:24:37,360 --> 00:24:42,760
+tecnologias disponíveis possível erro
+
+576
+00:24:39,960 --> 00:24:44,200
+inviabilidade as dependências entre
+
+577
+00:24:42,760 --> 00:24:46,880
+componentes do sistema foram
+
+578
+00:24:44,200 --> 00:24:48,799
+especificadas claramente possível erro
+
+579
+00:24:46,880 --> 00:24:51,880
+omissão ou
+
+580
+00:24:48,799 --> 00:24:54,080
+incompletude há instruções específicas
+
+581
+00:24:51,880 --> 00:24:56,840
+sobre o desempenho esperado como tempo
+
+582
+00:24:54,080 --> 00:24:58,720
+de resposta ou uso de memória possível
+
+583
+00:24:56,840 --> 00:25:01,000
+erro omissão
+
+584
+00:24:58,720 --> 00:25:03,360
+a especificação aborda a modularidade do
+
+585
+00:25:01,000 --> 00:25:05,880
+sistema promovendo baixo acoplamento ou
+
+586
+00:25:03,360 --> 00:25:08,720
+seja pouca dependência entre as classes
+
+587
+00:25:05,880 --> 00:25:12,360
+e alta coesão classe possuindo apenas
+
+588
+00:25:08,720 --> 00:25:14,720
+uma responsabilidade possível erro
+
+589
+00:25:12,360 --> 00:25:16,480
+omissão os requisitos incluem
+
+590
+00:25:14,720 --> 00:25:18,799
+informações sobre segurança e proteção
+
+591
+00:25:16,480 --> 00:25:21,799
+de dados durante a implementação
+
+592
+00:25:18,799 --> 00:25:21,799
+possível erro
+
+593
+00:25:21,960 --> 00:25:27,080
+omissão os cenários de exceção e
+
+594
+00:25:25,000 --> 00:25:29,200
+mensagens de erro estão claramente
+
+595
+00:25:27,080 --> 00:25:30,600
+descritos permitindo que o código trate
+
+596
+00:25:29,200 --> 00:25:34,080
+corretamente todas as situações
+
+597
+00:25:30,600 --> 00:25:36,559
+possíveis possível erro omissão ou
+
+598
+00:25:34,080 --> 00:25:38,799
+incompletude os requisitos consideram a
+
+599
+00:25:36,559 --> 00:25:40,720
+escalabilidade do sistema para suportar
+
+600
+00:25:38,799 --> 00:25:44,000
+crescimento futuro e maior volume de
+
+601
+00:25:40,720 --> 00:25:46,600
+usuários possível erro
+
+602
+00:25:44,000 --> 00:25:48,679
+omissão a especificação menciona
+
+603
+00:25:46,600 --> 00:25:51,480
+práticas recomendadas de desenvolvimento
+
+604
+00:25:48,679 --> 00:25:54,039
+como reutilização de código padrões de
+
+605
+00:25:51,480 --> 00:25:57,000
+projeto ou uso de arcabouços ou seja
+
+606
+00:25:54,039 --> 00:25:59,399
+frameworks específicos possível erro
+
+607
+00:25:57,000 --> 00:26:01,039
+omissão
+
+608
+00:25:59,399 --> 00:26:03,080
+existem requisitos de testes
+
+609
+00:26:01,039 --> 00:26:05,279
+automatizados que garantam a qualidade e
+
+610
+00:26:03,080 --> 00:26:08,000
+a confiabilidade do código implementado
+
+611
+00:26:05,279 --> 00:26:10,480
+possível erro
+
+612
+00:26:08,000 --> 00:26:12,799
+omissão e agora vamos falar sobre a
+
+613
+00:26:10,480 --> 00:26:14,760
+perspectiva do testador basicamente o
+
+614
+00:26:12,799 --> 00:26:17,120
+testador ele tenta determinar se os
+
+615
+00:26:14,760 --> 00:26:20,240
+requisitos Eles são passíveis de serem
+
+616
+00:26:17,120 --> 00:26:21,919
+testados com certa facilidade se é
+
+617
+00:26:20,240 --> 00:26:25,000
+possível produzir casos de testes
+
+618
+00:26:21,919 --> 00:26:27,279
+baseados nele então vamos vamos à
+
+619
+00:26:25,000 --> 00:26:29,120
+introdução Assuma que você está lendo os
+
+620
+00:26:27,279 --> 00:26:31,279
+requisitos a partir da perspectiva do
+
+621
+00:26:29,120 --> 00:26:33,039
+testador do software você está
+
+622
+00:26:31,279 --> 00:26:34,720
+interessado em saber se os requisitos
+
+623
+00:26:33,039 --> 00:26:37,360
+estão adequados para que se possa
+
+624
+00:26:34,720 --> 00:26:39,919
+escrever casos de teste baseados
+
+625
+00:26:37,360 --> 00:26:41,440
+neles de maneira que possa se garantir
+
+626
+00:26:39,919 --> 00:26:43,399
+que o comportamento software está de
+
+627
+00:26:41,440 --> 00:26:45,760
+acordo com o esperado em todos os
+
+628
+00:26:43,399 --> 00:26:47,720
+cenários possíveis incluindo cenários de
+
+629
+00:26:45,760 --> 00:26:50,399
+exceção e de
+
+630
+00:26:47,720 --> 00:26:53,320
+falhas concentre-se em encontrar
+
+631
+00:26:50,399 --> 00:26:55,640
+requisitos vagos ambíguos incompletos
+
+632
+00:26:53,320 --> 00:26:58,520
+obscuros e
+
+633
+00:26:55,640 --> 00:27:00,640
+inconsistentes e vamos às instruções
+
+634
+00:26:58,520 --> 00:27:03,039
+então para cada requisito crie um caso
+
+635
+00:27:00,640 --> 00:27:04,960
+de teste ou um conjunto de casos de
+
+636
+00:27:03,039 --> 00:27:08,240
+testes que possam ser usados para
+
+637
+00:27:04,960 --> 00:27:10,279
+verificar o requisito eh se recomenda
+
+638
+00:27:08,240 --> 00:27:12,399
+que se crie testes para cada saída
+
+639
+00:27:10,279 --> 00:27:14,919
+diferente de uma determinada
+
+640
+00:27:12,399 --> 00:27:16,880
+funcionalidade E que sejam documentadas
+
+641
+00:27:14,919 --> 00:27:19,279
+as entradas e saídas esperadas para cada
+
+642
+00:27:16,880 --> 00:27:19,279
+caso de
+
+643
+00:27:19,399 --> 00:27:24,399
+teste e vamos a às perguntas
+
+644
+00:27:22,039 --> 00:27:26,320
+relacionados a essa perspectiva a
+
+645
+00:27:24,399 --> 00:27:28,880
+especificação apresenta critérios Claros
+
+646
+00:27:26,320 --> 00:27:30,880
+de aceitação para cada requisito se a
+
+647
+00:27:28,880 --> 00:27:33,320
+resposta for não o possível erro pode
+
+648
+00:27:30,880 --> 00:27:35,399
+ser de omissão ou ambiguidade caso os
+
+649
+00:27:33,320 --> 00:27:37,880
+critérios não sejam fáceis de
+
+650
+00:27:35,399 --> 00:27:40,159
+interpretar ou sejam passíveis de mais
+
+651
+00:27:37,880 --> 00:27:43,000
+uma interpretação os requisitos são
+
+652
+00:27:40,159 --> 00:27:45,600
+testáveis de forma Clara e objetivo
+
+653
+00:27:43,000 --> 00:27:47,159
+possível erro ambiguidade a
+
+654
+00:27:45,600 --> 00:27:49,320
+especificação descreve adequadamente
+
+655
+00:27:47,159 --> 00:27:52,840
+todosos cenários incluindo casos de
+
+656
+00:27:49,320 --> 00:27:55,919
+sucesso casos em que há fracasso ou seja
+
+657
+00:27:52,840 --> 00:27:59,000
+erros falhas e exceções possível erro
+
+658
+00:27:55,919 --> 00:28:02,039
+omissão os requisitos são testáveis a um
+
+659
+00:27:59,000 --> 00:28:03,760
+custo e a um prazo aceitável não adianta
+
+660
+00:28:02,039 --> 00:28:05,720
+o requisito ser testável se demora
+
+661
+00:28:03,760 --> 00:28:10,120
+demais ou se o custo para isso é alto
+
+662
+00:28:05,720 --> 00:28:12,039
+demais possível erro irrealismo
+
+663
+00:28:10,120 --> 00:28:14,519
+requisitos não funcionais como
+
+664
+00:28:12,039 --> 00:28:15,919
+desempenho proteção ou escalabilidad são
+
+665
+00:28:14,519 --> 00:28:17,720
+descritos de maneira que possam ser
+
+666
+00:28:15,919 --> 00:28:20,159
+testados em termos de parâmetros
+
+667
+00:28:17,720 --> 00:28:22,320
+quantitativos e mensuráveis como por
+
+668
+00:28:20,159 --> 00:28:25,120
+exemplo tempo de resposta ou capacidade
+
+669
+00:28:22,320 --> 00:28:27,720
+de carga possível erro omissão ou
+
+670
+00:28:25,120 --> 00:28:29,919
+ambiguidade há detalh suficientes sobre
+
+671
+00:28:27,720 --> 00:28:31,480
+os fluxos de dados e interações do
+
+672
+00:28:29,919 --> 00:28:34,159
+sistema para que testes de integração
+
+673
+00:28:31,480 --> 00:28:37,039
+possa ser planejados possível erro
+
+674
+00:28:34,159 --> 00:28:39,799
+inconsistência ou
+
+675
+00:28:37,039 --> 00:28:41,679
+omissão há informações suficientes para
+
+676
+00:28:39,799 --> 00:28:44,320
+criar testes automatizados Quando
+
+677
+00:28:41,679 --> 00:28:46,919
+aplicável possível erro
+
+678
+00:28:44,320 --> 00:28:48,840
+omissão requisitos de proteção e
+
+679
+00:28:46,919 --> 00:28:51,480
+privacidade estão definidos de forma que
+
+680
+00:28:48,840 --> 00:28:54,159
+possam ser validados possíveis erros
+
+681
+00:28:51,480 --> 00:28:56,679
+omissão ou ambiguidade Lembrando que na
+
+682
+00:28:54,159 --> 00:29:00,000
+engenheria de software proteção equivale
+
+683
+00:28:56,679 --> 00:29:02,679
+Ao que se chama mente de segurança
+
+684
+00:29:00,000 --> 00:29:04,440
+segurança na verdade diz respeito a
+
+685
+00:29:02,679 --> 00:29:07,039
+evitar que erros não intencionais
+
+686
+00:29:04,440 --> 00:29:10,600
+ocorram enquanto que proteção ela está
+
+687
+00:29:07,039 --> 00:29:14,279
+mais voltada para impedir invasões que
+
+688
+00:29:10,600 --> 00:29:16,679
+pessoas eh entrem no sistema sem serem
+
+689
+00:29:14,279 --> 00:29:18,399
+autorizadas outra pergunta a
+
+690
+00:29:16,679 --> 00:29:20,960
+especificação inclui informações sobre
+
+691
+00:29:18,399 --> 00:29:23,559
+os ambientes de teste necessários que
+
+692
+00:29:20,960 --> 00:29:26,840
+incluem qual hardware qual software qual
+
+693
+00:29:23,559 --> 00:29:28,679
+rede são necessários ferramentas de
+
+694
+00:29:26,840 --> 00:29:31,919
+teste necessárias
+
+695
+00:29:28,679 --> 00:29:34,120
+possível erro omissão ou
+
+696
+00:29:31,919 --> 00:29:36,360
+desatualização vamos falar agora sobre a
+
+697
+00:29:34,120 --> 00:29:38,360
+perspectiva do gerente de projetos
+
+698
+00:29:36,360 --> 00:29:39,919
+Assuma que você está lendo os requisitos
+
+699
+00:29:38,360 --> 00:29:41,760
+so a perspectiva de um gerente de
+
+700
+00:29:39,919 --> 00:29:43,240
+projetos você está interessado em
+
+701
+00:29:41,760 --> 00:29:45,919
+garantir que os requisitos são viáveis
+
+702
+00:29:43,240 --> 00:29:47,799
+dentro das restrições do projeto e que
+
+703
+00:29:45,919 --> 00:29:50,039
+não apresentam riscos graves ao
+
+704
+00:29:47,799 --> 00:29:52,919
+cronograma orçamento ou escopo do
+
+705
+00:29:50,039 --> 00:29:55,000
+software o escopo determina os objetivos
+
+706
+00:29:52,919 --> 00:29:59,279
+viáveis do software os objetivos
+
+707
+00:29:55,000 --> 00:30:02,399
+factíveis dentro de uma eh visão
+
+708
+00:29:59,279 --> 00:30:05,760
+pragmática se realmente é capaz de ser
+
+709
+00:30:02,399 --> 00:30:08,120
+eh desenvolvido o escopo também serve
+
+710
+00:30:05,760 --> 00:30:09,880
+para determinar quais são H os
+
+711
+00:30:08,120 --> 00:30:11,760
+requisitos que realmente fazem parte do
+
+712
+00:30:09,880 --> 00:30:13,360
+software Eos quais estão fora das suas
+
+713
+00:30:11,760 --> 00:30:15,880
+fronteiras
+
+714
+00:30:13,360 --> 00:30:17,880
+Ahã então o objetivo é identificar
+
+715
+00:30:15,880 --> 00:30:19,399
+qualquer obstáculo que possa impactar o
+
+716
+00:30:17,880 --> 00:30:20,919
+sucesso das entregas dentro dos
+
+717
+00:30:19,399 --> 00:30:23,240
+parâmetros acordados com as partes
+
+718
+00:30:20,919 --> 00:30:25,559
+interessadas então o objetivo do gerente
+
+719
+00:30:23,240 --> 00:30:28,080
+é garantir que ele consegue entregar o
+
+720
+00:30:25,559 --> 00:30:30,080
+software dentro dos prazos e e
+
+721
+00:30:28,080 --> 00:30:33,720
+orçamentos estabelecidos e que o
+
+722
+00:30:30,080 --> 00:30:37,679
+software é funcional e atende
+
+723
+00:30:33,720 --> 00:30:41,480
+a atende o que o que o cliente
+
+724
+00:30:37,679 --> 00:30:43,640
+pediu bom vamos às instruções
+
+725
+00:30:41,480 --> 00:30:45,480
+primeiro revise os requisitos
+
+726
+00:30:43,640 --> 00:30:48,559
+considerando as restrições de cronograma
+
+727
+00:30:45,480 --> 00:30:51,320
+orçamento e recursos para o projeto aí
+
+728
+00:30:48,559 --> 00:30:54,039
+recursos vem software hardware equipe
+
+729
+00:30:51,320 --> 00:30:56,000
+etc identifique qualquer risco potencial
+
+730
+00:30:54,039 --> 00:30:57,440
+de mudanças no escopo ou problemas de
+
+731
+00:30:56,000 --> 00:31:00,760
+comunicação entre as equipes que possam
+
+732
+00:30:57,440 --> 00:31:02,399
+prejudicar o andamento do projeto aval
+
+733
+00:31:00,760 --> 00:31:04,960
+os requisitos foram especificados de
+
+734
+00:31:02,399 --> 00:31:07,080
+forma Clara e com critérios mensuráveis
+
+735
+00:31:04,960 --> 00:31:09,600
+facilitando monitoramento e controle de
+
+736
+00:31:07,080 --> 00:31:12,960
+desempenho do projeto então o gerente
+
+737
+00:31:09,600 --> 00:31:15,480
+ele tenta descobrir se há riscos
+
+738
+00:31:12,960 --> 00:31:18,159
+relacionados ao projeto primeiramente
+
+739
+00:31:15,480 --> 00:31:22,159
+seria viável se é viável desenvolver o o
+
+740
+00:31:18,159 --> 00:31:25,159
+o software e quais são os riscos ã
+
+741
+00:31:22,159 --> 00:31:27,000
+relacionados a esse ao desenvolvimento
+
+742
+00:31:25,159 --> 00:31:29,399
+desse software e como ele pode impedir
+
+743
+00:31:27,000 --> 00:31:33,080
+que eles ocorram e se ocorrerem como ele
+
+744
+00:31:29,399 --> 00:31:35,240
+pode eh tratar impedir que esses riscos
+
+745
+00:31:33,080 --> 00:31:37,399
+causem
+
+746
+00:31:35,240 --> 00:31:39,399
+Impacto ainda falando sobre as
+
+747
+00:31:37,399 --> 00:31:40,880
+instruções Produza uma matriz de riscos
+
+748
+00:31:39,399 --> 00:31:42,559
+para auxiliar a identificar e
+
+749
+00:31:40,880 --> 00:31:44,919
+classificar os riscos Associados aos
+
+750
+00:31:42,559 --> 00:31:47,519
+requisitos então deve-se utilizar essa
+
+751
+00:31:44,919 --> 00:31:51,120
+Matriz para determinar se esses riscos
+
+752
+00:31:47,519 --> 00:31:53,440
+podem mesmo ocorrer E caso ocorram qual
+
+753
+00:31:51,120 --> 00:31:55,799
+seria o impacto desse risco no
+
+754
+00:31:53,440 --> 00:31:57,399
+projeto priorize os requisitos de
+
+755
+00:31:55,799 --> 00:32:00,399
+maneira a identificar os requisitos
+
+756
+00:31:57,399 --> 00:32:01,880
+essenciais desejáveis e opcionais e
+
+757
+00:32:00,399 --> 00:32:04,000
+também os que estão fora do escopo do
+
+758
+00:32:01,880 --> 00:32:06,880
+software Então tem que se determinar se
+
+759
+00:32:04,000 --> 00:32:08,720
+os os requisitos solicitados realmente
+
+760
+00:32:06,880 --> 00:32:10,840
+fazem parte do escopo do software
+
+761
+00:32:08,720 --> 00:32:14,600
+realmente devem ser
+
+762
+00:32:10,840 --> 00:32:17,039
+desenvolvidos e também para determinar o
+
+763
+00:32:14,600 --> 00:32:19,960
+mínimo produto viável então se eu
+
+764
+00:32:17,039 --> 00:32:22,120
+consigo isolar os requisitos essenciais
+
+765
+00:32:19,960 --> 00:32:26,000
+eu sei qual é o mínimo que eu tenho que
+
+766
+00:32:22,120 --> 00:32:30,240
+desenvolver para esse software
+
+767
+00:32:26,000 --> 00:32:33,200
+caso o cronograma ao orçamento não sejam
+
+768
+00:32:30,240 --> 00:32:35,039
+suficientes e vamos às perguntas os
+
+769
+00:32:33,200 --> 00:32:37,720
+requisitos são realistas dentro dos
+
+770
+00:32:35,039 --> 00:32:40,159
+prazos de orçamentos estabelecidos se a
+
+771
+00:32:37,720 --> 00:32:41,760
+resposta for não o possível erro é de
+
+772
+00:32:40,159 --> 00:32:44,679
+planejamento
+
+773
+00:32:41,760 --> 00:32:47,600
+a clareza suficiente nos requisitos para
+
+774
+00:32:44,679 --> 00:32:49,960
+evitar retrabalho e mudanças de escopo
+
+775
+00:32:47,600 --> 00:32:52,159
+possível erro ambiguidade ou
+
+776
+00:32:49,960 --> 00:32:53,960
+incompletude os requisitos leve em
+
+777
+00:32:52,159 --> 00:32:56,600
+consideração possíveis riscos e
+
+778
+00:32:53,960 --> 00:32:58,919
+contingências possível erro gestão de
+
+779
+00:32:56,600 --> 00:33:00,679
+riscos os os requisitos são mensuráveis
+
+780
+00:32:58,919 --> 00:33:03,279
+e permitem acompanhar o progresso do
+
+781
+00:33:00,679 --> 00:33:05,000
+projeto possível erro falta de critérios
+
+782
+00:33:03,279 --> 00:33:07,440
+mensuráveis
+
+783
+00:33:05,000 --> 00:33:09,639
+os requisitos permitem uma alocação
+
+784
+00:33:07,440 --> 00:33:12,639
+eficaz de recursos humanos e materiais
+
+785
+00:33:09,639 --> 00:33:14,360
+possível erro gestão de recursos há
+
+786
+00:33:12,639 --> 00:33:16,480
+requisitos que podem gerar mudanças no
+
+787
+00:33:14,360 --> 00:33:19,360
+escopo do projeto durante a execução
+
+788
+00:33:16,480 --> 00:33:21,240
+possível erro controle de escopo as
+
+789
+00:33:19,360 --> 00:33:23,360
+dependências entre os requisitos e os
+
+790
+00:33:21,240 --> 00:33:26,639
+diferentes entregáveis estão bem
+
+791
+00:33:23,360 --> 00:33:28,360
+mapeadas possível erro dependência os
+
+792
+00:33:26,639 --> 00:33:30,279
+requisitos estão AL ados com os
+
+793
+00:33:28,360 --> 00:33:31,600
+objetivos do projeto e os interesses das
+
+794
+00:33:30,279 --> 00:33:33,679
+partes
+
+795
+00:33:31,600 --> 00:33:37,240
+interessadas possível erro
+
+796
+00:33:33,679 --> 00:33:39,440
+desalinhamento com os objetivos do
+
+797
+00:33:37,240 --> 00:33:42,440
+projeto Vamos falar agora sobre a
+
+798
+00:33:39,440 --> 00:33:43,840
+perspectiva do mantenedor Assuma que
+
+799
+00:33:42,440 --> 00:33:45,639
+você está lendo os requisitos sobre
+
+800
+00:33:43,840 --> 00:33:48,960
+perspectiva do mantenedor do sistema ou
+
+801
+00:33:45,639 --> 00:33:52,200
+seja quem irá corrigir erros fazer
+
+802
+00:33:48,960 --> 00:33:53,679
+adaptações ou mesmo evoluir o software
+
+803
+00:33:52,200 --> 00:33:55,480
+você está interessado em saber se os
+
+804
+00:33:53,679 --> 00:33:58,240
+requisitos são fáceis de compreender e
+
+805
+00:33:55,480 --> 00:34:00,159
+permitem fácil manutenção e evolução
+
+806
+00:33:58,240 --> 00:34:01,919
+concentre-se em garantir que as
+
+807
+00:34:00,159 --> 00:34:04,880
+justificativas para os requisitos estão
+
+808
+00:34:01,919 --> 00:34:07,039
+explicadas se há dependências entre eles
+
+809
+00:34:04,880 --> 00:34:09,679
+e se há informações suficientes para que
+
+810
+00:34:07,039 --> 00:34:11,919
+o software seja mantido ou evoluído sem
+
+811
+00:34:09,679 --> 00:34:15,280
+contraindicações a um curo de tempo
+
+812
+00:34:11,919 --> 00:34:17,280
+aceitáveis contraindicações é quando eu
+
+813
+00:34:15,280 --> 00:34:20,639
+faço uma manutenção numa parte de um
+
+814
+00:34:17,280 --> 00:34:23,440
+software e outros módulos componentes
+
+815
+00:34:20,639 --> 00:34:25,560
+classes deixam de funcionar est
+
+816
+00:34:23,440 --> 00:34:27,800
+funcionando e passam a não funcionar a
+
+817
+00:34:25,560 --> 00:34:29,399
+partir da manutenção então é uma
+
+818
+00:34:27,800 --> 00:34:32,440
+manutenção com contraindicações uma
+
+819
+00:34:29,399 --> 00:34:36,119
+manutenção basicamente mal
+
+820
+00:34:32,440 --> 00:34:38,119
+feita Então eu preciso analisar as
+
+821
+00:34:36,119 --> 00:34:40,000
+dependências entre os diversos
+
+822
+00:34:38,119 --> 00:34:41,960
+componentes diversas classes para evitar
+
+823
+00:34:40,000 --> 00:34:45,240
+esse tipo de
+
+824
+00:34:41,960 --> 00:34:47,720
+coisa instruções baseado nos requisitos
+
+825
+00:34:45,240 --> 00:34:49,720
+crie diagramas de classes de domínio de
+
+826
+00:34:47,720 --> 00:34:52,960
+atividades e divisão Geral de interação
+
+827
+00:34:49,720 --> 00:34:54,919
+descrevendo as funcionalidades a o
+
+828
+00:34:52,960 --> 00:34:56,520
+diagrama de visão Geral de interação ele
+
+829
+00:34:54,919 --> 00:34:58,920
+ajuda a identificar as dependências
+
+830
+00:34:56,520 --> 00:35:01,920
+entre as várias funcioná idades
+
+831
+00:34:58,920 --> 00:35:04,640
+ah as classes de domínio um diagrama de
+
+832
+00:35:01,920 --> 00:35:08,880
+classe domínio é um diagrama de projeto
+
+833
+00:35:04,640 --> 00:35:12,480
+é uma extensão do modelo conceitual onde
+
+834
+00:35:08,880 --> 00:35:15,280
+eu já enfoco o problema então as classes
+
+835
+00:35:12,480 --> 00:35:16,880
+por exemplo já contém métodos de novo
+
+836
+00:35:15,280 --> 00:35:19,480
+esses diagramas eles são representados
+
+837
+00:35:16,880 --> 00:35:22,040
+em Alto Nível são mais um rascunho do
+
+838
+00:35:19,480 --> 00:35:24,520
+que os diagramas reais mas eles servem
+
+839
+00:35:22,040 --> 00:35:27,079
+para auxiliar na
+
+840
+00:35:24,520 --> 00:35:28,160
+inspeção analise as dependências entre
+
+841
+00:35:27,079 --> 00:35:30,920
+as funcionalidad
+
+842
+00:35:28,160 --> 00:35:34,480
+e para cada funcionalidade verifique sua
+
+843
+00:35:30,920 --> 00:35:38,400
+origem e motivação ou seja quem pediu
+
+844
+00:35:34,480 --> 00:35:40,839
+por pediu quando pediu suaid sua
+
+845
+00:35:38,400 --> 00:35:43,520
+compreensibilidade e seu nível de
+
+846
+00:35:40,839 --> 00:35:46,480
+modificabilidade ou seja o quão rá
+
+847
+00:35:43,520 --> 00:35:48,599
+requisito aparenta ser crie uma matriz
+
+848
+00:35:46,480 --> 00:35:50,680
+de rastreabilidade para estabelecer a
+
+849
+00:35:48,599 --> 00:35:53,680
+origem e o impacto da mudança de cada
+
+850
+00:35:50,680 --> 00:35:56,560
+requisito no projeto é mais fácil a
+
+851
+00:35:53,680 --> 00:35:58,760
+matriz estabelecer a origem Mas é bom se
+
+852
+00:35:56,560 --> 00:36:01,240
+for possível determinar o impacto caso o
+
+853
+00:35:58,760 --> 00:36:03,480
+requisito seja seja modificado o impacto
+
+854
+00:36:01,240 --> 00:36:06,560
+em termos de quais outros artefatos do
+
+855
+00:36:03,480 --> 00:36:09,760
+projeto deverão ser modificados então
+
+856
+00:36:06,560 --> 00:36:13,680
+Artefatos de projeto detalhado Artefatos
+
+857
+00:36:09,760 --> 00:36:15,319
+de teste Artefatos de código em termos
+
+858
+00:36:13,680 --> 00:36:18,160
+de módulos de código componentes de
+
+859
+00:36:15,319 --> 00:36:18,160
+código classes
+
+860
+00:36:18,359 --> 00:36:23,119
+etc Então vamos à lista de verificação
+
+861
+00:36:20,800 --> 00:36:25,200
+os requisitos são claros o suficiente
+
+862
+00:36:23,119 --> 00:36:27,720
+para que o software seja facilmente
+
+863
+00:36:25,200 --> 00:36:29,960
+compreendido e modificado no futuro
+
+864
+00:36:27,720 --> 00:36:32,240
+possível erro ambiguidade a
+
+865
+00:36:29,960 --> 00:36:34,280
+especificação prevê baixo acoplamento ou
+
+866
+00:36:32,240 --> 00:36:36,720
+seja pouca dependência entre as classes
+
+867
+00:36:34,280 --> 00:36:38,880
+e alta coesão ou seja classe possuindo
+
+868
+00:36:36,720 --> 00:36:41,720
+apenas uma responsabilidade possível
+
+869
+00:36:38,880 --> 00:36:43,960
+erro comissão é possível rastrear a
+
+870
+00:36:41,720 --> 00:36:45,560
+origem e motivação de cada requisito
+
+871
+00:36:43,960 --> 00:36:47,760
+para garantir que ele ainda é válido
+
+872
+00:36:45,560 --> 00:36:50,240
+porque os requisitos podem mudar então a
+
+873
+00:36:47,760 --> 00:36:51,920
+justificativa inicial de um requisito
+
+874
+00:36:50,240 --> 00:36:54,599
+pode deixar de ser válida ao longo do
+
+875
+00:36:51,920 --> 00:36:57,839
+tempo possível erro
+
+876
+00:36:54,599 --> 00:37:00,160
+rastreabilidade há informações suficient
+
+877
+00:36:57,839 --> 00:37:01,640
+sobre dependência entre os módulos e ou
+
+878
+00:37:00,160 --> 00:37:04,200
+classe de software para evitar
+
+879
+00:37:01,640 --> 00:37:07,040
+contraindicações de manutenção possível
+
+880
+00:37:04,200 --> 00:37:09,200
+erro omissão o sistema foi projetado
+
+881
+00:37:07,040 --> 00:37:11,880
+para ser extensível permitindo a adição
+
+882
+00:37:09,200 --> 00:37:14,960
+de novas funcionalidades possível erro
+
+883
+00:37:11,880 --> 00:37:17,560
+omissão a arquitetura dotada facilita a
+
+884
+00:37:14,960 --> 00:37:20,160
+manutenção do sistema possível erro
+
+885
+00:37:17,560 --> 00:37:21,880
+omissão ou inconsistência Lembrando que
+
+886
+00:37:20,160 --> 00:37:23,680
+nem sempre isso é possível dependendo
+
+887
+00:37:21,880 --> 00:37:25,880
+dos requisitos não funcionais uma
+
+888
+00:37:23,680 --> 00:37:29,520
+arquitetura ela às vezes precisa
+
+889
+00:37:25,880 --> 00:37:29,520
+sacrificar um pouco a manutenção
+
+890
+00:37:30,160 --> 00:37:34,760
+Ah ainda requisitos não funcionais como
+
+891
+00:37:33,040 --> 00:37:37,400
+desempenho confiabilidade ou
+
+892
+00:37:34,760 --> 00:37:39,560
+escalabilidade são realistas e
+
+893
+00:37:37,400 --> 00:37:42,440
+sustentáveis ao longo do tempo possível
+
+894
+00:37:39,560 --> 00:37:43,920
+erro e realismo as dependências de
+
+895
+00:37:42,440 --> 00:37:45,480
+software e hardware estão bem
+
+896
+00:37:43,920 --> 00:37:47,560
+documentadas e são facilmente
+
+897
+00:37:45,480 --> 00:37:49,960
+gerenciáveis possíveis erros
+
+898
+00:37:47,560 --> 00:37:52,200
+desatualização ou
+
+899
+00:37:49,960 --> 00:37:54,440
+omissão Vamos falar agora sobre a
+
+900
+00:37:52,200 --> 00:37:56,520
+perspectiva do regulador basicamente ele
+
+901
+00:37:54,440 --> 00:37:59,760
+tenta determinar se as normas e leis
+
+902
+00:37:56,520 --> 00:38:01,599
+estão sendo idas Assuma que você está
+
+903
+00:37:59,760 --> 00:38:03,839
+lendo os requisitos da perspectiva de um
+
+904
+00:38:01,599 --> 00:38:05,760
+regulador você está interessado em saber
+
+905
+00:38:03,839 --> 00:38:08,160
+se a especificação de requisitos tem boa
+
+906
+00:38:05,760 --> 00:38:10,960
+qualidade e segue todas as leis normas
+
+907
+00:38:08,160 --> 00:38:12,960
+diretrizes e padrões necessários isso é
+
+908
+00:38:10,960 --> 00:38:15,520
+crucial em áreas que precisam obedecer a
+
+909
+00:38:12,960 --> 00:38:18,760
+requisitos rigorosa de conformidade como
+
+910
+00:38:15,520 --> 00:38:20,680
+saúde Finanças segurança e dos quais
+
+911
+00:38:18,760 --> 00:38:23,119
+dependem vidas humanas ou a risco de
+
+912
+00:38:20,680 --> 00:38:26,319
+desastres
+
+913
+00:38:23,119 --> 00:38:29,160
+ambientais instruções baseado nos
+
+914
+00:38:26,319 --> 00:38:31,640
+requisitos cria na lista de padrões leis
+
+915
+00:38:29,160 --> 00:38:34,960
+normas políticas e possíveis outros
+
+916
+00:38:31,640 --> 00:38:37,000
+documentos relevantes que devam ser
+
+917
+00:38:34,960 --> 00:38:39,599
+obedecidos pela especificação de
+
+918
+00:38:37,000 --> 00:38:41,359
+requisitos Verifique se os padrões e
+
+919
+00:38:39,599 --> 00:38:43,800
+normas estão sendo seguidos
+
+920
+00:38:41,359 --> 00:38:46,000
+corretamente e vamos a lista de
+
+921
+00:38:43,800 --> 00:38:47,599
+verificação a especificação segue
+
+922
+00:38:46,000 --> 00:38:49,400
+corretamente o padrão de documentação
+
+923
+00:38:47,599 --> 00:38:51,880
+adotado cobrindo todos os tópicos
+
+924
+00:38:49,400 --> 00:38:53,960
+relevantes prescritos como por exemplo
+
+925
+00:38:51,880 --> 00:38:56,160
+padrão de documentação eh de
+
+926
+00:38:53,960 --> 00:38:58,720
+especificação de requisitos da i3e
+
+927
+00:38:56,160 --> 00:39:01,119
+possível possível erro falta de
+
+928
+00:38:58,720 --> 00:39:02,680
+padronização a especificação cumpre com
+
+929
+00:39:01,119 --> 00:39:06,119
+todas as regulamentações e leis
+
+930
+00:39:02,680 --> 00:39:08,440
+aplicáveis à área ou Setor possível erro
+
+931
+00:39:06,119 --> 00:39:10,200
+omissão os requisitos abordam as
+
+932
+00:39:08,440 --> 00:39:12,160
+necessidades de proteção a dados e
+
+933
+00:39:10,200 --> 00:39:14,800
+privacidade conforme exigido pelas
+
+934
+00:39:12,160 --> 00:39:17,400
+normas possíveis erros informação
+
+935
+00:39:14,800 --> 00:39:20,319
+insuficiente ou
+
+936
+00:39:17,400 --> 00:39:22,200
+ambígua há requisitos para garantir que
+
+937
+00:39:20,319 --> 00:39:26,359
+o sistema estará preparado para
+
+938
+00:39:22,200 --> 00:39:28,720
+auditorias de conformidade possível erro
+
+939
+00:39:26,359 --> 00:39:30,640
+omissão requisitos incluem a verificação
+
+940
+00:39:28,720 --> 00:39:33,200
+de padrões de certificação obrigatórios
+
+941
+00:39:30,640 --> 00:39:37,240
+para o setor quando por exemplo
+
+942
+00:39:33,200 --> 00:39:39,720
+a a empresa quer adotar um
+
+943
+00:39:37,240 --> 00:39:43,520
+cmmi adotar um padrão de padrão de
+
+944
+00:39:39,720 --> 00:39:45,839
+certificação CMI cmmi ou mpsp possível
+
+945
+00:39:43,520 --> 00:39:47,200
+erro omissão o sistema leva em
+
+946
+00:39:45,839 --> 00:39:49,280
+consideração a necessidade de manter
+
+947
+00:39:47,200 --> 00:39:52,640
+registros para fins de auditoria
+
+948
+00:39:49,280 --> 00:39:54,839
+possível erro omissão ou
+
+949
+00:39:52,640 --> 00:39:57,680
+incompletude e vamos falar sobre a
+
+950
+00:39:54,839 --> 00:40:00,240
+perspectiva do auditor na maioria das se
+
+951
+00:39:57,680 --> 00:40:03,160
+trata de auditor externo e ele pode por
+
+952
+00:40:00,240 --> 00:40:04,760
+exemplo Verificar se os projetos os
+
+953
+00:40:03,160 --> 00:40:07,079
+processos de desenvolvimento estão de
+
+954
+00:40:04,760 --> 00:40:09,440
+acordo com os programas de maturidade
+
+955
+00:40:07,079 --> 00:40:12,720
+que a empresa busca certificação como o
+
+956
+00:40:09,440 --> 00:40:14,160
+cmmi por exemplo então a sua que você
+
+957
+00:40:12,720 --> 00:40:17,079
+está lendo da especificação e requisitos
+
+958
+00:40:14,160 --> 00:40:19,280
+da perspectiva de um auditor você deve
+
+959
+00:40:17,079 --> 00:40:20,920
+avaliar a conformidade da especificação
+
+960
+00:40:19,280 --> 00:40:23,040
+com as normas e padrões estabelecidos
+
+961
+00:40:20,920 --> 00:40:25,040
+pela organização bem como com os
+
+962
+00:40:23,040 --> 00:40:26,319
+critérios exigidos pelos programas de
+
+963
+00:40:25,040 --> 00:40:28,720
+maturidade
+
+964
+00:40:26,319 --> 00:40:30,680
+externos Garanta que os processos e
+
+965
+00:40:28,720 --> 00:40:32,200
+práticas estejam alinhados com os
+
+966
+00:40:30,680 --> 00:40:33,599
+critérios de controle de qualidade e
+
+967
+00:40:32,200 --> 00:40:35,680
+conformidade estabelecidos pelos
+
+968
+00:40:33,599 --> 00:40:38,440
+programas de
+
+969
+00:40:35,680 --> 00:40:40,359
+maturidade instruções a partir da
+
+970
+00:40:38,440 --> 00:40:42,400
+especificação compire uma lista de
+
+971
+00:40:40,359 --> 00:40:44,160
+padrões leis normas políticas e
+
+972
+00:40:42,400 --> 00:40:46,440
+regulamentos relevantes que são
+
+973
+00:40:44,160 --> 00:40:50,000
+necessários para conformidade e
+
+974
+00:40:46,440 --> 00:40:54,160
+certificação dos
+
+975
+00:40:50,000 --> 00:40:55,720
+projetos dos processos da empresa esta
+
+976
+00:40:54,160 --> 00:40:57,400
+lista deve incluir requisitos
+
+977
+00:40:55,720 --> 00:40:58,960
+específicos relacionados a qualquer
+
+978
+00:40:57,400 --> 00:41:02,160
+programa de maturidade que a organização
+
+979
+00:40:58,960 --> 00:41:05,560
+esteja buscando como por exemplo cmmi ou
+
+980
+00:41:02,160 --> 00:41:07,319
+MPS BR verifique-se a especificação
+
+981
+00:41:05,560 --> 00:41:08,839
+atende aos critérios de conformidade com
+
+982
+00:41:07,319 --> 00:41:11,839
+padrão de
+
+983
+00:41:08,839 --> 00:41:13,800
+maturidade e vamos às perguntas os
+
+984
+00:41:11,839 --> 00:41:16,000
+requisitos atendem à normas e padrões
+
+985
+00:41:13,800 --> 00:41:18,920
+estabelecidos pela organização possível
+
+986
+00:41:16,000 --> 00:41:20,480
+erro e inconformidade a especificação
+
+987
+00:41:18,920 --> 00:41:22,880
+segue os critérios exigidos por
+
+988
+00:41:20,480 --> 00:41:24,319
+programas de maturidades externas como
+
+989
+00:41:22,880 --> 00:41:27,880
+cmbi ou
+
+990
+00:41:24,319 --> 00:41:30,280
+msbr possível erro inconformidade
+
+991
+00:41:27,880 --> 00:41:31,839
+os requisitos contemplam todas as leis e
+
+992
+00:41:30,280 --> 00:41:34,400
+regulamentos aplicáveis à área de
+
+993
+00:41:31,839 --> 00:41:36,680
+atuação do software possível erro
+
+994
+00:41:34,400 --> 00:41:38,839
+omissão a documentação de requisitos
+
+995
+00:41:36,680 --> 00:41:40,839
+inclui referências Claras a normas e
+
+996
+00:41:38,839 --> 00:41:42,680
+políticas que precisam ser seguidas
+
+997
+00:41:40,839 --> 00:41:46,000
+possível erro
+
+998
+00:41:42,680 --> 00:41:48,839
+omissão há conflitos com as normas e
+
+999
+00:41:46,000 --> 00:41:51,079
+padrões estabelecidos possível erro
+
+1000
+00:41:48,839 --> 00:41:52,760
+inconsistência a especificação fornece
+
+1001
+00:41:51,079 --> 00:41:54,640
+informações suficientes sobre como os
+
+1002
+00:41:52,760 --> 00:41:56,200
+requisitos serão monitorados E auditados
+
+1003
+00:41:54,640 --> 00:41:59,760
+durante o desenvolvimento e a operação
+
+1004
+00:41:56,200 --> 00:42:01,119
+do sistema possível erro omissão a
+
+1005
+00:41:59,760 --> 00:42:02,960
+especificação considera todos os
+
+1006
+00:42:01,119 --> 00:42:04,640
+aspectos de controle de qualidade e
+
+1007
+00:42:02,960 --> 00:42:06,800
+conformidade necessários para a
+
+1008
+00:42:04,640 --> 00:42:10,720
+certificação conforme os programas de
+
+1009
+00:42:06,800 --> 00:42:10,720
+maturidade possível erro e
+
+1010
+00:42:10,760 --> 00:42:14,800
+inconformidade os requisitos garantem
+
+1011
+00:42:13,000 --> 00:42:16,599
+que todas as práticas e processos
+
+1012
+00:42:14,800 --> 00:42:19,240
+estejam documentados de acordo com os
+
+1013
+00:42:16,599 --> 00:42:21,119
+padrões exigidos para a certificação
+
+1014
+00:42:19,240 --> 00:42:23,920
+possível erro
+
+1015
+00:42:21,119 --> 00:42:26,119
+inconformidade a especificação inclui um
+
+1016
+00:42:23,920 --> 00:42:28,440
+plano para revisões e auditorias
+
+1017
+00:42:26,119 --> 00:42:30,440
+regulares para garantir a manutenção da
+
+1018
+00:42:28,440 --> 00:42:34,200
+conformidade ao longo do ciclo de vida
+
+1019
+00:42:30,440 --> 00:42:34,200
+do sistema possível erro
+
+1020
+00:42:34,720 --> 00:42:40,480
+omissão bom agora nós vamos falar sobre
+
+1021
+00:42:37,359 --> 00:42:43,839
+as vantagens dessa técnica só lembrando
+
+1022
+00:42:40,480 --> 00:42:46,839
+que como eu falei as perspectivas que
+
+1023
+00:42:43,839 --> 00:42:48,359
+foram apresentadas elas não
+
+1024
+00:42:46,839 --> 00:42:51,800
+são
+
+1025
+00:42:48,359 --> 00:42:54,400
+exaustivas ou seja podem-se incluir
+
+1026
+00:42:51,800 --> 00:42:56,160
+outras perspectivas ou pode retirar Não
+
+1027
+00:42:54,400 --> 00:42:58,880
+não é necessário aplicar todas aquelas
+
+1028
+00:42:56,160 --> 00:43:01,000
+perspectivas isso depende do projeto
+
+1029
+00:42:58,880 --> 00:43:04,559
+depende dos objetivos do
+
+1030
+00:43:01,000 --> 00:43:07,079
+software as perguntas as listas de
+
+1031
+00:43:04,559 --> 00:43:09,680
+verificação que foram apresentadas são
+
+1032
+00:43:07,079 --> 00:43:12,599
+sugestões Como já foi falado essa
+
+1033
+00:43:09,680 --> 00:43:14,920
+técnica ela customizável ou seja aquelas
+
+1034
+00:43:12,599 --> 00:43:16,760
+listas podem ser adaptadas podem
+
+1035
+00:43:14,920 --> 00:43:19,400
+inclusive serem abandonadas de uma outra
+
+1036
+00:43:16,760 --> 00:43:22,520
+lista ser criada aquelas perguntas elas
+
+1037
+00:43:19,400 --> 00:43:24,440
+podem ser adaptadas para cada projeto e
+
+1038
+00:43:22,520 --> 00:43:27,119
+para cada artefato que está sendo
+
+1039
+00:43:24,440 --> 00:43:28,880
+avaliado então novas perguntas pode
+
+1040
+00:43:27,119 --> 00:43:32,200
+podem ser adicionadas perguntas antigas
+
+1041
+00:43:28,880 --> 00:43:33,680
+podem ser eliminadas ou modificadas mas
+
+1042
+00:43:32,200 --> 00:43:36,119
+vamos falar sobre as vantagens dessa
+
+1043
+00:43:33,680 --> 00:43:38,480
+técnica Então como já foi falado ela
+
+1044
+00:43:36,119 --> 00:43:40,680
+fornece uma cobertura abrangente ela é
+
+1045
+00:43:38,480 --> 00:43:43,559
+boa em identificar ambiguidades ela
+
+1046
+00:43:40,680 --> 00:43:45,200
+detecta diversos tipos de erros em sobre
+
+1047
+00:43:43,559 --> 00:43:48,119
+diversas dimensões sobre diversos
+
+1048
+00:43:45,200 --> 00:43:50,559
+aspectos ela aumenta a qualidade do
+
+1049
+00:43:48,119 --> 00:43:54,000
+sistema ela permite uma detecção
+
+1050
+00:43:50,559 --> 00:43:58,599
+antecipada de problemas e portanto uma
+
+1051
+00:43:54,000 --> 00:44:00,599
+uma mitigação de riscos eh precoce
+
+1052
+00:43:58,599 --> 00:44:03,160
+ela suporta a colaboração entre as
+
+1053
+00:44:00,599 --> 00:44:05,920
+partes interessadas ela permite uma
+
+1054
+00:44:03,160 --> 00:44:07,760
+melhoria contínua e ela permite a
+
+1055
+00:44:05,920 --> 00:44:08,720
+adaptabilidade a diferentes projetos
+
+1056
+00:44:07,760 --> 00:44:10,960
+como eu já
+
+1057
+00:44:08,720 --> 00:44:13,599
+falei vamos falar um pouquinho sobre
+
+1058
+00:44:10,960 --> 00:44:13,599
+cada uma dessas
+
+1059
+00:44:14,440 --> 00:44:19,240
+vantagens com relação à cobertura
+
+1060
+00:44:16,599 --> 00:44:21,640
+abrangente Como já foi falado como são
+
+1061
+00:44:19,240 --> 00:44:24,400
+aplicadas várias perspectivas os
+
+1062
+00:44:21,640 --> 00:44:27,240
+artefatos eles são
+
+1063
+00:44:24,400 --> 00:44:29,960
+ã examinados considerando vários pontos
+
+1064
+00:44:27,240 --> 00:44:32,839
+de vista e isso permite uma verificação
+
+1065
+00:44:29,960 --> 00:44:36,880
+do artefato de uma de uma maneira muito
+
+1066
+00:44:32,839 --> 00:44:40,559
+Ampla e abrangente Então muitos aspectos
+
+1067
+00:44:36,880 --> 00:44:43,800
+que poderiam ser negligenciados se
+
+1068
+00:44:40,559 --> 00:44:48,200
+apenas uma perspectiva fosse considerada
+
+1069
+00:44:43,800 --> 00:44:50,559
+eh são cobertos e isso reduz a chance
+
+1070
+00:44:48,200 --> 00:44:53,119
+que algum erro passe
+
+1071
+00:44:50,559 --> 00:44:54,920
+despercebido vamos falar alguns exemplos
+
+1072
+00:44:53,119 --> 00:44:56,160
+então a perspectiva do desenvolvedor ele
+
+1073
+00:44:54,920 --> 00:44:57,800
+assegura que os requisitos sejam
+
+1074
+00:44:56,160 --> 00:44:59,680
+Tecnicamente viáveis
+
+1075
+00:44:57,800 --> 00:45:01,200
+a perspectiva do usuário verifica os
+
+1076
+00:44:59,680 --> 00:45:02,880
+habilidades se as funcionalidades
+
+1077
+00:45:01,200 --> 00:45:05,240
+realmente atendem as necessidades dos
+
+1078
+00:45:02,880 --> 00:45:08,000
+usuários finais a perspectiva do
+
+1079
+00:45:05,240 --> 00:45:10,480
+regulador Analisa conformidade legal a
+
+1080
+00:45:08,000 --> 00:45:14,359
+perspectiva do gente projeto determina
+
+1081
+00:45:10,480 --> 00:45:17,040
+se o cronograma e o o cronograma e
+
+1082
+00:45:14,359 --> 00:45:19,640
+orçamento são viáveis
+
+1083
+00:45:17,040 --> 00:45:23,960
+para para o projeto se é viável
+
+1084
+00:45:19,640 --> 00:45:26,400
+desenvolver realmente o software fque em
+
+1085
+00:45:23,960 --> 00:45:29,520
+riscos agora vamos falar um pouquinho
+
+1086
+00:45:26,400 --> 00:45:32,640
+sobre a a a vantagem que essa técnica
+
+1087
+00:45:29,520 --> 00:45:35,480
+ela detecta erros em várias dimensões ou
+
+1088
+00:45:32,640 --> 00:45:38,359
+seja sobre diversos aspectos então cada
+
+1089
+00:45:35,480 --> 00:45:40,160
+perspectiva ela tende a identificar
+
+1090
+00:45:38,359 --> 00:45:43,240
+certos tipos de erros certos tipos de
+
+1091
+00:45:40,160 --> 00:45:44,960
+anomalias ou ou inconsistências então as
+
+1092
+00:45:43,240 --> 00:45:47,640
+perspectivas elas se elas se
+
+1093
+00:45:44,960 --> 00:45:50,680
+complementam então várias dimensões são
+
+1094
+00:45:47,640 --> 00:45:53,640
+cobertas Então muitos tipos de erros são
+
+1095
+00:45:50,680 --> 00:45:56,960
+são identificados Então as dimensões
+
+1096
+00:45:53,640 --> 00:45:59,800
+podem ser funcionalidade usabilidade
+
+1097
+00:45:56,960 --> 00:46:04,480
+estabilidade escalabilidade conformidade
+
+1098
+00:45:59,800 --> 00:46:06,920
+proteção legalidade desempenho e
+
+1099
+00:46:04,480 --> 00:46:08,960
+outras Aqui nós temos alguns exemplos
+
+1100
+00:46:06,920 --> 00:46:11,160
+então o desenvolvedor ele pode detectar
+
+1101
+00:46:08,960 --> 00:46:13,000
+ambiguidades técnicas um testador pode
+
+1102
+00:46:11,160 --> 00:46:15,119
+encontrar lacunas relacionadas à
+
+1103
+00:46:13,000 --> 00:46:16,760
+testabilidade das funcionalidades um
+
+1104
+00:46:15,119 --> 00:46:19,400
+regulador aponta problemas de
+
+1105
+00:46:16,760 --> 00:46:21,160
+conformidade regulatória um projetista
+
+1106
+00:46:19,400 --> 00:46:24,640
+identifica problemas relativos a
+
+1107
+00:46:21,160 --> 00:46:27,839
+arquitetura ou a modidade ou interface
+
+1108
+00:46:24,640 --> 00:46:30,760
+entre os componentes do software ou a
+
+1109
+00:46:27,839 --> 00:46:32,440
+incapacidade de projetar de de fazer um
+
+1110
+00:46:30,760 --> 00:46:35,359
+projeto relacionado a uma determinada
+
+1111
+00:46:32,440 --> 00:46:37,800
+funcionalidade um auditor ele verifica
+
+1112
+00:46:35,359 --> 00:46:39,599
+adesão a programas de maturidade um
+
+1113
+00:46:37,800 --> 00:46:42,040
+gerente de projeto identifica riscos
+
+1114
+00:46:39,599 --> 00:46:44,640
+relacionados a prazo custo e alocação de
+
+1115
+00:46:42,040 --> 00:46:47,400
+recursos entre outros
+
+1116
+00:46:44,640 --> 00:46:50,200
+eh possíveis
+
+1117
+00:46:47,400 --> 00:46:51,599
+erros uma outra uma outra vantagem é que
+
+1118
+00:46:50,200 --> 00:46:54,359
+existe um aumento da qualidade do
+
+1119
+00:46:51,599 --> 00:46:57,200
+sistema então a os as várias
+
+1120
+00:46:54,359 --> 00:47:00,000
+perspectivas garantem uma análise e
+
+1121
+00:46:57,200 --> 00:47:02,920
+detalhada os requisitos Então existe uma
+
+1122
+00:47:00,000 --> 00:47:04,160
+maior qualidade na no documento de
+
+1123
+00:47:02,920 --> 00:47:06,839
+especificação de requisitos o que
+
+1124
+00:47:04,160 --> 00:47:11,040
+provavelmente levará a um bom projeto a
+
+1125
+00:47:06,839 --> 00:47:12,280
+um um bom conjunto de testes a uma boa a
+
+1126
+00:47:11,040 --> 00:47:14,359
+uma boa
+
+1127
+00:47:12,280 --> 00:47:17,079
+codificação
+
+1128
+00:47:14,359 --> 00:47:19,480
+então da perspectiva do auditor se
+
+1129
+00:47:17,079 --> 00:47:21,440
+garante a qualidade dos processos da
+
+1130
+00:47:19,480 --> 00:47:23,880
+perspectiva do desenvolvedor se garante
+
+1131
+00:47:21,440 --> 00:47:26,920
+que o sistema seja escalável
+
+1132
+00:47:23,880 --> 00:47:28,599
+ã a perspectiva do regulador garante a
+
+1133
+00:47:26,920 --> 00:47:30,160
+conformidade com normas a perspectiva do
+
+1134
+00:47:28,599 --> 00:47:31,800
+gente projeto assegura que o sistema
+
+1135
+00:47:30,160 --> 00:47:35,680
+atenda aos prazos e orçamentos
+
+1136
+00:47:31,800 --> 00:47:38,359
+planejados entre outras
+
+1137
+00:47:35,680 --> 00:47:40,000
+possibilidades com relação à vantagem de
+
+1138
+00:47:38,359 --> 00:47:42,240
+detecção antecipada de problemas e
+
+1139
+00:47:40,000 --> 00:47:45,160
+mitigação de riscos Então como existem
+
+1140
+00:47:42,240 --> 00:47:47,599
+múltiplas perspectivas então problemas
+
+1141
+00:47:45,160 --> 00:47:50,599
+potenciais como por exemplo ambiguidades
+
+1142
+00:47:47,599 --> 00:47:53,359
+inv viabilidades inconsistências elas
+
+1143
+00:47:50,599 --> 00:47:55,359
+são identificada cedo durante o
+
+1144
+00:47:53,359 --> 00:47:58,640
+desenvolvimento do software e isso
+
+1145
+00:47:55,359 --> 00:48:00,319
+permite que ã riscos para o projeto eles
+
+1146
+00:47:58,640 --> 00:48:02,839
+sejam
+
+1147
+00:48:00,319 --> 00:48:06,880
+identificados precocemente Ou seja no
+
+1148
+00:48:02,839 --> 00:48:10,040
+início e então é possível eh determinar
+
+1149
+00:48:06,880 --> 00:48:11,599
+se realmente eles podem ocorrer e criar
+
+1150
+00:48:10,040 --> 00:48:14,200
+planos de contingência para evitar que
+
+1151
+00:48:11,599 --> 00:48:17,160
+ocorram Ou pelo menos que a ocorrência
+
+1152
+00:48:14,200 --> 00:48:19,720
+cause pouco Impacto
+
+1153
+00:48:17,160 --> 00:48:21,960
+Ah então por exemplo o usuário pode
+
+1154
+00:48:19,720 --> 00:48:23,960
+identificar problemas de usabilidade ou
+
+1155
+00:48:21,960 --> 00:48:26,319
+que as funcionalidades não atendem
+
+1156
+00:48:23,960 --> 00:48:28,079
+realmente as suas necessidades urgente
+
+1157
+00:48:26,319 --> 00:48:30,680
+projeto identificar riscos operacionais
+
+1158
+00:48:28,079 --> 00:48:33,079
+de orçamento ou de cronograma o testador
+
+1159
+00:48:30,680 --> 00:48:36,680
+pode identificar inconsistências
+
+1160
+00:48:33,079 --> 00:48:38,319
+que poderiam ser problemáticos para a
+
+1161
+00:48:36,680 --> 00:48:42,000
+produção de casos de
+
+1162
+00:48:38,319 --> 00:48:44,440
+teste o auditor ele destaca lacunas
+
+1163
+00:48:42,000 --> 00:48:46,000
+falhas de conformidade o desenvolvedor
+
+1164
+00:48:44,440 --> 00:48:49,760
+identifica desafios técnicos e
+
+1165
+00:48:46,000 --> 00:48:51,760
+requisitos complexos entre outras
+
+1166
+00:48:49,760 --> 00:48:52,880
+possibilidades com relação ao suporte e
+
+1167
+00:48:51,760 --> 00:48:55,480
+a colaboração entre as partes
+
+1168
+00:48:52,880 --> 00:48:57,359
+interessadas bom ah essa técnica ela
+
+1169
+00:48:55,480 --> 00:48:59,960
+facilita a comunicação entre as partes
+
+1170
+00:48:57,359 --> 00:49:03,880
+interessadas uma vez que embora cada
+
+1171
+00:48:59,960 --> 00:49:06,000
+grupo ou cada inspetor individual revie
+
+1172
+00:49:03,880 --> 00:49:07,760
+os requisitos levando em consideração a
+
+1173
+00:49:06,000 --> 00:49:09,319
+sua próprias as suas próprias
+
+1174
+00:49:07,760 --> 00:49:11,359
+perspectivas ou
+
+1175
+00:49:09,319 --> 00:49:15,079
+responsabilidades depois da inspeção
+
+1176
+00:49:11,359 --> 00:49:16,880
+eles trocam informações e falam sobre
+
+1177
+00:49:15,079 --> 00:49:21,559
+Que tipos de erros eles encontraram Que
+
+1178
+00:49:16,880 --> 00:49:25,359
+tipos de defencia eles identificaram no
+
+1179
+00:49:21,559 --> 00:49:27,079
+artefato com relação à melhoria contínua
+
+1180
+00:49:25,359 --> 00:49:28,839
+no momento que se aplicam diferentes
+
+1181
+00:49:27,079 --> 00:49:31,359
+perspectivas isso permite que a equipe
+
+1182
+00:49:28,839 --> 00:49:34,000
+identifique áreas a serem ajustadas
+
+1183
+00:49:31,359 --> 00:49:36,319
+Então os artefatos eles vão ser
+
+1184
+00:49:34,000 --> 00:49:38,079
+constantemente melhorados os novos
+
+1185
+00:49:36,319 --> 00:49:40,480
+Artefatos de especificação de requisitos
+
+1186
+00:49:38,079 --> 00:49:42,960
+por exemplo sofrerão melhorias contínuas
+
+1187
+00:49:40,480 --> 00:49:45,440
+considerando as inspeções que foram
+
+1188
+00:49:42,960 --> 00:49:47,200
+realizados então por exemplo o auditor
+
+1189
+00:49:45,440 --> 00:49:49,079
+ele sugere melhorias no controle nos
+
+1190
+00:49:47,200 --> 00:49:51,319
+controles de qualidade o gerente de
+
+1191
+00:49:49,079 --> 00:49:53,440
+projeto propõe otimizar otimizações no
+
+1192
+00:49:51,319 --> 00:49:56,160
+cronograma e alocação de recursos o
+
+1193
+00:49:53,440 --> 00:49:58,319
+mantenedor propõe melhor modularidade o
+
+1194
+00:49:56,160 --> 00:50:01,799
+regul sugere maior alinhamento com com
+
+1195
+00:49:58,319 --> 00:50:03,760
+as regulamentações entre outras entre
+
+1196
+00:50:01,799 --> 00:50:06,040
+outras possíveis sugestões
+
+1197
+00:50:03,760 --> 00:50:07,480
+com relação à adaptabilidade a
+
+1198
+00:50:06,040 --> 00:50:09,599
+diferentes projetos Como já foi falado
+
+1199
+00:50:07,480 --> 00:50:12,760
+essa técnica é bastante customizável
+
+1200
+00:50:09,599 --> 00:50:15,079
+então ela pode ser adaptável facilmente
+
+1201
+00:50:12,760 --> 00:50:17,040
+a de projetos diferentes com objetivos
+
+1202
+00:50:15,079 --> 00:50:19,079
+diferentes Então nem todas as
+
+1203
+00:50:17,040 --> 00:50:21,480
+perspectivas precisam ser aplicadas ou
+
+1204
+00:50:19,079 --> 00:50:23,359
+novas perspectivas podem ser sugeridas
+
+1205
+00:50:21,480 --> 00:50:25,520
+as perguntas não precisam ser feitas do
+
+1206
+00:50:23,359 --> 00:50:27,720
+jeito que foram sugeridas Novas Novas
+
+1207
+00:50:25,520 --> 00:50:30,599
+perguntas ou novas de verificação podem
+
+1208
+00:50:27,720 --> 00:50:33,240
+ser produzidas então
+
+1209
+00:50:30,599 --> 00:50:35,040
+ah as perspectivas elas podem ser
+
+1210
+00:50:33,240 --> 00:50:37,119
+adaptadas de acordo com o projeto as
+
+1211
+00:50:35,040 --> 00:50:40,559
+perspectivas e as listas de
+
+1212
+00:50:37,119 --> 00:50:43,799
+verificação então por exemplo na área de
+
+1213
+00:50:40,559 --> 00:50:46,240
+saúde um regulador ele eh seria uma
+
+1214
+00:50:43,799 --> 00:50:47,880
+perspectiva bastante adequada porque ele
+
+1215
+00:50:46,240 --> 00:50:50,160
+pode verificar se os requisitos estão em
+
+1216
+00:50:47,880 --> 00:50:51,680
+conformidade com as normas sanitárias e
+
+1217
+00:50:50,160 --> 00:50:52,760
+de proteção de dados científicos
+
+1218
+00:50:51,680 --> 00:50:55,640
+sensíveis
+
+1219
+00:50:52,760 --> 00:50:58,319
+já em projeto financeiro
+
+1220
+00:50:55,640 --> 00:50:59,720
+ah a perspectiva de um de um auditor é
+
+1221
+00:50:58,319 --> 00:51:01,520
+bastante importante porque ele Pode
+
+1222
+00:50:59,720 --> 00:51:03,599
+garantir que os requisitos atendam aos
+
+1223
+00:51:01,520 --> 00:51:05,359
+padrões de segurança e de
+
+1224
+00:51:03,599 --> 00:51:08,119
+conformidade
+
+1225
+00:51:05,359 --> 00:51:10,240
+ã no caso de sistemas críticos de
+
+1226
+00:51:08,119 --> 00:51:12,200
+segurança então a perspectiva do
+
+1227
+00:51:10,240 --> 00:51:13,720
+projetista ela Pode garantir que os
+
+1228
+00:51:12,200 --> 00:51:16,119
+requisitos considera as melhores
+
+1229
+00:51:13,720 --> 00:51:18,760
+práticas de arquitetura levando em
+
+1230
+00:51:16,119 --> 00:51:21,880
+consideração que haja alta
+
+1231
+00:51:18,760 --> 00:51:24,960
+disponibilidade e integridade do sistema
+
+1232
+00:51:21,880 --> 00:51:26,920
+se for eh se o objetivo é desenvolver um
+
+1233
+00:51:24,960 --> 00:51:28,799
+software para dispositivos móveis então
+
+1234
+00:51:26,920 --> 00:51:30,599
+a perspectiva do desenvolvedor pode
+
+1235
+00:51:28,799 --> 00:51:33,240
+revisar se os requisitos Realmente são
+
+1236
+00:51:30,599 --> 00:51:35,359
+adequados para garantir Bom desempenho e
+
+1237
+00:51:33,240 --> 00:51:38,280
+experiência de usuário nas diversas
+
+1238
+00:51:35,359 --> 00:51:41,000
+plataformas e condições de uso isso são
+
+1239
+00:51:38,280 --> 00:51:41,920
+exemplos então para cada eh tipo de
+
+1240
+00:51:41,000 --> 00:51:44,760
+projeto
+
+1241
+00:51:41,920 --> 00:51:47,319
+H as perspectivas determinadas
+
+1242
+00:51:44,760 --> 00:51:50,920
+perspectivas podem ser selecionadas e
+
+1243
+00:51:47,319 --> 00:51:51,640
+adaptadas o mesmo valendo para as listas
+
+1244
+00:51:50,920 --> 00:51:54,160
+de
+
+1245
+00:51:51,640 --> 00:51:55,960
+verificação inclusive novas perspectivas
+
+1246
+00:51:54,160 --> 00:51:58,520
+e novas listas de verificação podem ser
+
+1247
+00:51:55,960 --> 00:51:58,520
+criadas
+
+1248
+00:51:59,280 --> 00:52:02,559
+agora nós vamos falar também sobre as
+
+1249
+00:52:00,960 --> 00:52:04,799
+desvantagens dessa técnica as
+
+1250
+00:52:02,559 --> 00:52:07,240
+desvantagens principais são complexidade
+
+1251
+00:52:04,799 --> 00:52:09,760
+custo elevado sobrecarga de trabalho
+
+1252
+00:52:07,240 --> 00:52:11,599
+demanda por expertiz diversificada tempo
+
+1253
+00:52:09,760 --> 00:52:14,319
+de execução prolongado e possível
+
+1254
+00:52:11,599 --> 00:52:15,680
+redundância na descoberta de anomalias
+
+1255
+00:52:14,319 --> 00:52:19,240
+vamos falar um pouquinho sobre cada uma
+
+1256
+00:52:15,680 --> 00:52:23,920
+delas com relação à complexidade bom
+
+1257
+00:52:19,240 --> 00:52:27,400
+Como já foi visto a técnica exige que o
+
+1258
+00:52:23,920 --> 00:52:30,960
+artefato seja analisado sobre diversas
+
+1259
+00:52:27,400 --> 00:52:32,680
+perspectivas no mínimo três então isso
+
+1260
+00:52:30,960 --> 00:52:33,599
+pode tornar o processo de verificação
+
+1261
+00:52:32,680 --> 00:52:36,240
+mais
+
+1262
+00:52:33,599 --> 00:52:37,599
+complexo pode exigir um esforço
+
+1263
+00:52:36,240 --> 00:52:42,079
+adicional
+
+1264
+00:52:37,599 --> 00:52:45,440
+para que seja compreendido ou que seja
+
+1265
+00:52:42,079 --> 00:52:48,599
+abordado cada ponto de vista
+
+1266
+00:52:45,440 --> 00:52:53,280
+e também obviamente isso impacta no
+
+1267
+00:52:48,599 --> 00:52:53,280
+tempo e no custo para a
+
+1268
+00:52:53,319 --> 00:53:01,000
+inspeção bom com relação a custo elevado
+
+1269
+00:52:56,200 --> 00:53:03,839
+tá associado à complexidade Então como e
+
+1270
+00:53:01,000 --> 00:53:07,920
+vocês perceberam a cada perspectiva faz
+
+1271
+00:53:03,839 --> 00:53:10,599
+uma análise detalhada dos erros levando
+
+1272
+00:53:07,920 --> 00:53:12,559
+dos erros não do artefato considerando
+
+1273
+00:53:10,599 --> 00:53:15,359
+osos objetivos da
+
+1274
+00:53:12,559 --> 00:53:18,760
+perspectiva bom e como são várias
+
+1275
+00:53:15,359 --> 00:53:20,079
+perspectivas isso torna muitas vezes o
+
+1276
+00:53:18,760 --> 00:53:22,119
+processo
+
+1277
+00:53:20,079 --> 00:53:24,640
+caro principalmente levando em
+
+1278
+00:53:22,119 --> 00:53:28,799
+consideração que é preciso selecionar
+
+1279
+00:53:24,640 --> 00:53:31,799
+pessoal com conhecimento para revisar os
+
+1280
+00:53:28,799 --> 00:53:34,280
+requisitos sobre diferentes aspectos
+
+1281
+00:53:31,799 --> 00:53:37,559
+Então não é uma técnica
+
+1282
+00:53:34,280 --> 00:53:40,119
+barata sobrecarga de trabalho às vezes
+
+1283
+00:53:37,559 --> 00:53:42,680
+quando a equipe de inspeção é pequena
+
+1284
+00:53:40,119 --> 00:53:45,440
+muitos inspetores têm que aplicar a
+
+1285
+00:53:42,680 --> 00:53:48,839
+técnica diversas vezes utilizando
+
+1286
+00:53:45,440 --> 00:53:51,359
+perspectivas diferentes então isso pode
+
+1287
+00:53:48,839 --> 00:53:54,520
+levar à fatiga da equipe e aumentar as
+
+1288
+00:53:51,359 --> 00:53:58,440
+chances de erros humanos Ou seja que ã
+
+1289
+00:53:54,520 --> 00:53:58,440
+erros não sejam identificados
+
+1290
+00:53:58,760 --> 00:54:03,760
+com relação à demanda por expertiz
+
+1291
+00:54:00,720 --> 00:54:06,000
+diversificada como é necessário aplicar
+
+1292
+00:54:03,760 --> 00:54:08,720
+várias técnica várias perspectivas e
+
+1293
+00:54:06,000 --> 00:54:11,880
+cada perspectiva exige conhecimentos
+
+1294
+00:54:08,720 --> 00:54:13,799
+diferentes então a a equipe tem que ser
+
+1295
+00:54:11,880 --> 00:54:15,799
+formada por profissionais com esses
+
+1296
+00:54:13,799 --> 00:54:17,559
+conhecimentos então Isso inclui
+
+1297
+00:54:15,799 --> 00:54:18,920
+conhecimentos técnicos conhecimentos
+
+1298
+00:54:17,559 --> 00:54:20,440
+regulatórios conhecimentos de
+
+1299
+00:54:18,920 --> 00:54:22,000
+usabilidade
+
+1300
+00:54:20,440 --> 00:54:25,319
+etc
+
+1301
+00:54:22,000 --> 00:54:27,799
+então se eu não conseguir pessoas com
+
+1302
+00:54:25,319 --> 00:54:31,040
+conhecimento AD para as perspectivas que
+
+1303
+00:54:27,799 --> 00:54:34,359
+eu preciso analisar o documento então a
+
+1304
+00:54:31,040 --> 00:54:36,880
+qualidade da análise pode ser
+
+1305
+00:54:34,359 --> 00:54:39,359
+prejudicada tempo de execução prolongado
+
+1306
+00:54:36,880 --> 00:54:41,000
+bom são muitas perspectivas e as
+
+1307
+00:54:39,359 --> 00:54:43,680
+perspectivas elas fazem uma análise
+
+1308
+00:54:41,000 --> 00:54:46,240
+profunda então Isso pode impactar no
+
+1309
+00:54:43,680 --> 00:54:51,799
+cronograma do projeto então quando o
+
+1310
+00:54:46,240 --> 00:54:55,839
+cronograma ele é muito rígido ou ele é
+
+1311
+00:54:51,799 --> 00:54:58,440
+muito pequeno ele não não é não tem um
+
+1312
+00:54:55,839 --> 00:55:01,880
+prazo o prazo é curto
+
+1313
+00:54:58,440 --> 00:55:04,880
+Então essa técnica pode não ser adequada
+
+1314
+00:55:01,880 --> 00:55:11,040
+o impacto no no cronograma pode ser
+
+1315
+00:55:04,880 --> 00:55:15,960
+eh forte e pode ser eh proibitivo para
+
+1316
+00:55:11,040 --> 00:55:18,119
+situações em que o cronograma eh é muito
+
+1317
+00:55:15,960 --> 00:55:19,720
+restrito possível redundância na
+
+1318
+00:55:18,119 --> 00:55:22,440
+descoberta de anomalias isso já foi
+
+1319
+00:55:19,720 --> 00:55:26,599
+falado vocês poderão podem ter percebido
+
+1320
+00:55:22,440 --> 00:55:29,039
+que H várias perguntas em perspectiva
+
+1321
+00:55:26,599 --> 00:55:32,240
+diferentes apresentavam algumas
+
+1322
+00:55:29,039 --> 00:55:34,480
+semelhanças então eventualmente pode
+
+1323
+00:55:32,240 --> 00:55:37,480
+haver redundância na descoberta de erros
+
+1324
+00:55:34,480 --> 00:55:39,160
+de anomalias de problemas então duas ou
+
+1325
+00:55:37,480 --> 00:55:42,839
+mais perspectivas podem encontrar o
+
+1326
+00:55:39,160 --> 00:55:46,440
+mesmo erro então algumas perguntas elas
+
+1327
+00:55:42,839 --> 00:55:49,280
+podem se repetir podem se podem se se
+
+1328
+00:55:46,440 --> 00:55:52,119
+sobrepor podem ser parecidas em diversas
+
+1329
+00:55:49,280 --> 00:55:54,359
+perspectivas isso pode produzir
+
+1330
+00:55:52,119 --> 00:55:55,920
+resultados redundantes e por
+
+1331
+00:55:54,359 --> 00:55:58,240
+consequência desperdício de tempo e
+
+1332
+00:55:55,920 --> 00:55:58,240
+recurs
+
+1333
+00:55:58,559 --> 00:56:03,280
+Bom agora vamos falar quando se deve
+
+1334
+00:56:00,760 --> 00:56:05,920
+usar a técnica de leitura baseada em
+
+1335
+00:56:03,280 --> 00:56:08,240
+perspectiva bom Como já foi visto essa é
+
+1336
+00:56:05,920 --> 00:56:11,280
+uma técnica muito poderosa uma técnica
+
+1337
+00:56:08,240 --> 00:56:14,000
+abrangente uma téc uma técnica Ampla que
+
+1338
+00:56:11,280 --> 00:56:16,720
+analisa o documento considerando várias
+
+1339
+00:56:14,000 --> 00:56:21,400
+perspectivas vários aspectos Então ela
+
+1340
+00:56:16,720 --> 00:56:25,079
+encontra muitos erros porém ela é cara
+
+1341
+00:56:21,400 --> 00:56:28,960
+ela é demorada e exige muitos recursos
+
+1342
+00:56:25,079 --> 00:56:31,880
+em termos de pessoas com conhecimentos
+
+1343
+00:56:28,960 --> 00:56:33,880
+diferentes Então ela é mais adequada em
+
+1344
+00:56:31,880 --> 00:56:37,240
+situações em
+
+1345
+00:56:33,880 --> 00:56:39,799
+que o projeto ele tem uma complexidade
+
+1346
+00:56:37,240 --> 00:56:42,400
+maior tem um conjunto de riscos
+
+1347
+00:56:39,799 --> 00:56:45,760
+Associados a ele que justificam esse
+
+1348
+00:56:42,400 --> 00:56:47,240
+esforço esse investimento para garantir
+
+1349
+00:56:45,760 --> 00:56:50,640
+a qualidade dos
+
+1350
+00:56:47,240 --> 00:56:52,559
+requisitos então em projeto Por exemplo
+
+1351
+00:56:50,640 --> 00:56:53,960
+essa técnica deve ser aplicada em
+
+1352
+00:56:52,559 --> 00:56:56,599
+projetos críticos ou de alta
+
+1353
+00:56:53,960 --> 00:56:58,160
+complexidade como por exemplo sistemas
+
+1354
+00:56:56,599 --> 00:57:00,680
+dos quais dependem de vidas humanas
+
+1355
+00:56:58,160 --> 00:57:03,359
+então sistemas de controle de aeroporto
+
+1356
+00:57:00,680 --> 00:57:05,599
+sistemas de controle hospitalar sistemas
+
+1357
+00:57:03,359 --> 00:57:07,440
+que envolvem equipamentos sensíveis por
+
+1358
+00:57:05,599 --> 00:57:10,079
+exemplo até sistema equipamentos que
+
+1359
+00:57:07,440 --> 00:57:13,400
+possam servir para operações ou que
+
+1360
+00:57:10,079 --> 00:57:14,920
+possam causar acidentes sistemas para
+
+1361
+00:57:13,400 --> 00:57:17,240
+controle de usinas hidrelétricas
+
+1362
+00:57:14,920 --> 00:57:20,520
+termoelétricas ou nucleares sistemas
+
+1363
+00:57:17,240 --> 00:57:22,520
+financeiros sistemas que H são altamente
+
+1364
+00:57:20,520 --> 00:57:24,960
+dependentes de proteção contra evasões
+
+1365
+00:57:22,520 --> 00:57:27,079
+sistemas com alto nível de exigência em
+
+1366
+00:57:24,960 --> 00:57:29,839
+desempenho com fiabilidade escalabilidad
+
+1367
+00:57:27,079 --> 00:57:31,039
+sistemas militares ou que impactem na
+
+1368
+00:57:29,839 --> 00:57:34,160
+segurança
+
+1369
+00:57:31,039 --> 00:57:35,960
+nacional outras situações projetos com
+
+1370
+00:57:34,160 --> 00:57:37,839
+múltiplas partes interessadas quando se
+
+1371
+00:57:35,960 --> 00:57:40,480
+trata de sistemas integrados que vão ser
+
+1372
+00:57:37,839 --> 00:57:42,720
+utilizados por grandes corporações ou
+
+1373
+00:57:40,480 --> 00:57:45,440
+plataformas que envolvam uma grande
+
+1374
+00:57:42,720 --> 00:57:47,720
+quantidade de setores de um governo de
+
+1375
+00:57:45,440 --> 00:57:50,799
+organização projetos regulados por
+
+1376
+00:57:47,720 --> 00:57:53,599
+normas estritas então softwares para
+
+1377
+00:57:50,799 --> 00:57:55,480
+setores como o da Saúde como setores
+
+1378
+00:57:53,599 --> 00:57:58,200
+financeiros ou como setor militar Como
+
+1379
+00:57:55,480 --> 00:58:00,760
+já foi falado em que os requisitos eles
+
+1380
+00:57:58,200 --> 00:58:03,799
+precisam ser rigorosos em termos de
+
+1381
+00:58:00,760 --> 00:58:08,039
+eh seguirem estarem de acordo com
+
+1382
+00:58:03,799 --> 00:58:10,839
+padrões também ah em projetos de
+
+1383
+00:58:08,039 --> 00:58:13,280
+maturidade alta para empresas que buscam
+
+1384
+00:58:10,839 --> 00:58:16,160
+certificação ou que estão no nível 13
+
+1385
+00:58:13,280 --> 00:58:19,880
+desejam subir num modelo de maturidade
+
+1386
+00:58:16,160 --> 00:58:22,079
+como cmmi ou msbr então essa técnica é
+
+1387
+00:58:19,880 --> 00:58:24,520
+útil para garantir que processos e
+
+1388
+00:58:22,079 --> 00:58:26,480
+requisitos eles sejam bem documentados
+
+1389
+00:58:24,520 --> 00:58:27,880
+que eles possam ser auditáveis
+
+1390
+00:58:26,480 --> 00:58:30,200
+que estejam em conformidade com os
+
+1391
+00:58:27,880 --> 00:58:33,000
+padrões de qualidade exigidos para
+
+1392
+00:58:30,200 --> 00:58:33,000
+certificação por
+
+1393
+00:58:33,079 --> 00:58:38,599
+exemplo e também projetos com elevadas
+
+1394
+00:58:36,559 --> 00:58:40,319
+exigências de qualidade na verdade
+
+1395
+00:58:38,599 --> 00:58:42,240
+também corresponde aos outros exemplos
+
+1396
+00:58:40,319 --> 00:58:44,480
+Mas então softwares que exigem um nível
+
+1397
+00:58:42,240 --> 00:58:47,200
+elevado de robustez escalabilidade e
+
+1398
+00:58:44,480 --> 00:58:49,480
+desempenho com por exemplo aplicações
+
+1399
+00:58:47,200 --> 00:58:52,599
+bancárias que leva em consideração
+
+1400
+00:58:49,480 --> 00:58:54,559
+também a questão de proteção plataformas
+
+1401
+00:58:52,599 --> 00:58:57,000
+de comércio eletrônico de grande escala
+
+1402
+00:58:54,559 --> 00:59:00,000
+que também tem bastante que ã
+
+1403
+00:58:57,000 --> 00:59:02,559
+dependência de proteção e confiabilidade
+
+1404
+00:59:00,000 --> 00:59:04,000
+ou sistemas de telecomunicações entre
+
+1405
+00:59:02,559 --> 00:59:07,119
+outros
+
+1406
+00:59:04,000 --> 00:59:08,400
+exemplos então nós terminamos mais essa
+
+1407
+00:59:07,119 --> 00:59:11,640
+técnica de
+
+1408
+00:59:08,400 --> 00:59:15,280
+leitura eu espero que vocês tenham
+
+1409
+00:59:11,640 --> 00:59:17,240
+considerado esse essa aula útil se vocês
+
+1410
+00:59:15,280 --> 00:59:19,319
+gostaram dessa aula eu peço que vocês
+
+1411
+00:59:17,240 --> 00:59:21,480
+curtam esse vídeo compartilh com quem
+
+1412
+00:59:19,319 --> 00:59:23,000
+possa ter interesse e se ainda não estão
+
+1413
+00:59:21,480 --> 00:59:25,599
+inscritos eu peço que se inscrevam no
+
+1414
+00:59:23,000 --> 00:59:29,559
+canal obrigado pela atenção nós nos
+
+1415
+00:59:25,599 --> 00:59:29,559
+vemos nas próximas aulas
+

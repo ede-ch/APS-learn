@@ -1,0 +1,2420 @@
+1
+00:00:01,599 --> 00:00:05,520
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:03,439 --> 00:00:07,319
+de software com ênfase uml Eu sou
+
+3
+00:00:05,520 --> 00:00:08,880
+professor J Denis getes e eu já atuo na
+
+4
+00:00:07,319 --> 00:00:10,759
+área de modelagem de software há vários
+
+5
+00:00:08,880 --> 00:00:12,320
+anos eu tenho quatro livos publicados
+
+6
+00:00:10,759 --> 00:00:14,120
+sobre o assunto e eu já ministrei
+
+7
+00:00:12,320 --> 00:00:15,679
+diversas palestras e cursos técnicos
+
+8
+00:00:14,120 --> 00:00:18,160
+sobre Model de software utilizando a
+
+9
+00:00:15,679 --> 00:00:21,720
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:18,160 --> 00:00:24,039
+ensinar uma outra anotação que é a BPMN
+
+11
+00:00:21,720 --> 00:00:26,199
+uma anotação utilizada principalmente
+
+12
+00:00:24,039 --> 00:00:28,480
+para representar processo de negócio e
+
+13
+00:00:26,199 --> 00:00:32,240
+processos de desenvolvimento software
+
+14
+00:00:28,480 --> 00:00:32,240
+Então vamos iniciar a nossa
+
+15
+00:00:33,960 --> 00:00:42,000
+aula então BPMN significa Business
+
+16
+00:00:38,480 --> 00:00:45,160
+process Model and notation ou modelo e
+
+17
+00:00:42,000 --> 00:00:45,160
+notação de processo e
+
+18
+00:00:45,360 --> 00:00:51,440
+negócio então a BPMN ela é um padrão
+
+19
+00:00:49,039 --> 00:00:54,079
+gráfico como o nome já diz para
+
+20
+00:00:51,440 --> 00:00:56,280
+modelagem de processo de negócio e por
+
+21
+00:00:54,079 --> 00:00:58,199
+meio desse padrão é possível produzir
+
+22
+00:00:56,280 --> 00:01:00,719
+diagramas de processo de negócio ou
+
+23
+00:00:58,199 --> 00:01:05,199
+Business process diagram
+
+24
+00:01:00,719 --> 00:01:06,720
+bpd E como eu falei essa esse padrão ele
+
+25
+00:01:05,199 --> 00:01:09,600
+também pode ser utilizado para
+
+26
+00:01:06,720 --> 00:01:12,520
+representar de forma gráfica processos
+
+27
+00:01:09,600 --> 00:01:12,520
+de desenvolvimento de
+
+28
+00:01:13,040 --> 00:01:17,640
+software vamos começar falando sobre os
+
+29
+00:01:16,240 --> 00:01:21,240
+diversos
+
+30
+00:01:17,640 --> 00:01:24,560
+elementos do BPMN vamos começar falando
+
+31
+00:01:21,240 --> 00:01:28,000
+sobre eventos bom então um evento o nome
+
+32
+00:01:24,560 --> 00:01:30,159
+já diz representa algo que ocorre
+
+33
+00:01:28,000 --> 00:01:32,320
+durante o processo
+
+34
+00:01:30,159 --> 00:01:35,399
+e os eventos eles afetam o fluxo do
+
+35
+00:01:32,320 --> 00:01:38,360
+processo de alguma maneira eles têm
+
+36
+00:01:35,399 --> 00:01:42,240
+geralmente uma causa também chamada de
+
+37
+00:01:38,360 --> 00:01:43,880
+gatilho ou Trigger e ou um impacto que é
+
+38
+00:01:42,240 --> 00:01:47,119
+o resultado do
+
+39
+00:01:43,880 --> 00:01:50,719
+evento Existem três tipos de evento o
+
+40
+00:01:47,119 --> 00:01:54,240
+evento de início ou start que determina
+
+41
+00:01:50,719 --> 00:01:58,520
+o início do de um processo o evento de
+
+42
+00:01:54,240 --> 00:02:00,399
+fim ou end que determina o fim de um
+
+43
+00:01:58,520 --> 00:02:03,560
+determinado processo
+
+44
+00:02:00,399 --> 00:02:05,960
+e os eventos intermediários que afetam o
+
+45
+00:02:03,560 --> 00:02:08,599
+fluxo do processo de alguma maneira
+
+46
+00:02:05,960 --> 00:02:10,879
+existem vários tipos de eventos
+
+47
+00:02:08,599 --> 00:02:13,280
+intermediários que nós vamos estudar ao
+
+48
+00:02:10,879 --> 00:02:16,160
+longo dessa
+
+49
+00:02:13,280 --> 00:02:18,879
+aula aqui nós temos dois exemplos de
+
+50
+00:02:16,160 --> 00:02:20,920
+eventos à esquerda nós temos exemplo de
+
+51
+00:02:18,879 --> 00:02:23,879
+evento de início e à direita nós temos
+
+52
+00:02:20,920 --> 00:02:27,879
+exemplo de evento de fim a diferença
+
+53
+00:02:23,879 --> 00:02:29,879
+básica é que e a borda do evento de
+
+54
+00:02:27,879 --> 00:02:31,840
+início é mais fina que a do evento de
+
+55
+00:02:29,879 --> 00:02:34,400
+enfim mas as duas são representadas por
+
+56
+00:02:31,840 --> 00:02:37,280
+um círculo
+
+57
+00:02:34,400 --> 00:02:39,519
+Ah e nós temos eventos intermediários
+
+58
+00:02:37,280 --> 00:02:42,720
+como eu falei existem vários tipos de
+
+59
+00:02:39,519 --> 00:02:46,159
+eventos intermediários como por exemplo
+
+60
+00:02:42,720 --> 00:02:50,440
+eventos causados pelo recebimento ou
+
+61
+00:02:46,159 --> 00:02:53,040
+pela geração de uma mensagem eventos que
+
+62
+00:02:50,440 --> 00:02:55,720
+ocorrem ou que são gerados quando uma
+
+63
+00:02:53,040 --> 00:02:58,120
+condição de tempo se torna verdadeira
+
+64
+00:02:55,720 --> 00:03:00,680
+eventos de escalonamento em situações
+
+65
+00:02:58,120 --> 00:03:04,280
+que é necessário escalar o processo para
+
+66
+00:03:00,680 --> 00:03:08,159
+o nível superior eventos de cancelamento
+
+67
+00:03:04,280 --> 00:03:10,840
+eventos causados por erros e eventos de
+
+68
+00:03:08,159 --> 00:03:14,840
+compensação que são situações em que é
+
+69
+00:03:10,840 --> 00:03:16,840
+necessário reverter uma atividade que
+
+70
+00:03:14,840 --> 00:03:21,440
+havia já sido
+
+71
+00:03:16,840 --> 00:03:24,360
+concluída bom ah Aqui nós temos ah
+
+72
+00:03:21,440 --> 00:03:26,599
+exemplos de eventos intermediários essa
+
+73
+00:03:24,360 --> 00:03:31,799
+lista é não exaustiva existem outros
+
+74
+00:03:26,599 --> 00:03:34,040
+tipos de eventos então aqui nós temos um
+
+75
+00:03:31,799 --> 00:03:36,519
+círculo eh envolvendo envelope que
+
+76
+00:03:34,040 --> 00:03:40,159
+representa um evento que é causado pelo
+
+77
+00:03:36,519 --> 00:03:41,879
+recebimento de uma mensagem um Aqui nós
+
+78
+00:03:40,159 --> 00:03:45,480
+temos um outro evento que
+
+79
+00:03:41,879 --> 00:03:48,480
+eh contém um símbolo de relógio
+
+80
+00:03:45,480 --> 00:03:51,000
+analógico que representa o evento
+
+81
+00:03:48,480 --> 00:03:52,959
+causado por uma condição de tempo aqui
+
+82
+00:03:51,000 --> 00:03:54,920
+nós temos esse círculo com essa seta
+
+83
+00:03:52,959 --> 00:03:57,760
+apontando para cima que é um evento de
+
+84
+00:03:54,920 --> 00:03:59,840
+escalonamento eh esse círculo
+
+85
+00:03:57,760 --> 00:04:03,239
+representando um X representa o evento
+
+86
+00:03:59,840 --> 00:04:06,040
+de cancelamento já este círculo eh
+
+87
+00:04:03,239 --> 00:04:08,879
+contendo esse símbolo de raio representa
+
+88
+00:04:06,040 --> 00:04:11,239
+a ocorrência de um erro e este símbolo
+
+89
+00:04:08,879 --> 00:04:12,720
+com essas setas duplas apontando paraa
+
+90
+00:04:11,239 --> 00:04:15,239
+esquerda representa o evento de
+
+91
+00:04:12,720 --> 00:04:20,160
+compensação
+
+92
+00:04:15,239 --> 00:04:21,799
+ah na verdade esses tipos de eventos
+
+93
+00:04:20,160 --> 00:04:24,000
+intermediários eles também podem ser
+
+94
+00:04:21,799 --> 00:04:27,720
+atribuídos por eventos de início ou de
+
+95
+00:04:24,000 --> 00:04:30,639
+fim então pode acontecer situações em
+
+96
+00:04:27,720 --> 00:04:32,520
+por exemplo que um processo seja
+
+97
+00:04:30,639 --> 00:04:36,440
+iniciado quando uma mensagem for
+
+98
+00:04:32,520 --> 00:04:39,440
+recebida e então o círculo de do evento
+
+99
+00:04:36,440 --> 00:04:41,600
+de início ele vai conter o envelope ou
+
+100
+00:04:39,440 --> 00:04:45,080
+que um processo serja encerrado por
+
+101
+00:04:41,600 --> 00:04:48,160
+exemplo por um cancelamento E aí então o
+
+102
+00:04:45,080 --> 00:04:50,920
+evento de fim vai conter um x a exemplo
+
+103
+00:04:48,160 --> 00:04:52,120
+dos eventos intermediários
+
+104
+00:04:50,920 --> 00:04:55,360
+[Música]
+
+105
+00:04:52,120 --> 00:04:57,880
+ã vamos falar um pouquinho sobre tarefas
+
+106
+00:04:55,360 --> 00:05:01,759
+então tarefas são basicamente as
+
+107
+00:04:57,880 --> 00:05:04,680
+atividades que são adas durante o
+
+108
+00:05:01,759 --> 00:05:07,479
+processo existem vários tipos de tarefa
+
+109
+00:05:04,680 --> 00:05:09,600
+por exemplo existem as tarefas comuns as
+
+110
+00:05:07,479 --> 00:05:12,400
+tarefas de envio de mensagem as tarefas
+
+111
+00:05:09,600 --> 00:05:14,759
+de recebimento de mensagem que aguardam
+
+112
+00:05:12,400 --> 00:05:16,759
+a chegada de uma mensagem externa as
+
+113
+00:05:14,759 --> 00:05:19,600
+tarefas de usuário Ou seja que são
+
+114
+00:05:16,759 --> 00:05:21,319
+executadas por um usuário com ajuda de
+
+115
+00:05:19,600 --> 00:05:23,080
+um software por exemplo eles podem
+
+116
+00:05:21,319 --> 00:05:25,160
+preencher um formulário que é fornecido
+
+117
+00:05:23,080 --> 00:05:28,000
+pelo
+
+118
+00:05:25,160 --> 00:05:30,560
+software as tarefas de regra de negócio
+
+119
+00:05:28,000 --> 00:05:33,360
+que executam Automatic uma determinada
+
+120
+00:05:30,560 --> 00:05:35,440
+regra de negócio as tarefas de serviço
+
+121
+00:05:33,360 --> 00:05:37,479
+que executa que são executadas
+
+122
+00:05:35,440 --> 00:05:39,440
+automaticamente por exemplo pode ser
+
+123
+00:05:37,479 --> 00:05:41,720
+execução de um backup
+
+124
+00:05:39,440 --> 00:05:43,360
+automático existem também as tarefas de
+
+125
+00:05:41,720 --> 00:05:46,560
+script que representam
+
+126
+00:05:43,360 --> 00:05:49,479
+ah atividades automatizadas que são
+
+127
+00:05:46,560 --> 00:05:51,280
+executadas por meio de scripts sem a
+
+128
+00:05:49,479 --> 00:05:53,120
+necessidade de intervenção humana e sem
+
+129
+00:05:51,280 --> 00:05:57,639
+a necessidade de se chamar serviços
+
+130
+00:05:53,120 --> 00:05:59,720
+externos e existe a tarefa manual que eh
+
+131
+00:05:57,639 --> 00:06:01,680
+São tarefas como o nome já disz são
+
+132
+00:05:59,720 --> 00:06:04,759
+manuais são executadas por usuários sem
+
+133
+00:06:01,680 --> 00:06:04,759
+auxílio de software
+
+134
+00:06:05,039 --> 00:06:09,759
+ã Aqui nós temos então exemplos de
+
+135
+00:06:07,440 --> 00:06:12,759
+tarefas aqui nós temos uma tarefa comum
+
+136
+00:06:09,759 --> 00:06:15,240
+ou tarefa padrão que é esse retângulo
+
+137
+00:06:12,759 --> 00:06:17,759
+com as bordas arredondadas sem nenhum
+
+138
+00:06:15,240 --> 00:06:19,639
+desenho sem nenhum símbolo depois nós
+
+139
+00:06:17,759 --> 00:06:22,880
+temos a tarefa de envio de mensagem que
+
+140
+00:06:19,639 --> 00:06:24,639
+é representada por um envelope Preto
+
+141
+00:06:22,880 --> 00:06:27,319
+depois nós temos a tarefa de recebimento
+
+142
+00:06:24,639 --> 00:06:29,800
+de mensagem representada por envelope
+
+143
+00:06:27,319 --> 00:06:33,520
+Branco Aqui nós temos a tarefa de
+
+144
+00:06:29,800 --> 00:06:36,360
+usuário que contém um um símbolo de uma
+
+145
+00:06:33,520 --> 00:06:38,240
+pessoa no canto superior esquerdo aqui
+
+146
+00:06:36,360 --> 00:06:40,160
+nós temos uma tarefa de regra de negócio
+
+147
+00:06:38,240 --> 00:06:42,199
+que vai executar uma regra de negócio
+
+148
+00:06:40,160 --> 00:06:44,840
+automaticamente representada por um
+
+149
+00:06:42,199 --> 00:06:47,039
+símbolo que lembra um caso de uso
+
+150
+00:06:44,840 --> 00:06:49,000
+estruturado Aqui nós temos uma tarefa de
+
+151
+00:06:47,039 --> 00:06:51,240
+serviço representado por duas
+
+152
+00:06:49,000 --> 00:06:53,120
+engrenagens Aqui nós temos uma tarefa de
+
+153
+00:06:51,240 --> 00:06:55,360
+script representado por essa folha
+
+154
+00:06:53,120 --> 00:06:58,520
+ondulada e Aqui nós temos uma tarefa
+
+155
+00:06:55,360 --> 00:07:01,759
+manual que é representada por esta
+
+156
+00:06:58,520 --> 00:07:04,199
+mão bom ah vamos falar um pouquinho
+
+157
+00:07:01,759 --> 00:07:05,680
+sobre gateways gateways representam
+
+158
+00:07:04,199 --> 00:07:08,520
+basicamente
+
+159
+00:07:05,680 --> 00:07:14,639
+ah situações em que é necessário uma
+
+160
+00:07:08,520 --> 00:07:17,840
+decisão ou ã ou situações em que fluxos
+
+161
+00:07:14,639 --> 00:07:20,280
+divididos são reunidos ou então
+
+162
+00:07:17,840 --> 00:07:22,759
+situações que representam o início de um
+
+163
+00:07:20,280 --> 00:07:24,919
+paralelismo Então os gats eles são
+
+164
+00:07:22,759 --> 00:07:26,960
+elementos de controle de fluxo como eu
+
+165
+00:07:24,919 --> 00:07:28,840
+falei Eles representam pontos de decisão
+
+166
+00:07:26,960 --> 00:07:30,039
+ou pontos de fusão ou pontos de
+
+167
+00:07:28,840 --> 00:07:33,240
+paralelismo
+
+168
+00:07:30,039 --> 00:07:36,319
+eh por exemplo então Eh pode haver
+
+169
+00:07:33,240 --> 00:07:39,080
+situações em que é necessário escolher
+
+170
+00:07:36,319 --> 00:07:41,440
+um entre diversos fluxos
+
+171
+00:07:39,080 --> 00:07:44,039
+alternativos considerando determinadas
+
+172
+00:07:41,440 --> 00:07:47,000
+condições ou eventos
+
+173
+00:07:44,039 --> 00:07:50,080
+eh também é necessário Em algumas
+
+174
+00:07:47,000 --> 00:07:52,280
+situações representar que o fluxo está
+
+175
+00:07:50,080 --> 00:07:55,440
+sendo dividido em fluxos Paralelos Ou
+
+176
+00:07:52,280 --> 00:07:58,440
+seja que serão executados
+
+177
+00:07:55,440 --> 00:08:00,680
+eh ao mesmo tempo
+
+178
+00:07:58,440 --> 00:08:02,039
+paralelamente ou existem situações em
+
+179
+00:08:00,680 --> 00:08:05,159
+que fluxos que foram divididos
+
+180
+00:08:02,039 --> 00:08:09,000
+anteriormente precisam ser unidos
+
+181
+00:08:05,159 --> 00:08:11,039
+Ahã os gats existem vários tipos de
+
+182
+00:08:09,000 --> 00:08:13,120
+Gates nós vamos falar sobre alguns os
+
+183
+00:08:11,039 --> 00:08:16,639
+gats eles são representados por
+
+184
+00:08:13,120 --> 00:08:18,240
+losângulos Então dependendo do gator
+
+185
+00:08:16,639 --> 00:08:21,560
+eles podem ter um símbolo dentro do
+
+186
+00:08:18,240 --> 00:08:24,280
+losângulo para eh
+
+187
+00:08:21,560 --> 00:08:28,000
+diferenciá-los bom existe por exemplo
+
+188
+00:08:24,280 --> 00:08:31,719
+Gateway exclusivo ou Exclusive Gateway
+
+189
+00:08:28,000 --> 00:08:34,200
+ou ex Gateway
+
+190
+00:08:31,719 --> 00:08:35,760
+Ah que é o Gateway Provavelmente o
+
+191
+00:08:34,200 --> 00:08:38,200
+Gateway mais comum que representa uma
+
+192
+00:08:35,760 --> 00:08:40,800
+situação em que deve se escolher qual
+
+193
+00:08:38,200 --> 00:08:43,719
+fluxo seguir existem dois ou mais fluxos
+
+194
+00:08:40,800 --> 00:08:46,480
+possíveis e deve-se escolher um deles eh
+
+195
+00:08:43,719 --> 00:08:48,880
+levando em consideração uma determinada
+
+196
+00:08:46,480 --> 00:08:52,080
+condição Então esse tipo de Gate é
+
+197
+00:08:48,880 --> 00:08:54,200
+representado por um losângulo vazio ou
+
+198
+00:08:52,080 --> 00:08:56,440
+em algumas ferramentas com por um
+
+199
+00:08:54,200 --> 00:09:00,480
+losângulo contendo um X dentro dele o x
+
+200
+00:08:56,440 --> 00:09:03,480
+lembra o xor de
+
+201
+00:09:00,480 --> 00:09:06,920
+Exclusive e nós temos o Gateway paralelo
+
+202
+00:09:03,480 --> 00:09:09,760
+ou Parallel Gateway ou and Gateway que
+
+203
+00:09:06,920 --> 00:09:12,279
+representa uma situação em que o fluxo
+
+204
+00:09:09,760 --> 00:09:15,160
+ele é dividido em vários fluxos
+
+205
+00:09:12,279 --> 00:09:18,600
+Paralelos o mínimo dois ou também uma
+
+206
+00:09:15,160 --> 00:09:20,600
+situação em que fluxos Paralelos foram
+
+207
+00:09:18,600 --> 00:09:23,959
+reunificou fluxo
+
+208
+00:09:20,600 --> 00:09:26,800
+único então Gateway paralelo ele é
+
+209
+00:09:23,959 --> 00:09:30,800
+representado com por losângulo com uma
+
+210
+00:09:26,800 --> 00:09:34,120
+cruz e nós temos o gate inclusivo
+
+211
+00:09:30,800 --> 00:09:36,880
+inclusivo ou inclusive Gateway ou or
+
+212
+00:09:34,120 --> 00:09:39,519
+Gateway que é um um Gateway mais
+
+213
+00:09:36,880 --> 00:09:44,360
+avançado que representa uma situação em
+
+214
+00:09:39,519 --> 00:09:48,040
+que existe uma condição para se escolher
+
+215
+00:09:44,360 --> 00:09:48,800
+entre um ou mais caminhos possíveis mas
+
+216
+00:09:48,040 --> 00:09:51,600
+que
+
+217
+00:09:48,800 --> 00:09:54,240
+eh pode ocorrer situações em que a
+
+218
+00:09:51,600 --> 00:09:57,279
+condição seja verdadeira para dois ou
+
+219
+00:09:54,240 --> 00:09:59,880
+mais caminhos eles possam ser escolhidos
+
+220
+00:09:57,279 --> 00:10:02,120
+simultaneamente então diferente GAT
+
+221
+00:09:59,880 --> 00:10:05,480
+exclusivo que exige que somente um fluxo
+
+222
+00:10:02,120 --> 00:10:08,680
+seja escolhido o GAT inclusivo ele pode
+
+223
+00:10:05,480 --> 00:10:10,320
+permitir que mais de um fluxo seja
+
+224
+00:10:08,680 --> 00:10:13,360
+ã
+
+225
+00:10:10,320 --> 00:10:16,560
+seguido seja trilhado ao mesmo tempo
+
+226
+00:10:13,360 --> 00:10:18,560
+então eh numa situação em que hajam dois
+
+227
+00:10:16,560 --> 00:10:22,360
+fluxos possíveis um deles pode ser
+
+228
+00:10:18,560 --> 00:10:24,640
+escolhido ou ambos podem ser
+
+229
+00:10:22,360 --> 00:10:27,279
+executados o Git inclusivo ele
+
+230
+00:10:24,640 --> 00:10:30,240
+representado por um losângulo com um
+
+231
+00:10:27,279 --> 00:10:34,279
+círculo e nós temos o Gateway baseado em
+
+232
+00:10:30,240 --> 00:10:38,079
+eventos ou event based Gateway
+
+233
+00:10:34,279 --> 00:10:40,480
+Ah esse Gateway ele espera que ocorra um
+
+234
+00:10:38,079 --> 00:10:43,000
+determinado evento externo e a partir
+
+235
+00:10:40,480 --> 00:10:45,360
+dele se decide se um caminho será
+
+236
+00:10:43,000 --> 00:10:47,000
+seguido ou simplesmente se o processo
+
+237
+00:10:45,360 --> 00:10:50,600
+continuará sendo executado
+
+238
+00:10:47,000 --> 00:10:54,320
+ah basicamente então o fluxo o o a
+
+239
+00:10:50,600 --> 00:10:56,639
+continuação do fluxo ele vai depender da
+
+240
+00:10:54,320 --> 00:11:00,560
+ocorrência do evento ele só Continuará
+
+241
+00:10:56,639 --> 00:11:02,880
+ou só será iniciado quando o um evento
+
+242
+00:11:00,560 --> 00:11:05,839
+ocorrer bom Aqui nós temos então
+
+243
+00:11:02,880 --> 00:11:07,880
+exemplos de gateways o Gateway exclusivo
+
+244
+00:11:05,839 --> 00:11:09,600
+aqui tá representado por um losângulo
+
+245
+00:11:07,880 --> 00:11:12,120
+vazio mas eventualmente dependendo da
+
+246
+00:11:09,600 --> 00:11:14,240
+ferramenta pode ter um X dentro dele o
+
+247
+00:11:12,120 --> 00:11:16,480
+gate paralelo é representado por
+
+248
+00:11:14,240 --> 00:11:18,760
+losângulo com uma cruz dentro dele o
+
+249
+00:11:16,480 --> 00:11:21,200
+gate inclusivo é representado por um
+
+250
+00:11:18,760 --> 00:11:23,279
+losângulo contendo um círculo e o gate
+
+251
+00:11:21,200 --> 00:11:26,440
+baseado em eventos é representado por um
+
+252
+00:11:23,279 --> 00:11:28,600
+losângulo com um círculo dentro com um
+
+253
+00:11:26,440 --> 00:11:30,399
+determinado símbolo que pode representar
+
+254
+00:11:28,600 --> 00:11:32,560
+o evento esse símbolo pode variar
+
+255
+00:11:30,399 --> 00:11:34,880
+dependendo da
+
+256
+00:11:32,560 --> 00:11:35,760
+ferramenta por exemplo se for um evento
+
+257
+00:11:34,880 --> 00:11:39,760
+que
+
+258
+00:11:35,760 --> 00:11:42,200
+eh implica A Espera de
+
+259
+00:11:39,760 --> 00:11:44,279
+eh que um determinado tempo seja
+
+260
+00:11:42,200 --> 00:11:46,519
+atingido então aqui em vez desse
+
+261
+00:11:44,279 --> 00:11:48,519
+Pentágono poderá ter um símbolo de
+
+262
+00:11:46,519 --> 00:11:50,800
+relógio
+
+263
+00:11:48,519 --> 00:11:53,000
+analógico vamos falar rapidamente sobre
+
+264
+00:11:50,800 --> 00:11:55,680
+os conectores ou também chamados de
+
+265
+00:11:53,000 --> 00:11:58,240
+objetos de conexão basicamente Eles
+
+266
+00:11:55,680 --> 00:12:01,440
+ligam os elementos de um
+
+267
+00:11:58,240 --> 00:12:03,880
+processo então eles definem como o
+
+268
+00:12:01,440 --> 00:12:06,360
+processo irá fluir de um ponto a outro
+
+269
+00:12:03,880 --> 00:12:08,680
+do processo que caminhos serão seguidos
+
+270
+00:12:06,360 --> 00:12:11,680
+então Existem três tipos principais de
+
+271
+00:12:08,680 --> 00:12:13,600
+conectores no BPMN que são o fluxo de
+
+272
+00:12:11,680 --> 00:12:15,360
+sequência o fluxo de mensagem e a
+
+273
+00:12:13,600 --> 00:12:18,600
+associação vamos falar um pouquinho
+
+274
+00:12:15,360 --> 00:12:21,040
+sobre cada um então o fluxo de sequência
+
+275
+00:12:18,600 --> 00:12:23,480
+é o mais o conector mais comum que
+
+276
+00:12:21,040 --> 00:12:26,680
+basicamente ele determina a ordem em que
+
+277
+00:12:23,480 --> 00:12:29,760
+Ah será feita a execução das atividades
+
+278
+00:12:26,680 --> 00:12:32,680
+ele é representado por uma seta que
+
+279
+00:12:29,760 --> 00:12:34,560
+parte do elemento anterior e atinge o
+
+280
+00:12:32,680 --> 00:12:37,480
+novo elemento
+
+281
+00:12:34,560 --> 00:12:39,839
+ah existe o fluxo de mensagem que
+
+282
+00:12:37,480 --> 00:12:41,680
+representa troca de mensagens entre
+
+283
+00:12:39,839 --> 00:12:44,279
+raias diferentes nós vamos falar sobre
+
+284
+00:12:41,680 --> 00:12:47,000
+raias com mais detalhes mais adiante mas
+
+285
+00:12:44,279 --> 00:12:49,720
+basicamente raias representam papéis ou
+
+286
+00:12:47,000 --> 00:12:52,399
+setores ou departamentos
+
+287
+00:12:49,720 --> 00:12:54,760
+ah ou qualquer outro tipo de divisão de
+
+288
+00:12:52,399 --> 00:12:57,600
+uma determinada organização ou software
+
+289
+00:12:54,760 --> 00:13:01,120
+por exemplo e a por essas divisões o
+
+290
+00:12:57,600 --> 00:13:04,680
+processo ele ele tramita ele
+
+291
+00:13:01,120 --> 00:13:04,680
+é se é
+
+292
+00:13:04,800 --> 00:13:11,160
+conduzido e nós temos a o conector de
+
+293
+00:13:08,160 --> 00:13:13,519
+associação que liga um determinado
+
+294
+00:13:11,160 --> 00:13:16,240
+elemento processo a um artefato que pode
+
+295
+00:13:13,519 --> 00:13:19,959
+ser que pode representar dados anotações
+
+296
+00:13:16,240 --> 00:13:25,560
+de texto documentos ã
+
+297
+00:13:19,959 --> 00:13:25,560
+a armazenamentos de dados entre outras
+
+298
+00:13:25,839 --> 00:13:31,320
+possibilidades vamos apresentar agora um
+
+299
+00:13:28,240 --> 00:13:33,959
+exemplo simples de BPMN depois nós vamos
+
+300
+00:13:31,320 --> 00:13:36,040
+melhorar este exemplo Então vamos
+
+301
+00:13:33,959 --> 00:13:38,880
+apresentar um exemplo bem simples sobre
+
+302
+00:13:36,040 --> 00:13:41,040
+como aplicar o bpml num processo de
+
+303
+00:13:38,880 --> 00:13:42,880
+negócios então nós temos o seguinte
+
+304
+00:13:41,040 --> 00:13:45,839
+cenário um funcionário ele precisa
+
+305
+00:13:42,880 --> 00:13:49,680
+solucionar aliás precisa solicitar um
+
+306
+00:13:45,839 --> 00:13:51,600
+determinado item então o sistema ah ao
+
+307
+00:13:49,680 --> 00:13:54,839
+receber essa solicitação ele precisa
+
+308
+00:13:51,600 --> 00:13:55,839
+verificar a disponibilidade do item no
+
+309
+00:13:54,839 --> 00:13:58,040
+setor de
+
+310
+00:13:55,839 --> 00:14:00,279
+almoxarifado se o item em questão
+
+311
+00:13:58,040 --> 00:14:03,759
+estiver disponível então o sistema
+
+312
+00:14:00,279 --> 00:14:06,279
+solicitará ao xarifado que H envie esse
+
+313
+00:14:03,759 --> 00:14:08,480
+item já se o item não estiver disponível
+
+314
+00:14:06,279 --> 00:14:10,079
+então o sistema ele deverá montar uma
+
+315
+00:14:08,480 --> 00:14:13,000
+solicitação de
+
+316
+00:14:10,079 --> 00:14:15,560
+compra bom Aqui nós temos então um
+
+317
+00:14:13,000 --> 00:14:17,000
+exemplo simples de uso de BPMN baseado
+
+318
+00:14:15,560 --> 00:14:19,959
+naquele cenário
+
+319
+00:14:17,000 --> 00:14:23,279
+Ah então Aqui nós temos um evento de
+
+320
+00:14:19,959 --> 00:14:25,360
+início que é um círculo com a borda fina
+
+321
+00:14:23,279 --> 00:14:28,440
+Aqui nós temos uma seta que representa o
+
+322
+00:14:25,360 --> 00:14:31,759
+fluxo de sequência como é representado
+
+323
+00:14:28,440 --> 00:14:34,680
+por essa Associação essa linha tracejada
+
+324
+00:14:31,759 --> 00:14:37,880
+que liga o fluxo de sequência a essa
+
+325
+00:14:34,680 --> 00:14:40,720
+anotação de texto que é meramente
+
+326
+00:14:37,880 --> 00:14:44,639
+explicativo a partir
+
+327
+00:14:40,720 --> 00:14:47,240
+do do evento Inicial executado uma
+
+328
+00:14:44,639 --> 00:14:50,000
+tarefa de usuário como representa o
+
+329
+00:14:47,240 --> 00:14:52,240
+símbolo eh no canto superior esquerdo
+
+330
+00:14:50,000 --> 00:14:55,639
+esse essa pessoa aqui representa uma
+
+331
+00:14:52,240 --> 00:14:58,759
+tarefa de usuário onde o funcionário ele
+
+332
+00:14:55,639 --> 00:15:01,800
+solicita Um item Ah ele pode fazer isso
+
+333
+00:14:58,759 --> 00:15:07,160
+por meio de um formulário do sistema o
+
+334
+00:15:01,800 --> 00:15:11,240
+sistema então ele executa
+
+335
+00:15:07,160 --> 00:15:14,440
+uma uma tarefa de serviço onde ele vai
+
+336
+00:15:11,240 --> 00:15:17,000
+verificar a disponibilidade do item E aí
+
+337
+00:15:14,440 --> 00:15:20,920
+nós atingimos um
+
+338
+00:15:17,000 --> 00:15:24,399
+Gateway um Gateway do tipo exor um
+
+339
+00:15:20,920 --> 00:15:26,600
+Gateway exclusivo onde nós temos dois
+
+340
+00:15:24,399 --> 00:15:28,959
+caminhos possíveis a serem seguidos se o
+
+341
+00:15:26,600 --> 00:15:32,319
+item estiver disponível então será feito
+
+342
+00:15:28,959 --> 00:15:36,160
+uma solicitação deste item ao setor do
+
+343
+00:15:32,319 --> 00:15:39,319
+almoxarifado isso também é uma tarefa de
+
+344
+00:15:36,160 --> 00:15:43,519
+serviço como a gente pode ver pelas
+
+345
+00:15:39,319 --> 00:15:45,600
+engrenagens e após isso o o processo
+
+346
+00:15:43,519 --> 00:15:47,440
+encerrado já se o item estiverem
+
+347
+00:15:45,600 --> 00:15:50,519
+disponível Então deve se solicitar uma
+
+348
+00:15:47,440 --> 00:15:53,399
+compra de item isso também é feito por
+
+349
+00:15:50,519 --> 00:15:55,560
+uma tarefa de serviço como representa o
+
+350
+00:15:53,399 --> 00:15:59,519
+símbolo de engrenagem
+
+351
+00:15:55,560 --> 00:16:02,600
+ah essa tarefa essa atividade ela
+
+352
+00:15:59,519 --> 00:16:05,839
+gera um objeto de
+
+353
+00:16:02,600 --> 00:16:09,199
+dados como vocês podem perceber por essa
+
+354
+00:16:05,839 --> 00:16:11,680
+linha tracejada que é uma associação
+
+355
+00:16:09,199 --> 00:16:13,839
+dessa tarefa a esse objeto de dados que
+
+356
+00:16:11,680 --> 00:16:16,160
+representa a solitação de compra na
+
+357
+00:16:13,839 --> 00:16:18,240
+verdade pode existir objetos de dados de
+
+358
+00:16:16,160 --> 00:16:21,360
+entrada e objetos de dados de saída
+
+359
+00:16:18,240 --> 00:16:23,360
+nesse exemplo eu não especifiquei mas no
+
+360
+00:16:21,360 --> 00:16:25,279
+exemplo mais avançado eu irei melhorar
+
+361
+00:16:23,360 --> 00:16:26,759
+esse exemplo detalhar melhor esse
+
+362
+00:16:25,279 --> 00:16:31,000
+exemplo aqui é um exemplo bem
+
+363
+00:16:26,759 --> 00:16:33,600
+simplesinho tá e até em completo mas só
+
+364
+00:16:31,000 --> 00:16:37,399
+para só para eh iniciar a demonstrar
+
+365
+00:16:33,600 --> 00:16:41,920
+como se utilizar o bpml depois nós vamos
+
+366
+00:16:37,399 --> 00:16:44,639
+eh apresentar um exemplo mais avançado
+
+367
+00:16:41,920 --> 00:16:47,720
+eh de qualquer forma depois que a compra
+
+368
+00:16:44,639 --> 00:16:50,959
+é feita então ah o processo encerrado
+
+369
+00:16:47,720 --> 00:16:54,160
+visto que ah o fluxo de sequência ele
+
+370
+00:16:50,959 --> 00:16:57,319
+atinge um evento de
+
+371
+00:16:54,160 --> 00:17:01,360
+fim bom vamos continuar Vamos falar
+
+372
+00:16:57,319 --> 00:17:04,799
+agora sobre partições ou puls e raias ou
+
+373
+00:17:01,360 --> 00:17:07,120
+Lines então partições elas representam
+
+374
+00:17:04,799 --> 00:17:09,400
+entidades que estão envolvidas no
+
+375
+00:17:07,120 --> 00:17:12,160
+processo essas entidades elas podem ser
+
+376
+00:17:09,400 --> 00:17:15,039
+uma organização ou um software por
+
+377
+00:17:12,160 --> 00:17:17,319
+exemplo e nós temos as raias as raias
+
+378
+00:17:15,039 --> 00:17:19,400
+são subdivisões de uma partição elas
+
+379
+00:17:17,319 --> 00:17:23,039
+podem representar um departamento um
+
+380
+00:17:19,400 --> 00:17:25,079
+setor uma divisão ou podem representar
+
+381
+00:17:23,039 --> 00:17:29,880
+papéis que são assumidos pelos usuários
+
+382
+00:17:25,079 --> 00:17:32,240
+que interagem com o processo por exemplo
+
+383
+00:17:29,880 --> 00:17:34,360
+Aqui nós temos o exemplo de partições e
+
+384
+00:17:32,240 --> 00:17:37,160
+raias então Aqui nós temos uma partição
+
+385
+00:17:34,360 --> 00:17:39,200
+que representa uma organização e ela é
+
+386
+00:17:37,160 --> 00:17:42,080
+dividida em duas raias que representa o
+
+387
+00:17:39,200 --> 00:17:43,960
+funcionário o papel de funcionário que é
+
+388
+00:17:42,080 --> 00:17:46,280
+assumido por determinados usuários do
+
+389
+00:17:43,960 --> 00:17:48,360
+sistema e nós temos uma divisão da
+
+390
+00:17:46,280 --> 00:17:50,559
+organização que é o departamento de
+
+391
+00:17:48,360 --> 00:17:53,039
+almoxarifado nós vamos utilizar essas
+
+392
+00:17:50,559 --> 00:17:55,960
+partições no próximo
+
+393
+00:17:53,039 --> 00:17:58,000
+exemplo e nós temos também subprocessos
+
+394
+00:17:55,960 --> 00:18:00,120
+subprocessos o nome já diz eles
+
+395
+00:17:58,000 --> 00:18:01,360
+representam processo que está contido em
+
+396
+00:18:00,120 --> 00:18:05,240
+um processo maior
+
+397
+00:18:01,360 --> 00:18:07,799
+Ah um subprocesso ele terá sempre seus
+
+398
+00:18:05,240 --> 00:18:10,280
+próprios elementos porém esses elementos
+
+399
+00:18:07,799 --> 00:18:15,280
+podem ou não estar
+
+400
+00:18:10,280 --> 00:18:17,440
+ã explícitos no no processo no diagrama
+
+401
+00:18:15,280 --> 00:18:19,360
+Ahã então quando eles não estão
+
+402
+00:18:17,440 --> 00:18:22,320
+representados então o sub processo ele é
+
+403
+00:18:19,360 --> 00:18:25,159
+chamado de colapsado e os elementos
+
+404
+00:18:22,320 --> 00:18:26,880
+internos desse subprocesso eles podem
+
+405
+00:18:25,159 --> 00:18:28,120
+estar contidos em outro diagrama
+
+406
+00:18:26,880 --> 00:18:31,240
+normalmente com o mesmo nome do
+
+407
+00:18:28,120 --> 00:18:34,360
+subprocesso ou em outra parte do mesmo
+
+408
+00:18:31,240 --> 00:18:37,039
+diagrama já quando os elementos internos
+
+409
+00:18:34,360 --> 00:18:39,400
+de um subprocesso estão representados
+
+410
+00:18:37,039 --> 00:18:41,960
+explicitamente então o subprocesso é
+
+411
+00:18:39,400 --> 00:18:44,360
+chamado de subprocesso
+
+412
+00:18:41,960 --> 00:18:47,280
+expandido então Aqui nós temos exemplo
+
+413
+00:18:44,360 --> 00:18:49,080
+de subprocesso que representa a
+
+414
+00:18:47,280 --> 00:18:51,919
+avaliação de uma solicitação de compra
+
+415
+00:18:49,080 --> 00:18:54,200
+esse mais esse quadradinho com mais aqui
+
+416
+00:18:51,919 --> 00:18:56,080
+indica que isto é um subprocesso que tem
+
+417
+00:18:54,200 --> 00:18:57,720
+elementos que precisarão ser expandidos
+
+418
+00:18:56,080 --> 00:19:00,760
+que precisarão ser
+
+419
+00:18:57,720 --> 00:19:03,480
+ã Estados em um outro diagrama ou em
+
+420
+00:19:00,760 --> 00:19:06,799
+outra parte do próprio diagrama em
+
+421
+00:19:03,480 --> 00:19:08,760
+questão e nós temos outros artefatos por
+
+422
+00:19:06,799 --> 00:19:10,400
+exemplo nós temos mensagens que
+
+423
+00:19:08,760 --> 00:19:12,600
+representa o envio de uma mensagem de um
+
+424
+00:19:10,400 --> 00:19:15,320
+papel ou departamento para outro papel
+
+425
+00:19:12,600 --> 00:19:17,840
+ou departamento que esteja envolvido no
+
+426
+00:19:15,320 --> 00:19:19,679
+processo nós temos também o artefato de
+
+427
+00:19:17,840 --> 00:19:21,320
+armazenamento de dados que basicamente
+
+428
+00:19:19,679 --> 00:19:24,000
+representa um repositório de dados um
+
+429
+00:19:21,320 --> 00:19:25,720
+banco de dados que armazena informações
+
+430
+00:19:24,000 --> 00:19:28,720
+úteis para o
+
+431
+00:19:25,720 --> 00:19:30,880
+processo e nós temos os objetos de dados
+
+432
+00:19:28,720 --> 00:19:34,120
+que já foram falados os objetos de dados
+
+433
+00:19:30,880 --> 00:19:37,640
+eles basicamente são documentos
+
+434
+00:19:34,120 --> 00:19:39,720
+artefatos que são gerados ou consultados
+
+435
+00:19:37,640 --> 00:19:41,120
+durante o processo então eles
+
+436
+00:19:39,720 --> 00:19:43,720
+representam informações que serão
+
+437
+00:19:41,120 --> 00:19:46,520
+utilizadas ou serão geradas durante o
+
+438
+00:19:43,720 --> 00:19:49,280
+processo eles não afetam o fluxo de
+
+439
+00:19:46,520 --> 00:19:51,720
+execução do processo mas ajudam a dar
+
+440
+00:19:49,280 --> 00:19:53,720
+mais contexto sobre os dados que estão
+
+441
+00:19:51,720 --> 00:19:56,440
+sendo manipulados ou gerados ou
+
+442
+00:19:53,720 --> 00:19:57,919
+consultados durante o processo os
+
+443
+00:19:56,440 --> 00:20:00,640
+objetos de dados eles podem ser de
+
+444
+00:19:57,919 --> 00:20:03,360
+entrada ou de saída objetos de entrada
+
+445
+00:20:00,640 --> 00:20:04,840
+eles eh representam informações que
+
+446
+00:20:03,360 --> 00:20:07,240
+precisam ser utilizados por uma
+
+447
+00:20:04,840 --> 00:20:09,240
+atividade por uma tarefa e os objetos de
+
+448
+00:20:07,240 --> 00:20:11,159
+dado de saída representam o resultado de
+
+449
+00:20:09,240 --> 00:20:14,440
+uma atividade o produto de uma atividade
+
+450
+00:20:11,159 --> 00:20:16,880
+um artefato gerado por uma
+
+451
+00:20:14,440 --> 00:20:18,720
+atividade Aqui nós temos exemplos desses
+
+452
+00:20:16,880 --> 00:20:21,360
+artefatos então a mensagem representada
+
+453
+00:20:18,720 --> 00:20:23,120
+por envelope o armazenamento de dados
+
+454
+00:20:21,360 --> 00:20:26,640
+representado por este
+
+455
+00:20:23,120 --> 00:20:28,880
+símbolo padrão de dados o objeto de
+
+456
+00:20:26,640 --> 00:20:31,640
+dados entrada representado por uma uma
+
+457
+00:20:28,880 --> 00:20:34,360
+folha com uma uma dobra no canto
+
+458
+00:20:31,640 --> 00:20:37,120
+superior direito e uma seta branca uma
+
+459
+00:20:34,360 --> 00:20:39,080
+seta vazia que indica que ele é um
+
+460
+00:20:37,120 --> 00:20:41,360
+objeto de entrada que é utilizado para
+
+461
+00:20:39,080 --> 00:20:44,159
+uma atividade já o objeto de dado de
+
+462
+00:20:41,360 --> 00:20:47,520
+saída é representado pela mesma folha
+
+463
+00:20:44,159 --> 00:20:50,200
+porém com a seta preenchida
+
+464
+00:20:47,520 --> 00:20:53,919
+Ah agora nós vamos dar um exemplo mais
+
+465
+00:20:50,200 --> 00:20:55,880
+avançado de uso do bpml então nós temos
+
+466
+00:20:53,919 --> 00:20:58,919
+o mesmo cenário a primeira parte pelo
+
+467
+00:20:55,880 --> 00:21:02,640
+menos é igual ah mas nós temos uma
+
+468
+00:20:58,919 --> 00:21:05,679
+segunda parte onde se o item não estiver
+
+469
+00:21:02,640 --> 00:21:07,520
+disponível então a a solicitação de
+
+470
+00:21:05,679 --> 00:21:11,159
+compra ela precisa ser avaliada pelo
+
+471
+00:21:07,520 --> 00:21:13,919
+gerente que irá aprová-la ou não de
+
+472
+00:21:11,159 --> 00:21:15,720
+acordo com seus critérios caso a
+
+473
+00:21:13,919 --> 00:21:17,799
+solicitação ela seja aprovada então o
+
+474
+00:21:15,720 --> 00:21:20,600
+departamento de compras vai solicitar o
+
+475
+00:21:17,799 --> 00:21:22,960
+item a um fornecedor e quando o item
+
+476
+00:21:20,600 --> 00:21:25,000
+chegar o departamento de compras irá
+
+477
+00:21:22,960 --> 00:21:27,520
+encaminhar esse item ao almoxarifado e o
+
+478
+00:21:25,000 --> 00:21:29,520
+almoxarifado enviará o item ao
+
+479
+00:21:27,520 --> 00:21:31,320
+funcionário solicitante
+
+480
+00:21:29,520 --> 00:21:33,000
+então agora nós vamos apresentar um
+
+481
+00:21:31,320 --> 00:21:36,240
+exemplo de bpn
+
+482
+00:21:33,000 --> 00:21:40,600
+BPMN bem mais complexo bem mais
+
+483
+00:21:36,240 --> 00:21:43,360
+detalhado então Ah aqui nós melhoramos o
+
+484
+00:21:40,600 --> 00:21:45,279
+exemplo anterior nós temos uma partição
+
+485
+00:21:43,360 --> 00:21:48,720
+representando a organização e outra
+
+486
+00:21:45,279 --> 00:21:50,760
+partição representando o fornecedor a
+
+487
+00:21:48,720 --> 00:21:53,400
+partição da organização possui quatro
+
+488
+00:21:50,760 --> 00:21:55,440
+raias uma representando o papel de
+
+489
+00:21:53,400 --> 00:21:57,200
+funcionário outra representando o
+
+490
+00:21:55,440 --> 00:21:59,360
+departamento de almoxarifado outra
+
+491
+00:21:57,200 --> 00:22:02,000
+representando o papel de Ger e outra
+
+492
+00:21:59,360 --> 00:22:05,000
+representando o departamento de compras
+
+493
+00:22:02,000 --> 00:22:07,159
+ah na verdade esse processo poderia ser
+
+494
+00:22:05,000 --> 00:22:09,640
+até melhor detalhado poderia ter mais
+
+495
+00:22:07,159 --> 00:22:12,760
+elementos mas por uma questão de espaço
+
+496
+00:22:09,640 --> 00:22:17,000
+nós simplificamos um pouco esse exemplo
+
+497
+00:22:12,760 --> 00:22:19,360
+então ah o processo se inicia com o
+
+498
+00:22:17,000 --> 00:22:23,440
+funcionário solicitando Um item por meio
+
+499
+00:22:19,360 --> 00:22:25,200
+de uma tarefa de usuário o sistema então
+
+500
+00:22:23,440 --> 00:22:29,240
+Verifica a disponibilidade do item por
+
+501
+00:22:25,200 --> 00:22:33,120
+meio de uma tarefa ou a atividade de
+
+502
+00:22:29,240 --> 00:22:37,360
+serviço como demonstra a a engrenagem
+
+503
+00:22:33,120 --> 00:22:39,200
+Aqui nós temos um um fluxo a partir de
+
+504
+00:22:37,360 --> 00:22:41,120
+um armazenamento de dados representa
+
+505
+00:22:39,200 --> 00:22:45,320
+representando a consulta no estoque
+
+506
+00:22:41,120 --> 00:22:46,600
+depois eh o fluxo de sequência ele
+
+507
+00:22:45,320 --> 00:22:51,720
+atinge
+
+508
+00:22:46,600 --> 00:22:54,440
+ã um Gateway um Gateway exclusivo que
+
+509
+00:22:51,720 --> 00:22:57,520
+como no exemplo anterior se testa qual
+
+510
+00:22:54,440 --> 00:22:59,720
+fluxo eh seguir através das condições se
+
+511
+00:22:57,520 --> 00:23:01,039
+o item está disponível ou não se o item
+
+512
+00:22:59,720 --> 00:23:02,799
+estiver disponível é feito uma
+
+513
+00:23:01,039 --> 00:23:05,520
+solicitação do item A setor de xarifado
+
+514
+00:23:02,799 --> 00:23:08,440
+que gera um objeto de dados de saída
+
+515
+00:23:05,520 --> 00:23:12,640
+contendo uma solação de item
+
+516
+00:23:08,440 --> 00:23:17,159
+Ah e depois o fluxo atinge vai pro setor
+
+517
+00:23:12,640 --> 00:23:20,640
+de albo xarifado onde o item é enviado
+
+518
+00:23:17,159 --> 00:23:21,640
+manualmente Por meio dessa a dessa
+
+519
+00:23:20,640 --> 00:23:24,320
+tarefa
+
+520
+00:23:21,640 --> 00:23:27,480
+manual e depois
+
+521
+00:23:24,320 --> 00:23:29,679
+ã um funcionário do Alon xarifado ele
+
+522
+00:23:27,480 --> 00:23:33,520
+registra o atendimento da sua Estação e
+
+523
+00:23:29,679 --> 00:23:40,000
+da baixa no stoque existe um fluxo para
+
+524
+00:23:33,520 --> 00:23:43,000
+o o armazenamento de dados novamente é o
+
+525
+00:23:40,000 --> 00:23:45,200
+mesmo armazenamento de dados só que ele
+
+526
+00:23:43,000 --> 00:23:48,080
+foi repetido para não haver muito
+
+527
+00:23:45,200 --> 00:23:50,320
+cruzamento de linhas e depois desse
+
+528
+00:23:48,080 --> 00:23:51,480
+registro o fluxo é encerrado por esse
+
+529
+00:23:50,320 --> 00:23:54,200
+evento de
+
+530
+00:23:51,480 --> 00:23:55,799
+Fim agora se o item estiver disponível
+
+531
+00:23:54,200 --> 00:23:58,799
+então é feito uma solicitação de compra
+
+532
+00:23:55,799 --> 00:24:01,600
+do item é gerado então um objeto proo de
+
+533
+00:23:58,799 --> 00:24:04,360
+dados de saída que representa a
+
+534
+00:24:01,600 --> 00:24:08,600
+solicitação de compra e essa solicitação
+
+535
+00:24:04,360 --> 00:24:08,600
+ela é repassada pelo gerente que
+
+536
+00:24:18,840 --> 00:24:24,880
+por
+
+537
+00:24:20,960 --> 00:24:26,080
+Ah E aí se atinge um Gateway eh
+
+538
+00:24:24,880 --> 00:24:29,240
+exclusivo
+
+539
+00:24:26,080 --> 00:24:30,399
+eh onde é feito um teste se a Sol
+
+540
+00:24:29,240 --> 00:24:34,520
+citação for
+
+541
+00:24:30,399 --> 00:24:38,080
+recusada então o processo se encerra já
+
+542
+00:24:34,520 --> 00:24:41,200
+Sea solicitação fori aprovada
+
+543
+00:24:38,080 --> 00:24:44,159
+eh o fluxo segue pro departamento de
+
+544
+00:24:41,200 --> 00:24:48,880
+compra onde é realizado um pedido de
+
+545
+00:24:44,159 --> 00:24:50,840
+compra e esse pedido de compra ele eh
+
+546
+00:24:48,880 --> 00:24:52,600
+gera um pedido que é enviado para o
+
+547
+00:24:50,840 --> 00:24:55,679
+fornecedor aqui representado por uma
+
+548
+00:24:52,600 --> 00:24:57,679
+mensagem que está posicionado nas linhas
+
+549
+00:24:55,679 --> 00:24:59,240
+entre as duas partições a da organização
+
+550
+00:24:57,679 --> 00:25:05,360
+e do fornecedor
+
+551
+00:24:59,240 --> 00:25:07,880
+e nesse fluxo no no no na partição do
+
+552
+00:25:05,360 --> 00:25:12,080
+fornecedor o pedido atendido e em
+
+553
+00:25:07,880 --> 00:25:14,520
+seguida enviado E aí esse fluxo aqui é
+
+554
+00:25:12,080 --> 00:25:19,840
+encerrado
+
+555
+00:25:14,520 --> 00:25:21,840
+ah porém o fluxo do departamento de
+
+556
+00:25:19,840 --> 00:25:25,720
+compras ele fica aguardando que o pedido
+
+557
+00:25:21,840 --> 00:25:27,960
+seja recebido por meio dessa ah desse
+
+558
+00:25:25,720 --> 00:25:31,000
+evento intermediário que contém uma
+
+559
+00:25:27,960 --> 00:25:34,279
+mensagem que basicamente está esperando
+
+560
+00:25:31,000 --> 00:25:38,360
+o recebimento do item que foi solicitado
+
+561
+00:25:34,279 --> 00:25:40,760
+quando o item chega então é executada a
+
+562
+00:25:38,360 --> 00:25:43,799
+atividade de concluir o pedido de compra
+
+563
+00:25:40,760 --> 00:25:45,720
+e atualização do estoque aqui novamente
+
+564
+00:25:43,799 --> 00:25:47,360
+nós temos um fluxo pro armazenamento de
+
+565
+00:25:45,720 --> 00:25:51,320
+dados estoque
+
+566
+00:25:47,360 --> 00:25:55,760
+e e após isso então o fluxo volta para o
+
+567
+00:25:51,320 --> 00:25:59,159
+mif onde então o item é enviado
+
+568
+00:25:55,760 --> 00:26:01,159
+manualmente para o funcionário o sist o
+
+569
+00:25:59,159 --> 00:26:03,200
+o funcionário do Amon xarifado ele
+
+570
+00:26:01,159 --> 00:26:05,640
+registra o atendimento à sua Estação e
+
+571
+00:26:03,200 --> 00:26:07,960
+da baixa no estoque Então temos um fluxo
+
+572
+00:26:05,640 --> 00:26:09,880
+pro estoque e depois disso o processo
+
+573
+00:26:07,960 --> 00:26:13,320
+encerrado Então como falei ess aqui é um
+
+574
+00:26:09,880 --> 00:26:15,440
+símbolo é um exemplo simples já não tão
+
+575
+00:26:13,320 --> 00:26:18,279
+simples mas um pouco resumido de um
+
+576
+00:26:15,440 --> 00:26:20,760
+processo BPMN Por uma questão de espaço
+
+577
+00:26:18,279 --> 00:26:23,360
+talvez a gente pudesse criar atividades
+
+578
+00:26:20,760 --> 00:26:25,600
+mais detalhadas certo mas por uma
+
+579
+00:26:23,360 --> 00:26:28,640
+questão de espaço nós eh representamos
+
+580
+00:26:25,600 --> 00:26:31,320
+esse processo eh essa ilustração de
+
+581
+00:26:28,640 --> 00:26:34,240
+processo que passa por diversas eh por
+
+582
+00:26:31,320 --> 00:26:36,760
+duas partições e por diversas raias
+
+583
+00:26:34,240 --> 00:26:39,080
+contendo papéis ou divisões da
+
+584
+00:26:36,760 --> 00:26:41,919
+organização Ah vou chamar atenção aqui
+
+585
+00:26:39,080 --> 00:26:45,600
+para um pequeno erro do desse diagrama
+
+586
+00:26:41,919 --> 00:26:48,840
+que eu não tinha percebido aqui esse
+
+587
+00:26:45,600 --> 00:26:52,440
+esse fluxo é esse símbolo aqui é um
+
+588
+00:26:48,840 --> 00:26:54,520
+símbolo de fim normal aqui a seta ela
+
+589
+00:26:52,440 --> 00:26:56,600
+por algum motivo saiu errado aqui no
+
+590
+00:26:54,520 --> 00:26:59,320
+diagrama essa seta saiu apontando para
+
+591
+00:26:56,600 --> 00:27:01,679
+cima mas o símbolo é o mesmo de evento
+
+592
+00:26:59,320 --> 00:27:04,399
+de fim então se o se a Sol Estação for
+
+593
+00:27:01,679 --> 00:27:06,480
+recusada pelo gerente então o processo
+
+594
+00:27:04,399 --> 00:27:10,360
+encerrado por algum motivo no diagrama
+
+595
+00:27:06,480 --> 00:27:14,120
+seta saiu para cima OK
+
+596
+00:27:10,360 --> 00:27:17,159
+bom então nós concluímos essa aula sobre
+
+597
+00:27:14,120 --> 00:27:20,440
+BPMN eu espero que vocês tenham
+
+598
+00:27:17,159 --> 00:27:22,240
+considerado essa aula útil se vocês
+
+599
+00:27:20,440 --> 00:27:24,440
+gostaram desse vídeo então peço que
+
+600
+00:27:22,240 --> 00:27:26,880
+vocês compartilhem com quem possa ter
+
+601
+00:27:24,440 --> 00:27:29,399
+interesse curtam esse vídeo Se vocês
+
+602
+00:27:26,880 --> 00:27:31,559
+gostaram e se ainda não estão inscritos
+
+603
+00:27:29,399 --> 00:27:34,440
+eu peço que se inscrevam no canal
+
+604
+00:27:31,559 --> 00:27:37,840
+obrigado pela atenção nós nos vemos nas
+
+605
+00:27:34,440 --> 00:27:37,840
+próximas aulas
+

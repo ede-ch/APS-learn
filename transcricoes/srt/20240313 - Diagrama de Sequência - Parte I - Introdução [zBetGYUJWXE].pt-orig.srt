@@ -1,0 +1,1936 @@
+1
+00:00:00,000 --> 00:00:03,379
+[Música]
+
+2
+00:00:05,960 --> 00:00:10,040
+Olá sejam bem-vindos ao canal engenharia
+
+3
+00:00:08,000 --> 00:00:12,040
+de software com ênfase uml Eu sou
+
+4
+00:00:10,040 --> 00:00:13,440
+professor J Denis getes e eu já atuo na
+
+5
+00:00:12,040 --> 00:00:15,160
+área de monitoragem de software há
+
+6
+00:00:13,440 --> 00:00:16,480
+vários anos eu tenho quatro vos
+
+7
+00:00:15,160 --> 00:00:18,480
+publicados sobre o assunto e eu já
+
+8
+00:00:16,480 --> 00:00:20,199
+ministrei diversas palestras e cursos
+
+9
+00:00:18,480 --> 00:00:23,560
+técnicos sobre modelagem de software com
+
+10
+00:00:20,199 --> 00:00:25,519
+a linguagem uml na aula de hoje eu vou
+
+11
+00:00:23,560 --> 00:00:27,679
+iniciar a falar sobre o diagrama de
+
+12
+00:00:25,519 --> 00:00:30,759
+sequência Esse é um conteúdo bastante
+
+13
+00:00:27,679 --> 00:00:32,200
+extenso e que vai demandar várias aulas
+
+14
+00:00:30,759 --> 00:00:34,280
+nesta primeira aula eu vou dar uma
+
+15
+00:00:32,200 --> 00:00:36,879
+introdução sobre os componentes básicos
+
+16
+00:00:34,280 --> 00:00:38,879
+que são utilizados nesse diagrama o
+
+17
+00:00:36,879 --> 00:00:42,399
+diagrama de sequência ele é bastante
+
+18
+00:00:38,879 --> 00:00:44,719
+útil para detalhar um processo em termos
+
+19
+00:00:42,399 --> 00:00:46,680
+de quais objetos estão envolvidos nesse
+
+20
+00:00:44,719 --> 00:00:49,079
+processo e que métodos estão disparados
+
+21
+00:00:46,680 --> 00:00:52,480
+entre eles normalmente o diagrama de
+
+22
+00:00:49,079 --> 00:00:54,280
+sequência ele é utilizado para modelar
+
+23
+00:00:52,480 --> 00:00:57,000
+um processo representado por um caso de
+
+24
+00:00:54,280 --> 00:00:59,519
+uso primário e ele serve além de
+
+25
+00:00:57,000 --> 00:01:03,079
+documentar um caso de uso para validar o
+
+26
+00:00:59,519 --> 00:01:05,159
+diagr de classes uma vez que as classes
+
+27
+00:01:03,079 --> 00:01:08,200
+ou ainda os objetos que participam do
+
+28
+00:01:05,159 --> 00:01:11,200
+processo estão detalhados no diagrama de
+
+29
+00:01:08,200 --> 00:01:13,960
+classes então além de validar esse
+
+30
+00:01:11,200 --> 00:01:16,520
+diagrama ele também permite enriquecê-lo
+
+31
+00:01:13,960 --> 00:01:19,600
+no momento em que se descobrem quais
+
+32
+00:01:16,520 --> 00:01:22,640
+métodos devem ser utilizados no processo
+
+33
+00:01:19,600 --> 00:01:24,759
+em questão Então se transforma um modelo
+
+34
+00:01:22,640 --> 00:01:27,439
+conceitual e um modelo de domínio a
+
+35
+00:01:24,759 --> 00:01:29,520
+partir do detalhamento da modelagem
+
+36
+00:01:27,439 --> 00:01:32,600
+diagrama de sequência Mas vamos dar
+
+37
+00:01:29,520 --> 00:01:32,600
+início a nossa
+
+38
+00:01:35,680 --> 00:01:41,240
+aula então como eu falei essa vai ser a
+
+39
+00:01:39,159 --> 00:01:43,320
+primeira parte sobre o diagrama de
+
+40
+00:01:41,240 --> 00:01:45,920
+sequência ela é uma introdução eu vou
+
+41
+00:01:43,320 --> 00:01:48,360
+apresentar os conceitos básicos desse
+
+42
+00:01:45,920 --> 00:01:51,079
+diagrama bom eu gosto sempre de fazer
+
+43
+00:01:48,360 --> 00:01:53,399
+uma pequena propaganda eu já publiquei
+
+44
+00:01:51,079 --> 00:01:55,759
+quatro livros sobre o ML que é linguagem
+
+45
+00:01:53,399 --> 00:01:59,000
+de modelarem unificada o primeiro livro
+
+46
+00:01:55,759 --> 00:02:01,960
+foi o m uma abordagem prática que na
+
+47
+00:01:59,000 --> 00:02:04,479
+época tratava sobre a umr 1.5 mas já
+
+48
+00:02:01,960 --> 00:02:08,080
+abordava a uml2 que está surgindo na
+
+49
+00:02:04,479 --> 00:02:09,920
+época depois eu lancei o livro ml2 guia
+
+50
+00:02:08,080 --> 00:02:14,000
+de consulta rápida que era exclusivo
+
+51
+00:02:09,920 --> 00:02:16,640
+sobre ml2 Poucos Anos depois eu aumentei
+
+52
+00:02:14,000 --> 00:02:20,400
+esse livro transformando ele no o MR2
+
+53
+00:02:16,640 --> 00:02:22,800
+Bia prático e finalmente eu lancei o meu
+
+54
+00:02:20,400 --> 00:02:25,200
+livro mais importante que é o MR2 uma
+
+55
+00:02:22,800 --> 00:02:26,920
+abordagem prática que se encontra na
+
+56
+00:02:25,200 --> 00:02:28,720
+terceira Edição Mas eu estou trabalhando
+
+57
+00:02:26,920 --> 00:02:30,400
+na quarta Edição que eu pretendo lançar
+
+58
+00:02:28,720 --> 00:02:33,920
+ainda esse ano
+
+59
+00:02:30,400 --> 00:02:36,080
+Mas vamos ao conteúdo Então vamos falar
+
+60
+00:02:33,920 --> 00:02:38,959
+sobre o diagrama de sequência como o
+
+61
+00:02:36,080 --> 00:02:42,080
+nome já diz o diagrama de sequência ele
+
+62
+00:02:38,959 --> 00:02:46,040
+tenta estabelecer a sequência de eventos
+
+63
+00:02:42,080 --> 00:02:48,920
+que ocorrem em um processo ele vai
+
+64
+00:02:46,040 --> 00:02:51,400
+identificar quais mensagens devem ser
+
+65
+00:02:48,920 --> 00:02:55,239
+disparadas entre os elementos que fazem
+
+66
+00:02:51,400 --> 00:02:55,239
+parte desse processo e em que
+
+67
+00:02:55,840 --> 00:03:00,000
+ordem como eu falei o diagrama de
+
+68
+00:02:58,360 --> 00:03:03,040
+sequência ele costuma se basear no
+
+69
+00:03:00,000 --> 00:03:05,200
+diagrama de caso de uso normalmente há
+
+70
+00:03:03,040 --> 00:03:08,239
+um diagrama de sequência para cada caso
+
+71
+00:03:05,200 --> 00:03:10,440
+de uso primário casos de usos primários
+
+72
+00:03:08,239 --> 00:03:12,040
+já foram explicados nos vídeos sobre o
+
+73
+00:03:10,440 --> 00:03:14,400
+diagrama de caso de uso mas
+
+74
+00:03:12,040 --> 00:03:17,319
+essencialmente um caso de uso primário
+
+75
+00:03:14,400 --> 00:03:20,200
+representa um processo importante para o
+
+76
+00:03:17,319 --> 00:03:22,599
+software que agrega valor ao software e
+
+77
+00:03:20,200 --> 00:03:25,599
+que representa um processo com algum
+
+78
+00:03:22,599 --> 00:03:27,080
+grau de complexidade e diferente de
+
+79
+00:03:25,599 --> 00:03:30,640
+casos de usos secundários que
+
+80
+00:03:27,080 --> 00:03:33,519
+basicamente são cadastros simples ório
+
+81
+00:03:30,640 --> 00:03:36,879
+Simples então um diagrama de sequência é
+
+82
+00:03:33,519 --> 00:03:41,159
+uma forma de detalhar validar e
+
+83
+00:03:36,879 --> 00:03:41,159
+documentar um caso de uso
+
+84
+00:03:41,760 --> 00:03:46,959
+específico o diagrama de sequência ele
+
+85
+00:03:44,400 --> 00:03:48,840
+também depende do diagrama de classes já
+
+86
+00:03:46,959 --> 00:03:52,239
+que o diagrama de sequência ele costuma
+
+87
+00:03:48,840 --> 00:03:54,720
+conter diversas instâncias de objetos
+
+88
+00:03:52,239 --> 00:03:58,720
+participam do processo que ele está
+
+89
+00:03:54,720 --> 00:04:01,840
+modelando e as instâncias desses objetos
+
+90
+00:03:58,720 --> 00:04:04,599
+eh são instâncias de classes obviamente
+
+91
+00:04:01,840 --> 00:04:07,280
+E essas classes estão contidas em
+
+92
+00:04:04,599 --> 00:04:10,040
+diagramas de classe então é necessário
+
+93
+00:04:07,280 --> 00:04:11,879
+haver um diagrama de classes normalmente
+
+94
+00:04:10,040 --> 00:04:14,400
+para se produzir um diagrama de
+
+95
+00:04:11,879 --> 00:04:17,239
+sequência mas o diagrama de sequência
+
+96
+00:04:14,400 --> 00:04:19,400
+ele é uma forma de validar os diagramas
+
+97
+00:04:17,239 --> 00:04:21,639
+de classe muitas vezes ao modelar um
+
+98
+00:04:19,400 --> 00:04:25,759
+diagrama de sequência se se percebem
+
+99
+00:04:21,639 --> 00:04:28,440
+falhas ou alterações que devem ser eh
+
+100
+00:04:25,759 --> 00:04:30,479
+realizadas no diagrama de classes Além
+
+101
+00:04:28,440 --> 00:04:33,759
+disso o diagrama de sequência é uma
+
+102
+00:04:30,479 --> 00:04:35,600
+forma muito boa para transformar um
+
+103
+00:04:33,759 --> 00:04:37,400
+modelo conceitual eem um modelo de
+
+104
+00:04:35,600 --> 00:04:40,720
+domínio uma vez que um diagrama de
+
+105
+00:04:37,400 --> 00:04:43,800
+sequência ele auxilia na descoberta de
+
+106
+00:04:40,720 --> 00:04:46,840
+quais métodos devem ser disparados em
+
+107
+00:04:43,800 --> 00:04:49,759
+quais objetos de quais classes Lembrando
+
+108
+00:04:46,840 --> 00:04:51,800
+que o modelo conceitual é um diagrama de
+
+109
+00:04:49,759 --> 00:04:54,280
+classes produzido durante a fase de
+
+110
+00:04:51,800 --> 00:04:56,960
+engenharia de requisitos e ele não
+
+111
+00:04:54,280 --> 00:04:59,680
+contém métodos uma vez que os métodos
+
+112
+00:04:56,960 --> 00:05:01,280
+fazem parte da solução enquanto que Eng
+
+113
+00:04:59,680 --> 00:05:04,360
+Quito se preocupa em identificar somente
+
+114
+00:05:01,280 --> 00:05:06,919
+o problema é na fase de projeto que vai
+
+115
+00:05:04,360 --> 00:05:09,120
+se identificar Quais são os métodos uma
+
+116
+00:05:06,919 --> 00:05:10,919
+forma de transformar o modelo conceitual
+
+117
+00:05:09,120 --> 00:05:12,680
+em um modelo de domínio o modelo de
+
+118
+00:05:10,919 --> 00:05:15,160
+domínio também é um diagrama de classes
+
+119
+00:05:12,680 --> 00:05:17,960
+mas dessa vez enfocando a solução
+
+120
+00:05:15,160 --> 00:05:20,680
+enfocando entre outras informações
+
+121
+00:05:17,960 --> 00:05:22,880
+métodos uma forma de transformar o
+
+122
+00:05:20,680 --> 00:05:25,639
+modelo conceitual no modelo de domínio é
+
+123
+00:05:22,880 --> 00:05:28,440
+por meio da modelagem de diagrama de
+
+124
+00:05:25,639 --> 00:05:31,479
+sequência para cada caso de uso se cria
+
+125
+00:05:28,440 --> 00:05:33,280
+um diagrama de sequência se instanci os
+
+126
+00:05:31,479 --> 00:05:36,039
+objetos das classes que estão envolvidos
+
+127
+00:05:33,280 --> 00:05:38,400
+naquele processo e se descobre quais
+
+128
+00:05:36,039 --> 00:05:41,600
+métodos são necessários disparar entre
+
+129
+00:05:38,400 --> 00:05:45,080
+esses objetos pega-se esses métodos e
+
+130
+00:05:41,600 --> 00:05:49,479
+enriquece o diagrama de classes relativo
+
+131
+00:05:45,080 --> 00:05:52,039
+às classes queos objetos fazem parte do
+
+132
+00:05:49,479 --> 00:05:54,080
+diagrama de sequência então assim vai se
+
+133
+00:05:52,039 --> 00:05:58,639
+transformando o modelo conceitual e o
+
+134
+00:05:54,080 --> 00:06:00,199
+modelo de domínio Essa é uma das
+
+135
+00:05:58,639 --> 00:06:02,160
+formas
+
+136
+00:06:00,199 --> 00:06:04,479
+bom então vamos começar a falar sobre os
+
+137
+00:06:02,160 --> 00:06:06,599
+elementos do diagrama de sequência o
+
+138
+00:06:04,479 --> 00:06:09,000
+elemento mais básico é o
+
+139
+00:06:06,599 --> 00:06:11,080
+ator na verdade ele não é obrigatório
+
+140
+00:06:09,000 --> 00:06:14,319
+mas é muito útil faça parte do diagrama
+
+141
+00:06:11,080 --> 00:06:16,280
+de sequência um ator na um ator no
+
+142
+00:06:14,319 --> 00:06:19,280
+diagrama de sequência ele é uma
+
+143
+00:06:16,280 --> 00:06:21,080
+Instância dos atores que foram modelados
+
+144
+00:06:19,280 --> 00:06:24,440
+no diagrama de caso de
+
+145
+00:06:21,080 --> 00:06:27,160
+uso então o símbolo de ator do diagrama
+
+146
+00:06:24,440 --> 00:06:29,759
+de sequência é muito semelhante ao do
+
+147
+00:06:27,160 --> 00:06:34,000
+símbolo do utilizado no diagrama de caso
+
+148
+00:06:29,759 --> 00:06:35,680
+de uso exceto por exceto porque o o ator
+
+149
+00:06:34,000 --> 00:06:36,599
+do diagrama de sequência ele contém uma
+
+150
+00:06:35,680 --> 00:06:39,720
+linha de
+
+151
+00:06:36,599 --> 00:06:43,120
+vida uma linha de vida basicamente é
+
+152
+00:06:39,720 --> 00:06:45,720
+essa linha vertical tracejada abaixo do
+
+153
+00:06:43,120 --> 00:06:48,520
+ator Aqui nós temos o ator cliente e ele
+
+154
+00:06:45,720 --> 00:06:52,039
+tem uma linha de vida uma linha de vida
+
+155
+00:06:48,520 --> 00:06:55,960
+Demonstra o tempo em que um elemento do
+
+156
+00:06:52,039 --> 00:06:58,039
+processo existe dentro daquele processo
+
+157
+00:06:55,960 --> 00:07:01,199
+a linha de vida pode eventualmente ser
+
+158
+00:06:58,039 --> 00:07:04,599
+interrompida vamos ver exemplos
+
+159
+00:07:01,199 --> 00:07:07,199
+disso Bom vamos falar sobre lifelines
+
+160
+00:07:04,599 --> 00:07:09,440
+lifelines São Outro elemento básico do
+
+161
+00:07:07,199 --> 00:07:11,599
+diagrama de sequência uma lifeline é
+
+162
+00:07:09,440 --> 00:07:15,240
+essencialmente um objeto
+
+163
+00:07:11,599 --> 00:07:18,960
+eh mas é um objeto que participa do
+
+164
+00:07:15,240 --> 00:07:22,319
+processo durante um determinado tempo
+
+165
+00:07:18,960 --> 00:07:24,560
+ela pode ser criada ao longo do processo
+
+166
+00:07:22,319 --> 00:07:27,680
+e ela pode ser destruída ao longo do
+
+167
+00:07:24,560 --> 00:07:30,120
+processo vamos ver exemplos disso em
+
+168
+00:07:27,680 --> 00:07:32,400
+geral uma lifeline ela se refere a uma
+
+169
+00:07:30,120 --> 00:07:34,240
+Instância de uma classe mas pode
+
+170
+00:07:32,400 --> 00:07:37,840
+eventualmente ser uma Instância de um
+
+171
+00:07:34,240 --> 00:07:40,280
+ator a anotação para representar
+
+172
+00:07:37,840 --> 00:07:42,960
+lifelines é a mesma do diagrama de
+
+173
+00:07:40,280 --> 00:07:45,080
+objetos exceto porque as lifelines
+
+174
+00:07:42,960 --> 00:07:47,440
+possuem como o nome já diz uma linha de
+
+175
+00:07:45,080 --> 00:07:50,919
+vida já vamos apresentar um exemplo
+
+176
+00:07:47,440 --> 00:07:53,479
+disso então uma lifeline ela representa
+
+177
+00:07:50,919 --> 00:07:57,560
+o tempo em que
+
+178
+00:07:53,479 --> 00:07:59,680
+a o objeto existe durante a
+
+179
+00:07:57,560 --> 00:08:02,280
+interação então Aqui nós temos um
+
+180
+00:07:59,680 --> 00:08:04,199
+exemplo de lifeline que é essencialmente
+
+181
+00:08:02,280 --> 00:08:05,120
+um objeto da classe pessoa física
+
+182
+00:08:04,199 --> 00:08:08,639
+chamado
+
+183
+00:08:05,120 --> 00:08:10,960
+pom vocês vão notar que é o mesmo
+
+184
+00:08:08,639 --> 00:08:12,319
+símbolo utilizado no diagrama de objetos
+
+185
+00:08:10,960 --> 00:08:14,400
+para aqueles que assistiram o vídeo
+
+186
+00:08:12,319 --> 00:08:18,039
+sobre diagrama de objetos A única
+
+187
+00:08:14,400 --> 00:08:19,440
+diferença é que esse objeto ele possui
+
+188
+00:08:18,039 --> 00:08:22,080
+uma linha de vida que é essa linha
+
+189
+00:08:19,440 --> 00:08:23,840
+vertical tracejada como eu falei a linha
+
+190
+00:08:22,080 --> 00:08:26,159
+de vida Demonstra o tempo em que o
+
+191
+00:08:23,840 --> 00:08:30,120
+objeto existe durante o
+
+192
+00:08:26,159 --> 00:08:32,320
+processo bom continuando vamos falar
+
+193
+00:08:30,120 --> 00:08:34,640
+sobre mensagens mensagens são muito
+
+194
+00:08:32,320 --> 00:08:37,560
+importantes no diagrama de sequência
+
+195
+00:08:34,640 --> 00:08:40,320
+elas demonstram que um evento
+
+196
+00:08:37,560 --> 00:08:42,839
+ocorreu e esses eventos normalmente
+
+197
+00:08:40,320 --> 00:08:45,120
+forçam o disparo de um método em algum
+
+198
+00:08:42,839 --> 00:08:46,360
+dos objetos em algumas das lifelines que
+
+199
+00:08:45,120 --> 00:08:49,600
+participam do
+
+200
+00:08:46,360 --> 00:08:51,720
+processo eventualmente uma mensagem ela
+
+201
+00:08:49,600 --> 00:08:54,480
+pode representar a comunicação entre
+
+202
+00:08:51,720 --> 00:08:57,480
+dois atores então nessas situações não
+
+203
+00:08:54,480 --> 00:08:59,959
+há disparo de métodos eh Isso é opcional
+
+204
+00:08:57,480 --> 00:09:01,560
+é apenas ilustrativo para deixar o
+
+205
+00:08:59,959 --> 00:09:04,640
+processo mais claro mas pode ser
+
+206
+00:09:01,560 --> 00:09:07,279
+bastante útil eh normalmente o diagrama
+
+207
+00:09:04,640 --> 00:09:10,880
+de sequência e é iniciado por um evento
+
+208
+00:09:07,279 --> 00:09:13,640
+externo em geral causado por um ator e
+
+209
+00:09:10,880 --> 00:09:15,600
+que normalmente força o disparo de um
+
+210
+00:09:13,640 --> 00:09:18,560
+método em um dos objetos em uma das
+
+211
+00:09:15,600 --> 00:09:22,360
+lifelines envolvidas no
+
+212
+00:09:18,560 --> 00:09:24,800
+processo bom as mensagens ou estímulos
+
+213
+00:09:22,360 --> 00:09:27,200
+elas podem ser disparadas entre um ator
+
+214
+00:09:24,800 --> 00:09:29,640
+e outro ator nesse caso não há disparo
+
+215
+00:09:27,200 --> 00:09:32,360
+de método é apenas um detalhamento de um
+
+216
+00:09:29,640 --> 00:09:34,040
+processo para facilitar a compreensão em
+
+217
+00:09:32,360 --> 00:09:35,680
+situações em que há dois atores
+
+218
+00:09:34,040 --> 00:09:37,040
+envolvidos no processo quando existe um
+
+219
+00:09:35,680 --> 00:09:40,480
+ator primário um ator secundário por
+
+220
+00:09:37,040 --> 00:09:43,720
+exemplo um ator e uma lifeline quando um
+
+221
+00:09:40,480 --> 00:09:46,160
+ator ele causa um evento que vai
+
+222
+00:09:43,720 --> 00:09:49,519
+disparar um método e uma
+
+223
+00:09:46,160 --> 00:09:52,760
+lifeline uma lifeline e outra lifeline o
+
+224
+00:09:49,519 --> 00:09:54,720
+que é o mais comum é quando uma lifeline
+
+225
+00:09:52,760 --> 00:09:55,720
+solicita execução de um método para
+
+226
+00:09:54,720 --> 00:09:59,760
+outra
+
+227
+00:09:55,720 --> 00:10:01,560
+lifeline e existem também situações em
+
+228
+00:09:59,760 --> 00:10:04,480
+que uma lifeline ela pode enviar uma
+
+229
+00:10:01,560 --> 00:10:06,360
+mensagem a si mesmo isso é isso é
+
+230
+00:10:04,480 --> 00:10:09,600
+conhecido como Auto
+
+231
+00:10:06,360 --> 00:10:12,079
+chamado vamos ver exemplos disso e
+
+232
+00:10:09,600 --> 00:10:14,600
+existe também a situação em que uma
+
+233
+00:10:12,079 --> 00:10:17,560
+lifeline pode disparar uma mensagem para
+
+234
+00:10:14,600 --> 00:10:19,800
+um ator em geral essa é uma mensagem de
+
+235
+00:10:17,560 --> 00:10:22,839
+retorno contendo o resultado da execução
+
+236
+00:10:19,800 --> 00:10:25,720
+de um método que foi causado por um
+
+237
+00:10:22,839 --> 00:10:29,880
+evento por um ator
+
+238
+00:10:25,720 --> 00:10:32,240
+Ah bom vamos falar sobre mensagem entre
+
+239
+00:10:29,880 --> 00:10:34,680
+atores como eu falei esse tipo de
+
+240
+00:10:32,240 --> 00:10:36,560
+mensagem ele é opcional mas pode ser
+
+241
+00:10:34,680 --> 00:10:39,639
+bastante útil para facilitar a
+
+242
+00:10:36,560 --> 00:10:41,320
+compreensão do processo
+
+243
+00:10:39,639 --> 00:10:43,440
+ã
+
+244
+00:10:41,320 --> 00:10:46,760
+essencialmente
+
+245
+00:10:43,440 --> 00:10:50,200
+ela uma mensagem ela é representada como
+
+246
+00:10:46,760 --> 00:10:53,000
+uma linha contendo uma seta aqui nos
+
+247
+00:10:50,200 --> 00:10:54,760
+casos então nós temos dois atores o ator
+
+248
+00:10:53,000 --> 00:10:57,600
+cliente à esquerda e o ator funcionário
+
+249
+00:10:54,760 --> 00:11:00,639
+à direita o ator cliente ele dispara uma
+
+250
+00:10:57,600 --> 00:11:02,600
+mensagem no ator funcionário solicitando
+
+251
+00:11:00,639 --> 00:11:05,480
+a abertura de uma conta então essa aqui
+
+252
+00:11:02,600 --> 00:11:08,200
+é uma mensagem descrevendo um evento ela
+
+253
+00:11:05,480 --> 00:11:10,560
+é opcional mas pode ser útil para
+
+254
+00:11:08,200 --> 00:11:13,200
+ilustrar o processo deixar o processo
+
+255
+00:11:10,560 --> 00:11:16,120
+mais claro bom como eu falei essa linha
+
+256
+00:11:13,200 --> 00:11:19,320
+tracejada é a linha de vida dos dos
+
+257
+00:11:16,120 --> 00:11:22,880
+atores no caso poderiam ser lifelines e
+
+258
+00:11:19,320 --> 00:11:25,360
+quando o a lifeline ela se torna mais
+
+259
+00:11:22,880 --> 00:11:27,760
+grossa isto aqui passa a se chamar foco
+
+260
+00:11:25,360 --> 00:11:30,200
+de controle ele identifica o momento no
+
+261
+00:11:27,760 --> 00:11:34,519
+processo em que o ator a lifeline está
+
+262
+00:11:30,200 --> 00:11:37,839
+participando ativamente D desse processo
+
+263
+00:11:34,519 --> 00:11:40,200
+Ahã um outro exemplo de mensagens são as
+
+264
+00:11:37,839 --> 00:11:44,360
+mensagens entre lifelines que como eu
+
+265
+00:11:40,200 --> 00:11:47,000
+falei são o tipo de mensagem mais comum
+
+266
+00:11:44,360 --> 00:11:49,800
+onde há troca de
+
+267
+00:11:47,000 --> 00:11:52,279
+eh mensagens entre duas lifelines
+
+268
+00:11:49,800 --> 00:11:57,040
+normalmente solicitando o disparo de um
+
+269
+00:11:52,279 --> 00:11:59,760
+método ah Aqui nós temos o exemplo de eh
+
+270
+00:11:57,040 --> 00:12:02,680
+mensagem disparada entre lifelines
+
+271
+00:11:59,760 --> 00:12:05,240
+aqui eu tenho um objeto ou uma lifeline
+
+272
+00:12:02,680 --> 00:12:07,720
+da classe controle abertura conta e aqui
+
+273
+00:12:05,240 --> 00:12:10,320
+eu tenho objeto da classe pessoa física
+
+274
+00:12:07,720 --> 00:12:14,000
+vocês vão notar pelo estereótipo gráfico
+
+275
+00:12:10,320 --> 00:12:16,519
+aplicado a esse objeto que esse objeto
+
+276
+00:12:14,000 --> 00:12:18,199
+se refere a uma classe do tipo controle
+
+277
+00:12:16,519 --> 00:12:21,040
+estereótipos já foram explicados no
+
+278
+00:12:18,199 --> 00:12:22,639
+diagrama de classes e basicamente eles
+
+279
+00:12:21,040 --> 00:12:24,199
+servem para atribuir características
+
+280
+00:12:22,639 --> 00:12:26,040
+especiais a um
+
+281
+00:12:24,199 --> 00:12:28,680
+elemento do
+
+282
+00:12:26,040 --> 00:12:30,519
+modelo então isso aqui é uma Instância
+
+283
+00:12:28,680 --> 00:12:32,680
+de uma Class de controle que também já
+
+284
+00:12:30,519 --> 00:12:35,560
+foi explicado anteriormente basicamente
+
+285
+00:12:32,680 --> 00:12:37,720
+uma classe de controle eh ou ainda suas
+
+286
+00:12:35,560 --> 00:12:40,040
+instâncias elas interpretam eventos que
+
+287
+00:12:37,720 --> 00:12:41,760
+ocorrem sobre a visão e se acharem
+
+288
+00:12:40,040 --> 00:12:43,279
+necessário Solicito a execução de
+
+289
+00:12:41,760 --> 00:12:46,079
+métodos por parte das classes de
+
+290
+00:12:43,279 --> 00:12:48,639
+entidade o objeto da classe pessoa
+
+291
+00:12:46,079 --> 00:12:51,000
+física objeto pum na verdade ele é um
+
+292
+00:12:48,639 --> 00:12:53,240
+objeto de entidade a classe pessoa
+
+293
+00:12:51,000 --> 00:12:55,920
+física é uma entidade eu poderia ter
+
+294
+00:12:53,240 --> 00:12:58,600
+aplicado estereótipo entity nessa classe
+
+295
+00:12:55,920 --> 00:13:00,560
+mas não fiz isso nesse momento para
+
+296
+00:12:58,600 --> 00:13:04,120
+manter a coerência com o primeiro
+
+297
+00:13:00,560 --> 00:13:06,480
+exemplo de lifeline que eu apresentei
+
+298
+00:13:04,120 --> 00:13:08,600
+Mas esta é uma classe de entidade ou
+
+299
+00:13:06,480 --> 00:13:11,160
+seja uma classe que
+
+300
+00:13:08,600 --> 00:13:13,560
+está relacionada diretamente ao domínio
+
+301
+00:13:11,160 --> 00:13:15,199
+do problema contém a lógica do negócio e
+
+302
+00:13:13,560 --> 00:13:19,360
+os seus objetos provavelmente serão
+
+303
+00:13:15,199 --> 00:13:21,800
+persistentes bom aqui nesse exemplo o
+
+304
+00:13:19,360 --> 00:13:25,279
+objeto da classe contro abertura conta
+
+305
+00:13:21,800 --> 00:13:26,920
+dispara uma mensagem no objeto da classe
+
+306
+00:13:25,279 --> 00:13:31,040
+pessoa física objeto
+
+307
+00:13:26,920 --> 00:13:33,680
+P solicitando a do método consultar CPF
+
+308
+00:13:31,040 --> 00:13:36,519
+passando com parâmetro long que é o CPF
+
+309
+00:13:33,680 --> 00:13:39,959
+propriamente dito bom
+
+310
+00:13:36,519 --> 00:13:43,279
+Ah aqui nós percebemos que há um foco de
+
+311
+00:13:39,959 --> 00:13:45,399
+controle na lifeline da da classe
+
+312
+00:13:43,279 --> 00:13:49,600
+controle de abertura e conta e um foco
+
+313
+00:13:45,399 --> 00:13:51,920
+de controle na na lifeline da da classe
+
+314
+00:13:49,600 --> 00:13:53,680
+pessoa física Isso significa que esses
+
+315
+00:13:51,920 --> 00:13:57,000
+dois objetos eles estão ativos do
+
+316
+00:13:53,680 --> 00:14:00,199
+processo outra informação há um texto
+
+317
+00:13:57,000 --> 00:14:02,199
+antes da do do método do disparado que
+
+318
+00:14:00,199 --> 00:14:06,759
+aqui no caso é consultar cliente dois
+
+319
+00:14:02,199 --> 00:14:08,920
+pontos esse texto ele é opcional é
+
+320
+00:14:06,759 --> 00:14:11,839
+meramente ilustrativo ele serve para
+
+321
+00:14:08,920 --> 00:14:13,759
+esclarecer Porque o método foi disparado
+
+322
+00:14:11,839 --> 00:14:16,040
+pode-se utilizar ou não eem algumas
+
+323
+00:14:13,759 --> 00:14:18,480
+situações pode ser
+
+324
+00:14:16,040 --> 00:14:20,880
+útil nós temos também mensagem de
+
+325
+00:14:18,480 --> 00:14:24,639
+retorno basicamente uma mensagem de
+
+326
+00:14:20,880 --> 00:14:29,160
+retorno é uma mensagem disparada por uma
+
+327
+00:14:24,639 --> 00:14:30,600
+ah lifeline em resposta a uma mensagem
+
+328
+00:14:29,160 --> 00:14:33,519
+que foi disparado anteriormente por uma
+
+329
+00:14:30,600 --> 00:14:37,079
+lifeline um ator ela vai conter o
+
+330
+00:14:33,519 --> 00:14:39,880
+resultado do método executado ou
+
+331
+00:14:37,079 --> 00:14:43,160
+simplesmente um valor determinando se o
+
+332
+00:14:39,880 --> 00:14:46,519
+método foi executado com sucesso ou
+
+333
+00:14:43,160 --> 00:14:48,519
+não então Aqui nós temos uma
+
+334
+00:14:46,519 --> 00:14:50,560
+complementação do exemplo anterior
+
+335
+00:14:48,519 --> 00:14:52,079
+contendo uma mensagem de retorno que é
+
+336
+00:14:50,560 --> 00:14:56,600
+essa seta
+
+337
+00:14:52,079 --> 00:14:58,600
+tracejada embaixo da mensagem anterior
+
+338
+00:14:56,600 --> 00:15:01,639
+que solicitava a execução do método
+
+339
+00:14:58,600 --> 00:15:04,160
+consult tá CPF então aqui está sendo
+
+340
+00:15:01,639 --> 00:15:06,839
+retornado os dados do cliente
+
+341
+00:15:04,160 --> 00:15:12,440
+a resultantes da execução do método
+
+342
+00:15:06,839 --> 00:15:12,440
+consultar CPF aqui cabe um comentário
+
+343
+00:15:13,360 --> 00:15:17,959
+eh pessoas acostumadas à programação
+
+344
+00:15:16,160 --> 00:15:20,600
+orientada objetos podem estar se
+
+345
+00:15:17,959 --> 00:15:25,519
+questionando mas não deveria haver um
+
+346
+00:15:20,600 --> 00:15:29,560
+get para cada atributo da da classe
+
+347
+00:15:25,519 --> 00:15:33,360
+pessoa física bom na uml não se costuma
+
+348
+00:15:29,560 --> 00:15:36,079
+a representar métodos get e métodos set
+
+349
+00:15:33,360 --> 00:15:38,680
+por quê Porque eles ocupam muito espaço
+
+350
+00:15:36,079 --> 00:15:41,319
+e Normalmente eles acrescentam muito
+
+351
+00:15:38,680 --> 00:15:45,319
+pouca informação eles não são úteis
+
+352
+00:15:41,319 --> 00:15:48,160
+representar no modelo então eu poderia
+
+353
+00:15:45,319 --> 00:15:50,279
+criar um get para cada atributo da
+
+354
+00:15:48,160 --> 00:15:52,000
+classe pessoa física Mas isso seria
+
+355
+00:15:50,279 --> 00:15:56,160
+contraproducente o diagrama I ficar
+
+356
+00:15:52,000 --> 00:15:59,519
+muito grande e a informação eh retornada
+
+357
+00:15:56,160 --> 00:16:02,920
+por essa abordagem não não seria muito
+
+358
+00:15:59,519 --> 00:16:05,240
+útil então Eh se costumam criar métodos
+
+359
+00:16:02,920 --> 00:16:08,000
+genéricos então Aqui nós temos o método
+
+360
+00:16:05,240 --> 00:16:10,040
+considerar CPF e aqui se é necessário
+
+361
+00:16:08,000 --> 00:16:12,519
+nós representamos uma forma genérica ó
+
+362
+00:16:10,040 --> 00:16:15,360
+tá retornando os dados do cliente nada
+
+363
+00:16:12,519 --> 00:16:17,560
+impede que eu crie um método get ou
+
+364
+00:16:15,360 --> 00:16:20,560
+vários metodos Gets para cada tributo da
+
+365
+00:16:17,560 --> 00:16:22,600
+da classe em questão apenas normalmente
+
+366
+00:16:20,560 --> 00:16:26,480
+isso não é
+
+367
+00:16:22,600 --> 00:16:29,959
+ã utilizado Não é aplicado por causa do
+
+368
+00:16:26,480 --> 00:16:33,360
+espaço que isso demanda
+
+369
+00:16:29,959 --> 00:16:36,160
+bom notem que o foco de controle da
+
+370
+00:16:33,360 --> 00:16:39,000
+linha de vida das lifelines controle de
+
+371
+00:16:36,160 --> 00:16:41,199
+abertura de conta e dasel e da e da
+
+372
+00:16:39,000 --> 00:16:44,440
+lifeline pessoa física se tornaram
+
+373
+00:16:41,199 --> 00:16:47,399
+maiores porque o período de participação
+
+374
+00:16:44,440 --> 00:16:49,319
+no processo desses objetos foi
+
+375
+00:16:47,399 --> 00:16:52,680
+maior
+
+376
+00:16:49,319 --> 00:16:55,360
+bom então o foco de controle ocupou um
+
+377
+00:16:52,680 --> 00:16:57,600
+espaço maior bom nós temos também
+
+378
+00:16:55,360 --> 00:16:59,759
+mensagens construtoras uma mensagem
+
+379
+00:16:57,600 --> 00:17:04,079
+Construtora é uma mensagem que cria o
+
+380
+00:16:59,759 --> 00:17:05,959
+objeto ao longo do processo então
+
+381
+00:17:04,079 --> 00:17:09,400
+diferente das mensagens normais que
+
+382
+00:17:05,959 --> 00:17:10,199
+atingem a lifeline do a linha de vida do
+
+383
+00:17:09,400 --> 00:17:13,439
+objeto
+
+384
+00:17:10,199 --> 00:17:16,079
+ah mensagens construtoras atingem o
+
+385
+00:17:13,439 --> 00:17:18,839
+próprio objeto e ele passa a existir
+
+386
+00:17:16,079 --> 00:17:21,280
+somente a partir daquele momento no
+
+387
+00:17:18,839 --> 00:17:24,760
+diagrama então Aqui nós temos o exemplo
+
+388
+00:17:21,280 --> 00:17:27,919
+de mensagem Construtora onde eu tenho
+
+389
+00:17:24,760 --> 00:17:30,799
+uma lifeline da classe controle abertura
+
+390
+00:17:27,919 --> 00:17:34,799
+conta e uma lifeline da classe conta
+
+391
+00:17:30,799 --> 00:17:37,679
+comum que eu chamei de comum um então ah
+
+392
+00:17:34,799 --> 00:17:40,520
+a lifeline controle abertura conta
+
+393
+00:17:37,679 --> 00:17:43,200
+dispara o método Abrir conta passando
+
+394
+00:17:40,520 --> 00:17:45,120
+como parâmetro inteiro em um objeto da
+
+395
+00:17:43,200 --> 00:17:46,960
+classe conta comum então ele passa
+
+396
+00:17:45,120 --> 00:17:50,280
+existir a partir desse momento ele foi
+
+397
+00:17:46,960 --> 00:17:52,720
+criado a partir desse momento de novo o
+
+398
+00:17:50,280 --> 00:17:54,760
+texto Abrir conta antes dos dois pontos
+
+399
+00:17:52,720 --> 00:17:57,200
+é meramente explicativo não era
+
+400
+00:17:54,760 --> 00:18:01,120
+obrigatório só o método propriamente
+
+401
+00:17:57,200 --> 00:18:03,760
+dito deveria estar aqui ah alguém pode
+
+402
+00:18:01,120 --> 00:18:05,799
+pensar assim tá mas na minha linguagem
+
+403
+00:18:03,760 --> 00:18:08,280
+de programação não é assim que funciona
+
+404
+00:18:05,799 --> 00:18:10,000
+tá por exemplo se for em Java eu teria
+
+405
+00:18:08,280 --> 00:18:12,960
+que criar um método com o mesmo nome da
+
+406
+00:18:10,000 --> 00:18:16,919
+classe bom nós também não
+
+407
+00:18:12,960 --> 00:18:18,640
+representamos métodos construtores no
+
+408
+00:18:16,919 --> 00:18:20,240
+nos diagramas de classe nos diagramas de
+
+409
+00:18:18,640 --> 00:18:21,760
+sequência Nós criamos métodos mais
+
+410
+00:18:20,240 --> 00:18:24,600
+genéricos então por exemplo o método
+
+411
+00:18:21,760 --> 00:18:26,840
+Abrir conta ele representa a criação de
+
+412
+00:18:24,600 --> 00:18:29,120
+uma conta que internamente irá disparar
+
+413
+00:18:26,840 --> 00:18:30,559
+o mé Construtor na hora que for ser
+
+414
+00:18:29,120 --> 00:18:33,640
+implementado de acordo com a linguagem
+
+415
+00:18:30,559 --> 00:18:36,240
+que for ser utilizada se faz uma pequena
+
+416
+00:18:33,640 --> 00:18:39,600
+adaptação bom
+
+417
+00:18:36,240 --> 00:18:40,919
+ah essa construção então o objeto como
+
+418
+00:18:39,600 --> 00:18:42,520
+um passa a existir a partir desse
+
+419
+00:18:40,919 --> 00:18:46,480
+momento nota que ele não está à mesma
+
+420
+00:18:42,520 --> 00:18:48,080
+altura do da da lifeline da classe
+
+421
+00:18:46,480 --> 00:18:49,840
+controle de abertura de conta ele existe
+
+422
+00:18:48,080 --> 00:18:52,400
+a partir desse momento e aqui eu tenho
+
+423
+00:18:49,840 --> 00:18:54,679
+uma mensagem de retorno representando o
+
+424
+00:18:52,400 --> 00:18:56,600
+resultado do disparo do método Abrir
+
+425
+00:18:54,679 --> 00:18:59,480
+conta então é retornado o número da
+
+426
+00:18:56,600 --> 00:19:02,240
+conta do tipo long na verdade somente o
+
+427
+00:18:59,480 --> 00:19:04,880
+long seria necessário né o número da
+
+428
+00:19:02,240 --> 00:19:07,799
+conta antes dos dois pontos é apenas
+
+429
+00:19:04,880 --> 00:19:10,600
+ilustrativo um outro comentário que deve
+
+430
+00:19:07,799 --> 00:19:13,400
+ser falado é que mensagens de retorno
+
+431
+00:19:10,600 --> 00:19:16,080
+elas não são obrigatórias elas devem ser
+
+432
+00:19:13,400 --> 00:19:18,440
+utilizadas mais em situações em que elas
+
+433
+00:19:16,080 --> 00:19:20,919
+acrescentam informação ao processo em
+
+434
+00:19:18,440 --> 00:19:23,840
+situações em que o retorno do método não
+
+435
+00:19:20,919 --> 00:19:26,600
+é realmente muito útil talvez não seja
+
+436
+00:19:23,840 --> 00:19:28,960
+necessário
+
+437
+00:19:26,600 --> 00:19:31,240
+representá nós temos também mensagem
+
+438
+00:19:28,960 --> 00:19:34,720
+destrutores que são mensagens que como o
+
+439
+00:19:31,240 --> 00:19:36,760
+nome já diz destróem um objeto elas
+
+440
+00:19:34,720 --> 00:19:40,760
+interrompem a linha de vida do objeto
+
+441
+00:19:36,760 --> 00:19:43,880
+com um x Aqui nós temos um exemplo então
+
+442
+00:19:40,760 --> 00:19:45,600
+Aqui nós temos uma situação de um
+
+443
+00:19:43,880 --> 00:19:47,919
+sistema de vendas na internet por
+
+444
+00:19:45,600 --> 00:19:50,919
+exemplo de venda de livros ou qualquer
+
+445
+00:19:47,919 --> 00:19:52,919
+outro produto Onde existe um carrinho
+
+446
+00:19:50,919 --> 00:19:55,080
+cada usuário tem um carrinho e ele vai
+
+447
+00:19:52,919 --> 00:19:56,640
+acrescentando itens esse carrinho então
+
+448
+00:19:55,080 --> 00:19:59,480
+aqui eu tenho duas lifelines uma
+
+449
+00:19:56,640 --> 00:20:01,760
+lifeline da classe carrinho eu chamei de
+
+450
+00:19:59,480 --> 00:20:03,880
+car um e uma lifeline da classe item
+
+451
+00:20:01,760 --> 00:20:05,880
+carrinho eu chamei de item um então o
+
+452
+00:20:03,880 --> 00:20:08,520
+carrinho pode ter muitos itens do
+
+453
+00:20:05,880 --> 00:20:10,240
+carrinho eventualmente o cliente pode
+
+454
+00:20:08,520 --> 00:20:12,600
+ter desistido de comprar um item e
+
+455
+00:20:10,240 --> 00:20:15,919
+resolve excluí-lo Então aqui é disparado
+
+456
+00:20:12,600 --> 00:20:20,559
+o método excluir item carrinho notem que
+
+457
+00:20:15,919 --> 00:20:23,240
+a linha de vida do objeto item carrinho
+
+458
+00:20:20,559 --> 00:20:25,720
+é interrompido com x significa que
+
+459
+00:20:23,240 --> 00:20:26,679
+aquele objeto deixou de existir a partir
+
+460
+00:20:25,720 --> 00:20:30,120
+desse
+
+461
+00:20:26,679 --> 00:20:32,600
+momento e nós temos as mensagens
+
+462
+00:20:30,120 --> 00:20:35,840
+denominadas Auto chamadas que são
+
+463
+00:20:32,600 --> 00:20:37,720
+mensagens em que uma lifeline eh dispara
+
+464
+00:20:35,840 --> 00:20:41,480
+um método em si
+
+465
+00:20:37,720 --> 00:20:44,360
+mesmo então a mensagem parte da linha de
+
+466
+00:20:41,480 --> 00:20:47,159
+vida e atinge a linha de vida do próprio
+
+467
+00:20:44,360 --> 00:20:49,120
+objeto Aqui nós temos o exemplo aqui nós
+
+468
+00:20:47,159 --> 00:20:50,760
+temos um objeto da classe pessoa física
+
+469
+00:20:49,120 --> 00:20:53,600
+que disparou o método deem si mesmo
+
+470
+00:20:50,760 --> 00:20:56,000
+disparou o método validar CPF então ISO
+
+471
+00:20:53,600 --> 00:20:58,679
+aqui é um exemplo de auto chamada ou
+
+472
+00:20:56,000 --> 00:20:58,679
+autodelegação
+
+473
+00:20:59,280 --> 00:21:04,559
+então nós terminamos o conteúdo da
+
+474
+00:21:02,039 --> 00:21:07,280
+primeira aula sobre o diagrama de
+
+475
+00:21:04,559 --> 00:21:10,240
+sequência eu espero que vocês tenham
+
+476
+00:21:07,280 --> 00:21:13,120
+achado esse vídeo útil se vocês
+
+477
+00:21:10,240 --> 00:21:15,840
+consideraram esse vídeo útil se
+
+478
+00:21:13,120 --> 00:21:18,679
+acrescentou algo para vocês eu peço que
+
+479
+00:21:15,840 --> 00:21:21,559
+vocês curtam compartilhem se inscrevam
+
+480
+00:21:18,679 --> 00:21:24,159
+no canal eu agradeço a atenção de todos
+
+481
+00:21:21,559 --> 00:21:26,400
+nós nos vemos em outros vídeos obrigado
+
+482
+00:21:24,159 --> 00:21:26,400
+pela
+
+483
+00:21:27,520 --> 00:21:32,159
+atenção
+
+484
+00:21:29,159 --> 00:21:32,159
+Y
+

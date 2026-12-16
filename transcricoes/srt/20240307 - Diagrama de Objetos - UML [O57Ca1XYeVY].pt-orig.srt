@@ -1,0 +1,1096 @@
+1
+00:00:00,100 --> 00:00:03,340
+[Música]
+
+2
+00:00:04,839 --> 00:00:09,280
+Olá sejam bem-vindos ao canal engenharia
+
+3
+00:00:07,240 --> 00:00:10,880
+de software com ênfase o ML Eu sou
+
+4
+00:00:09,280 --> 00:00:12,679
+professor de Denis Guedes eu já atuo na
+
+5
+00:00:10,880 --> 00:00:15,120
+área de modelagem de software há vários
+
+6
+00:00:12,679 --> 00:00:16,840
+anos eu já tenho quatro livros
+
+7
+00:00:15,120 --> 00:00:18,600
+publicados sobre o assunto e eu já
+
+8
+00:00:16,840 --> 00:00:20,279
+apresentei diversas palestras e cursos
+
+9
+00:00:18,600 --> 00:00:23,480
+técnicos sobre modelagem de software com
+
+10
+00:00:20,279 --> 00:00:25,720
+a linguagem uml na aula de hoje eu vou
+
+11
+00:00:23,480 --> 00:00:27,800
+apresentar o diagrama de objetos esse
+
+12
+00:00:25,720 --> 00:00:30,240
+diagrama de objetos ele é bastante útil
+
+13
+00:00:27,800 --> 00:00:32,960
+para demonstrar as situações porque são
+
+14
+00:00:30,240 --> 00:00:37,920
+determinados objetos de um diagrama de
+
+15
+00:00:32,960 --> 00:00:37,920
+classes Então vamos ver este
+
+16
+00:00:42,559 --> 00:00:47,280
+conteúdo bom eu gosto como eu falei eu
+
+17
+00:00:45,760 --> 00:00:49,440
+já publiquei quatro livros sobre o
+
+18
+00:00:47,280 --> 00:00:52,320
+assunto o meu primeiro livro foi o ML
+
+19
+00:00:49,440 --> 00:00:54,879
+uma portagem prática que na época cobria
+
+20
+00:00:52,320 --> 00:00:59,160
+principalmente o ML 1.5 mas já abordava
+
+21
+00:00:54,879 --> 00:01:02,359
+a ml2 no final do livro depois eu lancei
+
+22
+00:00:59,160 --> 00:01:05,280
+um livro exclusivo sobre a m2 que foi o
+
+23
+00:01:02,359 --> 00:01:06,880
+MR2 guia de consulta rápida Poucos Anos
+
+24
+00:01:05,280 --> 00:01:08,880
+depois eu transformei esse guia num
+
+25
+00:01:06,880 --> 00:01:11,240
+livro mais completo foi o m2 guia
+
+26
+00:01:08,880 --> 00:01:14,320
+prático e finalmente eu lancei o meu
+
+27
+00:01:11,240 --> 00:01:17,000
+livro mais atual mais completo mais
+
+28
+00:01:14,320 --> 00:01:18,479
+atualizado que é o ml2 uma abordagem
+
+29
+00:01:17,000 --> 00:01:20,600
+prática que já se encontra na terceira
+
+30
+00:01:18,479 --> 00:01:22,240
+Edição eu estou trabalhando na quarta
+
+31
+00:01:20,600 --> 00:01:25,400
+Edição e pretendo lançar essa edição
+
+32
+00:01:22,240 --> 00:01:26,680
+ainda esse ano Mas vamos ao conteúdo
+
+33
+00:01:25,400 --> 00:01:30,280
+então
+
+34
+00:01:26,680 --> 00:01:34,560
+ah como eu falei o diagrama de objeto
+
+35
+00:01:30,280 --> 00:01:36,720
+ele permite representar visualmente as
+
+36
+00:01:34,560 --> 00:01:39,240
+possíveis situações porque determinados
+
+37
+00:01:36,720 --> 00:01:42,720
+objetos representados por classes e em
+
+38
+00:01:39,240 --> 00:01:45,399
+diagrama de classes eh passam em uma
+
+39
+00:01:42,720 --> 00:01:47,079
+determinada situação ou processo então
+
+40
+00:01:45,399 --> 00:01:49,960
+diagrama de objetos ele fornece uma
+
+41
+00:01:47,079 --> 00:01:52,240
+visão dos valores que estão armazenados
+
+42
+00:01:49,960 --> 00:01:54,799
+pelos objetos em uma determinada
+
+43
+00:01:52,240 --> 00:01:59,000
+situação em um determinado momento do
+
+44
+00:01:54,799 --> 00:02:00,520
+software Ah então o diagrama de classes
+
+45
+00:01:59,000 --> 00:02:03,479
+el está
+
+46
+00:02:00,520 --> 00:02:06,560
+porém por meio do diagrama de objetos eu
+
+47
+00:02:03,479 --> 00:02:09,319
+posso eh visualizar as possíveis
+
+48
+00:02:06,560 --> 00:02:13,080
+situações pelas quais objetos das
+
+49
+00:02:09,319 --> 00:02:17,280
+classes representadas poderão passar em
+
+50
+00:02:13,080 --> 00:02:19,360
+determinadas em determinados processos
+
+51
+00:02:17,280 --> 00:02:23,280
+Ah vou falar um pouquinho sobre
+
+52
+00:02:19,360 --> 00:02:26,080
+componente objeto então Eh o componente
+
+53
+00:02:23,280 --> 00:02:28,800
+objeto ele possui uma semelhança muito
+
+54
+00:02:26,080 --> 00:02:31,440
+grande com componente classe mas os
+
+55
+00:02:28,800 --> 00:02:32,840
+objetos eles não apresentam métodos
+
+56
+00:02:31,440 --> 00:02:36,760
+somente
+
+57
+00:02:32,840 --> 00:02:39,480
+atributos e esses atributos eles possuem
+
+58
+00:02:36,760 --> 00:02:42,480
+normalmente valores que representam
+
+59
+00:02:39,480 --> 00:02:43,760
+quais valores um objeto poderá conter em
+
+60
+00:02:42,480 --> 00:02:46,120
+uma determinada
+
+61
+00:02:43,760 --> 00:02:48,720
+situação eventualmente é possível
+
+62
+00:02:46,120 --> 00:02:50,640
+encontrar diagramas de objetos cujos
+
+63
+00:02:48,720 --> 00:02:53,159
+objetos não possuem atributos somente
+
+64
+00:02:50,640 --> 00:02:57,599
+seus nomes
+
+65
+00:02:53,159 --> 00:03:00,720
+ah com relação ao aos nomes dos objetos
+
+66
+00:02:57,599 --> 00:03:03,440
+eles podem ser apresentados de três
+
+67
+00:03:00,720 --> 00:03:05,480
+maneiras a primeira a mais completa
+
+68
+00:03:03,440 --> 00:03:07,720
+contém o nome do objeto totalmente
+
+69
+00:03:05,480 --> 00:03:11,040
+minúsculo seguido do símbolo de dois
+
+70
+00:03:07,720 --> 00:03:13,519
+pontos e o nome da classe com as suas
+
+71
+00:03:11,040 --> 00:03:17,480
+iniciais em maiúsculo eu considero esse
+
+72
+00:03:13,519 --> 00:03:20,239
+o a forma mais completa de representar
+
+73
+00:03:17,480 --> 00:03:22,959
+objetos a segunda forma é o nome do
+
+74
+00:03:20,239 --> 00:03:24,959
+objeto omitido mas mantendo o símbolo de
+
+75
+00:03:22,959 --> 00:03:27,519
+dois pontos e o nome da classe Na
+
+76
+00:03:24,959 --> 00:03:30,920
+verdade eu costumo utilizar mais essa
+
+77
+00:03:27,519 --> 00:03:33,159
+segunda opção em muitas situações
+
+78
+00:03:30,920 --> 00:03:35,640
+e a terceira opção é somente o nome do
+
+79
+00:03:33,159 --> 00:03:37,720
+objeto sem os dois pontos Eu acho essa
+
+80
+00:03:35,640 --> 00:03:41,840
+última opção um
+
+81
+00:03:37,720 --> 00:03:44,280
+pouco árida com muito pouca informação
+
+82
+00:03:41,840 --> 00:03:46,959
+porque eu não sei a qual classe aquele
+
+83
+00:03:44,280 --> 00:03:50,360
+objeto pertence mas existe essa
+
+84
+00:03:46,959 --> 00:03:52,840
+opção bom Aqui nós temos o exemplo de
+
+85
+00:03:50,360 --> 00:03:57,079
+objeto Esse é um
+
+86
+00:03:52,840 --> 00:03:59,680
+objeto nomeado P fiz um e ele pertence à
+
+87
+00:03:57,079 --> 00:04:02,120
+classe pessoa física eu sei eu sei de
+
+88
+00:03:59,680 --> 00:04:05,040
+disso porque à esquerda e minúsculo tá o
+
+89
+00:04:02,120 --> 00:04:06,920
+nome do objeto e à direita separado por
+
+90
+00:04:05,040 --> 00:04:09,640
+dois pontos o nome da Classe A partir da
+
+91
+00:04:06,920 --> 00:04:12,519
+qual esse objeto foi instanciado essa
+
+92
+00:04:09,640 --> 00:04:14,599
+classe pertence ao modelo conceitual
+
+93
+00:04:12,519 --> 00:04:17,799
+referente ao sistema de controle
+
+94
+00:04:14,599 --> 00:04:21,199
+bancário que nós já estamos modelando em
+
+95
+00:04:17,799 --> 00:04:24,440
+outros vídeos então vocês podem perceber
+
+96
+00:04:21,199 --> 00:04:28,160
+que na segunda divisão estão os nomes
+
+97
+00:04:24,440 --> 00:04:31,080
+dos atributos do objeto pfiz um e esses
+
+98
+00:04:28,160 --> 00:04:34,120
+nomes esses atributos eles possuem
+
+99
+00:04:31,080 --> 00:04:37,080
+valores então eu sei aqui eu estou dando
+
+100
+00:04:34,120 --> 00:04:39,680
+exemplo de que valores um objeto da
+
+101
+00:04:37,080 --> 00:04:40,960
+classe pesquisa um poderá conter então
+
+102
+00:04:39,680 --> 00:04:43,280
+aqui eu estou dizendo que o nome da
+
+103
+00:04:40,960 --> 00:04:46,199
+pessoa é José da Silva que endereço da
+
+104
+00:04:43,280 --> 00:04:48,080
+pessoa é na vha Brasil 2025 que o CP da
+
+105
+00:04:46,199 --> 00:04:50,840
+pessoa é tal o telefone é tal e assim
+
+106
+00:04:48,080 --> 00:04:53,800
+vai
+
+107
+00:04:50,840 --> 00:04:56,880
+Bom agora vou falar um pouquinho sobre
+
+108
+00:04:53,800 --> 00:04:59,759
+vínculos os objetos eles costumam
+
+109
+00:04:56,880 --> 00:05:01,919
+possuir vínculos entre si e esses
+
+110
+00:04:59,759 --> 00:05:05,400
+vínculos nada mais são do que instâncias
+
+111
+00:05:01,919 --> 00:05:08,600
+das associações que existem entre as
+
+112
+00:05:05,400 --> 00:05:10,400
+classes a partir da qual esses objetos
+
+113
+00:05:08,600 --> 00:05:13,000
+estão sendo
+
+114
+00:05:10,400 --> 00:05:15,320
+instanciados então eu também posso
+
+115
+00:05:13,000 --> 00:05:18,199
+representar instâncias da das
+
+116
+00:05:15,320 --> 00:05:22,240
+associações desses objetos
+
+117
+00:05:18,199 --> 00:05:24,600
+Ah o vínculo ele tem o mesmo símbolo
+
+118
+00:05:22,240 --> 00:05:27,919
+utilizado pelas associações no diagrama
+
+119
+00:05:24,600 --> 00:05:31,560
+de classe ou seja uma linha nesse caso
+
+120
+00:05:27,919 --> 00:05:35,720
+eh a linha ela liga o vínculo no caso
+
+121
+00:05:31,560 --> 00:05:39,880
+ela lia ela liga dois
+
+122
+00:05:35,720 --> 00:05:41,600
+objetos Mas diferente das associações os
+
+123
+00:05:39,880 --> 00:05:46,160
+vínculos eles não apresentam
+
+124
+00:05:41,600 --> 00:05:49,360
+multiplicidade porque um vínculo ele
+
+125
+00:05:46,160 --> 00:05:53,240
+envolve somente duas instâncias uma em
+
+126
+00:05:49,360 --> 00:05:53,240
+cada extremidade do vínculo
+
+127
+00:05:53,600 --> 00:06:00,039
+Ah aqui nós temos exemplo de vínculo Na
+
+128
+00:05:57,000 --> 00:06:02,479
+verdade nós temos dois objetos e um
+
+129
+00:06:00,039 --> 00:06:03,840
+vínculo Aqui nós temos o objeto da
+
+130
+00:06:02,479 --> 00:06:06,479
+classe pessoa física que já foi
+
+131
+00:06:03,840 --> 00:06:08,960
+explicado o objeto pfiz um e nós temos o
+
+132
+00:06:06,479 --> 00:06:11,560
+objeto da classe cont especial chamado
+
+133
+00:06:08,960 --> 00:06:14,919
+especial um também os seus atributos
+
+134
+00:06:11,560 --> 00:06:18,680
+eles possuem valores então por exemplo o
+
+135
+00:06:14,919 --> 00:06:22,000
+número da conta do objeto especial um é
+
+136
+00:06:18,680 --> 00:06:23,840
+1867 32 a data da abertura é esta o
+
+137
+00:06:22,000 --> 00:06:26,080
+fechamento da conta está vazio porque a
+
+138
+00:06:23,840 --> 00:06:28,680
+conta não foi encerrada ainda a situação
+
+139
+00:06:26,080 --> 00:06:32,160
+a situação da conta é um significa que a
+
+140
+00:06:28,680 --> 00:06:35,000
+conta está atir e Aqui nós temos um
+
+141
+00:06:32,160 --> 00:06:37,639
+vínculo isso significa então que existe
+
+142
+00:06:35,000 --> 00:06:40,840
+um vínculo entre objeto pfiz um e objeto
+
+143
+00:06:37,639 --> 00:06:42,199
+especial um lembram lembrem que no
+
+144
+00:06:40,840 --> 00:06:44,240
+modelo
+
+145
+00:06:42,199 --> 00:06:45,479
+conceitual do Sistema de Controle
+
+146
+00:06:44,240 --> 00:06:48,400
+bancário
+
+147
+00:06:45,479 --> 00:06:50,759
+H vocês podem perceber que existe uma
+
+148
+00:06:48,400 --> 00:06:54,880
+associação entre a classe pessoa e a
+
+149
+00:06:50,759 --> 00:06:56,759
+classe conta comum dizendo que eh uma
+
+150
+00:06:54,880 --> 00:06:58,919
+pessoa pode possuir muitas contas e uma
+
+151
+00:06:56,759 --> 00:07:01,560
+conta pode ser pode ser possuída por
+
+152
+00:06:58,919 --> 00:07:03,720
+muitas as pessoas bom pessoa física é
+
+153
+00:07:01,560 --> 00:07:06,479
+uma especialização de pessoa e conta
+
+154
+00:07:03,720 --> 00:07:09,000
+especial é uma especialização de conta
+
+155
+00:07:06,479 --> 00:07:12,680
+comum significa que elas erdam essa
+
+156
+00:07:09,000 --> 00:07:14,479
+Associação também então este vínculo eh
+
+157
+00:07:12,680 --> 00:07:16,800
+representa uma Instância daquela
+
+158
+00:07:14,479 --> 00:07:19,800
+Associação então ISO significa que o
+
+159
+00:07:16,800 --> 00:07:24,160
+objeto PIS um ele possui
+
+160
+00:07:19,800 --> 00:07:27,120
+o o objeto especial um possui em termos
+
+161
+00:07:24,160 --> 00:07:28,680
+de quê esta este vínculo representa
+
+162
+00:07:27,120 --> 00:07:30,319
+aquela Associação dizendo que uma pessoa
+
+163
+00:07:28,680 --> 00:07:32,440
+pode ter muita contas e uma conta pode
+
+164
+00:07:30,319 --> 00:07:35,560
+ser possuída por muitas pessoas então
+
+165
+00:07:32,440 --> 00:07:39,080
+nessa situação o objeto pesum está
+
+166
+00:07:35,560 --> 00:07:43,400
+vinculado ao objeto especial
+
+167
+00:07:39,080 --> 00:07:45,520
+um bom ah eu vou falar um pouquinho
+
+168
+00:07:43,400 --> 00:07:49,840
+sobre dependência com estereótipo
+
+169
+00:07:45,520 --> 00:07:51,159
+instance of então Eh eu posso também
+
+170
+00:07:49,840 --> 00:07:54,639
+representar
+
+171
+00:07:51,159 --> 00:07:57,759
+eh a partir de que classe um objeto foi
+
+172
+00:07:54,639 --> 00:08:00,000
+instanciado por meio de uma dependência
+
+173
+00:07:57,759 --> 00:08:03,199
+com estereótipo
+
+174
+00:08:00,000 --> 00:08:05,840
+of Aqui nós temos um exemplo disso então
+
+175
+00:08:03,199 --> 00:08:09,479
+Aqui nós temos um trecho do modelo
+
+176
+00:08:05,840 --> 00:08:12,319
+conceitual do diagrama h de classes
+
+177
+00:08:09,479 --> 00:08:15,759
+H referente ao sistema de controle
+
+178
+00:08:12,319 --> 00:08:18,560
+bancário certo então aqui eu tenho uma
+
+179
+00:08:15,759 --> 00:08:20,599
+classe pessoa que ela está associada à
+
+180
+00:08:18,560 --> 00:08:22,159
+classe conta comum eu estou dizendo que
+
+181
+00:08:20,599 --> 00:08:23,840
+uma pessoa ela possui no mínimo uma no
+
+182
+00:08:22,159 --> 00:08:25,800
+máximo muitas contas comum e uma conta
+
+183
+00:08:23,840 --> 00:08:28,840
+comum é possuída por no mínimo uma no
+
+184
+00:08:25,800 --> 00:08:30,280
+máximo muitas pessoas pessoa física a
+
+185
+00:08:28,840 --> 00:08:32,880
+classe pessoa física é uma
+
+186
+00:08:30,280 --> 00:08:34,760
+especialização da classe pessoa notem
+
+187
+00:08:32,880 --> 00:08:39,159
+que pessoa é uma classe abstrata Eu sei
+
+188
+00:08:34,760 --> 00:08:41,919
+disso porque o nome dela está em Itálico
+
+189
+00:08:39,159 --> 00:08:44,600
+eh da mesma forma ou quase da mesma
+
+190
+00:08:41,919 --> 00:08:46,480
+forma a a classe contra especial é uma
+
+191
+00:08:44,600 --> 00:08:49,480
+especialização da classe conta comum
+
+192
+00:08:46,480 --> 00:08:53,680
+todavia conta comum é uma classe
+
+193
+00:08:49,480 --> 00:08:56,920
+concreta bom Aqui eu estou dizendo que
+
+194
+00:08:53,680 --> 00:08:59,760
+pfis um é uma Instância da classe pessoa
+
+195
+00:08:56,920 --> 00:09:02,880
+física e especial um é uma Instância da
+
+196
+00:08:59,760 --> 00:09:06,200
+classe contte especial o vínculo
+
+197
+00:09:02,880 --> 00:09:08,760
+existente entre pesis um e especial um é
+
+198
+00:09:06,200 --> 00:09:11,600
+uma Instância da associação possui entre
+
+199
+00:09:08,760 --> 00:09:13,360
+a classe pessoa e conta comum como
+
+200
+00:09:11,600 --> 00:09:15,160
+pessoa física e conta especial são
+
+201
+00:09:13,360 --> 00:09:18,279
+especializações respectivamente de
+
+202
+00:09:15,160 --> 00:09:21,360
+pessoa e conta comum elas erdam também
+
+203
+00:09:18,279 --> 00:09:23,880
+esta Associação e este vínculo é uma
+
+204
+00:09:21,360 --> 00:09:26,000
+Instância dessa Associação então aqui
+
+205
+00:09:23,880 --> 00:09:28,320
+nós estamos representando que o objeto
+
+206
+00:09:26,000 --> 00:09:30,760
+piz um pertencente à classe pessoa
+
+207
+00:09:28,320 --> 00:09:34,160
+física possui um vínculo com objeto
+
+208
+00:09:30,760 --> 00:09:37,920
+especial um eh pertencente à classe
+
+209
+00:09:34,160 --> 00:09:41,360
+conta especial esse vínculo representa
+
+210
+00:09:37,920 --> 00:09:43,120
+uma situação em que uma pessoa possui
+
+211
+00:09:41,360 --> 00:09:46,279
+uma
+
+212
+00:09:43,120 --> 00:09:49,640
+conta e Aqui nós temos um exemplo de
+
+213
+00:09:46,279 --> 00:09:52,040
+diagrama de objetos mais completo vocês
+
+214
+00:09:49,640 --> 00:09:54,839
+podem notar que nem todas as as classes
+
+215
+00:09:52,040 --> 00:09:57,680
+eh representados no modelo conceitual do
+
+216
+00:09:54,839 --> 00:10:01,200
+Sistema de Controle bancário que nós já
+
+217
+00:09:57,680 --> 00:10:03,720
+temos modelado em outros vídeos estão
+
+218
+00:10:01,200 --> 00:10:05,760
+representados aqui isso é inclusive
+
+219
+00:10:03,720 --> 00:10:08,399
+recomendado porque o diagrama de objetos
+
+220
+00:10:05,760 --> 00:10:10,519
+muitas vezes costuma ficar extenso então
+
+221
+00:10:08,399 --> 00:10:13,519
+Aqui nós temos uma situação específica
+
+222
+00:10:10,519 --> 00:10:17,560
+onde eu estou representando as possíveis
+
+223
+00:10:13,519 --> 00:10:19,920
+uma uma situação em que um objeto da da
+
+224
+00:10:17,560 --> 00:10:22,640
+da classa pessoa física possa ter
+
+225
+00:10:19,920 --> 00:10:25,120
+vínculos com contas comuns contas
+
+226
+00:10:22,640 --> 00:10:27,839
+especiais contas poupança e que essas
+
+227
+00:10:25,120 --> 00:10:30,480
+contas podem sofrer vários movimentos
+
+228
+00:10:27,839 --> 00:10:31,959
+então Aqui nós temos um objeto da classe
+
+229
+00:10:30,480 --> 00:10:34,760
+pessoa física o
+
+230
+00:10:31,959 --> 00:10:37,000
+pum ele possui um vínculo com objeto da
+
+231
+00:10:34,760 --> 00:10:38,600
+classe conta comum um vínculo com objeto
+
+232
+00:10:37,000 --> 00:10:40,800
+da classe conta especial e um vínculo
+
+233
+00:10:38,600 --> 00:10:44,480
+com objeto da classe conta poupança
+
+234
+00:10:40,800 --> 00:10:47,800
+eh vocês vão notar que o objeto da
+
+235
+00:10:44,480 --> 00:10:50,120
+classe conta comum ele foi encerrado Por
+
+236
+00:10:47,800 --> 00:10:52,279
+quê eu sei disso porque o atributo
+
+237
+00:10:50,120 --> 00:10:53,959
+fechamento conta possui um valor e a
+
+238
+00:10:52,279 --> 00:10:56,720
+situação da conta é dois ou seja ele
+
+239
+00:10:53,959 --> 00:10:58,240
+está inativo já os objetos da classe
+
+240
+00:10:56,720 --> 00:11:00,480
+conta especial e conta poupança eles
+
+241
+00:10:58,240 --> 00:11:02,639
+estão ativos porque o atributo
+
+242
+00:11:00,480 --> 00:11:04,720
+fechamento da conta está vazio e a
+
+243
+00:11:02,639 --> 00:11:07,880
+situação da conta é um ou seja ele está
+
+244
+00:11:04,720 --> 00:11:10,880
+ativo Além disso eu consigo perceber que
+
+245
+00:11:07,880 --> 00:11:13,000
+o objeto da classe conta especial possui
+
+246
+00:11:10,880 --> 00:11:15,800
+vínculos com quatro objetos da classe
+
+247
+00:11:13,000 --> 00:11:17,399
+movimento Lembrando que uma conta pode
+
+248
+00:11:15,800 --> 00:11:18,880
+possuir muitos movimentos mas o
+
+249
+00:11:17,399 --> 00:11:21,440
+movimento está ligado a uma conta
+
+250
+00:11:18,880 --> 00:11:24,519
+específica e o movimento pode ser do
+
+251
+00:11:21,440 --> 00:11:27,079
+tipo depósito ou saque então eu tenho
+
+252
+00:11:24,519 --> 00:11:31,720
+dois movimentos
+
+253
+00:11:27,079 --> 00:11:34,480
+eh do tipo depósito tipo um e dois
+
+254
+00:11:31,720 --> 00:11:36,560
+movimentos do tipo saque é o tipo dois
+
+255
+00:11:34,480 --> 00:11:38,560
+então aqui só para representar situações
+
+256
+00:11:36,560 --> 00:11:41,720
+pelas quais podem passar
+
+257
+00:11:38,560 --> 00:11:43,680
+a um objeto A C conta especial em termos
+
+258
+00:11:41,720 --> 00:11:46,440
+dos movimentos que ele pode sofrer ele
+
+259
+00:11:43,680 --> 00:11:49,800
+sofreu quatro movimentos dois depósitos
+
+260
+00:11:46,440 --> 00:11:52,279
+e uma determinada data e hora e dois
+
+261
+00:11:49,800 --> 00:11:55,040
+saques e uma determinada data e hora eu
+
+262
+00:11:52,279 --> 00:11:57,959
+já coloquei a data 2025 para que essa
+
+263
+00:11:55,040 --> 00:12:03,040
+figura não se T desatualizada
+
+264
+00:11:57,959 --> 00:12:05,440
+rapidamente então é isto Este foi um uma
+
+265
+00:12:03,040 --> 00:12:07,279
+aula sobre o diagrama de objetos Espero
+
+266
+00:12:05,440 --> 00:12:10,079
+que ela tenha sido útil espero que vocês
+
+267
+00:12:07,279 --> 00:12:13,600
+tenham gostado se vocês acharam essa
+
+268
+00:12:10,079 --> 00:12:15,639
+aula útil eu gostaria que vocês dessem
+
+269
+00:12:13,600 --> 00:12:17,639
+um like que vocês Compartilhar esse
+
+270
+00:12:15,639 --> 00:12:19,839
+vídeo se não estão inscritos no canal
+
+271
+00:12:17,639 --> 00:12:22,360
+ainda que se inscrevam e eu agradeço a
+
+272
+00:12:19,839 --> 00:12:25,920
+atenção de vocês nós nos vemos em outras
+
+273
+00:12:22,360 --> 00:12:25,920
+aulas obrigado pela
+
+274
+00:12:27,880 --> 00:12:31,680
+atenção Y
+

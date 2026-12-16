@@ -1,0 +1,1728 @@
+1
+00:00:00,799 --> 00:00:04,720
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:02,560 --> 00:00:06,680
+de software com ênfase um ml Eu sou
+
+3
+00:00:04,720 --> 00:00:08,400
+professor jilan GS e eu já atuo na área
+
+4
+00:00:06,680 --> 00:00:09,880
+de modelagem de software há vários anos
+
+5
+00:00:08,400 --> 00:00:11,320
+eu tenho quatro livros publicados sobre
+
+6
+00:00:09,880 --> 00:00:13,040
+o assunto e eu já ministrei diversas
+
+7
+00:00:11,320 --> 00:00:15,320
+palestras e cursos técnicos so modelagem
+
+8
+00:00:13,040 --> 00:00:17,720
+de software utilizando a linguagem uml
+
+9
+00:00:15,320 --> 00:00:19,519
+na aula de hoje eu pretendo abordar o
+
+10
+00:00:17,720 --> 00:00:23,519
+diagrama de estrutura composta dessa
+
+11
+00:00:19,519 --> 00:00:23,519
+linguagem Então vamos à nossa
+
+12
+00:00:24,039 --> 00:00:30,599
+aula bom quando se trata de uml eu gosto
+
+13
+00:00:28,560 --> 00:00:32,399
+sempre de fazer uma pequena propaganda
+
+14
+00:00:30,599 --> 00:00:34,360
+eu já publiquei quatro livros sobre essa
+
+15
+00:00:32,399 --> 00:00:36,520
+linguagem o meu primeiro livro foi de
+
+16
+00:00:34,360 --> 00:00:39,680
+uma abordagem prática que na época
+
+17
+00:00:36,520 --> 00:00:41,920
+tratava da versão 1.5 dessa linguagem
+
+18
+00:00:39,680 --> 00:00:45,239
+mas que já abordava o MR2 no final do
+
+19
+00:00:41,920 --> 00:00:47,559
+livro estava surgindo na época depois eu
+
+20
+00:00:45,239 --> 00:00:50,719
+lancei o guia de consulta rápida que era
+
+21
+00:00:47,559 --> 00:00:52,760
+exclusivo sobre o sobre o MR2 Poucos
+
+22
+00:00:50,719 --> 00:00:55,800
+Anos depois eu transformei esse guia no
+
+23
+00:00:52,760 --> 00:00:57,520
+livro MR2 guia prático e finalmente eu
+
+24
+00:00:55,800 --> 00:00:59,640
+lancei o meu livro mais completo mais
+
+25
+00:00:57,520 --> 00:01:01,680
+atual que é o m2 uma abordagem prática
+
+26
+00:00:59,640 --> 00:01:04,799
+que se encontra na terceira
+
+27
+00:01:01,680 --> 00:01:08,000
+Edição mas vamos falar sobre o diagrama
+
+28
+00:01:04,799 --> 00:01:10,439
+de estrutura composta esse diagrama ele
+
+29
+00:01:08,000 --> 00:01:12,799
+tem por objetivo detalhar a estrutura
+
+30
+00:01:10,439 --> 00:01:15,640
+interna de um classificador nesse
+
+31
+00:01:12,799 --> 00:01:18,320
+sentido um classificador pode ser uma
+
+32
+00:01:15,640 --> 00:01:21,600
+classe um componente ou uma
+
+33
+00:01:18,320 --> 00:01:23,720
+colaboração e Isso inclui as possíveis
+
+34
+00:01:21,600 --> 00:01:25,960
+interfaces que esse classificador possua
+
+35
+00:01:23,720 --> 00:01:27,680
+com outros elementos do software vamos
+
+36
+00:01:25,960 --> 00:01:30,240
+falar sobre interfaces ao longo desta
+
+37
+00:01:27,680 --> 00:01:32,520
+aula
+
+38
+00:01:30,240 --> 00:01:35,159
+Bom agora vamos falar sobre partes
+
+39
+00:01:32,520 --> 00:01:35,880
+partes representam elementos internos de
+
+40
+00:01:35,159 --> 00:01:38,320
+um
+
+41
+00:01:35,880 --> 00:01:42,159
+classificador então quando um
+
+42
+00:01:38,320 --> 00:01:44,040
+classificador possui contém partes Isso
+
+43
+00:01:42,159 --> 00:01:48,399
+significa que
+
+44
+00:01:44,040 --> 00:01:51,479
+eh aquele Instância da da uma Instância
+
+45
+00:01:48,399 --> 00:01:53,240
+daquele classificador eh pode conter por
+
+46
+00:01:51,479 --> 00:01:56,000
+meio de uma associação de
+
+47
+00:01:53,240 --> 00:01:57,479
+composição uma ou mais instâncias de um
+
+48
+00:01:56,000 --> 00:02:01,280
+elemento
+
+49
+00:01:57,479 --> 00:02:03,960
+interno Vamos retomar uma composição é
+
+50
+00:02:01,280 --> 00:02:07,320
+um tipo de associação Onde existem
+
+51
+00:02:03,960 --> 00:02:09,920
+elementos todo e elementos parte um
+
+52
+00:02:07,320 --> 00:02:11,959
+elemento todo é um objeto cujas
+
+53
+00:02:09,920 --> 00:02:15,599
+informações precisam ser complementadas
+
+54
+00:02:11,959 --> 00:02:16,959
+por objetos de da mesma classe ou de
+
+55
+00:02:15,599 --> 00:02:19,280
+outras classes
+
+56
+00:02:16,959 --> 00:02:22,319
+eh quando existe uma associação de
+
+57
+00:02:19,280 --> 00:02:25,560
+composição entre classes Isso significa
+
+58
+00:02:22,319 --> 00:02:28,800
+que as instâncias da classe parte as que
+
+59
+00:02:25,560 --> 00:02:31,680
+complementam o objeto todo não podem se
+
+60
+00:02:28,800 --> 00:02:33,720
+se relacionar com n um outro objeto elas
+
+61
+00:02:31,680 --> 00:02:36,120
+se relacionam exclusivamente com um
+
+62
+00:02:33,720 --> 00:02:36,120
+objeto
+
+63
+00:02:36,720 --> 00:02:41,800
+Ahã Aqui nós temos o exemplo de
+
+64
+00:02:39,519 --> 00:02:44,920
+composição esse tipo de associação já
+
+65
+00:02:41,800 --> 00:02:46,959
+foi ensinado nas aulas sobre o diagrama
+
+66
+00:02:44,920 --> 00:02:48,560
+de classes que se encontram nesse canal
+
+67
+00:02:46,959 --> 00:02:51,560
+mas
+
+68
+00:02:48,560 --> 00:02:54,280
+ã aqui nós vamos fazer uma pequena
+
+69
+00:02:51,560 --> 00:02:57,200
+revisão aqui eu tenho duas classes uma
+
+70
+00:02:54,280 --> 00:02:59,840
+classe empréstimo e uma classe renovação
+
+71
+00:02:57,200 --> 00:03:01,400
+uma classe empréstimo ela está associada
+
+72
+00:02:59,840 --> 00:03:03,599
+com uma classe renovação por meio de uma
+
+73
+00:03:01,400 --> 00:03:05,000
+associação de composição eu sei que ela
+
+74
+00:03:03,599 --> 00:03:08,799
+uma associação de composição Porque
+
+75
+00:03:05,000 --> 00:03:13,159
+existe esse losângulo ligado
+
+76
+00:03:08,799 --> 00:03:16,000
+a encostado na extremidade da classe
+
+77
+00:03:13,159 --> 00:03:19,599
+empréstimo então is significa que
+
+78
+00:03:16,000 --> 00:03:22,040
+empréstimo contém objetos todo enquanto
+
+79
+00:03:19,599 --> 00:03:24,159
+que renovação contém objetos parte em
+
+80
+00:03:22,040 --> 00:03:27,280
+relação às instâncias da classe
+
+81
+00:03:24,159 --> 00:03:29,439
+empréstimo Ou seja quando um objeto da
+
+82
+00:03:27,280 --> 00:03:31,480
+classe empréstimo for consultado todos
+
+83
+00:03:29,439 --> 00:03:34,319
+os objetos da classe renovação a ele
+
+84
+00:03:31,480 --> 00:03:35,560
+Associados devem ser apresentados devem
+
+85
+00:03:34,319 --> 00:03:38,519
+ser consultados também devem
+
+86
+00:03:35,560 --> 00:03:39,879
+complementar a informação daquele objeto
+
+87
+00:03:38,519 --> 00:03:42,000
+então que eu estou dizendo que o
+
+88
+00:03:39,879 --> 00:03:43,720
+empréstimo possui no mínimo nenhuma no
+
+89
+00:03:42,000 --> 00:03:45,200
+máximo 10 renovações mas que uma
+
+90
+00:03:43,720 --> 00:03:48,080
+renovação pertence a somente o
+
+91
+00:03:45,200 --> 00:03:50,239
+empréstimo então se eu consultar o
+
+92
+00:03:48,080 --> 00:03:52,040
+empréstimo eu quero saber além das
+
+93
+00:03:50,239 --> 00:03:53,760
+informações do empréstimo com a data em
+
+94
+00:03:52,040 --> 00:03:57,760
+que for a data em que o empréstimo
+
+95
+00:03:53,760 --> 00:04:00,360
+ocorreu a data em que ele deve ser
+
+96
+00:03:57,760 --> 00:04:02,599
+devolvido e a possível data em que ele
+
+97
+00:04:00,360 --> 00:04:06,079
+foi devolvido realmente todas as
+
+98
+00:04:02,599 --> 00:04:08,480
+possíveis renovações que ocorreram eh
+
+99
+00:04:06,079 --> 00:04:11,560
+com relação a aquele
+
+100
+00:04:08,480 --> 00:04:15,159
+empréstimo bom Aqui nós temos o exemplo
+
+101
+00:04:11,560 --> 00:04:16,680
+de parte em uma estrutura composta então
+
+102
+00:04:15,159 --> 00:04:18,799
+aqui eu tenho um classificador que
+
+103
+00:04:16,680 --> 00:04:21,199
+representa a classe imprestimo e dentro
+
+104
+00:04:18,799 --> 00:04:25,080
+dele eu tenho uma parte que representa
+
+105
+00:04:21,199 --> 00:04:26,680
+instâncias da classe renovação então ã
+
+106
+00:04:25,080 --> 00:04:30,080
+utilizar o diagrama de estrutura
+
+107
+00:04:26,680 --> 00:04:32,600
+composta para esta função
+
+108
+00:04:30,080 --> 00:04:37,160
+seria mais ou menos uma representação
+
+109
+00:04:32,600 --> 00:04:39,639
+Alternativa de uma associação por
+
+110
+00:04:37,160 --> 00:04:42,120
+composição aqui eu estou dizendo que o
+
+111
+00:04:39,639 --> 00:04:43,960
+empréstimo ele contém instâncias da
+
+112
+00:04:42,120 --> 00:04:46,840
+classe de
+
+113
+00:04:43,960 --> 00:04:48,800
+renovação eu também posso representar a
+
+114
+00:04:46,840 --> 00:04:51,000
+multiplicidade Ou seja a quantidade de
+
+115
+00:04:48,800 --> 00:04:52,400
+objetos envolvidos com a da classe
+
+116
+00:04:51,000 --> 00:04:55,360
+renovação envolvidos com objeto
+
+117
+00:04:52,400 --> 00:04:57,039
+empréstimo então aqui eu estou dizendo
+
+118
+00:04:55,360 --> 00:04:59,960
+Estou colocando ess essa informação por
+
+119
+00:04:57,039 --> 00:05:01,600
+meio dentro de colchetes então aqui eu
+
+120
+00:04:59,960 --> 00:05:06,639
+estou dizendo que
+
+121
+00:05:01,600 --> 00:05:08,759
+um uma classe empréstimo pode ter pode
+
+122
+00:05:06,639 --> 00:05:12,000
+possuir no mínimo nenhum no máximo no
+
+123
+00:05:08,759 --> 00:05:12,000
+máximo 10 renovações
+
+124
+00:05:12,320 --> 00:05:23,560
+Ahã ainda falando de partes
+
+125
+00:05:17,560 --> 00:05:26,880
+eh a representação de partes que
+
+126
+00:05:23,560 --> 00:05:30,440
+se que representam instâncias
+
+127
+00:05:26,880 --> 00:05:33,120
+associadas à classe contêiner
+
+128
+00:05:30,440 --> 00:05:37,479
+por meio de composições elas são
+
+129
+00:05:33,120 --> 00:05:41,759
+representadas por linhas sólidas porém
+
+130
+00:05:37,479 --> 00:05:44,759
+pode existir e partes que
+
+131
+00:05:41,759 --> 00:05:47,720
+representam instâncias associadas à
+
+132
+00:05:44,759 --> 00:05:51,000
+classe todo que não se relacionam por
+
+133
+00:05:47,720 --> 00:05:54,440
+meio de associações de composição nesse
+
+134
+00:05:51,000 --> 00:05:55,560
+caso Elas costumam ser representadas por
+
+135
+00:05:54,440 --> 00:05:58,160
+linhas
+
+136
+00:05:55,560 --> 00:06:00,199
+tracejadas e elas são ditas
+
+137
+00:05:58,160 --> 00:06:03,440
+referenciadas
+
+138
+00:06:00,199 --> 00:06:04,759
+e também são conhecidas como papéis ou
+
+139
+00:06:03,440 --> 00:06:09,120
+Roll em
+
+140
+00:06:04,759 --> 00:06:11,360
+inglês então Aqui nós temos um um trecho
+
+141
+00:06:09,120 --> 00:06:13,759
+maior do diagrama de classes referente
+
+142
+00:06:11,360 --> 00:06:16,639
+ao sistema de controle de biblioteca
+
+143
+00:06:13,759 --> 00:06:18,800
+ah onde eu digo que o empréstimo pode
+
+144
+00:06:16,639 --> 00:06:21,240
+possuir nenhuma ou muitas renovações
+
+145
+00:06:18,800 --> 00:06:24,080
+nenhuma no mínimo nenhuma no máximo 10
+
+146
+00:06:21,240 --> 00:06:26,800
+renovações e uma renovação está ligada a
+
+147
+00:06:24,080 --> 00:06:29,039
+somente o empréstimo no
+
+148
+00:06:26,800 --> 00:06:31,960
+entanto nós podemos perceber que o
+
+149
+00:06:29,039 --> 00:06:34,440
+empréstimo ele pode conter no mínimo um
+
+150
+00:06:31,960 --> 00:06:36,560
+no máximo cinco exemplares e que um
+
+151
+00:06:34,440 --> 00:06:38,840
+exemplar pode estar associado a nenhum
+
+152
+00:06:36,560 --> 00:06:42,560
+ou muitos empréstimos
+
+153
+00:06:38,840 --> 00:06:44,199
+Ah vocês notem que empréstimo possui uma
+
+154
+00:06:42,560 --> 00:06:47,160
+associação de agregação com a classe
+
+155
+00:06:44,199 --> 00:06:49,120
+exemplar isso ainda significa que as
+
+156
+00:06:47,160 --> 00:06:50,960
+informações dos exemplares que compõe
+
+157
+00:06:49,120 --> 00:06:53,639
+empréstimo deverão complementar a
+
+158
+00:06:50,960 --> 00:06:57,400
+informação do empréstimo porém isto é
+
+159
+00:06:53,639 --> 00:06:59,840
+uma agregação Isso significa que um
+
+160
+00:06:57,400 --> 00:07:02,039
+objeto da classe exemplar
+
+161
+00:06:59,840 --> 00:07:03,639
+pode se associar a muitos objetos da
+
+162
+00:07:02,039 --> 00:07:06,120
+classe empréstimo é diferente da
+
+163
+00:07:03,639 --> 00:07:08,280
+composição que indica que uma renovação
+
+164
+00:07:06,120 --> 00:07:11,440
+pertence a somente o
+
+165
+00:07:08,280 --> 00:07:14,520
+imprestimo Além disso eu tenho uma
+
+166
+00:07:11,440 --> 00:07:17,599
+classe sócio que Como o próprio nome diz
+
+167
+00:07:14,520 --> 00:07:19,919
+né representa o sócios que poderão eh
+
+168
+00:07:17,599 --> 00:07:21,680
+contrair empréstimos com a biblioteca um
+
+169
+00:07:19,919 --> 00:07:24,440
+sócio ele pode realizar nenhum muitos
+
+170
+00:07:21,680 --> 00:07:27,280
+empréstimos um sócio ele pode renovar
+
+171
+00:07:24,440 --> 00:07:30,000
+nenhum pelo menos no mínimo nenhum no
+
+172
+00:07:27,280 --> 00:07:31,720
+máximo 10 empréstimos e um sócio ele
+
+173
+00:07:30,000 --> 00:07:34,039
+pode devolver nenhum ou muitos
+
+174
+00:07:31,720 --> 00:07:36,919
+empréstimos Todavia o
+
+175
+00:07:34,039 --> 00:07:40,560
+empréstimo vai estar associado a somente
+
+176
+00:07:36,919 --> 00:07:43,919
+um sócio tá ã no caso aqui a
+
+177
+00:07:40,560 --> 00:07:46,520
+multiplicidade é 0.1 porque um sócio não
+
+178
+00:07:43,919 --> 00:07:48,080
+necessariamente precisa renovar o
+
+179
+00:07:46,520 --> 00:07:52,120
+empréstimo por isso que o empréstimo
+
+180
+00:07:48,080 --> 00:07:52,120
+pode estar associado a nenhum ou um
+
+181
+00:07:52,479 --> 00:08:00,240
+sócio Ok bom ã
+
+182
+00:07:56,919 --> 00:08:02,199
+continuando então Aqui nós temos um
+
+183
+00:08:00,240 --> 00:08:04,360
+exemplo de de diagrama de estrutura
+
+184
+00:08:02,199 --> 00:08:06,919
+composta eh contendo partes
+
+185
+00:08:04,360 --> 00:08:09,720
+referenciadas que aqui são representadas
+
+186
+00:08:06,919 --> 00:08:13,879
+as instâncias da classe sócio e da
+
+187
+00:08:09,720 --> 00:08:17,520
+classe exemplar essas instâncias
+
+188
+00:08:13,879 --> 00:08:19,560
+elas representam instâncias que estão
+
+189
+00:08:17,520 --> 00:08:22,159
+que fazem parte de um empréstimo que
+
+190
+00:08:19,560 --> 00:08:26,479
+estão associadas ao empréstimo no
+
+191
+00:08:22,159 --> 00:08:29,599
+entanto elas não estão eh ligadas
+
+192
+00:08:26,479 --> 00:08:31,080
+ã de uma forma exclusiva o empréstimo um
+
+193
+00:08:29,599 --> 00:08:32,599
+sócio pode estar associado a muitos
+
+194
+00:08:31,080 --> 00:08:34,640
+empréstimos um exemplar pode estar
+
+195
+00:08:32,599 --> 00:08:36,479
+associado a muitos empréstimos por isso
+
+196
+00:08:34,640 --> 00:08:38,159
+que essas são partes referenciadas dessa
+
+197
+00:08:36,479 --> 00:08:40,200
+forma elas são representadas por linhas
+
+198
+00:08:38,159 --> 00:08:42,320
+tracejadas então o empréstimo ele contém
+
+199
+00:08:40,200 --> 00:08:45,720
+o sócio o empréstimo pode conter no
+
+200
+00:08:42,320 --> 00:08:48,600
+mínimo no máximo cinco exemplares mas
+
+201
+00:08:45,720 --> 00:08:49,839
+não existe exclusividade o mesmo sócio
+
+202
+00:08:48,600 --> 00:08:51,600
+pode estar associado a muitos
+
+203
+00:08:49,839 --> 00:08:53,080
+empréstimos o mesmo exemplar pode estar
+
+204
+00:08:51,600 --> 00:08:55,320
+associado a muitos empréstimos é
+
+205
+00:08:53,080 --> 00:08:57,720
+diferente de renovação uma renovação
+
+206
+00:08:55,320 --> 00:09:00,360
+está associada ao empréstimo específico
+
+207
+00:08:57,720 --> 00:09:02,880
+e somente a Ele por Por isso as linhas
+
+208
+00:09:00,360 --> 00:09:07,200
+da da parte renovação são
+
+209
+00:09:02,880 --> 00:09:07,200
+sólidas bom
+
+210
+00:09:08,279 --> 00:09:13,839
+ah no caso eu posso representar as
+
+211
+00:09:11,519 --> 00:09:16,600
+partes internas de uma classe
+
+212
+00:09:13,839 --> 00:09:18,760
+eh juntamente com outras informações
+
+213
+00:09:16,600 --> 00:09:22,800
+como atributos
+
+214
+00:09:18,760 --> 00:09:24,839
+eh operações e as suas recepções
+
+215
+00:09:22,800 --> 00:09:27,200
+Lembrando que Como já foi falado em
+
+216
+00:09:24,839 --> 00:09:30,160
+outras aulas uma classe pode ter até
+
+217
+00:09:27,200 --> 00:09:32,480
+cinco divisões normalmente ela tem três
+
+218
+00:09:30,160 --> 00:09:34,000
+o nome a primeira contém o nome da
+
+219
+00:09:32,480 --> 00:09:37,200
+Classe A segunda seus atributos a
+
+220
+00:09:34,000 --> 00:09:40,200
+terceira suas operações ou métodos na
+
+221
+00:09:37,200 --> 00:09:42,000
+quarta pode estar contidas recepções e
+
+222
+00:09:40,200 --> 00:09:45,640
+na quinta pode estar contidas as suas
+
+223
+00:09:42,000 --> 00:09:47,880
+partes internas isso é bem mais raro de
+
+224
+00:09:45,640 --> 00:09:49,320
+acontecer normalmente uma classe só tem
+
+225
+00:09:47,880 --> 00:09:51,160
+as três primeiras divisões mas
+
+226
+00:09:49,320 --> 00:09:53,580
+eventualmente ela pode ter quatro ou
+
+227
+00:09:51,160 --> 00:09:54,920
+cinco então
+
+228
+00:09:53,580 --> 00:09:59,839
+[Música]
+
+229
+00:09:54,920 --> 00:10:01,760
+hã Aqui nós temos exemplo de classe
+
+230
+00:09:59,839 --> 00:10:05,040
+contendo as suas partes internas
+
+231
+00:10:01,760 --> 00:10:07,120
+juntamente com seus atributos e métodos
+
+232
+00:10:05,040 --> 00:10:09,279
+esta seria a quinta divisão Porém Aqui
+
+233
+00:10:07,120 --> 00:10:11,760
+são apresentadas somente quatro divisões
+
+234
+00:10:09,279 --> 00:10:14,320
+porque essa classe não possui recepções
+
+235
+00:10:11,760 --> 00:10:16,880
+recepções já foram ensinadas em aulas
+
+236
+00:10:14,320 --> 00:10:18,560
+anteriores neste canal Mas então aqui
+
+237
+00:10:16,880 --> 00:10:21,760
+nós podemos ver que a classe empréstimo
+
+238
+00:10:18,560 --> 00:10:25,360
+além de seus atributos seus métodos ela
+
+239
+00:10:21,760 --> 00:10:28,120
+contém partes internas que representam
+
+240
+00:10:25,360 --> 00:10:29,839
+as possíveis renovações o sócio
+
+241
+00:10:28,120 --> 00:10:32,800
+relacionado ao empréstimo e os
+
+242
+00:10:29,839 --> 00:10:35,279
+exemplares relacionados ao
+
+243
+00:10:32,800 --> 00:10:38,240
+impresso bom vamos falar um pouco sobre
+
+244
+00:10:35,279 --> 00:10:40,639
+portas portas representam pontos de
+
+245
+00:10:38,240 --> 00:10:44,360
+comunicação ou de interação
+
+246
+00:10:40,639 --> 00:10:47,600
+eh por meio dos Quais as partes internas
+
+247
+00:10:44,360 --> 00:10:49,320
+ã pode se comunicar com o ambiente
+
+248
+00:10:47,600 --> 00:10:52,360
+externo
+
+249
+00:10:49,320 --> 00:10:54,360
+Então as portas elas são conectadas às
+
+250
+00:10:52,360 --> 00:10:56,399
+partes internas de um determinado
+
+251
+00:10:54,360 --> 00:10:59,320
+classificador por meio de
+
+252
+00:10:56,399 --> 00:11:03,079
+conectores e através desses conectores a
+
+253
+00:10:59,320 --> 00:11:04,800
+as requ são feitas requisições que podem
+
+254
+00:11:03,079 --> 00:11:09,720
+ou
+
+255
+00:11:04,800 --> 00:11:12,240
+Ahã solicitar serviços ou
+
+256
+00:11:09,720 --> 00:11:16,120
+fornecer ou ou receber o pedido de
+
+257
+00:11:12,240 --> 00:11:18,560
+serviços de outros eh elementos do
+
+258
+00:11:16,120 --> 00:11:21,279
+modelo então Aqui nós temos o exemplo de
+
+259
+00:11:18,560 --> 00:11:23,519
+portas onde eu tenho uma classe chamada
+
+260
+00:11:21,279 --> 00:11:24,959
+placa mãe ela possui duas portas a porta
+
+261
+00:11:23,519 --> 00:11:27,160
+um e a porta dois as portas são
+
+262
+00:11:24,959 --> 00:11:32,480
+representadas por retângulos que ficam
+
+263
+00:11:27,160 --> 00:11:32,480
+eh sobrepostos sobre a borda da classe
+
+264
+00:11:33,279 --> 00:11:39,680
+eh então uma porta ela é utilizada para
+
+265
+00:11:36,560 --> 00:11:43,560
+representar os serviços que um
+
+266
+00:11:39,680 --> 00:11:48,000
+classificador irá fornecer aos elementos
+
+267
+00:11:43,560 --> 00:11:50,200
+eh externos ou serviços que ele irá
+
+268
+00:11:48,000 --> 00:11:52,800
+solicitar desses
+
+269
+00:11:50,200 --> 00:11:55,920
+elementos para isso é necessário
+
+270
+00:11:52,800 --> 00:11:58,200
+acrescentar interfaces fornecidas e ou
+
+271
+00:11:55,920 --> 00:11:59,760
+interfaces requeridas uma interface
+
+272
+00:11:58,200 --> 00:12:02,240
+fornecida representa
+
+273
+00:11:59,760 --> 00:12:04,560
+os serviços que um classificador oferece
+
+274
+00:12:02,240 --> 00:12:06,800
+aos outros elementos do modelo interfac
+
+275
+00:12:04,560 --> 00:12:08,519
+requeridas representam os serviços que
+
+276
+00:12:06,800 --> 00:12:11,160
+esse classificador
+
+277
+00:12:08,519 --> 00:12:15,279
+solicita para os outros elementos do
+
+278
+00:12:11,160 --> 00:12:18,600
+modelo então Aqui nós temos um exemplo
+
+279
+00:12:15,279 --> 00:12:21,399
+de classificador que é uma classe
+
+280
+00:12:18,600 --> 00:12:24,040
+chamada placa mãe e cada uma de suas
+
+281
+00:12:21,399 --> 00:12:26,480
+portas está ligadas a uma interface ela
+
+282
+00:12:24,040 --> 00:12:28,760
+tem uma interface fornecida a porta da
+
+283
+00:12:26,480 --> 00:12:30,920
+esquerda e a porta de direita tem uma
+
+284
+00:12:28,760 --> 00:12:33,639
+interface requerida basicamente essa
+
+285
+00:12:30,920 --> 00:12:37,720
+interface representa
+
+286
+00:12:33,639 --> 00:12:39,680
+a uma interface que permite a um teclado
+
+287
+00:12:37,720 --> 00:12:42,800
+solicitar que a placa mãe Interprete os
+
+288
+00:12:39,680 --> 00:12:45,040
+dados que são são transmitidos por meio
+
+289
+00:12:42,800 --> 00:12:47,240
+dele enquanto que essa interface
+
+290
+00:12:45,040 --> 00:12:49,600
+requerida é uma interface por meio da
+
+291
+00:12:47,240 --> 00:12:53,720
+qual a placa mãe impede que dados sejam
+
+292
+00:12:49,600 --> 00:12:57,880
+apresentados no no vídeo conectado a
+
+293
+00:12:53,720 --> 00:12:59,720
+ela bom Aqui nós temos uns elementos do
+
+294
+00:12:57,880 --> 00:13:02,839
+classificador placa mãe
+
+295
+00:12:59,720 --> 00:13:05,440
+que no caso é uma classe então vocês
+
+296
+00:13:02,839 --> 00:13:08,480
+podem notar que ele tem três partes
+
+297
+00:13:05,440 --> 00:13:11,240
+internas que representa o processador a
+
+298
+00:13:08,480 --> 00:13:14,440
+memória RAM e a memória home essas
+
+299
+00:13:11,240 --> 00:13:15,839
+partes internas Elas têm uma essa
+
+300
+00:13:14,440 --> 00:13:19,079
+Instância as instâncias dessas partes
+
+301
+00:13:15,839 --> 00:13:20,800
+internas elas receberam um nome Mas isso
+
+302
+00:13:19,079 --> 00:13:25,000
+não é obrigatório
+
+303
+00:13:20,800 --> 00:13:28,399
+Ah aqui nós temos conectores que ligam
+
+304
+00:13:25,000 --> 00:13:31,639
+as portas Aos aos aos elementos internos
+
+305
+00:13:28,399 --> 00:13:34,399
+no caso do elemento processador ou o
+
+306
+00:13:31,639 --> 00:13:37,639
+elemento interno ao ambiente
+
+307
+00:13:34,399 --> 00:13:41,199
+externo no caso Essas são conectores
+
+308
+00:13:37,639 --> 00:13:44,440
+unidirecionais porque a a informação
+
+309
+00:13:41,199 --> 00:13:47,880
+trafega somente numa direção vocês podem
+
+310
+00:13:44,440 --> 00:13:50,079
+notar que entre as partes processador e
+
+311
+00:13:47,880 --> 00:13:52,160
+memória home existe um conector
+
+312
+00:13:50,079 --> 00:13:54,440
+bidirecional que a informação trafega
+
+313
+00:13:52,160 --> 00:13:57,279
+nos dois sentidos e entre processador e
+
+314
+00:13:54,440 --> 00:13:59,240
+memória home existe um conector
+
+315
+00:13:57,279 --> 00:14:01,600
+unidirecional porque a informação só
+
+316
+00:13:59,240 --> 00:14:04,480
+trafega no sentido já que a memória R
+
+317
+00:14:01,600 --> 00:14:04,480
+ela não pode ser
+
+318
+00:14:04,560 --> 00:14:09,920
+modificada bom vamos falar um pouquinho
+
+319
+00:14:07,000 --> 00:14:12,160
+sobre colaborações
+
+320
+00:14:09,920 --> 00:14:13,839
+eh Nós também podemos representar
+
+321
+00:14:12,160 --> 00:14:16,240
+colaborações por meio do diagrama de
+
+322
+00:14:13,839 --> 00:14:20,040
+estrutura composta basicamente uma
+
+323
+00:14:16,240 --> 00:14:22,720
+colaboração ela apresenta uma visão de
+
+324
+00:14:20,040 --> 00:14:24,880
+um conjunto de entidades que são
+
+325
+00:14:22,720 --> 00:14:28,079
+interpretadas Por instâncias que
+
+326
+00:14:24,880 --> 00:14:30,639
+cooperam entre si através de conectores
+
+327
+00:14:28,079 --> 00:14:33,079
+que têm o objetivo de executar uma
+
+328
+00:14:30,639 --> 00:14:37,079
+determinada função
+
+329
+00:14:33,079 --> 00:14:40,160
+então ah uma colaboração ela tenta
+
+330
+00:14:37,079 --> 00:14:41,880
+explicar como o sistema funciona em
+
+331
+00:14:40,160 --> 00:14:46,320
+geral apenas uma parte desse sistema
+
+332
+00:14:41,880 --> 00:14:50,440
+obviamente e então ela apresenta os
+
+333
+00:14:46,320 --> 00:14:52,480
+aspectos extremamente necessários para a
+
+334
+00:14:50,440 --> 00:14:55,759
+explicar
+
+335
+00:14:52,480 --> 00:14:57,639
+ã a parte do funcionamento do sistema
+
+336
+00:14:55,759 --> 00:15:01,720
+que ela representa então quaisquer
+
+337
+00:14:57,639 --> 00:15:03,720
+outros detalhes são eh não são
+
+338
+00:15:01,720 --> 00:15:05,880
+apresentados então Aqui nós temos o
+
+339
+00:15:03,720 --> 00:15:07,560
+exemplo de colaboração uma uma
+
+340
+00:15:05,880 --> 00:15:09,920
+colaboração representada por um círculo
+
+341
+00:15:07,560 --> 00:15:11,680
+com as linhas tracejadas no caso essa
+
+342
+00:15:09,920 --> 00:15:14,000
+colaboração representa o processo de
+
+343
+00:15:11,680 --> 00:15:16,480
+abertura de
+
+344
+00:15:14,000 --> 00:15:19,399
+conta
+
+345
+00:15:16,480 --> 00:15:21,959
+ã falando um pouquinho sobre papéis e
+
+346
+00:15:19,399 --> 00:15:24,040
+conectores Então os papéis eles são
+
+347
+00:15:21,959 --> 00:15:25,600
+interpretados pelas instâncias
+
+348
+00:15:24,040 --> 00:15:28,240
+cooperativas
+
+349
+00:15:25,600 --> 00:15:30,360
+e os relacionamentos entre essas
+
+350
+00:15:28,240 --> 00:15:33,199
+instâncias são representados por meio da
+
+351
+00:15:30,360 --> 00:15:36,160
+utilização de linhas que são chamados de
+
+352
+00:15:33,199 --> 00:15:39,199
+conectores e essa esses conectores Eles
+
+353
+00:15:36,160 --> 00:15:41,920
+ligam às instâncias umas à
+
+354
+00:15:39,199 --> 00:15:43,720
+outras então Aqui nós temos o exemplo de
+
+355
+00:15:41,920 --> 00:15:46,279
+papéis que compõem estrutur de conta
+
+356
+00:15:43,720 --> 00:15:47,680
+Abrir conta que é um processo do sistema
+
+357
+00:15:46,279 --> 00:15:49,399
+de controle bancário que nós temos
+
+358
+00:15:47,680 --> 00:15:52,800
+utilizado como exemplo ao longo dessas
+
+359
+00:15:49,399 --> 00:15:56,959
+aulas então Aqui nós temos
+
+360
+00:15:52,800 --> 00:16:00,440
+ã do duas instâncias de
+
+361
+00:15:56,959 --> 00:16:03,360
+papéis que fazem parte dessa colaboração
+
+362
+00:16:00,440 --> 00:16:06,279
+nós temos o papel pessoa e o papel conta
+
+363
+00:16:03,360 --> 00:16:09,680
+comum cliente é uma Instância do Papel
+
+364
+00:16:06,279 --> 00:16:13,279
+pessoa e conta é uma Instância da do
+
+365
+00:16:09,680 --> 00:16:15,279
+Papel conta comum elas colaboram dentro
+
+366
+00:16:13,279 --> 00:16:17,959
+do processo de abertura de
+
+367
+00:16:15,279 --> 00:16:19,600
+conta elas colaboram entre si para que
+
+368
+00:16:17,959 --> 00:16:22,079
+esse processo possa ser
+
+369
+00:16:19,600 --> 00:16:24,399
+eh
+
+370
+00:16:22,079 --> 00:16:27,000
+concluído então basicamente um cliente
+
+371
+00:16:24,399 --> 00:16:29,880
+irá solicitar a abertura de uma conta
+
+372
+00:16:27,000 --> 00:16:32,000
+ah uma colaboração ela pode conter
+
+373
+00:16:29,880 --> 00:16:34,240
+outras colaborações então Aqui nós temos
+
+374
+00:16:32,000 --> 00:16:37,040
+um exemplo onde nós temos a colaboração
+
+375
+00:16:34,240 --> 00:16:40,199
+processar que ela contém as partes
+
+376
+00:16:37,040 --> 00:16:42,040
+cliente advogado e parte contrária
+
+377
+00:16:40,199 --> 00:16:45,160
+cliente possui uma colaboração com
+
+378
+00:16:42,040 --> 00:16:48,120
+advogado onde eles colaboram para montar
+
+379
+00:16:45,160 --> 00:16:50,000
+um processo e advogado possui uma
+
+380
+00:16:48,120 --> 00:16:51,880
+espécie de de colaboração com a parte
+
+381
+00:16:50,000 --> 00:16:55,360
+contrária no momento em que elas
+
+382
+00:16:51,880 --> 00:16:58,120
+interagem ah na notificação da parte
+
+383
+00:16:55,360 --> 00:17:00,600
+contrária que ela recebeu um processoa
+
+384
+00:16:58,120 --> 00:17:03,319
+está sendo processado
+
+385
+00:17:00,600 --> 00:17:08,559
+eh ainda pode existir ocorrências de
+
+386
+00:17:03,319 --> 00:17:11,839
+colaboração elas representam a a
+
+387
+00:17:08,559 --> 00:17:14,480
+aplicação de um padrão descrito por uma
+
+388
+00:17:11,839 --> 00:17:16,839
+colaboração numa situação que envolve
+
+389
+00:17:14,480 --> 00:17:19,760
+classes ou instâncias
+
+390
+00:17:16,839 --> 00:17:21,880
+eh que executam papéis específicos
+
+391
+00:17:19,760 --> 00:17:24,240
+daquela colaboração
+
+392
+00:17:21,880 --> 00:17:26,000
+então uma ocorrência de colaboração ela
+
+393
+00:17:24,240 --> 00:17:27,840
+pode ser relacionada a uma classe por
+
+394
+00:17:26,000 --> 00:17:31,039
+meio de uma associação dependente de
+
+395
+00:17:27,840 --> 00:17:33,120
+dependência utilizando o estereótipo
+
+396
+00:17:31,039 --> 00:17:36,440
+represents então Aqui nós temos a
+
+397
+00:17:33,120 --> 00:17:39,960
+colaboração Abrir conta que ela é
+
+398
+00:17:36,440 --> 00:17:43,520
+ah uma ocorrência de colaboração
+
+399
+00:17:39,960 --> 00:17:45,360
+ah relacionada à classe conta comum Mais
+
+400
+00:17:43,520 --> 00:17:49,200
+especificamente ao processo de abrir
+
+401
+00:17:45,360 --> 00:17:52,640
+conta então a colaboração Abrir conta um
+
+402
+00:17:49,200 --> 00:17:55,679
+da da colaboração Abrir conta ela é uma
+
+403
+00:17:52,640 --> 00:17:57,679
+ocorrência de colaboração do processo de
+
+404
+00:17:55,679 --> 00:18:00,840
+abertura de conta representado pela
+
+405
+00:17:57,679 --> 00:18:00,840
+classe conta comum
+
+406
+00:18:02,640 --> 00:18:06,880
+é possível também representar uma
+
+407
+00:18:04,440 --> 00:18:09,640
+ocorrência de colaboração a partir de
+
+408
+00:18:06,880 --> 00:18:11,240
+uma colaboração específica para esse uso
+
+409
+00:18:09,640 --> 00:18:12,880
+um relacionamento dependência utilizando
+
+410
+00:18:11,240 --> 00:18:15,600
+estereótipo
+
+411
+00:18:12,880 --> 00:18:19,280
+occurence então Aqui nós
+
+412
+00:18:15,600 --> 00:18:23,120
+temos a colaboração Abrir conta contendo
+
+413
+00:18:19,280 --> 00:18:25,640
+as suas duas partes cliente e conta e
+
+414
+00:18:23,120 --> 00:18:29,039
+nós temos uma ocorrência da colaboração
+
+415
+00:18:25,640 --> 00:18:32,159
+que representa a abertura de uma conta
+
+416
+00:18:29,039 --> 00:18:36,120
+que foi chamada de abrir conta esp Então
+
+417
+00:18:32,159 --> 00:18:38,799
+se percebe que abrir conta esp um é uma
+
+418
+00:18:36,120 --> 00:18:41,240
+ocorrência de colaboração da colaboração
+
+419
+00:18:38,799 --> 00:18:46,200
+Abrir conta enquanto que conta especial
+
+420
+00:18:41,240 --> 00:18:49,000
+é uma ocorrência da do Papel
+
+421
+00:18:46,200 --> 00:18:49,880
+conta então nós concluímos mais essa
+
+422
+00:18:49,000 --> 00:18:54,280
+aula
+
+423
+00:18:49,880 --> 00:18:54,280
+eh eu espero que ela tenha sido
+
+424
+00:18:54,440 --> 00:19:00,679
+considerada válida por vocês Espero que
+
+425
+00:18:57,320 --> 00:19:03,400
+ela tenha sido tenha sido útil Então se
+
+426
+00:19:00,679 --> 00:19:05,000
+vocês gostaram desse vídeo eu peço que
+
+427
+00:19:03,400 --> 00:19:07,520
+compartilhem com quem possa se
+
+428
+00:19:05,000 --> 00:19:10,480
+interessar curtam esse vídeo e se ainda
+
+429
+00:19:07,520 --> 00:19:12,679
+não não estão inscritos no canal
+
+430
+00:19:10,480 --> 00:19:15,280
+ã peço que você se
+
+431
+00:19:12,679 --> 00:19:18,799
+inscrevam obrigado pela atenção nós os
+
+432
+00:19:15,280 --> 00:19:18,799
+vemos nas próximas aulas
+

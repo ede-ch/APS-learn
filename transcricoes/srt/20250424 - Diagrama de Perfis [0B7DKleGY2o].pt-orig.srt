@@ -1,0 +1,2332 @@
+1
+00:00:00,480 --> 00:00:04,839
+Olá, sejam bem-vindos ao canal
+
+2
+00:00:02,480 --> 00:00:06,399
+Engenharia de Software com ênfase e eu
+
+3
+00:00:04,839 --> 00:00:07,960
+sou o professor Julianes Guedes e eu já
+
+4
+00:00:06,399 --> 00:00:09,719
+atuo na área de modelagem de software há
+
+5
+00:00:07,960 --> 00:00:11,080
+vários anos. Eu tenho quatro livros
+
+6
+00:00:09,719 --> 00:00:12,519
+publicados sobre o assunto e eu já
+
+7
+00:00:11,080 --> 00:00:14,040
+ministrei diversas palestras e cursos
+
+8
+00:00:12,519 --> 00:00:16,880
+técnicos sobre modelagem de software
+
+9
+00:00:14,040 --> 00:00:20,960
+utilizando a linguagem. Na aula de hoje,
+
+10
+00:00:16,880 --> 00:00:24,240
+eu vou abordar o diagrama de perfis, que
+
+11
+00:00:20,960 --> 00:00:27,679
+é um diagrama que permite adaptar ao ML
+
+12
+00:00:24,240 --> 00:00:30,400
+para domínios para os quais ela não foi
+
+13
+00:00:27,679 --> 00:00:33,480
+projetada originalmente. Então isso é
+
+14
+00:00:30,400 --> 00:00:36,760
+uma forma de estender a UML, permitir
+
+15
+00:00:33,480 --> 00:00:40,200
+que ela se adapte a novas tecnologias, a
+
+16
+00:00:36,760 --> 00:00:42,920
+novas plataformas, as a novos
+
+17
+00:00:40,200 --> 00:00:45,920
+domínios. Então vamos iniciar a nossa
+
+18
+00:00:42,920 --> 00:00:45,920
+aula.
+
+19
+00:00:48,800 --> 00:00:52,640
+Então, eu gosto sempre de fazer uma
+
+20
+00:00:50,360 --> 00:00:55,160
+pequena propaganda. Como eu disse, eu já
+
+21
+00:00:52,640 --> 00:00:57,800
+publiquei quatro livros sobre UML. O meu
+
+22
+00:00:55,160 --> 00:01:00,879
+primeiro livro foi um abordagem prática,
+
+23
+00:00:57,800 --> 00:01:04,199
+que na época tratava da UMR 1.5, mas que
+
+24
+00:01:00,879 --> 00:01:06,320
+já abordava a UML2 no final do livro.
+
+25
+00:01:04,199 --> 00:01:09,720
+Depois eu lancei o MR2, guia de consulta
+
+26
+00:01:06,320 --> 00:01:12,400
+rápida, que era exclusivo sobre a UMR2.
+
+27
+00:01:09,720 --> 00:01:14,799
+Em seguida, eu lancei o livro MR2, guia
+
+28
+00:01:12,400 --> 00:01:16,479
+prático, baseado no guia de consulta
+
+29
+00:01:14,799 --> 00:01:18,920
+rápida.
+
+30
+00:01:16,479 --> 00:01:20,680
+E finalmente eu lancei o meu carro
+
+31
+00:01:18,920 --> 00:01:23,320
+chefe, o meu livro mais completo e
+
+32
+00:01:20,680 --> 00:01:26,159
+atualizado, que é o MRI2, uma abordagem
+
+33
+00:01:23,320 --> 00:01:30,400
+prática que se contra
+
+34
+00:01:26,159 --> 00:01:34,280
+edição. Mas vamos iniciar o nosso
+
+35
+00:01:30,400 --> 00:01:37,600
+conteúdo. Então, ah, o diagrama de
+
+36
+00:01:34,280 --> 00:01:42,280
+perfis, como eu falei, ele permite
+
+37
+00:01:37,600 --> 00:01:44,719
+adaptar ao ML a um domínio, a uma
+
+38
+00:01:42,280 --> 00:01:46,759
+plataforma, para uma determinada
+
+39
+00:01:44,719 --> 00:01:51,399
+tecnologia,
+
+40
+00:01:46,759 --> 00:01:53,560
+ã, para a qual a UML, ela não havia sido
+
+41
+00:01:51,399 --> 00:01:55,560
+projetada originalmente. Então, como eu
+
+42
+00:01:53,560 --> 00:01:59,159
+falei, é uma forma de evoluir a
+
+43
+00:01:55,560 --> 00:02:01,399
+linguagem, adaptar a linguagem a novas
+
+44
+00:01:59,159 --> 00:02:04,520
+tecnologias, de forma então que ela não
+
+45
+00:02:01,399 --> 00:02:09,039
+se torne defasada, que ela possa ser
+
+46
+00:02:04,520 --> 00:02:12,040
+utilizada para ã suportar, para modelar
+
+47
+00:02:09,039 --> 00:02:15,760
+tecnologias, domínios, plataformas que
+
+48
+00:02:12,040 --> 00:02:18,239
+surgiram depois da linguagem ter sido
+
+49
+00:02:15,760 --> 00:02:20,599
+criada. Então, por meio da criação de
+
+50
+00:02:18,239 --> 00:02:24,560
+perfis, eu posso estender a linguagem
+
+51
+00:02:20,599 --> 00:02:27,720
+UML. Eu faço isso por meio da criação de
+
+52
+00:02:24,560 --> 00:02:32,319
+novas metaclasses e principalmente novos
+
+53
+00:02:27,720 --> 00:02:35,000
+estereótipos que vão permitir adaptar a
+
+54
+00:02:32,319 --> 00:02:37,280
+OML para esses novos domínios, permitir
+
+55
+00:02:35,000 --> 00:02:40,440
+que a OML seja utilizado para modelar
+
+56
+00:02:37,280 --> 00:02:43,480
+modelar eh características do software
+
+57
+00:02:40,440 --> 00:02:46,480
+específicas de determinadas plataformas,
+
+58
+00:02:43,480 --> 00:02:47,879
+determinados eh domínios.
+
+59
+00:02:46,480 --> 00:02:50,080
+Eh, na
+
+60
+00:02:47,879 --> 00:02:52,959
+verdade, a maioria dos diagramas de
+
+61
+00:02:50,080 --> 00:02:55,560
+perfis, eles criam mais estereótipos do
+
+62
+00:02:52,959 --> 00:02:58,760
+que, eh, metaclasses provavelmente
+
+63
+00:02:55,560 --> 00:03:01,319
+ditas. Embora estereótipos sejam criados
+
+64
+00:02:58,760 --> 00:03:02,879
+a partir de metaclasses, um estereótipo
+
+65
+00:03:01,319 --> 00:03:05,920
+nada mais é que uma metaclasse
+
+66
+00:03:02,879 --> 00:03:08,040
+provavelmente dita, mas é uma mas é uma
+
+67
+00:03:05,920 --> 00:03:11,440
+metaclasse que adapta uma metaclasse
+
+68
+00:03:08,040 --> 00:03:14,120
+anterior, como nós vamos estudar
+
+69
+00:03:11,440 --> 00:03:17,360
+ao longo desse vídeo. Obviamente eu
+
+70
+00:03:14,120 --> 00:03:19,200
+posso criar novas metaclasses, mas
+
+71
+00:03:17,360 --> 00:03:21,840
+quando eu crio novas metaclasses, eu
+
+72
+00:03:19,200 --> 00:03:23,640
+costumo criar eh conceitos totalmente
+
+73
+00:03:21,840 --> 00:03:25,040
+novos.
+
+74
+00:03:23,640 --> 00:03:27,720
+Então,
+
+75
+00:03:25,040 --> 00:03:30,599
+ã, dependendo da quantidade de
+
+76
+00:03:27,720 --> 00:03:32,680
+metaclasses que for criada, lembrando
+
+77
+00:03:30,599 --> 00:03:36,319
+que estereótipos também são metaclasses,
+
+78
+00:03:32,680 --> 00:03:38,480
+mas são metaclasses específicas, ah, um
+
+79
+00:03:36,319 --> 00:03:40,000
+estereótipo ele só pode ser utilizado em
+
+80
+00:03:38,480 --> 00:03:41,200
+conjunto com uma metaclasse que já
+
+81
+00:03:40,000 --> 00:03:44,680
+existia
+
+82
+00:03:41,200 --> 00:03:46,720
+anteriormente. Ah, eu posso então na
+
+83
+00:03:44,680 --> 00:03:48,720
+medida que eu for criando eh novas
+
+84
+00:03:46,720 --> 00:03:53,840
+metaclasses, eu posso criar uma
+
+85
+00:03:48,720 --> 00:03:55,720
+linguagem nova baseada no ML. Mas isso é
+
+86
+00:03:53,840 --> 00:03:58,040
+assunto para um outro vídeo. Por
+
+87
+00:03:55,720 --> 00:04:01,159
+enquanto, nós vamos nós vamos concentrar
+
+88
+00:03:58,040 --> 00:04:04,159
+no diagrama de perfis, que é uma forma
+
+89
+00:04:01,159 --> 00:04:06,439
+de estender a MR, mas estender a OMR de
+
+90
+00:04:04,159 --> 00:04:09,239
+forma conservadora. Nós vamos estender,
+
+91
+00:04:06,439 --> 00:04:11,680
+nós vamos entender isso ao longo desse
+
+92
+00:04:09,239 --> 00:04:14,840
+vídeo. Então,
+
+93
+00:04:11,680 --> 00:04:17,479
+eh, o diagrama de perfis, ele é um
+
+94
+00:04:14,840 --> 00:04:21,639
+mecanismo leve que permite estender a
+
+95
+00:04:17,479 --> 00:04:24,160
+OML. Como eu falei, eh, as extensões
+
+96
+00:04:21,639 --> 00:04:27,160
+produzidas pelo diagrama de perfis, elas
+
+97
+00:04:24,160 --> 00:04:31,960
+costumam ser conservadoras, ou seja,
+
+98
+00:04:27,160 --> 00:04:35,840
+elas não costumam alterar eh de forma
+
+99
+00:04:31,960 --> 00:04:38,280
+expressiva eh os metamodelos originais.
+
+100
+00:04:35,840 --> 00:04:40,720
+Elas adicionam principalmente
+
+101
+00:04:38,280 --> 00:04:43,240
+estereótipos, restrições e valores
+
+102
+00:04:40,720 --> 00:04:46,280
+rotulados. Elas podem adicionar
+
+103
+00:04:43,240 --> 00:04:48,280
+metaclasses totalmente novas, mas é
+
+104
+00:04:46,280 --> 00:04:49,880
+preciso ter um pouco de cuidado com
+
+105
+00:04:48,280 --> 00:04:51,919
+isso,
+
+106
+00:04:49,880 --> 00:04:53,919
+porque pode-se acabar criando uma
+
+107
+00:04:51,919 --> 00:04:56,600
+linguagem nova.
+
+108
+00:04:53,919 --> 00:04:59,720
+Então, normalmente, ã, o diagrama de
+
+109
+00:04:56,600 --> 00:05:02,680
+perfis, ele adapta um ou mais conceitos
+
+110
+00:04:59,720 --> 00:05:05,800
+já existentes para que eles possam ser
+
+111
+00:05:02,680 --> 00:05:08,840
+eh utilizados em domínios específicos
+
+112
+00:05:05,800 --> 00:05:13,360
+que eh não existiam
+
+113
+00:05:08,840 --> 00:05:16,320
+na época em que a OML foi criada eh para
+
+114
+00:05:13,360 --> 00:05:19,199
+e para os quais ela não foi projetada.
+
+115
+00:05:16,320 --> 00:05:23,280
+Então, eu posso estender a OML de forma
+
+116
+00:05:19,199 --> 00:05:28,880
+que ela possa eh ser utilizada para
+
+117
+00:05:23,280 --> 00:05:31,880
+modelar conceitos que ela não suportava
+
+118
+00:05:28,880 --> 00:05:34,639
+originalmente. Bom, então vamos fazer
+
+119
+00:05:31,880 --> 00:05:37,280
+uma rápida revisão sobre modelos e
+
+120
+00:05:34,639 --> 00:05:40,280
+metamodelos. Isso já foi falado em
+
+121
+00:05:37,280 --> 00:05:43,639
+outros vídeos, mas é bom reforçar. O
+
+122
+00:05:40,280 --> 00:05:45,880
+modelo ele é uma visão de um sistema
+
+123
+00:05:43,639 --> 00:05:48,080
+físico. Ele captura uma visão do sistema
+
+124
+00:05:45,880 --> 00:05:51,199
+físico. Ele é uma abstração desse
+
+125
+00:05:48,080 --> 00:05:53,720
+sistema que tem um propósito específico
+
+126
+00:05:51,199 --> 00:05:55,479
+que pode ser e descrever determinados
+
+127
+00:05:53,720 --> 00:05:58,319
+aspectos estruturais ou determinados
+
+128
+00:05:55,479 --> 00:06:01,880
+aspectos comportamentais do software.
+
+129
+00:05:58,319 --> 00:06:04,400
+Esse propósito, ele estabelece o que é
+
+130
+00:06:01,880 --> 00:06:06,759
+útil para aquele modelo, o que precisa
+
+131
+00:06:04,400 --> 00:06:08,880
+ser representado naquele modelo e o que
+
+132
+00:06:06,759 --> 00:06:10,880
+não é útil, que é irrelevante para
+
+133
+00:06:08,880 --> 00:06:13,039
+aquele modelo e, portanto, não deve ser
+
+134
+00:06:10,880 --> 00:06:15,800
+representado. Então, o modelo ele
+
+135
+00:06:13,039 --> 00:06:17,919
+descreve de forma completa os aspectos
+
+136
+00:06:15,800 --> 00:06:19,840
+do sistema físico que foram considerados
+
+137
+00:06:17,919 --> 00:06:23,520
+relevantes para o propósito daquele
+
+138
+00:06:19,840 --> 00:06:26,360
+modelo específico no nível de detalhe
+
+139
+00:06:23,520 --> 00:06:29,160
+apropriado. Então, um modelo de caso de
+
+140
+00:06:26,360 --> 00:06:31,479
+uso, ele tem por função representar os
+
+141
+00:06:29,160 --> 00:06:33,120
+requisitos funcionais do software e que
+
+142
+00:06:31,479 --> 00:06:35,479
+pessoas, ou seja, os atores pode
+
+143
+00:06:33,120 --> 00:06:37,520
+utilizar esses requisitos ou essas
+
+144
+00:06:35,479 --> 00:06:39,960
+funcionalidades. O modelo de classes
+
+145
+00:06:37,520 --> 00:06:42,280
+conceitual, ele representa somente
+
+146
+00:06:39,960 --> 00:06:44,759
+classes relacionadas ao domínio do
+
+147
+00:06:42,280 --> 00:06:46,319
+problema, que representa os conceitos
+
+148
+00:06:44,759 --> 00:06:48,280
+que precisam ser compreendidos a
+
+149
+00:06:46,319 --> 00:06:52,080
+respeito do problema.
+
+150
+00:06:48,280 --> 00:06:55,120
+Ah, um modelo de sequência, ele descreve
+
+151
+00:06:52,080 --> 00:06:58,319
+os o conjunto de mensagens que ser devem
+
+152
+00:06:55,120 --> 00:07:00,319
+ser disparados quando uma determinada
+
+153
+00:06:58,319 --> 00:07:02,080
+funcionalidade for executada. o conjunto
+
+154
+00:07:00,319 --> 00:07:03,800
+de mensagens que devem ser disparadas
+
+155
+00:07:02,080 --> 00:07:07,000
+entre os objetos envolvidos naquele
+
+156
+00:07:03,800 --> 00:07:11,879
+processo e assim por diante. Cada um tem
+
+157
+00:07:07,000 --> 00:07:16,039
+hã o seu propósito e determina que tipo
+
+158
+00:07:11,879 --> 00:07:19,400
+de informações devem ser modeladas
+
+159
+00:07:16,039 --> 00:07:22,440
+na por cada modelo
+
+160
+00:07:19,400 --> 00:07:25,319
+específico. Bom, já um
+
+161
+00:07:22,440 --> 00:07:28,560
+metamodelo, ele é também um modelo, mas
+
+162
+00:07:25,319 --> 00:07:30,800
+é um modelo que estabelece uma linguagem
+
+163
+00:07:28,560 --> 00:07:32,639
+para expressar modelos. Basicamente, o
+
+164
+00:07:30,800 --> 00:07:35,319
+metamodelo, ele representa um conjunto
+
+165
+00:07:32,639 --> 00:07:38,080
+de conceitos que serão utilizados na
+
+166
+00:07:35,319 --> 00:07:40,479
+modelagem de um determinado modelo.
+
+167
+00:07:38,080 --> 00:07:43,039
+Então, o seu papel é estabelecer a
+
+168
+00:07:40,479 --> 00:07:45,039
+semântica para modelar elementos dentro
+
+169
+00:07:43,039 --> 00:07:48,120
+de um modelo que será
+
+170
+00:07:45,039 --> 00:07:50,639
+instanciado. Então, um modelo nada mais
+
+171
+00:07:48,120 --> 00:07:53,560
+é que uma instância de um
+
+172
+00:07:50,639 --> 00:07:55,800
+metamodelo. Então, se eu quiser criar um
+
+173
+00:07:53,560 --> 00:07:59,039
+modelo de caso de uso, eu tenho que
+
+174
+00:07:55,800 --> 00:08:02,120
+utilizar, eu vou instanciar
+
+175
+00:07:59,039 --> 00:08:05,120
+metaclasses que definem o metamodelo
+
+176
+00:08:02,120 --> 00:08:07,280
+para o modelo de caso. Como ele, ela,
+
+177
+00:08:05,120 --> 00:08:10,240
+esse metamodelo, ele representa
+
+178
+00:08:07,280 --> 00:08:12,280
+conceitos como atores, casos de uso,
+
+179
+00:08:10,240 --> 00:08:14,919
+associações de inclusão, associações de
+
+180
+00:08:12,280 --> 00:08:18,879
+extensão, pontos de extensão, por
+
+181
+00:08:14,919 --> 00:08:21,280
+exemplo. Nós vamos ver um exemplo
+
+182
+00:08:18,879 --> 00:08:24,400
+disso. Então, o que é uma metaclasse?
+
+183
+00:08:21,280 --> 00:08:27,759
+Bom, um o metamodelo, ele contém um
+
+184
+00:08:24,400 --> 00:08:30,919
+conjunto de metaclasses. Então, ah, uma
+
+185
+00:08:27,759 --> 00:08:31,599
+metaclasse, ela é uma metaclasse em um e
+
+186
+00:08:30,919 --> 00:08:34,440
+um
+
+187
+00:08:31,599 --> 00:08:37,680
+metamodelo. E as instâncias dessa
+
+188
+00:08:34,440 --> 00:08:40,479
+metaclasse serão elementos concretos, ã,
+
+189
+00:08:37,680 --> 00:08:43,320
+da OML aplicados em modelos. Então,
+
+190
+00:08:40,479 --> 00:08:46,600
+esses elementos, um uma instância de uma
+
+191
+00:08:43,320 --> 00:08:50,080
+de uma metaclasse pode ser, por exemplo,
+
+192
+00:08:46,600 --> 00:08:53,399
+uma classe, uma associação, um ator, um
+
+193
+00:08:50,080 --> 00:08:57,360
+caso de uso, uma lifeline, um
+
+194
+00:08:53,399 --> 00:09:00,839
+componente, etc. Então, as metaclasses
+
+195
+00:08:57,360 --> 00:09:03,360
+elas compõem metamodelos. Em essência,
+
+196
+00:09:00,839 --> 00:09:05,240
+uma metaclasse, ela define um
+
+197
+00:09:03,360 --> 00:09:09,440
+conceito. Este
+
+198
+00:09:05,240 --> 00:09:14,000
+conceito eh será utilizado para eh
+
+199
+00:09:09,440 --> 00:09:14,000
+instanciar elementos e modelos.
+
+200
+00:09:15,120 --> 00:09:19,920
+Continuando, então vamos falar sobre a
+
+201
+00:09:17,120 --> 00:09:22,839
+metaclasse Hector.
+
+202
+00:09:19,920 --> 00:09:25,320
+Então, a metaclasse Hector, ela faz
+
+203
+00:09:22,839 --> 00:09:28,680
+parte do metamodelo,
+
+204
+00:09:25,320 --> 00:09:31,000
+ã, utilizado pelo para criar modelos de
+
+205
+00:09:28,680 --> 00:09:33,480
+caso de uso.
+
+206
+00:09:31,000 --> 00:09:35,880
+Então, a metaclasse Hector, ela
+
+207
+00:09:33,480 --> 00:09:38,880
+representa o conceito de
+
+208
+00:09:35,880 --> 00:09:40,959
+ator que é utilizado para criar
+
+209
+00:09:38,880 --> 00:09:43,200
+diagramas de casos de uso, que é um dos
+
+210
+00:09:40,959 --> 00:09:45,200
+componentes utilizados na criação de
+
+211
+00:09:43,200 --> 00:09:46,560
+casos de uso. Para aqueles que já
+
+212
+00:09:45,200 --> 00:09:48,399
+assistiram meus vídeos sobre o diagrama
+
+213
+00:09:46,560 --> 00:09:50,959
+de caso de uso, sabem que um ator
+
+214
+00:09:48,399 --> 00:09:53,200
+representa um conjunto de usuários que
+
+215
+00:09:50,959 --> 00:09:54,480
+utilizam determinadas funcionalidades do
+
+216
+00:09:53,200 --> 00:09:56,160
+sistema.
+
+217
+00:09:54,480 --> 00:09:58,560
+Então, existe uma metaclasse para
+
+218
+00:09:56,160 --> 00:10:00,079
+representar esse conceito e ela compõe
+
+219
+00:09:58,560 --> 00:10:02,959
+um
+
+220
+00:10:00,079 --> 00:10:05,399
+metamodelo. Então, sempre que nós
+
+221
+00:10:02,959 --> 00:10:09,240
+representamos um ator em um modelo de
+
+222
+00:10:05,399 --> 00:10:13,160
+caso de uso, nós estamos
+
+223
+00:10:09,240 --> 00:10:16,000
+instanciando um elemento da metaclasse
+
+224
+00:10:13,160 --> 00:10:18,800
+Actor. Então, aqui nós temos uma figura
+
+225
+00:10:16,000 --> 00:10:21,560
+representando a metaclasse Hector.
+
+226
+00:10:18,800 --> 00:10:24,200
+Então, ela é semelhante a uma classe,
+
+227
+00:10:21,560 --> 00:10:26,600
+porém ela pode conter o estereótipo
+
+228
+00:10:24,200 --> 00:10:29,360
+metaclass para deixar claro que ela é
+
+229
+00:10:26,600 --> 00:10:32,519
+uma metaclasse.
+
+230
+00:10:29,360 --> 00:10:35,120
+Ah, bom, lembrando que estereótipos são
+
+231
+00:10:32,519 --> 00:10:36,720
+uma forma de dar de estabelecer uma
+
+232
+00:10:35,120 --> 00:10:39,480
+característica especial, de dar um
+
+233
+00:10:36,720 --> 00:10:42,000
+destaque para um determinado componente,
+
+234
+00:10:39,480 --> 00:10:45,320
+atribuindo novas características ou
+
+235
+00:10:42,000 --> 00:10:47,519
+novos comportamentos a esse componente,
+
+236
+00:10:45,320 --> 00:10:49,680
+distinguindo o componente em questão dos
+
+237
+00:10:47,519 --> 00:10:52,360
+seus
+
+238
+00:10:49,680 --> 00:10:55,560
+pares. Ah, aqui nós temos o metamodelo
+
+239
+00:10:52,360 --> 00:10:57,480
+para modelagem de casos de uso. Aqui
+
+240
+00:10:55,560 --> 00:10:59,839
+todos esses elementos aqui representados
+
+241
+00:10:57,480 --> 00:11:02,200
+são metaclasses. Poderia ter estereotip
+
+242
+00:10:59,839 --> 00:11:06,120
+metaclas, mas como são todos
+
+243
+00:11:02,200 --> 00:11:08,120
+metaclasses, ah, isso não costuma ser
+
+244
+00:11:06,120 --> 00:11:11,320
+representado.
+
+245
+00:11:08,120 --> 00:11:14,880
+Ah, e esse é exatamente o mesmo
+
+246
+00:11:11,320 --> 00:11:17,920
+metamodelo definido pela
+
+247
+00:11:14,880 --> 00:11:21,399
+ah pela documentação da OML. Aqui no
+
+248
+00:11:17,920 --> 00:11:24,320
+caso e uma parte do metamodelo ML é o
+
+249
+00:11:21,399 --> 00:11:27,680
+metamodelo para modelagem de diagramas
+
+250
+00:11:24,320 --> 00:11:30,240
+de casos de uso. Então vocês perceberão
+
+251
+00:11:27,680 --> 00:11:31,959
+que nós temos aqui a metaclasse Actor,
+
+252
+00:11:30,240 --> 00:11:34,519
+que como já foi falado, representa os
+
+253
+00:11:31,959 --> 00:11:37,040
+conceitos referentes aos atores. A
+
+254
+00:11:34,519 --> 00:11:40,200
+metaclasse use case que representa o
+
+255
+00:11:37,040 --> 00:11:42,240
+conceito ah referente a caso de uso. Nós
+
+256
+00:11:40,200 --> 00:11:43,760
+temos a metaclasse extend e a metaclasse
+
+257
+00:11:42,240 --> 00:11:46,399
+include, que são as associações de
+
+258
+00:11:43,760 --> 00:11:48,480
+extensão e de inclusão.
+
+259
+00:11:46,399 --> 00:11:51,720
+Nós temos a metaclasse extension point
+
+260
+00:11:48,480 --> 00:11:55,279
+que representa o conceito de ponto de
+
+261
+00:11:51,720 --> 00:11:57,800
+extensão. Então, ah, pode-se perceber,
+
+262
+00:11:55,279 --> 00:12:00,800
+por exemplo, que as metaclasses Actor e
+
+263
+00:11:57,800 --> 00:12:03,279
+Usase, elas são derivadas da metaclasse
+
+264
+00:12:00,800 --> 00:12:05,639
+de Haveard classifier, o classif
+
+265
+00:12:03,279 --> 00:12:08,079
+classificador comportamentado, que é uma
+
+266
+00:12:05,639 --> 00:12:11,440
+metaclasse um pouco mais primitiva. E
+
+267
+00:12:08,079 --> 00:12:13,079
+ela foi eh especializada em actory e us
+
+268
+00:12:11,440 --> 00:12:16,760
+case para representar os conceitos de
+
+269
+00:12:13,079 --> 00:12:18,760
+atores e casos de uso. Ela é utilizada
+
+270
+00:12:16,760 --> 00:12:21,279
+para especializar outras metaclasses
+
+271
+00:12:18,760 --> 00:12:22,639
+também. Ah, um caso de uso, ele se
+
+272
+00:12:21,279 --> 00:12:25,360
+relaciona com a metaclasse
+
+273
+00:12:22,639 --> 00:12:28,000
+classificador.
+
+274
+00:12:25,360 --> 00:12:30,120
+Ã, e ele também se relaciona com as
+
+275
+00:12:28,000 --> 00:12:31,839
+metaclasses extend include extension
+
+276
+00:12:30,120 --> 00:12:34,760
+point. Uma vez que um caso de uso pode
+
+277
+00:12:31,839 --> 00:12:37,320
+ter vários pontos de extensão, ele pode
+
+278
+00:12:34,760 --> 00:12:38,959
+ter várias associações de extensão, pode
+
+279
+00:12:37,320 --> 00:12:41,480
+ter várias associações de inclusão, como
+
+280
+00:12:38,959 --> 00:12:44,440
+já foi ensinado em outros vídeos.
+
+281
+00:12:41,480 --> 00:12:47,040
+Ah, também se percebe que as associações
+
+282
+00:12:44,440 --> 00:12:49,040
+de extend e de include, as metaclasses
+
+283
+00:12:47,040 --> 00:12:51,040
+de extend e include, elas são
+
+284
+00:12:49,040 --> 00:12:54,560
+especializadas a partir das metaclasses
+
+285
+00:12:51,040 --> 00:12:57,040
+directedad relationship e named
+
+286
+00:12:54,560 --> 00:12:59,560
+element. Então, elas herdam
+
+287
+00:12:57,040 --> 00:13:01,360
+características dessas duas metaclasses,
+
+288
+00:12:59,560 --> 00:13:04,360
+uma vez que elas são elementos nomeados
+
+289
+00:13:01,360 --> 00:13:07,440
+e elas são um tipo de relacionamento
+
+290
+00:13:04,360 --> 00:13:09,560
+direto. Uma extensão, ela se relaciona
+
+291
+00:13:07,440 --> 00:13:11,519
+com a metaclasse de restrição, a
+
+292
+00:13:09,560 --> 00:13:13,920
+metaclasse constraint. uma vez que uma
+
+293
+00:13:11,519 --> 00:13:16,279
+extensão pode ter várias
+
+294
+00:13:13,920 --> 00:13:18,199
+restrições e também tá associado com a
+
+295
+00:13:16,279 --> 00:13:20,760
+metaclasse extension point, uma vez que
+
+296
+00:13:18,199 --> 00:13:22,120
+um uma extensão pode estar associado a
+
+297
+00:13:20,760 --> 00:13:24,760
+muitos pontos de
+
+298
+00:13:22,120 --> 00:13:26,639
+extensão. Ah, e o ponto de extensão ele
+
+299
+00:13:24,760 --> 00:13:29,720
+foi especializado a partir do elemento
+
+300
+00:13:26,639 --> 00:13:32,600
+refinável, o refinable element. Bom,
+
+301
+00:13:29,720 --> 00:13:35,120
+então isto aqui é um exemplo de um
+
+302
+00:13:32,600 --> 00:13:37,440
+metamodelo específico para modelagem de
+
+303
+00:13:35,120 --> 00:13:38,839
+caso de uso. Para modelar classes,
+
+304
+00:13:37,440 --> 00:13:41,440
+existe um outro
+
+305
+00:13:38,839 --> 00:13:43,639
+metamodelo. Para modelar diagramas de
+
+306
+00:13:41,440 --> 00:13:45,880
+sequência, existe um outro metamodelo.
+
+307
+00:13:43,639 --> 00:13:47,720
+Para modelar diagramas de componente,
+
+308
+00:13:45,880 --> 00:13:49,760
+existe um outro metamodelo. E assim
+
+309
+00:13:47,720 --> 00:13:51,759
+sucessivamente. Na verdade, isso são
+
+310
+00:13:49,760 --> 00:13:53,800
+trechos do metamodelo maior, mais
+
+311
+00:13:51,759 --> 00:13:56,199
+completo, que é o metamodelo da OML como
+
+312
+00:13:53,800 --> 00:13:59,600
+eh como um
+
+313
+00:13:56,199 --> 00:14:02,079
+todo. Ah, OK. Então vamos lá. Como se
+
+314
+00:13:59,600 --> 00:14:04,959
+criam perfis? Então, como eu falei, um
+
+315
+00:14:02,079 --> 00:14:07,199
+perfil ele é um tipo de pacote que
+
+316
+00:14:04,959 --> 00:14:09,160
+estende um determinado metamodelo, o
+
+317
+00:14:07,199 --> 00:14:13,120
+metamodelo de referência, ou seja, o
+
+318
+00:14:09,160 --> 00:14:16,079
+metamodelo que já existe. Ah, então ele
+
+319
+00:14:13,120 --> 00:14:18,519
+adiciona nova meta, novas metaclasses
+
+320
+00:14:16,079 --> 00:14:20,079
+baseadas ah a partir desse metamodelo
+
+321
+00:14:18,519 --> 00:14:23,480
+original.
+
+322
+00:14:20,079 --> 00:14:28,160
+Ah, então a principal construção de
+
+323
+00:14:23,480 --> 00:14:30,480
+extensão de um perfil é o stereotype ou
+
+324
+00:14:28,160 --> 00:14:33,519
+estereótipo.
+
+325
+00:14:30,480 --> 00:14:37,800
+Ah, e ele é definido como parte dos
+
+326
+00:14:33,519 --> 00:14:42,199
+perfis. Basicamente um um perfil ele vai
+
+327
+00:14:37,800 --> 00:14:44,320
+introduzir várias restrições sobre uma
+
+328
+00:14:42,199 --> 00:14:47,240
+sobre metamodel sua metamodelagem
+
+329
+00:14:44,320 --> 00:14:52,959
+ordinária através do uso de metaclasses
+
+330
+00:14:47,240 --> 00:14:52,959
+que são definidas no pacote ah de
+
+331
+00:14:53,480 --> 00:15:00,120
+perfis. Bom, não é permitido a um perfil
+
+332
+00:14:57,560 --> 00:15:01,880
+modificar o metamodelo. Isso ele não
+
+333
+00:15:00,120 --> 00:15:04,680
+pode fazer.
+
+334
+00:15:01,880 --> 00:15:07,440
+Ele apenas estende esse metamodelo.
+
+335
+00:15:04,680 --> 00:15:09,440
+Então ele não pode retirar quaisquer
+
+336
+00:15:07,440 --> 00:15:12,600
+restrições que tenham sido aplicadas no
+
+337
+00:15:09,440 --> 00:15:15,320
+metamodelo, mas ele pode adicionar novas
+
+338
+00:15:12,600 --> 00:15:17,480
+restrições específicas aplicadas às
+
+339
+00:15:15,320 --> 00:15:19,160
+metaclasses do novo perfil, do perfil
+
+340
+00:15:17,480 --> 00:15:21,519
+que está sendo
+
+341
+00:15:19,160 --> 00:15:24,399
+criado. Então um perfil ele é uma
+
+342
+00:15:21,519 --> 00:15:28,600
+adaptação de um metamodelo já existente
+
+343
+00:15:24,399 --> 00:15:32,880
+que precisa estar contido em um pacote
+
+344
+00:15:28,600 --> 00:15:36,360
+separado. Aqui nós temos um pacote que
+
+345
+00:15:32,880 --> 00:15:39,040
+contém um perfil UML para internet, ou
+
+346
+00:15:36,360 --> 00:15:42,040
+seja, nós estamos criando um perfil
+
+347
+00:15:39,040 --> 00:15:44,800
+específico para modelar conceitos
+
+348
+00:15:42,040 --> 00:15:47,319
+relacionados à internet. E esse pacote,
+
+349
+00:15:44,800 --> 00:15:49,480
+ele recebeu o estereótipo pro file para
+
+350
+00:15:47,319 --> 00:15:53,399
+deixar claro que ele contém as
+
+351
+00:15:49,480 --> 00:15:53,399
+metaclasses de um perfil.
+
+352
+00:15:53,839 --> 00:15:58,720
+Ah, falando um pouco mais sobre
+
+353
+00:15:56,120 --> 00:16:04,680
+estereótipos, então o estereótipo ele é
+
+354
+00:15:58,720 --> 00:16:08,279
+uma forma ã de estender eh metaclasses.
+
+355
+00:16:04,680 --> 00:16:11,120
+Na verdade, ele é uma metaclasse ã por
+
+356
+00:16:08,279 --> 00:16:13,440
+si só, mas ele é uma metaclasse
+
+357
+00:16:11,120 --> 00:16:15,759
+limitada. Por quê? porque ele não pode
+
+358
+00:16:13,440 --> 00:16:18,600
+ser utilizado diretamente. Um
+
+359
+00:16:15,759 --> 00:16:21,440
+estereótipo sempre precisa ser utilizado
+
+360
+00:16:18,600 --> 00:16:22,399
+em conjunto com uma das metaclasses que
+
+361
+00:16:21,440 --> 00:16:24,720
+ele
+
+362
+00:16:22,399 --> 00:16:27,199
+estendeu. Então, cada estereótipo pode
+
+363
+00:16:24,720 --> 00:16:28,199
+estender uma ou mais metaclasses através
+
+364
+00:16:27,199 --> 00:16:30,959
+de
+
+365
+00:16:28,199 --> 00:16:34,199
+extensões em um perfil. E uma
+
+366
+00:16:30,959 --> 00:16:35,800
+metaclasse, ela pode ser estendida por
+
+367
+00:16:34,199 --> 00:16:38,279
+diversos estereótipos, se isso for
+
+368
+00:16:35,800 --> 00:16:38,279
+considerado
+
+369
+00:16:38,639 --> 00:16:43,720
+necessário. Dentro do contexto de
+
+370
+00:16:40,759 --> 00:16:45,680
+modelo, um estereótipo ele permite
+
+371
+00:16:43,720 --> 00:16:50,120
+atribuir novas características a um
+
+372
+00:16:45,680 --> 00:16:52,199
+elemento ML. Então, aquele elemento que
+
+373
+00:16:50,120 --> 00:16:54,639
+recebe o estereótipo, ele passa a ter um
+
+374
+00:16:52,199 --> 00:16:56,600
+comportamento diferente de seus pares.
+
+375
+00:16:54,639 --> 00:16:58,920
+Então, se um caso de uso recebe um
+
+376
+00:16:56,600 --> 00:17:01,199
+estereótipo, ele passa a ser um caso de
+
+377
+00:16:58,920 --> 00:17:02,920
+uso especial. Ele continua sendo um caso
+
+378
+00:17:01,199 --> 00:17:05,919
+de uso, mas tem um comportamento um
+
+379
+00:17:02,920 --> 00:17:07,439
+pouco diferente, possui características
+
+380
+00:17:05,919 --> 00:17:09,799
+um pouco diferentes dos casos de uso
+
+381
+00:17:07,439 --> 00:17:11,839
+normais. Da mesma forma, se uma classe
+
+382
+00:17:09,799 --> 00:17:13,400
+recebe um estereótipo, ela passa a ter
+
+383
+00:17:11,839 --> 00:17:15,199
+um comportamento um pouco diferente,
+
+384
+00:17:13,400 --> 00:17:16,799
+passa a apresentar novos comportamentos,
+
+385
+00:17:15,199 --> 00:17:20,000
+novas
+
+386
+00:17:16,799 --> 00:17:24,079
+características. Então, nós já estudamos
+
+387
+00:17:20,000 --> 00:17:26,199
+estereótipos em outros vídeos.
+
+388
+00:17:24,079 --> 00:17:28,840
+H, estereótipos famosos são, por
+
+389
+00:17:26,199 --> 00:17:31,480
+exemplo, o
+
+390
+00:17:28,840 --> 00:17:33,720
+estereótipo entity, o estereótipo
+
+391
+00:17:31,480 --> 00:17:37,240
+control e o estereótipo boundary, que já
+
+392
+00:17:33,720 --> 00:17:38,720
+foram estudados em outros vídeos, que
+
+393
+00:17:37,240 --> 00:17:41,039
+deixam claro, por exemplo, que uma
+
+394
+00:17:38,720 --> 00:17:42,600
+classe é uma classe de entidade, ou
+
+395
+00:17:41,039 --> 00:17:44,679
+seja, ela está relacionada diretamente
+
+396
+00:17:42,600 --> 00:17:46,799
+ao domínio do problema, ou que uma
+
+397
+00:17:44,679 --> 00:17:48,360
+classe é uma classe de fronteira ou
+
+398
+00:17:46,799 --> 00:17:50,360
+divisão quando recebe estereótipo
+
+399
+00:17:48,360 --> 00:17:51,880
+boundary, ou quando uma classe é uma
+
+400
+00:17:50,360 --> 00:17:54,720
+classe de controle quando recebe o
+
+401
+00:17:51,880 --> 00:17:56,280
+estereótipo Ponto. Existem diversos
+
+402
+00:17:54,720 --> 00:17:58,320
+outros estereótipos que podem ser
+
+403
+00:17:56,280 --> 00:18:01,360
+aplicados a classes. Por exemplo, eu
+
+404
+00:17:58,320 --> 00:18:02,600
+posso decarr claro que uma classe é uma
+
+405
+00:18:01,360 --> 00:18:05,320
+classe de enumeração, aplicando
+
+406
+00:18:02,600 --> 00:18:07,159
+estereótipo enumeration. Ou eu posso
+
+407
+00:18:05,320 --> 00:18:09,120
+dizer que uma classe está representando
+
+408
+00:18:07,159 --> 00:18:11,280
+uma tabela no banco de de dados
+
+409
+00:18:09,120 --> 00:18:13,280
+relacionais utilizando o estereótipo
+
+410
+00:18:11,280 --> 00:18:14,919
+table, por exemplo. E existem diversos
+
+411
+00:18:13,280 --> 00:18:16,559
+outros tipos de
+
+412
+00:18:14,919 --> 00:18:18,720
+estereótipos. Eu posso aplicar
+
+413
+00:18:16,559 --> 00:18:21,200
+estereótipos também a associações, por
+
+414
+00:18:18,720 --> 00:18:22,720
+exemplo, associações de include e
+
+415
+00:18:21,200 --> 00:18:26,200
+extend.
+
+416
+00:18:22,720 --> 00:18:27,640
+são associações estereotipadas. Elas, eu
+
+417
+00:18:26,200 --> 00:18:29,960
+tô deixando claro que é um tipo de
+
+418
+00:18:27,640 --> 00:18:33,080
+associação de inclusão ou é um tipo de
+
+419
+00:18:29,960 --> 00:18:35,880
+associação de extensão. Ah, estereótipos
+
+420
+00:18:33,080 --> 00:18:38,039
+eles costumam vir entre sinais de menor
+
+421
+00:18:35,880 --> 00:18:40,520
+e maior quando são estereótipos de
+
+422
+00:18:38,039 --> 00:18:42,640
+texto. Alguns estereótipos modificam o
+
+423
+00:18:40,520 --> 00:18:46,080
+desenho padrão de um componente quando
+
+424
+00:18:42,640 --> 00:18:48,440
+são chamados estereótipos gráficos.
+
+425
+00:18:46,080 --> 00:18:50,840
+Bom, mas dentro do contexto de modelo, o
+
+426
+00:18:48,440 --> 00:18:52,880
+estereótipo ele permite atribuir novas
+
+427
+00:18:50,840 --> 00:18:55,000
+características a um determinado
+
+428
+00:18:52,880 --> 00:18:57,520
+elemento,
+
+429
+00:18:55,000 --> 00:19:00,039
+UML. Já dentro do contexto de
+
+430
+00:18:57,520 --> 00:19:01,880
+metamodelos e perfis, um estereótipo ele
+
+431
+00:19:00,039 --> 00:19:04,080
+define como a metaclasse pode ser
+
+432
+00:19:01,880 --> 00:19:07,640
+estendida.
+
+433
+00:19:04,080 --> 00:19:13,039
+esse estereótipo irá eh atribuir novas
+
+434
+00:19:07,640 --> 00:19:15,240
+características e ou restrições a a essa
+
+435
+00:19:13,039 --> 00:19:17,280
+metaclasse, mas não poderá tirar
+
+436
+00:19:15,240 --> 00:19:19,200
+quaisquer características ou restrições
+
+437
+00:19:17,280 --> 00:19:22,200
+que aquela metaclasse já possuísse
+
+438
+00:19:19,200 --> 00:19:22,200
+anteriormente.
+
+439
+00:19:22,360 --> 00:19:27,440
+Ah, então quando uma nova metaclasse ela
+
+440
+00:19:24,799 --> 00:19:30,280
+é derivada a partir de uma metaclasse
+
+441
+00:19:27,440 --> 00:19:32,760
+anterior e recebe o estereótipo
+
+442
+00:19:30,280 --> 00:19:37,280
+stereotype, então fica claro que essa
+
+443
+00:19:32,760 --> 00:19:40,200
+nova metaclasse ela irá modelar
+
+444
+00:19:37,280 --> 00:19:41,679
+instâncias da metaclasse original, mas
+
+445
+00:19:40,200 --> 00:19:44,440
+contendo um
+
+446
+00:19:41,679 --> 00:19:46,600
+estereótipo que vai ter o nome da nova
+
+447
+00:19:44,440 --> 00:19:50,280
+metaclasse que foi criada. Então, a
+
+448
+00:19:46,600 --> 00:19:53,240
+partir daí, eu posso modelar elementos
+
+449
+00:19:50,280 --> 00:19:55,440
+estereotipados em um determinado modelo
+
+450
+00:19:53,240 --> 00:19:58,080
+e esses esses elementos estereotipados
+
+451
+00:19:55,440 --> 00:20:00,720
+terão características que vão os
+
+452
+00:19:58,080 --> 00:20:03,720
+diferenciar de alguma maneira dos seus
+
+453
+00:20:00,720 --> 00:20:06,440
+elementos originais. Então, eu posso ter
+
+454
+00:20:03,720 --> 00:20:10,480
+um diagrama de classes com classes
+
+455
+00:20:06,440 --> 00:20:14,240
+normais e eu posso ã também colocar
+
+456
+00:20:10,480 --> 00:20:17,559
+classes com estereótipos enumeration ou
+
+457
+00:20:14,240 --> 00:20:21,280
+entity ou control ou boundar que vão se
+
+458
+00:20:17,559 --> 00:20:24,080
+destacar em relação às classes padrão,
+
+459
+00:20:21,280 --> 00:20:25,200
+as classes originais. Então eu sei que
+
+460
+00:20:24,080 --> 00:20:26,960
+no momento que eles recebem aqueles
+
+461
+00:20:25,200 --> 00:20:29,679
+estereótipos, eles têm um comportamento
+
+462
+00:20:26,960 --> 00:20:32,679
+um pouco diferente das classes
+
+463
+00:20:29,679 --> 00:20:32,679
+originais.
+
+464
+00:20:32,840 --> 00:20:37,240
+Ah, vamos falar um pouquinho sobre sobre
+
+465
+00:20:35,080 --> 00:20:39,640
+extensão dentro do conceito, dentro do
+
+466
+00:20:37,240 --> 00:20:42,640
+contexto de diagrama de perfis.
+
+467
+00:20:39,640 --> 00:20:45,799
+Para o diagrama de perfis, uma extensão
+
+468
+00:20:42,640 --> 00:20:47,679
+é um tipo de associação que é utilizada
+
+469
+00:20:45,799 --> 00:20:50,200
+para indicar que as propriedades de uma
+
+470
+00:20:47,679 --> 00:20:51,679
+metaclasse elas são estendidas através
+
+471
+00:20:50,200 --> 00:20:53,520
+do
+
+472
+00:20:51,679 --> 00:20:56,480
+estereótipo. Então aqui nós temos
+
+473
+00:20:53,520 --> 00:21:00,080
+exemplo. Aqui nós temos a metaclasse
+
+474
+00:20:56,480 --> 00:21:03,320
+Hector que recebeu stereotip metacass e
+
+475
+00:21:00,080 --> 00:21:05,400
+ela foi estendida criando uma nova
+
+476
+00:21:03,320 --> 00:21:07,640
+metaclasse que foi chamada internet
+
+477
+00:21:05,400 --> 00:21:10,559
+actor e recebeu o o estereótipo
+
+478
+00:21:07,640 --> 00:21:12,919
+stereotype. Isso significa que eu tenho
+
+479
+00:21:10,559 --> 00:21:16,120
+que usar essa metaclasse em conjunto com
+
+480
+00:21:12,919 --> 00:21:17,840
+a metaclasse actor, mas eu posso colocar
+
+481
+00:21:16,120 --> 00:21:20,720
+atores do meu modelo de caso de uso
+
+482
+00:21:17,840 --> 00:21:22,559
+utilizando o estereótipo internet actor.
+
+483
+00:21:20,720 --> 00:21:25,640
+Isso significa que eles representam um
+
+484
+00:21:22,559 --> 00:21:29,159
+ator especial, um ator que ah só pode
+
+485
+00:21:25,640 --> 00:21:33,120
+ser utilizado no contexto da
+
+486
+00:21:29,159 --> 00:21:36,480
+internet. Ah, para sistemas que são
+
+487
+00:21:33,120 --> 00:21:39,320
+acessados via internet, por
+
+488
+00:21:36,480 --> 00:21:41,679
+exemplo. Então, um ator com estereótipo
+
+489
+00:21:39,320 --> 00:21:44,440
+Internet Actor será será representado
+
+490
+00:21:41,679 --> 00:21:47,559
+dessa forma. O símbolo do ator permanece
+
+491
+00:21:44,440 --> 00:21:48,919
+o mesmo até aqui, porque isso aqui é só
+
+492
+00:21:47,559 --> 00:21:53,520
+por enquanto, isso é só um estereótipo
+
+493
+00:21:48,919 --> 00:21:55,480
+de texto. Mas além do nome do ator, ele
+
+494
+00:21:53,520 --> 00:21:58,440
+vai receber esse texto entre sinais de
+
+495
+00:21:55,480 --> 00:22:00,360
+menor e maior, internet actor. Para
+
+496
+00:21:58,440 --> 00:22:03,000
+destacar que isso é um ator especial,
+
+497
+00:22:00,360 --> 00:22:07,679
+não é um ator normal, é um ator que
+
+498
+00:22:03,000 --> 00:22:07,679
+utiliza o sistema via internet, por
+
+499
+00:22:08,440 --> 00:22:16,240
+exemplo. e eu posso criar ah desenhos
+
+500
+00:22:12,880 --> 00:22:18,799
+novos símbolos pros meus elementos
+
+501
+00:22:16,240 --> 00:22:22,400
+estereotipados. Para isso, eu posso
+
+502
+00:22:18,799 --> 00:22:24,600
+associar um desenho gráfico por meio de
+
+503
+00:22:22,400 --> 00:22:26,360
+uma associação de composição. Lembrando
+
+504
+00:22:24,600 --> 00:22:29,320
+que uma associação de composição
+
+505
+00:22:26,360 --> 00:22:31,279
+representa uma complementação do objeto
+
+506
+00:22:29,320 --> 00:22:35,640
+todo e o objeto parte. Então, nesse
+
+507
+00:22:31,279 --> 00:22:39,559
+caso, o desenho irá complementar eh o
+
+508
+00:22:35,640 --> 00:22:41,559
+conteúdo, no caso, do estereótipo
+
+509
+00:22:39,559 --> 00:22:46,440
+internet actor. Então, como vocês podem
+
+510
+00:22:41,559 --> 00:22:48,919
+notar, eu associei o desenho de um
+
+511
+00:22:46,440 --> 00:22:52,000
+desenho com de um ator, mas dessa vez
+
+512
+00:22:48,919 --> 00:22:53,320
+com um globo no lugar da cabeça normal,
+
+513
+00:22:52,000 --> 00:22:56,279
+por meio de uma associação de
+
+514
+00:22:53,320 --> 00:22:59,120
+composição. Então isso significa que
+
+515
+00:22:56,279 --> 00:23:03,080
+esse estereótipo, quando aplicado, irá
+
+516
+00:22:59,120 --> 00:23:06,760
+modificar o desenho padrão da ah do ator
+
+517
+00:23:03,080 --> 00:23:09,640
+normal. Então, em vez de utilizar um
+
+518
+00:23:06,760 --> 00:23:14,320
+bonequinho padrão para representar o
+
+519
+00:23:09,640 --> 00:23:16,480
+ator, eu vou utilizar esse desenho com o
+
+520
+00:23:14,320 --> 00:23:19,720
+a cabeça globalizada, representando um
+
+521
+00:23:16,480 --> 00:23:21,760
+globo terrestre.
+
+522
+00:23:19,720 --> 00:23:24,120
+Ah, então no momento que eu aplicar o
+
+523
+00:23:21,760 --> 00:23:26,320
+estereótipo Internet Actor, ao invés de
+
+524
+00:23:24,120 --> 00:23:30,520
+um ator normal, como eu falei, a imagem
+
+525
+00:23:26,320 --> 00:23:32,080
+que será utilizada será esta do ator com
+
+526
+00:23:30,520 --> 00:23:34,200
+a cabeça
+
+527
+00:23:32,080 --> 00:23:37,039
+globalizada, que é a imagem que foi
+
+528
+00:23:34,200 --> 00:23:39,159
+associada à aquele
+
+529
+00:23:37,039 --> 00:23:44,120
+estereótipo. E aqui eu tenho um exemplo
+
+530
+00:23:39,159 --> 00:23:46,159
+de um perfil ah que adapta
+
+531
+00:23:44,120 --> 00:23:49,039
+o o
+
+532
+00:23:46,159 --> 00:23:53,880
+metamodelo utilizado para criar modelos
+
+533
+00:23:49,039 --> 00:23:57,279
+de classe para sistemas de mensagens
+
+534
+00:23:53,880 --> 00:23:59,840
+assíncrons. Então esse perfil ele criou
+
+535
+00:23:57,279 --> 00:24:03,080
+quatro estereótipos a partir de
+
+536
+00:23:59,840 --> 00:24:06,200
+metaclasses que já existiam, no caso da
+
+537
+00:24:03,080 --> 00:24:08,640
+met da metaclasse class e da metaclasse
+
+538
+00:24:06,200 --> 00:24:11,640
+association.
+
+539
+00:24:08,640 --> 00:24:14,200
+Então, ã, eu estou estendendo a
+
+540
+00:24:11,640 --> 00:24:16,720
+metaclasse class, criando três
+
+541
+00:24:14,200 --> 00:24:19,000
+estereótipos para serem utilizados em
+
+542
+00:24:16,720 --> 00:24:20,200
+conjunto com ela. Então, eu criei um
+
+543
+00:24:19,000 --> 00:24:23,159
+estereótipo
+
+544
+00:24:20,200 --> 00:24:26,000
+message qui, hum, como se errado,
+
+545
+00:24:23,159 --> 00:24:29,720
+message co representa uma fila de
+
+546
+00:24:26,000 --> 00:24:32,960
+mensagens que deverão ser eh recebidas,
+
+547
+00:24:29,720 --> 00:24:35,279
+que deverão ser atendidas.
+
+548
+00:24:32,960 --> 00:24:36,960
+H, um stereotipo producer que representa
+
+549
+00:24:35,279 --> 00:24:39,480
+o produtor dessas
+
+550
+00:24:36,960 --> 00:24:42,559
+mensagens, uma classe que irá produzir
+
+551
+00:24:39,480 --> 00:24:43,960
+essas mensagens e o estereótipo consumer
+
+552
+00:24:42,559 --> 00:24:46,279
+que representa uma classe que
+
+553
+00:24:43,960 --> 00:24:47,200
+representará o consumidor que irá ler
+
+554
+00:24:46,279 --> 00:24:49,880
+essas
+
+555
+00:24:47,200 --> 00:24:52,039
+mensagens. Eles possuem atributos
+
+556
+00:24:49,880 --> 00:24:54,679
+particulares como o tamanho máximo da
+
+557
+00:24:52,039 --> 00:24:57,399
+fila de mensagens e o tipo de fila, se
+
+558
+00:24:54,679 --> 00:24:59,080
+vai ser uma FIFA, uma LIFA e assim vai.
+
+559
+00:24:57,399 --> 00:25:01,520
+E eu tenho um estereótipo que representa
+
+560
+00:24:59,080 --> 00:25:05,200
+as associações que podem ser aplicadas a
+
+561
+00:25:01,520 --> 00:25:08,200
+essas ã essas classes estereotipadas,
+
+562
+00:25:05,200 --> 00:25:10,559
+que é o co que eu chamei de coinding e
+
+563
+00:25:08,200 --> 00:25:13,880
+que contém o exterior, um atributo para
+
+564
+00:25:10,559 --> 00:25:17,480
+determinar o tipo de ligação ã que vai
+
+565
+00:25:13,880 --> 00:25:19,559
+ser utilizada para essas
+
+566
+00:25:17,480 --> 00:25:22,640
+mensagens. Então isso aqui é um exemplo
+
+567
+00:25:19,559 --> 00:25:24,799
+de um exemplo simples de perfil para
+
+568
+00:25:22,640 --> 00:25:28,760
+sistemas assíncronas.
+
+569
+00:25:24,799 --> 00:25:30,760
+E nós concluímos mais essa aula sobre o
+
+570
+00:25:28,760 --> 00:25:35,039
+ML. Nós concluímos essa aula sobre o
+
+571
+00:25:30,760 --> 00:25:37,360
+diagrama de perfis. Ah, eu espero que
+
+572
+00:25:35,039 --> 00:25:39,200
+vocês tenham gostado dessa aula. Espero
+
+573
+00:25:37,360 --> 00:25:41,600
+que vocês tenham considerado essa aula
+
+574
+00:25:39,200 --> 00:25:43,760
+válida. Se vocês gostaram desse vídeo,
+
+575
+00:25:41,600 --> 00:25:46,279
+então eu peço que vocês curtam e
+
+576
+00:25:43,760 --> 00:25:49,000
+compartilhem esse vídeo com quem vocês
+
+577
+00:25:46,279 --> 00:25:51,000
+acreditem que possa se interessar.
+
+578
+00:25:49,000 --> 00:25:52,960
+E se você ainda não estão não estão
+
+579
+00:25:51,000 --> 00:25:55,720
+inscritos no canal,
+
+580
+00:25:52,960 --> 00:25:57,960
+eu peço que vocês se
+
+581
+00:25:55,720 --> 00:26:01,240
+inscrevam. Eu agradeço a atenção de
+
+582
+00:25:57,960 --> 00:26:04,240
+vocês. Nós nos vemos em outras aulas.
+
+583
+00:26:01,240 --> 00:26:04,240
+Obrigado pela atenção.
+

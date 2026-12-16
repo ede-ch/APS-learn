@@ -1,0 +1,2048 @@
+1
+00:00:05,960 --> 00:00:10,000
+Olá sejam bem-vindos ao canal engenharia
+
+2
+00:00:07,960 --> 00:00:12,000
+de software com ênfase uml Eu sou
+
+3
+00:00:10,000 --> 00:00:13,559
+professor julan gedes e eu já atuo na
+
+4
+00:00:12,000 --> 00:00:15,759
+área de modelagem de software há vários
+
+5
+00:00:13,559 --> 00:00:17,560
+anos eu tenho quatro livros publicados
+
+6
+00:00:15,759 --> 00:00:19,080
+sobre o assunto e eu já ministrei
+
+7
+00:00:17,560 --> 00:00:20,800
+diversas palestras e cursos técnicos
+
+8
+00:00:19,080 --> 00:00:23,640
+sobre modelagem de software utilizando a
+
+9
+00:00:20,800 --> 00:00:26,519
+linguagem uml na aula de hoje eu vou
+
+10
+00:00:23,640 --> 00:00:29,480
+iniciar o tema referente ao diagrama de
+
+11
+00:00:26,519 --> 00:00:31,360
+classes esse tema é bastante extenso o
+
+12
+00:00:29,480 --> 00:00:34,320
+diagrama de de classe possui muitos
+
+13
+00:00:31,360 --> 00:00:37,079
+recursos então eu vou dividir ele em
+
+14
+00:00:34,320 --> 00:00:39,399
+diversas aulas na verdade eu já comecei
+
+15
+00:00:37,079 --> 00:00:41,320
+a tratar sobre o diagrama de classes na
+
+16
+00:00:39,399 --> 00:00:43,079
+aula denominada introdução ao diagrama
+
+17
+00:00:41,320 --> 00:00:44,559
+de classes mas essa aula era
+
+18
+00:00:43,079 --> 00:00:46,879
+essencialmente uma revisão sobre
+
+19
+00:00:44,559 --> 00:00:48,840
+orientação objetos a partir de agora eu
+
+20
+00:00:46,879 --> 00:00:52,120
+vou tratar sobre o diagrama de classes
+
+21
+00:00:48,840 --> 00:00:54,840
+propriamente dito Então vamos dar início
+
+22
+00:00:52,120 --> 00:00:54,840
+à nossa
+
+23
+00:00:55,440 --> 00:01:00,680
+aula eu gosto sempre de fazer uma
+
+24
+00:00:57,719 --> 00:01:03,079
+pequena propaganda eu já ministrei aliás
+
+25
+00:01:00,680 --> 00:01:05,199
+eu já publiquei quatro livros sobre o
+
+26
+00:01:03,079 --> 00:01:08,159
+assunto o meu primeiro livro foi o m uma
+
+27
+00:01:05,199 --> 00:01:12,680
+abordagem prática que tratava sobre a ml
+
+28
+00:01:08,159 --> 00:01:16,560
+P5 mas já abordava o ml2 no final do do
+
+29
+00:01:12,680 --> 00:01:19,400
+do livro depois eu lancei o meu livro O
+
+30
+00:01:16,560 --> 00:01:22,759
+MR2 guia de consulta rápida Poucos Anos
+
+31
+00:01:19,400 --> 00:01:24,280
+depois eu lancei o MR2 guia prático e
+
+32
+00:01:22,759 --> 00:01:26,280
+finalmente eu lancei o meu livro mais
+
+33
+00:01:24,280 --> 00:01:28,159
+completo que é o m2 uma abordagem
+
+34
+00:01:26,280 --> 00:01:30,840
+prática que se encontra atualmente na
+
+35
+00:01:28,159 --> 00:01:33,759
+terceira Edição mas vamos ao
+
+36
+00:01:30,840 --> 00:01:37,600
+conteúdo Aqui nós temos um exemplo de
+
+37
+00:01:33,759 --> 00:01:41,040
+classe uml uma classe uml Como já foi
+
+38
+00:01:37,600 --> 00:01:43,079
+visto no vídeo anterior ela possui na
+
+39
+00:01:41,040 --> 00:01:47,520
+verdade ela possui cinco divisões mas é
+
+40
+00:01:43,079 --> 00:01:50,360
+mais comums nós ã vermos ã classes com
+
+41
+00:01:47,520 --> 00:01:52,159
+três divisões as duas últimas são
+
+42
+00:01:50,360 --> 00:01:54,840
+bastante raras Mas elas vão ser
+
+43
+00:01:52,159 --> 00:01:58,000
+ensinadas em vídeos mais avançados nesse
+
+44
+00:01:54,840 --> 00:02:00,079
+canal bom mas então a primeira divisão
+
+45
+00:01:58,000 --> 00:02:02,200
+contém o nome da classe no caso é a
+
+46
+00:02:00,079 --> 00:02:04,520
+classe conta comum a terceira divisão
+
+47
+00:02:02,200 --> 00:02:06,680
+contém os atributos da classe ou seja as
+
+48
+00:02:04,520 --> 00:02:09,440
+características dos objetos dessa classe
+
+49
+00:02:06,680 --> 00:02:11,920
+e a terceira divisão contém os as
+
+50
+00:02:09,440 --> 00:02:14,680
+operações como são chamados os métodos
+
+51
+00:02:11,920 --> 00:02:14,680
+na oml
+
+52
+00:02:15,000 --> 00:02:20,440
+Ah então como eu falei em geral é mais
+
+53
+00:02:18,480 --> 00:02:22,959
+comum enxergar classes com essas três
+
+54
+00:02:20,440 --> 00:02:26,560
+divisões as outras duas são bastante
+
+55
+00:02:22,959 --> 00:02:28,840
+raras bom então ah o nome da classe é a
+
+56
+00:02:26,560 --> 00:02:31,080
+única é a única informação realmente
+
+57
+00:02:28,840 --> 00:02:34,160
+obrigatória uma vez que podem haver
+
+58
+00:02:31,080 --> 00:02:36,920
+classes abstratas a partir das quais eh
+
+59
+00:02:34,160 --> 00:02:39,720
+outras classes podem ser
+
+60
+00:02:36,920 --> 00:02:43,400
+especializadas Mas normalmente ah
+
+61
+00:02:39,720 --> 00:02:45,640
+classes umr possuem atributos e ou
+
+62
+00:02:43,400 --> 00:02:48,000
+métodos bom vamos tratar então da
+
+63
+00:02:45,640 --> 00:02:51,200
+primeira divisão
+
+64
+00:02:48,000 --> 00:02:53,640
+ah na verdade a primeira informação que
+
+65
+00:02:51,200 --> 00:02:57,519
+existe tanto para atributos ou métodos é
+
+66
+00:02:53,640 --> 00:03:00,360
+a visibilidade que é essa informação que
+
+67
+00:02:57,519 --> 00:03:03,799
+fica bem à esquerda antes antes do nome
+
+68
+00:03:00,360 --> 00:03:07,040
+do atributo ah os atributos eles podem
+
+69
+00:03:03,799 --> 00:03:10,920
+ter visibilidade privada
+
+70
+00:03:07,040 --> 00:03:14,000
+protegida pública ou de pacote
+
+71
+00:03:10,920 --> 00:03:18,120
+eh essencialmente a visibilidade
+
+72
+00:03:14,000 --> 00:03:20,599
+determina que tipo de objeto pode ver o
+
+73
+00:03:18,120 --> 00:03:21,799
+conteúdo de um atributo ou solicitar a
+
+74
+00:03:20,599 --> 00:03:24,760
+execução de um
+
+75
+00:03:21,799 --> 00:03:27,720
+método em geral a atributos eles são
+
+76
+00:03:24,760 --> 00:03:30,360
+privados ou protegidos enquanto que os
+
+77
+00:03:27,720 --> 00:03:33,519
+métodos ou operações costumam ser
+
+78
+00:03:30,360 --> 00:03:36,560
+públicas mas basicamente h quando um
+
+79
+00:03:33,519 --> 00:03:38,560
+atributo ele é privado isso significa
+
+80
+00:03:36,560 --> 00:03:40,799
+que o atributo só pode ser visto por
+
+81
+00:03:38,560 --> 00:03:44,000
+objetos da classe se ele for protegido
+
+82
+00:03:40,799 --> 00:03:46,760
+como é esse caso o atributo só poderá
+
+83
+00:03:44,000 --> 00:03:49,120
+ser visto por objetos da classe ou
+
+84
+00:03:46,760 --> 00:03:52,360
+objetos de classes derivadas a partir
+
+85
+00:03:49,120 --> 00:03:55,079
+dela e se ele for público qualquer
+
+86
+00:03:52,360 --> 00:03:59,040
+objeto de qualquer classe consegue H
+
+87
+00:03:55,079 --> 00:04:01,799
+enxergar o método ou atributo em geral
+
+88
+00:03:59,040 --> 00:04:03,599
+atributos não são públicos porque isso
+
+89
+00:04:01,799 --> 00:04:08,280
+sacrifica
+
+90
+00:04:03,599 --> 00:04:11,680
+a a capsular hum o encapsulamento da
+
+91
+00:04:08,280 --> 00:04:15,040
+classe eh e também tem a visibilidade
+
+92
+00:04:11,680 --> 00:04:18,519
+pacote que permite que somente objetos
+
+93
+00:04:15,040 --> 00:04:21,359
+do pacote tenham acesso ao atributo ao
+
+94
+00:04:18,519 --> 00:04:22,880
+método bom então esses os atributos da
+
+95
+00:04:21,359 --> 00:04:25,720
+classe conta comum eles são todos
+
+96
+00:04:22,880 --> 00:04:28,280
+protegidos vocês vão entender por disso
+
+97
+00:04:25,720 --> 00:04:30,919
+ao longo desses vídeos
+
+98
+00:04:28,280 --> 00:04:33,160
+ah a a segunda informação é o nome do
+
+99
+00:04:30,919 --> 00:04:35,360
+atributo propriamente dito no caso o
+
+100
+00:04:33,160 --> 00:04:36,880
+primeiro é número da conta o segundo
+
+101
+00:04:35,360 --> 00:04:40,039
+abertura da conta o terceiro fechamento
+
+102
+00:04:36,880 --> 00:04:42,440
+da conta o quarto a situação da conta o
+
+103
+00:04:40,039 --> 00:04:44,800
+quinto assen da conta e o sexto o saldo
+
+104
+00:04:42,440 --> 00:04:47,720
+da conta depois vem o símbolo de dois
+
+105
+00:04:44,800 --> 00:04:50,400
+pontos e o tipo do atributo no caso o
+
+106
+00:04:47,720 --> 00:04:52,720
+número da conta é do tipo long abertura
+
+107
+00:04:50,400 --> 00:04:54,520
+e fechamento da conta são do tipo date
+
+108
+00:04:52,720 --> 00:04:56,160
+situação da conta é do tipo inteiro
+
+109
+00:04:54,520 --> 00:04:58,520
+senha da conta também é do tipo inteiro
+
+110
+00:04:56,160 --> 00:05:01,400
+salo da conta é do tipo Double então
+
+111
+00:04:58,520 --> 00:05:03,840
+quando o atributo eh quando o tipo do
+
+112
+00:05:01,400 --> 00:05:06,360
+atributo está escrito em minúsculo ele é
+
+113
+00:05:03,840 --> 00:05:08,479
+um tipo primitivo ele vem definido com a
+
+114
+00:05:06,360 --> 00:05:11,400
+linguagem quando ele inicia com
+
+115
+00:05:08,479 --> 00:05:17,319
+maiúsculo significa que na verdade o
+
+116
+00:05:11,400 --> 00:05:20,880
+atributo ã se refere a um tipo de uma
+
+117
+00:05:17,319 --> 00:05:23,160
+classe o valor que ele armazena na
+
+118
+00:05:20,880 --> 00:05:26,680
+verdade está definido em uma classe
+
+119
+00:05:23,160 --> 00:05:28,639
+contida no próprio modelo ou então em um
+
+120
+00:05:26,680 --> 00:05:30,560
+pacote a partir do qual ele foi
+
+121
+00:05:28,639 --> 00:05:34,000
+exportado
+
+122
+00:05:30,560 --> 00:05:36,199
+bom a terceira divisão contém o as
+
+123
+00:05:34,000 --> 00:05:39,520
+operações ou métodos Como já foi falado
+
+124
+00:05:36,199 --> 00:05:42,400
+então a o primeiro símbolo
+
+125
+00:05:39,520 --> 00:05:43,840
+e demonstra a visibilidade da operação
+
+126
+00:05:42,400 --> 00:05:46,680
+Normalmente eles são públicos que é
+
+127
+00:05:43,840 --> 00:05:48,400
+representado pelo símbolo de mais eh
+
+128
+00:05:46,680 --> 00:05:49,800
+depois vem o nome da operação
+
+129
+00:05:48,400 --> 00:05:53,479
+propriamente
+
+130
+00:05:49,800 --> 00:05:55,479
+dito em seguida vem o retorno daquela
+
+131
+00:05:53,479 --> 00:05:58,639
+operação o tipo de valor que é retornado
+
+132
+00:05:55,479 --> 00:06:00,960
+Após a execução daquela operação então
+
+133
+00:05:58,639 --> 00:06:03,160
+Aqui nós temos diversos operações Abrir
+
+134
+00:06:00,960 --> 00:06:04,880
+conta consultar conta validar 100 emitir
+
+135
+00:06:03,160 --> 00:06:09,280
+saldo emitir estrato sacar valor
+
+136
+00:06:04,880 --> 00:06:11,479
+depositar valor e encerrar conta bom
+
+137
+00:06:09,280 --> 00:06:15,120
+eh eu vou falar um pouquinho sobre
+
+138
+00:06:11,479 --> 00:06:16,919
+assinaturas das operações na verdade eh
+
+139
+00:06:15,120 --> 00:06:19,120
+as assinaturas das operações elas não
+
+140
+00:06:16,919 --> 00:06:23,120
+são obrigatórias Mas elas são bastante
+
+141
+00:06:19,120 --> 00:06:25,360
+úteis úteis elas basicamente elas
+
+142
+00:06:23,120 --> 00:06:27,880
+representam a lista de argumentos a
+
+143
+00:06:25,360 --> 00:06:32,080
+lista de parâmetros que uma operação ou
+
+144
+00:06:27,880 --> 00:06:37,639
+seja o método eh recebe para poder
+
+145
+00:06:32,080 --> 00:06:41,720
+executar e o valor de retorno que ela
+
+146
+00:06:37,639 --> 00:06:45,960
+apresenta quando ela é concluída
+
+147
+00:06:41,720 --> 00:06:49,000
+ã Isso é opcional certo eh não é
+
+148
+00:06:45,960 --> 00:06:52,160
+obrigatório Mas como eu disse eu costumo
+
+149
+00:06:49,000 --> 00:06:54,840
+representar eu acho útil útil eh Em
+
+150
+00:06:52,160 --> 00:06:57,639
+algumas situações
+
+151
+00:06:54,840 --> 00:06:59,759
+eh o método pode receber muitos
+
+152
+00:06:57,639 --> 00:07:02,479
+parâmetros isso pode deixar a classe se
+
+153
+00:06:59,759 --> 00:07:05,599
+larga em diagramas que T muitas classes
+
+154
+00:07:02,479 --> 00:07:08,479
+isso pode prejudicar a visibilidade do
+
+155
+00:07:05,599 --> 00:07:09,960
+Diagrama como um todo se bem que métodos
+
+156
+00:07:08,479 --> 00:07:12,599
+com muitos parâmetros muitas vezes
+
+157
+00:07:09,960 --> 00:07:14,599
+caracterizam um tipo de ma cheiro Mas de
+
+158
+00:07:12,599 --> 00:07:16,840
+qualquer forma Esse é um dos argumentos
+
+159
+00:07:14,599 --> 00:07:19,319
+para que a lista de argumento a lista
+
+160
+00:07:16,840 --> 00:07:22,240
+assinatura das operações seja suprimida
+
+161
+00:07:19,319 --> 00:07:24,280
+eu pessoalmente prefiro sempre declarar
+
+162
+00:07:22,240 --> 00:07:27,759
+a assinatura das operações sempre que
+
+163
+00:07:24,280 --> 00:07:30,479
+possível mas ela não é obrigatória então
+
+164
+00:07:27,759 --> 00:07:32,639
+Aqui nós temos um exemplo de
+
+165
+00:07:30,479 --> 00:07:35,280
+métodos com assinatura das operações
+
+166
+00:07:32,639 --> 00:07:38,680
+então eu consigo ver aqui que o método
+
+167
+00:07:35,280 --> 00:07:41,520
+Abrir conta recebe com parâmetro inteiro
+
+168
+00:07:38,680 --> 00:07:44,680
+e retorna um long que é o número da
+
+169
+00:07:41,520 --> 00:07:47,000
+conta criada o método consultar conta
+
+170
+00:07:44,680 --> 00:07:49,240
+recebe um l que é o número da conta ser
+
+171
+00:07:47,000 --> 00:07:53,039
+consultada retorno inteiro e
+
+172
+00:07:49,240 --> 00:07:55,120
+identificando se o método foi executado
+
+173
+00:07:53,039 --> 00:07:58,240
+com sucesso ou não poderia ser um tipo
+
+174
+00:07:55,120 --> 00:08:00,599
+boolean ao invés do inteiro o método vai
+
+175
+00:07:58,240 --> 00:08:02,560
+dar senha recebe o inteiro que é a senha
+
+176
+00:08:00,599 --> 00:08:06,680
+propriamente dita e retorno o inteiro
+
+177
+00:08:02,560 --> 00:08:10,759
+dizendo se informando se a senha é
+
+178
+00:08:06,680 --> 00:08:12,639
+válida ou não ã o o método emitir saldo
+
+179
+00:08:10,759 --> 00:08:15,280
+não recebe parâmetros mas retorna um
+
+180
+00:08:12,639 --> 00:08:18,520
+double que é o saldo propriamente dito o
+
+181
+00:08:15,280 --> 00:08:22,440
+método emitir emitir extrato recebe dois
+
+182
+00:08:18,520 --> 00:08:24,440
+valores do tipo date retorna um string o
+
+183
+00:08:22,440 --> 00:08:27,120
+método sacar valor recebe um double e
+
+184
+00:08:24,440 --> 00:08:29,680
+retorna O inteiro o método depositar
+
+185
+00:08:27,120 --> 00:08:31,199
+valor recebe um long e um double o long
+
+186
+00:08:29,680 --> 00:08:33,959
+é o número da conta e o Double é o valor
+
+187
+00:08:31,199 --> 00:08:36,440
+a depositar e retorno inteiro informando
+
+188
+00:08:33,959 --> 00:08:38,599
+se foi possível ou não eh concluir o
+
+189
+00:08:36,440 --> 00:08:40,240
+depósito e o método encerrar conta
+
+190
+00:08:38,599 --> 00:08:41,880
+recebe um long o número da conta
+
+191
+00:08:40,240 --> 00:08:44,600
+encerrar e retorna O inteiro
+
+192
+00:08:41,880 --> 00:08:46,120
+demonstrando se a conta foi encerrada
+
+193
+00:08:44,600 --> 00:08:48,160
+com
+
+194
+00:08:46,120 --> 00:08:51,360
+sucesso bom
+
+195
+00:08:48,160 --> 00:08:55,160
+ah os atributos também podem receber
+
+196
+00:08:51,360 --> 00:08:57,839
+alguns detalhamentos algumas informações
+
+197
+00:08:55,160 --> 00:09:00,800
+extras essas informações podem ser do
+
+198
+00:08:57,839 --> 00:09:02,760
+tipo valores iniciais multiplicidade E
+
+199
+00:09:00,800 --> 00:09:06,959
+se o atributo é derivado um atributo
+
+200
+00:09:02,760 --> 00:09:10,360
+derivado é um atributo que eh recebe a o
+
+201
+00:09:06,959 --> 00:09:12,079
+resultado de algum cálculo ou H ele
+
+202
+00:09:10,360 --> 00:09:15,760
+recebe algum tipo de
+
+203
+00:09:12,079 --> 00:09:18,399
+atribuição ao longo da execução de um
+
+204
+00:09:15,760 --> 00:09:21,160
+método Então vamos ver alguns exemplos
+
+205
+00:09:18,399 --> 00:09:24,760
+disso então vocês podem notar aqui que a
+
+206
+00:09:21,160 --> 00:09:27,399
+classe conta comum passou a aos
+
+207
+00:09:24,760 --> 00:09:30,200
+atributos dessa classe passaram
+
+208
+00:09:27,399 --> 00:09:32,800
+a representar a algumas informações
+
+209
+00:09:30,200 --> 00:09:36,120
+extras então por exemplo o saldo da
+
+210
+00:09:32,800 --> 00:09:39,399
+conta ele tem o valor inicial zero
+
+211
+00:09:36,120 --> 00:09:41,279
+quando a conta é criada o valor inicial
+
+212
+00:09:39,399 --> 00:09:43,519
+da conta vai ser do saldo da conta vai
+
+213
+00:09:41,279 --> 00:09:45,160
+ser zero a mesma coisa vale com o
+
+214
+00:09:43,519 --> 00:09:48,519
+atributo de situação da conta ele tem o
+
+215
+00:09:45,160 --> 00:09:51,160
+valor inicial um Isso significa que
+
+216
+00:09:48,519 --> 00:09:52,720
+quando a conta for criada a situação da
+
+217
+00:09:51,160 --> 00:09:54,399
+conta vai ser igual a um ou seja ela
+
+218
+00:09:52,720 --> 00:09:57,680
+está ativa
+
+219
+00:09:54,399 --> 00:10:01,880
+ã o saldo da conta ele também tem uma
+
+220
+00:09:57,680 --> 00:10:03,839
+barra na frente uma barra transversal
+
+221
+00:10:01,880 --> 00:10:07,800
+Isso significa que
+
+222
+00:10:03,839 --> 00:10:11,160
+eh esse atributo ele é ele recebe o
+
+223
+00:10:07,800 --> 00:10:13,040
+resultado de cálculos ao longo do do
+
+224
+00:10:11,160 --> 00:10:15,000
+processamento dessa classe ao longo dos
+
+225
+00:10:13,040 --> 00:10:17,040
+métodos dessa que são executados pelos
+
+226
+00:10:15,000 --> 00:10:18,959
+objetos dessa classe então o sal da
+
+227
+00:10:17,040 --> 00:10:21,720
+conta ele precisa ser recalculado sempre
+
+228
+00:10:18,959 --> 00:10:24,000
+que for feito um depósito ou um saque
+
+229
+00:10:21,720 --> 00:10:27,240
+também os atributos abertura da conta e
+
+230
+00:10:24,000 --> 00:10:29,320
+fechamento da conta possuem uma barra na
+
+231
+00:10:27,240 --> 00:10:32,640
+frente do seu nome Isso significa que
+
+232
+00:10:29,320 --> 00:10:35,959
+que eles também vão vão receber um algum
+
+233
+00:10:32,640 --> 00:10:37,839
+valor vai ser atribuído a eles Ou eles
+
+234
+00:10:35,959 --> 00:10:40,880
+vão ser calculados no caso
+
+235
+00:10:37,839 --> 00:10:43,360
+h a data de abertura da conta e a data
+
+236
+00:10:40,880 --> 00:10:47,000
+de fechamento da conta serão tomadas do
+
+237
+00:10:43,360 --> 00:10:49,279
+sistema ainda o atributo fechamento da
+
+238
+00:10:47,000 --> 00:10:50,880
+conta possui este valor aqui entre
+
+239
+00:10:49,279 --> 00:10:53,680
+colchetes
+
+240
+00:10:50,880 --> 00:10:56,519
+0.1 Isto é a
+
+241
+00:10:53,680 --> 00:10:58,440
+multiplicidade do atributo Isso
+
+242
+00:10:56,519 --> 00:11:01,880
+significa que esse atributo pode ter
+
+243
+00:10:58,440 --> 00:11:04,279
+nenhum ou um valor Por que nenhum porque
+
+244
+00:11:01,880 --> 00:11:06,519
+quando a conta é criada ela não foi
+
+245
+00:11:04,279 --> 00:11:08,519
+fechada ainda ela não foi encerrada
+
+246
+00:11:06,519 --> 00:11:10,920
+então por isso que tem esse valor zero
+
+247
+00:11:08,519 --> 00:11:14,880
+que ela pode ter ela pode não ter nenhum
+
+248
+00:11:10,920 --> 00:11:17,240
+valor Ou no máximo um que vai conter Vai
+
+249
+00:11:14,880 --> 00:11:19,360
+representar a data do encerramento da
+
+250
+00:11:17,240 --> 00:11:22,560
+conta então isso aqui são alguns
+
+251
+00:11:19,360 --> 00:11:25,760
+exemplos de detalhamento dos
+
+252
+00:11:22,560 --> 00:11:28,959
+atributos vamos falar sobre associações
+
+253
+00:11:25,760 --> 00:11:30,480
+existem diversos tipos de associações no
+
+254
+00:11:28,959 --> 00:11:33,360
+dia diagrama de classe nós vamos ver
+
+255
+00:11:30,480 --> 00:11:36,200
+algumas delas então
+
+256
+00:11:33,360 --> 00:11:38,480
+ah associações basicamente representam
+
+257
+00:11:36,200 --> 00:11:42,600
+relacionamentos que ocorre entre os
+
+258
+00:11:38,480 --> 00:11:45,760
+objetos das classes então uma associação
+
+259
+00:11:42,600 --> 00:11:49,320
+ela estabelece que existe um vínculo
+
+260
+00:11:45,760 --> 00:11:51,360
+entre objetos de uma ou mais classes e
+
+261
+00:11:49,320 --> 00:11:53,880
+esses vínculos permitem que informações
+
+262
+00:11:51,360 --> 00:11:56,079
+sejam compartilhadas Que métodos sejam
+
+263
+00:11:53,880 --> 00:11:59,680
+disparados Entre esses objetos e que
+
+264
+00:11:56,079 --> 00:12:01,040
+eles colaborem ah durante a execução dos
+
+265
+00:11:59,680 --> 00:12:04,160
+processos do
+
+266
+00:12:01,040 --> 00:12:06,560
+sistema Então vamos iniciar a falar
+
+267
+00:12:04,160 --> 00:12:08,880
+sobre os tipos de associações existe a
+
+268
+00:12:06,560 --> 00:12:11,600
+associação unária também chamada de
+
+269
+00:12:08,880 --> 00:12:15,760
+associação reflexiva ela ocorre quando
+
+270
+00:12:11,600 --> 00:12:18,720
+um objeto de uma classe está associado a
+
+271
+00:12:15,760 --> 00:12:21,399
+um ou mais objetos da mesma
+
+272
+00:12:18,720 --> 00:12:23,240
+classe então Aqui nós temos um exemplo
+
+273
+00:12:21,399 --> 00:12:26,199
+de uma associação unária Aqui nós temos
+
+274
+00:12:23,240 --> 00:12:28,720
+a classe funcionária funcionário que tem
+
+275
+00:12:26,199 --> 00:12:30,600
+o atributo nome do tipo string e vocês
+
+276
+00:12:28,720 --> 00:12:33,079
+vão notar que existe uma linha que parte
+
+277
+00:12:30,600 --> 00:12:35,680
+da classe funcionário e atinge a própria
+
+278
+00:12:33,079 --> 00:12:39,920
+classe funcionário essa linha representa
+
+279
+00:12:35,680 --> 00:12:42,279
+a associação ela determina que um objeto
+
+280
+00:12:39,920 --> 00:12:45,040
+da classe funcionário está ligado a
+
+281
+00:12:42,279 --> 00:12:48,440
+nenhum ou muitos objetos da classe
+
+282
+00:12:45,040 --> 00:12:51,839
+funcionário da própria classe bom
+
+283
+00:12:48,440 --> 00:12:54,399
+Ah aqui você vocês percebem que existe
+
+284
+00:12:51,839 --> 00:12:57,240
+esse número 0 p ponto
+
+285
+00:12:54,399 --> 00:12:59,639
+asterisco Isto é a multiplicidade da
+
+286
+00:12:57,240 --> 00:13:01,720
+associação que não é a mesma coisa que é
+
+287
+00:12:59,639 --> 00:13:03,480
+multiplicidade do atributo a
+
+288
+00:13:01,720 --> 00:13:05,480
+multiplicidade da associação ela
+
+289
+00:13:03,480 --> 00:13:08,760
+determina a quantidade de objetos que
+
+290
+00:13:05,480 --> 00:13:11,839
+estão envolvidos em uma extremidade da
+
+291
+00:13:08,760 --> 00:13:14,519
+associação então aqui eu sei que podem
+
+292
+00:13:11,839 --> 00:13:16,600
+haver nenhum ou muitos objetos
+
+293
+00:13:14,519 --> 00:13:19,360
+envolvidos nessa extremidade da
+
+294
+00:13:16,600 --> 00:13:22,680
+associação quando não existe a
+
+295
+00:13:19,360 --> 00:13:26,000
+multiplicidade como quando ocorre nessa
+
+296
+00:13:22,680 --> 00:13:28,279
+extremidade da associação se sabe que
+
+297
+00:13:26,000 --> 00:13:31,079
+ela é no mínimo um no máximo um que
+
+298
+00:13:28,279 --> 00:13:34,199
+somente um objeto está envolvido nessa
+
+299
+00:13:31,079 --> 00:13:38,560
+extremidade da associação dessa da
+
+300
+00:13:34,199 --> 00:13:41,519
+associação e esse texto aqui chefia é o
+
+301
+00:13:38,560 --> 00:13:44,519
+rótulo da associação ele serve
+
+302
+00:13:41,519 --> 00:13:47,920
+para facilitar a compreensão da função
+
+303
+00:13:44,519 --> 00:13:51,120
+daquela Associação Então esta Associação
+
+304
+00:13:47,920 --> 00:13:53,959
+nária poderia se ler da seguinte maneira
+
+305
+00:13:51,120 --> 00:13:56,560
+um funcionário chefia nenhum ou muitos
+
+306
+00:13:53,959 --> 00:13:59,079
+funcionários e um funcionário é chefiado
+
+307
+00:13:56,560 --> 00:14:02,120
+por um e somente um funcionário ISO
+
+308
+00:13:59,079 --> 00:14:03,720
+signica que um funcionário pode chefar
+
+309
+00:14:02,120 --> 00:14:06,639
+nenhum ou muitos
+
+310
+00:14:03,720 --> 00:14:08,600
+funcionários mas um funcionário só pode
+
+311
+00:14:06,639 --> 00:14:10,680
+ter um chefe
+
+312
+00:14:08,600 --> 00:14:13,279
+imediato certo então isso aqui é um
+
+313
+00:14:10,680 --> 00:14:16,160
+exemplo de associação
+
+314
+00:14:13,279 --> 00:14:18,160
+unária bom falar um pouquinho mais sobre
+
+315
+00:14:16,160 --> 00:14:20,279
+multiplicidade como eu falei a
+
+316
+00:14:18,160 --> 00:14:22,279
+multiplicidade determina a quantidade de
+
+317
+00:14:20,279 --> 00:14:24,639
+objetos envolvidos em uma extremidade de
+
+318
+00:14:22,279 --> 00:14:26,079
+uma associação E como eu já tinha dito
+
+319
+00:14:24,639 --> 00:14:28,480
+quando a multiplicidade não está
+
+320
+00:14:26,079 --> 00:14:30,079
+explícita ela é no mínimo um no máximo
+
+321
+00:14:28,480 --> 00:14:32,880
+um
+
+322
+00:14:30,079 --> 00:14:35,399
+então isso significa que somente um
+
+323
+00:14:32,880 --> 00:14:36,920
+objeto de um lado da sucessão se
+
+324
+00:14:35,399 --> 00:14:39,600
+relaciona com os objetos da outra
+
+325
+00:14:36,920 --> 00:14:43,000
+serenidade
+
+326
+00:14:39,600 --> 00:14:46,240
+Ah aqui essa tabela ela representa
+
+327
+00:14:43,000 --> 00:14:49,000
+alguns tipos de multiplicidade ela não é
+
+328
+00:14:46,240 --> 00:14:49,639
+exaustiva podem ter vários outros tipos
+
+329
+00:14:49,000 --> 00:14:52,519
+de
+
+330
+00:14:49,639 --> 00:14:55,000
+multiplicidade então Aqui nós temos a
+
+331
+00:14:52,519 --> 00:14:56,320
+multiplicidade alguns exemplos O
+
+332
+00:14:55,000 --> 00:15:00,240
+primeiro exemplo
+
+333
+00:14:56,320 --> 00:15:03,839
+0.1 significa que no mínimo Zero no
+
+334
+00:15:00,240 --> 00:15:07,120
+máximo um objeto está envolvido na
+
+335
+00:15:03,839 --> 00:15:08,440
+extremidade da associação um somente um
+
+336
+00:15:07,120 --> 00:15:11,639
+objeto está envolvido naquela
+
+337
+00:15:08,440 --> 00:15:13,720
+extremidade da associação zero p ponto
+
+338
+00:15:11,639 --> 00:15:15,480
+ponto asterisco ou seja no mínimo Zero
+
+339
+00:15:13,720 --> 00:15:18,240
+no máximo muitos objetos estão
+
+340
+00:15:15,480 --> 00:15:19,839
+envolvidos naquela extremidade da
+
+341
+00:15:18,240 --> 00:15:22,920
+associação
+
+342
+00:15:19,839 --> 00:15:25,560
+asterisco representa muitos
+
+343
+00:15:22,920 --> 00:15:27,519
+objetos Então muitos objetos estão
+
+344
+00:15:25,560 --> 00:15:30,279
+envolvidos naquela extremidade da
+
+345
+00:15:27,519 --> 00:15:32,000
+associação no mínimo um no máximo muitos
+
+346
+00:15:30,279 --> 00:15:34,720
+significa que no mínimo um no máximo
+
+347
+00:15:32,000 --> 00:15:37,720
+muitos objetos podem estar envolvidos na
+
+348
+00:15:34,720 --> 00:15:39,920
+extremidade da sução e no mínimo três no
+
+349
+00:15:37,720 --> 00:15:42,120
+máximo cinco no mínimo três do máximo
+
+350
+00:15:39,920 --> 00:15:44,440
+cinco objetos estão envolvidos naquela
+
+351
+00:15:42,120 --> 00:15:46,240
+extremidade da associação Mas pode haver
+
+352
+00:15:44,440 --> 00:15:48,959
+outros exemplos além
+
+353
+00:15:46,240 --> 00:15:51,720
+desses vou falar um pouquinho sobre
+
+354
+00:15:48,959 --> 00:15:55,519
+papéis papéis é uma informação Extra que
+
+355
+00:15:51,720 --> 00:15:57,279
+pode ser representada numa Associação Em
+
+356
+00:15:55,519 --> 00:16:00,160
+algumas situações ela pode ser bastante
+
+357
+00:15:57,279 --> 00:16:03,000
+útil basicamente papéis representam a
+
+358
+00:16:00,160 --> 00:16:05,440
+função que um objeto desempenha em uma
+
+359
+00:16:03,000 --> 00:16:07,720
+das extremidades da
+
+360
+00:16:05,440 --> 00:16:09,880
+associação então Aqui nós temos um
+
+361
+00:16:07,720 --> 00:16:12,120
+exemplo nós pegamos o mesmo exemplo da
+
+362
+00:16:09,880 --> 00:16:14,240
+associação Lun Ária anterior e
+
+363
+00:16:12,120 --> 00:16:16,639
+acrescentamos papéis aos objetos
+
+364
+00:16:14,240 --> 00:16:19,199
+envolvidos na associação então eu
+
+365
+00:16:16,639 --> 00:16:21,440
+consigo perceber que tem o texto chefe
+
+366
+00:16:19,199 --> 00:16:23,800
+nessa extremidade da associação e o
+
+367
+00:16:21,440 --> 00:16:26,519
+texto subordinado nessa outra é nessa
+
+368
+00:16:23,800 --> 00:16:29,560
+outra extremidade então ISO significa
+
+369
+00:16:26,519 --> 00:16:32,360
+que o objeto que estiver localizado
+
+370
+00:16:29,560 --> 00:16:34,759
+nessa extremidade da associação irá
+
+371
+00:16:32,360 --> 00:16:37,079
+desempenhar o papel de chefe enquanto
+
+372
+00:16:34,759 --> 00:16:39,399
+que o o objeto que estiver na outra
+
+373
+00:16:37,079 --> 00:16:42,199
+extremidade desempenhará o papel de
+
+374
+00:16:39,399 --> 00:16:44,360
+subordinado então papéis servem para
+
+375
+00:16:42,199 --> 00:16:48,000
+deixar mais claro qual é a função de um
+
+376
+00:16:44,360 --> 00:16:50,560
+objeto em uma determinada
+
+377
+00:16:48,000 --> 00:16:53,399
+Associação não são obrigatórios Mas
+
+378
+00:16:50,560 --> 00:16:55,959
+podem ser úteis em determinadas
+
+379
+00:16:53,399 --> 00:16:59,600
+situações e nós temos também a
+
+380
+00:16:55,959 --> 00:17:01,600
+associação binária Essa é a Associação
+
+381
+00:16:59,600 --> 00:17:04,480
+mais comum do diagrama de classes
+
+382
+00:17:01,600 --> 00:17:07,120
+basicamente ela ocorre quando um ã um
+
+383
+00:17:04,480 --> 00:17:10,120
+objeto de uma classe está associado a um
+
+384
+00:17:07,120 --> 00:17:13,839
+ou mais objetos de outra classe então
+
+385
+00:17:10,120 --> 00:17:16,839
+uma linha irá ligar as duas classes que
+
+386
+00:17:13,839 --> 00:17:19,880
+estão associadas então aqui eu tenho uma
+
+387
+00:17:16,839 --> 00:17:22,919
+classe chamada sócio e eu tenho uma
+
+388
+00:17:19,880 --> 00:17:24,760
+classe chamada dependente então aqui eu
+
+389
+00:17:22,919 --> 00:17:26,559
+estou dizendo que um sócio ele possui
+
+390
+00:17:24,760 --> 00:17:28,280
+nenhum ou muitos dependentes e que um
+
+391
+00:17:26,559 --> 00:17:30,400
+dependente é possuído por um e somente
+
+392
+00:17:28,280 --> 00:17:32,480
+um sócio
+
+393
+00:17:30,400 --> 00:17:34,440
+eu sei que é somente um sócio porque a
+
+394
+00:17:32,480 --> 00:17:36,400
+multiplicidade não está explícita eu
+
+395
+00:17:34,440 --> 00:17:37,160
+poderia colocar explícito também mas não
+
+396
+00:17:36,400 --> 00:17:39,919
+é
+
+397
+00:17:37,160 --> 00:17:42,679
+necessário e eu sei então que um sócio
+
+398
+00:17:39,919 --> 00:17:44,880
+tem no mínimo nenhum e no máximo muitos
+
+399
+00:17:42,679 --> 00:17:48,240
+dependentes Porque isto é representado
+
+400
+00:17:44,880 --> 00:17:48,240
+pela multiplicidade da
+
+401
+00:17:49,160 --> 00:17:53,760
+associação vou falar um pouquinho sobre
+
+402
+00:17:51,360 --> 00:17:56,559
+navegabilidade que é uma uma informação
+
+403
+00:17:53,760 --> 00:17:59,280
+Extra que pode ser útil Em algumas
+
+404
+00:17:56,559 --> 00:18:02,600
+situações nas associações
+
+405
+00:17:59,280 --> 00:18:05,799
+elas basicamente elas determinam quando
+
+406
+00:18:02,600 --> 00:18:09,039
+um objeto em uma das extremidades tem
+
+407
+00:18:05,799 --> 00:18:11,640
+conhecimento e pode ou não acessar os
+
+408
+00:18:09,039 --> 00:18:14,919
+objetos da outra da outra
+
+409
+00:18:11,640 --> 00:18:16,960
+extremidade e também determina o sentido
+
+410
+00:18:14,919 --> 00:18:22,760
+em que os métodos podem ser disparados
+
+411
+00:18:16,960 --> 00:18:25,600
+então H basicamente é por meio da
+
+412
+00:18:22,760 --> 00:18:28,760
+navegabilidade eu sei se um objeto pode
+
+413
+00:18:25,600 --> 00:18:31,400
+ou não solicitar a execução de métodos
+
+414
+00:18:28,760 --> 00:18:34,039
+Ah para objetos da outra da outra
+
+415
+00:18:31,400 --> 00:18:34,039
+extremidade da
+
+416
+00:18:34,320 --> 00:18:40,640
+associação então se a navegabilidade ela
+
+417
+00:18:37,159 --> 00:18:43,760
+for unilateral então um objeto de uma
+
+418
+00:18:40,640 --> 00:18:46,520
+das extremidades da da associação terá
+
+419
+00:18:43,760 --> 00:18:50,039
+conhecimento poderá acessar e poderá
+
+420
+00:18:46,520 --> 00:18:52,960
+solicitar a execução de métodos para os
+
+421
+00:18:50,039 --> 00:18:55,520
+objetos da outra extremidade mas a
+
+422
+00:18:52,960 --> 00:18:57,720
+recíproca não será verdadeira os objetos
+
+423
+00:18:55,520 --> 00:19:01,000
+da outra extremidade não saberão da
+
+424
+00:18:57,720 --> 00:19:03,520
+existência dos objetos da extremidade
+
+425
+00:19:01,000 --> 00:19:08,000
+anterior e nem poderão solicitar a
+
+426
+00:19:03,520 --> 00:19:08,000
+execução dos métodos por parte desses
+
+427
+00:19:08,159 --> 00:19:13,200
+objetos se a navegabilidade ela for
+
+428
+00:19:10,880 --> 00:19:16,080
+bidirecional Então os objetos têm
+
+429
+00:19:13,200 --> 00:19:19,120
+conhecimento mútuo entre si e podem
+
+430
+00:19:16,080 --> 00:19:22,799
+solicitar o disparo de métodos entre si
+
+431
+00:19:19,120 --> 00:19:25,600
+ã a navegabilidade ela é bidirecional se
+
+432
+00:19:22,799 --> 00:19:28,080
+não houver seta apontando para uma
+
+433
+00:19:25,600 --> 00:19:30,440
+direção da associação aqui no caso eu
+
+434
+00:19:28,080 --> 00:19:33,360
+tenho exemplo de navegabilidade
+
+435
+00:19:30,440 --> 00:19:35,280
+unilateral aqui eu estou dizendo que um
+
+436
+00:19:33,360 --> 00:19:37,960
+sócio ele possui nenhum ou muitos
+
+437
+00:19:35,280 --> 00:19:40,760
+dependentes e vocês vão notar que existe
+
+438
+00:19:37,960 --> 00:19:43,240
+uma seta apontando do sócio para o
+
+439
+00:19:40,760 --> 00:19:46,360
+dependente Isso significa
+
+440
+00:19:43,240 --> 00:19:48,000
+que o sócio ele tem conhecimento de seus
+
+441
+00:19:46,360 --> 00:19:50,720
+dependentes mas o dependente não tem
+
+442
+00:19:48,000 --> 00:19:53,559
+conhecimento de seus sócios de seu sócio
+
+443
+00:19:50,720 --> 00:19:56,520
+no caso então um sócio ele pode
+
+444
+00:19:53,559 --> 00:19:59,919
+solicitar Que objetos da classe
+
+445
+00:19:56,520 --> 00:20:02,159
+dependente executem ados métodos mas o
+
+446
+00:19:59,919 --> 00:20:04,520
+dependente não pode solicitar o mesmo
+
+447
+00:20:02,159 --> 00:20:04,520
+para o
+
+448
+00:20:04,600 --> 00:20:08,840
+sócio e nós temos também uma outra
+
+449
+00:20:07,120 --> 00:20:10,320
+informação que é o fim da associação
+
+450
+00:20:08,840 --> 00:20:14,520
+possuído
+
+451
+00:20:10,320 --> 00:20:17,640
+eh Isso significa que eh é necessário
+
+452
+00:20:14,520 --> 00:20:19,760
+existir um um atributo que sirva de
+
+453
+00:20:17,640 --> 00:20:22,559
+referência aos objetos da outra
+
+454
+00:20:19,760 --> 00:20:24,600
+extremidade da associação então Aqui nós
+
+455
+00:20:22,559 --> 00:20:27,240
+temos um fim de associação possuído que
+
+456
+00:20:24,600 --> 00:20:30,159
+é esse círculo preenchido encostado à
+
+457
+00:20:27,240 --> 00:20:32,840
+classe sócio então isso determina que
+
+458
+00:20:30,159 --> 00:20:35,360
+sócio precisa de um atributo que
+
+459
+00:20:32,840 --> 00:20:37,720
+referencie os dependentes que ele possui
+
+460
+00:20:35,360 --> 00:20:40,600
+então eu criei eu criei um atributo que
+
+461
+00:20:37,720 --> 00:20:41,559
+eu chamei de dependente sócio que é do
+
+462
+00:20:40,600 --> 00:20:43,720
+tipo
+
+463
+00:20:41,559 --> 00:20:45,919
+dependente e aqui eu coloquei a
+
+464
+00:20:43,720 --> 00:20:48,000
+multiplicidade desse atributo no mínimo
+
+465
+00:20:45,919 --> 00:20:50,480
+Zero no máximo muitos identificando que
+
+466
+00:20:48,000 --> 00:20:52,960
+um sócio pode ter nenhum ou muitos
+
+467
+00:20:50,480 --> 00:20:55,440
+dependentes então basicamente isto aqui
+
+468
+00:20:52,960 --> 00:20:58,799
+é um vetor de
+
+469
+00:20:55,440 --> 00:21:03,799
+ã que serve para identificar cada um um
+
+470
+00:20:58,799 --> 00:21:06,799
+dos objetos que dependem de um sócio eh
+
+471
+00:21:03,799 --> 00:21:09,200
+específico e nós temos a associação
+
+472
+00:21:06,799 --> 00:21:12,440
+ternária que é uma associação que eu
+
+473
+00:21:09,200 --> 00:21:17,080
+pessoalmente não gosto mas que ela serve
+
+474
+00:21:12,440 --> 00:21:21,360
+para identificar situações em que
+
+475
+00:21:17,080 --> 00:21:24,000
+existem objetos de três ou mais classes
+
+476
+00:21:21,360 --> 00:21:26,360
+envolvidos relacionados entre
+
+477
+00:21:24,000 --> 00:21:29,200
+si Aqui nós temos um exemplo de
+
+478
+00:21:26,360 --> 00:21:31,840
+associação ternária onde de eu tenho uma
+
+479
+00:21:29,200 --> 00:21:33,760
+situação comum nas universidades em que
+
+480
+00:21:31,840 --> 00:21:36,120
+um professor pode lecionar para muitas
+
+481
+00:21:33,760 --> 00:21:38,080
+turmas e lecionando Para uma determinada
+
+482
+00:21:36,120 --> 00:21:40,760
+turma pode utilizar diversas salas de
+
+483
+00:21:38,080 --> 00:21:44,080
+aula então a associação ternária é
+
+484
+00:21:40,760 --> 00:21:47,279
+representada por um losangulo eh que
+
+485
+00:21:44,080 --> 00:21:49,120
+fica no centro da associação ternária e
+
+486
+00:21:47,279 --> 00:21:52,600
+todas as classes envolvidas se ligam a
+
+487
+00:21:49,120 --> 00:21:54,200
+esse nos ângulo por meio de linhas então
+
+488
+00:21:52,600 --> 00:21:56,480
+aqui eu posso ler que um professor
+
+489
+00:21:54,200 --> 00:21:59,039
+leciona para no mínimo uma no máximo
+
+490
+00:21:56,480 --> 00:22:00,600
+muitas turmas uma turma pode ter no
+
+491
+00:21:59,039 --> 00:22:02,679
+mínimo no máximo muitos professores
+
+492
+00:22:00,600 --> 00:22:04,440
+lecionando para ela e um professor
+
+493
+00:22:02,679 --> 00:22:06,240
+lecionando para uma turma pode utilizar
+
+494
+00:22:04,440 --> 00:22:08,159
+no mínimo uma no máximo muitas salas de
+
+495
+00:22:06,240 --> 00:22:09,720
+aula eu pessoalmente não gosto da
+
+496
+00:22:08,159 --> 00:22:12,039
+associação ternária porque é uma
+
+497
+00:22:09,720 --> 00:22:14,240
+associação difícil de ler mas em algumas
+
+498
+00:22:12,039 --> 00:22:16,120
+situações é necessário utilizá-la então
+
+499
+00:22:14,240 --> 00:22:18,760
+por isso eu estou
+
+500
+00:22:16,120 --> 00:22:20,919
+ensinando então nós terminamos essa
+
+501
+00:22:18,760 --> 00:22:23,720
+primeira parte do diagrama de classes eu
+
+502
+00:22:20,919 --> 00:22:26,679
+espero que essa aula tenha sido útil eu
+
+503
+00:22:23,720 --> 00:22:28,919
+agradeço a atenção de vocês e se vocês
+
+504
+00:22:26,679 --> 00:22:32,080
+gostaram da aula eu gostaria de
+
+505
+00:22:28,919 --> 00:22:34,520
+solicitar que vocês deem like nesse
+
+506
+00:22:32,080 --> 00:22:38,559
+vídeo compartilhem
+
+507
+00:22:34,520 --> 00:22:40,400
+com pessoas interessadas no assunto e se
+
+508
+00:22:38,559 --> 00:22:42,559
+não forem inscritos ainda eu gostaria de
+
+509
+00:22:40,400 --> 00:22:45,159
+solicitar de pedir que você se inscreva
+
+510
+00:22:42,559 --> 00:22:47,600
+obrigado pela atenção nós nos vemos nos
+
+511
+00:22:45,159 --> 00:22:47,600
+próximos
+
+512
+00:22:50,320 --> 00:22:53,320
+vídeos
+
