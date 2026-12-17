@@ -60,8 +60,7 @@ export function Progresso() {
           <span>DE LEITURA</span>
         </h1>
         <p className="progresso__lead">
-          Marque o que já leu. Nada disso sai do seu navegador, serve só para
-          você se situar no caminho.
+          Marque o que já aprendeu. É fácil e rápido.
         </p>
       </div>
 
