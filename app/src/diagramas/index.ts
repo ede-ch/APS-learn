@@ -1,5 +1,7 @@
 import type { ComponentType } from 'react'
+import { Atividade } from './Atividade'
 import { CasosDeUso } from './CasosDeUso'
+import { Componentes } from './Componentes'
 import { Classes } from './Classes'
 import { Objetos } from './Objetos'
 import { Comunicacao } from './Comunicacao'
@@ -9,6 +11,7 @@ import { Pacotes } from './Pacotes'
 import { Perfil } from './Perfil'
 import { Sequencia } from './Sequencia'
 import { Temporizacao } from './Temporizacao'
+import { VisaoGeral } from './VisaoGeral'
 
 /**
  * Os exemplos do livro, um por leitura, desenhados em SVG.
@@ -23,6 +26,9 @@ export const DIAGRAMAS: Record<string, ComponentType> = {
   sequencia: Sequencia,
   comunicacao: Comunicacao,
   'maquina-de-estados': MaquinaDeEstados,
+  atividade: Atividade,
+  'visao-geral-de-interacao': VisaoGeral,
+  componentes: Componentes,
   implantacao: Implantacao,
   temporizacao: Temporizacao,
   perfil: Perfil,
