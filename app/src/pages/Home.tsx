@@ -56,9 +56,9 @@ export function Home() {
           <span>NA PRÁTICA</span>
         </h1>
         <p className="abertura__lead">
-          Comece por onde quiser. Os diagramas da UML estão todos aqui,
-          explicados um a um: o que cada um mostra, como se lê a notação dele e
-          em que ponto do projeto ele entra.
+          Cada diagrama da UML tem aqui uma leitura própria: o que ele
+          representa, como se lê a sua notação e em que momento do projeto é
+          utilizado. A ordem de estudo fica a critério do leitor.
         </p>
       </section>
 
