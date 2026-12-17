@@ -1,0 +1,31 @@
+/* Identidade visual tirada da capa do livro do professor:
+   laranja e amarelo sobre papel creme. */
+
+:root {
+  --creme: #faf7f0;
+  --papel: #fffefb;
+  --laranja: #e85419;
+  --laranja-claro: #ed5a1f;
+  --amarelo: #ffc20e;
+  --menta: #fef0e0;
+
+  --tinta: #1a1613;
+  --grafite: #241e1a;
+  --apagado: #6b6661;
+  --suave: #8a847d;
+  --regua: #e0dbd4;
+
+  /* Tipografia do sistema da Apple, com as alternativas na ordem em que
+     um navegador fora do macOS vai encontrar algo parecido. */
+  --fonte: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display',
+    'Segoe UI', Inter, system-ui, sans-serif;
+
+  --largura: 1440px;
+  --margem: 56px;
+  --conteudo: 1328px;
+  --coluna-central: 1000px;
+
+  --raio: 3px;
+  --sombra-baixa: 0 2px 10px rgb(26 22 19 / 6%);
+  --sombra-alta: 0 10px 30px rgb(26 22 19 / 12%);
+}
