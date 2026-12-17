@@ -62,9 +62,11 @@
   box-shadow: 0 16px 36px rgb(232 84 25 / 32%);
 }
 
-.destaque__rotulo {
+/* Precisa vencer a cor laranja de .rotulo, que aqui ficaria invisível
+   sobre o próprio laranja da faixa. */
+.destaque .destaque__rotulo {
   flex-basis: 100%;
-  color: rgb(255 255 255 / 78%);
+  color: rgb(255 255 255 / 80%);
 }
 
 .destaque__nome {

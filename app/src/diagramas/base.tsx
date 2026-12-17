@@ -227,26 +227,44 @@ export function Caixa({
   )
 }
 
-/** Boneco palito: cabeça vazada, tronco e membros em risco fino. */
+/**
+ * Boneco palito: cabeça vazada, tronco e membros em risco fino.
+ * `cy` é o centro da cabeça; o resto do corpo desce a partir dele.
+ */
 export function Ator({
   cx,
   cy,
   nome,
+  escala = 1,
 }: {
   cx: number
   cy: number
   nome?: string
+  escala?: number
 }) {
+  const r = 10 * escala
+  const tronco = 32 * escala
+  const ombro = 19 * escala
+  const braco = 16 * escala
+  const perna = 24 * escala
+  const pe = 13 * escala
+  const base = cy + r + tronco
+
   return (
     <g>
-      <circle cx={cx} cy={cy - 16} r="8" fill="none" className="traco" />
+      <circle cx={cx} cy={cy} r={r} fill="var(--papel)" className="traco" />
       <path
-        d={`M ${cx} ${cy - 8} L ${cx} ${cy + 10} M ${cx - 12} ${cy - 2} L ${cx + 12} ${cy - 2} M ${cx} ${cy + 10} L ${cx - 10} ${cy + 26} M ${cx} ${cy + 10} L ${cx + 10} ${cy + 26}`}
+        d={[
+          `M ${cx} ${cy + r} L ${cx} ${base}`,
+          `M ${cx - braco} ${cy + ombro} L ${cx + braco} ${cy + ombro}`,
+          `M ${cx} ${base} L ${cx - pe} ${base + perna}`,
+          `M ${cx} ${base} L ${cx + pe} ${base + perna}`,
+        ].join(' ')}
         fill="none"
         className="traco"
       />
       {nome && (
-        <Rotulo x={cx} y={cy + 42} tamanho={11} peso={600}>
+        <Rotulo x={cx} y={base + perna + 12} tamanho={11} peso={600}>
           {nome}
         </Rotulo>
       )}
