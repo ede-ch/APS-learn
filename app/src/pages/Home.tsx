@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { LEITURAS, arte, daColuna, type Leitura } from '../data/leituras'
 import { useProgresso } from '../usarProgresso'
+import { Apresentacao } from '../components/Apresentacao'
 import { useTitulo } from '../usarTitulo'
 import './Home.css'
 
@@ -79,6 +80,8 @@ export function Home() {
           <span className="destaque__acao">Ver meu progresso</span>
         </Link>
       )}
+
+      <Apresentacao />
 
       <div className="colunas">
         <section className="coluna">

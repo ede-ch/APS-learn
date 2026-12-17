@@ -1,7 +1,6 @@
 import './Rodape.css'
 
-const VIDEO =
-  'https://github.com/ede-ch/APS-learn/blob/main/video/APS-Learn%20-%20retrospectiva.mp4'
+const VIDEO = `${import.meta.env.BASE_URL}video/apresentacao.mp4`
 
 /**
  * O crédito ao livro aparece uma vez por tela, discreto, no rodapé.
