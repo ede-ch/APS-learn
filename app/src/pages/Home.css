@@ -6,9 +6,6 @@
 
 .abertura {
   display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: start;
-  column-gap: 40px;
 }
 
 .abertura__titulo {
@@ -24,14 +21,7 @@
   color: var(--laranja);
 }
 
-.abertura__banner {
-  width: 448px;
-  height: auto;
-  margin-top: 8px;
-}
-
 .abertura__lead {
-  grid-column: 1 / -1;
   max-width: 740px;
   margin-top: 40px;
   font-size: 15.5px;
@@ -162,15 +152,6 @@
 }
 
 @media (width <= 1000px) {
-  .abertura {
-    grid-template-columns: 1fr;
-  }
-
-  .abertura__banner {
-    width: min(100%, 448px);
-    margin-top: 24px;
-  }
-
   .colunas {
     grid-template-columns: 1fr;
     gap: 48px;

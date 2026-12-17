@@ -39,13 +39,6 @@ export function Home() {
           <span>UML</span>
           <span>NA PRÁTICA</span>
         </h1>
-        <img
-          className="abertura__banner"
-          src={arte('ban-01')}
-          alt="Uma estudante e o professor em volta de um quadro de diagramas"
-          width="448"
-          height="118"
-        />
         <p className="abertura__lead">
           Cada leitura explica para que serve o diagrama, como se lê a notação
           dele e em que ponto do projeto ele entra. Comece por onde quiser.
