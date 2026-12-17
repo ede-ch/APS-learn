@@ -272,6 +272,121 @@ export function Ator({
   )
 }
 
+/**
+ * A caixa de classe ou de objeto: faixa do nome em cima e os atributos
+ * embaixo. É a forma mais repetida do livro, então vale um componente.
+ *
+ * `marcador` é a segunda linha da faixa, como {abstract}.
+ * `sublinhado` marca instância, que é o que distingue objeto de classe.
+ */
+export function Classificador({
+  x,
+  y,
+  largura,
+  nome,
+  marcador,
+  linhas,
+  sublinhado,
+  italico,
+  corFaixa = 'var(--amarelo)',
+}: {
+  x: number
+  y: number
+  largura: number
+  nome: string
+  marcador?: string
+  linhas: string[]
+  sublinhado?: boolean
+  italico?: boolean
+  corFaixa?: string
+}) {
+  const alturaFaixa = marcador ? 30 : 26
+  const alturaCorpo = linhas.length * 14 + 10
+  const cx = x + largura / 2
+
+  return (
+    <g>
+      <rect
+        x={x}
+        y={y}
+        width={largura}
+        height={alturaFaixa + alturaCorpo}
+        fill="var(--papel)"
+        className="traco"
+      />
+      <rect x={x} y={y} width={largura} height={alturaFaixa} fill={corFaixa} />
+      <rect
+        x={x}
+        y={y}
+        width={largura}
+        height={alturaFaixa + alturaCorpo}
+        fill="none"
+        className="traco"
+      />
+      <Rotulo
+        x={cx}
+        y={y + (marcador ? 11 : 13)}
+        tamanho={11.5}
+        peso={700}
+        italico={italico}
+      >
+        {sublinhado ? (
+          <tspan textDecoration="underline">{nome}</tspan>
+        ) : (
+          nome
+        )}
+      </Rotulo>
+      {marcador && (
+        <Rotulo x={cx} y={y + 22} tamanho={8} cor="var(--apagado)">
+          {marcador}
+        </Rotulo>
+      )}
+      <Linha
+        x1={x}
+        y1={y + alturaFaixa}
+        x2={x + largura}
+        y2={y + alturaFaixa}
+      />
+      {linhas.map((linha, i) => (
+        <Rotulo
+          key={linha}
+          x={x + 7}
+          y={y + alturaFaixa + 10.5 + i * 14}
+          tamanho={9.5}
+          ancora="start"
+          cor="var(--apagado)"
+        >
+          {linha}
+        </Rotulo>
+      ))}
+    </g>
+  )
+}
+
+/** Altura total de um classificador, para posicionar o que vem depois. */
+export function alturaClassificador(linhas: number, marcador = false) {
+  return (marcador ? 30 : 26) + linhas * 14 + 10
+}
+
+/** Losango vazado da agregação, desenhado no lado do todo. */
+export function Losango({
+  cx,
+  cy,
+  cheio,
+}: {
+  cx: number
+  cy: number
+  cheio?: boolean
+}) {
+  return (
+    <path
+      d={`M ${cx - 9} ${cy} L ${cx} ${cy - 7} L ${cx + 9} ${cy} L ${cx} ${cy + 7} z`}
+      fill={cheio ? 'var(--tinta)' : 'var(--papel)'}
+      className="traco"
+    />
+  )
+}
+
 /* ---------- as classes de análise, que o livro desenha como círculos ---------- */
 
 export function Fronteira({ cx, cy }: { cx: number; cy: number }) {

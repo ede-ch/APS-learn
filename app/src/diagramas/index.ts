@@ -1,5 +1,7 @@
 import type { ComponentType } from 'react'
 import { CasosDeUso } from './CasosDeUso'
+import { Classes } from './Classes'
+import { Objetos } from './Objetos'
 
 /**
  * Os exemplos do livro, um por leitura, desenhados em SVG.
@@ -8,4 +10,6 @@ import { CasosDeUso } from './CasosDeUso'
  */
 export const DIAGRAMAS: Record<string, ComponentType> = {
   'casos-de-uso': CasosDeUso,
+  classes: Classes,
+  objetos: Objetos,
 }
