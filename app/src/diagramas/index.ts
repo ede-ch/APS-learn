@@ -6,6 +6,7 @@ import { Classes } from './Classes'
 import { Objetos } from './Objetos'
 import { Comunicacao } from './Comunicacao'
 import { MaquinaDeEstados } from './MaquinaDeEstados'
+import { EstruturaComposta } from './EstruturaComposta'
 import { Implantacao } from './Implantacao'
 import { Pacotes } from './Pacotes'
 import { Perfil } from './Perfil'
@@ -30,6 +31,7 @@ export const DIAGRAMAS: Record<string, ComponentType> = {
   'visao-geral-de-interacao': VisaoGeral,
   componentes: Componentes,
   implantacao: Implantacao,
+  'estrutura-composta': EstruturaComposta,
   temporizacao: Temporizacao,
   perfil: Perfil,
 }
