@@ -41,6 +41,11 @@ jobs:
         # o site fica em /<repositorio>/, e sem isso as ilustrações
         # de /arte não são encontradas
         run: BASE_URL="/${GITHUB_REPOSITORY#*/}/" npm run build
+      - name: Responder as rotas internas
+        # O Pages não sabe devolver o index.html para uma rota de aplicação
+        # de página única, então abrir /glossario direto daria 404. Servindo
+        # a mesma página como 404.html, o roteador assume e mostra a rota.
+        run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/dist
