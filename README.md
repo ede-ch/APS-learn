@@ -45,6 +45,7 @@ organização do código, os testes e como publicar.
 app/            o sistema: React, TypeScript e Vite
 livro/          o livro do professor extraído para markdown, com as 363
                 figuras reconstruídas em PlantUML
+video/          o vídeo de retrospectiva e o roteiro da narração
 transcricoes/   transcrições das aulas gravadas
 regras/         catálogo de regras usado na revisão dos trabalhos
 .github/        o fluxo que publica no GitHub Pages
