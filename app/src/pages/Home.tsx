@@ -56,16 +56,16 @@ export function Home() {
           <span>NA PRÁTICA</span>
         </h1>
         <p className="abertura__lead">
-          Cada leitura explica para que serve o diagrama, como se lê a notação
-          dele e em que ponto do projeto ele entra. Comece por onde quiser.
+          Comece onde quiser, aqui estão os principais diagramas para auxiliar
+          em UML!
         </p>
       </section>
 
       {proxima ? (
         <Link to={`/leitura/${proxima.slug}`} className="destaque">
-          <span className="rotulo destaque__rotulo">
-            {comecou ? 'Continue por aqui' : 'Comece por aqui'}
-          </span>
+          {comecou && (
+            <span className="rotulo destaque__rotulo">Continue por aqui</span>
+          )}
           <strong className="destaque__nome">{proxima.nome}</strong>
           <span className="destaque__acao">Ler agora</span>
         </Link>
