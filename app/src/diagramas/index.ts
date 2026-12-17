@@ -4,8 +4,11 @@ import { Classes } from './Classes'
 import { Objetos } from './Objetos'
 import { Comunicacao } from './Comunicacao'
 import { MaquinaDeEstados } from './MaquinaDeEstados'
+import { Implantacao } from './Implantacao'
 import { Pacotes } from './Pacotes'
+import { Perfil } from './Perfil'
 import { Sequencia } from './Sequencia'
+import { Temporizacao } from './Temporizacao'
 
 /**
  * Os exemplos do livro, um por leitura, desenhados em SVG.
@@ -20,4 +23,7 @@ export const DIAGRAMAS: Record<string, ComponentType> = {
   sequencia: Sequencia,
   comunicacao: Comunicacao,
   'maquina-de-estados': MaquinaDeEstados,
+  implantacao: Implantacao,
+  temporizacao: Temporizacao,
+  perfil: Perfil,
 }

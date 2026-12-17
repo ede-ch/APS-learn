@@ -58,7 +58,9 @@ export function Leitura() {
 
       <header className="leitura__cabecalho">
         <div>
-          <p className="rotulo">Leitura {String(leitura.numero).padStart(2, '0')}</p>
+          <p className="rotulo">
+            Leitura {String(leitura.numero).padStart(2, '0')}
+          </p>
           <h1 className="leitura__titulo">
             <span>{leitura.titulo[0]}</span>
             <span>{leitura.titulo[1]}</span>
@@ -93,7 +95,11 @@ export function Leitura() {
         </div>
         <ul
           className="notacao__grade"
-          style={{ '--colunas': Math.min(leitura.notacao.length, 4) } as React.CSSProperties}
+          style={
+            {
+              '--colunas': Math.min(leitura.notacao.length, 4),
+            } as React.CSSProperties
+          }
         >
           {leitura.notacao.map((s) => (
             <li key={s.arte + s.nome} className="simbolo">
@@ -131,9 +137,21 @@ export function Leitura() {
       </section>
 
       <section className="avisos">
-        <CartaoAviso tipo="repare" rotulo="Repare aqui" aviso={leitura.repare} />
-        <CartaoAviso tipo="boa" rotulo="Boa prática" aviso={leitura.boaPratica} />
-        <CartaoAviso tipo="erro" rotulo="Erro comum" aviso={leitura.erroComum} />
+        <CartaoAviso
+          tipo="repare"
+          rotulo="Repare aqui"
+          aviso={leitura.repare}
+        />
+        <CartaoAviso
+          tipo="boa"
+          rotulo="Boa prática"
+          aviso={leitura.boaPratica}
+        />
+        <CartaoAviso
+          tipo="erro"
+          rotulo="Erro comum"
+          aviso={leitura.erroComum}
+        />
       </section>
 
       <hr className="regua" />

@@ -45,6 +45,7 @@ function Caixa({ x, y, nome, acoes }: Estado) {
         height={altura}
         rx={10}
         fill="var(--papel)"
+        stroke="var(--tinta)"
         className="traco"
       />
       <Rotulo x={x + LARGURA / 2} y={y + 14} tamanho={11} peso={700}>

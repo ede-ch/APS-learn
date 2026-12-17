@@ -33,6 +33,7 @@ function Execucao({ x, de, ate }: { x: number; de: number; ate: number }) {
       width={14}
       height={ate - de}
       fill="var(--laranja)"
+      stroke="var(--tinta)"
       className="traco"
     />
   )
@@ -50,12 +51,24 @@ const MENSAGENS: Msg[] = [
   { de: CLIENTE, para: VISAO, y: 128, texto: 'Inserir cartão da conta' },
   { de: VISAO, para: CONTROLE, y: 162, texto: 'Número da conta informado' },
   { de: CONTROLE, para: CONTA, y: 198, texto: 'consultarConta(long)' },
-  { de: CONTA, para: CONTROLE, y: 230, texto: 'verdadeiro: int', retorno: true },
+  {
+    de: CONTA,
+    para: CONTROLE,
+    y: 230,
+    texto: 'verdadeiro: int',
+    retorno: true,
+  },
   { de: CONTROLE, para: VISAO, y: 262, texto: 'Solicitar senha' },
   { de: CLIENTE, para: VISAO, y: 296, texto: 'Informar senha' },
   { de: VISAO, para: CONTROLE, y: 330, texto: 'Senha informada' },
   { de: CONTROLE, para: CONTA, y: 364, texto: 'validarSenha(int)' },
-  { de: CONTA, para: CONTROLE, y: 394, texto: 'verdadeiro: int', retorno: true },
+  {
+    de: CONTA,
+    para: CONTROLE,
+    y: 394,
+    texto: 'verdadeiro: int',
+    retorno: true,
+  },
   { de: CONTROLE, para: CONTA, y: 422, texto: 'emitirSaldo()' },
   { de: CONTA, para: CONTROLE, y: 448, texto: 'saldo: double', retorno: true },
   { de: CONTROLE, para: VISAO, y: 472, texto: 'Apresentar saldo' },

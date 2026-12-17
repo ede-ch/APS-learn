@@ -24,12 +24,15 @@ const ASSOCIACOES: [number, number, number, number][] = [
   [251, 241, 405, 167],
 ]
 
-const INCLUSOES: { de: [number, number]; para: [number, number]; ry: number }[] =
-  [
-    { de: [585, 69], para: [862, 97], ry: 66 },
-    { de: [585, 157], para: [862, 107], ry: 152 },
-    { de: [585, 259], para: [862, 249], ry: 242 },
-  ]
+const INCLUSOES: {
+  de: [number, number]
+  para: [number, number]
+  ry: number
+}[] = [
+  { de: [585, 69], para: [862, 97], ry: 66 },
+  { de: [585, 157], para: [862, 107], ry: 152 },
+  { de: [585, 259], para: [862, 249], ry: 242 },
+]
 
 export function CasosDeUso() {
   return (
@@ -58,6 +61,7 @@ export function CasosDeUso() {
             rx={90}
             ry={24}
             fill={c.cor}
+            stroke="var(--tinta)"
             className="traco"
           />
           <Rotulo x={c.cx} y={c.cy} tamanho={11} peso={600}>

@@ -11,6 +11,8 @@ import './base.css'
 
 export const LARGURA = 1328
 
+export type Ponta = 'cheia' | 'aberta' | 'heranca' | 'extensao'
+
 type QuadroProps = {
   altura: number
   titulo: string
@@ -90,6 +92,19 @@ function Pontas() {
         />
       </marker>
 
+      {/* extensão de perfil: triângulo cheio apontando para a metaclasse */}
+      <marker
+        id="extensao"
+        viewBox="0 0 12 12"
+        refX="11"
+        refY="6"
+        markerWidth="11"
+        markerHeight="11"
+        orient="auto-start-reverse"
+      >
+        <path d="M 0 0 L 11 6 L 0 12 z" fill="var(--tinta)" />
+      </marker>
+
       {/* agregação: losango vazado, no lado do todo */}
       <marker
         id="agregacao"
@@ -121,13 +136,17 @@ export function Linha({
   y2,
   tracejada,
   ponta,
+  cor = 'var(--tinta)',
+  espessura,
 }: {
   x1: number
   y1: number
   x2: number
   y2: number
   tracejada?: boolean
-  ponta?: 'cheia' | 'aberta' | 'heranca'
+  ponta?: Ponta
+  cor?: string
+  espessura?: number
 }) {
   return (
     <line
@@ -135,6 +154,8 @@ export function Linha({
       y1={y1}
       x2={x2}
       y2={y2}
+      stroke={cor}
+      strokeWidth={espessura}
       className={tracejada ? 'traco traco--pontilhado' : 'traco'}
       markerEnd={ponta ? `url(#${ponta})` : undefined}
     />
@@ -145,10 +166,14 @@ export function Caminho({
   pontos,
   tracejado,
   ponta,
+  cor = 'var(--tinta)',
+  espessura,
 }: {
   pontos: [number, number][]
   tracejado?: boolean
-  ponta?: 'cheia' | 'aberta' | 'heranca'
+  ponta?: Ponta
+  cor?: string
+  espessura?: number
 }) {
   const d = pontos
     .map((p, i) => `${i === 0 ? 'M' : 'L'} ${p[0]} ${p[1]}`)
@@ -157,6 +182,8 @@ export function Caminho({
     <path
       d={d}
       fill="none"
+      stroke={cor}
+      strokeWidth={espessura}
       className={tracejado ? 'traco traco--pontilhado' : 'traco'}
       markerEnd={ponta ? `url(#${ponta})` : undefined}
     />
@@ -222,6 +249,7 @@ export function Caixa({
       height={altura}
       rx={raio}
       fill={preenchimento ?? 'var(--papel)'}
+      stroke="var(--tinta)"
       className="traco"
     />
   )
@@ -252,7 +280,14 @@ export function Ator({
 
   return (
     <g>
-      <circle cx={cx} cy={cy} r={r} fill="var(--papel)" className="traco" />
+      <circle
+        cx={cx}
+        cy={cy}
+        r={r}
+        fill="var(--papel)"
+        stroke="var(--tinta)"
+        className="traco"
+      />
       <path
         d={[
           `M ${cx} ${cy + r} L ${cx} ${base}`,
@@ -261,6 +296,7 @@ export function Ator({
           `M ${cx} ${base} L ${cx + pe} ${base + perna}`,
         ].join(' ')}
         fill="none"
+        stroke="var(--tinta)"
         className="traco"
       />
       {nome && (
@@ -312,6 +348,7 @@ export function Classificador({
         width={largura}
         height={alturaFaixa + alturaCorpo}
         fill="var(--papel)"
+        stroke="var(--tinta)"
         className="traco"
       />
       <rect x={x} y={y} width={largura} height={alturaFaixa} fill={corFaixa} />
@@ -321,6 +358,7 @@ export function Classificador({
         width={largura}
         height={alturaFaixa + alturaCorpo}
         fill="none"
+        stroke="var(--tinta)"
         className="traco"
       />
       <Rotulo
@@ -330,11 +368,7 @@ export function Classificador({
         peso={700}
         italico={italico}
       >
-        {sublinhado ? (
-          <tspan textDecoration="underline">{nome}</tspan>
-        ) : (
-          nome
-        )}
+        {sublinhado ? <tspan textDecoration="underline">{nome}</tspan> : nome}
       </Rotulo>
       {marcador && (
         <Rotulo x={cx} y={y + 22} tamanho={8} cor="var(--apagado)">
@@ -363,11 +397,6 @@ export function Classificador({
   )
 }
 
-/** Altura total de um classificador, para posicionar o que vem depois. */
-export function alturaClassificador(linhas: number, marcador = false) {
-  return (marcador ? 30 : 26) + linhas * 14 + 10
-}
-
 /** Losango vazado da agregação, desenhado no lado do todo. */
 export function Losango({
   cx,
@@ -382,6 +411,7 @@ export function Losango({
     <path
       d={`M ${cx - 9} ${cy} L ${cx} ${cy - 7} L ${cx + 9} ${cy} L ${cx} ${cy + 7} z`}
       fill={cheio ? 'var(--tinta)' : 'var(--papel)'}
+      stroke="var(--tinta)"
       className="traco"
     />
   )
@@ -392,10 +422,18 @@ export function Losango({
 export function Fronteira({ cx, cy }: { cx: number; cy: number }) {
   return (
     <g>
-      <circle cx={cx + 6} cy={cy} r="16" fill="none" className="traco" />
+      <circle
+        cx={cx + 6}
+        cy={cy}
+        r="16"
+        fill="none"
+        stroke="var(--tinta)"
+        className="traco"
+      />
       <path
         d={`M ${cx - 14} ${cy - 18} L ${cx - 14} ${cy + 18} M ${cx - 14} ${cy} L ${cx - 10} ${cy}`}
         fill="none"
+        stroke="var(--tinta)"
         className="traco"
       />
     </g>
@@ -405,10 +443,18 @@ export function Fronteira({ cx, cy }: { cx: number; cy: number }) {
 export function Controle({ cx, cy }: { cx: number; cy: number }) {
   return (
     <g>
-      <circle cx={cx} cy={cy} r="16" fill="none" className="traco" />
+      <circle
+        cx={cx}
+        cy={cy}
+        r="16"
+        fill="none"
+        stroke="var(--tinta)"
+        className="traco"
+      />
       <path
         d={`M ${cx - 2} ${cy - 22} L ${cx + 5} ${cy - 16} L ${cx - 3} ${cy - 11}`}
         fill="none"
+        stroke="var(--tinta)"
         className="traco"
       />
     </g>
@@ -418,10 +464,18 @@ export function Controle({ cx, cy }: { cx: number; cy: number }) {
 export function Entidade({ cx, cy }: { cx: number; cy: number }) {
   return (
     <g>
-      <circle cx={cx} cy={cy - 3} r="16" fill="none" className="traco" />
+      <circle
+        cx={cx}
+        cy={cy - 3}
+        r="16"
+        fill="none"
+        stroke="var(--tinta)"
+        className="traco"
+      />
       <path
         d={`M ${cx - 18} ${cy + 16} L ${cx + 18} ${cy + 16}`}
         fill="none"
+        stroke="var(--tinta)"
         className="traco"
       />
     </g>
@@ -429,8 +483,25 @@ export function Entidade({ cx, cy }: { cx: number; cy: number }) {
 }
 
 /** Interface fornecida: círculo fechado e vazado. */
-export function Bola({ cx, cy, r = 5 }: { cx: number; cy: number; r?: number }) {
-  return <circle cx={cx} cy={cy} r={r} fill="none" className="traco" />
+export function Bola({
+  cx,
+  cy,
+  r = 5,
+}: {
+  cx: number
+  cy: number
+  r?: number
+}) {
+  return (
+    <circle
+      cx={cx}
+      cy={cy}
+      r={r}
+      fill="none"
+      stroke="var(--tinta)"
+      className="traco"
+    />
+  )
 }
 
 /**
@@ -455,7 +526,7 @@ export function Soquete({
     cima: `M ${cx - r} ${cy} C ${cx - r} ${cy + k} ${cx - k} ${cy + r} ${cx} ${cy + r} C ${cx + k} ${cy + r} ${cx + r} ${cy + k} ${cx + r} ${cy}`,
     baixo: `M ${cx - r} ${cy} C ${cx - r} ${cy - k} ${cx - k} ${cy - r} ${cx} ${cy - r} C ${cx + k} ${cy - r} ${cx + r} ${cy - k} ${cx + r} ${cy}`,
   }[abertura]
-  return <path d={d} fill="none" className="traco" />
+  return <path d={d} fill="none" stroke="var(--tinta)" className="traco" />
 }
 
 /** Marcador de início: círculo cheio. */
@@ -467,7 +538,14 @@ export function Inicio({ cx, cy }: { cx: number; cy: number }) {
 export function Fim({ cx, cy }: { cx: number; cy: number }) {
   return (
     <g>
-      <circle cx={cx} cy={cy} r="12" fill="none" className="traco" />
+      <circle
+        cx={cx}
+        cy={cy}
+        r="12"
+        fill="none"
+        stroke="var(--tinta)"
+        className="traco"
+      />
       <circle cx={cx} cy={cy} r="6" fill="var(--tinta)" />
     </g>
   )
@@ -491,6 +569,7 @@ export function Decisao({
     <path
       d={`M ${cx - rx} ${cy} L ${cx} ${cy - ry} L ${cx + rx} ${cy} L ${cx} ${cy + ry} z`}
       fill={preenchimento ?? 'var(--amarelo)'}
+      stroke="var(--tinta)"
       className="traco"
     />
   )

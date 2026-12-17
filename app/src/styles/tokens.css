@@ -17,7 +17,8 @@
 
   /* Tipografia do sistema da Apple, com as alternativas na ordem em que
      um navegador fora do macOS vai encontrar algo parecido. */
-  --fonte: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display',
+  --fonte:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display',
     'Segoe UI', Inter, system-ui, sans-serif;
 
   --largura: 1440px;

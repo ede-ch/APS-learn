@@ -76,7 +76,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r01-0103',
         nome: 'Caso de uso',
-        descricao: 'Um serviço completo que o sistema oferece a quem o procura.',
+        descricao:
+          'Um serviço completo que o sistema oferece a quem o procura.',
       },
       {
         arte: 'r01-0201',
@@ -162,7 +163,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r02-0201',
         nome: 'Atributo derivado',
-        descricao: 'A barra na frente diz que o valor é calculado, não guardado.',
+        descricao:
+          'A barra na frente diz que o valor é calculado, não guardado.',
       },
       {
         arte: 'r03-0203',
@@ -172,7 +174,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r03-0201',
         nome: 'Agregação',
-        descricao: 'O losango vazado fica no lado do todo que agrupa as partes.',
+        descricao:
+          'O losango vazado fica no lado do todo que agrupa as partes.',
       },
       {
         arte: 'r04-0101',
@@ -399,8 +402,7 @@ export const LEITURAS: Leitura[] = [
       'Concentrar-se em como os elementos estão vinculados e quais mensagens trocam entre si, sem se preocupar com a temporalidade do processo.',
     quandoUsar:
       'Quando o que importa é a topologia das ligações, e não a linha do tempo.',
-    depoisVem:
-      'Complementa o diagrama de sequência: um não substitui o outro.',
+    depoisVem: 'Complementa o diagrama de sequência: um não substitui o outro.',
     notacao: [
       {
         arte: 'r07-0101',
@@ -592,7 +594,8 @@ export const LEITURAS: Leitura[] = [
       'Fornecer uma visão geral dentro de um sistema ou processo de negócio, podendo englobar vários subprocessos.',
     quandoUsar:
       'Quando o processo é grande demais para caber em um diagrama de sequência só.',
-    depoisVem: 'Cada quadro dele costuma virar um diagrama de sequência próprio.',
+    depoisVem:
+      'Cada quadro dele costuma virar um diagrama de sequência próprio.',
     notacao: [
       {
         arte: 'r15-0201',
@@ -602,7 +605,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r15-0102',
         nome: 'Quadro ref',
-        descricao: 'Referencia uma interação inteira descrita em outro diagrama.',
+        descricao:
+          'Referencia uma interação inteira descrita em outro diagrama.',
       },
       {
         arte: 'r15-0101',
@@ -652,7 +656,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r16-0101',
         nome: 'Componente',
-        descricao: 'Uma parte substituível do sistema, com o seu próprio contrato.',
+        descricao:
+          'Uma parte substituível do sistema, com o seu próprio contrato.',
       },
       {
         arte: 'r16-0102',
@@ -662,12 +667,14 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r16-0103',
         nome: 'Interface requerida',
-        descricao: 'O semicírculo é o serviço que o componente precisa receber.',
+        descricao:
+          'O semicírculo é o serviço que o componente precisa receber.',
       },
       {
         arte: 'r16-0201',
         nome: 'Encaixe',
-        descricao: 'Quem requer abraça quem fornece. É assim que dois se ligam.',
+        descricao:
+          'Quem requer abraça quem fornece. É assim que dois se ligam.',
       },
       {
         arte: 'r16-0202',
@@ -788,7 +795,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r18-0101',
         nome: 'Colaboração',
-        descricao: 'A elipse tracejada que nomeia uma tarefa feita em conjunto.',
+        descricao:
+          'A elipse tracejada que nomeia uma tarefa feita em conjunto.',
       },
       {
         arte: 'r18-0103',
@@ -796,8 +804,7 @@ export const LEITURAS: Leitura[] = [
         descricao: 'Dentro da elipse, quem faz o quê, ligado por um conector.',
       },
     ],
-    legendaExemplo:
-      'Figura 1.12 do livro, estrutura interna de uma placa-mãe',
+    legendaExemplo: 'Figura 1.12 do livro, estrutura interna de uma placa-mãe',
     repare: {
       arte: 'est2-0302',
       texto:
@@ -900,7 +907,8 @@ export const LEITURAS: Leitura[] = [
       {
         arte: 'r19-0203',
         nome: 'Extensão',
-        descricao: 'A seta que liga o estereótipo à metaclasse que ele estende.',
+        descricao:
+          'A seta que liga o estereótipo à metaclasse que ele estende.',
       },
     ],
     legendaExemplo: 'Figura 1.14 do livro, extensão da metaclasse Actor',

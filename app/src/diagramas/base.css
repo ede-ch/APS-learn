@@ -5,10 +5,10 @@
   font-family: var(--fonte);
 }
 
-/* Só o contorno fica no CSS. O preenchimento vai no atributo de cada
-   elemento, senão esta regra venceria o atributo e apagaria as caixas. */
+/* Só o que nenhum elemento define por conta própria fica no CSS. Cor de
+   preenchimento e de traço vão no atributo de cada elemento, porque uma
+   regra de CSS vence o atributo e apagaria tudo que é colorido. */
 .diagrama .traco {
-  stroke: var(--tinta);
   stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -16,9 +16,4 @@
 
 .diagrama .traco--pontilhado {
   stroke-dasharray: 7 5;
-}
-
-.diagrama text {
-  fill: var(--tinta);
-  font-family: var(--fonte);
 }

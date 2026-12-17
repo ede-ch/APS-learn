@@ -22,13 +22,22 @@ function Pacote({
 }) {
   return (
     <g>
-      <rect x={x} y={y} width={88} height={16} fill={corAba} className="traco" />
+      <rect
+        x={x}
+        y={y}
+        width={88}
+        height={16}
+        fill={corAba}
+        stroke="var(--tinta)"
+        className="traco"
+      />
       <rect
         x={x}
         y={y + 16}
         width={250}
         height={96}
         fill="var(--papel)"
+        stroke="var(--tinta)"
         className="traco"
       />
       <Rotulo x={x + 8} y={y + 29} tamanho={11} peso={700} ancora="start">
