@@ -1,0 +1,77 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--creme);
+  border-bottom: 1px solid var(--regua);
+}
+
+/* Três colunas iguais nas laterais deixam o bloco de seções no meio exato
+   da página, independente da largura da marca. */
+.navbar__interior {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 72px;
+}
+
+.navbar__marca {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--tinta);
+  justify-self: start;
+}
+
+.navbar__secoes {
+  display: flex;
+  gap: 40px;
+  grid-column: 2;
+}
+
+.navbar__item {
+  position: relative;
+  padding-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--apagado);
+  transition: color 0.15s ease;
+}
+
+.navbar__item:hover {
+  color: var(--tinta);
+}
+
+.navbar__item--ativo {
+  color: var(--laranja);
+}
+
+.navbar__item--ativo::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--laranja);
+}
+
+@media (width <= 720px) {
+  .navbar__interior {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 10px;
+    height: auto;
+    padding-block: 16px;
+  }
+
+  .navbar__marca {
+    justify-self: center;
+  }
+
+  .navbar__secoes {
+    grid-column: 1;
+    gap: 28px;
+  }
+}

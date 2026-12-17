@@ -1,0 +1,10 @@
+.rodape {
+  margin-top: 72px;
+  padding-bottom: 56px;
+}
+
+.rodape__credito {
+  margin-top: 24px;
+  font-size: 10.5px;
+  color: var(--suave);
+}
