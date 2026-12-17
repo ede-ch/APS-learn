@@ -24,13 +24,17 @@
   color: var(--apagado);
 }
 
-.procura {
-  display: block;
+/* ---- busca e filtros ---- */
+
+.filtros {
+  display: grid;
+  gap: 20px;
+  justify-items: center;
   margin-top: 44px;
 }
 
 .procura input {
-  width: min(100%, 360px);
+  width: min(100vw - 48px, 360px);
   padding: 11px 16px;
   font: inherit;
   font-size: 14px;
@@ -44,7 +48,41 @@
   color: var(--suave);
 }
 
-.glossario__grade {
+.areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.area {
+  padding: 6px 13px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--apagado);
+  background: var(--papel);
+  border: 1px solid var(--regua);
+  border-radius: 999px;
+  transition:
+    color 0.15s ease,
+    background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.area:hover {
+  color: var(--tinta);
+  border-color: var(--suave);
+}
+
+.area--ativa {
+  color: var(--papel);
+  background: var(--laranja);
+  border-color: var(--laranja);
+}
+
+/* ---- os verbetes ---- */
+
+.glossario__lista {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 34px 20px;
@@ -70,20 +108,97 @@
   color: var(--apagado);
 }
 
+.verbete__area {
+  margin-top: 10px;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--suave);
+}
+
 .glossario__vazio {
   margin-top: 48px;
   font-size: 14px;
   color: var(--apagado);
 }
 
+/* ---- paginação ---- */
+
+.paginas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+.paginas__numeros {
+  display: flex;
+  gap: 6px;
+}
+
+.pagina {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--apagado);
+  border: 1px solid transparent;
+  border-radius: var(--raio);
+  transition:
+    color 0.15s ease,
+    background 0.15s ease;
+}
+
+.pagina:hover {
+  color: var(--tinta);
+  background: rgb(232 84 25 / 8%);
+}
+
+.pagina--atual {
+  color: var(--papel);
+  background: var(--laranja);
+}
+
+.pagina--atual:hover {
+  color: var(--papel);
+  background: var(--laranja);
+}
+
+.paginas__passo {
+  font-size: 13px;
+  color: var(--laranja);
+}
+
+.paginas__passo:disabled {
+  color: var(--regua);
+  cursor: default;
+}
+
+.paginas__conta {
+  margin-top: 18px;
+  font-size: 11.5px;
+  color: var(--suave);
+}
+
 @media (width <= 900px) {
-  .glossario__grade {
+  .glossario__lista {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (width <= 560px) {
-  .glossario__grade {
+  .glossario__lista {
     grid-template-columns: 1fr;
   }
+}
+
+.paginas__corte {
+  display: inline-block;
+  min-width: 20px;
+  text-align: center;
+  color: var(--suave);
 }
