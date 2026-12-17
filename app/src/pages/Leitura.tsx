@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { POR_SLUG, arte, vizinhas, type Aviso } from '../data/leituras'
 import { DIAGRAMAS } from '../diagramas'
+import { useProgresso } from '../usarProgresso'
 import './Leitura.css'
 
 function Bloco({ rotulo, texto }: { rotulo: string; texto: string }) {
@@ -41,9 +42,12 @@ function CartaoAviso({
 
 export function Leitura() {
   const { slug = '' } = useParams()
+  const { lidas, alternar } = useProgresso()
   const leitura = POR_SLUG.get(slug)
 
   if (!leitura) return <Navigate to="/" replace />
+
+  const lida = lidas.has(slug)
 
   const { anterior, proxima } = vizinhas(slug)
   const Exemplo = DIAGRAMAS[slug]
@@ -153,6 +157,19 @@ export function Leitura() {
           aviso={leitura.erroComum}
         />
       </section>
+
+      <div className="concluir">
+        <button
+          type="button"
+          className={
+            lida ? 'concluir__botao concluir__botao--lida' : 'concluir__botao'
+          }
+          onClick={() => alternar(slug)}
+          aria-pressed={lida}
+        >
+          {lida ? 'Leitura concluída' : 'Marcar como lida'}
+        </button>
+      </div>
 
       <hr className="regua" />
 

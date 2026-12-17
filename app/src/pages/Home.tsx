@@ -1,13 +1,15 @@
 import { Link } from 'react-router-dom'
 import { LEITURAS, arte, daColuna, type Leitura } from '../data/leituras'
+import { useProgresso } from '../usarProgresso'
 import './Home.css'
 
-const DESTAQUE = LEITURAS[0]
-
-function Cartao({ leitura }: { leitura: Leitura }) {
+function Cartao({ leitura, lida }: { leitura: Leitura; lida: boolean }) {
   return (
     <li>
-      <Link to={`/leitura/${leitura.slug}`} className="cartao">
+      <Link
+        to={`/leitura/${leitura.slug}`}
+        className={lida ? 'cartao cartao--lida' : 'cartao'}
+      >
         <img
           className="cartao__icone"
           src={arte(leitura.icone)}
@@ -23,7 +25,12 @@ function Cartao({ leitura }: { leitura: Leitura }) {
           <h3 className="cartao__nome">{leitura.nome}</h3>
           <p className="cartao__chamada">{leitura.chamada}</p>
         </div>
-        {leitura.grupo === 'Interação' && (
+        {lida && (
+          <span className="cartao__lida" aria-label="Leitura concluída">
+            Lida
+          </span>
+        )}
+        {!lida && leitura.grupo === 'Interação' && (
           <span className="cartao__marca">Interação</span>
         )}
       </Link>
@@ -32,6 +39,13 @@ function Cartao({ leitura }: { leitura: Leitura }) {
 }
 
 export function Home() {
+  const { lidas } = useProgresso()
+
+  // O cartão de destaque anda junto com a leitura: aponta sempre para a
+  // primeira que ainda não foi marcada como lida.
+  const proxima = LEITURAS.find((l) => !lidas.has(l.slug))
+  const comecou = lidas.size > 0
+
   return (
     <div className="home conteudo">
       <section className="abertura">
@@ -45,11 +59,23 @@ export function Home() {
         </p>
       </section>
 
-      <Link to={`/leitura/${DESTAQUE.slug}`} className="destaque">
-        <span className="rotulo destaque__rotulo">Comece por aqui</span>
-        <strong className="destaque__nome">Diagrama de {DESTAQUE.nome}</strong>
-        <span className="destaque__acao">Ler agora</span>
-      </Link>
+      {proxima ? (
+        <Link to={`/leitura/${proxima.slug}`} className="destaque">
+          <span className="rotulo destaque__rotulo">
+            {comecou ? 'Continue por aqui' : 'Comece por aqui'}
+          </span>
+          <strong className="destaque__nome">{proxima.nome}</strong>
+          <span className="destaque__acao">Ler agora</span>
+        </Link>
+      ) : (
+        <Link to="/progresso" className="destaque">
+          <span className="rotulo destaque__rotulo">Percurso completo</span>
+          <strong className="destaque__nome">
+            Você leu as catorze leituras
+          </strong>
+          <span className="destaque__acao">Ver meu progresso</span>
+        </Link>
+      )}
 
       <div className="colunas">
         <section className="coluna">
@@ -57,7 +83,7 @@ export function Home() {
           <p className="coluna__sub">Como o sistema é feito por dentro</p>
           <ul className="coluna__lista">
             {daColuna('estruturais').map((l) => (
-              <Cartao key={l.slug} leitura={l} />
+              <Cartao key={l.slug} leitura={l} lida={lidas.has(l.slug)} />
             ))}
           </ul>
         </section>
@@ -67,7 +93,7 @@ export function Home() {
           <p className="coluna__sub">Como o sistema se comporta no tempo</p>
           <ul className="coluna__lista">
             {daColuna('comportamentais').map((l) => (
-              <Cartao key={l.slug} leitura={l} />
+              <Cartao key={l.slug} leitura={l} lida={lidas.has(l.slug)} />
             ))}
           </ul>
         </section>

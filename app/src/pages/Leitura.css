@@ -139,6 +139,20 @@
   border-radius: var(--raio);
 }
 
+/* Numa tela estreita o diagrama inteiro caberia na largura, mas o texto
+   dentro dele ficaria pequeno demais para ler. Melhor manter o tamanho
+   mínimo e deixar o quadro rolar de lado. */
+@media (width <= 900px) {
+  .exemplo__quadro {
+    overflow-x: auto;
+    padding: 18px;
+  }
+
+  .exemplo__quadro .diagrama {
+    min-width: 760px;
+  }
+}
+
 .exemplo__pendente {
   padding: 48px 0;
   font-size: 13px;
@@ -253,4 +267,39 @@
   .notacao__grade {
     grid-template-columns: 1fr;
   }
+}
+
+/* ---- marcar a leitura como concluída ---- */
+
+.concluir {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+.concluir__botao {
+  padding: 12px 26px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--laranja);
+  background: var(--papel);
+  border: 1.4px solid var(--laranja);
+  border-radius: 999px;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.concluir__botao:hover {
+  color: var(--papel);
+  background: var(--laranja);
+}
+
+.concluir__botao--lida {
+  color: var(--papel);
+  background: var(--laranja);
+}
+
+.concluir__botao--lida::before {
+  content: '✓  ';
 }
