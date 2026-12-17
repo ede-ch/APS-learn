@@ -1,0 +1,89 @@
+.glossario {
+  padding-top: 56px;
+  text-align: center;
+}
+
+.glossario__titulo {
+  display: grid;
+  margin-top: 22px;
+  font-size: clamp(44px, 6vw, 70px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.glossario__titulo span:last-child {
+  color: var(--laranja);
+}
+
+.glossario__lead {
+  max-width: 720px;
+  margin: 30px auto 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--apagado);
+}
+
+.procura {
+  display: block;
+  margin-top: 44px;
+}
+
+.procura input {
+  width: min(100%, 360px);
+  padding: 11px 16px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--tinta);
+  background: var(--papel);
+  border: 1px solid var(--regua);
+  border-radius: 999px;
+}
+
+.procura input::placeholder {
+  color: var(--suave);
+}
+
+.glossario__grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 20px;
+  margin-top: 36px;
+  text-align: left;
+}
+
+.verbete__barra {
+  height: 4px;
+}
+
+.verbete__termo {
+  margin-top: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.verbete__definicao {
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--apagado);
+}
+
+.glossario__vazio {
+  margin-top: 48px;
+  font-size: 14px;
+  color: var(--apagado);
+}
+
+@media (width <= 900px) {
+  .glossario__grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width <= 560px) {
+  .glossario__grade {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,106 @@
+.progresso {
+  padding-top: 56px;
+  text-align: center;
+}
+
+.progresso__rotulo,
+.progresso__titulo,
+.progresso__lead {
+  text-align: center;
+}
+
+.progresso__titulo {
+  display: grid;
+  margin-top: 22px;
+  font-size: clamp(44px, 6vw, 70px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.progresso__titulo span:last-child {
+  color: var(--laranja);
+}
+
+.progresso__lead {
+  max-width: 720px;
+  margin: 30px auto 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--apagado);
+}
+
+/* faixa de cor com a ilustração atravessando a largura toda */
+.faixa {
+  display: grid;
+  place-items: center;
+  margin-top: 54px;
+  padding: 28px 24px;
+  background: var(--menta);
+}
+
+.faixa__arte {
+  width: min(100%, var(--coluna-central));
+  height: auto;
+}
+
+.progresso__grupos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  margin-top: 54px;
+  text-align: left;
+}
+
+.grupo__barra {
+  height: 4px;
+}
+
+.grupo__titulo {
+  margin-top: 18px;
+  color: var(--tinta);
+}
+
+.item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--regua);
+}
+
+.item__marca input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--laranja);
+  cursor: pointer;
+}
+
+.item__nome {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.item__nome:hover {
+  color: var(--laranja);
+}
+
+.progresso__limpar {
+  margin-top: 28px;
+  font-size: 12.5px;
+  color: var(--suave);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.progresso__limpar:hover {
+  color: var(--laranja);
+}
+
+@media (width <= 800px) {
+  .progresso__grupos {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
