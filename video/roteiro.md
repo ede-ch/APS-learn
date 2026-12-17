@@ -1,81 +1,82 @@
 # Vídeo de retrospectiva — roteiro
 
-**261 palavras.** Numa locução calma, 140 palavras por minuto, isso dá
-**1 min 52 s**. Se você falar mais rápido, sobra tempo. O limite é 2 minutos,
-então há folga mesmo lendo devagar.
-
-Grave a narração primeiro, me mande o arquivo, e eu encaixo a gravação de tela
-nas marcações de tempo abaixo.
+Narração em tom de pregão, gravada com voz sintetizada.
+**283 palavras, 1 min 36 s** no áudio final, a cerca de 176 palavras por
+minuto. O limite da atividade é 2 minutos.
 
 ---
 
-## Texto corrido, para gravar sem parar
+## Texto corrido
 
-> Este é o APS-Learn, um sistema de leitura sobre os diagramas da UML. Ele não
-> desenha diagrama: ensina a ler. São catorze leituras, uma para cada diagrama
-> da linguagem.
+> Chegou a prova de Análise e Projeto de Software e você ainda confunde
+> agregação com composição? Então presta atenção no que eu tenho aqui.
 >
-> Os diagramas vêm separados como o livro os separa: de um lado os
-> estruturais, que mostram como o sistema é feito por dentro; do outro os
-> comportamentais, que mostram como ele age no tempo. O cartão do topo aponta
-> sempre para a próxima leitura que você ainda não fez.
+> APS-Learn! Catorze diagramas da UML, catorze leituras, tudo num lugar só.
+> De graça, sem cadastro, sem login, sem enrolação.
 >
-> Toda leitura tem a mesma anatomia. Diz em uma frase o que o diagrama mostra,
-> e responde três perguntas: para que serve, quando usar, e o que vem depois
-> dele no projeto.
+> Abriu a tela e já tá tudo separado: estruturais de um lado, comportamentais
+> do outro. Escolhe um e olha o que vem.
 >
-> Depois vem a notação, e aqui está o cuidado principal: a faixa traz
-> exatamente os símbolos que aparecem no exemplo daquela página, nem mais nem
-> menos.
+> Em uma frase, o que aquele diagrama mostra. Em três blocos, para que serve,
+> quando usar e o que vem depois dele no projeto. Pronto, você já sabe onde
+> ele entra.
 >
-> E então o exemplo do livro, redesenhado traço por traço. Este é o de
-> sequência: o ator, a fronteira, o controle e a entidade, com as mensagens na
-> ordem em que acontecem.
+> E tem mais! A faixa da notação não vem com símbolo genérico, não senhor.
+> Vem com exatamente os que aparecem no exemplo daquela página. Nem um a
+> mais, nem um a menos.
 >
-> No fim ficam três avisos: o que reparar, uma boa prática e o erro comum.
+> E que exemplo, minha gente! A figura do livro do Gilleanes, redesenhada
+> traço por traço. O ator, a fronteira, o controle e a entidade, com as
+> mensagens na ordem exata. É o diagrama do livro, do jeito que ele é.
 >
-> A busca atravessa o sistema inteiro: uma palavra devolve a leitura, o
-> símbolo da notação e o termo do glossário, tudo junto.
+> No fim de cada leitura, três avisos: o que reparar, a boa prática, e o erro
+> comum. Aquele erro que custa ponto.
 >
-> O progresso é uma lista para marcar. Sem login e sem porcentagem inventada:
-> fica no seu navegador. E o glossário reúne cento e sessenta e seis termos,
-> com filtro por assunto.
+> Esqueceu um termo no meio da aula? Digita na busca. Uma palavra só, e ela
+> devolve a leitura, o símbolo da notação e o verbete do glossário. Tudo
+> junto! São cento e sessenta e seis termos esperando por você.
 >
-> As catorze figuras não são imagens: são desenho vetorial escrito à mão, com
-> cento e trinta e sete testes guardando que nenhuma saia do lugar.
+> Marcou o que já leu, o sistema guarda e mostra o que ainda falta.
+>
+> E olha a garantia: as catorze figuras são desenho vetorial, com cento e
+> trinta e sete testes vigiando para que nenhum traço saia do lugar.
+>
+> APS-Learn. Abre no celular, abre no computador, abre agora. O link tá logo
+> aqui embaixo.
 
 ---
 
-## O mesmo texto, fatiado para a edição
+## As onze cenas
 
-| Tempo | Narração | O que aparece na tela |
+Os tempos saíram da detecção de pausas do próprio áudio, não de estimativa.
+
+| Tempo | Narração | Tela |
 | --- | --- | --- |
-| 0:00 – 0:12 | Este é o APS-Learn… uma para cada diagrama da linguagem. | A home abrindo, título **UML na Prática**, rolagem lenta até as colunas |
-| 0:12 – 0:32 | Os diagramas vêm separados… que você ainda não fez. | As duas colunas de diagramas; destaque no cartão laranja do topo |
-| 0:32 – 0:48 | Toda leitura tem a mesma anatomia… depois dele no projeto. | Entrar em **Sequência**; resumo e os três blocos |
-| 0:48 – 1:02 | Depois vem a notação… nem mais nem menos. | A faixa **A notação**, passando pelos sete símbolos |
-| 1:02 – 1:20 | E então o exemplo do livro… na ordem em que acontecem. | O exemplo da figura 1.5, com aproximação nas setas |
-| 1:20 – 1:28 | No fim ficam três avisos… o erro comum. | Os três cartões de aviso |
-| 1:28 – 1:38 | A busca atravessa o sistema inteiro… tudo junto. | Digitar `estado` na busca; resultado misturando os três tipos |
-| 1:38 – 1:52 | O progresso é uma lista… filtro por assunto. | Marcar duas leituras, voltar à home e ver o cartão mudar; o glossário filtrando |
-| 1:52 – fim | As catorze figuras não são imagens… saia do lugar. | O SVG da figura aberto no editor e os testes passando |
+| 0:00 | Chegou a prova… o que eu tenho aqui | O aviso de erro comum da leitura de classes, que fala de agregação e composição |
+| 0:08 | APS-Learn! Catorze diagramas… | A home, com o título |
+| 0:14 | Abriu a tela e já tá tudo separado… | As duas colunas de diagramas |
+| 0:23 | Em uma frase… onde ele entra | A leitura de sequência: resumo e os três blocos |
+| 0:35 | E tem mais! A faixa da notação… | A faixa da notação, passando pelos símbolos |
+| 0:45 | E que exemplo, minha gente!… | O exemplo da figura 1.5 |
+| 0:59 | No fim de cada leitura, três avisos… | Os três cartões de aviso |
+| 1:07 | Esqueceu um termo no meio da aula?… | A busca, digitando `estado` |
+| 1:19 | Marcou o que já leu… | O progresso, marcando duas leituras |
+| 1:24 | E olha a garantia… | O código da figura e os testes passando |
+| 1:32 | APS-Learn. Abre no celular… | A home de novo, já com as leituras marcadas |
 
 ---
 
-## Dicas de gravação
+## Como o vídeo foi montado
 
-**Números por extenso**, que é como eu contei as palavras: *catorze* leituras,
-*cento e sessenta e seis* termos, *cento e trinta e sete* testes.
+A locução entra pronta. O alinhamento é feito por programa: as pausas do
+áudio são detectadas, e os onze blocos de texto são distribuídos entre elas
+escolhendo os cortes que deixam o ritmo de cada bloco mais perto do ritmo
+médio da locução.
 
-**Respire nas quebras de parágrafo.** São nove blocos; cada um é um corte de
-cena na edição, e a pausa ajuda a casar o áudio com a imagem.
+A tela é gravada com o Playwright, que faz a rolagem e os cliques nos tempos
+exatos de cada cena. Todas as onze entraram com menos de meio segundo de
+diferença do alvo.
 
-**Se errar, não recomece do zero.** Pare, respire, repita a frase inteira e
-siga. Eu corto a repetição na edição.
-
-**Grave num lugar sem eco**, de preferência com o microfone perto. Se der
-chiado de fundo, eu limpo.
-
-Quando mandar o áudio, me diga o formato e eu faço o resto: gravo a tela nas
-cenas da tabela, sincronizo e entrego o MP4 pronto para você subir e pegar o
-link.
+O script da gravação e o do alinhamento ficam fora do repositório, no
+diretório de trabalho da sessão: são ferramenta de produção, não parte do
+sistema.
