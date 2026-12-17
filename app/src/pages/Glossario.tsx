@@ -88,7 +88,9 @@ export function Glossario() {
           <span>DA UML</span>
         </h1>
         <p className="glossario__lead">
-          Encontre um termo do livro. Te ajudará nas aulas!
+          Encontre um termo do livro em segundos. Cada um vem com uma definição
+          curta e o assunto a que pertence, para consultar no meio da aula sem
+          perder o fio.
         </p>
       </div>
 
