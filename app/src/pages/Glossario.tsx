@@ -88,8 +88,7 @@ export function Glossario() {
           <span>DA UML</span>
         </h1>
         <p className="glossario__lead">
-          O vocabulário da disciplina, tirado do livro e do material das aulas.
-          São {GLOSSARIO.length} termos, organizados por assunto.
+          Encontre um termo do livro. Te ajudará nas aulas!
         </p>
       </div>
 
