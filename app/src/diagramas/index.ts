@@ -2,6 +2,8 @@ import type { ComponentType } from 'react'
 import { CasosDeUso } from './CasosDeUso'
 import { Classes } from './Classes'
 import { Objetos } from './Objetos'
+import { Comunicacao } from './Comunicacao'
+import { MaquinaDeEstados } from './MaquinaDeEstados'
 import { Pacotes } from './Pacotes'
 import { Sequencia } from './Sequencia'
 
@@ -16,4 +18,6 @@ export const DIAGRAMAS: Record<string, ComponentType> = {
   objetos: Objetos,
   pacotes: Pacotes,
   sequencia: Sequencia,
+  comunicacao: Comunicacao,
+  'maquina-de-estados': MaquinaDeEstados,
 }
