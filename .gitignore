@@ -1,0 +1,18 @@
+# Material de origem e de aula, fora do git de propósito.
+#
+# As pastas de feedback trazem comentários de colegas sobre trabalhos, e
+# conteúdos traz os slides do professor: nada disso foi escrito para ficar
+# público, e o repositório tem um site aberto apontando para ele.
+#
+# referencia/ são as folhas de ilustração desenhadas para o projeto, 186 MB
+# de PNG. Os recortes usados pelo sistema estão em app/public/arte.
+feedback-2024/
+feedback-2025/
+feedback-are/
+feedback-gui/
+conteúdos/
+referencia/
+
+# dependências e saída de build
+node_modules/
+dist/
