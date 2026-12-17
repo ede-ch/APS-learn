@@ -3,8 +3,33 @@
   padding-bottom: 56px;
 }
 
-.rodape__credito {
+.rodape__linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  align-items: baseline;
+  justify-content: space-between;
   margin-top: 24px;
+}
+
+.rodape__credito {
   font-size: 10.5px;
   color: var(--suave);
+}
+
+/* No mesmo tamanho e no mesmo tom do crédito: quem procurar acha, quem
+   está lendo não tropeça nele. */
+.rodape__video {
+  font-size: 10.5px;
+  color: var(--suave);
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.rodape__video:hover {
+  color: var(--laranja);
+}
+
+.rodape__video::after {
+  content: ' ↗';
 }
