@@ -1,4 +1,6 @@
 import { useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import { normalizar } from '../busca'
 import { AREAS, GLOSSARIO, type Area } from '../data/glossario'
 import { arte } from '../data/leituras'
 import { useTitulo } from '../usarTitulo'
@@ -32,14 +34,10 @@ function janelaDePaginas(atual: number, total: number): (number | '…')[] {
   return lista
 }
 
-/** Ignora acento e caixa, para "sequencia" achar "Sequência". */
-function normalizar(texto: string) {
-  return texto.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-}
-
 export function Glossario() {
   useTitulo('Glossário da UML')
-  const [busca, setBusca] = useState('')
+  const [parametros, setParametros] = useSearchParams()
+  const [busca, setBusca] = useState(() => parametros.get('q') ?? '')
   const [area, setArea] = useState<Area | null>(null)
   const [pagina, setPagina] = useState(1)
 
@@ -67,6 +65,10 @@ export function Glossario() {
   function procurar(texto: string) {
     setBusca(texto)
     setPagina(1)
+    // o endereço acompanha a busca, para o link poder ser compartilhado
+    if (texto) parametros.set('q', texto)
+    else parametros.delete('q')
+    setParametros(parametros, { replace: true })
   }
 
   function irPara(n: number) {

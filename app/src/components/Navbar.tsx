@@ -1,4 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
+import { Busca } from './Busca'
 import { Logo } from './Logo'
 import './Navbar.css'
 
@@ -42,6 +43,8 @@ export function Navbar() {
             )
           })}
         </nav>
+
+        <Busca />
       </div>
     </header>
   )

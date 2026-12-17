@@ -36,6 +36,12 @@ Abre em `http://localhost:5173`.
   com os símbolos que o exemplo usa, o exemplo do livro e três avisos.
 - **Progresso** (`/progresso`) a lista do que já foi lido.
 - **Glossário** (`/glossario`) 166 termos com filtro por assunto e busca.
+  Aceita `?q=` no endereço, que é por onde a busca da navbar leva.
+
+A barra de busca da navbar cobre as três coisas ao mesmo tempo: a leitura de
+um diagrama, um símbolo da notação e um termo do glossário. A tecla `/` leva o
+foco até ela de qualquer tela, e as setas com Enter percorrem o resultado sem
+tirar a mão do teclado.
 
 ## Como o projeto está organizado
 
@@ -70,7 +76,7 @@ inventado.
 
 ## Os testes
 
-São 128, e cobrem o que é escrito à mão:
+São 137, e cobrem o que é escrito à mão:
 
 - cada uma das catorze figuras é desenhada e verificada contra coordenada
   inválida, seta apontando para marcador inexistente, rótulo vazio e elemento
@@ -79,7 +85,9 @@ São 128, e cobrem o que é escrito à mão:
 - cada leitura precisa citar a figura do seu próprio número;
 - nenhuma leitura repete símbolo ou ilustração dentro de si;
 - a navegação encadeia as catorze sem furo;
-- todo termo do glossário tem área declarada e definição.
+- todo termo do glossário tem área declarada e definição;
+- a busca acha toda leitura pelo nome do diagrama e todo termo pelo próprio
+  nome, e nenhum resultado aponta para uma rota que não existe.
 
 ## Publicar
 

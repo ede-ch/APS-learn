@@ -57,7 +57,7 @@
   background: var(--laranja);
 }
 
-@media (width <= 720px) {
+@media (width <= 900px) {
   .navbar__interior {
     grid-template-columns: 1fr;
     justify-items: center;
