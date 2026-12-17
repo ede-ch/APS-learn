@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { LEITURAS, arte, daColuna, type Leitura } from '../data/leituras'
 import { useProgresso } from '../usarProgresso'
+import { useTitulo } from '../usarTitulo'
 import './Home.css'
 
 function Cartao({ leitura, lida }: { leitura: Leitura; lida: boolean }) {
@@ -40,6 +41,7 @@ function Cartao({ leitura, lida }: { leitura: Leitura; lida: boolean }) {
 
 export function Home() {
   const { lidas } = useProgresso()
+  useTitulo()
 
   // O cartão de destaque anda junto com a leitura: aponta sempre para a
   // primeira que ainda não foi marcada como lida.

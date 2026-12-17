@@ -1,7 +1,9 @@
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import { POR_SLUG, arte, vizinhas, type Aviso } from '../data/leituras'
 import { DIAGRAMAS } from '../diagramas'
+import { NaoEncontrada } from './NaoEncontrada'
 import { useProgresso } from '../usarProgresso'
+import { useTitulo } from '../usarTitulo'
 import './Leitura.css'
 
 function Bloco({ rotulo, texto }: { rotulo: string; texto: string }) {
@@ -44,8 +46,9 @@ export function Leitura() {
   const { slug = '' } = useParams()
   const { lidas, alternar } = useProgresso()
   const leitura = POR_SLUG.get(slug)
+  useTitulo(leitura?.nome)
 
-  if (!leitura) return <Navigate to="/" replace />
+  if (!leitura) return <NaoEncontrada />
 
   const lida = lidas.has(slug)
 

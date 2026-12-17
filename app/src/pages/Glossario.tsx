@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { AREAS, GLOSSARIO, type Area } from '../data/glossario'
 import { arte } from '../data/leituras'
+import { useTitulo } from '../usarTitulo'
 import './Glossario.css'
 
 const POR_PAGINA = 12
@@ -37,6 +38,7 @@ function normalizar(texto: string) {
 }
 
 export function Glossario() {
+  useTitulo('Glossário da UML')
   const [busca, setBusca] = useState('')
   const [area, setArea] = useState<Area | null>(null)
   const [pagina, setPagina] = useState(1)

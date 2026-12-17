@@ -1,0 +1,23 @@
+/* Fica escondido até receber o foco: quem navega por teclado consegue
+   saltar a navbar em vez de atravessar os três itens em toda tela. */
+.pular {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 20;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--papel);
+  background: var(--laranja);
+  border-radius: 0 0 var(--raio) var(--raio);
+  transition: top 0.15s ease;
+}
+
+.pular:focus {
+  top: 0;
+}
+
+#conteudo:focus {
+  outline: none;
+}

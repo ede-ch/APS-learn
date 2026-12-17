@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { arte, daColuna, type Leitura } from '../data/leituras'
 import { useProgresso } from '../usarProgresso'
+import { useTitulo } from '../usarTitulo'
 import './Progresso.css'
 
 function Grupo({
@@ -48,6 +49,7 @@ function Grupo({
 
 export function Progresso() {
   const { lidas, alternar, limpar } = useProgresso()
+  useTitulo('Progresso de leitura')
 
   return (
     <div className="progresso">
