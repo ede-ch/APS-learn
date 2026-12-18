@@ -15,18 +15,23 @@
   --suave: #8a847d;
   --regua: #e0dbd4;
 
-  /* Tipografia do sistema da Apple, com as alternativas na ordem em que
-     um navegador fora do macOS vai encontrar algo parecido. */
+  /* Helvetica Neue, com as alternativas na ordem em que um navegador vai
+     achar algo com o mesmo desenho e a mesma métrica. Fora do macOS a
+     primeira que existe costuma ser a Arial, que é a grotesca mais
+     próxima e ocupa praticamente a mesma largura. */
   --fonte:
-    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display',
-    'Segoe UI', Inter, system-ui, sans-serif;
+    'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, 'Liberation Sans',
+    sans-serif;
 
   --largura: 1440px;
   --margem: 56px;
   --conteudo: 1328px;
   --coluna-central: 1000px;
 
-  --raio: 3px;
+  /* Cartões bem arredondados. O valor é um só para o sistema inteiro,
+     para que quadro, cartão, vídeo e bloco de código fechem igual. */
+  --raio: 16px;
+  --raio-miudo: 8px;
   --sombra-baixa: 0 2px 10px rgb(26 22 19 / 6%);
   --sombra-alta: 0 10px 30px rgb(26 22 19 / 12%);
 }

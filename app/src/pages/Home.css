@@ -101,9 +101,28 @@
   grid-template-columns: 96px 34px 1fr;
   align-items: center;
   gap: 14px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--regua);
+  padding: 14px 16px;
+  /* a margem negativa devolve o alinhamento da coluna, que o padding
+     tinha empurrado: o realce arredondado sobra para os lados do texto */
+  margin-inline: -16px;
+  border-radius: var(--raio);
   transition: background 0.15s ease;
+}
+
+/* o risco separador fica por conta de um pseudo-elemento, recuado, porque
+   uma borda inteira brigaria com os cantos arredondados */
+.cartao::after {
+  position: absolute;
+  right: 16px;
+  bottom: 0;
+  left: 16px;
+  height: 1px;
+  content: '';
+  background: var(--regua);
+}
+
+.cartao:last-child::after {
+  display: none;
 }
 
 .cartao:hover {

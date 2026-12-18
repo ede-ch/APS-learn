@@ -10,7 +10,7 @@
   font-weight: 600;
   color: var(--papel);
   background: var(--laranja);
-  border-radius: 0 0 var(--raio) var(--raio);
+  border-radius: 0 0 var(--raio-miudo) var(--raio-miudo);
   transition: top 0.15s ease;
 }
 

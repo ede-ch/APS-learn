@@ -59,7 +59,7 @@ svg {
 :focus-visible {
   outline: 2px solid var(--laranja);
   outline-offset: 3px;
-  border-radius: 2px;
+  border-radius: var(--raio-miudo);
 }
 
 /* ---- peças repetidas em mais de uma tela ---- */
