@@ -366,3 +366,21 @@
     gap: 28px;
   }
 }
+
+/* As seções que recebem nota de margem precisam ser referência de
+   posição, senão a nota se penduraria na página inteira. */
+.ancora {
+  position: relative;
+}
+
+/* Os cartões da notação entram um a um. Numa grade de quatro colunas a
+   linha inteira cruza a borda da tela no mesmo instante, então quem dá o
+   um a um é o atraso por ordem, não o momento da entrada. */
+.simbolo.entra {
+  transform: translateY(22px) scale(0.94);
+  transition-delay: calc(var(--ordem, 0) * 130ms);
+}
+
+.simbolo.entra--dentro {
+  transform: none;
+}

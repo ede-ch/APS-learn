@@ -5,6 +5,8 @@ import { FiguraViva } from '../components/FiguraViva'
 import { BlocoCodigo } from '../components/BlocoCodigo'
 import { CODIGO } from '../data/codigo'
 import { PERCURSOS } from '../diagramas/percursos'
+import { ANOTACOES, type Ancora } from '../data/anotacoes'
+import { Anotacao } from '../components/Anotacao'
 import { NaoEncontrada } from './NaoEncontrada'
 import { useProgresso } from '../usarProgresso'
 import { useTitulo } from '../usarTitulo'
@@ -62,6 +64,8 @@ export function Leitura() {
   const Exemplo = DIAGRAMAS[slug]
   const trecho = CODIGO[slug]
   const percurso = PERCURSOS[slug]
+  const notas = ANOTACOES[slug] ?? []
+  const nota = (ancora: Ancora) => notas.find((n) => n.ancora === ancora)
 
   return (
     <article className="leitura conteudo">
@@ -101,7 +105,10 @@ export function Leitura() {
 
       <hr className="regua" />
 
-      <section className="notacao">
+      <section className="notacao ancora">
+        {nota('notacao') && (
+          <Anotacao dados={nota('notacao')!} lado="esquerda" />
+        )}
         <div className="notacao__cabecalho">
           <h2 className="rotulo">A notação</h2>
           <p className="notacao__sub">
@@ -116,8 +123,13 @@ export function Leitura() {
             } as React.CSSProperties
           }
         >
-          {leitura.notacao.map((s) => (
-            <li key={s.arte + s.nome} className="simbolo">
+          {leitura.notacao.map((s, i) => (
+            <li
+              key={s.arte + s.nome}
+              className="simbolo"
+              data-entra
+              style={{ '--ordem': i } as React.CSSProperties}
+            >
               <img
                 className="simbolo__arte"
                 src={arte(s.arte)}
@@ -133,7 +145,10 @@ export function Leitura() {
 
       <hr className="regua" />
 
-      <section className="exemplo" data-entra>
+      <section className="exemplo ancora" data-entra>
+        {nota('exemplo') && (
+          <Anotacao dados={nota('exemplo')!} lado="direita" />
+        )}
         <div className="exemplo__cabecalho">
           <h2 className="rotulo">No exemplo do livro</h2>
         </div>
@@ -157,7 +172,10 @@ export function Leitura() {
         <>
           <hr className="regua" />
 
-          <section className="vira" data-entra>
+          <section className="vira ancora" data-entra>
+            {nota('codigo') && (
+              <Anotacao dados={nota('codigo')!} lado="esquerda" />
+            )}
             <div className="vira__cabecalho">
               <h2 className="rotulo">Como isso vira código</h2>
               <p className="vira__intro">{trecho.intro}</p>
