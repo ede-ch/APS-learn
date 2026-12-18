@@ -1,45 +1,11 @@
 import { Link } from 'react-router-dom'
-import { LEITURAS, arte, daColuna, type Leitura } from '../data/leituras'
+import { LEITURAS } from '../data/leituras'
 import { useProgresso } from '../usarProgresso'
 import { Apresentacao } from '../components/Apresentacao'
 import { useTitulo } from '../usarTitulo'
 import './Home.css'
 import { useEntrada } from '../usarEntrada'
-
-function Cartao({ leitura, lida }: { leitura: Leitura; lida: boolean }) {
-  return (
-    <li>
-      <Link
-        to={`/leitura/${leitura.slug}`}
-        className={lida ? 'cartao cartao--lida' : 'cartao'}
-      >
-        <img
-          className="cartao__icone"
-          src={arte(leitura.icone)}
-          alt=""
-          width="96"
-          height="96"
-          loading="lazy"
-        />
-        <span className="cartao__numero">
-          {String(leitura.numero).padStart(2, '0')}
-        </span>
-        <div className="cartao__texto">
-          <h3 className="cartao__nome">{leitura.nome}</h3>
-          <p className="cartao__chamada">{leitura.chamada}</p>
-        </div>
-        {lida && (
-          <span className="cartao__lida" aria-label="Leitura concluída">
-            Lida
-          </span>
-        )}
-        {!lida && leitura.grupo === 'Interação' && (
-          <span className="cartao__marca">Interação</span>
-        )}
-      </Link>
-    </li>
-  )
-}
+import { ListaDiagramas } from '../components/ListaDiagramas'
 
 export function Home() {
   const { lidas } = useProgresso()
@@ -87,27 +53,7 @@ export function Home() {
         <Apresentacao />
       </div>
 
-      <div className="colunas">
-        <section className="coluna" data-entra>
-          <h2 className="rotulo rotulo--apagado">Estruturais</h2>
-          <p className="coluna__sub">Como o sistema é feito por dentro</p>
-          <ul className="coluna__lista">
-            {daColuna('estruturais').map((l) => (
-              <Cartao key={l.slug} leitura={l} lida={lidas.has(l.slug)} />
-            ))}
-          </ul>
-        </section>
-
-        <section className="coluna" data-entra>
-          <h2 className="rotulo rotulo--apagado">Comportamentais</h2>
-          <p className="coluna__sub">Como o sistema se comporta no tempo</p>
-          <ul className="coluna__lista">
-            {daColuna('comportamentais').map((l) => (
-              <Cartao key={l.slug} leitura={l} lida={lidas.has(l.slug)} />
-            ))}
-          </ul>
-        </section>
-      </div>
+      <ListaDiagramas destino={(s) => `/leitura/${s}`} lidas={lidas} />
     </div>
   )
 }

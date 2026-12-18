@@ -1,7 +1,7 @@
-import { Link } from 'react-router-dom'
-import { arte, daColuna } from '../data/leituras'
+import { arte } from '../data/leituras'
 import { useTitulo } from '../usarTitulo'
 import { useEntrada } from '../usarEntrada'
+import { ListaDiagramas } from '../components/ListaDiagramas'
 import './Quizzes.css'
 
 /**
@@ -37,28 +37,8 @@ export function Quizzes() {
         />
       </div>
 
-      <div className="coluna-central quizzes__colunas">
-        {(['estruturais', 'comportamentais'] as const).map((coluna) => (
-          <section className="coluna" key={coluna} data-entra>
-            <p className="rotulo">{coluna}</p>
-            <ul className="quizzes__lista">
-              {daColuna(coluna).map((l) => (
-                <li key={l.slug}>
-                  <Link className="fichaq" to={`/quiz/${l.slug}`}>
-                    <img
-                      className="fichaq__arte"
-                      src={arte(l.icone)}
-                      alt=""
-                      loading="lazy"
-                    />
-                    <span className="fichaq__nome">{l.nome}</span>
-                    <span className="fichaq__acao">Começar</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
+      <div className="conteudo">
+        <ListaDiagramas destino={(s) => `/quiz/${s}`} />
       </div>
     </div>
   )

@@ -1,0 +1,151 @@
+/* A lista dos catorze diagramas em duas colunas.
+   Estava no CSS da home, mas a tela de quiz usa a mesma lista, então o
+   estilo veio junto com o componente. */
+
+.colunas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 64px;
+  margin-top: 64px;
+}
+
+.coluna__sub {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--suave);
+}
+
+.coluna__lista {
+  margin-top: 18px;
+  border-top: 1px solid var(--regua);
+}
+
+.cartao {
+  position: relative;
+  display: grid;
+  grid-template-columns: 96px 34px 1fr;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  /* a margem negativa devolve o alinhamento da coluna, que o padding
+     tinha empurrado: o realce arredondado sobra para os lados do texto */
+  margin-inline: -16px;
+  border-radius: var(--raio);
+  transition: background 0.15s ease;
+}
+
+/* o risco separador fica por conta de um pseudo-elemento, recuado, porque
+   uma borda inteira brigaria com os cantos arredondados */
+.cartao::after {
+  position: absolute;
+  right: 16px;
+  bottom: 0;
+  left: 16px;
+  height: 1px;
+  content: '';
+  background: var(--regua);
+}
+
+.cartao:last-child::after {
+  display: none;
+}
+
+.cartao:hover {
+  background: rgb(232 84 25 / 5%);
+}
+
+.cartao__icone {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.cartao__numero {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--suave);
+  font-variant-numeric: tabular-nums;
+}
+
+.cartao__nome {
+  font-size: 17.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.cartao:hover .cartao__nome {
+  color: var(--laranja);
+}
+
+.cartao__chamada {
+  margin-top: 4px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--apagado);
+}
+
+.cartao__marca {
+  position: absolute;
+  top: 18px;
+  right: 0;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--suave);
+}
+
+@media (width <= 1000px) {
+  .colunas {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+@media (width <= 560px) {
+  .cartao {
+    grid-template-columns: 64px 1fr;
+    gap: 12px;
+  }
+
+  .cartao__icone {
+    width: 64px;
+    height: 64px;
+  }
+
+  .cartao__numero {
+    display: none;
+  }
+}
+
+/* ---- marca de leitura concluída ---- */
+
+.cartao--lida .cartao__icone {
+  opacity: 0.55;
+}
+
+.cartao--lida .cartao__nome {
+  color: var(--apagado);
+}
+
+.cartao__lida {
+  position: absolute;
+  top: 18px;
+  right: 0;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--laranja);
+}
+
+.cartao__lida::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  background: var(--laranja);
+  border-radius: 50%;
+}
