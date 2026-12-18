@@ -48,29 +48,175 @@
   color: var(--tinta);
 }
 
-.item {
+/* A medida do percurso: o anel e uma frase ao lado. */
+.progresso__medida {
   display: flex;
-  gap: 16px;
+  gap: 26px;
   align-items: center;
-  padding: 13px 0;
-  border-bottom: 1px solid var(--regua);
+  justify-content: center;
+  margin-top: 40px;
 }
 
-.item__marca input {
-  width: 18px;
-  height: 18px;
-  margin: 0;
-  accent-color: var(--laranja);
+.progresso__recado {
+  max-width: 24ch;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--apagado);
+}
+
+/* ---- a linha de cada leitura ---- */
+
+.item {
+  display: grid;
+  grid-template-columns: 26px 44px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 10px 14px;
+  margin-inline: -14px;
+  border-radius: var(--raio);
+  transition:
+    background 0.18s ease,
+    transform 0.18s var(--suave-entrada);
+}
+
+.item:hover {
+  background: var(--papel);
+  transform: translateX(3px);
+}
+
+/* o risco separador é pseudo-elemento, para não brigar com os cantos */
+.item {
+  position: relative;
+}
+
+.item::after {
+  position: absolute;
+  right: 14px;
+  bottom: 0;
+  left: 14px;
+  height: 1px;
+  content: '';
+  background: var(--regua);
+}
+
+.item:last-child::after {
+  display: none;
+}
+
+/* ---- a marca de lida, desenhada ---- */
+
+.item__marca {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
   cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+.item__visto {
+  width: 24px;
+  height: 24px;
+  overflow: visible;
+}
+
+.item__aro {
+  fill: none;
+  stroke: var(--regua);
+  stroke-width: 1.8;
+  transition:
+    fill 0.3s var(--suave-entrada),
+    stroke 0.3s ease;
+}
+
+.item__marca:hover .item__aro {
+  stroke: var(--laranja);
+}
+
+/* o risco do visto é desenhado: o traço nasce todo recolhido e se
+   estende quando a leitura é marcada */
+.item__risco {
+  fill: none;
+  stroke: var(--papel);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 20;
+  stroke-dashoffset: 20;
+  transition: stroke-dashoffset 0.34s var(--suave-entrada);
+}
+
+.item--lida .item__aro {
+  fill: var(--laranja);
+  stroke: var(--laranja);
+}
+
+.item--lida .item__risco {
+  stroke-dashoffset: 0;
+  transition-delay: 0.1s;
+}
+
+.item--lida .item__marca {
+  animation: item-marcou 0.42s var(--suave-entrada);
+}
+
+.item__arte {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s var(--suave-entrada);
+}
+
+.item--lida .item__arte {
+  opacity: 0.45;
+  transform: scale(0.92);
 }
 
 .item__nome {
   font-size: 15px;
   font-weight: 500;
+  transition: color 0.2s ease;
 }
 
 .item__nome:hover {
   color: var(--laranja);
+}
+
+.item--lida .item__nome {
+  color: var(--suave);
+}
+
+.item__numero {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--regua);
+  font-variant-numeric: tabular-nums;
+}
+
+.item--lida .item__numero {
+  color: var(--laranja);
+}
+
+@keyframes item-marcou {
+  40% {
+    transform: scale(1.28);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .item--lida .item__marca {
+    animation: none;
+  }
+
+  .item__risco,
+  .item__aro,
+  .item__arte {
+    transition: none;
+  }
 }
 
 .progresso__limpar {
@@ -89,5 +235,13 @@
   .progresso__grupos {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+}
+
+@media (width <= 620px) {
+  .progresso__medida {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
   }
 }

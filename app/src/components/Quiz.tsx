@@ -5,6 +5,9 @@ import './Quiz.css'
 
 type Tentativa = { escolhida: number; certa: boolean }
 
+/** A, B, C, D: a pessoa fala da alternativa pela letra, não pela posição. */
+const LETRAS = ['A', 'B', 'C', 'D', 'E']
+
 /**
  * O quiz de um diagrama: cinco perguntas, uma de cada vez.
  *
@@ -24,7 +27,8 @@ export function Quiz({ slug, nome }: { slug: string; nome: string }) {
   if (perguntas.length === 0) return null
 
   const pergunta = perguntas[atual]
-  const resolvida = tentativa?.certa === true
+  const acertada = tentativa?.certa === true ? tentativa : null
+  const resolvida = acertada !== null
   const ultima = atual + 1 >= perguntas.length
 
   function escolher(i: number, certa: boolean) {
@@ -72,8 +76,8 @@ export function Quiz({ slug, nome }: { slug: string; nome: string }) {
     )
   }
 
-  const errada =
-    tentativa && !tentativa.certa ? pergunta.pecas[tentativa.escolhida] : null
+  const errou = tentativa && !tentativa.certa ? tentativa : null
+  const errada = errou ? pergunta.pecas[errou.escolhida] : null
 
   return (
     <div className="quiz">
@@ -113,7 +117,10 @@ export function Quiz({ slug, nome }: { slug: string; nome: string }) {
                 onClick={() => escolher(i, p.certa)}
                 disabled={resolvida}
               >
-                {p.texto}
+                <span className="quiz__letra" aria-hidden="true">
+                  {LETRAS[i]}
+                </span>
+                <span>{p.texto}</span>
               </button>
             </li>
           ))}
@@ -137,6 +144,9 @@ export function Quiz({ slug, nome }: { slug: string; nome: string }) {
                 onClick={() => escolher(i, p.certa)}
                 disabled={resolvida}
               >
+                <span className="quiz__letra" aria-hidden="true">
+                  {LETRAS[i]}
+                </span>
                 <img src={arte(p.arte)} alt="" loading="lazy" />
                 <span>{p.nome}</span>
               </button>
@@ -146,14 +156,19 @@ export function Quiz({ slug, nome }: { slug: string; nome: string }) {
       )}
 
       <p className="quiz__recado" aria-live="polite">
-        {resolvida && (
+        {acertada && (
           <span className="quiz__certo">
-            Isso. {pergunta.tipo === 'texto' ? 'É esta.' : pergunta.resposta}
+            Isso. A alternativa {LETRAS[acertada.escolhida]} está certa
+            {pergunta.tipo === 'texto' ? '' : `: ${pergunta.resposta}`}.
           </span>
         )}
         {errada && (
           <span className="quiz__erro">
-            Essa é do diagrama de {errada.origem.toLowerCase()}. Tente outra.
+            A {LETRAS[errou!.escolhida]} não é.{' '}
+            {'arte' in errada
+              ? `Essa é do diagrama de ${errada.origem.toLowerCase()}.`
+              : `Esse é o caso do diagrama de ${errada.origem.toLowerCase()}.`}{' '}
+            Tente outra.
           </span>
         )}
       </p>

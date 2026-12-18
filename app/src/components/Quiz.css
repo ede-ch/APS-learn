@@ -39,98 +39,122 @@
 }
 
 .quiz__pergunta {
-  margin-top: 20px;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.5;
-  color: var(--tinta);
+  margin-top: 22px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
 }
 
 .quiz__pista {
-  font-weight: 400;
+  margin-top: 6px;
+  font-size: 13.5px;
+  line-height: 1.55;
   color: var(--apagado);
 }
 
-/* A lacuna: um contorno tracejado esperando a peça. */
-.quiz__lacuna {
+/* ---- a letra que identifica cada alternativa ---- */
+
+.quiz__letra {
   display: grid;
-  gap: 4px;
+  flex: none;
   place-items: center;
-  width: 190px;
-  height: 150px;
-  margin: 22px auto 4px;
-  background: rgb(232 84 25 / 4%);
-  border: 2px dashed rgb(232 84 25 / 45%);
+  width: 26px;
+  height: 26px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--apagado);
+  background: var(--creme);
+  border: 1px solid var(--regua);
+  border-radius: 50%;
+  transition:
+    color 0.18s ease,
+    background 0.18s ease,
+    border-color 0.18s ease;
+}
+
+/* ---- alternativas em frase ---- */
+
+.quiz__frases {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 26px 0 0;
+  list-style: none;
+}
+
+.quiz__frase {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  width: 100%;
+  padding: 16px 20px;
+  font-family: inherit;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--tinta);
+  text-align: left;
+  cursor: pointer;
+  background: var(--creme);
+  border: 1.5px solid var(--regua);
   border-radius: var(--raio);
   transition:
-    background 0.3s ease,
-    border-color 0.3s ease;
+    border-color 0.18s ease,
+    background 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s var(--suave-entrada),
+    opacity 0.3s ease;
 }
 
-.quiz__lacuna--cheia {
-  background: var(--menta);
-  border-style: solid;
+.quiz__frase:hover:not(:disabled) {
   border-color: var(--laranja);
-  animation: quiz-encaixou 0.45s var(--suave-entrada);
+  box-shadow: var(--sombra-baixa);
+  transform: translateY(-2px);
 }
 
-.quiz__lacuna--negou {
-  animation: quiz-negou 0.4s ease;
+.quiz__frase:hover:not(:disabled) .quiz__letra {
+  color: var(--papel);
+  background: var(--laranja);
+  border-color: var(--laranja);
 }
 
-.quiz__vazio {
-  font-size: 34px;
-  font-weight: 700;
-  color: rgb(232 84 25 / 40%);
-}
-
-.quiz__encaixe {
-  width: 96px;
-  height: 96px;
-  object-fit: contain;
-  animation: quiz-cai 0.45s var(--suave-entrada);
-}
-
-.quiz__nome {
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--tinta);
-}
+/* ---- alternativas em figura ---- */
 
 .quiz__pecas {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
   justify-content: center;
   padding: 0;
-  margin: 22px 0 0;
+  margin: 26px 0 0;
   list-style: none;
 }
 
 .quiz__peca {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   place-items: center;
-  width: 136px;
-  padding: 14px 10px 12px;
+  width: 148px;
+  padding: 14px 10px 14px;
   font-family: inherit;
   font-size: 11.5px;
   font-weight: 600;
   color: var(--tinta);
   cursor: pointer;
   background: var(--creme);
-  border: 1px solid var(--regua);
+  border: 1.5px solid var(--regua);
   border-radius: var(--raio);
   transition:
     transform 0.18s var(--suave-entrada),
     box-shadow 0.18s ease,
     border-color 0.18s ease,
+    background 0.18s ease,
     opacity 0.3s ease;
 }
 
 .quiz__peca img {
-  width: 64px;
-  height: 64px;
+  width: 66px;
+  height: 66px;
   object-fit: contain;
 }
 
@@ -140,45 +164,78 @@
   transform: translateY(-4px);
 }
 
-.quiz__peca--certa {
+.quiz__peca:hover:not(:disabled) .quiz__letra {
+  color: var(--papel);
+  background: var(--laranja);
   border-color: var(--laranja);
 }
 
+/* ---- o veredito: verde quando acerta, vermelho quando erra ---- */
+
+.quiz__frase--certa,
+.quiz__peca--certa {
+  color: var(--acerto);
+  background: var(--acerto-fundo);
+  border-color: var(--acerto);
+}
+
+.quiz__frase--certa .quiz__letra,
+.quiz__peca--certa .quiz__letra {
+  color: var(--papel);
+  background: var(--acerto);
+  border-color: var(--acerto);
+}
+
+.quiz__frase--errada,
 .quiz__peca--errada {
-  border-color: rgb(190 60 20 / 55%);
+  color: var(--erro);
+  background: var(--erro-fundo);
+  border-color: var(--erro);
   animation: quiz-negou 0.4s ease;
 }
 
-/* a peça que foi encaixada some do tabuleiro: ela já está na lacuna */
-.quiz__peca--usada {
-  opacity: 0.25;
+.quiz__frase--errada .quiz__letra,
+.quiz__peca--errada .quiz__letra {
+  color: var(--papel);
+  background: var(--erro);
+  border-color: var(--erro);
 }
 
+/* as que sobraram, depois que a pergunta já foi resolvida */
+.quiz__frase--apagada,
+.quiz__peca--apagada {
+  opacity: 0.4;
+}
+
+.quiz__frase:disabled,
 .quiz__peca:disabled {
   cursor: default;
 }
 
+/* ---- o recado embaixo ---- */
+
 .quiz__recado {
-  min-height: 20px;
-  margin-top: 18px;
-  font-size: 12.5px;
+  min-height: 22px;
+  margin-top: 20px;
+  font-size: 13px;
   line-height: 1.5;
   text-align: center;
 }
 
 .quiz__certo {
-  color: var(--laranja);
   font-weight: 600;
+  color: var(--acerto);
 }
 
 .quiz__erro {
-  color: var(--apagado);
+  font-weight: 600;
+  color: var(--erro);
 }
 
 .quiz__botao {
   display: block;
   padding: 11px 26px;
-  margin: 14px auto 0;
+  margin: 16px auto 0;
   font-family: inherit;
   font-size: 12.5px;
   font-weight: 600;
@@ -195,39 +252,29 @@
   transform: translateY(-2px);
 }
 
+/* ---- o placar ---- */
+
 .quiz--fim {
   text-align: center;
 }
 
 .quiz__placar {
-  font-size: clamp(32px, 4vw, 46px);
+  font-size: clamp(36px, 5vw, 56px);
   font-weight: 800;
-  color: var(--laranja);
-  letter-spacing: -0.02em;
+  color: var(--acerto);
+  letter-spacing: -0.03em;
+}
+
+.quiz__de {
+  font-size: 0.5em;
+  font-weight: 700;
+  color: var(--suave);
 }
 
 .quiz__veredito {
-  margin-top: 8px;
-  font-size: 13.5px;
+  margin-top: 10px;
+  font-size: 14px;
   color: var(--apagado);
-}
-
-@keyframes quiz-cai {
-  from {
-    opacity: 0;
-    transform: translateY(-26px) scale(0.8);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-@keyframes quiz-encaixou {
-  50% {
-    transform: scale(1.05);
-  }
 }
 
 @keyframes quiz-negou {
@@ -245,10 +292,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .quiz__lacuna--cheia,
-  .quiz__lacuna--negou,
-  .quiz__peca--errada,
-  .quiz__encaixe {
+  .quiz__frase--errada,
+  .quiz__peca--errada {
     animation: none;
   }
 }
@@ -259,6 +304,10 @@
   }
 
   .quiz__peca {
-    width: calc(50% - 6px);
+    width: calc(50% - 7px);
+  }
+
+  .quiz__frase {
+    padding: 14px 15px;
   }
 }
