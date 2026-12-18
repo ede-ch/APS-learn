@@ -20,7 +20,7 @@ export function Quizzes() {
       <div className="coluna-central" data-entra>
         <h1 className="quizzes__titulo">
           <span>TESTE</span>
-          <span>O QUE LEU</span>
+          <span>O QUE APRENDEU</span>
         </h1>
         <p className="quizzes__lead">
           Cada quiz é montado a partir da leitura correspondente: a notação, o
@@ -37,7 +37,7 @@ export function Quizzes() {
         />
       </div>
 
-      <div className="conteudo quizzes__colunas">
+      <div className="coluna-central quizzes__colunas">
         {(['estruturais', 'comportamentais'] as const).map((coluna) => (
           <section className="coluna" key={coluna} data-entra>
             <p className="rotulo">{coluna}</p>

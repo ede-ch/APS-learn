@@ -1,14 +1,18 @@
+/* A abertura segue o mesmo molde do Progresso e do Glossário: centrada,
+   com o título em duas linhas e a segunda em laranja. As medidas são as
+   mesmas de lá de propósito, para as três telas abrirem igual. */
 .quizzes {
-  padding-top: 52px;
+  padding-top: 56px;
+  text-align: center;
 }
 
 .quizzes__titulo {
   display: grid;
-  margin-top: 14px;
-  font-size: clamp(42px, 6.5vw, 86px);
-  font-weight: 800;
-  line-height: 0.92;
-  letter-spacing: -0.035em;
+  margin-top: 22px;
+  font-size: clamp(44px, 6vw, 70px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
 }
 
 .quizzes__titulo span:last-child {
@@ -16,17 +20,25 @@
 }
 
 .quizzes__lead {
-  max-width: 58ch;
-  margin-top: 22px;
-  font-size: 14.5px;
-  line-height: 1.65;
+  max-width: 720px;
+  margin: 30px auto 0;
+  font-size: 17px;
+  line-height: 1.6;
   color: var(--apagado);
 }
 
+/* as fichas voltam a ser alinhadas à esquerda: só a abertura é centrada */
+.quizzes__colunas {
+  text-align: left;
+}
+
+/* Na mesma largura do texto de abertura, não na largura cheia da página:
+   com 1328 as duas colunas ficavam longe uma da outra e o nome do
+   diagrama sobrava sozinho na esquerda. */
 .quizzes__colunas {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 48px;
+  gap: 40px;
   margin-top: 54px;
 }
 

@@ -70,14 +70,19 @@ svg {
 .faixa {
   display: grid;
   place-items: center;
-  padding: 28px 24px;
   margin-top: 54px;
+  overflow: hidden;
   background: var(--menta);
 }
 
+/* A ilustração preenche a faixa inteira, de borda a borda e de cima a
+   baixo. A arte tem fundo transparente e o chão desenhado nela mesma, por
+   isso o menta aparece em volta do desenho e não como moldura. */
 .faixa__arte {
-  width: min(100%, var(--coluna-central));
+  display: block;
+  width: min(100%, var(--conteudo));
   height: auto;
+  margin-block: -2px;
 }
 
 .rotulo {
