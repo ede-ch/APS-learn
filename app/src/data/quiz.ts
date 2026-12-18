@@ -1,20 +1,24 @@
 import { LEITURAS, POR_SLUG, type Simbolo } from './leituras'
 
 /**
- * O quiz de cada leitura, montado a partir do que a própria leitura já
- * ensina.
+ * O quiz de cada diagrama: cinco perguntas, montadas a partir do que a
+ * própria leitura já ensina.
  *
- * Nada aqui é escrito à mão. As perguntas saem da faixa de notação: para
- * cada símbolo daquele diagrama, a descrição vira o enunciado e o desenho
- * vira a resposta. Os distratores vêm dos símbolos das outras leituras,
- * que é justamente o que confunde na prova, trocar a fronteira de um
+ * Nada aqui é escrito à mão. As perguntas saem da faixa de notação, do
+ * erro comum e do quando usar, e os enganos vêm das outras leituras, que
+ * é justamente o que se troca na hora da prova: a fronteira de um
  * diagrama pelo nó de outro.
  *
- * Consequência boa: nenhuma pergunta pode discordar do conteúdo, porque é
- * o mesmo conteúdo. Quando a leitura muda, o quiz muda junto.
+ * Isso tem uma consequência boa: nenhuma pergunta pode discordar do
+ * conteúdo, porque é o mesmo conteúdo. Corrigida a leitura, o quiz se
+ * corrige junto.
+ *
+ * São sempre cinco, nesta ordem: dois encaixes, um intruso, o erro comum
+ * e o momento de usar. A conta fecha até para o diagrama de perfil, que é
+ * o mais magro, com três símbolos só.
  */
 
-export type Opcao = {
+export type PecaArte = {
   arte: string
   nome: string
   /** de que leitura este símbolo veio, para explicar o engano */
@@ -22,25 +26,44 @@ export type Opcao = {
   certa: boolean
 }
 
-export type Pergunta = {
-  /** a descrição do símbolo, que é a pista */
-  enunciado: string
-  /** o nome do símbolo certo, revelado depois da resposta */
-  resposta: string
-  opcoes: Opcao[]
+export type PecaTexto = {
+  texto: string
+  origem: string
+  certa: boolean
 }
 
-/** Quantas peças aparecem para escolher. */
-const OPCOES = 4
-/** No máximo isto de perguntas, para o quiz não cansar. */
-const MAXIMO = 5
+export type Pergunta =
+  | {
+      tipo: 'encaixe'
+      enunciado: string
+      pista: string
+      resposta: string
+      pecas: PecaArte[]
+    }
+  | {
+      tipo: 'intruso'
+      enunciado: string
+      pista: string
+      resposta: string
+      pecas: PecaArte[]
+    }
+  | {
+      tipo: 'texto'
+      enunciado: string
+      pista: string
+      resposta: string
+      pecas: PecaTexto[]
+    }
+
+/** Quantas alternativas aparecem em cada pergunta. */
+const ALTERNATIVAS = 4
 
 /**
  * Embaralhamento com semente.
  *
  * Precisa ser estável: um quiz que muda de ordem a cada render faria a
- * peça escolhida saltar de lugar no meio do clique, e nenhum teste
- * conseguiria afirmar nada sobre ele.
+ * peça saltar de lugar no meio do clique, e nenhum teste conseguiria
+ * afirmar nada sobre ele.
  */
 function semente(texto: string) {
   let n = 2166136261
@@ -72,34 +95,112 @@ const TODOS: ComOrigem[] = LEITURAS.flatMap((l) =>
   l.notacao.map((s) => ({ ...s, origem: l.nome })),
 )
 
+/** Tira repetidos pelo nome, que é o que a pessoa lê na alternativa. */
+function semRepetir(lista: ComOrigem[]) {
+  return lista.filter((s, i) => lista.findIndex((o) => o.nome === s.nome) === i)
+}
+
 export function perguntasDe(slug: string): Pergunta[] {
   const leitura = POR_SLUG.get(slug)
   if (!leitura) return []
 
-  const sorteio = semente(slug)
-  const daCasa = leitura.notacao.map((s) => ({ ...s, origem: leitura.nome }))
-  const deFora = TODOS.filter(
-    (s) => !daCasa.some((d) => d.arte === s.arte || d.nome === s.nome),
+  const daCasa: ComOrigem[] = leitura.notacao.map((s) => ({
+    ...s,
+    origem: leitura.nome,
+  }))
+  const deFora = semRepetir(
+    TODOS.filter((s) => !daCasa.some((d) => d.nome === s.nome)),
   )
+  const outrasLeituras = LEITURAS.filter((l) => l.slug !== slug)
 
-  return embaralhar(daCasa, sorteio)
-    .slice(0, MAXIMO)
-    .map((certo) => {
-      // distratores: símbolos de outras leituras, nunca repetindo desenho
-      const outros = embaralhar(deFora, semente(slug + certo.arte))
-        .filter(
-          (s, i, lista) => lista.findIndex((o) => o.nome === s.nome) === i,
-        )
-        .slice(0, OPCOES - 1)
+  const sorteados = embaralhar(daCasa, semente(slug))
+  const perguntas: Pergunta[] = []
 
-      const opcoes: Opcao[] = embaralhar(
+  // 1 e 2: a descrição é a pista, a peça certa é o símbolo
+  for (const certo of sorteados.slice(0, 2)) {
+    const enganos = embaralhar(deFora, semente(slug + certo.arte)).slice(
+      0,
+      ALTERNATIVAS - 1,
+    )
+    perguntas.push({
+      tipo: 'encaixe',
+      enunciado: 'Qual peça encaixa aqui?',
+      pista: certo.descricao,
+      resposta: certo.nome,
+      pecas: embaralhar(
         [
           { ...certo, certa: true },
-          ...outros.map((o) => ({ ...o, certa: false })),
+          ...enganos.map((o) => ({ ...o, certa: false })),
         ],
         semente(certo.arte + slug),
-      ).map(({ arte, nome, origem, certa }) => ({ arte, nome, origem, certa }))
-
-      return { enunciado: certo.descricao, resposta: certo.nome, opcoes }
+      ).map(({ arte, nome, origem, certa }) => ({ arte, nome, origem, certa })),
     })
+  }
+
+  // 3: três símbolos da casa e um de fora, que é o que sobra
+  const intruso = embaralhar(deFora, semente(slug + 'intruso'))[0]
+  if (intruso) {
+    const companhia = sorteados.slice(0, ALTERNATIVAS - 1)
+    perguntas.push({
+      tipo: 'intruso',
+      enunciado: 'Qual destes não aparece neste diagrama?',
+      pista: `Três são da notação de ${leitura.nome.toLowerCase()}.`,
+      resposta: intruso.nome,
+      pecas: embaralhar(
+        [
+          { ...intruso, certa: true },
+          ...companhia.map((o) => ({ ...o, certa: false })),
+        ],
+        semente('intruso' + slug),
+      ).map(({ arte, nome, origem, certa }) => ({ arte, nome, origem, certa })),
+    })
+  }
+
+  // 4: o erro comum deste diagrama, no meio dos erros dos outros
+  const errosDeFora = embaralhar(outrasLeituras, semente(slug + 'erro')).slice(
+    0,
+    ALTERNATIVAS - 1,
+  )
+  perguntas.push({
+    tipo: 'texto',
+    enunciado: 'Qual é o erro comum neste diagrama?',
+    pista: 'Os outros três são erros de outros diagramas.',
+    resposta: leitura.erroComum.texto,
+    pecas: embaralhar(
+      [
+        { texto: leitura.erroComum.texto, origem: leitura.nome, certa: true },
+        ...errosDeFora.map((l) => ({
+          texto: l.erroComum.texto,
+          origem: l.nome,
+          certa: false,
+        })),
+      ],
+      semente('erro' + slug),
+    ),
+  })
+
+  // 5: em que ponto do projeto ele entra
+  const quandoDeFora = embaralhar(
+    outrasLeituras,
+    semente(slug + 'quando'),
+  ).slice(0, ALTERNATIVAS - 1)
+  perguntas.push({
+    tipo: 'texto',
+    enunciado: 'Quando este diagrama entra no projeto?',
+    pista: 'Cada alternativa é o momento de um diagrama diferente.',
+    resposta: leitura.quandoUsar,
+    pecas: embaralhar(
+      [
+        { texto: leitura.quandoUsar, origem: leitura.nome, certa: true },
+        ...quandoDeFora.map((l) => ({
+          texto: l.quandoUsar,
+          origem: l.nome,
+          certa: false,
+        })),
+      ],
+      semente('quando' + slug),
+    ),
+  })
+
+  return perguntas
 }

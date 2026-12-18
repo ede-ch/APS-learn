@@ -1,0 +1,264 @@
+.quiz {
+  padding: 30px 34px 34px;
+  margin-top: 26px;
+  background: var(--papel);
+  border: 1px solid var(--regua);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra-baixa);
+}
+
+.quiz__topo {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.quiz__contador {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--suave);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.quiz__trilho {
+  flex: 1;
+  height: 4px;
+  overflow: hidden;
+  background: var(--regua);
+  border-radius: 2px;
+}
+
+.quiz__avanco {
+  display: block;
+  height: 100%;
+  background: var(--laranja);
+  border-radius: 2px;
+  transition: width 0.4s var(--suave-entrada);
+}
+
+.quiz__pergunta {
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--tinta);
+}
+
+.quiz__pista {
+  font-weight: 400;
+  color: var(--apagado);
+}
+
+/* A lacuna: um contorno tracejado esperando a peça. */
+.quiz__lacuna {
+  display: grid;
+  gap: 4px;
+  place-items: center;
+  width: 190px;
+  height: 150px;
+  margin: 22px auto 4px;
+  background: rgb(232 84 25 / 4%);
+  border: 2px dashed rgb(232 84 25 / 45%);
+  border-radius: var(--raio);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.quiz__lacuna--cheia {
+  background: var(--menta);
+  border-style: solid;
+  border-color: var(--laranja);
+  animation: quiz-encaixou 0.45s var(--suave-entrada);
+}
+
+.quiz__lacuna--negou {
+  animation: quiz-negou 0.4s ease;
+}
+
+.quiz__vazio {
+  font-size: 34px;
+  font-weight: 700;
+  color: rgb(232 84 25 / 40%);
+}
+
+.quiz__encaixe {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  animation: quiz-cai 0.45s var(--suave-entrada);
+}
+
+.quiz__nome {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--tinta);
+}
+
+.quiz__pecas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  padding: 0;
+  margin: 22px 0 0;
+  list-style: none;
+}
+
+.quiz__peca {
+  display: grid;
+  gap: 6px;
+  place-items: center;
+  width: 136px;
+  padding: 14px 10px 12px;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--tinta);
+  cursor: pointer;
+  background: var(--creme);
+  border: 1px solid var(--regua);
+  border-radius: var(--raio);
+  transition:
+    transform 0.18s var(--suave-entrada),
+    box-shadow 0.18s ease,
+    border-color 0.18s ease,
+    opacity 0.3s ease;
+}
+
+.quiz__peca img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.quiz__peca:hover:not(:disabled) {
+  border-color: var(--laranja);
+  box-shadow: var(--sombra-erguida);
+  transform: translateY(-4px);
+}
+
+.quiz__peca--certa {
+  border-color: var(--laranja);
+}
+
+.quiz__peca--errada {
+  border-color: rgb(190 60 20 / 55%);
+  animation: quiz-negou 0.4s ease;
+}
+
+/* a peça que foi encaixada some do tabuleiro: ela já está na lacuna */
+.quiz__peca--usada {
+  opacity: 0.25;
+}
+
+.quiz__peca:disabled {
+  cursor: default;
+}
+
+.quiz__recado {
+  min-height: 20px;
+  margin-top: 18px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.quiz__certo {
+  color: var(--laranja);
+  font-weight: 600;
+}
+
+.quiz__erro {
+  color: var(--apagado);
+}
+
+.quiz__botao {
+  display: block;
+  padding: 11px 26px;
+  margin: 14px auto 0;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--papel);
+  cursor: pointer;
+  background: var(--laranja);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: var(--brilho-laranja);
+  transition: transform 0.18s var(--suave-entrada);
+}
+
+.quiz__botao:hover {
+  transform: translateY(-2px);
+}
+
+.quiz--fim {
+  text-align: center;
+}
+
+.quiz__placar {
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 800;
+  color: var(--laranja);
+  letter-spacing: -0.02em;
+}
+
+.quiz__veredito {
+  margin-top: 8px;
+  font-size: 13.5px;
+  color: var(--apagado);
+}
+
+@keyframes quiz-cai {
+  from {
+    opacity: 0;
+    transform: translateY(-26px) scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes quiz-encaixou {
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes quiz-negou {
+  25% {
+    transform: translateX(-7px);
+  }
+
+  55% {
+    transform: translateX(6px);
+  }
+
+  80% {
+    transform: translateX(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quiz__lacuna--cheia,
+  .quiz__lacuna--negou,
+  .quiz__peca--errada,
+  .quiz__encaixe {
+    animation: none;
+  }
+}
+
+@media (width <= 620px) {
+  .quiz {
+    padding: 22px 18px 26px;
+  }
+
+  .quiz__peca {
+    width: calc(50% - 6px);
+  }
+}

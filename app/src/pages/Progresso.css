@@ -31,19 +31,6 @@
 }
 
 /* faixa de cor com a ilustração atravessando a largura toda */
-.faixa {
-  display: grid;
-  place-items: center;
-  margin-top: 54px;
-  padding: 28px 24px;
-  background: var(--menta);
-}
-
-.faixa__arte {
-  width: min(100%, var(--coluna-central));
-  height: auto;
-}
-
 .progresso__grupos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

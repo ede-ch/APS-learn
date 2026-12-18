@@ -5,6 +5,7 @@ import './Navbar.css'
 
 const SECOES = [
   { para: '/', rotulo: 'Leituras', prefixos: ['/', '/leitura'] },
+  { para: '/quiz', rotulo: 'Quiz', prefixos: ['/quiz'] },
   { para: '/progresso', rotulo: 'Progresso', prefixos: ['/progresso'] },
   { para: '/glossario', rotulo: 'Glossário', prefixos: ['/glossario'] },
 ]

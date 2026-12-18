@@ -202,6 +202,10 @@ export function Leitura() {
         >
           {lida ? 'Leitura concluída' : 'Marcar como lida'}
         </button>
+
+        <Link className="leitura__quiz" to={`/quiz/${slug}`}>
+          Responder o quiz deste diagrama
+        </Link>
       </div>
 
       <hr className="regua" />
