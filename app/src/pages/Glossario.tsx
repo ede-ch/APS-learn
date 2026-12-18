@@ -5,6 +5,7 @@ import { AREAS, GLOSSARIO, type Area } from '../data/glossario'
 import { arte } from '../data/leituras'
 import { useTitulo } from '../usarTitulo'
 import './Glossario.css'
+import { useEntrada } from '../usarEntrada'
 
 const POR_PAGINA = 12
 const CORES = ['var(--laranja)', 'var(--amarelo)', 'var(--laranja)']
@@ -36,6 +37,7 @@ function janelaDePaginas(atual: number, total: number): (number | '…')[] {
 
 export function Glossario() {
   useTitulo('Glossário da UML')
+  useEntrada('glossario')
   const [parametros, setParametros] = useSearchParams()
   const [busca, setBusca] = useState(() => parametros.get('q') ?? '')
   const [area, setArea] = useState<Area | null>(null)
@@ -93,7 +95,7 @@ export function Glossario() {
         </p>
       </div>
 
-      <div className="faixa">
+      <div className="faixa" data-entra>
         <img
           className="faixa__arte"
           src={arte('ban-03')}

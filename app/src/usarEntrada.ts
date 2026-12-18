@@ -1,12 +1,15 @@
 import { useEffect } from 'react'
 
 /**
- * Faz as seções da página entrarem subindo, à medida que chegam na tela.
+ * Faz as seções da página entrarem subindo, à medida que chegam na tela,
+ * e saírem de novo quando a rolagem volta.
+ *
+ * A entrada é reversível de propósito: descendo, cada seção aparece; e se
+ * a pessoa sobe, ela some e se arma outra vez, pronta para entrar de novo.
  *
  * Quem esconde é este efeito, nunca o CSS sozinho: sem JavaScript, sem
  * IntersectionObserver ou com menos movimento pedido, a página aparece
- * inteira e no lugar. A classe é posta e, uma vez dentro, não sai mais:
- * um elemento que pisca ao rolar para cima e para baixo cansa.
+ * inteira e no lugar.
  */
 export function useEntrada(chave: unknown) {
   useEffect(() => {
@@ -16,17 +19,26 @@ export function useEntrada(chave: unknown) {
     const alvos = [...document.querySelectorAll<HTMLElement>('[data-entra]')]
     if (alvos.length === 0) return
 
-    for (const a of alvos) a.classList.add('entra')
+    // o que já está na tela ao abrir nasce revelado: armá-lo e esperar o
+    // observador responder faria o alto da página piscar
+    const janela = window.innerHeight
+    for (const a of alvos) {
+      a.classList.add('entra')
+      const caixa = a.getBoundingClientRect()
+      if (caixa.top < janela && caixa.bottom > 0) {
+        a.classList.add('entra--dentro')
+      }
+    }
 
     const olho = new IntersectionObserver(
       (entradas) => {
         for (const e of entradas) {
-          if (!e.isIntersecting) continue
-          e.target.classList.add('entra--dentro')
-          olho.unobserve(e.target)
+          e.target.classList.toggle('entra--dentro', e.isIntersecting)
         }
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
+      // a faixa de baixo é recuada para a seção só contar como dentro
+      // quando sobe um pouco na tela, e não assim que encosta na borda
+      { threshold: 0.08, rootMargin: '0px 0px -70px 0px' },
     )
     for (const a of alvos) olho.observe(a)
 

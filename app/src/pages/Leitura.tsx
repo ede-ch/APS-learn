@@ -7,6 +7,7 @@ import { CODIGO } from '../data/codigo'
 import { PERCURSOS } from '../diagramas/percursos'
 import { ANOTACOES, type Ancora } from '../data/anotacoes'
 import { Anotacao } from '../components/Anotacao'
+import { Notacao } from '../components/Notacao'
 import { NaoEncontrada } from './NaoEncontrada'
 import { useProgresso } from '../usarProgresso'
 import { useTitulo } from '../usarTitulo'
@@ -75,7 +76,7 @@ export function Leitura() {
         <span>{leitura.grupo}</span>
       </p>
 
-      <header className="leitura__cabecalho">
+      <header className="leitura__cabecalho" data-entra>
         <div>
           <p className="rotulo">
             Leitura {String(leitura.numero).padStart(2, '0')}
@@ -97,7 +98,7 @@ export function Leitura() {
 
       <hr className="regua" />
 
-      <section className="blocos">
+      <section className="blocos" data-entra>
         <Bloco rotulo="Para que serve" texto={leitura.paraQueServe} />
         <Bloco rotulo="Quando usar" texto={leitura.quandoUsar} />
         <Bloco rotulo="Depois vem" texto={leitura.depoisVem} />
@@ -105,7 +106,7 @@ export function Leitura() {
 
       <hr className="regua" />
 
-      <section className="notacao ancora">
+      <section className="notacao ancora" data-entra>
         {nota('notacao') && (
           <Anotacao dados={nota('notacao')!} lado="esquerda" />
         )}
@@ -115,32 +116,7 @@ export function Leitura() {
             Os símbolos que aparecem neste diagrama
           </p>
         </div>
-        <ul
-          className="notacao__grade"
-          style={
-            {
-              '--colunas': Math.min(leitura.notacao.length, 4),
-            } as React.CSSProperties
-          }
-        >
-          {leitura.notacao.map((s, i) => (
-            <li
-              key={s.arte + s.nome}
-              className="simbolo"
-              data-entra
-              style={{ '--ordem': i } as React.CSSProperties}
-            >
-              <img
-                className="simbolo__arte"
-                src={arte(s.arte)}
-                alt=""
-                loading="lazy"
-              />
-              <h3 className="simbolo__nome">{s.nome}</h3>
-              <p className="simbolo__descricao">{s.descricao}</p>
-            </li>
-          ))}
-        </ul>
+        <Notacao simbolos={leitura.notacao} />
       </section>
 
       <hr className="regua" />

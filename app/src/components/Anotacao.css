@@ -29,9 +29,8 @@
   --giro: 1.6deg;
 }
 
-/* Um alfinete de verdade: a cabeça é uma esfera, com o brilho no alto à
-   esquerda e a sombra própria embaixo à direita, e abaixo dela aparece a
-   pontinha metálica espetada no papel. */
+/* A cabeça do alfinete, só ela: uma esfera, com o brilho no alto à
+   esquerda e a sombra própria embaixo à direita. */
 .nota__alfinete {
   position: absolute;
   top: -7px;
@@ -56,24 +55,6 @@
     inset 0 -1px 2px rgb(80 18 0 / 45%),
     0 2px 3px rgb(26 22 19 / 30%),
     0 6px 10px rgb(26 22 19 / 22%);
-}
-
-/* a agulha, saindo por baixo da cabeça e entrando no papel */
-.nota__alfinete::after {
-  position: absolute;
-  top: 12px;
-  left: 50%;
-  width: 2px;
-  height: 7px;
-  content: '';
-  background: linear-gradient(
-    180deg,
-    rgb(140 132 124 / 95%),
-    rgb(90 84 78 / 35%)
-  );
-  border-radius: 0 0 1px 1px;
-  transform: translateX(-50%) rotate(7deg);
-  transform-origin: top center;
 }
 
 .nota__texto {

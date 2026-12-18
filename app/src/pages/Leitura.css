@@ -373,14 +373,22 @@
   position: relative;
 }
 
-/* Os cartões da notação entram um a um. Numa grade de quatro colunas a
-   linha inteira cruza a borda da tela no mesmo instante, então quem dá o
-   um a um é o atraso por ordem, não o momento da entrada. */
-.simbolo.entra {
-  transform: translateY(22px) scale(0.94);
-  transition-delay: calc(var(--ordem, 0) * 130ms);
+/* Os cartões da notação aparecem um a um, na medida da rolagem. Quem
+   conta é o componente Notacao.
+
+   O esconder está preso à classe --viva, que só o componente põe: sem
+   JavaScript a regra nunca casa e os símbolos aparecem todos, como devem.
+   O contrário, esconder por padrão, deixaria a faixa em branco para quem
+   não roda script. */
+.notacao__grade--viva .simbolo {
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+  transition:
+    opacity 0.42s var(--suave-entrada),
+    transform 0.42s var(--suave-entrada);
 }
 
-.simbolo.entra--dentro {
+.notacao__grade--viva .simbolo--posto {
+  opacity: 1;
   transform: none;
 }

@@ -3,6 +3,7 @@ import { arte, daColuna, type Leitura } from '../data/leituras'
 import { useProgresso } from '../usarProgresso'
 import { useTitulo } from '../usarTitulo'
 import './Progresso.css'
+import { useEntrada } from '../usarEntrada'
 
 function Grupo({
   titulo,
@@ -18,7 +19,7 @@ function Grupo({
   alternar: (slug: string) => void
 }) {
   return (
-    <section className="grupo">
+    <section className="grupo" data-entra>
       <div className="grupo__barra" style={{ background: cor }} />
       <h2 className="rotulo rotulo--apagado grupo__titulo">{titulo}</h2>
       <ul>
@@ -50,6 +51,7 @@ function Grupo({
 export function Progresso() {
   const { lidas, alternar, limpar } = useProgresso()
   useTitulo('Progresso de leitura')
+  useEntrada('progresso')
 
   return (
     <div className="progresso">

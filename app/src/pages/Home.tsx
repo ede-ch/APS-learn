@@ -53,7 +53,7 @@ export function Home() {
 
   return (
     <div className="home conteudo">
-      <section className="abertura">
+      <section className="abertura" data-entra>
         <h1 className="abertura__titulo">
           <span>UML</span>
           <span>NA PRÁTICA</span>
@@ -88,7 +88,7 @@ export function Home() {
       </div>
 
       <div className="colunas">
-        <section className="coluna">
+        <section className="coluna" data-entra>
           <h2 className="rotulo rotulo--apagado">Estruturais</h2>
           <p className="coluna__sub">Como o sistema é feito por dentro</p>
           <ul className="coluna__lista">
@@ -98,7 +98,7 @@ export function Home() {
           </ul>
         </section>
 
-        <section className="coluna">
+        <section className="coluna" data-entra>
           <h2 className="rotulo rotulo--apagado">Comportamentais</h2>
           <p className="coluna__sub">Como o sistema se comporta no tempo</p>
           <ul className="coluna__lista">
