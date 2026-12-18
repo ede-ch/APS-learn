@@ -4,10 +4,12 @@ import { DIAGRAMAS } from '../diagramas'
 import { FiguraViva } from '../components/FiguraViva'
 import { BlocoCodigo } from '../components/BlocoCodigo'
 import { CODIGO } from '../data/codigo'
+import { PERCURSOS } from '../diagramas/percursos'
 import { NaoEncontrada } from './NaoEncontrada'
 import { useProgresso } from '../usarProgresso'
 import { useTitulo } from '../usarTitulo'
 import './Leitura.css'
+import { useEntrada } from '../usarEntrada'
 
 function Bloco({ rotulo, texto }: { rotulo: string; texto: string }) {
   return (
@@ -50,6 +52,7 @@ export function Leitura() {
   const { lidas, alternar } = useProgresso()
   const leitura = POR_SLUG.get(slug)
   useTitulo(leitura?.nome)
+  useEntrada(slug)
 
   if (!leitura) return <NaoEncontrada />
 
@@ -58,6 +61,7 @@ export function Leitura() {
   const { anterior, proxima } = vizinhas(slug)
   const Exemplo = DIAGRAMAS[slug]
   const trecho = CODIGO[slug]
+  const percurso = PERCURSOS[slug]
 
   return (
     <article className="leitura conteudo">
@@ -129,13 +133,13 @@ export function Leitura() {
 
       <hr className="regua" />
 
-      <section className="exemplo">
+      <section className="exemplo" data-entra>
         <div className="exemplo__cabecalho">
           <h2 className="rotulo">No exemplo do livro</h2>
         </div>
         <figure className="exemplo__quadro">
           {Exemplo ? (
-            <FiguraViva>
+            <FiguraViva percurso={percurso}>
               <Exemplo />
             </FiguraViva>
           ) : (
@@ -153,7 +157,7 @@ export function Leitura() {
         <>
           <hr className="regua" />
 
-          <section className="vira">
+          <section className="vira" data-entra>
             <div className="vira__cabecalho">
               <h2 className="rotulo">Como isso vira código</h2>
               <p className="vira__intro">{trecho.intro}</p>
@@ -175,7 +179,7 @@ export function Leitura() {
         </>
       )}
 
-      <section className="avisos">
+      <section className="avisos" data-entra>
         <CartaoAviso
           tipo="repare"
           rotulo="Repare aqui"

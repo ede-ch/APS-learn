@@ -1,0 +1,46 @@
+/* Poppins, hospedada aqui dentro.
+   Licença SIL Open Font License 1.1, que permite redistribuir junto com o
+   projeto. Fica no repositório de propósito: assim a página não chama o
+   Google a cada visita, não depende de rede de terceiros para desenhar o
+   texto, e ninguém que abrir o sistema tem o acesso registrado lá fora.
+   São só os cinco pesos usados, no alfabeto latino, 39 KB no total. */
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fontes/poppins-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fontes/poppins-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fontes/poppins-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fontes/poppins-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../fontes/poppins-800.woff2') format('woff2');
+}

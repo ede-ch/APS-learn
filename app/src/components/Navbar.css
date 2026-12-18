@@ -2,8 +2,19 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--creme);
-  border-bottom: 1px solid var(--regua);
+  /* o creme com um véu de transparência: o conteúdo passa por baixo
+     desfocado, em vez de sumir atrás de uma faixa opaca */
+  background: rgb(250 247 240 / 72%);
+  backdrop-filter: saturate(170%) blur(14px);
+  border-bottom: 1px solid rgb(224 219 212 / 70%);
+}
+
+/* Onde o desfoque não existe, a barra volta a ser sólida, senão o texto
+   do conteúdo apareceria por trás dela. */
+@supports not (backdrop-filter: blur(1px)) {
+  .navbar {
+    background: var(--creme);
+  }
 }
 
 /* Três colunas iguais nas laterais deixam o bloco de seções no meio exato

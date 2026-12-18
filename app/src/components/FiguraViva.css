@@ -52,3 +52,39 @@
     display: none;
   }
 }
+
+/* O ponto que percorre o fluxo, numa camada por cima do desenho. Só
+   existe nos diagramas que têm ordem: estrutura não se percorre. */
+.fluxo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.fluxo__rastro {
+  fill: none;
+  stroke: var(--laranja);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  opacity: 0;
+}
+
+.fluxo__ponto {
+  fill: var(--laranja);
+  stroke: var(--papel);
+  stroke-width: 2.5;
+  offset-rotate: 0deg;
+  opacity: 0;
+  filter: drop-shadow(0 0 6px rgb(232 84 25 / 55%));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fluxo {
+    display: none;
+  }
+}

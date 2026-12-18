@@ -4,6 +4,7 @@ import { useProgresso } from '../usarProgresso'
 import { Apresentacao } from '../components/Apresentacao'
 import { useTitulo } from '../usarTitulo'
 import './Home.css'
+import { useEntrada } from '../usarEntrada'
 
 function Cartao({ leitura, lida }: { leitura: Leitura; lida: boolean }) {
   return (
@@ -42,6 +43,7 @@ function Cartao({ leitura, lida }: { leitura: Leitura; lida: boolean }) {
 
 export function Home() {
   const { lidas } = useProgresso()
+  useEntrada('home')
   useTitulo()
 
   // O cartão de destaque anda junto com a leitura: aponta sempre para a
@@ -81,7 +83,9 @@ export function Home() {
         </Link>
       )}
 
-      <Apresentacao />
+      <div data-entra>
+        <Apresentacao />
+      </div>
 
       <div className="colunas">
         <section className="coluna">
