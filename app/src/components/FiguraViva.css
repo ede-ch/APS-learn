@@ -1,0 +1,54 @@
+.viva {
+  position: relative;
+}
+
+/* A classe só existe enquanto a animação está no ar. Sem ela, e portanto
+   sem JavaScript, a figura aparece inteira. */
+.viva__parte {
+  opacity: 0;
+  transition: opacity 0.55s ease;
+}
+
+.viva__parte--acesa {
+  opacity: 1;
+}
+
+.viva__pausa {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 4px 2px;
+  font-family: inherit;
+  font-size: 10px;
+  color: var(--suave);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  opacity: 0;
+  transition:
+    opacity 0.2s ease,
+    color 0.2s ease;
+}
+
+/* discreto: só aparece ao passar o mouse pela figura, ou com o teclado */
+.viva:hover .viva__pausa,
+.viva__pausa:focus-visible {
+  opacity: 1;
+}
+
+.viva__pausa:hover {
+  color: var(--laranja);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viva__parte {
+    opacity: 1;
+    transition: none;
+  }
+
+  .viva__pausa {
+    display: none;
+  }
+}

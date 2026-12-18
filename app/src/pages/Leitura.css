@@ -303,3 +303,66 @@
 .concluir__botao--lida::before {
   content: '✓  ';
 }
+
+/* A ponte entre o desenho e o código. */
+.vira {
+  margin-top: 56px;
+}
+
+.vira__intro {
+  max-width: 62ch;
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--apagado);
+}
+
+.vira__corpo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+  margin-top: 30px;
+}
+
+.vira__tabela {
+  margin: 0;
+}
+
+.vira__par {
+  display: grid;
+  gap: 2px;
+  padding: 11px 0;
+  border-top: 1px solid var(--risco);
+}
+
+.vira__par:last-child {
+  border-bottom: 1px solid var(--risco);
+}
+
+.vira__desenho {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--tinta);
+}
+
+/* a seta mostra o sentido da tradução: do desenho para o código */
+.vira__codigo {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--apagado);
+}
+
+.vira__codigo::before {
+  margin-right: 7px;
+  color: var(--laranja);
+  content: '→';
+}
+
+@media (width <= 900px) {
+  .vira__corpo {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

@@ -1,6 +1,9 @@
 import { Link, useParams } from 'react-router-dom'
 import { POR_SLUG, arte, vizinhas, type Aviso } from '../data/leituras'
 import { DIAGRAMAS } from '../diagramas'
+import { FiguraViva } from '../components/FiguraViva'
+import { BlocoCodigo } from '../components/BlocoCodigo'
+import { CODIGO } from '../data/codigo'
 import { NaoEncontrada } from './NaoEncontrada'
 import { useProgresso } from '../usarProgresso'
 import { useTitulo } from '../usarTitulo'
@@ -54,6 +57,7 @@ export function Leitura() {
 
   const { anterior, proxima } = vizinhas(slug)
   const Exemplo = DIAGRAMAS[slug]
+  const trecho = CODIGO[slug]
 
   return (
     <article className="leitura conteudo">
@@ -131,7 +135,9 @@ export function Leitura() {
         </div>
         <figure className="exemplo__quadro">
           {Exemplo ? (
-            <Exemplo />
+            <FiguraViva>
+              <Exemplo />
+            </FiguraViva>
           ) : (
             <p className="exemplo__pendente">
               O desenho desta figura ainda não foi passado para o sistema.
@@ -142,6 +148,32 @@ export function Leitura() {
           {leitura.legendaExemplo}
         </figcaption>
       </section>
+
+      {trecho && (
+        <>
+          <hr className="regua" />
+
+          <section className="vira">
+            <div className="vira__cabecalho">
+              <h2 className="rotulo">Como isso vira código</h2>
+              <p className="vira__intro">{trecho.intro}</p>
+            </div>
+
+            <div className="vira__corpo">
+              <BlocoCodigo trecho={trecho} />
+
+              <dl className="vira__tabela">
+                {trecho.dePara.map(([desenho, codigo]) => (
+                  <div className="vira__par" key={desenho}>
+                    <dt className="vira__desenho">{desenho}</dt>
+                    <dd className="vira__codigo">{codigo}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </section>
+        </>
+      )}
 
       <section className="avisos">
         <CartaoAviso
